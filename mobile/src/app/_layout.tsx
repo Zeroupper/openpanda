@@ -4,6 +4,7 @@ import { Nunito_900Black } from "@expo-google-fonts/nunito/900Black";
 import { useFonts } from "expo-font";
 import { DarkTheme, DefaultTheme, Stack, ThemeProvider } from "expo-router";
 import { StatusBar } from "expo-status-bar";
+import { reloadAsync } from "expo-updates";
 import { useEffect } from "react";
 import { ConfirmSheet } from "../components/confirm";
 import { LiveCard } from "../components/live-card";
@@ -15,6 +16,18 @@ import { useApp } from "../state/app";
 import { useHeaderStyle } from "../ui/navigation";
 import { useTheme } from "../ui/theme";
 
+/** Android may keep the app running after its window was closed. expo-speech never
+ * speaks again then, so the next window starts the app anew. */
+let windowClosed = false;
+function useFreshStart() {
+  useEffect(() => {
+    if (windowClosed) reloadAsync().catch(() => {});
+    return () => {
+      windowClosed = true;
+    };
+  }, []);
+}
+
 export default function App() {
   const theme = useTheme();
   const header = useHeaderStyle();
@@ -24,6 +37,7 @@ export default function App() {
     scheduleReminders();
   }, [opened]);
 
+  useFreshStart();
   useLive();
 
   // Without them the phone's own font still works.
