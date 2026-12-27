@@ -1,0 +1,321 @@
+//! Friends of OpenPanda: profiles without a login, weekly scores, cheers,
+//! challenges, and progress to take along to another phone.
+
+mod store;
+
+use axum::{
+    Json, Router,
+    body::{Body, to_bytes},
+    extract::{FromRequestParts, Path, Request, State},
+    http::{HeaderMap, StatusCode, header, request::Parts},
+    middleware::{self, Next},
+    response::{Html, IntoResponse, Response},
+    routing::{delete, get, post, put},
+};
+use serde::{Deserialize, Serialize};
+use std::{
+    collections::HashMap,
+    env,
+    net::{IpAddr, Ipv4Addr, Ipv6Addr},
+    sync::{Arc, Mutex, MutexGuard},
+    time::Duration,
+};
+use store::{NewChallenge, No, Score, Store, View, read_tag};
+use tokio::{
+    sync::Semaphore,
+    time::{interval, timeout},
+};
+
+/// Of the progress in one course.
+const MOST_BYTES: usize = 16 * 1024 * 1024;
+/// So that they fit in memory together.
+const UPLOADS_AT_ONCE: usize = 12;
+const UPLOAD_LASTS: Duration = Duration::from_secs(60);
+
+struct Server {
+    store: Mutex<Store>,
+    uploads: Semaphore,
+    calls: Limit,
+    /// Of what makes or opens a profile.
+    logins: Limit,
+}
+
+type App = State<Arc<Server>>;
+type Reply<T> = Result<Json<T>, No>;
+
+impl Server {
+    fn store(&self) -> MutexGuard<'_, Store> {
+        self.store.lock().expect("a panic ends the server")
+    }
+}
+
+/// How often one address may call until the count starts again.
+struct Limit {
+    most: u32,
+    counts: Mutex<HashMap<IpAddr, u32>>,
+}
+
+impl Limit {
+    fn new(most: u32) -> Self {
+        Self { most, counts: Mutex::default() }
+    }
+    fn allows(&self, address: IpAddr) -> bool {
+        let mut counts = self.counts.lock().expect("a panic ends the server");
+        let count = counts.entry(address).or_default();
+        *count += 1;
+        *count <= self.most
+    }
+    fn reset(&self) {
+        *self.counts.lock().expect("a panic ends the server") = HashMap::new();
+    }
+}
+
+/// As Caddy saw it. One home has many IPv6 addresses, with the same first half.
+fn address(headers: &HeaderMap) -> IpAddr {
+    let forwarded = headers.get("x-forwarded-for").and_then(|h| h.to_str().ok());
+    let last = forwarded.and_then(|h| h.rsplit(',').next()?.trim().parse().ok());
+    match last.unwrap_or(IpAddr::V4(Ipv4Addr::LOCALHOST)) {
+        IpAddr::V6(ip) => IpAddr::V6(Ipv6Addr::from(u128::from(ip) >> 64 << 64)),
+        ip => ip,
+    }
+}
+
+async fn limit(State(app): App, request: Request, next: Next) -> Response {
+    if !app.calls.allows(address(request.headers())) {
+        return No::TooMany.into_response();
+    }
+    next.run(request).await
+}
+
+impl IntoResponse for No {
+    fn into_response(self) -> Response {
+        let (status, why) = match self {
+            No::Auth => (StatusCode::UNAUTHORIZED, "auth"),
+            No::BadName => (StatusCode::BAD_REQUEST, "name"),
+            No::NoSuchTag => (StatusCode::NOT_FOUND, "tag"),
+            No::Yourself => (StatusCode::BAD_REQUEST, "yourself"),
+            No::TooMany => (StatusCode::TOO_MANY_REQUESTS, "many"),
+            No::BadRequest => (StatusCode::BAD_REQUEST, "request"),
+            No::Broken => (StatusCode::INTERNAL_SERVER_ERROR, "broken"),
+        };
+        (status, Json(HashMap::from([("error", why)]))).into_response()
+    }
+}
+
+fn token(headers: &HeaderMap) -> Result<&str, No> {
+    let header = headers.get(header::AUTHORIZATION).and_then(|h| h.to_str().ok());
+    header.and_then(|h| h.strip_prefix("Bearer ")).ok_or(No::Auth)
+}
+
+/// Whose phone is calling.
+struct Me(i64);
+
+impl FromRequestParts<Arc<Server>> for Me {
+    type Rejection = No;
+    async fn from_request_parts(parts: &mut Parts, app: &Arc<Server>) -> Result<Self, No> {
+        app.store().user(token(&parts.headers)?).map(Me)
+    }
+}
+
+/// Whose saved progress is asked for.
+struct Reader(i64);
+
+impl FromRequestParts<Arc<Server>> for Reader {
+    type Rejection = No;
+    async fn from_request_parts(parts: &mut Parts, app: &Arc<Server>) -> Result<Self, No> {
+        app.store().reader(token(&parts.headers)?).map(Reader)
+    }
+}
+
+#[derive(Deserialize)]
+struct NewProfile {
+    name: String,
+    recovery: String,
+}
+#[derive(Deserialize)]
+struct Login {
+    recovery: String,
+}
+#[derive(Deserialize)]
+struct Name {
+    name: String,
+}
+#[derive(Deserialize)]
+struct Tag {
+    tag: String,
+}
+#[derive(Deserialize)]
+struct Cheer {
+    kind: String,
+}
+#[derive(Deserialize)]
+struct Right {
+    right: u32,
+}
+
+#[derive(Serialize)]
+struct Opened {
+    token: String,
+    view: View,
+}
+
+fn open(
+    app: &Server,
+    headers: &HeaderMap,
+    get: impl FnOnce(&Store) -> Result<(i64, String), No>,
+) -> Reply<Opened> {
+    if !app.logins.allows(address(headers)) {
+        return Err(No::TooMany);
+    }
+    let store = app.store();
+    let (me, token) = get(&store)?;
+    Ok(Json(Opened { token, view: store.view(me)? }))
+}
+
+async fn create(State(app): App, headers: HeaderMap, Json(p): Json<NewProfile>) -> Reply<Opened> {
+    open(&app, &headers, |s| s.create(&p.name, &p.recovery))
+}
+
+async fn login(State(app): App, headers: HeaderMap, Json(l): Json<Login>) -> Reply<Opened> {
+    open(&app, &headers, |s| s.login(&l.recovery))
+}
+
+/// Does something, and answers with how everything is after it.
+fn act(app: &Server, me: i64, action: impl FnOnce(&Store) -> Result<(), No>) -> Reply<View> {
+    app.store().atomic(|store| action(store).and_then(|()| store.view(me))).map(Json)
+}
+
+async fn sync(State(app): App, Me(me): Me, Json(score): Json<Score>) -> Reply<View> {
+    act(&app, me, |s| s.score(me, &score))
+}
+
+async fn rename(State(app): App, Me(me): Me, Json(n): Json<Name>) -> Reply<View> {
+    act(&app, me, |s| s.rename(me, &n.name))
+}
+
+async fn befriend(State(app): App, Me(me): Me, Json(t): Json<Tag>) -> Reply<View> {
+    act(&app, me, |s| s.befriend(me, &t.tag))
+}
+
+async fn part(State(app): App, Me(me): Me, Path(id): Path<i64>) -> Reply<View> {
+    act(&app, me, |s| s.part(me, id))
+}
+
+async fn block(State(app): App, Me(me): Me, Path(id): Path<i64>) -> Reply<View> {
+    act(&app, me, |s| s.block(me, id))
+}
+
+async fn cheer(State(app): App, Me(me): Me, Path(id): Path<i64>, Json(c): Json<Cheer>) -> Reply<View> {
+    act(&app, me, |s| s.cheer(me, id, &c.kind))
+}
+
+async fn challenge(
+    State(app): App,
+    Me(me): Me,
+    Path(id): Path<i64>,
+    Json(c): Json<NewChallenge>,
+) -> Reply<View> {
+    act(&app, me, |s| s.challenge(me, id, &c))
+}
+
+async fn answer(State(app): App, Me(me): Me, Path(id): Path<i64>, Json(r): Json<Right>) -> Reply<View> {
+    act(&app, me, |s| s.answer_challenge(me, id, r.right))
+}
+
+async fn drop_challenge(State(app): App, Me(me): Me, Path(id): Path<i64>) -> Reply<View> {
+    act(&app, me, |s| s.drop_challenge(me, id))
+}
+
+async fn delete_profile(State(app): App, Me(me): Me) -> Result<StatusCode, No> {
+    app.store().delete(me)?;
+    Ok(StatusCode::NO_CONTENT)
+}
+
+async fn save_progress(
+    State(app): App,
+    Path(course): Path<String>,
+    headers: HeaderMap,
+    body: Body,
+) -> Result<StatusCode, No> {
+    app.store().user(token(&headers)?)?;
+    let _turn = app.uploads.acquire().await.map_err(|_| No::Broken)?;
+    let file = timeout(UPLOAD_LASTS, to_bytes(body, MOST_BYTES)).await;
+    let file = file.ok().and_then(Result::ok).ok_or(No::BadRequest)?;
+    // Asked again: the profile may have moved to another phone meanwhile.
+    let store = app.store();
+    store.save_progress(store.user(token(&headers)?)?, &course, &file)?;
+    Ok(StatusCode::NO_CONTENT)
+}
+
+async fn saved_courses(State(app): App, Reader(me): Reader) -> Reply<Vec<String>> {
+    app.store().saved_courses(me).map(Json)
+}
+
+async fn progress(State(app): App, Reader(me): Reader, Path(course): Path<String>) -> Result<Vec<u8>, No> {
+    app.store().progress(me, &course)
+}
+
+/// What a shared link opens: a button into the app, and where to get it.
+async fn invite(Path(tag): Path<String>) -> Result<Html<String>, No> {
+    let (name, digits) = read_tag(&tag).ok_or(No::NoSuchTag)?;
+    let page = include_str!("invite.html");
+    Ok(Html(page.replace("{name}", name).replace("{digits}", &format!("{digits:04}"))))
+}
+
+fn number(name: &str, default: u32) -> u32 {
+    env::var(name).ok().and_then(|v| v.parse().ok()).unwrap_or(default)
+}
+
+async fn stopped() {
+    use tokio::signal::unix::{SignalKind, signal};
+    let mut stop = signal(SignalKind::terminate()).expect("signals work");
+    tokio::select! { _ = stop.recv() => {}, _ = tokio::signal::ctrl_c() => {} }
+}
+
+#[tokio::main]
+async fn main() -> Result<(), Box<dyn std::error::Error>> {
+    let data = env::var("STATE_DIRECTORY").unwrap_or_else(|_| "data".into());
+    std::fs::create_dir_all(&data)?;
+    let app = Arc::new(Server {
+        store: Mutex::new(Store::open(&format!("{data}/friends.db"))?),
+        uploads: Semaphore::new(UPLOADS_AT_ONCE),
+        calls: Limit::new(number("CALLS_PER_MINUTE", 300)),
+        logins: Limit::new(number("LOGINS_PER_HOUR", 30)),
+    });
+
+    let timed = app.clone();
+    tokio::spawn(async move {
+        let mut minutes = interval(Duration::from_secs(60));
+        for minute in 0u64.. {
+            minutes.tick().await;
+            timed.calls.reset();
+            if minute % 60 == 0 {
+                timed.logins.reset();
+                // What went wrong is in the log, and the next hour tries again.
+                let _ = timed.store().clean();
+            }
+        }
+    });
+
+    let routes = Router::new()
+        .route("/profile", post(create).delete(delete_profile))
+        .route("/login", post(login))
+        .route("/sync", post(sync))
+        .route("/name", post(rename))
+        .route("/friends", post(befriend))
+        .route("/friends/{id}", delete(part))
+        .route("/friends/{id}/block", post(block))
+        .route("/friends/{id}/cheer", post(cheer))
+        .route("/friends/{id}/challenge", post(challenge))
+        .route("/challenges/{id}", post(answer).delete(drop_challenge))
+        .route("/progress", get(saved_courses))
+        .route("/progress/{course}", put(save_progress).get(progress))
+        .route("/add/{tag}", get(invite))
+        .layer(middleware::from_fn_with_state(app.clone(), limit))
+        .route("/health", get(|| async { "ok" }))
+        .with_state(app);
+
+    let listener = tokio::net::TcpListener::bind(("127.0.0.1", number("PORT", 8140) as u16)).await?;
+    axum::serve(listener, routes).with_graceful_shutdown(stopped()).await?;
+    Ok(())
+}

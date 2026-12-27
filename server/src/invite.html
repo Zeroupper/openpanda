@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width" />
+    <title>{name} learns with OpenPanda</title>
+    <style>
+      body {
+        margin: 0;
+        min-height: 100vh;
+        display: grid;
+        place-content: center;
+        justify-items: center;
+        gap: 20px;
+        padding: 24px;
+        box-sizing: border-box;
+        text-align: center;
+        font: 700 18px/1.4 ui-rounded, Nunito, system-ui, sans-serif;
+        color: #3a2600;
+        background: #ffc52e;
+      }
+      h1 { margin: 0; font-size: 30px; }
+      p { margin: 0; }
+      a { color: inherit; }
+      .open {
+        padding: 16px 28px;
+        border-radius: 18px;
+        color: #fff;
+        background: #3a2600;
+        text-decoration: none;
+      }
+      b { padding: 6px 14px; border-radius: 12px; background: #fff; }
+    </style>
+  </head>
+  <body>
+    <h1>{name} wants to learn a language with you</h1>
+    <a class="open" href="openpanda://friends?add={name}-{digits}">Open in OpenPanda</a>
+    <p>Or add this tag under Friends: <b>{name}#{digits}</b></p>
+    <p><a href="https://github.com/Zeroupper/openpanda#readme">Get the app, free</a></p>
+  </body>
+</html>
