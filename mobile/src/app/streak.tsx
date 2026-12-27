@@ -106,6 +106,9 @@ export default function Streak() {
             alignItems: "center",
             justifyContent: "center",
             gap: 6,
+            // The panda is in front of the button. The button cannot go behind
+            // instead: the orange would cover it.
+            zIndex: 1,
             transform: [{ translateY: shake }],
           }}
         >
@@ -138,7 +141,7 @@ export default function Streak() {
             </Text>
           </Appear>
         </Animated.View>
-        <Animated.View style={{ zIndex: -1, transform: [{ translateY: dip }] }}>
+        <Animated.View style={{ transform: [{ translateY: dip }] }}>
           <View ref={button} collapsable={false}>
             <Button kind="white" label={tr("Continue")} onPress={() => router.back()} />
           </View>
