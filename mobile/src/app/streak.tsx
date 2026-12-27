@@ -10,6 +10,7 @@ import {
   useWindowDimensions,
   View,
   type HostInstance,
+  type LayoutChangeEvent,
 } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 import Svg, { Circle, Defs, LinearGradient, Path, RadialGradient, Stop } from "react-native-svg";
@@ -27,7 +28,7 @@ import { fonts, Text } from "../ui/text";
 const flame = require("../../assets/animations/flame.json");
 const ignite = require("../../assets/animations/ignite.json");
 
-/** When things happen, in ms: the panda splats on the button, gets up as a hero,
+/** When things happen, in ms: the panda splats on the ground, gets up as a hero,
  * puts a fist in the air, twists up to the top, stops there, bursts into fire and
  * lands on the number. The sound is mixed to the same times: tool/streak-sound. */
 const beat = {
@@ -38,6 +39,8 @@ const beat = {
   top: 2800,
   boom: 3050,
   land: 3800,
+  // A second after the orange has filled the screen.
+  button: 4290,
   stamp: 4700,
 };
 const lastMs = 5800;
@@ -55,19 +58,17 @@ export default function Streak() {
   const weeks = streak % 7 === 0 ? streak / 7 : 0;
   const insets = useSafeAreaInsets();
   const stage = useRef<HostInstance>(null);
-  const button = useRef<HostInstance>(null);
-  /** The middle of the stage, and how far below it the button is. */
+  /** The middle of the stage, and how far below it the ground is. */
   const [place, setPlace] = useState<{ middle: number; drop: number }>();
   const started = place !== undefined;
   const { clock, reached } = useBeats(started);
   const party = weeks > 0;
   useEffect(() => (started ? celebrate(party) : undefined), [started, party]);
 
-  function measure() {
+  function measure({ nativeEvent }: LayoutChangeEvent) {
+    const ground = nativeEvent.layout.height - insets.bottom;
     stage.current?.measureInWindow((_x, top, _width, height) =>
-      button.current?.measureInWindow((_, y) =>
-        setPlace((known) => known ?? { middle: top + height / 2, drop: y - top - height }),
-      ),
+      setPlace((known) => known ?? { middle: top + height / 2, drop: ground - top - height }),
     );
   }
 
@@ -77,16 +78,6 @@ export default function Streak() {
     [beat.land + 100, -6],
     [beat.land + 170, 4],
     [beat.land + 250, 0],
-  ]);
-  const dip = track(clock, [
-    [beat.splat, 0],
-    [beat.splat + 70, 12],
-    [beat.splat + 180, -4],
-    [beat.splat + 280, 0],
-    [beat.launch - 160, 0],
-    [beat.launch - 40, 10],
-    [beat.launch + 60, -8],
-    [beat.launch + 200, 0],
   ]);
   return (
     <View style={{ flex: 1, backgroundColor: grey, overflow: "hidden" }} onLayout={measure}>
@@ -106,9 +97,6 @@ export default function Streak() {
             alignItems: "center",
             justifyContent: "center",
             gap: 6,
-            // The panda is in front of the button. The button cannot go behind
-            // instead: the orange would cover it.
-            zIndex: 1,
             transform: [{ translateY: shake }],
           }}
         >
@@ -117,7 +105,6 @@ export default function Streak() {
             clock={clock}
             reached={reached}
             drop={place?.drop ?? 0}
-            dip={dip}
             party={party}
           />
           <Count to={streak} clock={clock} />
@@ -141,11 +128,11 @@ export default function Streak() {
             </Text>
           </Appear>
         </Animated.View>
-        <Animated.View style={{ transform: [{ translateY: dip }] }}>
-          <View ref={button} collapsable={false}>
+        <View pointerEvents={reached("button") ? "auto" : "none"}>
+          <Appear clock={clock} at={beat.button}>
             <Button kind="white" label={tr("Continue")} onPress={() => router.back()} />
-          </View>
-        </Animated.View>
+          </Appear>
+        </View>
       </View>
     </View>
   );
@@ -222,20 +209,18 @@ type StageProps = {
   clock: Animated.Value;
   reached: (name: keyof typeof beat) => boolean;
   drop: number;
-  /** How the button gives way under the panda. */
-  dip: Animated.AnimatedInterpolation<number>;
   /** The confetti keeps coming. */
   party: boolean;
 };
 
 /** Where the panda turns into fire. */
-function Stage({ ref, clock, reached, drop, dip, party }: StageProps) {
+function Stage({ ref, clock, reached, drop, party }: StageProps) {
   const { height } = useWindowDimensions();
   const scarf = useApp((s) => s.stats.learned >= scarfWords);
   const size = Math.min(230, height * 0.25);
   const hover = -size * 0.2;
   /** There is some air under the panda in its picture. */
-  const onButton = drop + size * 0.09;
+  const onGround = drop + size * 0.09;
   const { splat, rise, fist, launch, top, boom, land } = beat;
   const blast = useRef<LottieView>(null);
   const burst = reached("boom");
@@ -245,15 +230,15 @@ function Stage({ ref, clock, reached, drop, dip, party }: StageProps) {
 
   const y = track(clock, [
     [150, -height * 0.7],
-    [splat, onButton, speedUp],
-    [launch, onButton],
+    [splat, onGround, speedUp],
+    [launch, onGround],
     [top, hover, slowDown],
     [boom, hover],
     [boom + 200, hover * 1.6, slowDown],
     [land - 170, hover * 1.7],
     [land, 0, speedUp],
   ]);
-  // Squashed by the button, up on its feet, stretching with the fist, crouching
+  // Squashed by the ground, up on its feet, stretching with the fist, crouching
   // for the launch, long in the air, tense at the top, huge in the blast and
   // squashed again by the number.
   const scaleX = track(clock, [
@@ -322,13 +307,13 @@ function Stage({ ref, clock, reached, drop, dip, party }: StageProps) {
       style={{ height: size, width: size, zIndex: 1 }}
     >
       <Confetti thrown={reached("land")} forever={party} />
-      <Dust clock={clock} size={size} y={onButton} />
+      <Dust clock={clock} size={size} y={onGround} />
       <Animated.View
         style={[
           StyleSheet.absoluteFill,
           {
             transformOrigin: "50% 92%",
-            transform: [{ translateY: Animated.add(y, dip) }, { scaleX }, { scaleY }],
+            transform: [{ translateY: y }, { scaleX }, { scaleY }],
           },
         ]}
       >
@@ -500,7 +485,7 @@ function Whirl({ clock }: { clock: Animated.Value }) {
 
 const puffs = [-1, -0.62, -0.3, 0.3, 0.62, 1];
 
-/** Blown off the button by the launch. */
+/** Blown off the ground by the launch. */
 function Dust({ clock, size, y }: { clock: Animated.Value; size: number; y: number }) {
   const { launch } = beat;
   return puffs.map((x) => {
