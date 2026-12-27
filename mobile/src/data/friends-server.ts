@@ -112,6 +112,12 @@ async function call(path: string, { method = "POST", token, json, file }: Call):
   throw errorFor(response.status, why?.error);
 }
 
+/** For news from friends when the app is closed: a title and a text for each. */
+export type Phone = {
+  token: string;
+  words: Partial<Record<"challenge" | "ready" | "asking", [title: string, body: string]>>;
+};
+
 type Opened = { token: string; view: View };
 
 export const createProfile = async (name: string, recovery: string): Promise<Opened> =>
@@ -127,6 +133,7 @@ const act = async (token: string, path: string, json?: object, method?: Call["me
  * saved progress. */
 export const friendsServer = (token: string) => ({
   sync: (score: Score) => act(token, "/sync", score),
+  setPhone: (phone: Phone) => call("/phone", { token, json: phone, method: "PUT" }),
   rename: (name: string) => act(token, "/name", { name }),
   /** Asks to be friends, or says yes to who asked. */
   befriend: (tag: string) => act(token, "/friends", { tag }),

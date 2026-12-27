@@ -26,6 +26,7 @@ import { openLive } from "../data/live";
 import { deleteProfile, loadProfile, profileIsHere, saveProfile, type Profile } from "../data/profile";
 import { correctAnswers } from "../data/reviews";
 import { appSetting, exerciseTimes } from "../data/settings";
+import { pushPhone } from "../device/push";
 import { tr } from "../languages/tr";
 import { myLook, switchCourse, useApp } from "./app";
 import { readCards, wordChoice, writeCards } from "./cards";
@@ -147,6 +148,15 @@ export async function syncFriends() {
     if (Date.now() - uploadedAt > uploadEvery) await uploadProgress(uploadedAt);
   } catch (e) {
     console.warn("Friends:", e);
+  }
+}
+
+/** So that friends reach this phone when the app is closed. */
+export async function registerPhone(token: string) {
+  try {
+    await friendsServer(token).setPhone(await pushPhone());
+  } catch (e) {
+    console.warn("Push:", e);
   }
 }
 

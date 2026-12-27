@@ -5,6 +5,7 @@ use serde::{Deserialize, Serialize};
 use sha2::{Digest, Sha256};
 use std::{
     cell::Cell,
+    collections::HashMap,
     time::{SystemTime, UNIX_EPOCH},
 };
 
@@ -109,6 +110,17 @@ const RACES: &str = "
   PRAGMA user_version = 3;
   COMMIT;
 ";
+/// Where to reach the phone when the app is closed, and what to say there in its
+/// language: a title and a text for each kind of news, as JSON.
+const PHONES: &str = "
+  BEGIN;
+  ALTER TABLE users ADD COLUMN phone TEXT NOT NULL DEFAULT '';
+  ALTER TABLE users ADD COLUMN words TEXT NOT NULL DEFAULT '';
+  CREATE INDEX users_phone ON users (phone);
+  PRAGMA user_version = 4;
+  COMMIT;
+";
+
 /// Time for 3, 2, 1.
 const COUNTDOWN: i64 = 4000;
 
@@ -224,6 +236,23 @@ pub struct Progress {
     pub run: Option<String>,
 }
 
+pub type Words = HashMap<String, (String, String)>;
+
+/// Without a token when the phone allows no notifications.
+#[derive(Deserialize)]
+pub struct Phone {
+    pub token: String,
+    pub words: Words,
+}
+
+/// A notification for a closed app.
+#[derive(Debug, PartialEq)]
+pub struct Push {
+    pub phone: String,
+    pub title: String,
+    pub body: String,
+}
+
 pub fn hash(secret: &str) -> [u8; 32] {
     Sha256::digest(secret).into()
 }
@@ -283,7 +312,7 @@ impl Store {
         db.set_prepared_statement_cache_capacity(64);
         db.execute_batch(TABLES)?;
         let version: usize = db.query_row("PRAGMA user_version", [], |r| r.get(0))?;
-        for step in [LIVE_CHALLENGES, LOOKS, RACES].iter().skip(version) {
+        for step in [LIVE_CHALLENGES, LOOKS, RACES, PHONES].iter().skip(version) {
             db.execute_batch(step)?;
         }
         // From the time, so that it also goes up over a restart.
@@ -342,7 +371,7 @@ impl Store {
     /// working.
     pub fn login(&self, recovery: &str) -> Answer<(i64, String)> {
         let token = new_token();
-        let sql = "UPDATE users SET token = ? WHERE recovery = ? RETURNING id";
+        let sql = "UPDATE users SET token = ?, phone = '' WHERE recovery = ? RETURNING id";
         let id = self.one(sql, params![hash(&token), hash(recovery)])?.ok_or(No::Auth)?;
         Ok((id, token))
     }
@@ -391,6 +420,41 @@ impl Store {
         self.friends(me)
     }
 
+    pub fn set_phone(&self, me: i64, phone: &Phone) -> Answer<()> {
+        let words = serde_json::to_string(&phone.words).map_err(|_| No::BadRequest)?;
+        let of_expo = ["ExponentPushToken[", "ExpoPushToken["].iter().any(|s| phone.token.starts_with(s));
+        let token_ok = phone.token.is_empty() || of_expo && phone.token.len() <= 100;
+        if !token_ok || words.len() > 1000 {
+            return Err(No::BadRequest);
+        }
+        // It may have had another profile before.
+        self.forget_phone(&phone.token)?;
+        self.run("UPDATE users SET phone = ?, words = ? WHERE id = ?", params![phone.token, words, me])?;
+        Ok(())
+    }
+
+    pub fn forget_phone(&self, token: &str) -> Sql<usize> {
+        self.run("UPDATE users SET phone = '' WHERE phone = ?", [token])
+    }
+
+    /// What to tell `to` about `from`, if there is a phone to tell.
+    pub fn push(&self, from: i64, to: i64, kind: &str) -> Answer<Option<Push>> {
+        let sql = "SELECT phone, words FROM users WHERE id = ? AND phone != ''";
+        let Some((phone, words)) = self.all(sql, [to], |r| Ok((r.get(0)?, r.get::<_, String>(1)?)))?.pop() else {
+            return Ok(None);
+        };
+        let myself = "SELECT id, name, digits FROM users WHERE id = ?";
+        let from = self.all(myself, [from], person)?.pop().ok_or(No::Auth)?;
+        // A stranger can only be told apart by the whole tag.
+        let name = if kind == "asking" { &from.tag } else { &from.name };
+        let words: Words = serde_json::from_str(&words).unwrap_or_default();
+        Ok(words.get(kind).map(|(title, body)| Push {
+            phone,
+            title: title.replace("{0}", name),
+            body: body.clone(),
+        }))
+    }
+
     fn link(&self, who: i64, whom: i64) -> Sql<Option<String>> {
         self.one("SELECT kind FROM links WHERE who = ? AND whom = ?", [who, whom])
     }
@@ -419,7 +483,7 @@ impl Store {
         if other == me {
             return Err(No::Yourself);
         }
-        if self.link(me, other)?.as_deref() == Some("friend") {
+        if matches!(self.link(me, other)?.as_deref(), Some("friend" | "asked")) {
             return Ok(vec![]);
         }
         let sql = "SELECT COUNT(*) FROM links WHERE who = ? AND kind != 'blocked'";
@@ -433,6 +497,11 @@ impl Store {
             self.set_link(me, other, "asked")?;
         }
         Ok(vec![other])
+    }
+
+    /// Whether `other` sees that I asked.
+    pub fn is_asking(&self, me: i64, other: i64) -> Sql<bool> {
+        Ok(self.link(me, other)?.as_deref() == Some("asked") && self.link(other, me)?.is_none())
     }
 
     /// Ends whatever there is between the two, but not their block of me.
@@ -510,8 +579,11 @@ impl Store {
     }
 
     pub fn accept_challenge(&self, me: i64, id: i64) -> Changed {
-        self.run("UPDATE challenges SET accepted = 1 WHERE id = ? AND whom = ?", [id, me])?;
-        self.rival(me, id)
+        let sql = "UPDATE challenges SET accepted = 1 WHERE id = ? AND whom = ? AND accepted = 0";
+        match self.run(sql, [id, me])? {
+            0 => Ok(vec![]),
+            _ => self.rival(me, id),
+        }
     }
 
     /// These run off together, except who already did.
@@ -731,6 +803,7 @@ mod tests {
         s.accept_challenge(anna, id).unwrap(); // Not hers to accept.
         assert!(!s.view(anna).unwrap().challenges[0].accepted);
         assert_eq!(s.accept_challenge(bo, id), Ok(vec![anna]));
+        assert_eq!(s.accept_challenge(bo, id), Ok(vec![])); // Said again every few seconds.
         for (who, done, right) in [(anna, 2, 1), (bo, 5, 4), (bo, 3, 3), (bo, 11, 9)] {
             s.play_challenge(who, id, &Progress { done, right, run: Some("900,1800".into()) }).unwrap();
         }
@@ -743,6 +816,37 @@ mod tests {
         assert_eq!(s.play_challenge(bo, id, &bad), Err(No::BadRequest));
         assert_eq!(s.drop_challenge(bo, id), Ok(vec![anna]));
         assert!(s.view(anna).unwrap().challenges.is_empty());
+    }
+
+    #[test]
+    fn news_reaches_a_closed_app() {
+        let (s, anna, bo) = store_of(["Anna", "Bo"]);
+        let phone = |token: &str| Phone {
+            token: format!("ExponentPushToken[{token}]"),
+            words: HashMap::from([("challenge".into(), ("{0} te reta".into(), "Corre".into()))]),
+        };
+        assert_eq!(s.push(anna, bo, "challenge"), Ok(None));
+        assert_eq!(s.set_phone(bo, &Phone { token: "x".into(), ..phone("") }), Err(No::BadRequest));
+        s.set_phone(bo, &phone("b")).unwrap();
+        let push = s.push(anna, bo, "challenge").unwrap().unwrap();
+        assert_eq!((push.title.as_str(), push.phone.as_str()), ("Anna te reta", "ExponentPushToken[b]"));
+        assert_eq!(s.push(anna, bo, "ready"), Ok(None));
+        s.set_phone(anna, &phone("b")).unwrap(); // The same phone with another profile.
+        assert_eq!(s.push(anna, bo, "challenge"), Ok(None));
+        assert!(s.push(bo, anna, "challenge").unwrap().is_some());
+        s.login(&"a".repeat(64)).unwrap(); // The profile moved away from it.
+        assert_eq!(s.push(bo, anna, "challenge"), Ok(None));
+    }
+
+    #[test]
+    fn asking_twice_is_no_news() {
+        let (s, anna, bo) = store_of(["Anna", "Bo"]);
+        assert_eq!(s.befriend(anna, &tag(&s, bo)), Ok(vec![bo]));
+        assert_eq!(s.is_asking(anna, bo), Ok(true));
+        assert_eq!(s.befriend(anna, &tag(&s, bo)), Ok(vec![]));
+        s.block(bo, anna).unwrap();
+        s.befriend(anna, &tag(&s, bo)).unwrap();
+        assert_eq!(s.is_asking(anna, bo), Ok(false));
     }
 
     #[test]

@@ -21,6 +21,8 @@ from Hetzner in Germany. It keeps:
 - your nickname and tag, and how your panda looks,
 - your streak, your points of the week and the last day you practised,
 - who your friends are, who you asked and who you blocked,
+- if you allow notifications, an address Expo made for your phone, to tell you
+  about challenges and new friends when the app is closed,
 - your challenges for 14 days (the words asked, the scores and the times) and the last cheer
   to each friend for 3 days,
 - a copy of your progress. The app locks it with your recovery code before
@@ -50,6 +52,10 @@ once.
   your voice goes to the speech recognition of your phone, from Apple or Google.
   It may process the recording on its servers. OpenPanda does not keep
   recordings.
+- **Notifications from friends: Expo, and Google or Apple.** Only with Friends and
+  if you allow notifications. The notification, with the name of the friend,
+  goes through [Expo](https://expo.dev/privacy) and then Google (Android) or
+  Apple (iPhone) to your phone.
 - **Updates: Expo.** The app asks [Expo](https://expo.dev/privacy) for new
   versions. Expo stores your IP address, a random ID made for this installation,
   technical details such as the app version and platform, and errors that stopped

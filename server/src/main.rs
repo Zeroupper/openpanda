@@ -1,6 +1,7 @@
 //! Friends of OpenPanda: profiles without a login, weekly scores, cheers,
 //! challenges, and progress to take along to another phone.
 
+mod push;
 mod store;
 
 use axum::{
@@ -20,10 +21,10 @@ use std::{
     collections::HashMap,
     env,
     net::{IpAddr, Ipv4Addr, Ipv6Addr},
-    sync::{Arc, Mutex, MutexGuard},
+    sync::{Arc, Mutex, MutexGuard, mpsc},
     time::{Duration, Instant},
 };
-use store::{NewChallenge, No, Progress, Score, Store, View, read_tag};
+use store::{NewChallenge, No, Phone, Progress, Push, Score, Store, View, read_tag};
 use tokio::{
     sync::{Notify, Semaphore},
     time::{interval, timeout},
@@ -46,6 +47,7 @@ struct Server {
     live: Mutex<HashMap<i64, Arc<Notify>>>,
     /// Who waits at the start of which race, and when they last said so.
     ready: Mutex<HashMap<i64, (i64, Instant)>>,
+    pushes: mpsc::Sender<Push>,
     uploads: Semaphore,
     calls: Limit,
     /// Of what makes or opens a profile.
@@ -70,6 +72,15 @@ impl Server {
     fn wake(&self, users: &[i64]) {
         let live = self.live();
         users.iter().filter_map(|id| live.get(id)).for_each(|news| news.notify_one());
+    }
+    /// Tells those whose app is closed. An open one shows it by itself.
+    fn push(&self, store: &Store, from: i64, to: &[i64], kind: &str) -> Result<(), No> {
+        for to in to {
+            if let Some(push) = store.push(from, *to, kind)? {
+                let _ = self.pushes.send(push);
+            }
+        }
+        Ok(())
     }
     fn view(&self, store: &Store, me: i64) -> Result<View, No> {
         let mut view = store.view(me)?;
@@ -241,7 +252,14 @@ async fn rename(State(app): App, Me(me): Me, Json(n): Json<Name>) -> Reply<View>
 }
 
 async fn befriend(State(app): App, Me(me): Me, Json(t): Json<Tag>) -> Reply<View> {
-    act(&app, me, |s| s.befriend(me, &t.tag))
+    act(&app, me, |s| {
+        let changed = s.befriend(me, &t.tag)?;
+        let asked = changed.first().is_some_and(|&other| s.is_asking(me, other) == Ok(true));
+        if asked {
+            app.push(s, me, &changed, "asking")?;
+        }
+        Ok(changed)
+    })
 }
 
 async fn part(State(app): App, Me(me): Me, Path(id): Path<i64>) -> Reply<View> {
@@ -262,11 +280,26 @@ async fn challenge(
     Path(id): Path<i64>,
     Json(c): Json<NewChallenge>,
 ) -> Reply<View> {
-    act(&app, me, |s| s.challenge(me, id, &c))
+    act(&app, me, |s| {
+        let changed = s.challenge(me, id, &c)?;
+        app.push(s, me, &changed, "challenge")?;
+        Ok(changed)
+    })
 }
 
 async fn accept(State(app): App, Me(me): Me, Path(id): Path<i64>) -> Reply<View> {
-    act(&app, me, |s| s.accept_challenge(me, id))
+    act(&app, me, |s| accept_challenge(&app, s, me, id))
+}
+
+fn accept_challenge(app: &Server, store: &Store, me: i64, id: i64) -> Result<Vec<i64>, No> {
+    let changed = store.accept_challenge(me, id)?;
+    app.push(store, me, &changed, "ready")?;
+    Ok(changed)
+}
+
+async fn set_phone(State(app): App, Me(me): Me, Json(p): Json<Phone>) -> Result<StatusCode, No> {
+    app.store().set_phone(me, &p)?;
+    Ok(StatusCode::NO_CONTENT)
 }
 
 async fn play(State(app): App, Me(me): Me, Path(id): Path<i64>, Json(p): Json<Progress>) -> Reply<View> {
@@ -292,7 +325,7 @@ async fn start(State(app): App, Me(me): Me, Path(id): Path<i64>, Json(s): Json<S
                 }
                 None => {
                     ready.insert(me, (id, Instant::now()));
-                    return store.accept_challenge(me, id);
+                    return accept_challenge(&app, store, me, id);
                 }
             },
         };
@@ -426,13 +459,22 @@ async fn stopped() {
 async fn main() -> Result<(), Box<dyn std::error::Error>> {
     let data = env::var("STATE_DIRECTORY").unwrap_or_else(|_| "data".into());
     std::fs::create_dir_all(&data)?;
+    let (pushes, waiting) = mpsc::channel();
     let app = Arc::new(Server {
         store: Mutex::new(Store::open(&format!("{data}/friends.db"))?),
         live: Mutex::default(),
         ready: Mutex::default(),
+        pushes,
         uploads: Semaphore::new(UPLOADS_AT_ONCE),
         calls: Limit::new(number("CALLS_PER_MINUTE", 300)),
         logins: Limit::new(number("LOGINS_PER_HOUR", 30)),
+    });
+
+    let pushing = app.clone();
+    std::thread::spawn(move || {
+        push::send_all(waiting, |phone| {
+            let _ = pushing.store().forget_phone(phone);
+        })
     });
 
     let timed = app.clone();
@@ -454,6 +496,7 @@ async fn main() -> Result<(), Box<dyn std::error::Error>> {
         .route("/login", post(login))
         .route("/sync", post(sync))
         .route("/name", post(rename))
+        .route("/phone", put(set_phone))
         .route("/friends", post(befriend))
         .route("/friends/{id}", delete(part))
         .route("/friends/{id}/block", post(block))
