@@ -213,6 +213,7 @@ function Match({ challenge, name, look, isOnline, isOver }: Props) {
           challenge={challenge}
           name={name}
           look={look}
+          right={score.right}
           ms={[myMs, friendMs]}
           isFriendHome={isFriendHome}
           isFriendRunning={friendAt !== undefined && !hasArrived}
@@ -239,6 +240,8 @@ function Match({ challenge, name, look, isOnline, isOver }: Props) {
 }
 
 type ResultProps = Pick<Props, "challenge" | "name" | "look"> & {
+  /** My right answers. */
+  right: number;
   /** Mine and the friend's, from the start to the finish. */
   ms: [number, number];
   isFriendHome: boolean;
@@ -246,19 +249,25 @@ type ResultProps = Pick<Props, "challenge" | "name" | "look"> & {
 };
 
 function Result(props: ResultProps) {
-  const { challenge, name, look, isFriendHome, isFriendRunning } = props;
+  const { challenge, name, look, right, isFriendHome, isFriendRunning } = props;
+  const { total, friendRight } = challenge;
   const [mine, theirs] = props.ms;
   if (!isFriendHome) {
     return (
-      <Text variant="heading" center>
-        {isFriendRunning
-          ? tr("You are at the finish! {0} is still running…", name)
-          : tr("You are at the finish! Now it is up to {0}.", name)}
-      </Text>
+      <>
+        <Text variant="heading" center>
+          {isFriendRunning
+            ? tr("You are at the finish! {0} is still running…", name)
+            : tr("You are at the finish! Now it is up to {0}.", name)}
+        </Text>
+        <Text variant="large" center>
+          {tr("{0} of {1} correct", right, total)}
+        </Text>
+      </>
     );
   }
   const isRace = challenge.myStart > 0 && challenge.friendStart > 0;
-  const lead = isRace ? theirs - mine : challenge.myRight - challenge.friendRight;
+  const lead = isRace ? theirs - mine : right - friendRight;
   return (
     <>
       <Pandas
@@ -266,17 +275,31 @@ function Result(props: ResultProps) {
         mine={lead < 0 ? "clapping" : "excited"}
         theirs={lead > 0 ? "clapping" : "excited"}
       />
+      <View style={{ flexDirection: "row", gap: 12 }}>
+        <Score name={tr("You")} right={right} total={total} ms={isRace ? mine : undefined} />
+        <Score name={name} right={friendRight} total={total} ms={isRace ? theirs : undefined} />
+      </View>
       <Text variant="headline" center>
         {lead > 0 ? tr("You won!") : lead === 0 ? tr("A draw!") : tr("{0} won!", name)}
       </Text>
-      {isRace && (
-        <Text variant="large" center>
-          {tr("You: {0} s, {1}: {2} s", seconds(mine), name, seconds(theirs))}
-        </Text>
-      )}
     </>
   );
 }
+
+type ScoreProps = { name: string; right: number; total: number; ms?: number };
+
+/** Under the panda of each. */
+const Score = ({ name, right, total, ms }: ScoreProps) => (
+  <View style={{ flex: 1 }}>
+    <Text variant="title" center>
+      {name}
+    </Text>
+    <Text variant="large" center>
+      {tr("{0} of {1} correct", right, total)}
+    </Text>
+    {ms !== undefined && <Text center>{`${seconds(ms)} s`}</Text>}
+  </View>
+);
 
 /** Also takes the one the friend asks for. */
 function Rematch({ friend }: { friend: number }) {

@@ -547,7 +547,7 @@
   "You are at the finish! {0} is still running…": "¡Has llegado a la meta! {0} sigue corriendo…",
   "You are at the finish! Now it is up to {0}.": "¡Has llegado a la meta! Ahora le toca a {0}.",
   "{0} won!": "¡Ha ganado {0}!",
-  "You: {0} s, {1}: {2} s": "Tú: {0} s, {1}: {2} s",
+  "{0} of {1} correct": "{0} de {1} correctas",
   "Accept the rematch": "Aceptar la revancha",
   "A race: every right answer makes your panda faster": "Una carrera: cada respuesta correcta hace más rápido a tu panda",
   "At the finish in {0} s. Can you beat that?": "En la meta en {0} s. ¿Puedes superarlo?",

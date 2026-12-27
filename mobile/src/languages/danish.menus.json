@@ -547,7 +547,7 @@
   "You are at the finish! {0} is still running…": "Du er i mål! {0} løber stadig…",
   "You are at the finish! Now it is up to {0}.": "Du er i mål! Nu er det op til {0}.",
   "{0} won!": "{0} vandt!",
-  "You: {0} s, {1}: {2} s": "Dig: {0} s, {1}: {2} s",
+  "{0} of {1} correct": "{0} ud af {1} rigtige",
   "Accept the rematch": "Tag imod revanchen",
   "A race: every right answer makes your panda faster": "Et løb: hvert rigtigt svar gør din panda hurtigere",
   "At the finish in {0} s. Can you beat that?": "I mål på {0} s. Kan du slå det?",

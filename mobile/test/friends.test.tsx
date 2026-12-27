@@ -264,6 +264,8 @@ test("both run off together, and the times say who won", async () => {
   expect(screen.getByText("You are at the finish! Now it is up to Bo.")).toBeTruthy();
   await seen({ challenges: view.challenges.map((c) => ({ ...c, friendDone: 15 })) });
   expect(screen.getByText("Bo won!")).toBeTruthy();
+  expect(screen.getByText("15 of 15 correct")).toBeTruthy();
+  expect(screen.getByText("14 of 15 correct")).toBeTruthy();
   expect(screen.getByText("Rematch")).toBeTruthy();
   await seen({ challenges: [...view.challenges, { ...round, id: 6 }] });
   await act(async () => fireEvent.press(screen.getByText("Accept the rematch")));
