@@ -60,7 +60,7 @@
         "I"
       ],
       "correct_index": 0,
-      "explanation": "\"I\" is \"jeg\". The Danish word \"I\" means \"you\" to several people."
+      "explanation": "The English \"I\" is \"jeg\"; \"mig\" is \"me\". The Danish word \"I\" means \"you\" to several people."
     },
     {
       "prompt": "Er ___ klar, børn? (you)",
@@ -70,7 +70,7 @@
         "du"
       ],
       "correct_index": 0,
-      "explanation": "Talking to several people, use \"I\" with a capital letter."
+      "explanation": "\"Børn\" (children) are several people, so \"you\" is \"I\". It looks like the English \"I\", but it means \"you all\". \"Du\" is for one person, and \"jer\" is \"you\" as the object: \"Jeg ser jer\" (I see you)."
     },
     {
       "prompt": "Hvad hedder ___? (you, one person)",
@@ -80,7 +80,7 @@
         "du"
       ],
       "correct_index": 2,
-      "explanation": "One person is \"du\"."
+      "explanation": "\"You\" to one person is \"du\"; to several people it is \"I\". \"Dig\" is \"you\" as the object: \"Jeg ser dig\" (I see you)."
     },
     {
       "prompt": "Peter og Anne er her. ___ er glade. (they)",
@@ -90,7 +90,7 @@
         "Dem"
       ],
       "correct_index": 1,
-      "explanation": "\"They\" is \"de\"."
+      "explanation": "\"They\" is \"de\"; \"dem\" is \"them\", and \"vi\" is \"we\"."
     },
     {
       "prompt": "Min mor er læge. ___ arbejder meget.",
@@ -210,7 +210,7 @@
         "I"
       ],
       "correct_index": 0,
-      "explanation": "You are talking to one person: \"du\"."
+      "explanation": "You are talking to one person, Anna: \"du\". To several people it would be \"I\"."
     }
   ]
 }
