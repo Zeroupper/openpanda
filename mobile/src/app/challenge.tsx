@@ -1,111 +1,209 @@
-import { Redirect, Stack, useLocalSearchParams } from "expo-router";
-import { useState } from "react";
-import { ActivityIndicator } from "react-native";
+import { Redirect, router, Stack, useLocalSearchParams } from "expo-router";
+import { useEffect, useState } from "react";
+import { ActivityIndicator, View } from "react-native";
 import { useConfirmLeave } from "../components/confirm";
+import { Mascot } from "../components/mascot";
 import { RoundResult } from "../components/round-result";
-import { leaveTask } from "../components/task-end";
 import { TaskRunner } from "../components/task-runner";
 import { useRequest } from "../components/use-request";
+import type { Challenge } from "../data/friends-server";
 import { tr } from "../languages/tr";
-import { useApp } from "../state/app";
 import { finishExercise } from "../state/exercise";
-import { challengeTasks, useFriends, withServer } from "../state/friends";
+import { challengeTasks, nameOf, startChallenge, useFriends, withServer } from "../state/friends";
 import { Button } from "../ui/button";
+import { Fill, Row } from "../ui/card";
 import { ErrorBox } from "../ui/feedback";
+import { ProgressBar } from "../ui/progress";
 import { Bottom, Screen } from "../ui/screen";
 import { Text } from "../ui/text";
 
-type Params = {
-  /** To start one with this friend. */
-  friend?: string;
-  /** To answer this one. */
-  id?: string;
-};
+const leave = () => (router.canGoBack() ? router.back() : router.replace("/friends"));
 
 export default function ChallengeScreen() {
-  const params = useLocalSearchParams<Params>();
-  // Fixed at the start: the answer to sending the score changes the view.
-  const [challenge] = useState(() =>
-    useFriends.getState().view?.challenges.find((c) => c.id === Number(params.id)),
-  );
-  const [friend] = useState(() =>
-    useFriends
-      .getState()
-      .view?.friends.find((f) => f.id === (challenge?.friend ?? Number(params.friend))),
-  );
-  const [{ cards, tasks }] = useState(() => challengeTasks(challenge));
-  const [right, setRight] = useState<number>();
-  const [sent, setSent] = useState(false);
-  const request = useRequest();
-  useConfirmLeave(friend !== undefined && !sent);
-  if (!friend) return <Redirect href="/friends" />;
-
-  const total = tasks.length;
-  const send = (score: number) =>
-    request.run(
-      () =>
-        withServer((server) =>
-          challenge
-            ? server.answer(challenge.id, score)
-            : server.challenge(friend.id, {
-                course: useApp.getState().course.id,
-                cards,
-                total,
-                right: score,
-              }),
-        ),
-      () => setSent(true),
-    );
-
-  const title = <Stack.Screen options={{ title: tr("Challenge") }} />;
-  if (right === undefined) {
-    return (
-      <>
-        {title}
-        <TaskRunner
-          skill="words"
-          tasks={tasks}
-          onDone={(done) => {
-            setRight(done.length);
-            finishExercise("words");
-            send(done.length);
-          }}
+  const { id } = useLocalSearchParams<{ id: string }>();
+  const { view, profile } = useFriends();
+  const live = view?.challenges.find((c) => c.id === Number(id));
+  /** The last that was seen of it: a friend can end it at any time. */
+  const [known, setKnown] = useState(live);
+  if (live && live !== known) setKnown(live);
+  const challenge = live ?? known;
+  if (!profile || (view && !challenge)) return <Redirect href="/friends" />;
+  return (
+    <>
+      <Stack.Screen options={{ title: tr("Challenge") }} />
+      {view && challenge ? (
+        <Match
+          key={challenge.id}
+          challenge={challenge}
+          name={nameOf(view, challenge)}
+          isOnline={view.friends.some((f) => f.id === challenge.friend && f.online)}
+          isOver={!live}
         />
-      </>
+      ) : (
+        <ActivityIndicator size="large" style={{ flex: 1 }} />
+      )}
+    </>
+  );
+}
+
+type Props = {
+  challenge: Challenge;
+  name: string;
+  isOnline: boolean;
+  /** Turned down, or gone with the friend. */
+  isOver: boolean;
+};
+
+/** Both answer the same questions, and see how far the other one is. */
+function Match({ challenge, name, isOnline, isOver }: Props) {
+  const { id, mine, accepted, total, friendDone, friendRight } = challenge;
+  // What was answered before leaving stays answered.
+  const [from] = useState(challenge);
+  const [tasks] = useState(() => challengeTasks(from).tasks.slice(from.myDone));
+  const [isAlone, setIsAlone] = useState(from.myDone > 0);
+  const [score, setScore] = useState({ done: from.myDone, right: from.myRight });
+  const [isPlayed, setIsPlayed] = useState(tasks.length === 0);
+  const sending = useRequest();
+  const rematch = useRequest();
+  const isWaiting = mine && !accepted && !isAlone;
+  useConfirmLeave(!isWaiting && !isPlayed && !isOver);
+
+  const mustAccept = !mine && !accepted;
+  useEffect(() => {
+    // Without internet the first answer accepts it too.
+    if (mustAccept) withServer((server) => server.accept(id)).catch(() => {});
+  }, [mustAccept, id]);
+
+  const send = (played: typeof score) =>
+    sending.run(() => withServer((server) => server.play(id, played)), () => {});
+
+  function answered(isRight: boolean) {
+    const next = { done: score.done + 1, right: score.right + (isRight ? 1 : 0) };
+    setScore(next);
+    send(next);
+  }
+
+  if (isOver && !isPlayed) {
+    return (
+      <Screen>
+        <Panda />
+        <Text variant="heading" center>
+          {tr("{0} can’t play right now.", name)}
+        </Text>
+        <Bottom>
+          <Button label={tr("Finish")} onPress={leave} />
+        </Bottom>
+      </Screen>
     );
   }
-  const theirs = challenge?.friendRight;
+
+  if (isWaiting) {
+    return (
+      <Screen>
+        <Panda />
+        <Text variant="heading" center>
+          {tr("Waiting for {0}…", name)}
+        </Text>
+        {isOnline && <ActivityIndicator size="large" />}
+        <Text variant="large" center>
+          {isOnline
+            ? tr("You both start as soon as your friend accepts.")
+            : tr("{0} is not in the app right now. You can play first, and your friend later.", name)}
+        </Text>
+        <Bottom>
+          <Button
+            kind={isOnline ? "outlined" : "filled"}
+            label={tr("Play without waiting")}
+            onPress={() => setIsAlone(true)}
+          />
+        </Bottom>
+      </Screen>
+    );
+  }
+
+  if (!isPlayed) {
+    return (
+      <TaskRunner
+        skill="words"
+        tasks={tasks}
+        isTest
+        top={<Rival name={name} done={friendDone} right={friendRight} total={total} />}
+        onAnswered={answered}
+        onDone={() => {
+          setIsPlayed(true);
+          finishExercise("words");
+        }}
+      />
+    );
+  }
+
+  const isSent = challenge.myDone === total;
+  const isFriendDone = friendDone === total;
   return (
     <Screen>
-      {title}
-      <RoundResult right={right} total={total} />
-      {theirs != null && (
+      <RoundResult right={score.right} total={total} />
+      {isFriendDone ? (
         <Text variant="heading" center>
-          {right > theirs
-            ? tr("You beat {0}, who had {1}!", friend.name, theirs)
-            : right === theirs
-              ? tr("A draw: {0} had {1} too.", friend.name, theirs)
-              : tr("{0} won with {1}. Ask for a rematch!", friend.name, theirs)}
+          {score.right > friendRight
+            ? tr("You beat {0}, who had {1}!", name, friendRight)
+            : score.right === friendRight
+              ? tr("A draw: {0} had {1} too.", name, friendRight)
+              : tr("{0} won with {1}. Ask for a rematch!", name, friendRight)}
         </Text>
-      )}
-      {request.busy && <ActivityIndicator size="large" />}
-      {sent && !challenge && (
+      ) : isOver ? (
         <Text variant="large" center>
-          {tr("Sent! Now it is up to {0}.", friend.name)}
+          {tr("{0} can’t play right now.", name)}
         </Text>
+      ) : friendDone > 0 ? (
+        <Rival name={name} done={friendDone} right={friendRight} total={total} />
+      ) : (
+        isSent && (
+          <Text variant="large" center>
+            {tr("Sent! Now it is up to {0}.", name)}
+          </Text>
+        )
       )}
-      {request.error && <ErrorBox message={request.error} />}
+      {!isSent && !isOver && sending.error && <ErrorBox message={sending.error} />}
+      {rematch.error && <ErrorBox message={rematch.error} />}
       <Bottom>
-        {request.error && (
-          <Button label={tr("Send again")} busy={request.busy} onPress={() => send(right)} />
+        {!isSent && !isOver && sending.error && (
+          <Button label={tr("Send again")} busy={sending.busy} onPress={() => send(score)} />
         )}
-        <Button
-          kind={request.error ? "outlined" : "filled"}
-          label={tr("Finish")}
-          disabled={request.busy}
-          onPress={leaveTask}
-        />
+        {isFriendDone && isSent && (
+          <Button
+            icon="replay"
+            label={tr("Rematch")}
+            busy={rematch.busy}
+            onPress={() =>
+              rematch.run(
+                () => startChallenge(challenge.friend),
+                (next) => router.setParams({ id: String(next) }),
+              )
+            }
+          />
+        )}
+        <Button kind="outlined" label={tr("Finish")} onPress={leave} />
       </Bottom>
     </Screen>
   );
 }
+
+const Panda = () => (
+  <View style={{ alignItems: "center" }}>
+    <Mascot pose="waving" scarf={false} size={150} playing />
+  </View>
+);
+
+type RivalProps = { name: string; done: number; right: number; total: number };
+
+const Rival = ({ name, done, right, total }: RivalProps) => (
+  <Row>
+    <Text variant="small" weight={800} numberOfLines={1} style={{ maxWidth: "35%" }}>
+      {name}
+    </Text>
+    <Fill>
+      <ProgressBar value={done / total} />
+    </Fill>
+    <Text variant="small">{tr("{0} right", right)}</Text>
+  </Row>
+);

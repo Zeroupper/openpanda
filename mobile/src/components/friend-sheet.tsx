@@ -2,7 +2,7 @@ import { router } from "expo-router";
 import type { Cheer, Friend } from "../data/friends-server";
 import { toast } from "../device/dialogs";
 import { tr } from "../languages/tr";
-import { current, withServer } from "../state/friends";
+import { current, startChallenge, withServer } from "../state/friends";
 import { Button } from "../ui/button";
 import { ErrorBox } from "../ui/feedback";
 import type { IconName } from "../ui/icon";
@@ -60,10 +60,15 @@ export function FriendSheet({ friend, onClose }: { friend: Friend; onClose: () =
         icon="sports-esports"
         label={tr("Challenge")}
         disabled={request.busy}
-        onPress={() => {
-          onClose();
-          router.push({ pathname: "/challenge", params: { friend: id } });
-        }}
+        onPress={() =>
+          request.run(
+            () => startChallenge(id),
+            (challenge) => {
+              onClose();
+              router.push({ pathname: "/challenge", params: { id: challenge } });
+            },
+          )
+        }
       />
       <Group title={tr("Cheer")}>
         {Object.entries(cheers()).map(([kind, { text, icon, hue }]) => (

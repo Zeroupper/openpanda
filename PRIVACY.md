@@ -27,8 +27,9 @@ from Hetzner in Germany. It keeps:
   sending it. We do not have the code, so we cannot open the copy, and cannot
   bring it back if you lose the code.
 
-Friends you accepted see your nickname, tag, streak, points, last day, cheers and
-the challenges between you. Someone you ask to be friends sees your tag. Nobody
+Friends you accepted see your nickname, tag, streak, points, last day, cheers,
+whether you have the app open, and the challenges between you with your score as
+you play. Someone you ask to be friends sees your tag. Nobody
 else sees anything. The server uses your IP address for a moment to stop abuse
 and does not store it.
 

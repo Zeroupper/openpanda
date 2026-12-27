@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useRef, useState, type ReactNode } from "react";
 import { Keyboard, View } from "react-native";
 import { topics, type Skill } from "../core/answers";
 import { checkAnswer, type Grade } from "../core/check-answer";
@@ -43,6 +43,10 @@ type Props = {
   isReplay?: boolean;
   /** To see what the learner knows: they can pass, and nothing comes back. */
   isTest?: boolean;
+  /** Stays above the task. */
+  top?: ReactNode;
+  /** Not for one that came back. */
+  onAnswered?: (isRight: boolean) => void;
   /** Gets the ones right first time. */
   onDone: (right: Task[]) => void;
 };
@@ -50,7 +54,7 @@ type Props = {
 /** Asks the tasks one at a time and logs every answer. One that goes wrong
  * comes back once at the end. */
 export function TaskRunner(props: Props) {
-  const { skill, tasks, isReplay = false, isTest = false, onDone } = props;
+  const { skill, tasks, isReplay = false, isTest = false, top, onAnswered, onDone } = props;
   const [queue, setQueue] = useState(tasks);
   const [right, setRight] = useState<Task[]>([]);
   const [index, setIndex] = useState(0);
@@ -70,6 +74,7 @@ export function TaskRunner(props: Props) {
     answered.current = index;
     const isRight = grade !== "wrong";
     setResult({ grade, ...given });
+    if (!isRepeat) onAnswered?.(isRight);
     if (isRight) {
       if (!isRepeat) setRight([...right, task]);
       if (task.kind === "build" || task.kind === "writeDown") speak(task.sentence);
@@ -96,14 +101,17 @@ export function TaskRunner(props: Props) {
     <Screen
       scrollKey={index}
       top={
-        <Row style={{ paddingHorizontal: 20, paddingTop: 12 }}>
-          <Fill>
-            <ProgressBar value={(index + (result ? 1 : 0)) / queue.length} />
-          </Fill>
-          <Text>
-            {index + 1} / {queue.length}
-          </Text>
-        </Row>
+        <View style={{ paddingHorizontal: 20, paddingTop: 12, gap: 8 }}>
+          <Row>
+            <Fill>
+              <ProgressBar value={(index + (result ? 1 : 0)) / queue.length} />
+            </Fill>
+            <Text>
+              {index + 1} / {queue.length}
+            </Text>
+          </Row>
+          {top}
+        </View>
       }
     >
       {isRepeat && <Words variant="label">{tr("Once more")}</Words>}

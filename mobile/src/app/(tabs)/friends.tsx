@@ -3,11 +3,12 @@ import { useCallback, useState } from "react";
 import { ActivityIndicator, Linking, Share } from "react-native";
 import { cheers, FriendSheet } from "../../components/friend-sheet";
 import { useRequest } from "../../components/use-request";
-import { inviteLink, type Challenge, type Person, type View } from "../../data/friends-server";
+import { inviteLink, type Person, type View } from "../../data/friends-server";
 import { tr } from "../../languages/tr";
 import {
   current,
   join,
+  nameOf,
   openChallenges,
   refreshFriends,
   useFriends,
@@ -150,9 +151,6 @@ function Requests({ view: { asking } }: { view: View }) {
   );
 }
 
-const nameOf = (view: View, { friend }: Challenge) =>
-  view.friends.find((f) => f.id === friend)?.name ?? "?";
-
 function OpenChallenges({ view }: { view: View }) {
   const open = openChallenges(view);
   if (open.length === 0) return null;
@@ -163,8 +161,12 @@ function OpenChallenges({ view }: { view: View }) {
           key={c.id}
           icon="sports-esports"
           hue="orange"
-          title={tr("{0} challenges you", nameOf(view, c))}
-          about={tr("{0} of {1} right. Can you beat that?", c.friendRight ?? 0, c.total)}
+          title={tr(c.mine ? "Your challenge to {0}" : "{0} challenges you", nameOf(view, c))}
+          about={
+            c.friendDone === c.total
+              ? tr("{0} of {1} right. Can you beat that?", c.friendRight, c.total)
+              : tr("{0} questions, the same for both of you", c.total)
+          }
           onPress={() => router.push({ pathname: "/challenge", params: { id: c.id } })}
         />
       ))}
@@ -177,14 +179,14 @@ function Leaderboard({ view }: { view: View }) {
   const [picked, setPicked] = useState<number>();
   const friend = view.friends.find((f) => f.id === picked);
   const rows = [
-    { ...view.me, points: myWeek?.points ?? 0, streak: myWeek?.streak ?? 0, cheer: null },
+    { ...view.me, points: myWeek?.points ?? 0, streak: myWeek?.streak ?? 0, cheer: null, online: false },
     ...view.friends.map((f) => ({ ...f, ...current(f) })),
   ].sort((a, b) => b.points - a.points);
   const about = cheers();
   return (
     <>
       <Group title={tr("This week")}>
-        {rows.map(({ id, name, points, streak, cheer }, i) => (
+        {rows.map(({ id, name, points, streak, cheer, online }, i) => (
           <ListRow
             key={id}
             start={
@@ -194,6 +196,7 @@ function Leaderboard({ view }: { view: View }) {
             }
             title={id === view.me.id ? `${name} (${tr("you")})` : name}
             about={[
+              online && tr("In the app now"),
               tr("Streak: {0} days", streak),
               cheer && `“${about[cheer].text}”`,
             ]
@@ -279,12 +282,13 @@ function AddFriend({ view: { me, asked } }: { view: View }) {
 const resultsShown = 5;
 
 function Results({ view }: { view: View }) {
-  const played = view.challenges.filter((c) => c.myRight !== null).slice(0, resultsShown);
+  const played = view.challenges.filter((c) => c.myDone === c.total).slice(0, resultsShown);
   if (played.length === 0) return null;
   return (
     <Group title={tr("Challenges")}>
       {played.map((c) => {
-        const [mine, theirs] = [c.myRight ?? 0, c.friendRight];
+        const mine = c.myRight;
+        const theirs = c.friendDone === c.total ? c.friendRight : null;
         const won = theirs !== null && mine > theirs;
         return (
           <ListRow

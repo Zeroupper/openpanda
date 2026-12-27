@@ -1,7 +1,7 @@
 import { ShownError } from "../core/shown-error";
 import { tr } from "../languages/tr";
 
-const server = "https://openpanda.2.31.10.195.sslip.io";
+export const server = "https://openpanda.2.31.10.195.sslip.io";
 const timeoutMs = 15_000;
 const uploadTimeoutMs = 60_000;
 
@@ -14,6 +14,8 @@ export type Friend = Person & {
   week: string;
   day: string;
   cheer: Cheer | null;
+  /** Whether they have the app open. */
+  online: boolean;
 };
 
 export type Cheer = "streak" | "practise" | "great";
@@ -26,13 +28,19 @@ export type Challenge = {
   course: string;
   cards: string;
   total: number;
-  myRight: number | null;
-  friendRight: number | null;
+  accepted: boolean;
+  /** How many questions each has answered, and how many of them right. */
+  myDone: number;
+  myRight: number;
+  friendDone: number;
+  friendRight: number;
   at: number;
 };
 
 /** All the friends screen shows. The answer to every action. */
 export type View = {
+  /** A higher one is newer. */
+  version: number;
   me: Person;
   friends: Friend[];
   asking: Person[];
@@ -42,7 +50,7 @@ export type View = {
 };
 
 export type Score = { streak: number; points: number; week: string; day: string };
-export type NewChallenge = { course: string; cards: string; total: number; right: number };
+export type NewChallenge = { course: string; cards: string; total: number };
 
 /** The profile is gone, or has moved to another phone. */
 export class SignedOut extends ShownError {}
@@ -116,7 +124,9 @@ export const friendsServer = (token: string) => ({
   block: (id: number) => act(token, `/friends/${id}/block`),
   cheer: (id: number, kind: Cheer) => act(token, `/friends/${id}/cheer`, { kind }),
   challenge: (id: number, round: NewChallenge) => act(token, `/friends/${id}/challenge`, round),
-  answer: (id: number, right: number) => act(token, `/challenges/${id}`, { right }),
+  accept: (id: number) => act(token, `/challenges/${id}/accept`),
+  play: (id: number, score: { done: number; right: number }) =>
+    act(token, `/challenges/${id}`, score),
   dropChallenge: (id: number) => act(token, `/challenges/${id}`, undefined, "DELETE"),
   deleteProfile: () => call("/profile", { token, method: "DELETE" }),
   upload: (course: string, file: Uint8Array<ArrayBuffer>) =>

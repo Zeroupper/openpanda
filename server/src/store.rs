@@ -3,7 +3,10 @@
 use rusqlite::{Connection, OptionalExtension, Result as Sql, Row, params};
 use serde::{Deserialize, Serialize};
 use sha2::{Digest, Sha256};
-use std::time::{SystemTime, UNIX_EPOCH};
+use std::{
+    cell::Cell,
+    time::{SystemTime, UNIX_EPOCH},
+};
 
 const DAY: i64 = 24 * 60 * 60 * 1000;
 const CHEERS_LAST: i64 = 3 * DAY;
@@ -76,6 +79,19 @@ const TABLES: &str = "
   );
 ";
 
+/// Both play at the same time, or one after the other: how far each one is. Those
+/// from before this were sent after the first one had played.
+const LIVE_CHALLENGES: &str = "
+  BEGIN;
+  ALTER TABLE challenges ADD COLUMN accepted INTEGER NOT NULL DEFAULT 0;
+  ALTER TABLE challenges ADD COLUMN who_done INTEGER NOT NULL DEFAULT 0;
+  ALTER TABLE challenges ADD COLUMN whom_done INTEGER NOT NULL DEFAULT 0;
+  UPDATE challenges SET who_done = total, whom_done = IIF(whom_right IS NULL, 0, total),
+    accepted = whom_right IS NOT NULL, whom_right = IFNULL(whom_right, 0);
+  PRAGMA user_version = 1;
+  COMMIT;
+";
+
 /// Why not. The app has the words for each.
 #[derive(Debug, PartialEq)]
 pub enum No {
@@ -97,6 +113,8 @@ impl From<rusqlite::Error> for No {
 }
 
 type Answer<T> = Result<T, No>;
+/// Whose view an action has changed, besides the one who did it.
+type Changed = Answer<Vec<i64>>;
 
 #[derive(Serialize)]
 pub struct Person {
@@ -116,6 +134,8 @@ pub struct Friend {
     day: String,
     /// The last one from them.
     cheer: Option<String>,
+    /// Whether they have the app open.
+    pub online: bool,
 }
 
 #[derive(Serialize)]
@@ -128,14 +148,20 @@ pub struct Challenge {
     course: String,
     cards: String,
     total: u32,
-    my_right: Option<u32>,
-    friend_right: Option<u32>,
+    accepted: bool,
+    /// How many questions each has answered, and how many of them right.
+    my_done: u32,
+    my_right: u32,
+    friend_done: u32,
+    friend_right: u32,
     at: i64,
 }
 
 /// All the friends screen shows. The answer to every action.
 #[derive(Serialize)]
 pub struct View {
+    /// A higher one is newer.
+    version: i64,
     pub me: Person,
     pub friends: Vec<Friend>,
     /// Who asks to be friends, and who has not answered yet.
@@ -158,6 +184,11 @@ pub struct NewChallenge {
     pub course: String,
     pub cards: String,
     pub total: u32,
+}
+
+#[derive(Deserialize)]
+pub struct Progress {
+    pub done: u32,
     pub right: u32,
 }
 
@@ -207,6 +238,7 @@ fn person(row: &Row) -> Sql<Person> {
 
 pub struct Store {
     db: Connection,
+    version: Cell<i64>,
 }
 
 impl Store {
@@ -214,7 +246,11 @@ impl Store {
         let db = Connection::open(path)?;
         db.set_prepared_statement_cache_capacity(64);
         db.execute_batch(TABLES)?;
-        Ok(Self { db })
+        if db.query_row("PRAGMA user_version", [], |r| r.get::<_, i64>(0))? == 0 {
+            db.execute_batch(LIVE_CHALLENGES)?;
+        }
+        // From the time, so that it also goes up over a restart.
+        Ok(Self { db, version: Cell::new(now()) })
     }
 
     fn run(&self, sql: &str, params: impl rusqlite::Params) -> Sql<usize> {
@@ -285,12 +321,17 @@ impl Store {
         self.one(sql, [hash(secret)])?.ok_or(No::Auth)
     }
 
-    pub fn delete(&self, me: i64) -> Answer<()> {
+    pub fn delete(&self, me: i64) -> Changed {
+        let friends = self.friends(me)?;
         self.run("DELETE FROM users WHERE id = ?", [me])?;
-        Ok(())
+        Ok(friends)
     }
 
-    pub fn rename(&self, me: i64, name: &str) -> Answer<()> {
+    pub fn friends(&self, me: i64) -> Changed {
+        Ok(self.all("SELECT whom FROM links WHERE who = ? AND kind = 'friend'", [me], |r| r.get(0))?)
+    }
+
+    pub fn rename(&self, me: i64, name: &str) -> Changed {
         if !valid_name(name) {
             return Err(No::BadName);
         }
@@ -298,10 +339,10 @@ impl Store {
             "UPDATE users SET name = ?, lower_name = ?, digits = ? WHERE id = ?",
             params![name, name.to_lowercase(), self.free_digits(name)?, me],
         )?;
-        Ok(())
+        self.friends(me)
     }
 
-    pub fn score(&self, me: i64, s: &Score) -> Answer<()> {
+    pub fn score(&self, me: i64, s: &Score) -> Changed {
         if !valid_date(&s.week) || !valid_date(&s.day) {
             return Err(No::BadRequest);
         }
@@ -309,7 +350,7 @@ impl Store {
             "UPDATE users SET streak = ?, points = ?, week = ?, day = ? WHERE id = ?",
             params![s.streak.min(9_999), s.points.min(99_999), s.week, s.day, me],
         )?;
-        Ok(())
+        self.friends(me)
     }
 
     fn link(&self, who: i64, whom: i64) -> Sql<Option<String>> {
@@ -333,7 +374,7 @@ impl Store {
 
     /// Asks someone to be friends, or says yes if they asked first. Someone who
     /// has blocked me looks like someone who does not answer.
-    pub fn befriend(&self, me: i64, tag: &str) -> Answer<()> {
+    pub fn befriend(&self, me: i64, tag: &str) -> Changed {
         let (name, digits) = read_tag(tag).ok_or(No::NoSuchTag)?;
         let sql = "SELECT id FROM users WHERE lower_name = ? AND digits = ?";
         let other = self.one(sql, params![name.to_lowercase(), digits])?.ok_or(No::NoSuchTag)?;
@@ -341,7 +382,7 @@ impl Store {
             return Err(No::Yourself);
         }
         if self.link(me, other)?.as_deref() == Some("friend") {
-            return Ok(());
+            return Ok(vec![]);
         }
         let sql = "SELECT COUNT(*) FROM links WHERE who = ? AND kind != 'blocked'";
         if self.one::<i64>(sql, [me])?.unwrap_or(0) >= MOST_FRIENDS {
@@ -353,13 +394,14 @@ impl Store {
         } else {
             self.set_link(me, other, "asked")?;
         }
-        Ok(())
+        Ok(vec![other])
     }
 
     /// Ends whatever there is between the two, but not their block of me.
-    pub fn part(&self, me: i64, other: i64) -> Answer<()> {
+    pub fn part(&self, me: i64, other: i64) -> Changed {
         self.run("DELETE FROM links WHERE who = ? AND whom = ?", [me, other])?;
-        self.forget(other, me)
+        self.forget(other, me)?;
+        Ok(vec![other])
     }
 
     /// What `who` had with `whom`, but not a block.
@@ -372,64 +414,81 @@ impl Store {
         Ok(())
     }
 
-    pub fn block(&self, me: i64, other: i64) -> Answer<()> {
+    pub fn block(&self, me: i64, other: i64) -> Changed {
         // Only someone who has reached me, so that nobody can look for who exists.
         if self.link(me, other)?.is_none() && self.link(other, me)?.is_none() {
             return Err(No::BadRequest);
         }
         self.forget(other, me)?;
         self.set_link(me, other, "blocked")?;
-        Ok(())
+        Ok(vec![other])
     }
 
-    pub fn cheer(&self, me: i64, friend: i64, kind: &str) -> Answer<()> {
+    pub fn cheer(&self, me: i64, friend: i64, kind: &str) -> Changed {
         if !["streak", "practise", "great"].contains(&kind) {
             return Err(No::BadRequest);
         }
         self.must_be_friends(me, friend)?;
         let sql = "INSERT OR REPLACE INTO cheers (who, whom, kind, at) VALUES (?, ?, ?, ?)";
         self.run(sql, params![me, friend, kind, now()])?;
-        Ok(())
+        Ok(vec![friend])
     }
 
-    pub fn challenge(&self, me: i64, friend: i64, c: &NewChallenge) -> Answer<()> {
+    pub fn challenge(&self, me: i64, friend: i64, c: &NewChallenge) -> Changed {
         let cards_ok = (1..=400).contains(&c.cards.len())
             && c.cards.bytes().all(|b| b.is_ascii_alphanumeric() || b":,_".contains(&b));
-        let score_ok = c.cards.split(',').count() == c.total as usize
-            && c.total <= MOST_QUESTIONS
-            && c.right <= c.total;
-        if !cards_ok || !score_ok || !valid_course(&c.course) {
+        let total_ok = c.cards.split(',').count() == c.total as usize && c.total <= MOST_QUESTIONS;
+        if !cards_ok || !total_ok || !valid_course(&c.course) {
             return Err(No::BadRequest);
         }
         self.must_be_friends(me, friend)?;
         // Sent again because the first answer got lost.
-        let sql = "SELECT 1 FROM challenges WHERE who = ? AND whom = ? AND cards = ? AND whom_right IS NULL";
+        let sql = "SELECT 1 FROM challenges WHERE who = ? AND whom = ? AND cards = ? AND whom_done < total";
         if self.one::<i64>(sql, params![me, friend, c.cards])?.is_some() {
-            return Ok(());
+            return Ok(vec![]);
         }
-        let sql = "SELECT COUNT(*) FROM challenges WHERE who = ? AND whom = ? AND whom_right IS NULL";
+        let sql = "SELECT COUNT(*) FROM challenges WHERE who = ? AND whom = ? AND whom_done < total";
         if self.one::<i64>(sql, [me, friend])?.unwrap_or(0) >= MOST_OPEN_CHALLENGES {
             return Err(No::TooMany);
         }
         self.run(
-            "INSERT INTO challenges (who, whom, course, cards, total, who_right, at) VALUES (?, ?, ?, ?, ?, ?, ?)",
-            params![me, friend, c.course, c.cards, c.total, c.right, now()],
+            "INSERT INTO challenges (who, whom, course, cards, total, who_right, whom_right, at)
+             VALUES (?, ?, ?, ?, ?, 0, 0, ?)",
+            params![me, friend, c.course, c.cards, c.total, now()],
         )?;
-        Ok(())
+        Ok(vec![friend])
     }
 
-    /// Only the first result counts.
-    pub fn answer_challenge(&self, me: i64, id: i64, right: u32) -> Answer<()> {
-        self.run(
-            "UPDATE challenges SET whom_right = MIN(?, total) WHERE id = ? AND whom = ? AND whom_right IS NULL",
-            params![right, id, me],
-        )?;
-        Ok(())
+    /// The other one in a challenge of mine.
+    fn rival(&self, me: i64, id: i64) -> Changed {
+        let sql = "SELECT IIF(who = ?2, whom, who) FROM challenges WHERE id = ?1 AND ?2 IN (who, whom)";
+        Ok(self.all(sql, [id, me], |r| r.get(0))?)
     }
 
-    pub fn drop_challenge(&self, me: i64, id: i64) -> Answer<()> {
+    pub fn accept_challenge(&self, me: i64, id: i64) -> Changed {
+        self.run("UPDATE challenges SET accepted = 1 WHERE id = ? AND whom = ?", [id, me])?;
+        self.rival(me, id)
+    }
+
+    /// Only ever goes forward: the first answer to a question counts.
+    pub fn play_challenge(&self, me: i64, id: i64, p: &Progress) -> Changed {
+        if p.right > p.done {
+            return Err(No::BadRequest);
+        }
+        for side in ["who", "whom"] {
+            let sql = format!(
+                "UPDATE challenges SET {side}_done = ?1, {side}_right = ?2, accepted = accepted OR whom = ?4
+                 WHERE id = ?3 AND {side} = ?4 AND {side}_done < ?1 AND ?1 <= total"
+            );
+            self.run(&sql, params![p.done, p.right, id, me])?;
+        }
+        self.rival(me, id)
+    }
+
+    pub fn drop_challenge(&self, me: i64, id: i64) -> Changed {
+        let rival = self.rival(me, id)?;
         self.run("DELETE FROM challenges WHERE id = ?1 AND (who = ?2 OR whom = ?2)", [id, me])?;
-        Ok(())
+        Ok(rival)
     }
 
     pub fn save_progress(&self, me: i64, course: &str, file: &[u8]) -> Answer<()> {
@@ -463,7 +522,9 @@ impl Store {
     pub fn view(&self, me: i64) -> Answer<View> {
         let mine = "SELECT whom, name, digits FROM links WHERE who = ? AND kind = ? ORDER BY name";
         let myself = "SELECT id, name, digits FROM users WHERE id = ?";
+        self.version.set(self.version.get() + 1);
         Ok(View {
+            version: self.version.get(),
             me: self.all(myself, [me], person)?.pop().ok_or(No::Auth)?,
             friends: self.all(
                 "SELECT u.id, u.name, u.digits, u.streak, u.points, u.week, u.day, c.kind
@@ -479,6 +540,7 @@ impl Store {
                         week: r.get(5)?,
                         day: r.get(6)?,
                         cheer: r.get(7)?,
+                        online: false,
                     })
                 },
             )?,
@@ -493,10 +555,11 @@ impl Store {
             asked: self.all(mine, params![me, "asked"], person)?,
             blocked: self.all(mine, params![me, "blocked"], person)?,
             challenges: self.all(
-                "SELECT id, IIF(who = ?1, whom, who), who = ?1, course, cards, total,
-                        IIF(who = ?1, who_right, whom_right), IIF(who = ?1, whom_right, who_right), at
+                "SELECT id, IIF(who = ?1, whom, who), who = ?1, course, cards, total, accepted,
+                        IIF(who = ?1, who_done, whom_done), IIF(who = ?1, who_right, whom_right),
+                        IIF(who = ?1, whom_done, who_done), IIF(who = ?1, whom_right, who_right), at
                  FROM challenges WHERE (who = ?1 OR whom = ?1) AND at > ?2
-                 ORDER BY whom_right IS NOT NULL, at DESC LIMIT 100",
+                 ORDER BY who_done = total AND whom_done = total, at DESC, id DESC LIMIT 100",
                 [me, now() - CHALLENGES_LAST],
                 |r| {
                     Ok(Challenge {
@@ -506,9 +569,12 @@ impl Store {
                         course: r.get(3)?,
                         cards: r.get(4)?,
                         total: r.get(5)?,
-                        my_right: r.get(6)?,
-                        friend_right: r.get(7)?,
-                        at: r.get(8)?,
+                        accepted: r.get(6)?,
+                        my_done: r.get(7)?,
+                        my_right: r.get(8)?,
+                        friend_done: r.get(9)?,
+                        friend_right: r.get(10)?,
+                        at: r.get(11)?,
                     })
                 },
             )?,
@@ -537,7 +603,7 @@ mod tests {
     }
 
     const ROUND: fn() -> NewChallenge =
-        || NewChallenge { course: "english".into(), cards: ["7:en_hu"; 10].join(","), total: 10, right: 8 };
+        || NewChallenge { course: "english".into(), cards: ["7:en_hu"; 10].join(","), total: 10 };
 
     #[test]
     fn friends_only_after_both_said_yes() {
@@ -577,19 +643,47 @@ mod tests {
     }
 
     #[test]
-    fn a_challenge_is_answered_once_and_only_by_the_other() {
+    fn both_see_how_far_the_other_is() {
         let (s, anna, bo) = store_of(["Anna", "Bo"]);
         assert_eq!(s.challenge(anna, bo, &ROUND()), Err(No::BadRequest));
         befriend(&s, anna, bo);
-        s.challenge(anna, bo, &ROUND()).unwrap();
+        assert_eq!(s.challenge(anna, bo, &ROUND()), Ok(vec![bo]));
         let id = s.view(bo).unwrap().challenges[0].id;
         s.challenge(anna, bo, &ROUND()).unwrap(); // The same one, sent twice.
         assert_eq!(s.view(bo).unwrap().challenges.len(), 1);
-        s.answer_challenge(anna, id, 1).unwrap();
-        s.answer_challenge(bo, id, 99).unwrap();
-        s.answer_challenge(bo, id, 3).unwrap();
-        let mine = &s.view(anna).unwrap().challenges[0];
-        assert_eq!((mine.mine, mine.my_right, mine.friend_right), (true, Some(8), Some(10)));
+        s.accept_challenge(anna, id).unwrap(); // Not hers to accept.
+        assert!(!s.view(anna).unwrap().challenges[0].accepted);
+        assert_eq!(s.accept_challenge(bo, id), Ok(vec![anna]));
+        for (who, done, right) in [(anna, 2, 1), (bo, 5, 4), (bo, 3, 3), (bo, 11, 9)] {
+            s.play_challenge(who, id, &Progress { done, right }).unwrap();
+        }
+        assert_eq!(s.play_challenge(bo, id, &Progress { done: 6, right: 7 }), Err(No::BadRequest));
+        let c = &s.view(anna).unwrap().challenges[0];
+        assert!(c.mine && c.accepted);
+        assert_eq!((c.my_done, c.my_right, c.friend_done, c.friend_right), (2, 1, 5, 4));
+        assert_eq!(s.drop_challenge(bo, id), Ok(vec![anna]));
+        assert!(s.view(anna).unwrap().challenges.is_empty());
+    }
+
+    #[test]
+    fn challenges_from_before_live_ones_are_kept() {
+        let path = std::env::temp_dir().join(format!("openpanda-{}.db", new_token()));
+        let path = path.to_str().unwrap();
+        let old = Connection::open(path).unwrap();
+        old.execute_batch(TABLES).unwrap();
+        old.execute_batch(
+            "INSERT INTO users (id, name, digits, lower_name, recovery, token)
+               VALUES (1, 'Anna', 1, 'anna', 'a', 'a'), (2, 'Bo', 2, 'bo', 'b', 'b');
+             INSERT INTO challenges (who, whom, course, cards, total, who_right, whom_right, at)
+               VALUES (1, 2, 'english', '1:en_hu', 10, 8, 9, 9e15), (1, 2, 'english', '2:en_hu', 10, 7, NULL, 9e15);",
+        )
+        .unwrap();
+        drop(old);
+        drop(Store::open(path).unwrap());
+        let seen = Store::open(path).unwrap().view(2).unwrap().challenges;
+        let of = |c: &Challenge| (c.accepted, c.my_done, c.my_right, c.friend_done, c.friend_right);
+        assert_eq!(seen.iter().map(of).collect::<Vec<_>>(), [(false, 0, 0, 10, 7), (true, 10, 9, 10, 8)]);
+        std::fs::remove_file(path).unwrap();
     }
 
     #[test]

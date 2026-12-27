@@ -21,6 +21,7 @@ import {
   type Score,
   type View,
 } from "../data/friends-server";
+import { openLive } from "../data/live";
 import { deleteProfile, loadProfile, profileIsHere, saveProfile, type Profile } from "../data/profile";
 import { correctAnswers } from "../data/reviews";
 import { appSetting, exerciseTimes } from "../data/settings";
@@ -44,10 +45,13 @@ export const useFriends = create<Friends>()(() => ({
   profile: profileIsHere() ? loadProfile() : undefined,
 }));
 
-/** What waits for an answer. */
+/** Those I have not finished. */
 export const openChallenges = (view?: View) =>
-  view?.challenges.filter((c) => c.myRight === null) ?? [];
+  view?.challenges.filter((c) => c.myDone < c.total) ?? [];
 export const waiting = (view?: View) => (view?.asking.length ?? 0) + openChallenges(view).length;
+
+export const nameOf = (view: View, { friend }: Challenge) =>
+  view.friends.find((f) => f.id === friend)?.name ?? "?";
 
 const lastPractisedAt = (db: SQLiteDatabase) =>
   exerciseTimes(db).reduce((last, at) => Math.max(last, at), lastAnswerAt(db));
@@ -80,6 +84,10 @@ export const current = (friend: Friend, now = Date.now()) => ({
 
 const isMine = (profile: Profile) => useFriends.getState().profile?.token === profile.token;
 
+/** An answer can arrive after a newer one. */
+const show = (view: View) =>
+  useFriends.setState((s) => (s.view && view.version < s.view.version ? s : { view }));
+
 /** The last action. Each waits for the one before: a late answer would show how
  * everything was before a newer one. */
 let last: Promise<unknown> = Promise.resolve();
@@ -91,7 +99,7 @@ export function withServer(action: (server: FriendsServer) => Promise<View>): Pr
     if (!profile) throw new ShownError(tr("Your profile is on another phone now."));
     try {
       const view = await action(friendsServer(profile.token));
-      if (isMine(profile)) useFriends.setState({ view });
+      if (isMine(profile)) show(view);
     } catch (e) {
       if (!(e instanceof SignedOut)) throw e;
       // The code stays on the phone: it is the only way back.
@@ -125,6 +133,33 @@ export async function syncFriends() {
   }
 }
 
+/** Shows everything as it happens, and connects again when that ends. Returns how
+ * to stop. */
+export function stayLive(token: string) {
+  let tries = 0;
+  let again: ReturnType<typeof setTimeout>;
+  let stop: () => void;
+  const connect = () => {
+    // Also finds out whether the profile is still here.
+    syncFriends();
+    stop = openLive(
+      token,
+      (view) => {
+        tries = 0;
+        show(view);
+      },
+      () => {
+        again = setTimeout(connect, Math.min(30_000, 1000 * 2 ** tries++));
+      },
+    );
+  };
+  connect();
+  return () => {
+    clearTimeout(again);
+    stop();
+  };
+}
+
 let lastUpload: Promise<unknown> = Promise.resolve();
 
 /** Keeps a copy on the server that only the code can open, of the courses
@@ -155,7 +190,6 @@ export async function join(name: string) {
   const code = newCode();
   const { token, view } = await createProfile(name.trim(), profileKey(code));
   keep({ code, token }, view);
-  syncFriends();
 }
 
 /** Brings the profile and its progress to this phone, and signs out the one it
@@ -193,6 +227,16 @@ export async function leaveFriends() {
   await friendsServer(profile.token).deleteProfile();
   await deleteProfile();
   useFriends.setState({ profile: undefined, view: undefined });
+}
+
+/** Invites the friend to one. Returns its id. */
+export async function startChallenge(friend: number): Promise<number> {
+  const course = useApp.getState().course.id;
+  const { cards, tasks } = challengeTasks();
+  await withServer((server) => server.challenge(friend, { course, cards, total: tasks.length }));
+  const made = useFriends.getState().view?.challenges.find((c) => c.mine && c.cards === cards);
+  if (!made) throw new Error("The new challenge did not come back");
+  return made.id;
 }
 
 /** The questions of a challenge: the same as the friend had, if we learn the same

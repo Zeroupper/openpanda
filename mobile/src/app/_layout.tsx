@@ -5,13 +5,13 @@ import { useFonts } from "expo-font";
 import { DarkTheme, DefaultTheme, Stack, ThemeProvider } from "expo-router";
 import { StatusBar } from "expo-status-bar";
 import { useEffect } from "react";
-import { AppState } from "react-native";
 import { ConfirmSheet } from "../components/confirm";
+import { LiveCard } from "../components/live-card";
 import { UpdateSheet } from "../components/update-sheet";
+import { useLive } from "../components/use-live";
 import { WordSheet } from "../components/words";
 import { scheduleReminders } from "../device/reminders";
 import { useApp } from "../state/app";
-import { syncFriends } from "../state/friends";
 import { useHeaderStyle } from "../ui/navigation";
 import { useTheme } from "../ui/theme";
 
@@ -24,13 +24,7 @@ export default function App() {
     scheduleReminders();
   }, [opened]);
 
-  useEffect(() => {
-    syncFriends();
-    const shown = AppState.addEventListener("change", (state) => {
-      if (state === "active") syncFriends();
-    });
-    return () => shown.remove();
-  }, []);
+  useLive();
 
   // Without them the phone's own font still works.
   const [loaded, failed] = useFonts({ Nunito_600SemiBold, Nunito_800ExtraBold, Nunito_900Black });
@@ -52,6 +46,7 @@ export default function App() {
         <Stack.Screen name="(tabs)" options={{ headerShown: false }} />
         <Stack.Screen name="streak" options={{ headerShown: false, animation: "fade" }} />
       </Stack>
+      <LiveCard />
       <WordSheet />
       <ConfirmSheet />
       <UpdateSheet />

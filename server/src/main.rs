@@ -6,7 +6,10 @@ mod store;
 use axum::{
     Json, Router,
     body::{Body, to_bytes},
-    extract::{FromRequestParts, Path, Request, State},
+    extract::{
+        FromRequestParts, Path, Request, State,
+        ws::{Message, WebSocket, WebSocketUpgrade},
+    },
     http::{HeaderMap, StatusCode, header, request::Parts},
     middleware::{self, Next},
     response::{Html, IntoResponse, Response},
@@ -20,9 +23,9 @@ use std::{
     sync::{Arc, Mutex, MutexGuard},
     time::Duration,
 };
-use store::{NewChallenge, No, Score, Store, View, read_tag};
+use store::{NewChallenge, No, Progress, Score, Store, View, read_tag};
 use tokio::{
-    sync::Semaphore,
+    sync::{Notify, Semaphore},
     time::{interval, timeout},
 };
 
@@ -31,9 +34,14 @@ const MOST_BYTES: usize = 16 * 1024 * 1024;
 /// So that they fit in memory together.
 const UPLOADS_AT_ONCE: usize = 12;
 const UPLOAD_LASTS: Duration = Duration::from_secs(60);
+/// How often an open app has to show that it is still there.
+const BEAT: Duration = Duration::from_secs(25);
+const SEND_LASTS: Duration = Duration::from_secs(10);
 
 struct Server {
     store: Mutex<Store>,
+    /// Who has the app open. Woken when something they see has changed.
+    live: Mutex<HashMap<i64, Arc<Notify>>>,
     uploads: Semaphore,
     calls: Limit,
     /// Of what makes or opens a profile.
@@ -46,6 +54,22 @@ type Reply<T> = Result<Json<T>, No>;
 impl Server {
     fn store(&self) -> MutexGuard<'_, Store> {
         self.store.lock().expect("a panic ends the server")
+    }
+    /// Never while waiting for the store: that is always locked first.
+    fn live(&self) -> MutexGuard<'_, HashMap<i64, Arc<Notify>>> {
+        self.live.lock().expect("a panic ends the server")
+    }
+    fn wake(&self, users: &[i64]) {
+        let live = self.live();
+        users.iter().filter_map(|id| live.get(id)).for_each(|news| news.notify_one());
+    }
+    fn view(&self, store: &Store, me: i64) -> Result<View, No> {
+        let mut view = store.view(me)?;
+        let live = self.live();
+        for friend in &mut view.friends {
+            friend.online = live.contains_key(&friend.person.id);
+        }
+        Ok(view)
     }
 }
 
@@ -148,10 +172,6 @@ struct Tag {
 struct Cheer {
     kind: String,
 }
-#[derive(Deserialize)]
-struct Right {
-    right: u32,
-}
 
 #[derive(Serialize)]
 struct Opened {
@@ -169,7 +189,9 @@ fn open(
     }
     let store = app.store();
     let (me, token) = get(&store)?;
-    Ok(Json(Opened { token, view: store.view(me)? }))
+    // The phone it was on until now.
+    app.wake(&[me]);
+    Ok(Json(Opened { token, view: app.view(&store, me)? }))
 }
 
 async fn create(State(app): App, headers: HeaderMap, Json(p): Json<NewProfile>) -> Reply<Opened> {
@@ -180,9 +202,13 @@ async fn login(State(app): App, headers: HeaderMap, Json(l): Json<Login>) -> Rep
     open(&app, &headers, |s| s.login(&l.recovery))
 }
 
-/// Does something, and answers with how everything is after it.
-fn act(app: &Server, me: i64, action: impl FnOnce(&Store) -> Result<(), No>) -> Reply<View> {
-    app.store().atomic(|store| action(store).and_then(|()| store.view(me))).map(Json)
+/// Does something, answers with how everything is after it, and shows it to the
+/// others it changes something for.
+fn act(app: &Server, me: i64, action: impl FnOnce(&Store) -> Result<Vec<i64>, No>) -> Reply<View> {
+    let (changed, view) =
+        app.store().atomic(|store| Ok((action(store)?, app.view(store, me)?)))?;
+    app.wake(&changed);
+    Ok(Json(view))
 }
 
 async fn sync(State(app): App, Me(me): Me, Json(score): Json<Score>) -> Reply<View> {
@@ -218,8 +244,12 @@ async fn challenge(
     act(&app, me, |s| s.challenge(me, id, &c))
 }
 
-async fn answer(State(app): App, Me(me): Me, Path(id): Path<i64>, Json(r): Json<Right>) -> Reply<View> {
-    act(&app, me, |s| s.answer_challenge(me, id, r.right))
+async fn accept(State(app): App, Me(me): Me, Path(id): Path<i64>) -> Reply<View> {
+    act(&app, me, |s| s.accept_challenge(me, id))
+}
+
+async fn play(State(app): App, Me(me): Me, Path(id): Path<i64>, Json(p): Json<Progress>) -> Reply<View> {
+    act(&app, me, |s| s.play_challenge(me, id, &p))
 }
 
 async fn drop_challenge(State(app): App, Me(me): Me, Path(id): Path<i64>) -> Reply<View> {
@@ -227,8 +257,78 @@ async fn drop_challenge(State(app): App, Me(me): Me, Path(id): Path<i64>) -> Rep
 }
 
 async fn delete_profile(State(app): App, Me(me): Me) -> Result<StatusCode, No> {
-    app.store().delete(me)?;
+    let friends = app.store().delete(me)?;
+    app.wake(&friends);
+    app.wake(&[me]);
     Ok(StatusCode::NO_CONTENT)
+}
+
+/// Sends the view whenever it changes, for as long as the app is open.
+async fn live(
+    State(app): App,
+    Me(me): Me,
+    headers: HeaderMap,
+    upgrade: WebSocketUpgrade,
+) -> Result<Response, No> {
+    let token = token(&headers)?.to_owned();
+    Ok(upgrade.max_message_size(1024).on_upgrade(async move |mut socket| {
+        let news = Arc::new(Notify::new());
+        news.notify_one(); // How everything is now.
+        if let Some(older) = app.live().insert(me, news.clone()) {
+            older.notify_one();
+        }
+        show_online(&app, me);
+        send_news(&app, me, &token, &news, &mut socket).await;
+        {
+            let mut live = app.live();
+            if live.get(&me).is_some_and(|n| Arc::ptr_eq(n, &news)) {
+                live.remove(&me);
+            }
+        }
+        show_online(&app, me);
+    }))
+}
+
+fn show_online(app: &Server, me: i64) {
+    let friends = app.store().friends(me);
+    app.wake(&friends.unwrap_or_default());
+}
+
+/// None when the profile is gone, on another phone, or in a newer connection.
+fn latest(app: &Server, me: i64, token: &str, news: &Arc<Notify>) -> Option<String> {
+    let store = app.store();
+    if store.user(token) != Ok(me) || !Arc::ptr_eq(app.live().get(&me)?, news) {
+        return None;
+    }
+    serde_json::to_string(&app.view(&store, me).ok()?).ok()
+}
+
+async fn send_news(app: &Server, me: i64, token: &str, news: &Arc<Notify>, socket: &mut WebSocket) {
+    let mut beats = interval(BEAT);
+    let mut is_there = true;
+    loop {
+        let message = tokio::select! {
+            _ = news.notified() => match latest(app, me, token, news) {
+                Some(view) => view,
+                None => return,
+            },
+            // The app sends the empty message back.
+            _ = beats.tick() => match std::mem::take(&mut is_there) {
+                true => String::new(),
+                false => return,
+            },
+            answer = socket.recv() => match answer {
+                Some(Ok(_)) => {
+                    is_there = true;
+                    continue;
+                }
+                _ => return,
+            },
+        };
+        if !matches!(timeout(SEND_LASTS, socket.send(Message::Text(message.into()))).await, Ok(Ok(()))) {
+            return;
+        }
+    }
 }
 
 async fn save_progress(
@@ -278,6 +378,7 @@ async fn main() -> Result<(), Box<dyn std::error::Error>> {
     std::fs::create_dir_all(&data)?;
     let app = Arc::new(Server {
         store: Mutex::new(Store::open(&format!("{data}/friends.db"))?),
+        live: Mutex::default(),
         uploads: Semaphore::new(UPLOADS_AT_ONCE),
         calls: Limit::new(number("CALLS_PER_MINUTE", 300)),
         logins: Limit::new(number("LOGINS_PER_HOUR", 30)),
@@ -307,7 +408,9 @@ async fn main() -> Result<(), Box<dyn std::error::Error>> {
         .route("/friends/{id}/block", post(block))
         .route("/friends/{id}/cheer", post(cheer))
         .route("/friends/{id}/challenge", post(challenge))
-        .route("/challenges/{id}", post(answer).delete(drop_challenge))
+        .route("/challenges/{id}", post(play).delete(drop_challenge))
+        .route("/challenges/{id}/accept", post(accept))
+        .route("/live", get(live))
         .route("/progress", get(saved_courses))
         .route("/progress/{course}", put(save_progress).get(progress))
         .route("/add/{tag}", get(invite))
