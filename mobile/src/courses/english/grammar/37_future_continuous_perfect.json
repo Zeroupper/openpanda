@@ -1,0 +1,240 @@
+{
+  "id": "future_continuous_perfect",
+  "title": "will be doing / will have done",
+  "subtitle": "Mi zajlik majd, és mi lesz addigra kész",
+  "level": "b2",
+  "sections": [
+    {
+      "heading": "will be + -ing",
+      "body": "Egy jövőbeli pillanatban éppen zajlik.",
+      "examples": [
+        {
+          "target": "This time tomorrow I will be flying to Rome.",
+          "known": "Holnap ilyenkor éppen Rómába repülök."
+        }
+      ]
+    },
+    {
+      "heading": "will have + harmadik alak",
+      "body": "Egy jövőbeli időpontra már kész lesz. Jelzője a 'by'.",
+      "examples": [
+        {
+          "target": "I will have finished by Friday.",
+          "known": "Péntekre végzek vele."
+        }
+      ]
+    },
+    {
+      "heading": "will have been + -ing",
+      "body": "Azt mondja meg, mennyi ideje fog már tartani.",
+      "examples": [
+        {
+          "target": "In May I will have been working here for ten years.",
+          "known": "Májusban lesz tíz éve, hogy itt dolgozom."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "This time tomorrow I ___ on the beach.",
+      "options": [
+        "will have lain",
+        "will be lying",
+        "lie"
+      ],
+      "correct_index": 1,
+      "explanation": "Egy jövőbeli pillanatban éppen zajlik: 'will be' + -ing."
+    },
+    {
+      "prompt": "I ___ the report by Friday. (kész lesz)",
+      "options": [
+        "will have finished",
+        "finish",
+        "will be finishing"
+      ],
+      "correct_index": 0,
+      "explanation": "'by Friday' = péntekre kész lesz: 'will have' + harmadik alak."
+    },
+    {
+      "prompt": "Don't call at eight; we ___ dinner.",
+      "options": [
+        "will have had",
+        "will be having",
+        "have had"
+      ],
+      "correct_index": 1,
+      "explanation": "Nyolckor éppen vacsorázunk: 'will be' + -ing."
+    },
+    {
+      "prompt": "By 2050 the climate ___ a lot.",
+      "options": [
+        "will be changing",
+        "will have changed",
+        "changes"
+      ],
+      "correct_index": 1,
+      "explanation": "'by 2050' = addigra megtörtént."
+    },
+    {
+      "prompt": "In June they ___ married for twenty years.",
+      "options": [
+        "will have",
+        "will have been",
+        "are being"
+      ],
+      "correct_index": 1,
+      "explanation": "Addigra húsz éve tart: 'will have been'."
+    },
+    {
+      "prompt": "Next month I ___ here for ten years. (akkor lesz tíz éve)",
+      "options": [
+        "will have been working",
+        "am working",
+        "will be working"
+      ],
+      "correct_index": 0,
+      "explanation": "Időtartam egy jövőbeli pontig: 'will have been' + -ing."
+    },
+    {
+      "prompt": "At midnight we ___ over the Atlantic. (éppen)",
+      "options": [
+        "will been flying",
+        "will have flown",
+        "will be flying"
+      ],
+      "correct_index": 2,
+      "explanation": "Éjfélkor éppen zajlik: 'will be' + -ing."
+    },
+    {
+      "prompt": "The shop will have ___ by the time we get there.",
+      "options": [
+        "close",
+        "closed",
+        "closing"
+      ],
+      "correct_index": 1,
+      "explanation": "A 'will have' után harmadik alak áll."
+    },
+    {
+      "prompt": "By the time you ___ home, I will have cooked dinner.",
+      "options": [
+        "will have got",
+        "will get",
+        "get"
+      ],
+      "correct_index": 2,
+      "explanation": "A 'by the time' után jelen idő áll, nem 'will'."
+    },
+    {
+      "prompt": "She ___ by then, so you can phone her. (már ébren lesz)",
+      "options": [
+        "will be waking up",
+        "will have woken up",
+        "wakes up"
+      ],
+      "correct_index": 1,
+      "explanation": "Addigra már felébredt, ezért hívható."
+    },
+    {
+      "prompt": "Will you ___ the car tonight, or can I take it?",
+      "options": [
+        "have used",
+        "be using",
+        "using"
+      ],
+      "correct_index": 1,
+      "explanation": "Udvarias kérdés a tervekről: 'will you be' + -ing."
+    },
+    {
+      "prompt": "He won't have ___ the letter by tomorrow.",
+      "options": [
+        "receiving",
+        "receive",
+        "received"
+      ],
+      "correct_index": 2,
+      "explanation": "A 'won't have' után harmadik alak áll."
+    },
+    {
+      "prompt": "At this time next week we ___ in Spain.",
+      "options": [
+        "will be travelling",
+        "travel",
+        "will have travelled"
+      ],
+      "correct_index": 0,
+      "explanation": "Abban a pillanatban éppen zajlik."
+    },
+    {
+      "prompt": "___ by six o'clock?",
+      "options": [
+        "Have you will finished",
+        "Will have you finished",
+        "Will you have finished"
+      ],
+      "correct_index": 2,
+      "explanation": "Kérdésben csak a 'will' kerül az alany elé."
+    },
+    {
+      "prompt": "In two years she ___ from university.",
+      "options": [
+        "will have graduated",
+        "has graduated",
+        "will have been graduating"
+      ],
+      "correct_index": 0,
+      "explanation": "Egyszeri, addigra kész esemény, nincs -ing."
+    },
+    {
+      "prompt": "You can't come at ten: I ___ then.",
+      "options": [
+        "will be sleeping",
+        "will sleeping",
+        "will have slept"
+      ],
+      "correct_index": 0,
+      "explanation": "Tízkor éppen aludni fogok."
+    },
+    {
+      "prompt": "By next year they ___ the bridge.",
+      "options": [
+        "have built",
+        "will be build",
+        "will have built"
+      ],
+      "correct_index": 2,
+      "explanation": "'by next year' = addigra kész."
+    },
+    {
+      "prompt": "Az 'Ötre végzek' (kész leszek) angolul: ___.",
+      "options": [
+        "I will have finished by five",
+        "I will have finished until five",
+        "I will be finishing until five"
+      ],
+      "correct_index": 0,
+      "explanation": "A határidő 'by'; az 'until' azt jelentené, hogy addig tart."
+    },
+    {
+      "prompt": "By the end of the day I ___ for twelve hours. (akkor lesz tizenkét órája)",
+      "options": [
+        "will be driving",
+        "will have been driving",
+        "am driving"
+      ],
+      "correct_index": 1,
+      "explanation": "Mennyi ideje tart addigra: 'will have been' + -ing."
+    },
+    {
+      "prompt": "Look for me at the station; I ___ a red hat.",
+      "options": [
+        "will have worn",
+        "will be wearing",
+        "will wearing"
+      ],
+      "correct_index": 1,
+      "explanation": "Abban a pillanatban éppen rajtam lesz."
+    }
+  ]
+}

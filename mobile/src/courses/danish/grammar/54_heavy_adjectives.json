@@ -1,0 +1,248 @@
+{
+  "id": "heavy_adjectives",
+  "title": "Den af staten ejede skov",
+  "subtitle": "Long descriptions before the noun",
+  "level": "c1",
+  "sections": [
+    {
+      "heading": "Everything goes in front",
+      "body": "In formal writing, what belongs to the description stands between \"den\" and the noun.",
+      "examples": [
+        {
+          "target": "skoven, som staten ejer",
+          "known": "the forest that the state owns"
+        },
+        {
+          "target": "den af staten ejede skov",
+          "known": "the state-owned forest"
+        }
+      ]
+    },
+    {
+      "heading": "The usual endings",
+      "body": "After \"den, det, de\": -ede, -te or -ne. After \"en, et\" the form you use after \"har\".",
+      "examples": [
+        {
+          "target": "det i går vedtagne forslag",
+          "known": "the proposal adopted yesterday"
+        },
+        {
+          "target": "en i Danmark kendt forfatter",
+          "known": "a writer known in Denmark"
+        }
+      ]
+    },
+    {
+      "heading": "Read it backwards",
+      "body": "Find the noun first, then the word before it, then the rest.",
+      "examples": [
+        {
+          "target": "den ovenfor nævnte bog",
+          "known": "the book mentioned above"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "den af staten ___ skov (owned)",
+      "options": [
+        "ejer",
+        "ejet",
+        "ejede"
+      ],
+      "correct_index": 2,
+      "explanation": "After \"den\" the regular -et becomes -ede."
+    },
+    {
+      "prompt": "det i går ___ forslag (adopted)",
+      "options": [
+        "vedtagne",
+        "vedtager",
+        "vedtaget"
+      ],
+      "correct_index": 0,
+      "explanation": "After \"det\" the irregular -et becomes -ne."
+    },
+    {
+      "prompt": "de af hunden ___ sko (ruined)",
+      "options": [
+        "ødelagt",
+        "ødelagte",
+        "ødelægger"
+      ],
+      "correct_index": 1,
+      "explanation": "After \"de\" -t becomes -te."
+    },
+    {
+      "prompt": "en i Danmark ___ forfatter (known)",
+      "options": [
+        "kender",
+        "kendte",
+        "kendt"
+      ],
+      "correct_index": 2,
+      "explanation": "After \"en\" there is no ending."
+    },
+    {
+      "prompt": "den på side to ___ tabel (shown)",
+      "options": [
+        "viste",
+        "viser",
+        "vist"
+      ],
+      "correct_index": 0,
+      "explanation": "After \"den\" -t becomes -te."
+    },
+    {
+      "prompt": "den ovenfor ___ bog (mentioned)",
+      "options": [
+        "nævnt",
+        "nævnte",
+        "nævner"
+      ],
+      "correct_index": 1,
+      "explanation": "After \"den\" -t becomes -te."
+    },
+    {
+      "prompt": "en hurtigt ___ by (growing)",
+      "options": [
+        "vokse",
+        "vokset",
+        "voksende"
+      ],
+      "correct_index": 2,
+      "explanation": "\"-ing\" is -ende."
+    },
+    {
+      "prompt": "\"The house owned by my uncle\" is ___.",
+      "options": [
+        "det af min onkel ejede hus",
+        "det hus ejede af min onkel",
+        "det ejede af min onkel hus"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Af min onkel\" stands before \"ejede\", and the noun comes last."
+    },
+    {
+      "prompt": "de i rapporten ___ tal (used)",
+      "options": [
+        "anvendte",
+        "anvender",
+        "anvendt"
+      ],
+      "correct_index": 0,
+      "explanation": "After \"de\" -t becomes -te."
+    },
+    {
+      "prompt": "et meget ___ emne (discussed)",
+      "options": [
+        "diskuterede",
+        "diskuteret",
+        "diskutere"
+      ],
+      "correct_index": 1,
+      "explanation": "After \"et\" there is no ending."
+    },
+    {
+      "prompt": "det meget ___ emne (discussed)",
+      "options": [
+        "diskuteret",
+        "diskuterede",
+        "diskuterer"
+      ],
+      "correct_index": 1,
+      "explanation": "After \"det\" the regular -et becomes -ede."
+    },
+    {
+      "prompt": "den netop ___ sag (finished)",
+      "options": [
+        "afslutter",
+        "afsluttet",
+        "afsluttede"
+      ],
+      "correct_index": 2,
+      "explanation": "After \"den\" the regular -et becomes -ede."
+    },
+    {
+      "prompt": "de for nylig ___ mønter (found)",
+      "options": [
+        "fundet",
+        "fundne",
+        "finder"
+      ],
+      "correct_index": 1,
+      "explanation": "After \"de\" the irregular -et becomes -ne."
+    },
+    {
+      "prompt": "den konstant ___ hund (barking)",
+      "options": [
+        "gøende",
+        "gøede",
+        "gøet"
+      ],
+      "correct_index": 0,
+      "explanation": "\"-ing\" is -ende, and it never changes."
+    },
+    {
+      "prompt": "\"Den af læreren skrevne tekst\" is the text ___.",
+      "options": [
+        "som læreren har læst",
+        "som handler om læreren",
+        "som læreren har skrevet"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Af læreren\" says who wrote it."
+    },
+    {
+      "prompt": "\"Den af mange elskede sanger\" is a singer ___.",
+      "options": [
+        "som elsker at synge",
+        "som elsker mange",
+        "som mange elsker"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Af mange\" says who loves."
+    },
+    {
+      "prompt": "en højt ___ kollega (valued)",
+      "options": [
+        "værdsatte",
+        "værdsat",
+        "værdsætte"
+      ],
+      "correct_index": 1,
+      "explanation": "After \"en\" there is no ending."
+    },
+    {
+      "prompt": "den højt ___ kollega (valued)",
+      "options": [
+        "værdsatte",
+        "værdsætter",
+        "værdsat"
+      ],
+      "correct_index": 0,
+      "explanation": "After \"den\" it takes -te."
+    },
+    {
+      "prompt": "de til mødet ___ gæster (invited)",
+      "options": [
+        "inviteret",
+        "inviterede",
+        "inviterer"
+      ],
+      "correct_index": 1,
+      "explanation": "After \"de\" the regular -et becomes -ede."
+    },
+    {
+      "prompt": "det af ham ___ brev (written)",
+      "options": [
+        "skrevet",
+        "skrevne",
+        "skriver"
+      ],
+      "correct_index": 1,
+      "explanation": "After \"det\" the irregular -et becomes -ne."
+    }
+  ]
+}

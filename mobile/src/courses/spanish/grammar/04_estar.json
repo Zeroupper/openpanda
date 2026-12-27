@@ -187,6 +187,66 @@
       ],
       "correct_index": 1,
       "explanation": "What somebody is like in general takes \"ser\": es."
+    },
+    {
+      "prompt": "¿Dónde ___ mis zapatos?",
+      "options": [
+        "está",
+        "son",
+        "están"
+      ],
+      "correct_index": 2,
+      "explanation": "Where things are takes \"estar\", and shoes are several."
+    },
+    {
+      "prompt": "Hoy yo ___ muy contento.",
+      "options": [
+        "estoy",
+        "está",
+        "soy"
+      ],
+      "correct_index": 0,
+      "explanation": "How you feel right now takes \"estar\": \"estoy\"."
+    },
+    {
+      "prompt": "La tienda ___ cerrada ahora. (is not open)",
+      "options": [
+        "está",
+        "están",
+        "es"
+      ],
+      "correct_index": 0,
+      "explanation": "A state takes \"estar\", and there is one shop."
+    },
+    {
+      "prompt": "Mi coche ___ rojo.",
+      "options": [
+        "están",
+        "es",
+        "son"
+      ],
+      "correct_index": 1,
+      "explanation": "A colour is what it is like: \"ser\", and one car takes \"es\"."
+    },
+    {
+      "prompt": "¿Ustedes ___ listos para salir? (ready)",
+      "options": [
+        "están",
+        "está",
+        "son"
+      ],
+      "correct_index": 0,
+      "explanation": "Being ready takes \"estar\", and \"ustedes\" takes \"están\"."
+    },
+    {
+      "prompt": "Nosotros ___ de México.",
+      "options": [
+        "somos",
+        "son",
+        "estamos"
+      ],
+      "correct_index": 0,
+      "explanation": "Where you come from takes \"ser\"."
     }
   ]
 }

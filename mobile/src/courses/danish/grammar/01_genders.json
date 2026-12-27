@@ -223,6 +223,26 @@
       ],
       "correct_index": 1,
       "explanation": "\"Pige\" is an en-word: en pige."
+    },
+    {
+      "prompt": "Vi har ___ stort køkken.",
+      "options": [
+        "et",
+        "to",
+        "en"
+      ],
+      "correct_index": 0,
+      "explanation": "Et køkken. The -t in \"stort\" shows it too."
+    },
+    {
+      "prompt": "Hun er ___, og hun arbejder på et hospital. (a nurse)",
+      "options": [
+        "et sygeplejerske",
+        "en sygeplejerske",
+        "sygeplejerske"
+      ],
+      "correct_index": 2,
+      "explanation": "No \"en\" with a job."
     }
   ]
 }

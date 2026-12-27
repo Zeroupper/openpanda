@@ -217,6 +217,46 @@
       ],
       "correct_index": 0,
       "explanation": "After \"at\" \"ikke\" stands before the verb."
+    },
+    {
+      "prompt": "Hun siger, at hun ___ tid. (does not have)",
+      "options": [
+        "ikke have",
+        "har ikke",
+        "ikke har"
+      ],
+      "correct_index": 2,
+      "explanation": "In a side sentence \"ikke\" stands before the verb."
+    },
+    {
+      "prompt": "Det er godt, at I ___. (could come after all)",
+      "options": [
+        "kunne alligevel komme",
+        "alligevel kunne komme",
+        "kunne komme alligevel ikke"
+      ],
+      "correct_index": 1,
+      "explanation": "In a side sentence words like \"alligevel\" stand before the verb."
+    },
+    {
+      "prompt": "Han går hjem, for han ___ mere. (doesn't want to work)",
+      "options": [
+        "ikke vil arbejde",
+        "vil ikke arbejde",
+        "ikke arbejde vil"
+      ],
+      "correct_index": 1,
+      "explanation": "\"For\" changes nothing: \"ikke\" stands after the first verb."
+    },
+    {
+      "prompt": "Hvis man ___, bliver man træt. (never rests)",
+      "options": [
+        "hviler aldrig sig",
+        "hviler sig aldrig",
+        "aldrig hviler sig"
+      ],
+      "correct_index": 2,
+      "explanation": "In a side sentence \"aldrig\" stands before the verb."
     }
   ]
 }

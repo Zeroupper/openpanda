@@ -193,6 +193,66 @@
       ],
       "correct_index": 0,
       "explanation": "One thing, ice cream: gusta."
+    },
+    {
+      "prompt": "Me ___ las películas antiguas.",
+      "options": [
+        "gusto",
+        "gusta",
+        "gustan"
+      ],
+      "correct_index": 2,
+      "explanation": "Several films please me: \"gustan\"."
+    },
+    {
+      "prompt": "¿Te ___ bailar?",
+      "options": [
+        "gustan",
+        "gusta",
+        "gustas"
+      ],
+      "correct_index": 1,
+      "explanation": "A verb after it takes \"gusta\"."
+    },
+    {
+      "prompt": "A Juan no ___ gusta la leche.",
+      "options": [
+        "le",
+        "lo",
+        "se"
+      ],
+      "correct_index": 0,
+      "explanation": "To him is \"le\"."
+    },
+    {
+      "prompt": "A mí ___ gusta el verano.",
+      "options": [
+        "yo",
+        "mi",
+        "me"
+      ],
+      "correct_index": 2,
+      "explanation": "\"A mí\" goes with \"me\"."
+    },
+    {
+      "prompt": "A nosotros nos ___ esta canción.",
+      "options": [
+        "gustamos",
+        "gusta",
+        "gustan"
+      ],
+      "correct_index": 1,
+      "explanation": "The song is one thing: \"gusta\"."
+    },
+    {
+      "prompt": "A ___ te gustan los perros, ¿no?",
+      "options": [
+        "tú",
+        "ti",
+        "tu"
+      ],
+      "correct_index": 1,
+      "explanation": "After \"a\" you say \"ti\"."
     }
   ]
 }

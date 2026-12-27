@@ -193,6 +193,66 @@
       ],
       "correct_index": 2,
       "explanation": "A skill takes \"saber\"."
+    },
+    {
+      "prompt": "¿___ dónde vive Ana? (do you know)",
+      "options": [
+        "Sabes",
+        "Conozco",
+        "Conoces"
+      ],
+      "correct_index": 0,
+      "explanation": "A fact takes \"saber\"."
+    },
+    {
+      "prompt": "Yo no ___ Madrid. (I know)",
+      "options": [
+        "conozco",
+        "conoce",
+        "sé"
+      ],
+      "correct_index": 0,
+      "explanation": "A place takes \"conocer\", and \"yo\" is \"conozco\"."
+    },
+    {
+      "prompt": "¿Quieres ___ a mis padres? (to meet)",
+      "options": [
+        "conocer",
+        "conocen",
+        "saber"
+      ],
+      "correct_index": 0,
+      "explanation": "People take \"conocer\"."
+    },
+    {
+      "prompt": "Ella no ___ nadar. (can)",
+      "options": [
+        "sabe",
+        "saber",
+        "conoce"
+      ],
+      "correct_index": 0,
+      "explanation": "A skill takes \"saber\"."
+    },
+    {
+      "prompt": "Ellos ya ___ que venimos. (know)",
+      "options": [
+        "saben",
+        "sabemos",
+        "conocen"
+      ],
+      "correct_index": 0,
+      "explanation": "A fact takes \"saber\"."
+    },
+    {
+      "prompt": "¿Desde cuándo ___ a Pedro? (have you known)",
+      "options": [
+        "conoces",
+        "conozco",
+        "sabes"
+      ],
+      "correct_index": 0,
+      "explanation": "People take \"conocer\"."
     }
   ]
 }

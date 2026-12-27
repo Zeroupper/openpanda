@@ -1,0 +1,262 @@
+{
+  "id": "get_done",
+  "title": "Få lavet bilen, få ham til at",
+  "subtitle": "To have something done",
+  "level": "b2",
+  "sections": [
+    {
+      "heading": "Få or have plus the finished verb",
+      "body": "Somebody does it for you, or you finally manage it. Use the form after \"har\".",
+      "examples": [
+        {
+          "target": "Jeg fik klippet mit hår.",
+          "known": "I had my hair cut."
+        },
+        {
+          "target": "Jeg har fået skrevet brevet.",
+          "known": "I have got the letter written."
+        }
+      ]
+    },
+    {
+      "heading": "Få nogen til at",
+      "body": "You make somebody do it.",
+      "examples": [
+        {
+          "target": "Hun fik mig til at grine.",
+          "known": "She made me laugh."
+        }
+      ]
+    },
+    {
+      "heading": "Lade and nødt til",
+      "body": "\"Lade\" takes the plain verb without \"at\". \"Nødt til at\" is that you have no choice.",
+      "examples": [
+        {
+          "target": "Lad mig prøve.",
+          "known": "Let me try."
+        },
+        {
+          "target": "Det kan ikke lade sig gøre.",
+          "known": "It can't be done."
+        },
+        {
+          "target": "Vi er nødt til at gå.",
+          "known": "We have to go."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "Jeg skal have ___ mit hår i morgen.",
+      "options": [
+        "klipper",
+        "klippe",
+        "klippet"
+      ],
+      "correct_index": 2,
+      "explanation": "Somebody does it for you: \"have\" plus the finished form."
+    },
+    {
+      "prompt": "Han fik ___ bilen. (had it repaired)",
+      "options": [
+        "repareret",
+        "reparerede",
+        "reparere"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Få\" plus the form after \"har\"."
+    },
+    {
+      "prompt": "Jeg fik ham ___ grine.",
+      "options": [
+        "til at",
+        "for at",
+        "at"
+      ],
+      "correct_index": 0,
+      "explanation": "To make somebody do it is \"få nogen til at\"."
+    },
+    {
+      "prompt": "Har du fået ___ lektierne? (got them done)",
+      "options": [
+        "lave",
+        "lavet",
+        "lavede"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Få\" plus the form after \"har\"."
+    },
+    {
+      "prompt": "Hvordan fik du hende til ___ det?",
+      "options": [
+        "gør",
+        "gjort",
+        "at gøre"
+      ],
+      "correct_index": 2,
+      "explanation": "After \"til\" comes \"at\" plus the plain verb."
+    },
+    {
+      "prompt": "Lad mig ___ det.",
+      "options": [
+        "at prøve",
+        "prøver",
+        "prøve"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Lade\" takes the plain verb, without \"at\"."
+    },
+    {
+      "prompt": "Hun lod sig ikke ___. (be persuaded)",
+      "options": [
+        "overtalt",
+        "overtale",
+        "overtaler"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Lade sig\" takes the plain verb."
+    },
+    {
+      "prompt": "Jeg er ___ til at gå nu. (have to)",
+      "options": [
+        "nødt",
+        "nød",
+        "nødvendig"
+      ],
+      "correct_index": 0,
+      "explanation": "The phrase is \"nødt til at\". \"Nødvendig\" is necessary."
+    },
+    {
+      "prompt": "Vi blev nødt ___ sælge huset.",
+      "options": [
+        "at",
+        "til at",
+        "for at"
+      ],
+      "correct_index": 1,
+      "explanation": "The phrase is \"nødt til at\"."
+    },
+    {
+      "prompt": "\"I had my hair cut\" is ___.",
+      "options": [
+        "Jeg fik klippet mit hår",
+        "Jeg fik mit hår at klippe",
+        "Jeg fik klippe mit hår"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Få\" plus the form after \"har\"."
+    },
+    {
+      "prompt": "\"She made me laugh\" is ___.",
+      "options": [
+        "Hun fik mig til at grine",
+        "Hun fik mig grine",
+        "Hun lavede mig grine"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Make somebody do\" is \"få nogen til at\"."
+    },
+    {
+      "prompt": "Han lader altid døren ___ åben.",
+      "options": [
+        "stået",
+        "står",
+        "stå"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Lade\" takes the plain verb."
+    },
+    {
+      "prompt": "Vi skal have ___ vinduerne. (painted)",
+      "options": [
+        "malet",
+        "maler",
+        "male"
+      ],
+      "correct_index": 0,
+      "explanation": "Somebody does it for you: \"have\" plus the finished form."
+    },
+    {
+      "prompt": "Jeg har endelig fået ___ brevet. (written)",
+      "options": [
+        "skrev",
+        "skrive",
+        "skrevet"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Få\" plus the form after \"har\"."
+    },
+    {
+      "prompt": "Hvem fik dig ___ at holde op?",
+      "options": [
+        "på",
+        "for",
+        "til"
+      ],
+      "correct_index": 2,
+      "explanation": "The phrase is \"få nogen til at\"."
+    },
+    {
+      "prompt": "De lod huset ___. (had it built)",
+      "options": [
+        "bygget",
+        "bygge",
+        "bygger"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Lade\" takes the plain verb, also when others do the work."
+    },
+    {
+      "prompt": "Kan vi få ___ noget mad? (get it ordered)",
+      "options": [
+        "bestilt",
+        "bestiller",
+        "bestille"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Få\" plus the form after \"har\"."
+    },
+    {
+      "prompt": "Lad os ___ hjem.",
+      "options": [
+        "gå",
+        "at gå",
+        "går"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Lade\" takes the plain verb, without \"at\"."
+    },
+    {
+      "prompt": "Det kan ikke lade sig ___. (be done)",
+      "options": [
+        "gjort",
+        "gøre",
+        "gør"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Lade sig\" takes the plain verb."
+    },
+    {
+      "prompt": "Hun fik ___ sin cykel i går. (it was stolen from her)",
+      "options": [
+        "stjålet",
+        "stjal",
+        "stjæle"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Få\" plus the form after \"har\", also for bad luck."
+    },
+    {
+      "prompt": "Jeg kan ikke få det ___ virke.",
+      "options": [
+        "til at",
+        "og",
+        "at"
+      ],
+      "correct_index": 0,
+      "explanation": "To make it work is \"få det til at virke\"."
+    }
+  ]
+}

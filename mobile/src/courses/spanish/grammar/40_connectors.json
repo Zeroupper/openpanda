@@ -215,6 +215,66 @@
       ],
       "correct_index": 0,
       "explanation": "\"Either ... or\" is \"o ... o\"."
+    },
+    {
+      "prompt": "Estudió mucho, ___ no aprobó. (but)",
+      "options": [
+        "sino",
+        "pero",
+        "porque"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Pero\" adds a contrast. \"Sino\" corrects a \"no\"."
+    },
+    {
+      "prompt": "No es mi hermana, ___ mi prima. (but)",
+      "options": [
+        "aunque",
+        "pero",
+        "sino"
+      ],
+      "correct_index": 2,
+      "explanation": "After \"no\", correcting it: \"sino\"."
+    },
+    {
+      "prompt": "Me quedo en casa ___ estoy enfermo.",
+      "options": [
+        "sino",
+        "así que",
+        "porque"
+      ],
+      "correct_index": 2,
+      "explanation": "The reason takes \"porque\"."
+    },
+    {
+      "prompt": "Tengo hijos ___ hijas.",
+      "options": [
+        "u",
+        "y",
+        "e"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Y\" becomes \"e\" before the sound i, and the h in \"hijas\" is silent."
+    },
+    {
+      "prompt": "No me gusta ___ el té ni el café.",
+      "options": [
+        "y",
+        "o",
+        "ni"
+      ],
+      "correct_index": 2,
+      "explanation": "Neither ... nor is \"ni ... ni\"."
+    },
+    {
+      "prompt": "¿Quieres siete ___ ocho manzanas? (or)",
+      "options": [
+        "u",
+        "y",
+        "o"
+      ],
+      "correct_index": 0,
+      "explanation": "\"O\" becomes \"u\" before the sound o."
     }
   ]
 }

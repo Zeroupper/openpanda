@@ -1,0 +1,240 @@
+{
+  "id": "unreal_past",
+  "title": "It's time we left, as if he knew",
+  "subtitle": "Múlt idő, ami nem múlt",
+  "level": "c1",
+  "sections": [
+    {
+      "heading": "It's time",
+      "body": "'It's (high) time' + alany + múlt idő: már rég ideje. Alany nélkül 'to'.",
+      "examples": [
+        {
+          "target": "It's time we left.",
+          "known": "Ideje, hogy induljunk."
+        }
+      ]
+    },
+    {
+      "heading": "as if, as though",
+      "body": "Nem igaz: múlt idő. Régebbi dologról 'had'.",
+      "examples": [
+        {
+          "target": "He talks as if he knew everything.",
+          "known": "Úgy beszél, mintha mindent tudna."
+        }
+      ]
+    },
+    {
+      "heading": "Tegyük fel",
+      "body": "suppose, imagine, what if + múlt idő. would sooner + alany + múlt idő.",
+      "examples": [
+        {
+          "target": "Imagine you were rich.",
+          "known": "Képzeld el, hogy gazdag vagy."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "It's time we ___. It's late.",
+      "options": [
+        "left",
+        "will leave",
+        "leaving"
+      ],
+      "correct_index": 0,
+      "explanation": "'it's time' + alany + múlt idő."
+    },
+    {
+      "prompt": "He talks as if he ___ everything, but he doesn't.",
+      "options": [
+        "will know",
+        "knew",
+        "had know"
+      ],
+      "correct_index": 1,
+      "explanation": "Nem igaz: 'as if' + múlt idő."
+    },
+    {
+      "prompt": "It's high time you ___ a job.",
+      "options": [
+        "getting",
+        "got",
+        "will get"
+      ],
+      "correct_index": 1,
+      "explanation": "'it's high time' + alany + múlt idő."
+    },
+    {
+      "prompt": "It's time ___ home.",
+      "options": [
+        "to go",
+        "went",
+        "going"
+      ],
+      "correct_index": 0,
+      "explanation": "Alany nélkül 'to' + alapalak."
+    },
+    {
+      "prompt": "She looked as if she ___ a ghost.",
+      "options": [
+        "had seen",
+        "has saw",
+        "has seeing"
+      ],
+      "correct_index": 0,
+      "explanation": "Korábbi, nem valós esemény: 'had' + harmadik alak."
+    },
+    {
+      "prompt": "Imagine you ___ fly. What would you do?",
+      "options": [
+        "will",
+        "can to",
+        "could"
+      ],
+      "correct_index": 2,
+      "explanation": "Képzelt helyzet: múlt alak, 'could'."
+    },
+    {
+      "prompt": "Suppose he ___ the truth. What would you say then?",
+      "options": [
+        "finding out",
+        "will find out",
+        "found out"
+      ],
+      "correct_index": 2,
+      "explanation": "Képzelt helyzet, 'would' mellett: múlt idő."
+    },
+    {
+      "prompt": "I'd sooner you ___ tell her.",
+      "options": [
+        "don't",
+        "didn't",
+        "won't"
+      ],
+      "correct_index": 1,
+      "explanation": "'would sooner' + alany + múlt idő."
+    },
+    {
+      "prompt": "He treats me as though I ___ a child.",
+      "options": [
+        "would be",
+        "were",
+        "will be"
+      ],
+      "correct_index": 1,
+      "explanation": "Nem igaz: 'as though' + 'were'."
+    },
+    {
+      "prompt": "What if you ___ your job? How would you live?",
+      "options": [
+        "will lose",
+        "lost",
+        "had lose"
+      ],
+      "correct_index": 1,
+      "explanation": "Képzelt helyzet, 'would' mellett: múlt idő."
+    },
+    {
+      "prompt": "It's about time the children ___ in bed.",
+      "options": [
+        "were",
+        "will be",
+        "being"
+      ],
+      "correct_index": 0,
+      "explanation": "'it's about time' + alany + múlt idő."
+    },
+    {
+      "prompt": "She spoke as if nothing ___ the day before.",
+      "options": [
+        "would happen",
+        "had happened",
+        "has happen"
+      ],
+      "correct_index": 1,
+      "explanation": "Korábbi eseményről: 'had' + harmadik alak."
+    },
+    {
+      "prompt": "Isn't it time you ___ your homework?",
+      "options": [
+        "doing",
+        "did",
+        "will do"
+      ],
+      "correct_index": 1,
+      "explanation": "'it's time' + alany + múlt idő."
+    },
+    {
+      "prompt": "I'd rather you ___ me yesterday.",
+      "options": [
+        "had told",
+        "would tell",
+        "told"
+      ],
+      "correct_index": 0,
+      "explanation": "Múltbeli dologról: 'would rather' + 'had' + harmadik alak."
+    },
+    {
+      "prompt": "He spends money as if he ___ a millionaire.",
+      "options": [
+        "were",
+        "being",
+        "will be"
+      ],
+      "correct_index": 0,
+      "explanation": "Nem igaz: 'as if' + 'were'."
+    },
+    {
+      "prompt": "Az 'Ideje lefeküdnöd' angolul: ___.",
+      "options": [
+        "It's time you went to bed",
+        "It's time you will go to bed",
+        "It's time you going to bed"
+      ],
+      "correct_index": 0,
+      "explanation": "'it's time' + alany + múlt idő."
+    },
+    {
+      "prompt": "A 'Mintha álmodnék' angolul: ___.",
+      "options": [
+        "It's as if I were dreaming",
+        "It's as if I will be dreaming",
+        "It's as if I would dream"
+      ],
+      "correct_index": 0,
+      "explanation": "Képzelt mostani helyzet: 'as if' + 'were' + -ing."
+    },
+    {
+      "prompt": "Supposing it ___ true, what would we do?",
+      "options": [
+        "were",
+        "being",
+        "will be"
+      ],
+      "correct_index": 0,
+      "explanation": "Képzelt helyzet: 'were'."
+    },
+    {
+      "prompt": "If it ___ up to me, I'd say yes.",
+      "options": [
+        "were",
+        "will be",
+        "would be"
+      ],
+      "correct_index": 0,
+      "explanation": "Képzelt helyzet: 'if' + 'were'."
+    },
+    {
+      "prompt": "It's time ___ the truth. (nekünk)",
+      "options": [
+        "for us facing",
+        "us to face",
+        "for us to face"
+      ],
+      "correct_index": 2,
+      "explanation": "'it's time for' + személy + 'to'."
+    }
+  ]
+}

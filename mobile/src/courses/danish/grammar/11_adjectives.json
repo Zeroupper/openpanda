@@ -245,6 +245,26 @@
       ],
       "correct_index": 2,
       "explanation": "\"Hår\" is an et-word: langt."
+    },
+    {
+      "prompt": "Maden er ___. (good)",
+      "options": [
+        "gode",
+        "godt",
+        "god"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Maden\" ends in -en, so no ending on the adjective, also after \"er\"."
+    },
+    {
+      "prompt": "Vi har et ___ køkken. (new)",
+      "options": [
+        "nye",
+        "ny",
+        "nyt"
+      ],
+      "correct_index": 2,
+      "explanation": "Et køkken, so -t."
     }
   ]
 }

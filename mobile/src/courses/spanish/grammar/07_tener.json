@@ -187,6 +187,66 @@
       ],
       "correct_index": 0,
       "explanation": "After \"tener que\" the verb stays in the infinitive."
+    },
+    {
+      "prompt": "Mi hermano ___ diez años.",
+      "options": [
+        "tengo",
+        "es",
+        "tiene"
+      ],
+      "correct_index": 2,
+      "explanation": "Age takes \"tener\"."
+    },
+    {
+      "prompt": "\"I am hungry\" is ___.",
+      "options": [
+        "soy hambre",
+        "tengo hambre",
+        "estoy hambre"
+      ],
+      "correct_index": 1,
+      "explanation": "You \"have\" hunger in Spanish."
+    },
+    {
+      "prompt": "Nosotros ___ dos perros.",
+      "options": [
+        "tenimos",
+        "tienen",
+        "tenemos"
+      ],
+      "correct_index": 2,
+      "explanation": "We takes \"tenemos\"."
+    },
+    {
+      "prompt": "¿Tú ___ calor?",
+      "options": [
+        "tienes",
+        "eres",
+        "estás"
+      ],
+      "correct_index": 0,
+      "explanation": "You \"have\" heat in Spanish."
+    },
+    {
+      "prompt": "Yo ___ que irme.",
+      "options": [
+        "tengo",
+        "debo",
+        "tiene"
+      ],
+      "correct_index": 0,
+      "explanation": "Having to is \"tener que\". \"Debo\" takes no \"que\"."
+    },
+    {
+      "prompt": "Mis abuelos ___ una casa en el campo.",
+      "options": [
+        "tienen",
+        "tiene",
+        "tenemos"
+      ],
+      "correct_index": 0,
+      "explanation": "They takes \"tienen\"."
     }
   ]
 }

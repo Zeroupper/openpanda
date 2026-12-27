@@ -215,6 +215,46 @@
       ],
       "correct_index": 1,
       "explanation": "Movement: hjem."
+    },
+    {
+      "prompt": "Tallerkenerne ___ på bordet. (are standing)",
+      "options": [
+        "står",
+        "sidder",
+        "ligger"
+      ],
+      "correct_index": 0,
+      "explanation": "Plates, like things on their base, \"står\"."
+    },
+    {
+      "prompt": "Du kan ___ din taske her. (put down flat)",
+      "options": [
+        "lægge",
+        "ligger",
+        "ligge"
+      ],
+      "correct_index": 0,
+      "explanation": "Putting is \"lægge\". \"Ligge\" is to lie."
+    },
+    {
+      "prompt": "Er din mor ___? (at home)",
+      "options": [
+        "hjem",
+        "hjemme",
+        "hjemad"
+      ],
+      "correct_index": 1,
+      "explanation": "Being there takes the -e: \"hjemme\"."
+    },
+    {
+      "prompt": "Fuglen fløj ___ ad vinduet. (out)",
+      "options": [
+        "udenfor i",
+        "ude",
+        "ud"
+      ],
+      "correct_index": 2,
+      "explanation": "Movement to a new place takes the short form."
     }
   ]
 }

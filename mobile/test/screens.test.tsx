@@ -9,7 +9,7 @@ import { answerTalk, markTalk } from "../src/ai/talk";
 import { SentenceBuilder } from "../src/components/sentence-builder";
 import { TaskRunner } from "../src/components/task-runner";
 import { promptFor } from "../src/core/prompt";
-import { sentenceTiles, type Task } from "../src/core/task";
+import { grammarRoundSize, sentenceTiles, type Task } from "../src/core/task";
 import { reviewStates } from "../src/data/reviews";
 import { saveExam } from "../src/data/settings";
 import { playVerdict } from "../src/device/sounds";
@@ -258,7 +258,7 @@ describe.each(courses.map((c) => c.id))("%s", (id) => {
     await open(`/grammar/${useApp.getState().grammar[0].id}`);
     const buttons = screen.getAllByRole("button");
     await act(async () => fireEvent.press(buttons.at(-1)!));
-    expect(screen.getByText("1 / 10")).toBeTruthy();
+    expect(screen.getByText(`1 / ${grammarRoundSize}`)).toBeTruthy();
   });
 
   test("holding a word translates it", async () => {

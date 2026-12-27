@@ -211,6 +211,56 @@
       ],
       "correct_index": 1,
       "explanation": "\"Amigos\" is masculine plural: unos amigos."
+    },
+    {
+      "prompt": "\"Some apples\" is ___.",
+      "options": [
+        "unas manzanas",
+        "una manzanas",
+        "unos manzanas"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Manzana\" is feminine, and there are several: \"unas\"."
+    },
+    {
+      "prompt": "___ gatos duermen en el sofá.",
+      "options": [
+        "El",
+        "Los",
+        "Las"
+      ],
+      "correct_index": 1,
+      "explanation": "Several, and \"gato\" is masculine: \"los\"."
+    },
+    {
+      "prompt": "The plural of \"pan\" is ___.",
+      "options": [
+        "panos",
+        "pans",
+        "panes"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Pan\" ends in -n, so you add -es."
+    },
+    {
+      "prompt": "Mi padre es ___. (a teacher, just the job)",
+      "options": [
+        "una profesor",
+        "profesor",
+        "el profesor"
+      ],
+      "correct_index": 1,
+      "explanation": "No \"un\" with just the job."
+    },
+    {
+      "prompt": "¿Tienes ___ hermana? (a)",
+      "options": [
+        "una",
+        "unas",
+        "un"
+      ],
+      "correct_index": 0,
+      "explanation": "One, and feminine: \"una\"."
     }
   ]
 }

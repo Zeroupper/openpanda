@@ -5,15 +5,13 @@ import { Rule } from "../../components/rule";
 import { TaskEnd } from "../../components/task-end";
 import { TaskRunner } from "../../components/task-runner";
 import { isLearned, topics } from "../../core/answers";
-import type { Task } from "../../core/task";
+import { grammarRoundSize, type Task } from "../../core/task";
 import { tr } from "../../languages/tr";
 import { fixMistakes, useApp } from "../../state/app";
 import { finishExercise } from "../../state/exercise";
 import { grammarRound } from "../../state/lesson";
 import { Button } from "../../ui/button";
 import { Bottom, Screen } from "../../ui/screen";
-
-const roundSize = 10;
 
 type Step =
   { is: "rule" } | { is: "round"; tasks: Task[] } | { is: "result"; right: number; total: number };
@@ -24,7 +22,7 @@ export default function GrammarLessonScreen() {
   const [step, setStep] = useState<Step>({ is: "rule" });
   if (!lesson) return null;
 
-  const practise = () => setStep({ is: "round", tasks: grammarRound(lesson, roundSize) });
+  const practise = () => setStep({ is: "round", tasks: grammarRound(lesson, grammarRoundSize) });
   return (
     <>
       <Stack.Screen options={{ title: lesson.title }} />

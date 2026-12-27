@@ -217,6 +217,46 @@
       ],
       "correct_index": 0,
       "explanation": "After \"må\" comes the plain verb."
+    },
+    {
+      "prompt": "Du ___ gerne sidde her. (may)",
+      "options": [
+        "bliver",
+        "skal",
+        "må"
+      ],
+      "correct_index": 2,
+      "explanation": "Being allowed is \"må gerne\"."
+    },
+    {
+      "prompt": "Børn skal ___ i skole.",
+      "options": [
+        "at gå",
+        "går",
+        "gå"
+      ],
+      "correct_index": 2,
+      "explanation": "After \"skal\" the plain verb, without \"at\"."
+    },
+    {
+      "prompt": "Han ___ ikke svømme. (doesn't know how to)",
+      "options": [
+        "kan",
+        "vil",
+        "må"
+      ],
+      "correct_index": 0,
+      "explanation": "Knowing how to is \"kan\"."
+    },
+    {
+      "prompt": "\"She has to work\" is ___.",
+      "options": [
+        "Hun vil arbejde",
+        "Hun er at arbejde",
+        "Hun skal arbejde"
+      ],
+      "correct_index": 2,
+      "explanation": "Having to is \"skal\". \"Vil\" is wanting to."
     }
   ]
 }

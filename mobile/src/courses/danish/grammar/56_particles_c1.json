@@ -1,0 +1,262 @@
+{
+  "id": "particles_c1",
+  "title": "Mon, skam, ellers",
+  "subtitle": "More small words with a feeling",
+  "level": "c1",
+  "sections": [
+    {
+      "heading": "Mon: I wonder",
+      "body": "The person comes before the verb, like after \"om\".",
+      "examples": [
+        {
+          "target": "Mon han kommer?",
+          "known": "I wonder if he is coming."
+        },
+        {
+          "target": "Hvem mon det er?",
+          "known": "I wonder who it is."
+        }
+      ]
+    },
+    {
+      "heading": "Skam, nu, altså",
+      "body": "\"Skam\" assures, \"nu\" corrects gently, \"altså\" insists.",
+      "examples": [
+        {
+          "target": "Jeg har skam gjort det.",
+          "known": "I have done it, I assure you."
+        },
+        {
+          "target": "Hun er nu ikke så slem.",
+          "known": "She is not that bad, you know."
+        }
+      ]
+    },
+    {
+      "heading": "Lige, bare, egentlig",
+      "body": "\"Lige\" makes a request small, \"bare\" encourages, \"egentlig\" is actually.",
+      "examples": [
+        {
+          "target": "Vil du lige række mig saltet?",
+          "known": "Could you just pass me the salt?"
+        },
+        {
+          "target": "Sæt dig bare ned!",
+          "known": "Do sit down!"
+        }
+      ]
+    },
+    {
+      "heading": "In a row",
+      "body": "\"Jo\" comes first.",
+      "examples": [
+        {
+          "target": "Han har jo nok glemt det.",
+          "known": "He has probably forgotten it, as you know."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "___ han kommer i aften? (I wonder)",
+      "options": [
+        "Skam",
+        "Mon",
+        "Vel"
+      ],
+      "correct_index": 1,
+      "explanation": "I wonder is \"mon\"."
+    },
+    {
+      "prompt": "Hvem ___ det er? (I wonder)",
+      "options": [
+        "skam",
+        "mon",
+        "jo"
+      ],
+      "correct_index": 1,
+      "explanation": "I wonder is \"mon\", also after a question word."
+    },
+    {
+      "prompt": "\"I wonder where she is\" is ___.",
+      "options": [
+        "Mon hvor er hun?",
+        "Hvor mon er hun?",
+        "Hvor mon hun er?"
+      ],
+      "correct_index": 2,
+      "explanation": "The question word, \"mon\", the person, then the verb."
+    },
+    {
+      "prompt": "Jeg har ___ gjort det. Bare rolig! (I assure you)",
+      "options": [
+        "skam",
+        "vel",
+        "mon"
+      ],
+      "correct_index": 0,
+      "explanation": "To assure somebody you say \"skam\"."
+    },
+    {
+      "prompt": "Vil du ___ række mig saltet? (politely)",
+      "options": [
+        "lige",
+        "jo",
+        "skam"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Lige\" makes a request smaller."
+    },
+    {
+      "prompt": "Hvad laver du ___? (actually)",
+      "options": [
+        "jo",
+        "skam",
+        "egentlig"
+      ],
+      "correct_index": 2,
+      "explanation": "Actually, in a question, is \"egentlig\"."
+    },
+    {
+      "prompt": "Sæt dig ___ ned! (go ahead)",
+      "options": [
+        "vist",
+        "jo",
+        "bare"
+      ],
+      "correct_index": 2,
+      "explanation": "To encourage somebody you say \"bare\"."
+    },
+    {
+      "prompt": "Vi er ___ venner. (after all)",
+      "options": [
+        "alt andet",
+        "mon",
+        "trods alt"
+      ],
+      "correct_index": 2,
+      "explanation": "After all is \"trods alt\"."
+    },
+    {
+      "prompt": "Hun er ___ ikke så slem, som du tror. (correcting gently)",
+      "options": [
+        "lige",
+        "mon",
+        "nu"
+      ],
+      "correct_index": 2,
+      "explanation": "A gentle correction is \"nu\"."
+    },
+    {
+      "prompt": "Det ved du ___ godt! (as we both know)",
+      "options": [
+        "mon",
+        "jo",
+        "lige"
+      ],
+      "correct_index": 1,
+      "explanation": "What both know takes \"jo\"."
+    },
+    {
+      "prompt": "Du skulle ___ have set det! (just)",
+      "options": [
+        "mon",
+        "vel",
+        "bare"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Just\" with feeling is \"bare\"."
+    },
+    {
+      "prompt": "Jeg ville ___ gå, men så begyndte det at regne. (had meant to)",
+      "options": [
+        "mon",
+        "heller",
+        "ellers"
+      ],
+      "correct_index": 2,
+      "explanation": "A plan that came to nothing takes \"ellers\"."
+    },
+    {
+      "prompt": "Kom ___! Vi er sent på den. (come on)",
+      "options": [
+        "nu",
+        "vist",
+        "vel"
+      ],
+      "correct_index": 0,
+      "explanation": "To hurry somebody you say \"nu\"."
+    },
+    {
+      "prompt": "Han har ___ glemt det. (as you know, probably)",
+      "options": [
+        "jo nok",
+        "mon jo",
+        "nok jo"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Jo\" comes first in a row of small words."
+    },
+    {
+      "prompt": "Det er ___ synd for ham! (with feeling)",
+      "options": [
+        "lige",
+        "mon",
+        "da"
+      ],
+      "correct_index": 2,
+      "explanation": "A feeling that you expect others to share takes \"da\"."
+    },
+    {
+      "prompt": "De er ___ ikke hjemme? (I suppose)",
+      "options": [
+        "vel",
+        "lige",
+        "skam"
+      ],
+      "correct_index": 0,
+      "explanation": "A guess that you want confirmed takes \"vel\"."
+    },
+    {
+      "prompt": "Mon ___ i morgen?",
+      "options": [
+        "at det regner",
+        "regner det",
+        "det regner"
+      ],
+      "correct_index": 2,
+      "explanation": "After \"mon\" the person or thing comes before the verb."
+    },
+    {
+      "prompt": "Det var ___ ikke mig! (I insist)",
+      "options": [
+        "mon",
+        "altså",
+        "lige"
+      ],
+      "correct_index": 1,
+      "explanation": "To insist you say \"altså\"."
+    },
+    {
+      "prompt": "Vent ___ et øjeblik! (just)",
+      "options": [
+        "jo",
+        "lige",
+        "vel"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Lige\" makes a request smaller."
+    },
+    {
+      "prompt": "Vil du med? – Ja, det vil jeg ___ gerne! (I assure you)",
+      "options": [
+        "skam",
+        "vel",
+        "mon"
+      ],
+      "correct_index": 0,
+      "explanation": "To assure somebody you say \"skam\"."
+    }
+  ]
+}

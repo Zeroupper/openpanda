@@ -1,0 +1,258 @@
+{
+  "id": "wishes",
+  "title": "Bare jeg havde vidst det",
+  "subtitle": "Wishes and conditions",
+  "level": "b2",
+  "sections": [
+    {
+      "heading": "I wish",
+      "body": "\"Bare\", \"gid\" and \"jeg ville ønske\" take the past for now, and \"havde\" or \"var\" plus the verb for what is too late.",
+      "examples": [
+        {
+          "target": "Bare jeg havde mere tid!",
+          "known": "I wish I had more time!"
+        },
+        {
+          "target": "Gid du havde ringet!",
+          "known": "If only you had called!"
+        }
+      ]
+    },
+    {
+      "heading": "As if",
+      "body": "\"Som om\" takes the past when it is not true.",
+      "examples": [
+        {
+          "target": "Han taler, som om han vidste alt.",
+          "known": "He talks as if he knew everything."
+        }
+      ]
+    },
+    {
+      "heading": "Unless, as long as, or else",
+      "body": "medmindre, så længe, ellers.",
+      "examples": [
+        {
+          "target": "Vi går, medmindre det regner.",
+          "known": "We are going unless it rains."
+        },
+        {
+          "target": "Skynd dig, ellers kommer vi for sent.",
+          "known": "Hurry, or else we will be late."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "Bare jeg ___ mere tid! (I wish)",
+      "options": [
+        "har",
+        "havde",
+        "have"
+      ],
+      "correct_index": 1,
+      "explanation": "A wish about now takes the past."
+    },
+    {
+      "prompt": "Gid det ___ sommer hele året!",
+      "options": [
+        "være",
+        "er",
+        "var"
+      ],
+      "correct_index": 2,
+      "explanation": "A wish about now takes the past."
+    },
+    {
+      "prompt": "Bare du ___ ringet i går!",
+      "options": [
+        "ville",
+        "har",
+        "havde"
+      ],
+      "correct_index": 2,
+      "explanation": "Too late: \"havde\" plus the verb."
+    },
+    {
+      "prompt": "Jeg ville ønske, at jeg ___ tale fransk.",
+      "options": [
+        "kan",
+        "kunne",
+        "kunnet"
+      ],
+      "correct_index": 1,
+      "explanation": "A wish about now takes the past."
+    },
+    {
+      "prompt": "Jeg ville ønske, at jeg ___ sagt nej dengang.",
+      "options": [
+        "har",
+        "havde",
+        "ville"
+      ],
+      "correct_index": 1,
+      "explanation": "Too late: \"havde\" plus the verb."
+    },
+    {
+      "prompt": "Han taler, som om han ___ alt. (but he doesn't)",
+      "options": [
+        "ville vide",
+        "vide",
+        "vidste"
+      ],
+      "correct_index": 2,
+      "explanation": "Not true: the past, \"vidste\"."
+    },
+    {
+      "prompt": "Vi tager på stranden, ___ det regner. (unless)",
+      "options": [
+        "fordi",
+        "hvis",
+        "medmindre"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Medmindre\" is unless."
+    },
+    {
+      "prompt": "Du kan låne bilen, ___ du kører forsigtigt. (as long as)",
+      "options": [
+        "som om",
+        "medmindre",
+        "så længe"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Så længe\" is as long as."
+    },
+    {
+      "prompt": "Skynd dig, ___ kommer vi for sent!",
+      "options": [
+        "medmindre",
+        "ellers",
+        "hvis"
+      ],
+      "correct_index": 1,
+      "explanation": "Or else is \"ellers\", and the verb follows it."
+    },
+    {
+      "prompt": "Hvad nu, ___ han ikke kommer? (what if)",
+      "options": [
+        "da",
+        "fordi",
+        "hvis"
+      ],
+      "correct_index": 2,
+      "explanation": "What if is \"hvad nu, hvis\"."
+    },
+    {
+      "prompt": "Hun ser ud, som om hun ___. (has been crying)",
+      "options": [
+        "græde",
+        "har grædt",
+        "grædende"
+      ],
+      "correct_index": 1,
+      "explanation": "It may well be true, so \"har\" plus the verb."
+    },
+    {
+      "prompt": "___ du få tid, så ring. (should you)",
+      "options": [
+        "Skulle",
+        "Hvis",
+        "Skal"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Skulle du\" is a careful \"if you\". \"Hvis\" would need \"får\"."
+    },
+    {
+      "prompt": "Hvis bare vi ___ taget en paraply med!",
+      "options": [
+        "har",
+        "havde",
+        "ville"
+      ],
+      "correct_index": 1,
+      "explanation": "Too late: \"havde\" plus the verb."
+    },
+    {
+      "prompt": "Jeg ville sige ja, hvis jeg ___ dig.",
+      "options": [
+        "er",
+        "ville være",
+        "var"
+      ],
+      "correct_index": 2,
+      "explanation": "Imagined: \"if I were you\" is \"hvis jeg var dig\"."
+    },
+    {
+      "prompt": "\"I wish I were rich\" is ___.",
+      "options": [
+        "Jeg ville ønske, at jeg er rig",
+        "Jeg ønsker, at jeg er rig",
+        "Jeg ville ønske, at jeg var rig"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Ville ønske\", and the past for what is not true."
+    },
+    {
+      "prompt": "\"If only he would come\" is ___.",
+      "options": [
+        "Bare han ville komme",
+        "Kun hvis han kommer",
+        "Bare han vil kom"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Bare\" starts the wish. \"Kun hvis\" is only if."
+    },
+    {
+      "prompt": "Uden din hjælp ___ jeg ikke have klaret det.",
+      "options": [
+        "ville",
+        "havde",
+        "vil"
+      ],
+      "correct_index": 0,
+      "explanation": "Imagined and too late: \"ville have\"."
+    },
+    {
+      "prompt": "Du må gerne gå, ___ du har spist op. (once)",
+      "options": [
+        "når",
+        "om",
+        "da"
+      ],
+      "correct_index": 0,
+      "explanation": "It is still to come, so \"når\". \"Da\" is for the past."
+    },
+    {
+      "prompt": "Vi går en tur, ___ det er koldt. (even if)",
+      "options": [
+        "medmindre",
+        "selv om",
+        "ellers"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Selv om\" is even if."
+    },
+    {
+      "prompt": "Tag en jakke med i tilfælde ___, at det bliver koldt.",
+      "options": [
+        "af",
+        "for",
+        "om"
+      ],
+      "correct_index": 0,
+      "explanation": "In case is \"i tilfælde af, at\"."
+    },
+    {
+      "prompt": "Det ville være sjovere, hvis vi ___ flere.",
+      "options": [
+        "er",
+        "var",
+        "ville være"
+      ],
+      "correct_index": 1,
+      "explanation": "Imagined: the past after \"hvis\"."
+    }
+  ]
+}

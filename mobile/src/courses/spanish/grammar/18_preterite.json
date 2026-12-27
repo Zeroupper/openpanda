@@ -189,6 +189,66 @@
       ],
       "correct_index": 1,
       "explanation": "\"Ten minutes ago\" is finished, and the train is \"it\": salió."
+    },
+    {
+      "prompt": "Ayer nosotros ___ en un restaurante. (ate)",
+      "options": [
+        "comimos",
+        "comieron",
+        "comemos"
+      ],
+      "correct_index": 0,
+      "explanation": "We takes -imos in the past."
+    },
+    {
+      "prompt": "Tú ___ muy bien anoche. (sang)",
+      "options": [
+        "cantaste",
+        "cantó",
+        "cantas"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Tú\" takes -aste."
+    },
+    {
+      "prompt": "El sábado yo ___ una carta. (wrote)",
+      "options": [
+        "escribo",
+        "escribí",
+        "escribió"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Yo\" takes -í."
+    },
+    {
+      "prompt": "Mi madre me ___ ayer. (called)",
+      "options": [
+        "llamó",
+        "llamé",
+        "llama"
+      ],
+      "correct_index": 0,
+      "explanation": "She takes -ó, with the accent."
+    },
+    {
+      "prompt": "Yo ___ la cuenta anoche. (paid)",
+      "options": [
+        "pagué",
+        "pagó",
+        "pagé"
+      ],
+      "correct_index": 0,
+      "explanation": "Pagar with \"yo\": -gué, to keep the hard g."
+    },
+    {
+      "prompt": "Ellos ___ la ventana hace una hora. (opened)",
+      "options": [
+        "abrimos",
+        "abren",
+        "abrieron"
+      ],
+      "correct_index": 2,
+      "explanation": "They takes -ieron."
     }
   ]
 }

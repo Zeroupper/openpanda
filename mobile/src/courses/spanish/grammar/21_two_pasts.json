@@ -173,6 +173,66 @@
       ],
       "correct_index": 2,
       "explanation": "A birth is one event with a date: preterite."
+    },
+    {
+      "prompt": "Yo leía cuando de repente ___ tú. (called)",
+      "options": [
+        "llamas",
+        "llamabas",
+        "llamaste"
+      ],
+      "correct_index": 2,
+      "explanation": "A single event cuts in: the preterite."
+    },
+    {
+      "prompt": "Mientras nosotros ___, llovía. (were eating)",
+      "options": [
+        "comieron",
+        "comíamos",
+        "comemos"
+      ],
+      "correct_index": 1,
+      "explanation": "The background takes the imperfect."
+    },
+    {
+      "prompt": "Ayer ella ___ su bolso en el tren. (lost)",
+      "options": [
+        "pierde",
+        "perdía",
+        "perdió"
+      ],
+      "correct_index": 2,
+      "explanation": "A single finished event: the preterite."
+    },
+    {
+      "prompt": "De niño, siempre ___ miedo de los perros. (I had)",
+      "options": [
+        "tenía",
+        "tengo",
+        "tuviste"
+      ],
+      "correct_index": 0,
+      "explanation": "It went on for years: the imperfect."
+    },
+    {
+      "prompt": "___ las diez cuando llegaste. (It was)",
+      "options": [
+        "Eran",
+        "Son",
+        "Fueron"
+      ],
+      "correct_index": 0,
+      "explanation": "The time in the past takes the imperfect."
+    },
+    {
+      "prompt": "De pronto, el niño ___ a llorar. (started)",
+      "options": [
+        "empezaba",
+        "empezó",
+        "empieza"
+      ],
+      "correct_index": 1,
+      "explanation": "\"De pronto\" is a sudden event: the preterite."
     }
   ]
 }

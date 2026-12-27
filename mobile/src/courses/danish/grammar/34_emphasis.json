@@ -221,6 +221,46 @@
       ],
       "correct_index": 2,
       "explanation": "The time is first, the verb still second."
+    },
+    {
+      "prompt": "Bilen ___ solgt. (we have, \"bilen\" in front)",
+      "options": [
+        "har vi",
+        "vi",
+        "vi har"
+      ],
+      "correct_index": 0,
+      "explanation": "The thing is the first part, so the verb comes next."
+    },
+    {
+      "prompt": "Er hun dansker? – Ja, det ___.",
+      "options": [
+        "hun er",
+        "er hun",
+        "gør hun"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Det\" is the first part, so the verb comes next, and \"er\" is answered by \"er\"."
+    },
+    {
+      "prompt": "Kan du svømme? – Ja, det ___.",
+      "options": [
+        "gør jeg",
+        "jeg kan",
+        "kan jeg"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Kan\" is answered by \"kan\", and it comes right after \"det\"."
+    },
+    {
+      "prompt": "Det var i går, ___ kom.",
+      "options": [
+        "de",
+        "dem",
+        "der de"
+      ],
+      "correct_index": 0,
+      "explanation": "The day is in front and \"de\" does the coming, so there is no \"der\"."
     }
   ]
 }

@@ -177,6 +177,66 @@
       ],
       "correct_index": 1,
       "explanation": "Ana is she: recibe."
+    },
+    {
+      "prompt": "Yo ___ agua. (drink)",
+      "options": [
+        "bebes",
+        "bebe",
+        "bebo"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Yo\" takes -o."
+    },
+    {
+      "prompt": "Ellos ___ en Chile. (live)",
+      "options": [
+        "vive",
+        "vivimos",
+        "viven"
+      ],
+      "correct_index": 2,
+      "explanation": "They takes -en."
+    },
+    {
+      "prompt": "Tú ___ muchos libros. (read)",
+      "options": [
+        "lee",
+        "lees",
+        "leen"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Tú\" takes -es."
+    },
+    {
+      "prompt": "Nosotros ___ cartas. (write)",
+      "options": [
+        "escribimos",
+        "escriben",
+        "escribemos"
+      ],
+      "correct_index": 0,
+      "explanation": "We takes -imos with -ir verbs."
+    },
+    {
+      "prompt": "¿Usted ___ carne? (eat)",
+      "options": [
+        "comen",
+        "comes",
+        "come"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Usted\" takes the same form as \"él\": -e."
+    },
+    {
+      "prompt": "Mi hermana ___ el pan en trozos. (cuts, breaks)",
+      "options": [
+        "parto",
+        "parte",
+        "partimos"
+      ],
+      "correct_index": 1,
+      "explanation": "She takes -e."
     }
   ]
 }

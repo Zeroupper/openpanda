@@ -227,6 +227,36 @@
       ],
       "correct_index": 2,
       "explanation": "\"Interested in\" is \"interesseret i\"."
+    },
+    {
+      "prompt": "Hvordan har du ___? (are you)",
+      "options": [
+        "det",
+        "den",
+        "dig"
+      ],
+      "correct_index": 0,
+      "explanation": "The phrase is \"have det\"."
+    },
+    {
+      "prompt": "Pas ___ bilen! (look out for)",
+      "options": [
+        "til",
+        "på",
+        "af"
+      ],
+      "correct_index": 1,
+      "explanation": "To look out is \"passe på\"."
+    },
+    {
+      "prompt": "Hun ser godt ___. (looks good)",
+      "options": [
+        "op",
+        "ud",
+        "på"
+      ],
+      "correct_index": 1,
+      "explanation": "To look like something is \"se ud\"."
     }
   ]
 }

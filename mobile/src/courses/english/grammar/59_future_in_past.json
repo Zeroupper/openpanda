@@ -1,0 +1,248 @@
+{
+  "id": "future_in_past",
+  "title": "was going to, be about to, be to",
+  "subtitle": "A jövő finomabb kifejezései",
+  "level": "c1",
+  "sections": [
+    {
+      "heading": "Jövő a múltból nézve",
+      "body": "was going to, would, was about to.",
+      "examples": [
+        {
+          "target": "I was going to call you.",
+          "known": "Fel akartalak hívni."
+        },
+        {
+          "target": "He would later become king.",
+          "known": "Később király lett."
+        }
+      ]
+    },
+    {
+      "heading": "be about to, be on the point of",
+      "body": "Rögtön, mindjárt.",
+      "examples": [
+        {
+          "target": "The train is about to leave.",
+          "known": "A vonat mindjárt indul."
+        }
+      ]
+    },
+    {
+      "heading": "be to, be due to, be bound to",
+      "body": "'be to' = hivatalos terv vagy utasítás, 'be due to' = menetrend szerint, 'be bound to' = biztosan.",
+      "examples": [
+        {
+          "target": "The president is to visit Rome.",
+          "known": "Az elnök Rómába látogat."
+        },
+        {
+          "target": "It's bound to rain.",
+          "known": "Biztosan esni fog."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "I ___ call you, but I forgot.",
+      "options": [
+        "was going to",
+        "will",
+        "am going to"
+      ],
+      "correct_index": 0,
+      "explanation": "Meghiúsult terv a múltban: 'was going to'."
+    },
+    {
+      "prompt": "Hurry! The train is about ___.",
+      "options": [
+        "leave",
+        "leaving",
+        "to leave"
+      ],
+      "correct_index": 2,
+      "explanation": "'be about to' + alapalak."
+    },
+    {
+      "prompt": "It's ___ to rain; look at those clouds.",
+      "options": [
+        "due for",
+        "about of",
+        "bound"
+      ],
+      "correct_index": 2,
+      "explanation": "'be bound to' = biztosan."
+    },
+    {
+      "prompt": "The plane is ___ to land at six.",
+      "options": [
+        "on the point",
+        "bound of",
+        "due"
+      ],
+      "correct_index": 2,
+      "explanation": "'be due to' = menetrend szerint."
+    },
+    {
+      "prompt": "The president is ___ Rome next week.",
+      "options": [
+        "to visiting",
+        "visit",
+        "to visit"
+      ],
+      "correct_index": 2,
+      "explanation": "Hivatalos terv: 'is to' + alapalak."
+    },
+    {
+      "prompt": "He left the village. He ___ return years later as a hero.",
+      "options": [
+        "would",
+        "is going to",
+        "will"
+      ],
+      "correct_index": 0,
+      "explanation": "Jövő a múltból nézve: 'would'."
+    },
+    {
+      "prompt": "I was just ___ to go out when you rang.",
+      "options": [
+        "about",
+        "due of",
+        "bound"
+      ],
+      "correct_index": 0,
+      "explanation": "'was about to' = éppen készült."
+    },
+    {
+      "prompt": "She was on the point of ___ when he arrived.",
+      "options": [
+        "to leave",
+        "leave",
+        "leaving"
+      ],
+      "correct_index": 2,
+      "explanation": "'on the point of' + -ing."
+    },
+    {
+      "prompt": "You are ___ leave this room until I say so. (utasítás)",
+      "options": [
+        "not",
+        "to not to",
+        "not to"
+      ],
+      "correct_index": 2,
+      "explanation": "'be not to' = tilos."
+    },
+    {
+      "prompt": "They ___ to have married in May, but he fell ill.",
+      "options": [
+        "were",
+        "would",
+        "was"
+      ],
+      "correct_index": 0,
+      "explanation": "Meghiúsult terv: 'were to have' + harmadik alak."
+    },
+    {
+      "prompt": "He said he ___ help me, but he never did.",
+      "options": [
+        "would",
+        "is going to",
+        "will"
+      ],
+      "correct_index": 0,
+      "explanation": "A múlt idejű 'said' után 'would'."
+    },
+    {
+      "prompt": "We thought it ___ rain, so we stayed in.",
+      "options": [
+        "is going to",
+        "was going to",
+        "will"
+      ],
+      "correct_index": 1,
+      "explanation": "A múltból nézett jövő: 'was going to'."
+    },
+    {
+      "prompt": "If we ___ to succeed, we must work together.",
+      "options": [
+        "are",
+        "be",
+        "will"
+      ],
+      "correct_index": 0,
+      "explanation": "'if we are to' = ha sikert akarunk."
+    },
+    {
+      "prompt": "She's so talented; she's ___ to win.",
+      "options": [
+        "due of",
+        "about for",
+        "bound"
+      ],
+      "correct_index": 2,
+      "explanation": "'be bound to' = biztosan."
+    },
+    {
+      "prompt": "The baby is due ___ June.",
+      "options": [
+        "for in",
+        "to",
+        "in"
+      ],
+      "correct_index": 2,
+      "explanation": "'due in' + hónap = júniusra várják."
+    },
+    {
+      "prompt": "I ___ to say something, but he interrupted me.",
+      "options": [
+        "am about",
+        "was about",
+        "was bound for"
+      ],
+      "correct_index": 1,
+      "explanation": "'was about to' = éppen készült."
+    },
+    {
+      "prompt": "A 'Már éppen indultam' angolul: ___.",
+      "options": [
+        "I was about leaving",
+        "I am about to leave",
+        "I was about to leave"
+      ],
+      "correct_index": 2,
+      "explanation": "'was about to' + alapalak."
+    },
+    {
+      "prompt": "Little did we know that we ___ meet again.",
+      "options": [
+        "are never to",
+        "will never",
+        "would never"
+      ],
+      "correct_index": 2,
+      "explanation": "A múltból nézett jövő: 'would'."
+    },
+    {
+      "prompt": "Don't worry, he's sure ___ on time.",
+      "options": [
+        "that he be",
+        "being",
+        "to be"
+      ],
+      "correct_index": 2,
+      "explanation": "'be sure to' = biztosan."
+    },
+    {
+      "prompt": "The new school is ___ next year.",
+      "options": [
+        "be opened",
+        "to open it",
+        "to be opened"
+      ],
+      "correct_index": 2,
+      "explanation": "Hivatalos terv, szenvedő: 'is to be' + harmadik alak."
+    }
+  ]
+}

@@ -211,6 +211,46 @@
       ],
       "correct_index": 2,
       "explanation": "His own hat: sin."
+    },
+    {
+      "prompt": "Louise leder efter ___ nøgler. (her own)",
+      "options": [
+        "sine",
+        "sin",
+        "hendes"
+      ],
+      "correct_index": 0,
+      "explanation": "Her own, and several keys: \"sine\"."
+    },
+    {
+      "prompt": "Oles søn er her. ___ søn er fem år.",
+      "options": [
+        "Sin",
+        "Hans",
+        "Sit"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Sin\" can't be used here: the son is the one who is five, and Ole belongs to the sentence before."
+    },
+    {
+      "prompt": "Han skriver til Eva og ___ mand. (Eva's)",
+      "options": [
+        "hendes",
+        "sine",
+        "sin"
+      ],
+      "correct_index": 0,
+      "explanation": "Eva's husband, not his own: \"hendes\"."
+    },
+    {
+      "prompt": "Vi skal huske ___ pas. (our)",
+      "options": [
+        "sine",
+        "vores",
+        "sit"
+      ],
+      "correct_index": 1,
+      "explanation": "With \"vi\" it is \"vores\". \"Sin\" goes with \"han\", \"hun\" and \"den\"."
     }
   ]
 }

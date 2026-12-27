@@ -187,6 +187,66 @@
       ],
       "correct_index": 0,
       "explanation": "The \"a\" stays also with \"no\"; \"al\" is only for nouns with \"el\"."
+    },
+    {
+      "prompt": "Vamos ___ comer.",
+      "options": [
+        "en",
+        "de",
+        "a"
+      ],
+      "correct_index": 2,
+      "explanation": "Ir + a + verb."
+    },
+    {
+      "prompt": "Yo ___ a estudiar esta noche.",
+      "options": [
+        "ir",
+        "va",
+        "voy"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Yo\" takes \"voy\"."
+    },
+    {
+      "prompt": "Mis hijos ___ a la escuela en autobús.",
+      "options": [
+        "va",
+        "vamos",
+        "van"
+      ],
+      "correct_index": 2,
+      "explanation": "They takes \"van\"."
+    },
+    {
+      "prompt": "Vengo ___ mercado. (from the)",
+      "options": [
+        "al",
+        "de el",
+        "del"
+      ],
+      "correct_index": 2,
+      "explanation": "De + el becomes \"del\"."
+    },
+    {
+      "prompt": "¿Vas ___ banco? (to the)",
+      "options": [
+        "a el",
+        "al",
+        "a la"
+      ],
+      "correct_index": 1,
+      "explanation": "A + el becomes \"al\"."
+    },
+    {
+      "prompt": "\"We are going to eat\" is ___.",
+      "options": [
+        "somos a comer",
+        "vamos comer",
+        "vamos a comer"
+      ],
+      "correct_index": 2,
+      "explanation": "Ir + a + verb, and the \"a\" can't be left out."
     }
   ]
 }

@@ -191,6 +191,66 @@
       ],
       "correct_index": 0,
       "explanation": "\"Nosotros\" keeps the vowel of the infinitive: cerramos."
+    },
+    {
+      "prompt": "Yo no ___ dormir. (can)",
+      "options": [
+        "podo",
+        "puedo",
+        "puede"
+      ],
+      "correct_index": 1,
+      "explanation": "Poder: o becomes ue, so \"puedo\"."
+    },
+    {
+      "prompt": "Ellos ___ comer ahora. (want)",
+      "options": [
+        "queremos",
+        "queren",
+        "quieren"
+      ],
+      "correct_index": 2,
+      "explanation": "Querer: e becomes ie, so \"quieren\"."
+    },
+    {
+      "prompt": "Nosotros ___ ocho horas. (sleep)",
+      "options": [
+        "duermimos",
+        "dormimos",
+        "duermen"
+      ],
+      "correct_index": 1,
+      "explanation": "No change with \"nosotros\"."
+    },
+    {
+      "prompt": "¿Qué ___ usted? (think)",
+      "options": [
+        "pensa",
+        "piensa",
+        "piensas"
+      ],
+      "correct_index": 1,
+      "explanation": "Pensar: e becomes ie, and \"usted\" takes -a."
+    },
+    {
+      "prompt": "Tú siempre ___ lo mismo. (ask for)",
+      "options": [
+        "pides",
+        "pide",
+        "pedes"
+      ],
+      "correct_index": 0,
+      "explanation": "Pedir: e becomes i, so \"pides\"."
+    },
+    {
+      "prompt": "Mi abuela ___ muchas historias. (tells)",
+      "options": [
+        "conta",
+        "cuenta",
+        "cuento"
+      ],
+      "correct_index": 1,
+      "explanation": "Contar: o becomes ue, so \"cuenta\"."
     }
   ]
 }

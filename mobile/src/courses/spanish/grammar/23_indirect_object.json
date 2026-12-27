@@ -187,6 +187,66 @@
       ],
       "correct_index": 2,
       "explanation": "\"To you all\" is \"les\"."
+    },
+    {
+      "prompt": "Yo ___ doy agua al perro.",
+      "options": [
+        "lo",
+        "le",
+        "se"
+      ],
+      "correct_index": 1,
+      "explanation": "To the dog is \"le\"."
+    },
+    {
+      "prompt": "¿___ traigo un café, señor? (to you, polite)",
+      "options": [
+        "Le",
+        "La",
+        "Te"
+      ],
+      "correct_index": 0,
+      "explanation": "To \"usted\" is \"le\"."
+    },
+    {
+      "prompt": "Mis padres ___ compraron una bicicleta. (for me)",
+      "options": [
+        "me",
+        "yo",
+        "mí"
+      ],
+      "correct_index": 0,
+      "explanation": "For me is \"me\"."
+    },
+    {
+      "prompt": "A mi hermana le ___ los ojos. (hurt)",
+      "options": [
+        "duelen",
+        "duelo",
+        "duele"
+      ],
+      "correct_index": 0,
+      "explanation": "The eyes are several: \"duelen\"."
+    },
+    {
+      "prompt": "Mi abuela ___ cuenta historias a los niños.",
+      "options": [
+        "los",
+        "les",
+        "le"
+      ],
+      "correct_index": 1,
+      "explanation": "To several people is \"les\"."
+    },
+    {
+      "prompt": "¿Puedes ___ un favor? (do me)",
+      "options": [
+        "hacermi",
+        "me hacer",
+        "hacerme"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Me\" hangs on to the infinitive."
     }
   ]
 }

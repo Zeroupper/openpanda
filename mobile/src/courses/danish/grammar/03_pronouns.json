@@ -211,6 +211,46 @@
       ],
       "correct_index": 0,
       "explanation": "You are talking to one person, Anna: \"du\". To several people it would be \"I\"."
+    },
+    {
+      "prompt": "Min cykel er ny. ___ er rød.",
+      "options": [
+        "Han",
+        "Det",
+        "Den"
+      ],
+      "correct_index": 2,
+      "explanation": "En cykel, so \"den\". \"Han\" is for a male person or animal."
+    },
+    {
+      "prompt": "Maria og Sofie, er ___ sultne? (you two)",
+      "options": [
+        "de",
+        "du",
+        "I"
+      ],
+      "correct_index": 2,
+      "explanation": "You are talking to two people: \"I\"."
+    },
+    {
+      "prompt": "Mit hus er gammelt. ___ er fra 1900.",
+      "options": [
+        "Den",
+        "Det",
+        "De"
+      ],
+      "correct_index": 1,
+      "explanation": "Et hus, so \"det\"."
+    },
+    {
+      "prompt": "Børnene er i haven. ___ leger. (they)",
+      "options": [
+        "Den",
+        "De",
+        "I"
+      ],
+      "correct_index": 1,
+      "explanation": "Several that you talk about: \"de\"."
     }
   ]
 }

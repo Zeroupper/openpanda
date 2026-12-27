@@ -1,0 +1,262 @@
+{
+  "id": "verb_pairs",
+  "title": "Vågne eller vække?",
+  "subtitle": "It happens, or somebody does it",
+  "level": "b2",
+  "sections": [
+    {
+      "heading": "Two verbs, one for each",
+      "body": "One says what happens or how things are. The other needs something that you do it to.",
+      "examples": [
+        {
+          "target": "Jeg vågnede klokken seks.",
+          "known": "I woke up at six."
+        },
+        {
+          "target": "Larmen vækkede mig.",
+          "known": "The noise woke me."
+        }
+      ]
+    },
+    {
+      "heading": "Position and putting",
+      "body": "ligge, lå, ligget and lægge, lagde, lagt. sidde, sad, siddet and sætte, satte, sat.",
+      "examples": [
+        {
+          "target": "Bogen lå på bordet.",
+          "known": "The book lay on the table."
+        },
+        {
+          "target": "Jeg lagde bogen på bordet.",
+          "known": "I put the book on the table."
+        }
+      ]
+    },
+    {
+      "heading": "Falling and making it fall",
+      "body": "falde and fælde, synke and sænke, springe and sprænge. \"Hænge\" has two pasts: hang and hængte.",
+      "examples": [
+        {
+          "target": "Træet faldt. De fældede træet.",
+          "known": "The tree fell. They cut down the tree."
+        },
+        {
+          "target": "Frakken hang der. Jeg hængte den der.",
+          "known": "The coat hung there. I hung it there."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "Jeg ___ klokken seks i morges. (woke up)",
+      "options": [
+        "vågnede",
+        "vågner",
+        "vækkede"
+      ],
+      "correct_index": 0,
+      "explanation": "It happened to you: \"vågne\". \"Vække\" needs somebody that you wake."
+    },
+    {
+      "prompt": "Kan du ___ mig klokken syv?",
+      "options": [
+        "vækker",
+        "vågne",
+        "vække"
+      ],
+      "correct_index": 2,
+      "explanation": "You do it to somebody: \"vække\", plain after \"kan\"."
+    },
+    {
+      "prompt": "Han ___ bogen på bordet. (put)",
+      "options": [
+        "lå",
+        "lagde",
+        "ligger"
+      ],
+      "correct_index": 1,
+      "explanation": "He does it to the book: lægge, lagde."
+    },
+    {
+      "prompt": "Bogen ___ på bordet i går.",
+      "options": [
+        "ligge",
+        "lagde",
+        "lå"
+      ],
+      "correct_index": 2,
+      "explanation": "How it was placed: ligge, lå."
+    },
+    {
+      "prompt": "Hun ___ i sofaen hele aftenen.",
+      "options": [
+        "sætter",
+        "satte",
+        "sad"
+      ],
+      "correct_index": 2,
+      "explanation": "How she was placed: sidde, sad."
+    },
+    {
+      "prompt": "Hun ___ barnet på stolen. (put)",
+      "options": [
+        "satte",
+        "sidder",
+        "sad"
+      ],
+      "correct_index": 0,
+      "explanation": "She does it to the child: sætte, satte."
+    },
+    {
+      "prompt": "De ___ træet i går. (cut down)",
+      "options": [
+        "faldt",
+        "fældede",
+        "fælder"
+      ],
+      "correct_index": 1,
+      "explanation": "They do it to the tree: fælde. Yesterday takes the past."
+    },
+    {
+      "prompt": "Træet ___ i stormen i går.",
+      "options": [
+        "faldt",
+        "falder",
+        "fældede"
+      ],
+      "correct_index": 0,
+      "explanation": "It happened to the tree: falde, faldt."
+    },
+    {
+      "prompt": "Frakken ___ i skabet i går.",
+      "options": [
+        "hang",
+        "hænger",
+        "hængte"
+      ],
+      "correct_index": 0,
+      "explanation": "How it was placed: \"hang\"."
+    },
+    {
+      "prompt": "Jeg ___ frakken i skabet i går.",
+      "options": [
+        "hang",
+        "hængte",
+        "hænger"
+      ],
+      "correct_index": 1,
+      "explanation": "You did it to the coat: \"hængte\"."
+    },
+    {
+      "prompt": "Skibet ___ i 1912. (went down)",
+      "options": [
+        "sank",
+        "synker",
+        "sænkede"
+      ],
+      "correct_index": 0,
+      "explanation": "It happened to the ship: synke, sank."
+    },
+    {
+      "prompt": "Fjenden ___ skibet. (sent it down)",
+      "options": [
+        "synkede",
+        "sank",
+        "sænkede"
+      ],
+      "correct_index": 2,
+      "explanation": "They did it to the ship: sænke, sænkede."
+    },
+    {
+      "prompt": "Soldaterne ___ broen i luften. (blew up)",
+      "options": [
+        "sprængte",
+        "springer",
+        "sprang"
+      ],
+      "correct_index": 0,
+      "explanation": "They did it to the bridge: sprænge."
+    },
+    {
+      "prompt": "Hesten ___ over hegnet. (jumped)",
+      "options": [
+        "sprang",
+        "sprængt",
+        "sprængte"
+      ],
+      "correct_index": 0,
+      "explanation": "To jump is springe, sprang."
+    },
+    {
+      "prompt": "Jeg har ___ nøglerne på bordet. (put)",
+      "options": [
+        "ligge",
+        "ligget",
+        "lagt"
+      ],
+      "correct_index": 2,
+      "explanation": "You did it to the keys: har lagt."
+    },
+    {
+      "prompt": "Avisen har ___ her hele ugen.",
+      "options": [
+        "lægge",
+        "lagt",
+        "ligget"
+      ],
+      "correct_index": 2,
+      "explanation": "How it was placed: har ligget."
+    },
+    {
+      "prompt": "Vi har ___ og ventet længe.",
+      "options": [
+        "sat",
+        "siddet",
+        "sidder"
+      ],
+      "correct_index": 1,
+      "explanation": "How you were placed: har siddet."
+    },
+    {
+      "prompt": "Har du ___ kartoflerne over? (put on to boil)",
+      "options": [
+        "siddet",
+        "sat",
+        "sidde"
+      ],
+      "correct_index": 1,
+      "explanation": "You do it to the potatoes: har sat."
+    },
+    {
+      "prompt": "\"The noise woke me\" is ___.",
+      "options": [
+        "Larmen vækkede mig",
+        "Larmen vågnede op mig",
+        "Larmen vågnede mig"
+      ],
+      "correct_index": 0,
+      "explanation": "The noise did it to you: \"vække\". \"Vågne\" takes no object."
+    },
+    {
+      "prompt": "Prisen er ___. (has gone down)",
+      "options": [
+        "falder",
+        "fældet",
+        "faldet"
+      ],
+      "correct_index": 2,
+      "explanation": "It happened to the price: er faldet."
+    },
+    {
+      "prompt": "De vil ___ skatten. (lower)",
+      "options": [
+        "sænke",
+        "sænker",
+        "synke"
+      ],
+      "correct_index": 0,
+      "explanation": "They do it to the tax: \"sænke\", plain after \"vil\"."
+    }
+  ]
+}

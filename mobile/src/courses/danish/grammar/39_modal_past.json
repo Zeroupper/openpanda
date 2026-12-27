@@ -1,0 +1,248 @@
+{
+  "id": "modal_past",
+  "title": "Skulle have gjort",
+  "subtitle": "Should have, could have, must have",
+  "level": "b2",
+  "sections": [
+    {
+      "heading": "Have plus the verb",
+      "body": "The helper, then \"have\", then the form you use after \"har\".",
+      "examples": [
+        {
+          "target": "Du skulle have ringet.",
+          "known": "You should have called."
+        },
+        {
+          "target": "Jeg burde have vidst det.",
+          "known": "I ought to have known."
+        }
+      ]
+    },
+    {
+      "heading": "Være with going and becoming",
+      "body": "The verbs that take \"er\" take \"være\" here.",
+      "examples": [
+        {
+          "target": "Toget må være kørt.",
+          "known": "The train must have left."
+        }
+      ]
+    },
+    {
+      "heading": "What each one says",
+      "body": "\"Må have\" is a conclusion, \"kan ikke have\" is impossible, \"behøvede ikke at\" was not necessary.",
+      "examples": [
+        {
+          "target": "Han må have glemt det.",
+          "known": "He must have forgotten."
+        },
+        {
+          "target": "Det kan ikke have været ham.",
+          "known": "It can't have been him."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "Du ___ have ringet. (should)",
+      "options": [
+        "vil",
+        "skal",
+        "skulle"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Should have\" is the past form \"skulle\"."
+    },
+    {
+      "prompt": "Du skulle have ___ mig det. (told)",
+      "options": [
+        "sige",
+        "sagde",
+        "sagt"
+      ],
+      "correct_index": 2,
+      "explanation": "After \"have\" comes the same form as after \"har\"."
+    },
+    {
+      "prompt": "Han må ___ glemt det. (must have)",
+      "options": [
+        "have",
+        "havde",
+        "har"
+      ],
+      "correct_index": 0,
+      "explanation": "After a helper comes the plain \"have\"."
+    },
+    {
+      "prompt": "Vi kunne have ___ toget.",
+      "options": [
+        "tog",
+        "taget",
+        "tage"
+      ],
+      "correct_index": 1,
+      "explanation": "After \"have\" comes the same form as after \"har\"."
+    },
+    {
+      "prompt": "Hun burde ___ gået til lægen.",
+      "options": [
+        "have",
+        "være",
+        "blive"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Gå\" somewhere takes \"være\": er gået, være gået."
+    },
+    {
+      "prompt": "Toget må ___ kørt. (left)",
+      "options": [
+        "er",
+        "have",
+        "være"
+      ],
+      "correct_index": 2,
+      "explanation": "The train is gone: er kørt, so \"være\". After \"må\" comes the plain verb."
+    },
+    {
+      "prompt": "Jeg ville have ___ dig. (helped)",
+      "options": [
+        "hjalp",
+        "hjulpet",
+        "hjælpe"
+      ],
+      "correct_index": 1,
+      "explanation": "After \"have\" comes \"hjulpet\"."
+    },
+    {
+      "prompt": "De ___ have været hjemme. Lyset var tændt. (must)",
+      "options": [
+        "bør",
+        "vil",
+        "må"
+      ],
+      "correct_index": 2,
+      "explanation": "A conclusion takes \"må\"."
+    },
+    {
+      "prompt": "Det ___ ikke have været ham. Han er i Spanien. (can't)",
+      "options": [
+        "kan",
+        "bør",
+        "skal"
+      ],
+      "correct_index": 0,
+      "explanation": "Impossible is \"kan ikke have\"."
+    },
+    {
+      "prompt": "Du ___ ikke at have købt gaver. (needn't)",
+      "options": [
+        "behøvede",
+        "kunne",
+        "skulle"
+      ],
+      "correct_index": 0,
+      "explanation": "Only \"behøve\" is followed by \"at\". The other two never are."
+    },
+    {
+      "prompt": "\"I should have known\" is ___.",
+      "options": [
+        "Jeg burde have vidst det",
+        "Jeg burde vide det",
+        "Jeg burde har vidst det"
+      ],
+      "correct_index": 0,
+      "explanation": "The plain \"have\" after \"burde\". Without \"have\" it is \"I ought to know\"."
+    },
+    {
+      "prompt": "\"You could have called\" is ___.",
+      "options": [
+        "Du kunne have ringet",
+        "Du har kunnet ringe",
+        "Du kunne har ringet"
+      ],
+      "correct_index": 0,
+      "explanation": "The plain \"have\" after \"kunne\"."
+    },
+    {
+      "prompt": "Hvem kan have ___ det?",
+      "options": [
+        "gjorde",
+        "gjort",
+        "gøre"
+      ],
+      "correct_index": 1,
+      "explanation": "After \"have\" comes \"gjort\"."
+    },
+    {
+      "prompt": "Vi skulle ___ kommet før.",
+      "options": [
+        "være",
+        "er",
+        "have"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Komme\" takes \"være\", and after \"skulle\" comes the plain form."
+    },
+    {
+      "prompt": "Jeg ___ gerne have set det. (would have liked to)",
+      "options": [
+        "havde",
+        "vil",
+        "ville"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Would\" is \"ville\"."
+    },
+    {
+      "prompt": "Han kan ikke ___ hørt os.",
+      "options": [
+        "haft",
+        "har",
+        "have"
+      ],
+      "correct_index": 2,
+      "explanation": "After a helper comes the plain \"have\"."
+    },
+    {
+      "prompt": "De må være ___ hjem.",
+      "options": [
+        "gik",
+        "gået",
+        "gå"
+      ],
+      "correct_index": 1,
+      "explanation": "After \"være\" comes \"gået\"."
+    },
+    {
+      "prompt": "Nogen ___ have taget min cykel. Den er væk. (must)",
+      "options": [
+        "bør",
+        "må",
+        "vil"
+      ],
+      "correct_index": 1,
+      "explanation": "A conclusion takes \"må\"."
+    },
+    {
+      "prompt": "Du skulle ikke have ___ så meget. (drunk)",
+      "options": [
+        "drukket",
+        "drikke",
+        "drak"
+      ],
+      "correct_index": 0,
+      "explanation": "After \"have\" comes \"drukket\"."
+    },
+    {
+      "prompt": "Brevet burde være ___ nu. (arrived)",
+      "options": [
+        "komme",
+        "kom",
+        "kommet"
+      ],
+      "correct_index": 2,
+      "explanation": "After \"være\" comes \"kommet\"."
+    }
+  ]
+}

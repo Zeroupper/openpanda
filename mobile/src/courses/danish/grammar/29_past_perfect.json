@@ -207,6 +207,46 @@
       ],
       "correct_index": 1,
       "explanation": "One step back: vil becomes ville."
+    },
+    {
+      "prompt": "Hun havde ___ hele natten og var træt. (worked)",
+      "options": [
+        "arbejde",
+        "arbejdede",
+        "arbejdet"
+      ],
+      "correct_index": 2,
+      "explanation": "After \"havde\" comes \"arbejdet\"."
+    },
+    {
+      "prompt": "De fortalte, at de ___ flyttet til Odense. (had moved)",
+      "options": [
+        "var",
+        "blev",
+        "er"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Flytte\" to a new place takes \"være\", and here it is before the past: \"var\"."
+    },
+    {
+      "prompt": "Han spurgte, om vi ___ sultne.",
+      "options": [
+        "har",
+        "er vi",
+        "var"
+      ],
+      "correct_index": 2,
+      "explanation": "He asked in the past, so \"var\". And the person comes before the verb."
+    },
+    {
+      "prompt": "Jeg kunne ikke betale, for jeg ___ glemt mine penge.",
+      "options": [
+        "har",
+        "havde",
+        "var"
+      ],
+      "correct_index": 1,
+      "explanation": "Before another past, and \"glemme\" takes \"have\"."
     }
   ]
 }

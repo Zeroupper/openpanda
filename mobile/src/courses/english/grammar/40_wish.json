@@ -1,0 +1,244 @@
+{
+  "id": "wish",
+  "title": "I wish / If only: bárcsak",
+  "subtitle": "Kívánság a jelenre, a múltra és másokra",
+  "level": "b2",
+  "sections": [
+    {
+      "heading": "Bárcsak most",
+      "body": "'wish' + egyszerű múlt. A 'be' helyén 'were' vagy 'was'.",
+      "examples": [
+        {
+          "target": "I wish I had more time.",
+          "known": "Bárcsak több időm lenne."
+        }
+      ]
+    },
+    {
+      "heading": "Bárcsak akkor",
+      "body": "'wish' + 'had' + harmadik alak.",
+      "examples": [
+        {
+          "target": "I wish I had told her.",
+          "known": "Bárcsak elmondtam volna neki."
+        }
+      ]
+    },
+    {
+      "heading": "Bárcsak valaki más",
+      "body": "'wish' + 'would', ha valaki viselkedése vagy egy helyzet bosszant. Képességről, lehetőségről 'could'.",
+      "examples": [
+        {
+          "target": "I wish you would listen.",
+          "known": "Bárcsak odafigyelnél."
+        },
+        {
+          "target": "I wish I could swim.",
+          "known": "Bárcsak tudnék úszni."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "I wish I ___ more money. (most)",
+      "options": [
+        "have",
+        "had",
+        "would have"
+      ],
+      "correct_index": 1,
+      "explanation": "Mostani kívánság: egyszerű múlt."
+    },
+    {
+      "prompt": "I wish I ___ to her yesterday.",
+      "options": [
+        "would speak",
+        "spoke",
+        "had spoken"
+      ],
+      "correct_index": 2,
+      "explanation": "Múltra vonatkozó kívánság: 'had' + harmadik alak."
+    },
+    {
+      "prompt": "I wish it ___ raining. It's so annoying!",
+      "options": [
+        "would stop",
+        "stops",
+        "will stop"
+      ],
+      "correct_index": 0,
+      "explanation": "Bosszantó helyzet, változást várunk: 'would'."
+    },
+    {
+      "prompt": "I wish I ___ play the piano.",
+      "options": [
+        "can",
+        "could",
+        "would"
+      ],
+      "correct_index": 1,
+      "explanation": "Magunkról, képesség: 'could'."
+    },
+    {
+      "prompt": "If only I ___ taller!",
+      "options": [
+        "would be",
+        "am",
+        "were"
+      ],
+      "correct_index": 2,
+      "explanation": "Mostani kívánság: múlt idő, 'would be' nem jó állapotra."
+    },
+    {
+      "prompt": "If only we ___ earlier! We missed the start.",
+      "options": [
+        "would leave",
+        "left",
+        "had left"
+      ],
+      "correct_index": 2,
+      "explanation": "Már elkéstünk: 'had' + harmadik alak."
+    },
+    {
+      "prompt": "She wishes she ___ in a city. She hates the village.",
+      "options": [
+        "lives",
+        "lived",
+        "will live"
+      ],
+      "correct_index": 1,
+      "explanation": "Mostani kívánság: egyszerű múlt."
+    },
+    {
+      "prompt": "I wish you ___ smoking. It's bad for you.",
+      "options": [
+        "will stop",
+        "stop",
+        "would stop"
+      ],
+      "correct_index": 2,
+      "explanation": "Mások viselkedése: 'would'."
+    },
+    {
+      "prompt": "He wishes he ___ that car. It was a mistake.",
+      "options": [
+        "hadn't bought",
+        "wouldn't buy",
+        "didn't buy"
+      ],
+      "correct_index": 0,
+      "explanation": "Múltbeli hiba: 'hadn't' + harmadik alak."
+    },
+    {
+      "prompt": "I wish I ___ the answer, but I don't.",
+      "options": [
+        "know",
+        "knew",
+        "would know"
+      ],
+      "correct_index": 1,
+      "explanation": "Mostani kívánság: egyszerű múlt."
+    },
+    {
+      "prompt": "I wish you ___ here with me now.",
+      "options": [
+        "would be",
+        "are",
+        "were"
+      ],
+      "correct_index": 2,
+      "explanation": "Mostani állapot: múlt idő."
+    },
+    {
+      "prompt": "Do you ever wish you ___ rich?",
+      "options": [
+        "were",
+        "will be",
+        "are"
+      ],
+      "correct_index": 0,
+      "explanation": "Mostani kívánság: múlt idő."
+    },
+    {
+      "prompt": "I wish I ___ have to work today.",
+      "options": [
+        "didn't",
+        "won't",
+        "don't"
+      ],
+      "correct_index": 0,
+      "explanation": "Mostani kívánság: egyszerű múlt."
+    },
+    {
+      "prompt": "I wish they ___ me the truth last week.",
+      "options": [
+        "told",
+        "had told",
+        "would tell"
+      ],
+      "correct_index": 1,
+      "explanation": "'last week' múltbeli: 'had' + harmadik alak."
+    },
+    {
+      "prompt": "If only he ___ me! I'm waiting for his call.",
+      "options": [
+        "calls",
+        "will call",
+        "would call"
+      ],
+      "correct_index": 2,
+      "explanation": "Mástól várunk valamit: 'would'."
+    },
+    {
+      "prompt": "I wish I ___ so much at dinner last night. I feel sick.",
+      "options": [
+        "didn't eat",
+        "hadn't eaten",
+        "wouldn't eat"
+      ],
+      "correct_index": 1,
+      "explanation": "Már megtörtént: 'hadn't' + harmadik alak."
+    },
+    {
+      "prompt": "I ___ you a happy birthday!",
+      "options": [
+        "hope",
+        "wish",
+        "want"
+      ],
+      "correct_index": 1,
+      "explanation": "Jókívánság két tárggyal: 'wish you a ...'."
+    },
+    {
+      "prompt": "I ___ you feel better soon.",
+      "options": [
+        "want",
+        "wish",
+        "hope"
+      ],
+      "correct_index": 2,
+      "explanation": "Valós, lehetséges jövő: 'hope'. A 'wish' után nem állhat 'feel'."
+    },
+    {
+      "prompt": "A 'Bárcsak itt lennél' angolul: ___.",
+      "options": [
+        "I wish you are here",
+        "I wish you were here",
+        "I wish you will be here"
+      ],
+      "correct_index": 1,
+      "explanation": "Mostani kívánság: múlt idő."
+    },
+    {
+      "prompt": "A 'Bárcsak ne mondtam volna' angolul: ___.",
+      "options": [
+        "I wish I hadn't said it",
+        "I wish I wouldn't say it",
+        "I wish I didn't say it"
+      ],
+      "correct_index": 0,
+      "explanation": "Múltra vonatkozó kívánság: 'hadn't' + harmadik alak."
+    }
+  ]
+}

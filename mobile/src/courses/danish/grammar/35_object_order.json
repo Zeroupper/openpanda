@@ -1,0 +1,272 @@
+{
+  "id": "object_order",
+  "title": "Jeg gav ham den ikke",
+  "subtitle": "Two objects, and where \"ikke\" goes",
+  "level": "b2",
+  "sections": [
+    {
+      "heading": "The person first",
+      "body": "Without a small word the person comes before the thing. With \"til\" the thing comes first.",
+      "examples": [
+        {
+          "target": "Jeg gav min bror en bog.",
+          "known": "I gave my brother a book."
+        },
+        {
+          "target": "Jeg gav en bog til min bror.",
+          "known": "I gave a book to my brother."
+        }
+      ]
+    },
+    {
+      "heading": "Short words jump in front of \"ikke\"",
+      "body": "With one verb, words like \"ham\", \"den\" and \"sig\" go in front of \"ikke\". A noun stays behind it.",
+      "examples": [
+        {
+          "target": "Jeg fandt den ikke.",
+          "known": "I did not find it."
+        },
+        {
+          "target": "Jeg fandt ikke nøglen.",
+          "known": "I did not find the key."
+        },
+        {
+          "target": "Jeg gav ham den ikke.",
+          "known": "I did not give it to him."
+        }
+      ]
+    },
+    {
+      "heading": "With two verbs they stay",
+      "body": "After \"har\", \"kan\" or \"vil\" the pronoun stays behind the second verb.",
+      "examples": [
+        {
+          "target": "Jeg har ikke set ham.",
+          "known": "I have not seen him."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "Jeg gav ___. (my brother a book)",
+      "options": [
+        "en bog min bror",
+        "min bror en bog",
+        "til min bror en bog"
+      ],
+      "correct_index": 1,
+      "explanation": "The person first, then the thing, and no \"til\"."
+    },
+    {
+      "prompt": "Jeg gav en bog ___.",
+      "options": [
+        "min bror til",
+        "min bror",
+        "til min bror"
+      ],
+      "correct_index": 2,
+      "explanation": "When the thing comes first, the person needs \"til\" in front."
+    },
+    {
+      "prompt": "Bogen? Jeg fandt ___. (did not find it)",
+      "options": [
+        "ikke den",
+        "den ikke",
+        "ikke"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Den\" is short and jumps in front of \"ikke\". It cannot be left out."
+    },
+    {
+      "prompt": "Jeg fandt ___. (not the key)",
+      "options": [
+        "ikke nøglen",
+        "ikke den nøglen",
+        "nøglen ikke"
+      ],
+      "correct_index": 0,
+      "explanation": "A noun stays behind \"ikke\". Only pronouns jump."
+    },
+    {
+      "prompt": "Jeg har ___. (not seen him)",
+      "options": [
+        "ikke set ham",
+        "ham ikke set",
+        "set ham ikke"
+      ],
+      "correct_index": 0,
+      "explanation": "With two verbs \"ham\" stays behind the second one."
+    },
+    {
+      "prompt": "Hun gav ___. (him the money)",
+      "options": [
+        "pengene ham",
+        "ham pengene",
+        "til ham pengene"
+      ],
+      "correct_index": 1,
+      "explanation": "The person first, then the thing, and no \"til\"."
+    },
+    {
+      "prompt": "Bilen? Jeg solgte ___. (to him)",
+      "options": [
+        "den ham",
+        "ham den",
+        "til ham den"
+      ],
+      "correct_index": 1,
+      "explanation": "Two pronouns: the person comes first."
+    },
+    {
+      "prompt": "Nøglerne? Jeg gav ___. (not to her)",
+      "options": [
+        "dem hende ikke",
+        "ikke hende dem",
+        "hende dem ikke"
+      ],
+      "correct_index": 2,
+      "explanation": "Both pronouns jump in front of \"ikke\", the person first."
+    },
+    {
+      "prompt": "Jeg gav ___. (her, but not the key)",
+      "options": [
+        "nøglen hende ikke",
+        "hende nøglen ikke",
+        "hende ikke nøglen"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Hende\" jumps in front of \"ikke\", the noun stays behind it."
+    },
+    {
+      "prompt": "Kan du sende ___? (me the bill)",
+      "options": [
+        "til mig regningen",
+        "regningen mig",
+        "mig regningen"
+      ],
+      "correct_index": 2,
+      "explanation": "The person first, then the thing."
+    },
+    {
+      "prompt": "Jeg tror, at hun ___. (does not know him)",
+      "options": [
+        "ikke ham kender",
+        "kender ham ikke",
+        "ikke kender ham"
+      ],
+      "correct_index": 2,
+      "explanation": "After \"at\" the word \"ikke\" stands before the verb, so nothing jumps."
+    },
+    {
+      "prompt": "Han viste ___ billederne. (us)",
+      "options": [
+        "vores",
+        "til os",
+        "os"
+      ],
+      "correct_index": 2,
+      "explanation": "The person comes first here, so there is no \"til\"."
+    },
+    {
+      "prompt": "Han sendte billederne ___. (us)",
+      "options": [
+        "os til",
+        "os",
+        "til os"
+      ],
+      "correct_index": 2,
+      "explanation": "The thing comes first, so the person needs \"til\"."
+    },
+    {
+      "prompt": "Vi skyndte ___. (did not hurry)",
+      "options": [
+        "ikke os",
+        "os ikke",
+        "ikke vi"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Os\" belongs to \"skynde sig\" and jumps in front of \"ikke\"."
+    },
+    {
+      "prompt": "Jeg glæder ___ til mødet. (do not look forward)",
+      "options": [
+        "ikke mig",
+        "mig ikke",
+        "ikke"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Mig\" belongs to the verb, and goes in front of \"ikke\"."
+    },
+    {
+      "prompt": "Hun satte ___ ned. (did not sit down)",
+      "options": [
+        "ikke sig",
+        "sig ikke",
+        "ikke hende"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Sig\" is short and jumps in front of \"ikke\"."
+    },
+    {
+      "prompt": "Har du ___? (told her it)",
+      "options": [
+        "hende fortalt det",
+        "fortalt det hende",
+        "fortalt hende det"
+      ],
+      "correct_index": 2,
+      "explanation": "Two verbs: both stay behind \"fortalt\", the person first."
+    },
+    {
+      "prompt": "Jeg lånte ___. (my cousin the bike)",
+      "options": [
+        "til min kusine cyklen",
+        "cyklen min kusine",
+        "min kusine cyklen"
+      ],
+      "correct_index": 2,
+      "explanation": "The person first, then the thing, and no \"til\"."
+    },
+    {
+      "prompt": "Derfor gav han ___ ikke. (me it)",
+      "options": [
+        "mig den",
+        "til mig den",
+        "den mig"
+      ],
+      "correct_index": 0,
+      "explanation": "Two pronouns: the person comes first."
+    },
+    {
+      "prompt": "Jeg har aldrig ___. (shown her the letter)",
+      "options": [
+        "vist brevet hende",
+        "hende vist brevet",
+        "vist hende brevet"
+      ],
+      "correct_index": 2,
+      "explanation": "Behind the second verb, the person first."
+    },
+    {
+      "prompt": "Jeg læste ___. (not the whole letter)",
+      "options": [
+        "ikke hele brevet",
+        "hele ikke brevet",
+        "hele brevet ikke"
+      ],
+      "correct_index": 0,
+      "explanation": "A noun with its words stays behind \"ikke\"."
+    },
+    {
+      "prompt": "Vi købte ___. (the children an ice cream)",
+      "options": [
+        "til børnene en is",
+        "en is børnene",
+        "børnene en is"
+      ],
+      "correct_index": 2,
+      "explanation": "The person first, then the thing."
+    }
+  ]
+}

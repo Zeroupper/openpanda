@@ -197,6 +197,66 @@
       ],
       "correct_index": 2,
       "explanation": "Nobody in particular: \"se\" and the singular."
+    },
+    {
+      "prompt": "Aquí no se ___ fumar. (may)",
+      "options": [
+        "puedo",
+        "pueden",
+        "puede"
+      ],
+      "correct_index": 2,
+      "explanation": "People in general: \"se puede\"."
+    },
+    {
+      "prompt": "Se ___ coches. (are sold)",
+      "options": [
+        "vendemos",
+        "venden",
+        "vendo"
+      ],
+      "correct_index": 1,
+      "explanation": "Several cars: \"venden\"."
+    },
+    {
+      "prompt": "Se me ___ el teléfono. (broke on me)",
+      "options": [
+        "rompí",
+        "rompieron",
+        "rompió"
+      ],
+      "correct_index": 2,
+      "explanation": "One phone: \"rompió\"."
+    },
+    {
+      "prompt": "La casa ___ construida en 1950.",
+      "options": [
+        "se fue",
+        "fue",
+        "fueron"
+      ],
+      "correct_index": 1,
+      "explanation": "Ser + -do: one house, \"fue\"."
+    },
+    {
+      "prompt": "En España se ___ tarde. (one eats dinner)",
+      "options": [
+        "ceno",
+        "cenar",
+        "cena"
+      ],
+      "correct_index": 2,
+      "explanation": "People in general: \"se cena\"."
+    },
+    {
+      "prompt": "Las cartas fueron ___ ayer. (sent)",
+      "options": [
+        "enviadas",
+        "enviados",
+        "enviado"
+      ],
+      "correct_index": 0,
+      "explanation": "It agrees with \"cartas\": feminine and several."
     }
   ]
 }

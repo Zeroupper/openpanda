@@ -1,0 +1,252 @@
+{
+  "id": "impersonal_passive",
+  "title": "Der arbejdes, det forventes",
+  "subtitle": "The passive of rules, news and offices",
+  "level": "c1",
+  "sections": [
+    {
+      "heading": "Nobody is named",
+      "body": "\"Der\" plus -s says that people do it, without saying who.",
+      "examples": [
+        {
+          "target": "Der arbejdes på sagen.",
+          "known": "The case is being worked on."
+        },
+        {
+          "target": "Der blev danset hele natten.",
+          "known": "There was dancing all night."
+        }
+      ]
+    },
+    {
+      "heading": "It is said, he is said",
+      "body": "Both ways are used: \"det siges, at\" and \"han siges at\".",
+      "examples": [
+        {
+          "target": "Det siges, at han er rig.",
+          "known": "It is said that he is rich."
+        },
+        {
+          "target": "Han siges at være rig.",
+          "known": "He is said to be rich."
+        }
+      ]
+    },
+    {
+      "heading": "-s or blive",
+      "body": "-s for rules, habits and after \"skal\", \"kan\", \"må\". \"Blive\" mostly for a single event and after \"at\".",
+      "examples": [
+        {
+          "target": "Reglerne skal overholdes.",
+          "known": "The rules must be kept."
+        },
+        {
+          "target": "Ingen kan lide at blive grinet ad.",
+          "known": "Nobody likes being laughed at."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "Der ___ hårdt på sagen. (people are working)",
+      "options": [
+        "arbejde",
+        "arbejder",
+        "arbejdes"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Der\" with nobody named takes -s."
+    },
+    {
+      "prompt": "Det ___, at priserne stiger. (is expected)",
+      "options": [
+        "forventes",
+        "forvente",
+        "forventer"
+      ],
+      "correct_index": 0,
+      "explanation": "Nobody is named, so the verb takes -s."
+    },
+    {
+      "prompt": "Han ___ at være rig. (is said)",
+      "options": [
+        "siger",
+        "siges",
+        "sige"
+      ],
+      "correct_index": 1,
+      "explanation": "Others say it about him: -s. \"Siger\" would be he himself."
+    },
+    {
+      "prompt": "Der ___ ikke meget om det. (people don't talk)",
+      "options": [
+        "taler",
+        "tales",
+        "tale"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Der\" with nobody named takes -s."
+    },
+    {
+      "prompt": "Rygning ___ ikke her. (is not allowed)",
+      "options": [
+        "tillader",
+        "tillades",
+        "tillade"
+      ],
+      "correct_index": 1,
+      "explanation": "Smoking doesn't allow anything itself, so the verb takes -s."
+    },
+    {
+      "prompt": "Reglerne skal ___. (be kept)",
+      "options": [
+        "overholdes",
+        "overholdt",
+        "overholder"
+      ],
+      "correct_index": 0,
+      "explanation": "After \"skal\" the plain form with -s."
+    },
+    {
+      "prompt": "Ulykken ___ af en lastbil i går. (was caused)",
+      "options": [
+        "forårsager",
+        "blev forårsaget",
+        "bliver forårsage"
+      ],
+      "correct_index": 1,
+      "explanation": "A single event in the past: \"blev\" plus the finished form."
+    },
+    {
+      "prompt": "Ingen kan lide at ___ grinet ad.",
+      "options": [
+        "blev",
+        "bliver",
+        "blive"
+      ],
+      "correct_index": 2,
+      "explanation": "After \"at\" comes the plain \"blive\"."
+    },
+    {
+      "prompt": "Det ___ ofte, at danskere er glade. (it is claimed)",
+      "options": [
+        "påstås",
+        "påstå",
+        "påstår"
+      ],
+      "correct_index": 0,
+      "explanation": "Nobody is named, so -s."
+    },
+    {
+      "prompt": "Medicinen ___ to gange om dagen. (is to be taken)",
+      "options": [
+        "taget",
+        "tager",
+        "tages"
+      ],
+      "correct_index": 2,
+      "explanation": "Instructions take -s."
+    },
+    {
+      "prompt": "Hun menes at ___ rejst til Sverige.",
+      "options": [
+        "være",
+        "har",
+        "er"
+      ],
+      "correct_index": 0,
+      "explanation": "She has gone: er rejst. After \"at\" that becomes \"være rejst\"."
+    },
+    {
+      "prompt": "Der blev ___ hele natten. (people danced)",
+      "options": [
+        "dansede",
+        "danset",
+        "danse"
+      ],
+      "correct_index": 1,
+      "explanation": "After \"blev\" comes the form after \"har\"."
+    },
+    {
+      "prompt": "Billetter kan ___ på nettet. (be bought)",
+      "options": [
+        "køber",
+        "købe",
+        "købes"
+      ],
+      "correct_index": 2,
+      "explanation": "After \"kan\" the plain form with -s."
+    },
+    {
+      "prompt": "Sagen ventes ___ afsluttet i maj.",
+      "options": [
+        "bliver",
+        "blive",
+        "at blive"
+      ],
+      "correct_index": 2,
+      "explanation": "After \"ventes\" comes \"at\" plus the plain verb."
+    },
+    {
+      "prompt": "Der ___ banket på døren. (there was a knock)",
+      "options": [
+        "blev",
+        "har",
+        "er at"
+      ],
+      "correct_index": 0,
+      "explanation": "A single event: \"der blev\" plus the finished form."
+    },
+    {
+      "prompt": "Det må ___, at han ikke vidste det. (be assumed)",
+      "options": [
+        "antages",
+        "antaget",
+        "antager"
+      ],
+      "correct_index": 0,
+      "explanation": "After \"må\" the plain form with -s."
+    },
+    {
+      "prompt": "Vejen ___ lukket af politiet i morges.",
+      "options": [
+        "har",
+        "bliver",
+        "blev"
+      ],
+      "correct_index": 2,
+      "explanation": "A single event this morning: \"blev\"."
+    },
+    {
+      "prompt": "Øl ___ ikke til børn under 16. (is not sold)",
+      "options": [
+        "sælges",
+        "solgt",
+        "sælger"
+      ],
+      "correct_index": 0,
+      "explanation": "A rule takes -s."
+    },
+    {
+      "prompt": "Det kan ikke ___. (be denied)",
+      "options": [
+        "benægter",
+        "benægtes",
+        "benægtet"
+      ],
+      "correct_index": 1,
+      "explanation": "After \"kan\" the plain form with -s."
+    },
+    {
+      "prompt": "\"She is thought to be in Norway\" is ___.",
+      "options": [
+        "Hun menes er i Norge",
+        "Hun mener at være i Norge",
+        "Hun menes at være i Norge"
+      ],
+      "correct_index": 2,
+      "explanation": "Others think it: -s, and then \"at\" plus the plain verb."
+    }
+  ]
+}

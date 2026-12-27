@@ -197,6 +197,66 @@
       ],
       "correct_index": 1,
       "explanation": "\"Ustedes\" takes the same form as \"they\": son."
+    },
+    {
+      "prompt": "Mi casa ___ blanca.",
+      "options": [
+        "están",
+        "es",
+        "son"
+      ],
+      "correct_index": 1,
+      "explanation": "What something is like by nature takes \"ser\", and one house takes \"es\"."
+    },
+    {
+      "prompt": "Tú y yo ___ amigos.",
+      "options": [
+        "son",
+        "somos",
+        "sois"
+      ],
+      "correct_index": 1,
+      "explanation": "You and I is \"we\": \"somos\"."
+    },
+    {
+      "prompt": "Las flores ___ para mi madre.",
+      "options": [
+        "es",
+        "son",
+        "somos"
+      ],
+      "correct_index": 1,
+      "explanation": "Several flowers: \"son\"."
+    },
+    {
+      "prompt": "¿Qué hora ___?",
+      "options": [
+        "son",
+        "es",
+        "está"
+      ],
+      "correct_index": 1,
+      "explanation": "The question is always \"¿Qué hora es?\"."
+    },
+    {
+      "prompt": "Yo ___ profesor de música.",
+      "options": [
+        "soy",
+        "estoy",
+        "es"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Yo\" with a job is \"soy\"."
+    },
+    {
+      "prompt": "¿Quién ___ tu profesora?",
+      "options": [
+        "está",
+        "eres",
+        "es"
+      ],
+      "correct_index": 2,
+      "explanation": "Who somebody is takes \"ser\": \"es\"."
     }
   ]
 }

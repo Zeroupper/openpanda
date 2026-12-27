@@ -189,6 +189,66 @@
       ],
       "correct_index": 1,
       "explanation": "\"Haber\" is \"hemos\" with \"we\"."
+    },
+    {
+      "prompt": "¿Has ___ el libro? (read)",
+      "options": [
+        "leer",
+        "leyó",
+        "leído"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Haber\" plus -ído: leído."
+    },
+    {
+      "prompt": "Mi hijo ha ___ la mano en agua fría. (put)",
+      "options": [
+        "puesto",
+        "puso",
+        "ponido"
+      ],
+      "correct_index": 0,
+      "explanation": "Poner is irregular: \"puesto\"."
+    },
+    {
+      "prompt": "Ustedes ___ comido muy poco.",
+      "options": [
+        "ha",
+        "han",
+        "hemos"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Ustedes\" takes \"han\"."
+    },
+    {
+      "prompt": "Yo no lo he ___. (seen)",
+      "options": [
+        "veído",
+        "visto",
+        "vi"
+      ],
+      "correct_index": 1,
+      "explanation": "Ver is irregular: \"visto\"."
+    },
+    {
+      "prompt": "El tren ha ___. (left)",
+      "options": [
+        "saliendo",
+        "salió",
+        "salido"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Haber\" plus -ido."
+    },
+    {
+      "prompt": "Siempre ___ vivido aquí. (I have)",
+      "options": [
+        "ha",
+        "he",
+        "tengo"
+      ],
+      "correct_index": 1,
+      "explanation": "Have is \"haber\" here, not \"tener\"."
     }
   ]
 }

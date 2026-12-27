@@ -1,0 +1,254 @@
+{
+  "id": "limiting",
+  "title": "Næppe, ikke engang, først",
+  "subtitle": "Hardly, not even, not until",
+  "level": "c1",
+  "sections": [
+    {
+      "heading": "Hardly and barely",
+      "body": "\"Næppe\" is probably not. \"Knap\" is only just. \"Næsten ikke\" is almost not.",
+      "examples": [
+        {
+          "target": "Han kommer næppe.",
+          "known": "He is unlikely to come."
+        }
+      ]
+    },
+    {
+      "heading": "Not even, not either",
+      "body": "\"Ikke engang\" and the formal \"end ikke\". \"Heller ikke\" is not either.",
+      "examples": [
+        {
+          "target": "Hun sagde ikke engang farvel.",
+          "known": "She did not even say goodbye."
+        },
+        {
+          "target": "Det kan jeg heller ikke.",
+          "known": "I can't either."
+        }
+      ]
+    },
+    {
+      "heading": "Først or kun",
+      "body": "\"Først\" is not until, \"kun\" is only.",
+      "examples": [
+        {
+          "target": "Vi kom først hjem klokken tre.",
+          "known": "We did not get home until three."
+        }
+      ]
+    },
+    {
+      "heading": "In front, the verb comes next",
+      "body": "Like any other word that starts the sentence.",
+      "examples": [
+        {
+          "target": "Knap var vi ude, før det regnede.",
+          "known": "We were hardly outside when it rained."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "Han kommer ___. Han er syg. (is unlikely to)",
+      "options": [
+        "først",
+        "engang",
+        "næppe"
+      ],
+      "correct_index": 2,
+      "explanation": "Probably not is \"næppe\"."
+    },
+    {
+      "prompt": "Hun sagde ikke ___ farvel. (even)",
+      "options": [
+        "også",
+        "endda",
+        "engang"
+      ],
+      "correct_index": 2,
+      "explanation": "Not even is \"ikke engang\"."
+    },
+    {
+      "prompt": "Jeg har heller ___ set den. (not either)",
+      "options": [
+        "noget",
+        "ikke",
+        "kun"
+      ],
+      "correct_index": 1,
+      "explanation": "Not either is \"heller ikke\"."
+    },
+    {
+      "prompt": "Vi kom ___ hjem klokken tre. (not until)",
+      "options": [
+        "kun",
+        "først",
+        "næppe"
+      ],
+      "correct_index": 1,
+      "explanation": "Not until is \"først\"."
+    },
+    {
+      "prompt": "___ havde jeg lagt mig, før telefonen ringede. (hardly)",
+      "options": [
+        "Kun",
+        "Knap",
+        "Engang"
+      ],
+      "correct_index": 1,
+      "explanation": "Hardly ... when is \"knap ... før\"."
+    },
+    {
+      "prompt": "Knap ___, før det regnede. (were we outside)",
+      "options": [
+        "vi ude var",
+        "vi var ude",
+        "var vi ude"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Knap\" is the first part, so the verb comes next."
+    },
+    {
+      "prompt": "Jeg kan ikke svømme, og det kan han ___.",
+      "options": [
+        "heller ikke",
+        "ikke også",
+        "også ikke"
+      ],
+      "correct_index": 0,
+      "explanation": "Not either is \"heller ikke\", never \"også ikke\"."
+    },
+    {
+      "prompt": "___ ikke hans mor vidste det. (not even)",
+      "options": [
+        "End",
+        "Også",
+        "Engang"
+      ],
+      "correct_index": 0,
+      "explanation": "The formal way to start is \"end ikke\"."
+    },
+    {
+      "prompt": "Han har ___ to børn, ikke tre. (only)",
+      "options": [
+        "først",
+        "kun",
+        "næppe"
+      ],
+      "correct_index": 1,
+      "explanation": "Only is \"kun\"."
+    },
+    {
+      "prompt": "Det er ___ fra sikkert. (far)",
+      "options": [
+        "fjernt",
+        "langt",
+        "væk"
+      ],
+      "correct_index": 1,
+      "explanation": "Far from is \"langt fra\"."
+    },
+    {
+      "prompt": "Hun hverken ringede ___ skrev.",
+      "options": [
+        "heller",
+        "og",
+        "eller"
+      ],
+      "correct_index": 2,
+      "explanation": "Neither ... nor is \"hverken ... eller\"."
+    },
+    {
+      "prompt": "Han er alt andet ___ dum. (anything but)",
+      "options": [
+        "som",
+        "end",
+        "uden"
+      ],
+      "correct_index": 1,
+      "explanation": "Anything but is \"alt andet end\"."
+    },
+    {
+      "prompt": "Jeg har ___ noget tilbage. (hardly)",
+      "options": [
+        "næppe ikke",
+        "næsten ikke",
+        "kun ikke"
+      ],
+      "correct_index": 1,
+      "explanation": "Hardly anything is \"næsten ikke noget\". \"Næppe\" is negative on its own."
+    },
+    {
+      "prompt": "Først i dag ___ sandheden. (did I hear)",
+      "options": [
+        "jeg hørte",
+        "hørte jeg",
+        "har hørt jeg"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Først i dag\" is the first part, so the verb comes next."
+    },
+    {
+      "prompt": "Ikke alene ___, men det regnede også. (was it windy)",
+      "options": [
+        "det blæste",
+        "blæste det",
+        "blæse det"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Ikke alene\" is the first part, so the verb comes next."
+    },
+    {
+      "prompt": "Hun nåede kun ___ toget. (just)",
+      "options": [
+        "engang",
+        "lige",
+        "heller"
+      ],
+      "correct_index": 1,
+      "explanation": "Only just is \"kun lige\"."
+    },
+    {
+      "prompt": "\"I haven't even eaten\" is ___.",
+      "options": [
+        "Jeg har engang ikke spist",
+        "Jeg har ikke selv spist",
+        "Jeg har ikke engang spist"
+      ],
+      "correct_index": 2,
+      "explanation": "Not even is \"ikke engang\". \"Ikke selv\" is not personally."
+    },
+    {
+      "prompt": "Jeg kan ikke lide fisk. – ___ jeg. (me neither)",
+      "options": [
+        "Ikke også",
+        "Også ikke",
+        "Heller ikke"
+      ],
+      "correct_index": 2,
+      "explanation": "Me neither is \"heller ikke jeg\"."
+    },
+    {
+      "prompt": "Det sker kun ___. (rarely)",
+      "options": [
+        "næppe",
+        "sjældent",
+        "aldrig"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Kun\" goes with \"sjældent\". The other two are negative on their own."
+    },
+    {
+      "prompt": "Han sagde ikke så ___ som et ord. (much)",
+      "options": [
+        "mange",
+        "meget",
+        "lidt"
+      ],
+      "correct_index": 1,
+      "explanation": "Not so much as is \"ikke så meget som\"."
+    }
+  ]
+}

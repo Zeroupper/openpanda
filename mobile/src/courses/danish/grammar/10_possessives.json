@@ -231,6 +231,36 @@
       ],
       "correct_index": 1,
       "explanation": "\"Our\" never changes: vores."
+    },
+    {
+      "prompt": "Hvor er ___ jakke? (my)",
+      "options": [
+        "mine",
+        "mit",
+        "min"
+      ],
+      "correct_index": 2,
+      "explanation": "En jakke, so \"min\"."
+    },
+    {
+      "prompt": "Børnene og ___ lærer. (their)",
+      "options": [
+        "dere",
+        "sin",
+        "deres"
+      ],
+      "correct_index": 2,
+      "explanation": "Their is \"deres\" and never changes."
+    },
+    {
+      "prompt": "\"My brother's car\" is ___.",
+      "options": [
+        "min brors bil",
+        "bil af min bror",
+        "min bror's bil"
+      ],
+      "correct_index": 0,
+      "explanation": "Danish adds -s without the little mark."
     }
   ]
 }

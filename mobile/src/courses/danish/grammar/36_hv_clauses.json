@@ -1,0 +1,262 @@
+{
+  "id": "hv_clauses",
+  "title": "Hvem der ringede",
+  "subtitle": "Questions inside a sentence",
+  "level": "b2",
+  "sections": [
+    {
+      "heading": "The order of a statement",
+      "body": "Inside a sentence the person comes before the verb, and \"ikke\" before the verb.",
+      "examples": [
+        {
+          "target": "Jeg ved ikke, hvor han bor.",
+          "known": "I do not know where he lives."
+        },
+        {
+          "target": "Jeg ved, hvorfor han ikke ringer.",
+          "known": "I know why he is not calling."
+        }
+      ]
+    },
+    {
+      "heading": "Add \"der\" when nobody else does it",
+      "body": "If the question word itself does the action, \"der\" follows it.",
+      "examples": [
+        {
+          "target": "Jeg ved ikke, hvem der ringede.",
+          "known": "I do not know who called."
+        },
+        {
+          "target": "Jeg ved ikke, hvem du ringede til.",
+          "known": "I do not know who you called."
+        },
+        {
+          "target": "Hvad skete der? Jeg ved, hvad der skete.",
+          "known": "What happened? I know what happened."
+        }
+      ]
+    },
+    {
+      "heading": "\"Om\" is whether",
+      "body": "Never \"hvis\" when there is a question behind it.",
+      "examples": [
+        {
+          "target": "Spørg, om han kommer.",
+          "known": "Ask if he is coming."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "Jeg ved ikke, hvem ___ ringede.",
+      "options": [
+        "han",
+        "som",
+        "der"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Hvem\" is the one who called, so \"der\" follows. \"Som\" does not follow a question word."
+    },
+    {
+      "prompt": "Jeg ved ikke, hvem ___ ringede til. (you)",
+      "options": [
+        "der",
+        "du",
+        "der du"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Du\" does the calling, so there is no \"der\"."
+    },
+    {
+      "prompt": "Ved du, hvad ___ skete?",
+      "options": [
+        "der",
+        "det",
+        "som"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Hvad\" itself is what happened, so \"der\" follows."
+    },
+    {
+      "prompt": "Ved du, hvad ___ sagde? (he)",
+      "options": [
+        "der",
+        "han",
+        "der han"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Han\" does the saying, so there is no \"der\"."
+    },
+    {
+      "prompt": "Kan du sige mig, hvor ___?",
+      "options": [
+        "stationen er",
+        "der er stationen",
+        "er stationen"
+      ],
+      "correct_index": 0,
+      "explanation": "Inside a sentence the verb comes after the person or thing."
+    },
+    {
+      "prompt": "Jeg forstår ikke, hvorfor han ___.",
+      "options": [
+        "ikke ringer",
+        "ikke ringe",
+        "ringer ikke"
+      ],
+      "correct_index": 0,
+      "explanation": "Inside a sentence \"ikke\" stands before the verb, which keeps its -r."
+    },
+    {
+      "prompt": "Fortæl mig, hvad der ___.",
+      "options": [
+        "er galt",
+        "det er galt",
+        "galt er det"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Der\" is already the subject, and the verb follows it."
+    },
+    {
+      "prompt": "Hun spurgte, hvilken bus ___ kører til Aarhus.",
+      "options": [
+        "hvad",
+        "den",
+        "der"
+      ],
+      "correct_index": 2,
+      "explanation": "The bus itself does the driving, so \"der\" follows."
+    },
+    {
+      "prompt": "Hun spurgte, hvilken bus ___. (we should take)",
+      "options": [
+        "vi skulle tage",
+        "der vi skulle tage",
+        "skulle vi tage"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Vi\" is the subject: before the verb, and without \"der\"."
+    },
+    {
+      "prompt": "Det er uklart, hvor mange der ___.",
+      "options": [
+        "kommer",
+        "at komme",
+        "de kommer"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Der\" is the subject, so no \"de\", and the verb is in the present."
+    },
+    {
+      "prompt": "Jeg er ikke sikker på, ___ det passer. (whether)",
+      "options": [
+        "der",
+        "hvis",
+        "om"
+      ],
+      "correct_index": 2,
+      "explanation": "A hidden yes-or-no question takes \"om\". \"Hvis\" is only the \"if\" of conditions, or whose."
+    },
+    {
+      "prompt": "Spørg ham, ___.",
+      "options": [
+        "når kommer han",
+        "hvornår kommer han",
+        "hvornår han kommer"
+      ],
+      "correct_index": 2,
+      "explanation": "A question inside a sentence: \"hvornår\", then the person, then the verb."
+    },
+    {
+      "prompt": "Ingen ved, hvem der ___ vinduet.",
+      "options": [
+        "han har knust",
+        "knust",
+        "har knust"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Der\" is the subject and the verb needs its \"har\"."
+    },
+    {
+      "prompt": "Jeg kan ikke huske, hvad filmen ___.",
+      "options": [
+        "hedder den",
+        "hedder",
+        "der hedder"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Filmen\" is the subject, so nothing else is added."
+    },
+    {
+      "prompt": "\"I don't know who she is\" is ___.",
+      "options": [
+        "Jeg ved ikke, hvem er hun",
+        "Jeg ved ikke, hvem hun er",
+        "Jeg ved ikke, hvem der hun er"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Hun\" is the subject: before the verb, and without \"der\"."
+    },
+    {
+      "prompt": "\"Tell me what happened\" is ___.",
+      "options": [
+        "Fortæl mig, hvad der skete",
+        "Fortæl mig, hvad skete der",
+        "Fortæl mig, hvad skete"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Der\" stands between \"hvad\" and the verb."
+    },
+    {
+      "prompt": "Vi diskuterede, hvem ___ skulle betale. (who was to pay)",
+      "options": [
+        "der",
+        "at",
+        "den"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Hvem\" is the one paying, so \"der\" follows."
+    },
+    {
+      "prompt": "Hun vil vide, hvor længe ___ her.",
+      "options": [
+        "vi har boet",
+        "der har vi boet",
+        "har vi boet"
+      ],
+      "correct_index": 0,
+      "explanation": "Inside a sentence \"vi\" stands before \"har\"."
+    },
+    {
+      "prompt": "Jeg har glemt, hvis taske det ___.",
+      "options": [
+        "er det",
+        "er",
+        "der er"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Det\" is already there, so only the verb follows."
+    },
+    {
+      "prompt": "Det afhænger af, hvem du ___.",
+      "options": [
+        "der spørger",
+        "spørger du",
+        "spørger"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Du\" is the subject, so only the verb follows."
+    },
+    {
+      "prompt": "Hvad ___ er vigtigst, er, at du er rask.",
+      "options": [
+        "det",
+        "hvem",
+        "der"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Hvad\" is the subject of \"er\", so \"der\" follows."
+    }
+  ]
+}

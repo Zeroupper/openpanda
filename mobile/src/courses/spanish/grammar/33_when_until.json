@@ -183,6 +183,66 @@
       ],
       "correct_index": 0,
       "explanation": "\"Para que\" always takes the subjunctive."
+    },
+    {
+      "prompt": "Cuando ___ a Ana mañana, dile hola. (you see)",
+      "options": [
+        "verás",
+        "ves",
+        "veas"
+      ],
+      "correct_index": 2,
+      "explanation": "Still to come: the subjunctive."
+    },
+    {
+      "prompt": "Siempre que ___, me quedo en casa. (it rains)",
+      "options": [
+        "llover",
+        "llovió",
+        "llueve"
+      ],
+      "correct_index": 2,
+      "explanation": "A habit takes the normal form."
+    },
+    {
+      "prompt": "Mañana te llamo en cuanto ___. (I arrive)",
+      "options": [
+        "llego",
+        "llegue",
+        "llegaré"
+      ],
+      "correct_index": 1,
+      "explanation": "Still to come: the subjunctive."
+    },
+    {
+      "prompt": "Cierra la ventana para que no ___ frío. (it gets cold)",
+      "options": [
+        "hacer",
+        "hace",
+        "haga"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Para que\" always takes the subjunctive."
+    },
+    {
+      "prompt": "Estudia mucho para ___ médica. (to be)",
+      "options": [
+        "sea",
+        "ser",
+        "es"
+      ],
+      "correct_index": 1,
+      "explanation": "The same person: the infinitive."
+    },
+    {
+      "prompt": "Cuando ___ a Ana ayer, le dije hola. (I saw)",
+      "options": [
+        "vi",
+        "veré",
+        "vea"
+      ],
+      "correct_index": 0,
+      "explanation": "It has happened: the normal past."
     }
   ]
 }

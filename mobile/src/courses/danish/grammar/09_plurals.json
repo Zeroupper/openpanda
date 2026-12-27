@@ -237,6 +237,36 @@
       ],
       "correct_index": 1,
       "explanation": "\"En fod\" is irregular: fødder."
+    },
+    {
+      "prompt": "Jeg har to ___. (brother)",
+      "options": [
+        "brødre",
+        "brors",
+        "brodere"
+      ],
+      "correct_index": 0,
+      "explanation": "Irregular: en bror, to brødre."
+    },
+    {
+      "prompt": "Der er mange ___ på bordet. (glass)",
+      "options": [
+        "glasser",
+        "glas",
+        "glase"
+      ],
+      "correct_index": 1,
+      "explanation": "Et glas, to glas: no ending."
+    },
+    {
+      "prompt": "\"The books\" is ___.",
+      "options": [
+        "bogene",
+        "bøgerne",
+        "bøgene"
+      ],
+      "correct_index": 1,
+      "explanation": "Bøger plus -ne."
     }
   ]
 }

@@ -1,0 +1,248 @@
+{
+  "id": "participles",
+  "title": "En stjålet bil, den stjålne bil",
+  "subtitle": "Verbs used as adjectives",
+  "level": "b2",
+  "sections": [
+    {
+      "heading": "With one thing it does not change",
+      "body": "Use the form after \"har\".",
+      "examples": [
+        {
+          "target": "en lukket dør, et kogt æg",
+          "known": "a closed door, a boiled egg"
+        }
+      ]
+    },
+    {
+      "heading": "After \"the\", \"my\" and with several",
+      "body": "-et becomes -ede, -t becomes -te. The irregular ones on -et become -ne.",
+      "examples": [
+        {
+          "target": "den lukkede dør",
+          "known": "the closed door"
+        },
+        {
+          "target": "den kendte forfatter",
+          "known": "the well-known writer"
+        },
+        {
+          "target": "den stjålne bil, to skrevne breve",
+          "known": "the stolen car, two written letters"
+        }
+      ]
+    },
+    {
+      "heading": "-ende is \"-ing\"",
+      "body": "It never changes.",
+      "examples": [
+        {
+          "target": "en smilende pige, de smilende piger",
+          "known": "a smiling girl, the smiling girls"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "en ___ bil (stolen)",
+      "options": [
+        "stjæle",
+        "stjålne",
+        "stjålet"
+      ],
+      "correct_index": 2,
+      "explanation": "One car with \"en\": the form after \"har\"."
+    },
+    {
+      "prompt": "den ___ bil (stolen)",
+      "options": [
+        "stjålne",
+        "stjæler",
+        "stjålet"
+      ],
+      "correct_index": 0,
+      "explanation": "After \"den\" the irregular -et becomes -ne."
+    },
+    {
+      "prompt": "to ___ breve (written)",
+      "options": [
+        "skrive",
+        "skrevet",
+        "skrevne"
+      ],
+      "correct_index": 2,
+      "explanation": "With several, \"skrevet\" becomes \"skrevne\"."
+    },
+    {
+      "prompt": "en ___ pige (smiling)",
+      "options": [
+        "smilet",
+        "smilede",
+        "smilende"
+      ],
+      "correct_index": 2,
+      "explanation": "\"-ing\" is -ende."
+    },
+    {
+      "prompt": "de ___ børn (playing)",
+      "options": [
+        "legende",
+        "leget",
+        "legede"
+      ],
+      "correct_index": 0,
+      "explanation": "\"-ing\" is -ende, and it never changes."
+    },
+    {
+      "prompt": "det ___ vindue (closed)",
+      "options": [
+        "lukkede",
+        "lukkende",
+        "lukket"
+      ],
+      "correct_index": 0,
+      "explanation": "After \"det\" the regular -et becomes -ede."
+    },
+    {
+      "prompt": "et ___ vindue (closed)",
+      "options": [
+        "lukkede",
+        "lukket",
+        "lukke"
+      ],
+      "correct_index": 1,
+      "explanation": "One window with \"et\": the form after \"har\"."
+    },
+    {
+      "prompt": "den ___ forfatter (well-known)",
+      "options": [
+        "kendte",
+        "kendende",
+        "kendt"
+      ],
+      "correct_index": 0,
+      "explanation": "After \"den\" -t becomes -te."
+    },
+    {
+      "prompt": "en ___ forfatter (well-known)",
+      "options": [
+        "kendt",
+        "kender",
+        "kendte"
+      ],
+      "correct_index": 0,
+      "explanation": "One with \"en\": the form after \"har\"."
+    },
+    {
+      "prompt": "den ___ stol (painted)",
+      "options": [
+        "malede",
+        "malende",
+        "malet"
+      ],
+      "correct_index": 0,
+      "explanation": "After \"den\" the regular -et becomes -ede."
+    },
+    {
+      "prompt": "Pas på det ___ vand! (boiling)",
+      "options": [
+        "kogte",
+        "kogt",
+        "kogende"
+      ],
+      "correct_index": 2,
+      "explanation": "\"-ing\" is -ende. \"Kogte\" is boiled."
+    },
+    {
+      "prompt": "et ___ æg (boiled)",
+      "options": [
+        "kogt",
+        "kogende",
+        "kogte"
+      ],
+      "correct_index": 0,
+      "explanation": "One egg with \"et\": \"kogt\". \"Kogende\" is boiling."
+    },
+    {
+      "prompt": "i den ___ uge (coming)",
+      "options": [
+        "kommet",
+        "kommende",
+        "komne"
+      ],
+      "correct_index": 1,
+      "explanation": "\"-ing\" is -ende."
+    },
+    {
+      "prompt": "en ___ arm (broken)",
+      "options": [
+        "brækkede",
+        "brækket",
+        "brækkende"
+      ],
+      "correct_index": 1,
+      "explanation": "One with \"en\": the form after \"har\"."
+    },
+    {
+      "prompt": "hans ___ arm (broken)",
+      "options": [
+        "brækkende",
+        "brækket",
+        "brækkede"
+      ],
+      "correct_index": 2,
+      "explanation": "After \"hans\" it takes the same ending as after \"den\"."
+    },
+    {
+      "prompt": "de ___ penge (found)",
+      "options": [
+        "finde",
+        "fundet",
+        "fundne"
+      ],
+      "correct_index": 2,
+      "explanation": "After \"de\" the irregular -et becomes -ne."
+    },
+    {
+      "prompt": "en ___ film (exciting)",
+      "options": [
+        "spændende",
+        "spændt",
+        "spændte"
+      ],
+      "correct_index": 0,
+      "explanation": "The film excites you: -ende. A person who is excited is \"spændt\"."
+    },
+    {
+      "prompt": "De ___ gæster er velkomne. (invited)",
+      "options": [
+        "inviterende",
+        "inviteret",
+        "inviterede"
+      ],
+      "correct_index": 2,
+      "explanation": "After \"de\" the regular -et becomes -ede."
+    },
+    {
+      "prompt": "et nyligt ___ hus (built)",
+      "options": [
+        "bygget",
+        "byggende",
+        "byggede"
+      ],
+      "correct_index": 0,
+      "explanation": "One house with \"et\": the form after \"har\"."
+    },
+    {
+      "prompt": "den nyligt ___ bro (built)",
+      "options": [
+        "bygget",
+        "byggede",
+        "bygge"
+      ],
+      "correct_index": 1,
+      "explanation": "After \"den\" the regular -et becomes -ede."
+    }
+  ]
+}

@@ -215,6 +215,46 @@
       ],
       "correct_index": 1,
       "explanation": "\"Kvart over\" is a quarter past."
+    },
+    {
+      "prompt": "Vi har været gift ___ 2015.",
+      "options": [
+        "siden",
+        "for",
+        "i"
+      ],
+      "correct_index": 0,
+      "explanation": "From a point in time until now is \"siden\"."
+    },
+    {
+      "prompt": "Jeg var i Rom ___ to år siden.",
+      "options": [
+        "i",
+        "om",
+        "for"
+      ],
+      "correct_index": 2,
+      "explanation": "Ago is \"for ... siden\"."
+    },
+    {
+      "prompt": "Mødet varer ___ klokken fem.",
+      "options": [
+        "om",
+        "til",
+        "på"
+      ],
+      "correct_index": 1,
+      "explanation": "Until a time is \"til\"."
+    },
+    {
+      "prompt": "Klokken er fem minutter i otte. That is ___.",
+      "options": [
+        "7:55",
+        "8:55",
+        "8:05"
+      ],
+      "correct_index": 0,
+      "explanation": "\"I\" is before the hour, \"over\" is after it."
     }
   ]
 }

@@ -217,6 +217,46 @@
       ],
       "correct_index": 0,
       "explanation": "\"Whose\" is \"hvis\"."
+    },
+    {
+      "prompt": "Manden, ___ cykel jeg lånte, er min nabo.",
+      "options": [
+        "hvem",
+        "hvis",
+        "som"
+      ],
+      "correct_index": 1,
+      "explanation": "Whose is \"hvis\"."
+    },
+    {
+      "prompt": "Restauranten, ___ vi spiste, var god.",
+      "options": [
+        "som",
+        "hvor",
+        "der"
+      ],
+      "correct_index": 1,
+      "explanation": "The place where you did something is \"hvor\"."
+    },
+    {
+      "prompt": "Jeg kender en, ___ kan hjælpe os.",
+      "options": [
+        "hvor",
+        "hvem",
+        "der"
+      ],
+      "correct_index": 2,
+      "explanation": "It is the subject, so \"der\". \"Hvem\" can't be used here."
+    },
+    {
+      "prompt": "Kagen, ___ du bagte, var god.",
+      "options": [
+        "der",
+        "som",
+        "hvor"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Du\" is already the subject, so \"der\" is not possible."
     }
   ]
 }

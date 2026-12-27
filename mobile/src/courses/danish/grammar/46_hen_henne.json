@@ -1,0 +1,262 @@
+{
+  "id": "hen_henne",
+  "title": "Hen, henne, derhen",
+  "subtitle": "On the way there, or already there",
+  "level": "b2",
+  "sections": [
+    {
+      "heading": "The short one moves, the -e one is there",
+      "body": "It works for all of them.",
+      "examples": [
+        {
+          "target": "Hvor skal du hen?",
+          "known": "Where are you going?"
+        },
+        {
+          "target": "Hvor er du henne?",
+          "known": "Where are you?"
+        },
+        {
+          "target": "op/oppe, ned/nede, ud/ude, ind/inde, over/ovre, om/omme",
+          "known": "up, down, out, in, over, round"
+        }
+      ]
+    },
+    {
+      "heading": "With der- and her-",
+      "body": "The same rule for \"over there\" and \"over here\".",
+      "examples": [
+        {
+          "target": "Gå derhen! Bussen holder derhenne.",
+          "known": "Go over there! The bus stops over there."
+        },
+        {
+          "target": "Kom herhen!",
+          "known": "Come over here!"
+        }
+      ]
+    },
+    {
+      "heading": "Frem and fremme, bort and borte",
+      "body": "\"Fremme\" is that you have arrived, \"borte\" is gone.",
+      "examples": [
+        {
+          "target": "Hvornår er vi fremme?",
+          "known": "When do we get there?"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "Hvor skal du ___?",
+      "options": [
+        "henne",
+        "hen",
+        "her"
+      ],
+      "correct_index": 1,
+      "explanation": "You are going somewhere: the short form."
+    },
+    {
+      "prompt": "Hvor er du ___?",
+      "options": [
+        "henne",
+        "herhen",
+        "hen"
+      ],
+      "correct_index": 0,
+      "explanation": "You are there already: the form with -e."
+    },
+    {
+      "prompt": "Gå ___ til vinduet!",
+      "options": [
+        "hen",
+        "derhenne",
+        "henne"
+      ],
+      "correct_index": 0,
+      "explanation": "Movement takes the short form."
+    },
+    {
+      "prompt": "Han står ___ ved vinduet.",
+      "options": [
+        "hen",
+        "henne",
+        "derhen"
+      ],
+      "correct_index": 1,
+      "explanation": "He is there already: the form with -e."
+    },
+    {
+      "prompt": "Jeg skal ___ til naboen.",
+      "options": [
+        "omme",
+        "ovre",
+        "over"
+      ],
+      "correct_index": 2,
+      "explanation": "Movement takes the short form."
+    },
+    {
+      "prompt": "Hun er ___ hos naboen.",
+      "options": [
+        "over",
+        "ovre",
+        "hen"
+      ],
+      "correct_index": 1,
+      "explanation": "She is there already: over becomes \"ovre\"."
+    },
+    {
+      "prompt": "Kom ___ på første sal!",
+      "options": [
+        "deroppe",
+        "oppe",
+        "op"
+      ],
+      "correct_index": 2,
+      "explanation": "Movement takes the short form."
+    },
+    {
+      "prompt": "Vi bor ___ på fjerde sal.",
+      "options": [
+        "oppe",
+        "derop",
+        "op"
+      ],
+      "correct_index": 0,
+      "explanation": "You are there: the form with -e."
+    },
+    {
+      "prompt": "Gå ___! (over there)",
+      "options": [
+        "derhenne",
+        "derhen",
+        "henne"
+      ],
+      "correct_index": 1,
+      "explanation": "Movement takes the short form."
+    },
+    {
+      "prompt": "Bussen holder ___. (over there)",
+      "options": [
+        "hen",
+        "derhen",
+        "derhenne"
+      ],
+      "correct_index": 2,
+      "explanation": "It is standing there: the form with -e."
+    },
+    {
+      "prompt": "Hvornår er vi ___? (when do we arrive)",
+      "options": [
+        "fremme",
+        "fremad",
+        "frem"
+      ],
+      "correct_index": 0,
+      "explanation": "To have arrived is \"være fremme\"."
+    },
+    {
+      "prompt": "Toiletterne er ___ bag huset.",
+      "options": [
+        "omme",
+        "hen",
+        "om"
+      ],
+      "correct_index": 0,
+      "explanation": "They are there: om becomes \"omme\"."
+    },
+    {
+      "prompt": "Gå ___ bag huset!",
+      "options": [
+        "omme",
+        "om",
+        "henne"
+      ],
+      "correct_index": 1,
+      "explanation": "Movement takes the short form."
+    },
+    {
+      "prompt": "Han gik ___ ad trappen til kælderen.",
+      "options": [
+        "nede",
+        "ned",
+        "dernede"
+      ],
+      "correct_index": 1,
+      "explanation": "Movement takes the short form."
+    },
+    {
+      "prompt": "Vinen ligger ___ i kælderen.",
+      "options": [
+        "nede",
+        "derned",
+        "ned"
+      ],
+      "correct_index": 0,
+      "explanation": "It is there: the form with -e."
+    },
+    {
+      "prompt": "Kom ___! Der er plads ved siden af mig.",
+      "options": [
+        "herhen",
+        "henne",
+        "herhenne"
+      ],
+      "correct_index": 0,
+      "explanation": "Movement towards me: the short form."
+    },
+    {
+      "prompt": "Er du aldrig ___ om aftenen?",
+      "options": [
+        "ud",
+        "ude",
+        "derud"
+      ],
+      "correct_index": 1,
+      "explanation": "Being there takes the form with -e."
+    },
+    {
+      "prompt": "Skal vi tage ___ i aften?",
+      "options": [
+        "ud",
+        "derude",
+        "ude"
+      ],
+      "correct_index": 0,
+      "explanation": "Going somewhere takes the short form."
+    },
+    {
+      "prompt": "Smid det ___! (away)",
+      "options": [
+        "fremme",
+        "væk",
+        "borte"
+      ],
+      "correct_index": 1,
+      "explanation": "Throwing is movement. \"Borte\" is that it is gone already."
+    },
+    {
+      "prompt": "Nøglerne er ___. (gone)",
+      "options": [
+        "bort",
+        "borte",
+        "hen"
+      ],
+      "correct_index": 1,
+      "explanation": "They are gone already: the form with -e."
+    },
+    {
+      "prompt": "Bilen kører ___ i garagen. (into)",
+      "options": [
+        "inde",
+        "ind",
+        "herinde"
+      ],
+      "correct_index": 1,
+      "explanation": "Movement takes the short form."
+    }
+  ]
+}

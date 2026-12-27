@@ -233,6 +233,46 @@
       ],
       "correct_index": 2,
       "explanation": "A plain fact both know: jo."
+    },
+    {
+      "prompt": "Du ved ___ godt, hvem jeg er. (as we both know)",
+      "options": [
+        "jo",
+        "vist",
+        "nok"
+      ],
+      "correct_index": 0,
+      "explanation": "What both know takes \"jo\"."
+    },
+    {
+      "prompt": "Hvor er hun? – Hun er ___ på arbejde. (probably)",
+      "options": [
+        "jo",
+        "nok",
+        "da"
+      ],
+      "correct_index": 1,
+      "explanation": "Probably is \"nok\"."
+    },
+    {
+      "prompt": "Du kommer da, ___? (won't you)",
+      "options": [
+        "ikke",
+        "jo",
+        "vel"
+      ],
+      "correct_index": 0,
+      "explanation": "After a sentence without \"ikke\" the tag is \"ikke\"."
+    },
+    {
+      "prompt": "Han er ___ blevet far, har jeg hørt. (I'm not quite sure)",
+      "options": [
+        "da",
+        "vist",
+        "vel"
+      ],
+      "correct_index": 1,
+      "explanation": "What you have heard but don't know for sure takes \"vist\"."
     }
   ]
 }

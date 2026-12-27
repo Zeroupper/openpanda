@@ -203,6 +203,46 @@
       ],
       "correct_index": 2,
       "explanation": "\"As soon as\" is \"så snart\"."
+    },
+    {
+      "prompt": "Skynd dig, ___ når du ikke bussen. (otherwise)",
+      "options": [
+        "derfor",
+        "ellers",
+        "selvom"
+      ],
+      "correct_index": 1,
+      "explanation": "Otherwise is \"ellers\"."
+    },
+    {
+      "prompt": "Vil du have te ___ kaffe?",
+      "options": [
+        "både",
+        "eller",
+        "hverken"
+      ],
+      "correct_index": 1,
+      "explanation": "One of the two is \"eller\"."
+    },
+    {
+      "prompt": "Jeg læste en bog, ___ jeg ventede.",
+      "options": [
+        "derfor",
+        "hverken",
+        "mens"
+      ],
+      "correct_index": 2,
+      "explanation": "At the same time is \"mens\"."
+    },
+    {
+      "prompt": "Hun var syg. ___ gik hun på arbejde. (even so)",
+      "options": [
+        "Alligevel",
+        "Fordi",
+        "Selvom"
+      ],
+      "correct_index": 0,
+      "explanation": "Even so is \"alligevel\", and the verb follows it."
     }
   ]
 }

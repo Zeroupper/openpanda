@@ -213,6 +213,46 @@
       ],
       "correct_index": 0,
       "explanation": "It is only imagined: hvis."
+    },
+    {
+      "prompt": "___ han var fem år, begyndte han i skole.",
+      "options": [
+        "Når",
+        "Da",
+        "Hvornår"
+      ],
+      "correct_index": 1,
+      "explanation": "One time in the past is \"da\"."
+    },
+    {
+      "prompt": "___ jeg var lille, spiste vi altid fisk om fredagen.",
+      "options": [
+        "Da",
+        "Hvis",
+        "Når"
+      ],
+      "correct_index": 0,
+      "explanation": "Being little was one period in the past: \"da\"."
+    },
+    {
+      "prompt": "Spørg hende, ___ hun har tid. (when)",
+      "options": [
+        "da",
+        "hvornår",
+        "når som"
+      ],
+      "correct_index": 1,
+      "explanation": "A question, also inside a sentence, takes \"hvornår\"."
+    },
+    {
+      "prompt": "Hver gang er det det samme: ___ vi spiser, ringer telefonen.",
+      "options": [
+        "når",
+        "hvornår",
+        "da"
+      ],
+      "correct_index": 0,
+      "explanation": "What happens every time takes \"når\"."
     }
   ]
 }

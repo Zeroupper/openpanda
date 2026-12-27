@@ -1,5 +1,6 @@
 import { wordBook } from "../src/core/word-book";
-import { levels } from "../src/core/level";
+import { grammarLevels, levels } from "../src/core/level";
+import { grammarRoundSize } from "../src/core/task";
 import { courses } from "../src/courses";
 
 describe.each(courses.map((c) => [c.id, c] as const))("%s course", (_, course) => {
@@ -16,9 +17,13 @@ describe.each(courses.map((c) => [c.id, c] as const))("%s course", (_, course) =
 
   test("every level has words, sentences and grammar", () => {
     for (const items of [vocabulary, speakingSentences, grammar]) {
-      expect(new Set(items.map((i) => i.level))).toEqual(new Set(levels));
+      expect([...new Set(items.map((i) => i.level))]).toEqual(expect.arrayContaining([...levels]));
     }
+    expect(grammar.filter((l) => !grammarLevels.includes(l.level))).toEqual([]);
   });
+
+  test("every grammar lesson fills a round", () =>
+    expect(grammar.filter((l) => l.exercises.length < grammarRoundSize).map((l) => l.id)).toEqual([]));
 
   test("grammar exercises have distinct options and a valid solution", () => {
     expect(new Set(grammar.map((l) => l.id)).size).toBe(grammar.length);

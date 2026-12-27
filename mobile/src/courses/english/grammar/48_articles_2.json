@@ -1,0 +1,248 @@
+{
+  "id": "articles_2",
+  "title": "Névelők haladóknak",
+  "subtitle": "the rich, nature, the Alps, in hospital",
+  "level": "b2",
+  "sections": [
+    {
+      "heading": "Általában beszélve nincs 'the'",
+      "body": "Többes szám és nem megszámlálható főnév névelő nélkül. A magyar 'a/az' itt félrevezet.",
+      "examples": [
+        {
+          "target": "Life is short.",
+          "known": "Az élet rövid."
+        },
+        {
+          "target": "I like dogs.",
+          "known": "Szeretem a kutyákat."
+        }
+      ]
+    },
+    {
+      "heading": "Csoportok és egyediek: 'the'",
+      "body": "the rich, the unemployed; the sun, the moon; felsőfok.",
+      "examples": [
+        {
+          "target": "The rich should pay more.",
+          "known": "A gazdagok fizessenek többet."
+        }
+      ]
+    },
+    {
+      "heading": "Földrajz",
+      "body": "'the' kell: folyók, tengerek, hegységek, többes országnevek. Nem kell: városok, a legtöbb ország, tavak, a legtöbb hegycsúcs.",
+      "examples": [
+        {
+          "target": "the Danube, the Alps, the Netherlands",
+          "known": "a Duna, az Alpok, Hollandia"
+        },
+        {
+          "target": "Lake Balaton, Mount Everest, Hungary",
+          "known": "a Balaton, a Mount Everest, Magyarország"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "___ life is short. (általában)",
+      "options": [
+        "–",
+        "A",
+        "The"
+      ],
+      "correct_index": 0,
+      "explanation": "Általában az életről: nincs névelő."
+    },
+    {
+      "prompt": "___ rich should pay more tax.",
+      "options": [
+        "–",
+        "The",
+        "A"
+      ],
+      "correct_index": 1,
+      "explanation": "Embercsoport melléknévből: 'the rich'."
+    },
+    {
+      "prompt": "We sailed down ___ Danube.",
+      "options": [
+        "the",
+        "a",
+        "–"
+      ],
+      "correct_index": 0,
+      "explanation": "Folyó elé 'the' kell."
+    },
+    {
+      "prompt": "She climbed ___ Mount Everest.",
+      "options": [
+        "–",
+        "a",
+        "the"
+      ],
+      "correct_index": 0,
+      "explanation": "Egyetlen hegy neve előtt nincs névelő."
+    },
+    {
+      "prompt": "They go skiing in ___ Alps.",
+      "options": [
+        "the",
+        "an",
+        "–"
+      ],
+      "correct_index": 0,
+      "explanation": "Hegység elé 'the' kell."
+    },
+    {
+      "prompt": "He lives in ___ Netherlands.",
+      "options": [
+        "a",
+        "–",
+        "the"
+      ],
+      "correct_index": 2,
+      "explanation": "Többes számú országnév elé 'the' kell."
+    },
+    {
+      "prompt": "I love ___ nature.",
+      "options": [
+        "a",
+        "the",
+        "–"
+      ],
+      "correct_index": 2,
+      "explanation": "Általában a természetről: nincs névelő."
+    },
+    {
+      "prompt": "___ sun rises in the east.",
+      "options": [
+        "A",
+        "–",
+        "The"
+      ],
+      "correct_index": 2,
+      "explanation": "Egyetlen van belőle: 'the sun'."
+    },
+    {
+      "prompt": "My father is in ___ hospital; he broke his leg. (betegként, brit angol)",
+      "options": [
+        "some of",
+        "an",
+        "–"
+      ],
+      "correct_index": 2,
+      "explanation": "Rendeltetésszerűen, betegként: névelő nélkül."
+    },
+    {
+      "prompt": "What a lovely ___!",
+      "options": [
+        "weather",
+        "day",
+        "advice"
+      ],
+      "correct_index": 1,
+      "explanation": "A 'what a' után megszámlálható főnév kell."
+    },
+    {
+      "prompt": "We usually have ___ dinner at eight.",
+      "options": [
+        "–",
+        "an",
+        "the"
+      ],
+      "correct_index": 0,
+      "explanation": "Étkezések előtt általában nincs névelő."
+    },
+    {
+      "prompt": "___ dogs are loyal animals. (általában)",
+      "options": [
+        "The",
+        "–",
+        "A"
+      ],
+      "correct_index": 1,
+      "explanation": "Többes szám, általában: nincs névelő."
+    },
+    {
+      "prompt": "He is ___ honest man.",
+      "options": [
+        "some",
+        "a",
+        "an"
+      ],
+      "correct_index": 2,
+      "explanation": "Az 'honest' h-ja néma, magánhangzóval kezdődik: 'an'."
+    },
+    {
+      "prompt": "She studies at ___ university in Oxford. (az egyik)",
+      "options": [
+        "–",
+        "an",
+        "a"
+      ],
+      "correct_index": 2,
+      "explanation": "A 'university' ejtése 'j' hanggal kezdődik: 'a'."
+    },
+    {
+      "prompt": "We need to help ___ poor.",
+      "options": [
+        "the",
+        "a",
+        "–"
+      ],
+      "correct_index": 0,
+      "explanation": "Embercsoport melléknévből: 'the poor'."
+    },
+    {
+      "prompt": "It costs two euros ___ kilo.",
+      "options": [
+        "–",
+        "a",
+        "one the"
+      ],
+      "correct_index": 1,
+      "explanation": "Egységenként: 'a kilo'."
+    },
+    {
+      "prompt": "He was sent to ___ prison for five years.",
+      "options": [
+        "an",
+        "a the",
+        "–"
+      ],
+      "correct_index": 2,
+      "explanation": "Rendeltetésszerűen, rabként: névelő nélkül."
+    },
+    {
+      "prompt": "We swam in ___ Lake Balaton.",
+      "options": [
+        "the",
+        "–",
+        "a"
+      ],
+      "correct_index": 1,
+      "explanation": "Tavak neve előtt nincs névelő."
+    },
+    {
+      "prompt": "Az 'Az idő pénz' angolul: ___.",
+      "options": [
+        "The time is money",
+        "Time is money",
+        "The time is the money"
+      ],
+      "correct_index": 1,
+      "explanation": "Általában beszélünk: nincs névelő."
+    },
+    {
+      "prompt": "___ more you read, ___ more you learn.",
+      "options": [
+        "A / a",
+        "More / more",
+        "The / the"
+      ],
+      "correct_index": 2,
+      "explanation": "'the ... the' = minél ... annál."
+    }
+  ]
+}

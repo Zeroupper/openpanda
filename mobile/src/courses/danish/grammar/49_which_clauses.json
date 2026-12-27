@@ -1,0 +1,254 @@
+{
+  "id": "which_clauses",
+  "title": "Hvilket glædede mig",
+  "subtitle": "Relative clauses in writing",
+  "level": "c1",
+  "sections": [
+    {
+      "heading": "Hvilket for the whole sentence",
+      "body": "\"Som\" and \"der\" point at one word. \"Hvilket\" points at everything before it.",
+      "examples": [
+        {
+          "target": "Han ringede, hvilket glædede mig.",
+          "known": "He called, which made me happy."
+        }
+      ]
+    },
+    {
+      "heading": "After a small word",
+      "body": "In formal style: \"hvem\" for people, \"hvilken, hvilket, hvilke\" for things.",
+      "examples": [
+        {
+          "target": "firmaet, for hvilket hun arbejder",
+          "known": "the company for which she works"
+        },
+        {
+          "target": "kvinden, med hvem han er gift",
+          "known": "the woman to whom he is married"
+        }
+      ]
+    },
+    {
+      "heading": "Hvorefter, hvorfor",
+      "body": "After which, and which is why.",
+      "examples": [
+        {
+          "target": "Vi spiste, hvorefter vi gik.",
+          "known": "We ate, after which we left."
+        }
+      ]
+    },
+    {
+      "heading": "Den, der and det, der",
+      "body": "The one who, and that which.",
+      "examples": [
+        {
+          "target": "Den, der kommer først, vinder.",
+          "known": "Whoever comes first wins."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "Han ringede, ___ glædede mig.",
+      "options": [
+        "som",
+        "der",
+        "hvilket"
+      ],
+      "correct_index": 2,
+      "explanation": "It points at the whole sentence, so \"hvilket\"."
+    },
+    {
+      "prompt": "Vi spiste, ___ vi gik en tur. (after which)",
+      "options": [
+        "hvilket",
+        "hvorefter",
+        "hvorfra"
+      ],
+      "correct_index": 1,
+      "explanation": "After which is \"hvorefter\"."
+    },
+    {
+      "prompt": "___, du siger, er rigtigt. (what)",
+      "options": [
+        "Det",
+        "Der",
+        "Hvilket"
+      ],
+      "correct_index": 0,
+      "explanation": "That which you say: \"det, du siger\"."
+    },
+    {
+      "prompt": "___, der kommer først, vinder. (whoever)",
+      "options": [
+        "Det",
+        "Den",
+        "Hvilken"
+      ],
+      "correct_index": 1,
+      "explanation": "The person who: \"den, der\"."
+    },
+    {
+      "prompt": "Det var noget, ___ overraskede alle.",
+      "options": [
+        "hvilket",
+        "der",
+        "hvad"
+      ],
+      "correct_index": 1,
+      "explanation": "It points at the one word \"noget\", so \"der\"."
+    },
+    {
+      "prompt": "Firmaet, for ___ hun arbejder, er dansk.",
+      "options": [
+        "som",
+        "hvilket",
+        "der"
+      ],
+      "correct_index": 1,
+      "explanation": "After a small word \"som\" and \"der\" are not possible. \"Firma\" is an et-word."
+    },
+    {
+      "prompt": "Kvinden, med ___ han er gift, er læge.",
+      "options": [
+        "der",
+        "som",
+        "hvem"
+      ],
+      "correct_index": 2,
+      "explanation": "After a small word a person is \"hvem\"."
+    },
+    {
+      "prompt": "Hun kom for sent, ___ hun aldrig gør.",
+      "options": [
+        "hvor",
+        "der",
+        "hvilket"
+      ],
+      "correct_index": 2,
+      "explanation": "It points at the whole sentence, so \"hvilket\"."
+    },
+    {
+      "prompt": "Alt, ___ vi ejer, er i bilen.",
+      "options": [
+        "hvilket",
+        "hvad",
+        "der"
+      ],
+      "correct_index": 1,
+      "explanation": "After \"alt\" comes \"hvad\". \"Der\" can't be used, because \"vi\" is the subject."
+    },
+    {
+      "prompt": "Toget var aflyst, ___ vi tog bussen. (which is why)",
+      "options": [
+        "hvorfor",
+        "hvorfra",
+        "hvilket"
+      ],
+      "correct_index": 0,
+      "explanation": "Which is why is \"hvorfor\"."
+    },
+    {
+      "prompt": "\"He lied, which was stupid\" is ___.",
+      "options": [
+        "Han løj, hvilket var dumt",
+        "Han løj, der var dumt",
+        "Han løj, som var dumt"
+      ],
+      "correct_index": 0,
+      "explanation": "The lying was stupid, the whole sentence: \"hvilket\"."
+    },
+    {
+      "prompt": "___, der er syge, bliver hjemme. (those)",
+      "options": [
+        "Det",
+        "Den",
+        "De"
+      ],
+      "correct_index": 2,
+      "explanation": "Several people: \"de, der\". \"Syge\" shows it too."
+    },
+    {
+      "prompt": "Byen, i ___ han voksede op, er lille.",
+      "options": [
+        "som",
+        "hvilket",
+        "hvilken"
+      ],
+      "correct_index": 2,
+      "explanation": "After a small word, and \"by\" is an en-word."
+    },
+    {
+      "prompt": "Han åbnede vinduet, ___ fuglen fløj ud. (whereupon)",
+      "options": [
+        "hvilket",
+        "hvorefter",
+        "hvad"
+      ],
+      "correct_index": 1,
+      "explanation": "One thing after another: \"hvorefter\"."
+    },
+    {
+      "prompt": "Der er intet, ___ kan stoppe hende.",
+      "options": [
+        "der",
+        "hvad",
+        "hvilket"
+      ],
+      "correct_index": 0,
+      "explanation": "It points at the one word \"intet\" and is the subject: \"der\"."
+    },
+    {
+      "prompt": "Den måde, ___ hun taler på, er sød.",
+      "options": [
+        "som",
+        "der",
+        "hvilket"
+      ],
+      "correct_index": 0,
+      "explanation": "It points at \"måde\", and \"hun\" is the subject: \"som\"."
+    },
+    {
+      "prompt": "Han kan fire sprog, ___ er sjældent her. (the fact that he does)",
+      "options": [
+        "hvilke",
+        "hvilket",
+        "hvem"
+      ],
+      "correct_index": 1,
+      "explanation": "It points at the whole sentence: \"hvilket\"."
+    },
+    {
+      "prompt": "Vi fik nye regler, ifølge ___ ingen må parkere her.",
+      "options": [
+        "hvilke",
+        "som",
+        "hvilket"
+      ],
+      "correct_index": 0,
+      "explanation": "After a small word, and \"regler\" is plural."
+    },
+    {
+      "prompt": "Hun er den eneste, ___ forstår mig.",
+      "options": [
+        "hvad",
+        "hvilken",
+        "der"
+      ],
+      "correct_index": 2,
+      "explanation": "It points at \"den eneste\" and is the subject: \"der\"."
+    },
+    {
+      "prompt": "Pas på, ___ du siger! (what)",
+      "options": [
+        "der",
+        "hvilket",
+        "hvad"
+      ],
+      "correct_index": 2,
+      "explanation": "What you say is \"hvad du siger\"."
+    }
+  ]
+}

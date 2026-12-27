@@ -1,0 +1,262 @@
+{
+  "id": "sidder_og",
+  "title": "Sidder og læser",
+  "subtitle": "Something is going on right now",
+  "level": "b2",
+  "sections": [
+    {
+      "heading": "Sidder, står, ligger, går + og",
+      "body": "Danish says how you are placed while you do it. Both verbs are in the same tense.",
+      "examples": [
+        {
+          "target": "Hun sidder og læser.",
+          "known": "She is reading."
+        },
+        {
+          "target": "Hun sad og læste.",
+          "known": "She was reading."
+        }
+      ]
+    },
+    {
+      "heading": "Er ved at",
+      "body": "You are in the middle of it, or just about to.",
+      "examples": [
+        {
+          "target": "Jeg er ved at lave mad.",
+          "known": "I am cooking."
+        },
+        {
+          "target": "Vandet er ved at koge.",
+          "known": "The water is about to boil."
+        }
+      ]
+    },
+    {
+      "heading": "I gang med at, lige ved at",
+      "body": "\"I gang med\" is busy with. \"Var lige ved at\" is that it nearly happened.",
+      "examples": [
+        {
+          "target": "Vi er i gang med at male.",
+          "known": "We are busy painting."
+        },
+        {
+          "target": "Jeg var lige ved at falde.",
+          "known": "I nearly fell."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "Hun ___ og læser avisen. (on the sofa)",
+      "options": [
+        "sidde",
+        "er",
+        "sidder"
+      ],
+      "correct_index": 2,
+      "explanation": "Say how she is placed, in the present. \"Er og læser\" does not exist."
+    },
+    {
+      "prompt": "Han sidder og ___ fjernsyn.",
+      "options": [
+        "at se",
+        "se",
+        "ser"
+      ],
+      "correct_index": 2,
+      "explanation": "Both verbs are in the same tense: sidder, ser."
+    },
+    {
+      "prompt": "Jeg ___ ved at lave mad.",
+      "options": [
+        "har",
+        "er",
+        "står"
+      ],
+      "correct_index": 1,
+      "explanation": "The phrase is \"er ved at\"."
+    },
+    {
+      "prompt": "Jeg er ved ___ skrive til dig.",
+      "options": [
+        "for at",
+        "og",
+        "at"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Er ved at\" plus the plain verb."
+    },
+    {
+      "prompt": "Vi stod ___ ventede på bussen.",
+      "options": [
+        "og",
+        "for at",
+        "at"
+      ],
+      "correct_index": 0,
+      "explanation": "Two verbs in the same tense are joined by \"og\"."
+    },
+    {
+      "prompt": "Hun lå og ___ hele natten. (coughed)",
+      "options": [
+        "hoster",
+        "hoste",
+        "hostede"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Lå\" is past, so the second verb is too."
+    },
+    {
+      "prompt": "Hvad er du i gang ___ at lave?",
+      "options": [
+        "ved",
+        "med",
+        "på"
+      ],
+      "correct_index": 1,
+      "explanation": "The phrase is \"i gang med\"."
+    },
+    {
+      "prompt": "\"I am cooking\" is ___.",
+      "options": [
+        "Jeg er laver mad",
+        "Jeg er ved at lave mad",
+        "Jeg er lavende mad"
+      ],
+      "correct_index": 1,
+      "explanation": "English \"-ing\" becomes \"er ved at\" plus the plain verb."
+    },
+    {
+      "prompt": "Børnene ___ og leger i haven.",
+      "options": [
+        "er",
+        "går",
+        "gå"
+      ],
+      "correct_index": 1,
+      "explanation": "A verb of position or movement, in the present. \"Er og leger\" does not exist."
+    },
+    {
+      "prompt": "Han gik og ___ på et svar. (waited)",
+      "options": [
+        "venter",
+        "vente",
+        "ventede"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Gik\" is past, so the second verb is too."
+    },
+    {
+      "prompt": "Jeg var lige ved at ___. (nearly fell)",
+      "options": [
+        "falder",
+        "faldt",
+        "falde"
+      ],
+      "correct_index": 2,
+      "explanation": "After \"at\" comes the plain verb."
+    },
+    {
+      "prompt": "Vandet er ved at ___.",
+      "options": [
+        "koger",
+        "koge",
+        "kogt"
+      ],
+      "correct_index": 1,
+      "explanation": "After \"at\" comes the plain verb."
+    },
+    {
+      "prompt": "Da du ringede, ___ jeg ved at gå i bad.",
+      "options": [
+        "var",
+        "havde",
+        "er"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Er ved at\" in the past is \"var ved at\"."
+    },
+    {
+      "prompt": "Hun står og ___ i telefon.",
+      "options": [
+        "taler",
+        "talende",
+        "tale"
+      ],
+      "correct_index": 0,
+      "explanation": "The same tense as \"står\": the present."
+    },
+    {
+      "prompt": "Jeg har siddet og ___ hele dagen.",
+      "options": [
+        "arbejdet",
+        "arbejder",
+        "arbejde"
+      ],
+      "correct_index": 0,
+      "explanation": "After \"har\" both verbs take the same form: siddet, arbejdet."
+    },
+    {
+      "prompt": "Han ___ og sov, da vi kom.",
+      "options": [
+        "lå",
+        "var",
+        "ligger"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Sov\" is past, so is \"lå\". \"Var og sov\" does not exist."
+    },
+    {
+      "prompt": "Vi er i gang med ___ huset.",
+      "options": [
+        "at male",
+        "maler",
+        "og male"
+      ],
+      "correct_index": 0,
+      "explanation": "After \"med\" comes \"at\" plus the plain verb."
+    },
+    {
+      "prompt": "Hvad sidder du ___ tænker på?",
+      "options": [
+        "at",
+        "og",
+        "som"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Sidder og tænker\": two verbs joined by \"og\"."
+    },
+    {
+      "prompt": "Toget er lige ved at ___.",
+      "options": [
+        "kørt",
+        "kører",
+        "køre"
+      ],
+      "correct_index": 2,
+      "explanation": "After \"at\" comes the plain verb."
+    },
+    {
+      "prompt": "\"He was reading when I came\" is ___.",
+      "options": [
+        "Han var læsende, da jeg kom",
+        "Han sad og læste, da jeg kom",
+        "Han sad at læse, da jeg kom"
+      ],
+      "correct_index": 1,
+      "explanation": "Position plus \"og\", both in the past."
+    },
+    {
+      "prompt": "De havde stået og ___ i en time. (chatted)",
+      "options": [
+        "snakket",
+        "snakke",
+        "snakkede"
+      ],
+      "correct_index": 0,
+      "explanation": "After \"havde\" both verbs take the same form: stået, snakket."
+    }
+  ]
+}

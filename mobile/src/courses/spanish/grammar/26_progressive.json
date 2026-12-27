@@ -189,6 +189,66 @@
       ],
       "correct_index": 2,
       "explanation": "\"Ustedes\" takes \"están\"."
+    },
+    {
+      "prompt": "Mi hijo está ___. (playing)",
+      "options": [
+        "jugado",
+        "jugar",
+        "jugando"
+      ],
+      "correct_index": 2,
+      "explanation": "Estar + -ando."
+    },
+    {
+      "prompt": "Ellos ___ viendo la televisión.",
+      "options": [
+        "estar",
+        "son",
+        "están"
+      ],
+      "correct_index": 2,
+      "explanation": "The verb is \"estar\", and they takes \"están\"."
+    },
+    {
+      "prompt": "¿Estás ___ la verdad? (telling)",
+      "options": [
+        "deciendo",
+        "diciendo",
+        "decir"
+      ],
+      "correct_index": 1,
+      "explanation": "Decir: e becomes i, \"diciendo\"."
+    },
+    {
+      "prompt": "Estamos ___ música. (listening to)",
+      "options": [
+        "escuchar",
+        "escuchiendo",
+        "escuchando"
+      ],
+      "correct_index": 2,
+      "explanation": "Verbs on -ar take -ando."
+    },
+    {
+      "prompt": "El niño está ___ en el suelo. (sleeping)",
+      "options": [
+        "dormiendo",
+        "durmiendo",
+        "dormir"
+      ],
+      "correct_index": 1,
+      "explanation": "Dormir: o becomes u, \"durmiendo\"."
+    },
+    {
+      "prompt": "\"I am reading it\" (el libro) is ___.",
+      "options": [
+        "estoy leyendo lo",
+        "estoy lo leyendo",
+        "lo estoy leyendo"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Lo\" goes in front of \"estoy\", or hangs on to \"leyendo\" in one word."
     }
   ]
 }

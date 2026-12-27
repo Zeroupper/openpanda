@@ -1,0 +1,258 @@
+{
+  "id": "concession",
+  "title": "Uanset hvad, hvor ... end",
+  "subtitle": "Whatever, however, in spite of",
+  "level": "c1",
+  "sections": [
+    {
+      "heading": "No matter",
+      "body": "\"Uanset\" plus a question word, or the question word plus \"end\".",
+      "examples": [
+        {
+          "target": "Uanset hvad du siger, går jeg.",
+          "known": "Whatever you say, I am going."
+        },
+        {
+          "target": "Hvor rig han end er, er han ikke glad.",
+          "known": "However rich he is, he is not happy."
+        }
+      ]
+    },
+    {
+      "heading": "Any at all",
+      "body": "\"Som helst\" after the question word.",
+      "examples": [
+        {
+          "target": "Du kan spørge hvem som helst.",
+          "known": "You can ask anybody."
+        }
+      ]
+    },
+    {
+      "heading": "In spite of",
+      "body": "\"Trods\", \"på trods af\" and \"til trods for\" take a noun. \"Selvom\" and \"skønt\" take a sentence.",
+      "examples": [
+        {
+          "target": "Trods regnen gik vi ud.",
+          "known": "We went out in spite of the rain."
+        },
+        {
+          "target": "Skønt det regnede, gik vi ud.",
+          "known": "Although it rained, we went out."
+        }
+      ]
+    },
+    {
+      "heading": "Granted, but",
+      "body": "\"Ganske vist ... men\" and \"om end\".",
+      "examples": [
+        {
+          "target": "Det er ganske vist dyrt, men godt.",
+          "known": "It is expensive, I admit, but good."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "___ hvad du siger, går jeg. (no matter)",
+      "options": [
+        "Skønt",
+        "Selvom",
+        "Uanset"
+      ],
+      "correct_index": 2,
+      "explanation": "Before a question word only \"uanset\" works."
+    },
+    {
+      "prompt": "Hvad du ___ siger, tror jeg dig ikke. (whatever)",
+      "options": [
+        "end",
+        "da",
+        "som"
+      ],
+      "correct_index": 0,
+      "explanation": "Whatever is \"hvad ... end\"."
+    },
+    {
+      "prompt": "Hvor rig han ___ er, er han ikke glad. (however)",
+      "options": [
+        "end",
+        "om",
+        "som"
+      ],
+      "correct_index": 0,
+      "explanation": "However rich is \"hvor rig ... end\"."
+    },
+    {
+      "prompt": "___ regnen gik vi ud. (in spite of)",
+      "options": [
+        "Trods",
+        "Skønt",
+        "Selvom"
+      ],
+      "correct_index": 0,
+      "explanation": "Before a noun: \"trods\". The other two need a sentence."
+    },
+    {
+      "prompt": "___ det regnede, gik vi ud. (although)",
+      "options": [
+        "Skønt",
+        "Alligevel",
+        "Trods"
+      ],
+      "correct_index": 0,
+      "explanation": "Before a sentence: \"skønt\". \"Trods\" takes a noun."
+    },
+    {
+      "prompt": "___ trods for advarslen badede de.",
+      "options": [
+        "På",
+        "Til",
+        "I"
+      ],
+      "correct_index": 1,
+      "explanation": "It is \"til trods for\", but \"på trods af\"."
+    },
+    {
+      "prompt": "På trods ___ kulden badede de.",
+      "options": [
+        "af",
+        "med",
+        "for"
+      ],
+      "correct_index": 0,
+      "explanation": "It is \"på trods af\", but \"til trods for\"."
+    },
+    {
+      "prompt": "Du kan spørge hvem ___. (anybody at all)",
+      "options": [
+        "end",
+        "som helst",
+        "uanset"
+      ],
+      "correct_index": 1,
+      "explanation": "Any at all is \"som helst\"."
+    },
+    {
+      "prompt": "Vi kan mødes hvor ___ helst.",
+      "options": [
+        "der",
+        "end",
+        "som"
+      ],
+      "correct_index": 2,
+      "explanation": "Any at all is \"som helst\"."
+    },
+    {
+      "prompt": "Det er ___ dyrt, men det er pengene værd. (admittedly)",
+      "options": [
+        "uanset",
+        "skønt",
+        "ganske vist"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Ganske vist\" is answered by \"men\"."
+    },
+    {
+      "prompt": "Han er dygtig, om ___ lidt langsom. (albeit)",
+      "options": [
+        "end",
+        "fordi",
+        "som"
+      ],
+      "correct_index": 0,
+      "explanation": "Albeit is \"om end\"."
+    },
+    {
+      "prompt": "Jeg kommer, om jeg ___ skal gå hele vejen. (even if)",
+      "options": [
+        "så",
+        "da",
+        "som"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Om så\" is even if."
+    },
+    {
+      "prompt": "Hvem der ___ ringer, så sig, at jeg sover. (whoever)",
+      "options": [
+        "end",
+        "nogen",
+        "som"
+      ],
+      "correct_index": 0,
+      "explanation": "Whoever is \"hvem der end\"."
+    },
+    {
+      "prompt": "Uanset om det regner ___ sner, løber han. (or)",
+      "options": [
+        "eller",
+        "enten",
+        "og"
+      ],
+      "correct_index": 0,
+      "explanation": "Whether this or that is \"om ... eller\"."
+    },
+    {
+      "prompt": "\"Whatever happens, call me\" is ___.",
+      "options": [
+        "Uanset hvad der sker, så ring til mig",
+        "Uanset at der sker, så ring til mig",
+        "Uanset hvad sker, så ring til mig"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Hvad\" is the subject, so \"der\" follows it."
+    },
+    {
+      "prompt": "Du kan ringe når ___ helst. (at any time)",
+      "options": [
+        "som",
+        "hvad",
+        "end"
+      ],
+      "correct_index": 0,
+      "explanation": "Any at all is \"som helst\"."
+    },
+    {
+      "prompt": "___ sin alder løber hun maraton. (despite)",
+      "options": [
+        "Selvom",
+        "Skønt",
+        "Trods"
+      ],
+      "correct_index": 2,
+      "explanation": "Before a noun: \"trods\"."
+    },
+    {
+      "prompt": "Hvor gerne jeg end ___, kan jeg ikke. (want to)",
+      "options": [
+        "at ville",
+        "vil jeg",
+        "vil"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Jeg\" is already there, and the verb is in the present."
+    },
+    {
+      "prompt": "Han gik på arbejde ___ at være syg. (in spite of)",
+      "options": [
+        "selvom",
+        "på trods af",
+        "skønt"
+      ],
+      "correct_index": 1,
+      "explanation": "Before \"at\" plus a verb you need \"på trods af\"."
+    },
+    {
+      "prompt": "Selvom han ___ træt, sov han ikke.",
+      "options": [
+        "end var",
+        "trods",
+        "var"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Selvom\" is enough on its own, and takes a normal sentence."
+    }
+  ]
+}

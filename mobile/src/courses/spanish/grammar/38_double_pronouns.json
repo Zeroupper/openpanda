@@ -187,6 +187,66 @@
       ],
       "correct_index": 0,
       "explanation": "The person first, and \"carro\" is masculine."
+    },
+    {
+      "prompt": "¿El café? ___ traigo ahora, Ana. (to you)",
+      "options": [
+        "Se te",
+        "Lo te",
+        "Te lo"
+      ],
+      "correct_index": 2,
+      "explanation": "The person first, then the thing."
+    },
+    {
+      "prompt": "¿La carta? ___ escribí a mi madre.",
+      "options": [
+        "Se la",
+        "La se",
+        "Le la"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Le\" becomes \"se\" before \"la\"."
+    },
+    {
+      "prompt": "¿Los zapatos? Mi padre ___ compró. (for me)",
+      "options": [
+        "mi los",
+        "los me",
+        "me los"
+      ],
+      "correct_index": 2,
+      "explanation": "The person first, then the thing."
+    },
+    {
+      "prompt": "¿La foto? Quiero ___. (to show it to you)",
+      "options": [
+        "te la mostrar",
+        "mostrártela",
+        "mostrarlate"
+      ],
+      "correct_index": 1,
+      "explanation": "Both hang on to the infinitive, the person first."
+    },
+    {
+      "prompt": "\"She gave it to them\" (el dinero) is ___.",
+      "options": [
+        "se lo dio",
+        "lo se dio",
+        "les lo dio"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Les\" becomes \"se\" before \"lo\"."
+    },
+    {
+      "prompt": "¿Las cartas? ¡___, por favor! (send them to me)",
+      "options": [
+        "Mándamelas",
+        "Mándalasme",
+        "Me las manda tú"
+      ],
+      "correct_index": 0,
+      "explanation": "Both hang on to a command, the person first."
     }
   ]
 }

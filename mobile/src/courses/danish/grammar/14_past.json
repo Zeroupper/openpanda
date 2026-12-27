@@ -207,6 +207,46 @@
       ],
       "correct_index": 0,
       "explanation": "The verb in the past, then \"ikke\"."
+    },
+    {
+      "prompt": "Vi ___ hele dagen i går. (danced)",
+      "options": [
+        "danset",
+        "danser",
+        "dansede"
+      ],
+      "correct_index": 2,
+      "explanation": "Yesterday takes the past: danse, dansede."
+    },
+    {
+      "prompt": "Jeg ___ en taxa i går. (called for, ordered)",
+      "options": [
+        "bestilte",
+        "bestilt",
+        "bestiller"
+      ],
+      "correct_index": 0,
+      "explanation": "Bestille takes -te: bestilte."
+    },
+    {
+      "prompt": "Hvad ___ du i går? (did you make)",
+      "options": [
+        "lavet",
+        "laver",
+        "lavede"
+      ],
+      "correct_index": 2,
+      "explanation": "Yesterday takes the past: lave, lavede."
+    },
+    {
+      "prompt": "\"He didn't answer\" is ___.",
+      "options": [
+        "Han gjorde ikke svare",
+        "Han svarede ikke",
+        "Han ikke svarede"
+      ],
+      "correct_index": 1,
+      "explanation": "No \"did\": the verb is in the past and \"ikke\" follows."
     }
   ]
 }

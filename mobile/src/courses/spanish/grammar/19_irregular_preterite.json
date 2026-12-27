@@ -193,6 +193,66 @@
       ],
       "correct_index": 1,
       "explanation": "The past with \"yo\": oí. \"Oyó\" is \"he heard\"."
+    },
+    {
+      "prompt": "Anoche nosotros ___ al teatro. (went)",
+      "options": [
+        "fuimos",
+        "vamos",
+        "fueron"
+      ],
+      "correct_index": 0,
+      "explanation": "Ir: \"fuimos\"."
+    },
+    {
+      "prompt": "¿Dónde ___ tú ayer? (were)",
+      "options": [
+        "estuviste",
+        "estuvo",
+        "estaste"
+      ],
+      "correct_index": 0,
+      "explanation": "Estar gets a new stem: \"estuviste\"."
+    },
+    {
+      "prompt": "Ella no ___ comer ayer. (refused, didn't want)",
+      "options": [
+        "quise",
+        "querió",
+        "quiso"
+      ],
+      "correct_index": 2,
+      "explanation": "Querer: she takes \"quiso\"."
+    },
+    {
+      "prompt": "Ellos ___ una foto ayer. (made, took)",
+      "options": [
+        "hacieron",
+        "hicieron",
+        "hizo"
+      ],
+      "correct_index": 1,
+      "explanation": "Hacer: \"hicieron\"."
+    },
+    {
+      "prompt": "Yo le ___ las gracias. (gave)",
+      "options": [
+        "di",
+        "dio",
+        "dé"
+      ],
+      "correct_index": 0,
+      "explanation": "Dar: \"yo di\"."
+    },
+    {
+      "prompt": "Tú ___ la verdad ayer. (told)",
+      "options": [
+        "deciste",
+        "dijiste",
+        "dijo"
+      ],
+      "correct_index": 1,
+      "explanation": "Decir: \"tú dijiste\"."
     }
   ]
 }

@@ -197,6 +197,66 @@
       ],
       "correct_index": 1,
       "explanation": "You ask for the time of day with \"hora\"."
+    },
+    {
+      "prompt": "¿___ es la fiesta? — El sábado.",
+      "options": [
+        "Cuándo",
+        "Quién",
+        "Dónde"
+      ],
+      "correct_index": 0,
+      "explanation": "The answer is a day: \"cuándo\"."
+    },
+    {
+      "prompt": "¿___ está el hospital? — En el centro.",
+      "options": [
+        "Cuándo",
+        "Dónde",
+        "Cuánto"
+      ],
+      "correct_index": 1,
+      "explanation": "The answer is a place: \"dónde\"."
+    },
+    {
+      "prompt": "¿___ personas vienen? — Diez.",
+      "options": [
+        "Cuánta",
+        "Cuántos",
+        "Cuántas"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Personas\" is feminine and several: \"cuántas\"."
+    },
+    {
+      "prompt": "¿___ te llamas? — Me llamo Luis.",
+      "options": [
+        "Quién",
+        "Qué",
+        "Cómo"
+      ],
+      "correct_index": 2,
+      "explanation": "Asking for a name is \"cómo te llamas\"."
+    },
+    {
+      "prompt": "¿Para ___ es el regalo? — Para mi hija.",
+      "options": [
+        "quién",
+        "cuándo",
+        "qué"
+      ],
+      "correct_index": 0,
+      "explanation": "The answer is a person: \"quién\"."
+    },
+    {
+      "prompt": "¿___ son esos hombres? — Son mis tíos.",
+      "options": [
+        "Quiénes",
+        "Cuáles",
+        "Quién"
+      ],
+      "correct_index": 0,
+      "explanation": "Several people: \"quiénes\"."
     }
   ]
 }

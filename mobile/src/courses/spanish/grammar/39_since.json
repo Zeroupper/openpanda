@@ -203,6 +203,66 @@
       ],
       "correct_index": 0,
       "explanation": "\"Has just\" is the present of \"acabar de\"."
+    },
+    {
+      "prompt": "Estudio español ___ enero.",
+      "options": [
+        "desde",
+        "hace",
+        "desde hace"
+      ],
+      "correct_index": 0,
+      "explanation": "From a point in time is \"desde\"."
+    },
+    {
+      "prompt": "No fumo desde ___ un mes.",
+      "options": [
+        "hace",
+        "por",
+        "hacen"
+      ],
+      "correct_index": 0,
+      "explanation": "For a time until now is \"desde hace\"."
+    },
+    {
+      "prompt": "___ seis meses que no lo veo.",
+      "options": [
+        "Hacen",
+        "Hace",
+        "Desde"
+      ],
+      "correct_index": 1,
+      "explanation": "It is always \"hace\", also with several months."
+    },
+    {
+      "prompt": "Ana ___ mucho tiempo viviendo aquí.",
+      "options": [
+        "hace",
+        "lleva",
+        "está"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Llevar\" + time + -ndo."
+    },
+    {
+      "prompt": "Acabamos ___ llegar. (have just)",
+      "options": [
+        "a",
+        "de",
+        "que"
+      ],
+      "correct_index": 1,
+      "explanation": "Just done is \"acabar de\"."
+    },
+    {
+      "prompt": "Mi hermana dejó de ___ carne.",
+      "options": [
+        "comer",
+        "come",
+        "comiendo"
+      ],
+      "correct_index": 0,
+      "explanation": "After \"de\" comes the infinitive."
     }
   ]
 }

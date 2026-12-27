@@ -197,6 +197,66 @@
       ],
       "correct_index": 1,
       "explanation": "\"Haber\" has the short stem habr-, and \"there will be\" never changes."
+    },
+    {
+      "prompt": "Mañana ___ sol. (there will be, it will make)",
+      "options": [
+        "hará",
+        "hizo",
+        "hacerá"
+      ],
+      "correct_index": 0,
+      "explanation": "Hacer has the short stem har-."
+    },
+    {
+      "prompt": "Tú ___ un buen médico. (will be)",
+      "options": [
+        "eres",
+        "serás",
+        "será"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Tú\" takes -ás."
+    },
+    {
+      "prompt": "Nosotros ___ más tarde. (will eat)",
+      "options": [
+        "comeramos",
+        "comeremos",
+        "comerán"
+      ],
+      "correct_index": 1,
+      "explanation": "We takes -emos after the whole verb."
+    },
+    {
+      "prompt": "Yo ___ más, pero no tengo tiempo. (would read)",
+      "options": [
+        "leía",
+        "leeré",
+        "leería"
+      ],
+      "correct_index": 2,
+      "explanation": "Would is -ía after the whole verb."
+    },
+    {
+      "prompt": "¿Qué ___ ellos? (will say)",
+      "options": [
+        "dirán",
+        "dicen",
+        "decirán"
+      ],
+      "correct_index": 0,
+      "explanation": "Decir has the short stem dir-."
+    },
+    {
+      "prompt": "¿Te ___ salir conmigo? (would you like)",
+      "options": [
+        "gustaba",
+        "gustará",
+        "gustaría"
+      ],
+      "correct_index": 2,
+      "explanation": "Would is -ía after the whole verb."
     }
   ]
 }

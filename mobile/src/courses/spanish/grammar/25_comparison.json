@@ -193,6 +193,66 @@
       ],
       "correct_index": 2,
       "explanation": "\"The tallest\" with a girl: la más alta."
+    },
+    {
+      "prompt": "Este libro es ___ interesante que ese. (more)",
+      "options": [
+        "más",
+        "tan",
+        "mayor"
+      ],
+      "correct_index": 0,
+      "explanation": "More is \"más\"."
+    },
+    {
+      "prompt": "Ella trabaja ___ que yo. (less)",
+      "options": [
+        "menos",
+        "tan",
+        "menor"
+      ],
+      "correct_index": 0,
+      "explanation": "Less is \"menos\"."
+    },
+    {
+      "prompt": "Mi coche no es tan rápido ___ el tuyo.",
+      "options": [
+        "que",
+        "como",
+        "de"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Tan ... como\" is as ... as."
+    },
+    {
+      "prompt": "Hay más ___ veinte personas.",
+      "options": [
+        "como",
+        "que",
+        "de"
+      ],
+      "correct_index": 2,
+      "explanation": "Before a number it is \"más de\"."
+    },
+    {
+      "prompt": "Es ___ peor día de mi vida. (the)",
+      "options": [
+        "lo",
+        "el",
+        "un"
+      ],
+      "correct_index": 1,
+      "explanation": "The worst is \"el peor\", and \"día\" is masculine."
+    },
+    {
+      "prompt": "Tengo ___ paciencia como tú. (as much)",
+      "options": [
+        "tanto",
+        "tanta",
+        "tan"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Paciencia\" is feminine: \"tanta\"."
     }
   ]
 }

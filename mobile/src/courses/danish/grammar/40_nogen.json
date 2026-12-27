@@ -1,0 +1,266 @@
+{
+  "id": "nogen",
+  "title": "Nogen, nogle, noget",
+  "subtitle": "Some, any, all and each",
+  "level": "b2",
+  "sections": [
+    {
+      "heading": "Some and any",
+      "body": "\"Nogle\" is a few. \"Nogen\" is somebody, or any in questions and after \"ikke\". \"Noget\" is something, or some of what you can't count.",
+      "examples": [
+        {
+          "target": "Jeg har købt nogle æbler.",
+          "known": "I have bought some apples."
+        },
+        {
+          "target": "Har du nogen søskende?",
+          "known": "Do you have any siblings?"
+        },
+        {
+          "target": "Der er noget vand i glasset.",
+          "known": "There is some water in the glass."
+        }
+      ]
+    },
+    {
+      "heading": "Al, alt, alle",
+      "body": "\"Al\" with en-words, \"alt\" with et-words, \"alle\" with several.",
+      "examples": [
+        {
+          "target": "Al maden er spist.",
+          "known": "All the food is eaten."
+        },
+        {
+          "target": "Alle børn sover.",
+          "known": "All children are asleep."
+        }
+      ]
+    },
+    {
+      "heading": "Hver, hele, begge",
+      "body": "\"Hver\" and \"hvert\" are each. \"Hele\" is the whole of one thing. \"Begge\" is both of two.",
+      "examples": [
+        {
+          "target": "Hun løber hver dag.",
+          "known": "She runs every day."
+        },
+        {
+          "target": "Jeg sov hele dagen.",
+          "known": "I slept all day."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "Jeg har købt ___ æbler. (a few)",
+      "options": [
+        "noget",
+        "nogen",
+        "nogle"
+      ],
+      "correct_index": 2,
+      "explanation": "A few of them, in a plain statement, is \"nogle\"."
+    },
+    {
+      "prompt": "Er der ___ hjemme? (anybody)",
+      "options": [
+        "noget",
+        "nogle",
+        "nogen"
+      ],
+      "correct_index": 2,
+      "explanation": "Anybody is \"nogen\"."
+    },
+    {
+      "prompt": "Vil du have ___ at drikke?",
+      "options": [
+        "nogle",
+        "nogen",
+        "noget"
+      ],
+      "correct_index": 2,
+      "explanation": "Something is \"noget\"."
+    },
+    {
+      "prompt": "Jeg har ikke ___ penge.",
+      "options": [
+        "noget",
+        "nogle",
+        "nogen"
+      ],
+      "correct_index": 2,
+      "explanation": "Any after \"ikke\" is \"nogen\", and \"penge\" is plural."
+    },
+    {
+      "prompt": "Har du ___ søskende? (any)",
+      "options": [
+        "noget",
+        "nogle",
+        "nogen"
+      ],
+      "correct_index": 2,
+      "explanation": "Any in a question is \"nogen\"."
+    },
+    {
+      "prompt": "___ mennesker kan ikke lide kaffe. (some)",
+      "options": [
+        "Noget",
+        "Nogen",
+        "Nogle"
+      ],
+      "correct_index": 2,
+      "explanation": "Some of them, in a statement, is \"nogle\"."
+    },
+    {
+      "prompt": "Der er ___ vand på gulvet.",
+      "options": [
+        "noget",
+        "hvert",
+        "nogle"
+      ],
+      "correct_index": 0,
+      "explanation": "You can't count water, so \"noget\"."
+    },
+    {
+      "prompt": "___ børn skal i skole. (all)",
+      "options": [
+        "Alle",
+        "Alt",
+        "Al"
+      ],
+      "correct_index": 0,
+      "explanation": "Several take \"alle\"."
+    },
+    {
+      "prompt": "___ maden er spist. (all)",
+      "options": [
+        "Alt",
+        "Alle",
+        "Al"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Mad\" is an en-word that you can't count: \"al\"."
+    },
+    {
+      "prompt": "___ vandet er væk. (all)",
+      "options": [
+        "Alt",
+        "Alle",
+        "Al"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Vand\" is an et-word that you can't count: \"alt\"."
+    },
+    {
+      "prompt": "___ barn fik en gave. (each)",
+      "options": [
+        "Alle",
+        "Hver",
+        "Hvert"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Barn\" is an et-word: \"hvert\". \"Alle\" needs several."
+    },
+    {
+      "prompt": "___ dag løber hun fem kilometer. (every)",
+      "options": [
+        "Alle",
+        "Hvert",
+        "Hver"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Dag\" is an en-word: \"hver\"."
+    },
+    {
+      "prompt": "Jeg arbejdede ___ dagen. (all day)",
+      "options": [
+        "hel",
+        "hele",
+        "alle"
+      ],
+      "correct_index": 1,
+      "explanation": "One whole day is \"hele dagen\"."
+    },
+    {
+      "prompt": "De har to sønner. ___ er læger.",
+      "options": [
+        "Både",
+        "Begge",
+        "Hver"
+      ],
+      "correct_index": 1,
+      "explanation": "Both of two is \"begge\". \"Både\" needs \"og\" after it."
+    },
+    {
+      "prompt": "___ kan gøre det. (anybody)",
+      "options": [
+        "Hvert",
+        "Ethvert",
+        "Enhver"
+      ],
+      "correct_index": 2,
+      "explanation": "A person is \"enhver\". The other two need an et-word."
+    },
+    {
+      "prompt": "Vi kender ___ her. (nobody)",
+      "options": [
+        "ingen ikke",
+        "ikke nogle",
+        "ikke nogen"
+      ],
+      "correct_index": 2,
+      "explanation": "Not anybody is \"ikke nogen\". One negation is enough."
+    },
+    {
+      "prompt": "Har du hørt ___ fra hende? (anything)",
+      "options": [
+        "nogle",
+        "nogen",
+        "noget"
+      ],
+      "correct_index": 2,
+      "explanation": "Anything is \"noget\"."
+    },
+    {
+      "prompt": "Om ___ dage rejser vi. (a few)",
+      "options": [
+        "noget",
+        "nogle",
+        "hver"
+      ],
+      "correct_index": 1,
+      "explanation": "A few days is \"nogle dage\"."
+    },
+    {
+      "prompt": "___ af os var trætte. (all)",
+      "options": [
+        "Al",
+        "Alle",
+        "Alt"
+      ],
+      "correct_index": 1,
+      "explanation": "Several people take \"alle\"."
+    },
+    {
+      "prompt": "___ hus i gaden er solgt. (every)",
+      "options": [
+        "Alle",
+        "Hver",
+        "Hvert"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Hus\" is an et-word, and one at a time: \"hvert\"."
+    },
+    {
+      "prompt": "Der står ___ ved døren. Hvem er han? (somebody)",
+      "options": [
+        "noget",
+        "nogle",
+        "nogen"
+      ],
+      "correct_index": 2,
+      "explanation": "One person that you don't know is \"nogen\"."
+    }
+  ]
+}

@@ -217,6 +217,46 @@
       ],
       "correct_index": 0,
       "explanation": "\"Like best\" is \"bedst lide\"."
+    },
+    {
+      "prompt": "Min taske er ___ end din. (heavy)",
+      "options": [
+        "mere tung",
+        "tungere",
+        "tungest"
+      ],
+      "correct_index": 1,
+      "explanation": "Tung, tungere, tungest. Before \"end\" you need the one on -ere."
+    },
+    {
+      "prompt": "Hun løber ___ end mig. (faster)",
+      "options": [
+        "hurtigst",
+        "hurtigere",
+        "mere hurtig"
+      ],
+      "correct_index": 1,
+      "explanation": "Hurtig, hurtigere, hurtigst."
+    },
+    {
+      "prompt": "Det er den ___ film, jeg har set. (worst)",
+      "options": [
+        "dårlige",
+        "værre",
+        "værste"
+      ],
+      "correct_index": 2,
+      "explanation": "Dårlig, værre, værst, and -e after \"den\"."
+    },
+    {
+      "prompt": "Jeg er ikke så gammel ___ dig.",
+      "options": [
+        "som",
+        "så",
+        "end"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Så ... som\" is as ... as."
     }
   ]
 }

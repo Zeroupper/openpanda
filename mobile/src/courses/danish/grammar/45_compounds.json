@@ -1,0 +1,262 @@
+{
+  "id": "compounds",
+  "title": "Arbejdsplads, børnebog",
+  "subtitle": "Building long words",
+  "level": "b2",
+  "sections": [
+    {
+      "heading": "One word, and the last part decides",
+      "body": "Two nouns are written together. The last one gives \"en\" or \"et\" and the plural.",
+      "examples": [
+        {
+          "target": "et bord, et køkkenbord",
+          "known": "a table, a kitchen table"
+        },
+        {
+          "target": "en lampe, en bordlampe",
+          "known": "a lamp, a table lamp"
+        }
+      ]
+    },
+    {
+      "heading": "A letter in between",
+      "body": "Often -s-, sometimes -e-.",
+      "examples": [
+        {
+          "target": "arbejde + plads: en arbejdsplads",
+          "known": "a workplace"
+        },
+        {
+          "target": "barn + bog: en børnebog",
+          "known": "a children's book"
+        }
+      ]
+    },
+    {
+      "heading": "Endings that make nouns",
+      "body": "-hed, -ning and -dom are en-words, and so are most on -else. -skab for a relation and -eri are et-words.",
+      "examples": [
+        {
+          "target": "frihed, bevægelse, undervisning, sygdom",
+          "known": "freedom, movement, teaching, illness"
+        },
+        {
+          "target": "et venskab, et bageri",
+          "known": "a friendship, a bakery"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "Vi har købt ___ sommerhus.",
+      "options": [
+        "den",
+        "en",
+        "et"
+      ],
+      "correct_index": 2,
+      "explanation": "The last part decides: et hus, et sommerhus."
+    },
+    {
+      "prompt": "Jeg mangler ___ bordlampe.",
+      "options": [
+        "det",
+        "et",
+        "en"
+      ],
+      "correct_index": 2,
+      "explanation": "The last part decides: en lampe, en bordlampe."
+    },
+    {
+      "prompt": "\"A kitchen table\" is ___.",
+      "options": [
+        "et køkkenbord",
+        "en køkkenbord",
+        "et køkken bord"
+      ],
+      "correct_index": 0,
+      "explanation": "One word, and \"et\" because of \"bord\"."
+    },
+    {
+      "prompt": "\"A workplace\" is ___.",
+      "options": [
+        "en arbejdsplads",
+        "en arbejde plads",
+        "en arbejdeplads"
+      ],
+      "correct_index": 0,
+      "explanation": "One word, with -s- in between and without the -e."
+    },
+    {
+      "prompt": "\"A birthday present\" is ___.",
+      "options": [
+        "en fødselsdaggave",
+        "en fødselsdagsgave",
+        "en fødselsdag gave"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Fødselsdag\" takes -s- before the next part, and it is all one word."
+    },
+    {
+      "prompt": "\"A children's book\" is ___.",
+      "options": [
+        "en barnbog",
+        "en børnebog",
+        "en børn bog"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Børn\" plus -e- plus \"bog\", in one word."
+    },
+    {
+      "prompt": "Der er kun ___ mulighed. (one)",
+      "options": [
+        "et",
+        "en",
+        "noget"
+      ],
+      "correct_index": 1,
+      "explanation": "Words on -hed are en-words."
+    },
+    {
+      "prompt": "Han fik ___ god uddannelse.",
+      "options": [
+        "en",
+        "det",
+        "et"
+      ],
+      "correct_index": 0,
+      "explanation": "Most words on -else are en-words, and \"god\" without -t shows it."
+    },
+    {
+      "prompt": "De har ___ godt venskab.",
+      "options": [
+        "et",
+        "den",
+        "en"
+      ],
+      "correct_index": 0,
+      "explanation": "Venskab is an et-word, which \"godt\" shows too."
+    },
+    {
+      "prompt": "\"Fri\" is free. \"Freedom\" is ___.",
+      "options": [
+        "frihed",
+        "fridom",
+        "friskab"
+      ],
+      "correct_index": 0,
+      "explanation": "From an adjective you mostly make a noun with -hed."
+    },
+    {
+      "prompt": "\"Undervise\" is to teach. \"Teaching\" is ___.",
+      "options": [
+        "underviselse",
+        "undervisning",
+        "undervished"
+      ],
+      "correct_index": 1,
+      "explanation": "This one takes -ning."
+    },
+    {
+      "prompt": "\"Bevæge\" is to move. \"A movement\" is ___.",
+      "options": [
+        "en bevægelse",
+        "et bevægelse",
+        "en bevægning"
+      ],
+      "correct_index": 0,
+      "explanation": "This one takes -else, and it is an en-word."
+    },
+    {
+      "prompt": "\"Syg\" is ill. \"An illness\" is ___.",
+      "options": [
+        "en sygdom",
+        "et sygdom",
+        "en sygskab"
+      ],
+      "correct_index": 0,
+      "explanation": "It takes -dom, and it is an en-word."
+    },
+    {
+      "prompt": "\"Bage\" is to bake. \"A bakery\" is ___.",
+      "options": [
+        "en bageri",
+        "et bageri",
+        "en bagning"
+      ],
+      "correct_index": 1,
+      "explanation": "A place takes -eri and is an et-word. \"Bagning\" is the baking."
+    },
+    {
+      "prompt": "\"The train station\" is ___.",
+      "options": [
+        "togetstationen",
+        "tog stationen",
+        "togstationen"
+      ],
+      "correct_index": 2,
+      "explanation": "One word, and only the last part takes the ending."
+    },
+    {
+      "prompt": "\"Two summer houses\" is ___.",
+      "options": [
+        "to somrehuse",
+        "to sommerhuse",
+        "to sommere huse"
+      ],
+      "correct_index": 1,
+      "explanation": "Only the last part takes the plural."
+    },
+    {
+      "prompt": "\"A wine glass\" is ___.",
+      "options": [
+        "en vinglas",
+        "et glasvin",
+        "et vinglas"
+      ],
+      "correct_index": 2,
+      "explanation": "The thing itself comes last: a glass. \"Et\" because of \"glas\"."
+    },
+    {
+      "prompt": "\"Købe\" is to buy. \"A buyer\" is ___.",
+      "options": [
+        "en købning",
+        "en køber",
+        "et køber"
+      ],
+      "correct_index": 1,
+      "explanation": "A person takes -er and \"en\"."
+    },
+    {
+      "prompt": "\"Impossible\" is ___.",
+      "options": [
+        "ikkemulig",
+        "imulig",
+        "umulig"
+      ],
+      "correct_index": 2,
+      "explanation": "Danish turns an adjective around with u-."
+    },
+    {
+      "prompt": "\"Out of work\" is ___.",
+      "options": [
+        "uarbejde",
+        "arbejdsfri",
+        "arbejdsløs"
+      ],
+      "correct_index": 2,
+      "explanation": "Without something is -løs. \"Arbejdsfri\" is having time off."
+    },
+    {
+      "prompt": "Hvor er ___ skolebog? (my)",
+      "options": [
+        "min",
+        "mine",
+        "mit"
+      ],
+      "correct_index": 0,
+      "explanation": "The last part decides: en bog, min skolebog."
+    }
+  ]
+}

@@ -195,6 +195,66 @@
       ],
       "correct_index": 1,
       "explanation": "\"His\" with one person is \"su\"."
+    },
+    {
+      "prompt": "¿Es ___ libro, Ana? (your)",
+      "options": [
+        "tú",
+        "tus",
+        "tu"
+      ],
+      "correct_index": 2,
+      "explanation": "One book: \"tu\". \"Tú\" with the accent is \"you\"."
+    },
+    {
+      "prompt": "Me gustan ___ zapatos. (my)",
+      "options": [
+        "mi",
+        "mis",
+        "míos"
+      ],
+      "correct_index": 1,
+      "explanation": "Several shoes: \"mis\"."
+    },
+    {
+      "prompt": "\"My sister's car\" is ___.",
+      "options": [
+        "mi hermana's carro",
+        "el carro de mi hermana",
+        "el carro mi hermana"
+      ],
+      "correct_index": 1,
+      "explanation": "There is no 's: you say \"de\"."
+    },
+    {
+      "prompt": "Vivo con ___ abuelos. (my)",
+      "options": [
+        "mi",
+        "mis",
+        "mío"
+      ],
+      "correct_index": 1,
+      "explanation": "Several: \"mis\"."
+    },
+    {
+      "prompt": "Los niños aman a ___ perro. (their)",
+      "options": [
+        "sus",
+        "su",
+        "suyos"
+      ],
+      "correct_index": 1,
+      "explanation": "One dog: \"su\", also with several owners."
+    },
+    {
+      "prompt": "___ profesores son buenos. (our)",
+      "options": [
+        "Nuestros",
+        "Nuestras",
+        "Nuestro"
+      ],
+      "correct_index": 0,
+      "explanation": "Several, and \"profesores\" is masculine."
     }
   ]
 }

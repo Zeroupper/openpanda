@@ -1,6 +1,6 @@
 import { router } from "expo-router";
 import { topics } from "../../core/answers";
-import { levels } from "../../core/level";
+import { grammarLevels } from "../../core/level";
 import { findWeakSpots } from "../../core/weak-spots";
 import { tr } from "../../languages/tr";
 import { useApp } from "../../state/app";
@@ -17,7 +17,7 @@ export default function Grammar() {
   return (
     <Screen>
       <Text variant="headline">{tr("Grammar")}</Text>
-      {levels.map((level) => {
+      {grammarLevels.map((level) => {
         const lessons = grammar.filter((l) => l.level === level);
         if (lessons.length === 0) return null;
         const done = lessons.filter((l) => finishedLessons.has(l.id)).length;

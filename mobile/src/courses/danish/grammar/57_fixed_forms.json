@@ -1,0 +1,258 @@
+{
+  "id": "fixed_forms",
+  "title": "Til fods, i live, længe leve",
+  "subtitle": "Old forms that are still alive",
+  "level": "c1",
+  "sections": [
+    {
+      "heading": "Til plus -s",
+      "body": "An old ending that lives on in fixed phrases.",
+      "examples": [
+        {
+          "target": "til fods, til søs, til bords, til sengs",
+          "known": "on foot, at sea, to the table, to bed"
+        }
+      ]
+    },
+    {
+      "heading": "I live, i tide, på tide",
+      "body": "An old -e. \"I god tid\" has none.",
+      "examples": [
+        {
+          "target": "Han er stadig i live.",
+          "known": "He is still alive."
+        },
+        {
+          "target": "Det er på tide.",
+          "known": "It is about time."
+        }
+      ]
+    },
+    {
+      "heading": "Wishes without -r",
+      "body": "The plain verb wishes or demands something.",
+      "examples": [
+        {
+          "target": "Længe leve brudeparret!",
+          "known": "Long live the couple!"
+        },
+        {
+          "target": "Koste hvad det vil.",
+          "known": "Whatever it costs."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "Vi gik til ___. (on foot)",
+      "options": [
+        "fødder",
+        "fod",
+        "fods"
+      ],
+      "correct_index": 2,
+      "explanation": "A fixed phrase with the old -s: \"til fods\"."
+    },
+    {
+      "prompt": "Er hun stadig i ___? (alive)",
+      "options": [
+        "livs",
+        "liv",
+        "live"
+      ],
+      "correct_index": 2,
+      "explanation": "Alive is \"i live\", with the old -e."
+    },
+    {
+      "prompt": "Værsgo, gå til ___! (to the table)",
+      "options": [
+        "bord",
+        "bords",
+        "bordene"
+      ],
+      "correct_index": 1,
+      "explanation": "A fixed phrase with the old -s: \"til bords\"."
+    },
+    {
+      "prompt": "Klokken er mange. Vi går til ___. (to bed)",
+      "options": [
+        "sengs",
+        "sengene",
+        "senge"
+      ],
+      "correct_index": 0,
+      "explanation": "A fixed phrase with the old -s: \"til sengs\"."
+    },
+    {
+      "prompt": "Han var til ___ i tolv år. (at sea)",
+      "options": [
+        "søer",
+        "sø",
+        "søs"
+      ],
+      "correct_index": 2,
+      "explanation": "A fixed phrase with the old -s: \"til søs\"."
+    },
+    {
+      "prompt": "Længe ___ brudeparret!",
+      "options": [
+        "levet",
+        "lever",
+        "leve"
+      ],
+      "correct_index": 2,
+      "explanation": "A wish takes the plain verb, without -r."
+    },
+    {
+      "prompt": "Gud ___ Danmark! (keep)",
+      "options": [
+        "bevare",
+        "bevaret",
+        "bevarer"
+      ],
+      "correct_index": 0,
+      "explanation": "A wish takes the plain verb, without -r."
+    },
+    {
+      "prompt": "Jeg vil have den, ___ hvad det vil.",
+      "options": [
+        "koster",
+        "koste",
+        "kostet"
+      ],
+      "correct_index": 1,
+      "explanation": "The fixed phrase is \"koste hvad det vil\"."
+    },
+    {
+      "prompt": "Det er på ___, at du kommer. (about time)",
+      "options": [
+        "tid",
+        "tide",
+        "tiden"
+      ],
+      "correct_index": 1,
+      "explanation": "About time is \"på tide\", with the old -e."
+    },
+    {
+      "prompt": "Vi kom i god ___. (with time to spare)",
+      "options": [
+        "tiden",
+        "tide",
+        "tid"
+      ],
+      "correct_index": 2,
+      "explanation": "With \"god\" there is no -e: \"i god tid\"."
+    },
+    {
+      "prompt": "Han blev reddet i ___. (before it was too late)",
+      "options": [
+        "tide",
+        "tider",
+        "tids"
+      ],
+      "correct_index": 0,
+      "explanation": "In time is \"i tide\", with the old -e."
+    },
+    {
+      "prompt": "Tag én ___ gangen! (one at a time)",
+      "options": [
+        "ad",
+        "til",
+        "om"
+      ],
+      "correct_index": 0,
+      "explanation": "One at a time is \"én ad gangen\"."
+    },
+    {
+      "prompt": "Jeg har bogen til ___. (on loan)",
+      "options": [
+        "låns",
+        "låne",
+        "lån"
+      ],
+      "correct_index": 0,
+      "explanation": "A fixed phrase with the old -s: \"til låns\"."
+    },
+    {
+      "prompt": "Huset er til ___. (for sale)",
+      "options": [
+        "salgs",
+        "salg",
+        "sælge"
+      ],
+      "correct_index": 1,
+      "explanation": "This one has no -s: \"til salg\"."
+    },
+    {
+      "prompt": "Pas på, at I ikke kommer til ___! (get hurt)",
+      "options": [
+        "skader",
+        "skade",
+        "skades"
+      ],
+      "correct_index": 1,
+      "explanation": "To get hurt is \"komme til skade\"."
+    },
+    {
+      "prompt": "Alle dyr, det ___ sig store eller små, sover. (be they)",
+      "options": [
+        "var",
+        "er",
+        "være"
+      ],
+      "correct_index": 2,
+      "explanation": "The fixed phrase \"det være sig\" takes the plain verb."
+    },
+    {
+      "prompt": "Jeg kan digtet ___. (by heart)",
+      "options": [
+        "uden at",
+        "udenad",
+        "udad"
+      ],
+      "correct_index": 1,
+      "explanation": "By heart is \"udenad\", in one word."
+    },
+    {
+      "prompt": "Hvad er der i ___? (the matter)",
+      "options": [
+        "veje",
+        "vejen",
+        "vejs"
+      ],
+      "correct_index": 1,
+      "explanation": "What is the matter is \"hvad er der i vejen\"."
+    },
+    {
+      "prompt": "Vi er nået til ___ ende. (the end of the road)",
+      "options": [
+        "vejen",
+        "vej",
+        "vejs"
+      ],
+      "correct_index": 2,
+      "explanation": "The fixed phrase is \"til vejs ende\", with the old -s."
+    },
+    {
+      "prompt": "Hun kom med det ___. (at once)",
+      "options": [
+        "samme",
+        "ens",
+        "selv"
+      ],
+      "correct_index": 0,
+      "explanation": "At once is \"med det samme\"."
+    },
+    {
+      "prompt": "Soldaten blev taget til ___. (prisoner)",
+      "options": [
+        "fanges",
+        "fange",
+        "fanget"
+      ],
+      "correct_index": 1,
+      "explanation": "The fixed phrase is \"tage til fange\"."
+    }
+  ]
+}

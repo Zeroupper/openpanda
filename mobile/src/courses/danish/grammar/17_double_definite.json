@@ -229,6 +229,36 @@
       ],
       "correct_index": 0,
       "explanation": "After \"vores\", and in the plural, -e."
+    },
+    {
+      "prompt": "\"The new books\" is ___.",
+      "options": [
+        "de nye bøgerne",
+        "de nye bøger",
+        "nye bøgerne"
+      ],
+      "correct_index": 1,
+      "explanation": "With an adjective \"de\" stands in front, and \"the\" is not added to the noun again."
+    },
+    {
+      "prompt": "Hvem er den høje ___? (man)",
+      "options": [
+        "manden",
+        "mand",
+        "mænd"
+      ],
+      "correct_index": 1,
+      "explanation": "After \"den\" plus an adjective the noun has no ending."
+    },
+    {
+      "prompt": "Kan du se ___ store træ?",
+      "options": [
+        "de",
+        "den",
+        "det"
+      ],
+      "correct_index": 2,
+      "explanation": "Et træ, so \"det\"."
     }
   ]
 }

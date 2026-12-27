@@ -221,6 +221,36 @@
       ],
       "correct_index": 0,
       "explanation": "\"At være\" is irregular: er."
+    },
+    {
+      "prompt": "Hvor ___ du? (work)",
+      "options": [
+        "er arbejde",
+        "arbejde",
+        "arbejder"
+      ],
+      "correct_index": 2,
+      "explanation": "The present takes -r, for all persons."
+    },
+    {
+      "prompt": "Vi ___ meget glade.",
+      "options": [
+        "er",
+        "erer",
+        "være"
+      ],
+      "correct_index": 0,
+      "explanation": "The present of \"være\" is \"er\"."
+    },
+    {
+      "prompt": "\"Do you speak English?\" is ___.",
+      "options": [
+        "Tale du engelsk?",
+        "Gør du tale engelsk?",
+        "Taler du engelsk?"
+      ],
+      "correct_index": 2,
+      "explanation": "No \"do\": the verb with -r comes first."
     }
   ]
 }

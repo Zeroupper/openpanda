@@ -1,0 +1,244 @@
+{
+  "id": "past_perfect_continuous",
+  "title": "Past perfect continuous",
+  "subtitle": "had been waiting – mióta tartott már akkor",
+  "level": "b2",
+  "sections": [
+    {
+      "heading": "had been + -ing",
+      "body": "Egy múltbeli pillanatig már egy ideje tartó cselekvés. Az időtartam a lényeg.",
+      "examples": [
+        {
+          "target": "I had been waiting for an hour when the bus came.",
+          "known": "Már egy órája vártam, amikor jött a busz."
+        }
+      ]
+    },
+    {
+      "heading": "had + harmadik alak",
+      "body": "Ha az eredmény vagy a darabszám számít, és állapotigéknél (know, have, be), nincs -ing.",
+      "examples": [
+        {
+          "target": "She had written three letters by noon.",
+          "known": "Délig három levelet írt meg."
+        },
+        {
+          "target": "I had known him for years.",
+          "known": "Évek óta ismertem."
+        }
+      ]
+    },
+    {
+      "heading": "Következmény a múltban",
+      "body": "Megmagyarázza, miért volt valami olyan, amilyen.",
+      "examples": [
+        {
+          "target": "His eyes were red because he had been crying.",
+          "known": "Piros volt a szeme, mert sírt."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "I ___ for an hour when the bus finally came.",
+      "options": [
+        "had been waiting",
+        "am waiting",
+        "have been waiting"
+      ],
+      "correct_index": 0,
+      "explanation": "Egy múltbeli pillanatig tartott, ezért 'had been waiting'. A 'have been' a mostanig tartana."
+    },
+    {
+      "prompt": "She was tired because she ___ all day.",
+      "options": [
+        "is working",
+        "has been working",
+        "had been working"
+      ],
+      "correct_index": 2,
+      "explanation": "A fáradtság a múltban volt, az ok még előtte: 'had been working'."
+    },
+    {
+      "prompt": "By noon he ___ three letters. (mind elkészült)",
+      "options": [
+        "had been writing",
+        "had written",
+        "has written"
+      ],
+      "correct_index": 1,
+      "explanation": "Darabszám és kész eredmény: 'had written', -ing nélkül."
+    },
+    {
+      "prompt": "I ___ her for years before we married.",
+      "options": [
+        "have known",
+        "had been knowing",
+        "had known"
+      ],
+      "correct_index": 2,
+      "explanation": "A 'know' állapotige, nem kap -ing-et; múltbeli pontig pedig 'had' kell."
+    },
+    {
+      "prompt": "The ground was wet because it ___.",
+      "options": [
+        "has been raining",
+        "had been raining",
+        "is raining"
+      ],
+      "correct_index": 1,
+      "explanation": "A nedves föld a múltban volt, az eső még előtte."
+    },
+    {
+      "prompt": "How long ___ when the train arrived?",
+      "options": [
+        "had you been waiting",
+        "you had been waiting",
+        "have you been waiting"
+      ],
+      "correct_index": 0,
+      "explanation": "Kérdésben a 'had' az alany elé kerül, és a múlthoz 'had' kell, nem 'have'."
+    },
+    {
+      "prompt": "They ___ long when the phone rang.",
+      "options": [
+        "hadn't been sleeping",
+        "weren't been sleeping",
+        "haven't been sleeping"
+      ],
+      "correct_index": 0,
+      "explanation": "Tagadás: 'hadn't been' + -ing."
+    },
+    {
+      "prompt": "He had been ___ for hours, so his feet hurt.",
+      "options": [
+        "walk",
+        "walked",
+        "walking"
+      ],
+      "correct_index": 2,
+      "explanation": "A 'had been' után itt -ing alak áll."
+    },
+    {
+      "prompt": "We had been driving ___ two hours before we stopped.",
+      "options": [
+        "since",
+        "for",
+        "during"
+      ],
+      "correct_index": 1,
+      "explanation": "Időtartam előtt 'for' áll; a 'since' kezdőpontot kér."
+    },
+    {
+      "prompt": "She had been living there ___ 2010 when I met her.",
+      "options": [
+        "since",
+        "during",
+        "for"
+      ],
+      "correct_index": 0,
+      "explanation": "Kezdőpont előtt 'since' áll."
+    },
+    {
+      "prompt": "I ___ this film twice before, so I knew the end.",
+      "options": [
+        "had seen",
+        "have seen",
+        "had been seeing"
+      ],
+      "correct_index": 0,
+      "explanation": "Hányszor: kész eredmény, ezért 'had seen'."
+    },
+    {
+      "prompt": "His hands were dirty because he ___ the car.",
+      "options": [
+        "repairs",
+        "has repaired",
+        "had been repairing"
+      ],
+      "correct_index": 2,
+      "explanation": "A piszkos kéz a múltban volt, a javítás előtte folyt."
+    },
+    {
+      "prompt": "She ___ the same car for years, so she bought a new one.",
+      "options": [
+        "has had",
+        "had been having",
+        "had had"
+      ],
+      "correct_index": 2,
+      "explanation": "A birtoklást jelentő 'have' állapotige, nincs -ing; a múlthoz 'had had' kell."
+    },
+    {
+      "prompt": "When I arrived, they ___ dinner, so I ate alone.",
+      "options": [
+        "have already finished",
+        "had already been finishing",
+        "had already finished"
+      ],
+      "correct_index": 2,
+      "explanation": "Befejezett cselekvés: 'had finished'."
+    },
+    {
+      "prompt": "We ___ about you just before you came in.",
+      "options": [
+        "have been talking",
+        "had been talking",
+        "are talking"
+      ],
+      "correct_index": 1,
+      "explanation": "A belépés a múltban volt, a beszélgetés előtte folyt."
+    },
+    {
+      "prompt": "He failed the exam last year because he ___ enough before it.",
+      "options": [
+        "isn't studying",
+        "hasn't been studying",
+        "hadn't been studying"
+      ],
+      "correct_index": 2,
+      "explanation": "A bukás a múltban volt, az ok előtte: 'hadn't been'."
+    },
+    {
+      "prompt": "It was the first time I ___ sushi.",
+      "options": [
+        "had been eating",
+        "had eaten",
+        "have eaten"
+      ],
+      "correct_index": 1,
+      "explanation": "'It was the first time' után 'had' + harmadik alak áll."
+    },
+    {
+      "prompt": "Az 'Egy órája vártunk, amikor megjött' angolul: ___.",
+      "options": [
+        "We had been waiting for an hour when he came",
+        "We were waiting since an hour when he came",
+        "We have been waiting for an hour when he came"
+      ],
+      "correct_index": 0,
+      "explanation": "Múltbeli pontig tartott, és az időtartam elé 'for' kell."
+    },
+    {
+      "prompt": "The children were muddy; they ___ in the garden.",
+      "options": [
+        "are playing",
+        "have been playing",
+        "had been playing"
+      ],
+      "correct_index": 2,
+      "explanation": "A sár a múltban volt, a játék előtte folyt."
+    },
+    {
+      "prompt": "I realised I ___ my keys at work that morning.",
+      "options": [
+        "had left",
+        "have left",
+        "had been leaving"
+      ],
+      "correct_index": 0,
+      "explanation": "Egyszeri, kész cselekvés: 'had left'."
+    }
+  ]
+}

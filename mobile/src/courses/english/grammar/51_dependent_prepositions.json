@@ -1,0 +1,240 @@
+{
+  "id": "dependent_prepositions",
+  "title": "depend on, good at, afraid of",
+  "subtitle": "Igék, melléknevek és elöljáróik",
+  "level": "b2",
+  "sections": [
+    {
+      "heading": "Igék",
+      "body": "depend on, rely on, consist of, apologise for, succeed in, believe in, belong to.",
+      "examples": [
+        {
+          "target": "It depends on the weather.",
+          "known": "Az időjárástól függ."
+        }
+      ]
+    },
+    {
+      "heading": "Melléknevek",
+      "body": "good at, afraid of, proud of, interested in, keen on, responsible for, similar to, famous for.",
+      "examples": [
+        {
+          "target": "She is good at maths.",
+          "known": "Jó matekból."
+        }
+      ]
+    },
+    {
+      "heading": "Utánuk -ing",
+      "body": "Elöljáró után az ige mindig -ing alakú.",
+      "examples": [
+        {
+          "target": "He succeeded in passing.",
+          "known": "Sikerült átmennie."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "It depends ___ the weather.",
+      "options": [
+        "of",
+        "from",
+        "on"
+      ],
+      "correct_index": 2,
+      "explanation": "'depend on' = valamitől függ."
+    },
+    {
+      "prompt": "She is very good ___ maths.",
+      "options": [
+        "on",
+        "at",
+        "from"
+      ],
+      "correct_index": 1,
+      "explanation": "'good at' = jó valamiben."
+    },
+    {
+      "prompt": "I'm afraid ___ spiders. (félek tőlük)",
+      "options": [
+        "of",
+        "with",
+        "from"
+      ],
+      "correct_index": 0,
+      "explanation": "'afraid of' = fél valamitől."
+    },
+    {
+      "prompt": "He succeeded in ___ the exam.",
+      "options": [
+        "passing",
+        "pass",
+        "to pass"
+      ],
+      "correct_index": 0,
+      "explanation": "Elöljáró után -ing áll."
+    },
+    {
+      "prompt": "Are you interested ___ art?",
+      "options": [
+        "in",
+        "about",
+        "for"
+      ],
+      "correct_index": 0,
+      "explanation": "'interested in' = érdekli valami."
+    },
+    {
+      "prompt": "She is married ___ a doctor. (orvos a férje)",
+      "options": [
+        "with",
+        "to",
+        "by"
+      ],
+      "correct_index": 1,
+      "explanation": "'married to'."
+    },
+    {
+      "prompt": "This bag belongs ___ me.",
+      "options": [
+        "–",
+        "for",
+        "to"
+      ],
+      "correct_index": 2,
+      "explanation": "'belong to' = valakié."
+    },
+    {
+      "prompt": "The team consists ___ ten people.",
+      "options": [
+        "of",
+        "in",
+        "from"
+      ],
+      "correct_index": 0,
+      "explanation": "'consist of' = áll valamiből."
+    },
+    {
+      "prompt": "He is responsible ___ the budget.",
+      "options": [
+        "of",
+        "for",
+        "from"
+      ],
+      "correct_index": 1,
+      "explanation": "'responsible for' = felelős valamiért."
+    },
+    {
+      "prompt": "I'm looking forward to ___ you.",
+      "options": [
+        "see",
+        "seeing",
+        "saw"
+      ],
+      "correct_index": 1,
+      "explanation": "A 'to' itt elöljáró, utána -ing áll."
+    },
+    {
+      "prompt": "We are proud ___ you.",
+      "options": [
+        "on",
+        "of",
+        "from"
+      ],
+      "correct_index": 1,
+      "explanation": "'proud of' = büszke valakire."
+    },
+    {
+      "prompt": "Listen ___ me!",
+      "options": [
+        "to",
+        "at",
+        "–"
+      ],
+      "correct_index": 0,
+      "explanation": "'listen to' = hallgat valakit."
+    },
+    {
+      "prompt": "I agree ___ you.",
+      "options": [
+        "to",
+        "with",
+        "–"
+      ],
+      "correct_index": 1,
+      "explanation": "'agree with' = egyetért valakivel."
+    },
+    {
+      "prompt": "She's thinking ___ buying a house.",
+      "options": [
+        "on",
+        "of",
+        "in"
+      ],
+      "correct_index": 1,
+      "explanation": "'think of' + -ing = gondolkodik rajta."
+    },
+    {
+      "prompt": "He reminds me ___ my uncle.",
+      "options": [
+        "of",
+        "on",
+        "to"
+      ],
+      "correct_index": 0,
+      "explanation": "'remind somebody of' = emlékeztet valakire."
+    },
+    {
+      "prompt": "Your car is similar ___ mine.",
+      "options": [
+        "than",
+        "with",
+        "to"
+      ],
+      "correct_index": 2,
+      "explanation": "'similar to' = hasonló valamihez."
+    },
+    {
+      "prompt": "They blamed me ___ the mistake.",
+      "options": [
+        "of",
+        "with",
+        "for"
+      ],
+      "correct_index": 2,
+      "explanation": "'blame somebody for'."
+    },
+    {
+      "prompt": "Budapest is famous ___ its baths.",
+      "options": [
+        "from",
+        "for",
+        "about"
+      ],
+      "correct_index": 1,
+      "explanation": "'famous for' = híres valamiről."
+    },
+    {
+      "prompt": "We discussed ___ the plan.",
+      "options": [
+        "about",
+        "–",
+        "on"
+      ],
+      "correct_index": 1,
+      "explanation": "A 'discuss' után nincs elöljáró."
+    },
+    {
+      "prompt": "Thank you for ___ me.",
+      "options": [
+        "help",
+        "helping",
+        "to help"
+      ],
+      "correct_index": 1,
+      "explanation": "Elöljáró után -ing áll."
+    }
+  ]
+}

@@ -1,0 +1,248 @@
+{
+  "id": "inversion",
+  "title": "Never have I seen...",
+  "subtitle": "Fordított szórend tagadó kezdés után",
+  "level": "c1",
+  "sections": [
+    {
+      "heading": "Tagadó vagy korlátozó szó elöl",
+      "body": "never, rarely, seldom, little, nowhere, at no time után kérdő szórend jön: segédige + alany.",
+      "examples": [
+        {
+          "target": "Never have I seen such a thing.",
+          "known": "Soha nem láttam még ilyet."
+        },
+        {
+          "target": "Rarely does he complain.",
+          "known": "Ritkán panaszkodik."
+        }
+      ]
+    },
+    {
+      "heading": "Alighogy",
+      "body": "Hardly / scarcely ... when, no sooner ... than.",
+      "examples": [
+        {
+          "target": "No sooner had we left than it rained.",
+          "known": "Alighogy elindultunk, eleredt az eső."
+        }
+      ]
+    },
+    {
+      "heading": "Only és not only",
+      "body": "'Only then / after / when' után a főmondatban fordul meg a sorrend.",
+      "examples": [
+        {
+          "target": "Only then did I understand.",
+          "known": "Csak akkor értettem meg."
+        },
+        {
+          "target": "Not only is it cheap, but it is also good.",
+          "known": "Nemcsak olcsó, hanem jó is."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "Never ___ such a beautiful place.",
+      "options": [
+        "have I seen",
+        "I saw",
+        "I have seen"
+      ],
+      "correct_index": 0,
+      "explanation": "A 'never' elöl áll, ezért kérdő szórend: 'have I seen'."
+    },
+    {
+      "prompt": "Rarely ___ late.",
+      "options": [
+        "does he arrive",
+        "arrives he",
+        "he arrives"
+      ],
+      "correct_index": 0,
+      "explanation": "Segédige kell az alany elé: 'does he arrive'."
+    },
+    {
+      "prompt": "Only then ___ the truth.",
+      "options": [
+        "understood I",
+        "I understood",
+        "did I understand"
+      ],
+      "correct_index": 2,
+      "explanation": "'only then' után 'did' + alany + alapalak."
+    },
+    {
+      "prompt": "No sooner had we left ___ it started to rain.",
+      "options": [
+        "than",
+        "then",
+        "when"
+      ],
+      "correct_index": 0,
+      "explanation": "'no sooner ... than'."
+    },
+    {
+      "prompt": "Hardly had I sat down ___ the phone rang.",
+      "options": [
+        "then",
+        "than",
+        "when"
+      ],
+      "correct_index": 2,
+      "explanation": "'hardly ... when'."
+    },
+    {
+      "prompt": "Not only ___ expensive, but it is also ugly.",
+      "options": [
+        "is it",
+        "does it",
+        "it is"
+      ],
+      "correct_index": 0,
+      "explanation": "'not only' elöl: a 'be' kerül az alany elé."
+    },
+    {
+      "prompt": "Under no circumstances ___ this door.",
+      "options": [
+        "should you open",
+        "you open",
+        "you should open"
+      ],
+      "correct_index": 0,
+      "explanation": "Tagadó kezdés: segédige az alany elé."
+    },
+    {
+      "prompt": "Little ___ what was waiting for him.",
+      "options": [
+        "he knew",
+        "did he know",
+        "did he knew"
+      ],
+      "correct_index": 1,
+      "explanation": "'little' elöl: 'did' + alany + alapalak."
+    },
+    {
+      "prompt": "Only after the film ended ___.",
+      "options": [
+        "left we",
+        "we left",
+        "did we leave"
+      ],
+      "correct_index": 2,
+      "explanation": "A fordítás a főmondatban történik, nem az 'after' után."
+    },
+    {
+      "prompt": "Seldom ___ such kindness.",
+      "options": [
+        "does one see",
+        "sees one",
+        "one sees"
+      ],
+      "correct_index": 0,
+      "explanation": "Segédige kell az alany elé."
+    },
+    {
+      "prompt": "At no time ___ in danger.",
+      "options": [
+        "did you were",
+        "you were",
+        "were you"
+      ],
+      "correct_index": 2,
+      "explanation": "A 'be' segédige nélkül kerül az alany elé."
+    },
+    {
+      "prompt": "No sooner ___ the door than the lights went out.",
+      "options": [
+        "did she opened",
+        "she had opened",
+        "had she opened"
+      ],
+      "correct_index": 2,
+      "explanation": "'no sooner' + 'had' + alany."
+    },
+    {
+      "prompt": "Not until midnight ___ home.",
+      "options": [
+        "came they",
+        "they came",
+        "did they come"
+      ],
+      "correct_index": 2,
+      "explanation": "'not until' elöl: 'did' + alany + alapalak."
+    },
+    {
+      "prompt": "Nowhere ___ better coffee.",
+      "options": [
+        "will you find",
+        "find you",
+        "you will find"
+      ],
+      "correct_index": 0,
+      "explanation": "Tagadó kezdés: 'will' az alany elé."
+    },
+    {
+      "prompt": "Not a single word ___.",
+      "options": [
+        "did he say",
+        "did he said",
+        "he said"
+      ],
+      "correct_index": 0,
+      "explanation": "Tagadott tárgy elöl: segédige az alany elé."
+    },
+    {
+      "prompt": "Only when she smiled ___ her.",
+      "options": [
+        "I recognised",
+        "did I recognise",
+        "recognised I"
+      ],
+      "correct_index": 1,
+      "explanation": "A főmondatban fordul meg a sorrend."
+    },
+    {
+      "prompt": "So tired ___ that he fell asleep at once.",
+      "options": [
+        "was he",
+        "did he",
+        "he was"
+      ],
+      "correct_index": 0,
+      "explanation": "'so' + melléknév elöl: ige + alany."
+    },
+    {
+      "prompt": "On no account ___ this button.",
+      "options": [
+        "you must press",
+        "must you press",
+        "you press"
+      ],
+      "correct_index": 1,
+      "explanation": "Tagadó kezdés: segédige az alany elé."
+    },
+    {
+      "prompt": "A 'Soha nem hazudtam neked' kiemelve: ___.",
+      "options": [
+        "Never did I have lied to you",
+        "Never I have lied to you",
+        "Never have I lied to you"
+      ],
+      "correct_index": 2,
+      "explanation": "'never' + 'have' + alany + harmadik alak."
+    },
+    {
+      "prompt": "Here ___! (a busz)",
+      "options": [
+        "does the bus come",
+        "comes the bus",
+        "come the bus"
+      ],
+      "correct_index": 1,
+      "explanation": "'here' után a főnévi alany hátra kerül, segédige nélkül."
+    }
+  ]
+}

@@ -1,0 +1,244 @@
+{
+  "id": "quantifiers_2",
+  "title": "few / a few, each, either, neither",
+  "subtitle": "Mennyiségek árnyalatai",
+  "level": "b2",
+  "sections": [
+    {
+      "heading": "Kevés vagy néhány",
+      "body": "few, little = kevés, alig van. a few, a little = néhány, egy kevés, van.",
+      "examples": [
+        {
+          "target": "I have few friends.",
+          "known": "Kevés barátom van."
+        },
+        {
+          "target": "I have a few friends.",
+          "known": "Van néhány barátom."
+        }
+      ]
+    },
+    {
+      "heading": "Kettőből",
+      "body": "both = mindkettő, either = bármelyik, neither = egyik sem. A 'neither' már tagad.",
+      "examples": [
+        {
+          "target": "Neither answer is right.",
+          "known": "Egyik válasz sem jó."
+        }
+      ]
+    },
+    {
+      "heading": "each, every, all, none",
+      "body": "each és every után egyes szám. 'none of' = egyik sem (több közül).",
+      "examples": [
+        {
+          "target": "Every student has a book.",
+          "known": "Minden diáknak van könyve."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "I have ___ friends here, so I'm lonely.",
+      "options": [
+        "little",
+        "a few",
+        "few"
+      ],
+      "correct_index": 2,
+      "explanation": "Alig van, ezért magányos: 'few'. A 'little' nem megszámlálhatóval áll."
+    },
+    {
+      "prompt": "I have ___ friends here, so I'm never bored.",
+      "options": [
+        "few",
+        "a few",
+        "a little"
+      ],
+      "correct_index": 1,
+      "explanation": "Van néhány: 'a few'."
+    },
+    {
+      "prompt": "There's ___ milk left. We can make one coffee.",
+      "options": [
+        "a little",
+        "few",
+        "a few"
+      ],
+      "correct_index": 0,
+      "explanation": "Nem megszámlálható, van egy kevés: 'a little'."
+    },
+    {
+      "prompt": "We have ___ time, so hurry!",
+      "options": [
+        "little",
+        "a few",
+        "few"
+      ],
+      "correct_index": 0,
+      "explanation": "Nem megszámlálható, alig van: 'little'."
+    },
+    {
+      "prompt": "___ of my parents smokes. (egyikük sem)",
+      "options": [
+        "Neither",
+        "Either",
+        "Any"
+      ],
+      "correct_index": 0,
+      "explanation": "Kettőből egyik sem: 'neither'."
+    },
+    {
+      "prompt": "___ of the five students passed. (egyikük sem)",
+      "options": [
+        "Either",
+        "Neither",
+        "None"
+      ],
+      "correct_index": 2,
+      "explanation": "Több mint kettőből egyik sem: 'none'."
+    },
+    {
+      "prompt": "You can take ___ road; both go to town.",
+      "options": [
+        "neither",
+        "either",
+        "both"
+      ],
+      "correct_index": 1,
+      "explanation": "Bármelyik a kettőből: 'either', utána egyes szám."
+    },
+    {
+      "prompt": "Every child ___ a present.",
+      "options": [
+        "gets",
+        "are getting",
+        "get"
+      ],
+      "correct_index": 0,
+      "explanation": "Az 'every' után egyes szám áll."
+    },
+    {
+      "prompt": "___ of the players has a number.",
+      "options": [
+        "All",
+        "Every",
+        "Each"
+      ],
+      "correct_index": 2,
+      "explanation": "'of' előtt 'each' állhat, 'every' nem; a 'has' egyes szám."
+    },
+    {
+      "prompt": "___ my brothers live abroad.",
+      "options": [
+        "Each",
+        "Either",
+        "Both"
+      ],
+      "correct_index": 2,
+      "explanation": "Többes számú ige: 'both'."
+    },
+    {
+      "prompt": "I don't like ___ of them. (egyiket sem a kettőből)",
+      "options": [
+        "neither",
+        "either",
+        "none"
+      ],
+      "correct_index": 1,
+      "explanation": "A 'don't' már tagad, ezért 'either'."
+    },
+    {
+      "prompt": "Neither Tom ___ Ann came.",
+      "options": [
+        "and",
+        "or",
+        "nor"
+      ],
+      "correct_index": 2,
+      "explanation": "'neither ... nor'."
+    },
+    {
+      "prompt": "You can have either tea ___ coffee.",
+      "options": [
+        "nor",
+        "or",
+        "and"
+      ],
+      "correct_index": 1,
+      "explanation": "'either ... or'."
+    },
+    {
+      "prompt": "The whole ___ was asleep.",
+      "options": [
+        "villages",
+        "village",
+        "people"
+      ],
+      "correct_index": 1,
+      "explanation": "A 'whole' egyetlen egész dologra: 'the whole village', egyes számú igével."
+    },
+    {
+      "prompt": "She spent ___ money on shoes.",
+      "options": [
+        "a great deal of",
+        "many",
+        "a great number of"
+      ],
+      "correct_index": 0,
+      "explanation": "Nem megszámlálható: 'a great deal of'."
+    },
+    {
+      "prompt": "There were ___ people than last year.",
+      "options": [
+        "fewer",
+        "little",
+        "least"
+      ],
+      "correct_index": 0,
+      "explanation": "Megszámlálható: 'fewer'."
+    },
+    {
+      "prompt": "Most ___ my friends are married.",
+      "options": [
+        "–",
+        "of",
+        "from"
+      ],
+      "correct_index": 1,
+      "explanation": "Birtokos szó előtt 'most of' kell."
+    },
+    {
+      "prompt": "___ people like holidays. (a legtöbb ember)",
+      "options": [
+        "Most of",
+        "Most",
+        "The most of"
+      ],
+      "correct_index": 1,
+      "explanation": "Általában beszélve 'most' + főnév."
+    },
+    {
+      "prompt": "She has two cars, and ___ is new. (egyik sem)",
+      "options": [
+        "neither",
+        "both",
+        "either"
+      ],
+      "correct_index": 0,
+      "explanation": "Kettőből egyik sem: 'neither'."
+    },
+    {
+      "prompt": "Az 'Egyik válasz sem jó' (kettőből) angolul: ___.",
+      "options": [
+        "None answer is right",
+        "Neither answer isn't right",
+        "Neither answer is right"
+      ],
+      "correct_index": 2,
+      "explanation": "A 'neither' már tagad, így nem kell 'not'."
+    }
+  ]
+}

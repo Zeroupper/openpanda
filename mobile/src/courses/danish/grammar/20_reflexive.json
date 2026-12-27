@@ -207,6 +207,46 @@
       ],
       "correct_index": 2,
       "explanation": "\"Skynde sig\" needs \"sig\"."
+    },
+    {
+      "prompt": "Vi keder ___. (are bored)",
+      "options": [
+        "sig",
+        "os",
+        "vi"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Vi\" takes \"os\"."
+    },
+    {
+      "prompt": "Husk at vaske ___, Emma! (yourself)",
+      "options": [
+        "sig",
+        "dig",
+        "du"
+      ],
+      "correct_index": 1,
+      "explanation": "You talk to one person: \"dig\"."
+    },
+    {
+      "prompt": "Barnet gemmer ___ bag døren. (hides itself)",
+      "options": [
+        "det",
+        "sig",
+        "ham"
+      ],
+      "correct_index": 1,
+      "explanation": "He, she and it take \"sig\"."
+    },
+    {
+      "prompt": "Kan I skynde ___ lidt?",
+      "options": [
+        "I",
+        "sig",
+        "jer"
+      ],
+      "correct_index": 2,
+      "explanation": "\"I\" takes \"jer\"."
     }
   ]
 }

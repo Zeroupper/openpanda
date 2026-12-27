@@ -198,6 +198,56 @@
       ],
       "correct_index": 1,
       "explanation": "\"Ventana\" ends in -a and is feminine: la ventana."
+    },
+    {
+      "prompt": "___ perro es negro.",
+      "options": [
+        "Lo",
+        "La",
+        "El"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Perro\" ends in -o: \"el\"."
+    },
+    {
+      "prompt": "___ mesa es nueva.",
+      "options": [
+        "Lo",
+        "El",
+        "La"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Mesa\" ends in -a: \"la\"."
+    },
+    {
+      "prompt": "___ televisión está en la sala.",
+      "options": [
+        "Los",
+        "El",
+        "La"
+      ],
+      "correct_index": 2,
+      "explanation": "Words on -ción and -sión are feminine: \"la\"."
+    },
+    {
+      "prompt": "___ clima es bueno aquí.",
+      "options": [
+        "Las",
+        "La",
+        "El"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Clima\" is one of the words on -ma that take \"el\"."
+    },
+    {
+      "prompt": "___ libertad es importante.",
+      "options": [
+        "La",
+        "Los",
+        "El"
+      ],
+      "correct_index": 0,
+      "explanation": "Words on -dad and -tad take \"la\"."
     }
   ]
 }

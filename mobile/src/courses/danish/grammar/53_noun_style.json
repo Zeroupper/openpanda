@@ -1,0 +1,252 @@
+{
+  "id": "noun_style",
+  "title": "Træffe en beslutning",
+  "subtitle": "Fixed phrases of formal Danish",
+  "level": "c1",
+  "sections": [
+    {
+      "heading": "A verb and its noun",
+      "body": "The noun decides which verb goes with it.",
+      "examples": [
+        {
+          "target": "træffe en beslutning",
+          "known": "make a decision"
+        },
+        {
+          "target": "stille et spørgsmål",
+          "known": "ask a question"
+        },
+        {
+          "target": "spille en rolle, tage hensyn til",
+          "known": "play a part, consider"
+        }
+      ]
+    },
+    {
+      "heading": "Small word, noun, small word",
+      "body": "Learn them as one piece.",
+      "examples": [
+        {
+          "target": "ved hjælp af, i løbet af, på vegne af",
+          "known": "by means of, during, on behalf of"
+        },
+        {
+          "target": "i forbindelse med, i henhold til, med henblik på",
+          "known": "in connection with, according to, with a view to"
+        }
+      ]
+    },
+    {
+      "heading": "Nouns out of verbs",
+      "body": "Writing often turns the verb into a noun with \"af\".",
+      "examples": [
+        {
+          "target": "at undersøge sagen: undersøgelsen af sagen",
+          "known": "to examine the case: the examination of the case"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "Vi skal ___ en beslutning. (make)",
+      "options": [
+        "gøre",
+        "træffe",
+        "stille"
+      ],
+      "correct_index": 1,
+      "explanation": "You \"træffer\" a decision."
+    },
+    {
+      "prompt": "Må jeg ___ et spørgsmål?",
+      "options": [
+        "stille",
+        "gøre",
+        "spørge"
+      ],
+      "correct_index": 0,
+      "explanation": "You \"stiller\" a question. \"Spørge\" stands alone."
+    },
+    {
+      "prompt": "I forbindelse ___ flytningen holder vi lukket.",
+      "options": [
+        "til",
+        "af",
+        "med"
+      ],
+      "correct_index": 2,
+      "explanation": "It is \"i forbindelse med\"."
+    },
+    {
+      "prompt": "Vi løste det ved hjælp ___ en computer.",
+      "options": [
+        "med",
+        "af",
+        "fra"
+      ],
+      "correct_index": 1,
+      "explanation": "It is \"ved hjælp af\"."
+    },
+    {
+      "prompt": "På vegne ___ hele holdet: tak!",
+      "options": [
+        "af",
+        "til",
+        "om"
+      ],
+      "correct_index": 0,
+      "explanation": "It is \"på vegne af\"."
+    },
+    {
+      "prompt": "Med henblik ___ at spare penge lukkes kontoret.",
+      "options": [
+        "for",
+        "til",
+        "på"
+      ],
+      "correct_index": 2,
+      "explanation": "It is \"med henblik på\"."
+    },
+    {
+      "prompt": "Vi lægger vægt ___ kvalitet.",
+      "options": [
+        "i",
+        "til",
+        "på"
+      ],
+      "correct_index": 2,
+      "explanation": "To stress something is \"lægge vægt på\"."
+    },
+    {
+      "prompt": "Du skal tage hensyn ___ naboerne.",
+      "options": [
+        "på",
+        "for",
+        "til"
+      ],
+      "correct_index": 2,
+      "explanation": "To consider somebody is \"tage hensyn til\"."
+    },
+    {
+      "prompt": "I henhold ___ loven er det forbudt.",
+      "options": [
+        "med",
+        "af",
+        "til"
+      ],
+      "correct_index": 2,
+      "explanation": "It is \"i henhold til\"."
+    },
+    {
+      "prompt": "I løbet ___ ugen får du svar.",
+      "options": [
+        "i",
+        "af",
+        "på"
+      ],
+      "correct_index": 1,
+      "explanation": "It is \"i løbet af\"."
+    },
+    {
+      "prompt": "\"At gennemføre planen\" becomes ___ af planen.",
+      "options": [
+        "gennemføringen",
+        "gennemførelsen",
+        "gennemførheden"
+      ],
+      "correct_index": 1,
+      "explanation": "This one takes -else."
+    },
+    {
+      "prompt": "\"At undersøge sagen\" becomes ___ af sagen.",
+      "options": [
+        "undersøgelsen",
+        "undersøgheden",
+        "undersøgningen"
+      ],
+      "correct_index": 0,
+      "explanation": "This one takes -else."
+    },
+    {
+      "prompt": "\"At udvikle medicinen\" becomes ___ af medicinen.",
+      "options": [
+        "udviklelsen",
+        "udviklingen",
+        "udvikleriet"
+      ],
+      "correct_index": 1,
+      "explanation": "This one takes -ing."
+    },
+    {
+      "prompt": "Hun skal ___ en tale til brylluppet. (give)",
+      "options": [
+        "holde",
+        "stille",
+        "gøre"
+      ],
+      "correct_index": 0,
+      "explanation": "You \"holder\" a speech."
+    },
+    {
+      "prompt": "Planen blev ___ for hård kritik. (met with)",
+      "options": [
+        "udsat",
+        "taget",
+        "givet"
+      ],
+      "correct_index": 0,
+      "explanation": "To be exposed to it is \"blive udsat for\"."
+    },
+    {
+      "prompt": "Det ___ en vigtig rolle. (plays)",
+      "options": [
+        "gør",
+        "leger",
+        "spiller"
+      ],
+      "correct_index": 2,
+      "explanation": "A role takes \"spille\". \"Lege\" is what children do."
+    },
+    {
+      "prompt": "Valget har stor indflydelse ___ os alle.",
+      "options": [
+        "med",
+        "til",
+        "på"
+      ],
+      "correct_index": 2,
+      "explanation": "Influence on is \"indflydelse på\"."
+    },
+    {
+      "prompt": "Han trak sig til fordel ___ en yngre kandidat.",
+      "options": [
+        "for",
+        "med",
+        "af"
+      ],
+      "correct_index": 0,
+      "explanation": "In favour of is \"til fordel for\"."
+    },
+    {
+      "prompt": "Vi må ___ stilling til forslaget. (decide what we think)",
+      "options": [
+        "få",
+        "gøre",
+        "tage"
+      ],
+      "correct_index": 2,
+      "explanation": "The phrase is \"tage stilling til\"."
+    },
+    {
+      "prompt": "Firmaet gik ___. (bankrupt)",
+      "options": [
+        "konkurs",
+        "til konkurs",
+        "i konkurs"
+      ],
+      "correct_index": 0,
+      "explanation": "The phrase is \"gå konkurs\", without a small word."
+    }
+  ]
+}

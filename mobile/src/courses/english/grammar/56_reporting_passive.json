@@ -1,0 +1,244 @@
+{
+  "id": "reporting_passive",
+  "title": "He is said to be rich",
+  "subtitle": "Azt mondják róla: személytelen szenvedő",
+  "level": "c1",
+  "sections": [
+    {
+      "heading": "Két út",
+      "body": "'It is said that he is rich' vagy 'He is said to be rich'.",
+      "examples": [
+        {
+          "target": "She is believed to live abroad.",
+          "known": "Úgy tudják, külföldön él."
+        }
+      ]
+    },
+    {
+      "heading": "to be, to be -ing, to have",
+      "body": "Most: 'to be'. Éppen zajlik: 'to be' + -ing. Előbb történt: 'to have' + harmadik alak.",
+      "examples": [
+        {
+          "target": "He is thought to be hiding.",
+          "known": "Azt hiszik, bujkál."
+        },
+        {
+          "target": "He is said to have left.",
+          "known": "Azt mondják, elment."
+        }
+      ]
+    },
+    {
+      "heading": "Rokonai",
+      "body": "be supposed to, seem to, be likely to.",
+      "examples": [
+        {
+          "target": "He is supposed to be here.",
+          "known": "Itt kellene lennie."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "He is said ___ very rich.",
+      "options": [
+        "that he is",
+        "to be",
+        "being"
+      ],
+      "correct_index": 1,
+      "explanation": "'he is said' + 'to' + alapalak."
+    },
+    {
+      "prompt": "It is ___ that the king is ill.",
+      "options": [
+        "believe",
+        "believing",
+        "believed"
+      ],
+      "correct_index": 2,
+      "explanation": "'it is' + harmadik alak + 'that'."
+    },
+    {
+      "prompt": "She is thought ___ the country last week.",
+      "options": [
+        "to have left",
+        "that she left",
+        "to leave"
+      ],
+      "correct_index": 0,
+      "explanation": "Előbb történt: 'to have' + harmadik alak."
+    },
+    {
+      "prompt": "The thief is believed to be ___ in the forest.",
+      "options": [
+        "hide",
+        "hidden himself",
+        "hiding"
+      ],
+      "correct_index": 2,
+      "explanation": "Éppen zajlik: 'to be' + -ing."
+    },
+    {
+      "prompt": "___ is known that smoking kills.",
+      "options": [
+        "It",
+        "There",
+        "He"
+      ],
+      "correct_index": 0,
+      "explanation": "Személytelen: 'it is known that'."
+    },
+    {
+      "prompt": "The painting is said to have ___ in 1600.",
+      "options": [
+        "been stolen",
+        "be stolen",
+        "stolen"
+      ],
+      "correct_index": 0,
+      "explanation": "Előbb történt, szenvedő: 'to have been' + harmadik alak."
+    },
+    {
+      "prompt": "Prices are expected ___ next year.",
+      "options": [
+        "rise",
+        "rising",
+        "to rise"
+      ],
+      "correct_index": 2,
+      "explanation": "'are expected' + 'to'."
+    },
+    {
+      "prompt": "He ___ to be the best player in the team.",
+      "options": [
+        "considers",
+        "is considered",
+        "is considering"
+      ],
+      "correct_index": 1,
+      "explanation": "Mások tartják annak: szenvedő."
+    },
+    {
+      "prompt": "There ___ to be a secret door.",
+      "options": [
+        "is said",
+        "said",
+        "says"
+      ],
+      "correct_index": 0,
+      "explanation": "'there is said to be' = állítólag van."
+    },
+    {
+      "prompt": "You are supposed ___ here at eight.",
+      "options": [
+        "to be",
+        "be",
+        "being"
+      ],
+      "correct_index": 0,
+      "explanation": "'be supposed to' = kellene."
+    },
+    {
+      "prompt": "She seems ___ the message. She knows nothing.",
+      "options": [
+        "to not receiving",
+        "not to have received",
+        "not receive"
+      ],
+      "correct_index": 1,
+      "explanation": "Előbb történt: 'to have' + harmadik alak, elöl 'not'."
+    },
+    {
+      "prompt": "It was ___ that he had died in the war.",
+      "options": [
+        "assuming",
+        "assumed",
+        "assume"
+      ],
+      "correct_index": 1,
+      "explanation": "'it was' + harmadik alak + 'that'."
+    },
+    {
+      "prompt": "The company is reported to ___ losing money.",
+      "options": [
+        "being",
+        "be",
+        "been"
+      ],
+      "correct_index": 1,
+      "explanation": "'is reported to be' + -ing."
+    },
+    {
+      "prompt": "Two people are understood ___ injured.",
+      "options": [
+        "having been",
+        "that they were",
+        "to have been"
+      ],
+      "correct_index": 2,
+      "explanation": "Előbb történt, szenvedő: 'to have been'."
+    },
+    {
+      "prompt": "He is ___ to win. (valószínűleg)",
+      "options": [
+        "maybe",
+        "probably",
+        "likely"
+      ],
+      "correct_index": 2,
+      "explanation": "'be likely to' = valószínűleg."
+    },
+    {
+      "prompt": "They ___ said to be moving to Spain.",
+      "options": [
+        "have",
+        "are",
+        "do"
+      ],
+      "correct_index": 1,
+      "explanation": "Szenvedő: 'are said'."
+    },
+    {
+      "prompt": "Az 'Azt mondják, okos' angolul: ___.",
+      "options": [
+        "She says to be clever",
+        "She is said to be clever",
+        "She is told to be clever"
+      ],
+      "correct_index": 1,
+      "explanation": "'is said to be'; az 'is told' utasítást jelent."
+    },
+    {
+      "prompt": "Az 'Állítólag elment' angolul: ___.",
+      "options": [
+        "He is said to leave",
+        "He is said to have left",
+        "He has said to leave"
+      ],
+      "correct_index": 1,
+      "explanation": "Előbb történt: 'to have' + harmadik alak."
+    },
+    {
+      "prompt": "The film is ___ to be excellent. I haven't seen it.",
+      "options": [
+        "suppose",
+        "supposing",
+        "supposed"
+      ],
+      "correct_index": 2,
+      "explanation": "'be supposed to be' = állítólag."
+    },
+    {
+      "prompt": "It has been ___ that chocolate is healthy.",
+      "options": [
+        "claimed",
+        "claim",
+        "claiming"
+      ],
+      "correct_index": 0,
+      "explanation": "'it has been' + harmadik alak + 'that'."
+    }
+  ]
+}

@@ -1,0 +1,254 @@
+{
+  "id": "modals_nuance",
+  "title": "needn't have, may well, might as well",
+  "subtitle": "Módbeli igék finom jelentései",
+  "level": "c1",
+  "sections": [
+    {
+      "heading": "Fölösleges volt",
+      "body": "'needn't have done' = megtette, de fölösleges volt. 'didn't need to do' = nem kellett.",
+      "examples": [
+        {
+          "target": "You needn't have cooked.",
+          "known": "Fölösleges volt főznöd."
+        }
+      ]
+    },
+    {
+      "heading": "may well, might as well",
+      "body": "'may well' = könnyen lehet. 'might as well' = akár... is.",
+      "examples": [
+        {
+          "target": "It may well snow.",
+          "known": "Könnyen lehet, hogy havazni fog."
+        },
+        {
+          "target": "We might as well walk.",
+          "known": "Akár gyalog is mehetünk."
+        }
+      ]
+    },
+    {
+      "heading": "will, would, can szokásra és jellemre",
+      "body": "'He will leave the door open' = mindig nyitva hagyja. 'would' = régen szokott. 'can' = olykor olyan.",
+      "examples": [
+        {
+          "target": "It can be cold in May.",
+          "known": "Májusban is tud hideg lenni."
+        }
+      ]
+    },
+    {
+      "heading": "was able to",
+      "body": "Egyetlen, sikerrel végrehajtott cselekvés: 'was able to' vagy 'managed to', nem 'could'.",
+      "examples": [
+        {
+          "target": "The door was locked, but I was able to get in.",
+          "known": "Zárva volt az ajtó, de be tudtam jutni."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "You ___ cooked; we've already eaten.",
+      "options": [
+        "needn't have",
+        "can't have",
+        "mustn't have"
+      ],
+      "correct_index": 0,
+      "explanation": "Fölösleges volt, de megtörtént: 'needn't have'."
+    },
+    {
+      "prompt": "Take a coat; it ___ well snow.",
+      "options": [
+        "shall",
+        "must",
+        "may"
+      ],
+      "correct_index": 2,
+      "explanation": "'may well' = könnyen lehet."
+    },
+    {
+      "prompt": "There's no bus, so we ___ walk.",
+      "options": [
+        "may well as",
+        "might as well",
+        "might well as"
+      ],
+      "correct_index": 1,
+      "explanation": "'might as well' = akár gyalog is mehetünk."
+    },
+    {
+      "prompt": "The fire spread fast, but everyone ___ escape. (sikerült)",
+      "options": [
+        "can",
+        "could",
+        "was able to"
+      ],
+      "correct_index": 2,
+      "explanation": "Egyszeri siker a múltban: 'was able to'."
+    },
+    {
+      "prompt": "When we were children, we ___ play here every summer.",
+      "options": [
+        "will",
+        "would",
+        "used"
+      ],
+      "correct_index": 1,
+      "explanation": "Régi szokás: 'would'. A 'used' mellé 'to' kellene."
+    },
+    {
+      "prompt": "It ___ be very cold here in May.",
+      "options": [
+        "must to",
+        "is able to",
+        "can"
+      ],
+      "correct_index": 2,
+      "explanation": "Olykor előfordul: 'can'."
+    },
+    {
+      "prompt": "You ___ be joking! (kizárt, hogy komoly)",
+      "options": [
+        "should",
+        "can",
+        "must"
+      ],
+      "correct_index": 2,
+      "explanation": "Biztos következtetés: 'you must be joking'."
+    },
+    {
+      "prompt": "I didn't need to go to work, ___ I stayed in bed.",
+      "options": [
+        "so",
+        "although",
+        "but"
+      ],
+      "correct_index": 0,
+      "explanation": "'didn't need to': nem kellett, ezért nem is ment."
+    },
+    {
+      "prompt": "He ___ keep interrupting me! It drives me mad.",
+      "options": [
+        "may",
+        "shall",
+        "will"
+      ],
+      "correct_index": 2,
+      "explanation": "Bosszantó szokás hangsúlyos 'will'-lel."
+    },
+    {
+      "prompt": "The car ___ start yesterday morning, so I took the bus.",
+      "options": [
+        "mustn't",
+        "won't",
+        "wouldn't"
+      ],
+      "correct_index": 2,
+      "explanation": "Múltbeli makacs elutasítás: 'wouldn't'."
+    },
+    {
+      "prompt": "How ___ you speak to me like that!",
+      "options": [
+        "can to",
+        "dare",
+        "might"
+      ],
+      "correct_index": 1,
+      "explanation": "'how dare you' = hogy merészelsz."
+    },
+    {
+      "prompt": "You ___ have told me! I waited for hours. (szemrehányás)",
+      "options": [
+        "may",
+        "might",
+        "can"
+      ],
+      "correct_index": 1,
+      "explanation": "Szemrehányás: 'you might have told me'."
+    },
+    {
+      "prompt": "Guests ___ smoke in the rooms. (hivatalos tilalom)",
+      "options": [
+        "may not",
+        "needn't",
+        "might not"
+      ],
+      "correct_index": 0,
+      "explanation": "Hivatalos tilalom: 'may not'."
+    },
+    {
+      "prompt": "___ I open the window? (felajánlás)",
+      "options": [
+        "Will",
+        "Shall",
+        "Would"
+      ],
+      "correct_index": 1,
+      "explanation": "Felajánlás: 'shall I'."
+    },
+    {
+      "prompt": "They should be home by now; they ___ at five.",
+      "options": [
+        "have leave",
+        "must leave",
+        "left"
+      ],
+      "correct_index": 2,
+      "explanation": "A 'should' itt várakozás: ötkor indultak el."
+    },
+    {
+      "prompt": "Try as he ___, he couldn't open it.",
+      "options": [
+        "can",
+        "might",
+        "must"
+      ],
+      "correct_index": 1,
+      "explanation": "'try as he might' = akárhogy próbálta."
+    },
+    {
+      "prompt": "She can't ___ have known. She was abroad.",
+      "options": [
+        "possible",
+        "possibly",
+        "as well"
+      ],
+      "correct_index": 1,
+      "explanation": "'can't possibly' = teljesen kizárt."
+    },
+    {
+      "prompt": "A 'Fölösleges volt várnod' angolul: ___.",
+      "options": [
+        "You didn't must wait",
+        "You mustn't have waited",
+        "You needn't have waited"
+      ],
+      "correct_index": 2,
+      "explanation": "'needn't have' + harmadik alak."
+    },
+    {
+      "prompt": "You ___ well be right.",
+      "options": [
+        "must",
+        "may",
+        "will to"
+      ],
+      "correct_index": 1,
+      "explanation": "'may well' = könnyen lehet, hogy."
+    },
+    {
+      "prompt": "I couldn't agree ___!",
+      "options": [
+        "most",
+        "more",
+        "less more"
+      ],
+      "correct_index": 1,
+      "explanation": "'I couldn't agree more' = teljesen egyetértek."
+    }
+  ]
+}

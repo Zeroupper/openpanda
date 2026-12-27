@@ -1,0 +1,244 @@
+{
+  "id": "formal_linkers",
+  "title": "Såfremt, eftersom, imidlertid",
+  "subtitle": "Joining sentences in writing",
+  "level": "c1",
+  "sections": [
+    {
+      "heading": "They start a side sentence",
+      "body": "såfremt (if), eftersom (since), hvorvidt (whether), hvorimod (whereas), idet (as). \"Ikke\" goes before the verb.",
+      "examples": [
+        {
+          "target": "Eftersom han ikke kommer, starter vi.",
+          "known": "Since he is not coming, we will start."
+        }
+      ]
+    },
+    {
+      "heading": "They stand in a main sentence",
+      "body": "dog, imidlertid (however), følgelig (consequently), således (thus). In front, the verb comes right after.",
+      "examples": [
+        {
+          "target": "Planen er god. Den er dog dyr.",
+          "known": "The plan is good. It is expensive, however."
+        },
+        {
+          "target": "Følgelig må butikken lukke.",
+          "known": "Consequently the shop has to close."
+        }
+      ]
+    },
+    {
+      "heading": "They join words",
+      "body": "samt (as well as), herunder (including), henholdsvis (respectively), dels ... dels (partly).",
+      "examples": [
+        {
+          "target": "fly samt hotel",
+          "known": "flight as well as hotel"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "___ det regner, aflyses koncerten. (if)",
+      "options": [
+        "Hvorvidt",
+        "Såfremt",
+        "Således"
+      ],
+      "correct_index": 1,
+      "explanation": "A formal \"if\" is \"såfremt\"."
+    },
+    {
+      "prompt": "Vi ved ikke, ___ han har ret. (whether)",
+      "options": [
+        "hvorvidt",
+        "eftersom",
+        "såfremt"
+      ],
+      "correct_index": 0,
+      "explanation": "A formal \"whether\" is \"hvorvidt\"."
+    },
+    {
+      "prompt": "___ ingen svarede, gik vi. (since)",
+      "options": [
+        "Eftersom",
+        "Følgelig",
+        "Hvorimod"
+      ],
+      "correct_index": 0,
+      "explanation": "A formal \"since\" is \"eftersom\"."
+    },
+    {
+      "prompt": "Han er høj, ___ hans bror er lille. (whereas)",
+      "options": [
+        "hvorimod",
+        "såfremt",
+        "eftersom"
+      ],
+      "correct_index": 0,
+      "explanation": "Whereas is \"hvorimod\"."
+    },
+    {
+      "prompt": "Planen er god. Den er ___ dyr. (however)",
+      "options": [
+        "dog",
+        "skønt",
+        "hvorimod"
+      ],
+      "correct_index": 0,
+      "explanation": "Inside a main sentence only \"dog\" fits. The others start a side sentence."
+    },
+    {
+      "prompt": "Vi ville ud. Det begyndte ___ at regne. (however)",
+      "options": [
+        "selvom",
+        "imidlertid",
+        "hvorimod"
+      ],
+      "correct_index": 1,
+      "explanation": "Inside a main sentence only \"imidlertid\" fits."
+    },
+    {
+      "prompt": "Huset er ___ for dyrt, dels for lille.",
+      "options": [
+        "dels",
+        "både",
+        "enten"
+      ],
+      "correct_index": 0,
+      "explanation": "Partly this, partly that is \"dels ... dels\"."
+    },
+    {
+      "prompt": "Anna og Bo er ___ 8 og 10 år. (respectively)",
+      "options": [
+        "følgelig",
+        "henholdsvis",
+        "således"
+      ],
+      "correct_index": 1,
+      "explanation": "Respectively is \"henholdsvis\"."
+    },
+    {
+      "prompt": "Jo før du går, ___ bedre.",
+      "options": [
+        "end",
+        "desto",
+        "som"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Jo ... desto\" is a formal \"jo ... jo\"."
+    },
+    {
+      "prompt": "Han havde ingen penge og kunne ___ ikke betale. (consequently)",
+      "options": [
+        "eftersom",
+        "hvorvidt",
+        "følgelig"
+      ],
+      "correct_index": 2,
+      "explanation": "Consequently is \"følgelig\"."
+    },
+    {
+      "prompt": "Prisen omfatter fly ___ hotel. (as well as)",
+      "options": [
+        "samt",
+        "dog",
+        "desuden"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Samt\" joins two things. \"Desuden\" can't join them on its own."
+    },
+    {
+      "prompt": "Følgelig ___ lukke. (the shop has to)",
+      "options": [
+        "må at butikken",
+        "butikken må",
+        "må butikken"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Følgelig\" is the first part, so the verb comes next."
+    },
+    {
+      "prompt": "Dog ___ stadig tvivl. (there is)",
+      "options": [
+        "er der",
+        "er det",
+        "der er"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Dog\" is the first part, so the verb comes next. There is takes \"der\"."
+    },
+    {
+      "prompt": "Eftersom han ___, starter vi. (is not coming)",
+      "options": [
+        "ikke komme",
+        "kommer ikke",
+        "ikke kommer"
+      ],
+      "correct_index": 2,
+      "explanation": "In a side sentence \"ikke\" stands before the verb."
+    },
+    {
+      "prompt": "Hun smilede, ___ hun åbnede døren. (as)",
+      "options": [
+        "såfremt",
+        "hvorvidt",
+        "idet"
+      ],
+      "correct_index": 2,
+      "explanation": "At the same moment is \"idet\"."
+    },
+    {
+      "prompt": "Vi tager toget i stedet ___ bilen.",
+      "options": [
+        "til",
+        "af",
+        "for"
+      ],
+      "correct_index": 2,
+      "explanation": "Instead of is \"i stedet for\"."
+    },
+    {
+      "prompt": "For så ___ har du ret. (in a way)",
+      "options": [
+        "vidt",
+        "meget",
+        "langt"
+      ],
+      "correct_index": 0,
+      "explanation": "The phrase is \"for så vidt\"."
+    },
+    {
+      "prompt": "Alle skal betale, ___ børn. (including)",
+      "options": [
+        "herunder",
+        "dermed",
+        "således"
+      ],
+      "correct_index": 0,
+      "explanation": "Including is \"herunder\"."
+    },
+    {
+      "prompt": "Han trænede hårdt og kunne ___ vinde løbet. (thus)",
+      "options": [
+        "eftersom",
+        "således",
+        "hvorvidt"
+      ],
+      "correct_index": 1,
+      "explanation": "Thus is \"således\". The others start a side sentence."
+    },
+    {
+      "prompt": "Hvorvidt han ___, ved ingen. (is not coming)",
+      "options": [
+        "kommer ikke",
+        "ikke kommer",
+        "ikke komme"
+      ],
+      "correct_index": 1,
+      "explanation": "In a side sentence \"ikke\" stands before the verb."
+    }
+  ]
+}

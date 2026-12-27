@@ -33,6 +33,29 @@ import smallWordsLesson from "./grammar/31_small_words.json";
 import connectorsLesson from "./grammar/32_connectors.json";
 import phrasalLesson from "./grammar/33_phrasal.json";
 import emphasisLesson from "./grammar/34_emphasis.json";
+import objectOrderLesson from "./grammar/35_object_order.json";
+import hvClausesLesson from "./grammar/36_hv_clauses.json";
+import sVerbsLesson from "./grammar/37_s_verbs.json";
+import sidderOgLesson from "./grammar/38_sidder_og.json";
+import modalPastLesson from "./grammar/39_modal_past.json";
+import nogenLesson from "./grammar/40_nogen.json";
+import verbPairsLesson from "./grammar/41_verb_pairs.json";
+import participlesLesson from "./grammar/42_participles.json";
+import fixedPrepositionsLesson from "./grammar/43_fixed_prepositions.json";
+import getDoneLesson from "./grammar/44_get_done.json";
+import compoundsLesson from "./grammar/45_compounds.json";
+import henHenneLesson from "./grammar/46_hen_henne.json";
+import wishesLesson from "./grammar/47_wishes.json";
+import impersonalPassiveLesson from "./grammar/48_impersonal_passive.json";
+import whichClausesLesson from "./grammar/49_which_clauses.json";
+import hearsayLesson from "./grammar/50_hearsay.json";
+import concessionLesson from "./grammar/51_concession.json";
+import formalLinkersLesson from "./grammar/52_formal_linkers.json";
+import nounStyleLesson from "./grammar/53_noun_style.json";
+import heavyAdjectivesLesson from "./grammar/54_heavy_adjectives.json";
+import limitingLesson from "./grammar/55_limiting.json";
+import particlesC1Lesson from "./grammar/56_particles_c1.json";
+import fixedFormsLesson from "./grammar/57_fixed_forms.json";
 import speakingSentences from "./speaking_sentences.json";
 import vocabulary from "./vocabulary.json";
 
@@ -75,5 +98,28 @@ export default {
     connectorsLesson,
     phrasalLesson,
     emphasisLesson,
+    objectOrderLesson,
+    hvClausesLesson,
+    sVerbsLesson,
+    sidderOgLesson,
+    modalPastLesson,
+    nogenLesson,
+    verbPairsLesson,
+    participlesLesson,
+    fixedPrepositionsLesson,
+    getDoneLesson,
+    compoundsLesson,
+    henHenneLesson,
+    wishesLesson,
+    impersonalPassiveLesson,
+    whichClausesLesson,
+    hearsayLesson,
+    concessionLesson,
+    formalLinkersLesson,
+    nounStyleLesson,
+    heavyAdjectivesLesson,
+    limitingLesson,
+    particlesC1Lesson,
+    fixedFormsLesson,
   ],
 } as CourseContent;

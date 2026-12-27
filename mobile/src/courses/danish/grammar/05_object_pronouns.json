@@ -207,6 +207,46 @@
       ],
       "correct_index": 1,
       "explanation": "After \"til\" use \"os\"."
+    },
+    {
+      "prompt": "Anna er sød. Jeg kan godt lide ___.",
+      "options": [
+        "hendes",
+        "hun",
+        "hende"
+      ],
+      "correct_index": 2,
+      "explanation": "After the verb: \"hende\". \"Hun\" is the one who does something."
+    },
+    {
+      "prompt": "Peter bor her. Jeg bor sammen med ___.",
+      "options": [
+        "ham",
+        "hans",
+        "han"
+      ],
+      "correct_index": 0,
+      "explanation": "After \"med\": \"ham\"."
+    },
+    {
+      "prompt": "Kan I høre ___? Vi er herovre!",
+      "options": [
+        "vi",
+        "os",
+        "vores"
+      ],
+      "correct_index": 1,
+      "explanation": "After the verb: \"os\"."
+    },
+    {
+      "prompt": "Børn, jeg har en gave til ___.",
+      "options": [
+        "I",
+        "jer",
+        "jeres"
+      ],
+      "correct_index": 1,
+      "explanation": "After \"til\": \"jer\"."
     }
   ]
 }

@@ -1,0 +1,252 @@
+{
+  "id": "passive_all_forms",
+  "title": "Szenvedő szerkezet minden időben",
+  "subtitle": "is being built, has been sold, to be done",
+  "level": "b2",
+  "sections": [
+    {
+      "heading": "A 'be' mutatja az időt",
+      "body": "A 'be' megfelelő alakja + harmadik alak.",
+      "examples": [
+        {
+          "target": "The house is being built.",
+          "known": "A ház éppen épül."
+        },
+        {
+          "target": "It has been sold.",
+          "known": "Eladták."
+        },
+        {
+          "target": "It will be finished soon.",
+          "known": "Hamarosan elkészül."
+        }
+      ]
+    },
+    {
+      "heading": "Módbeli igék után",
+      "body": "can / must / should + 'be' + harmadik alak, múltra 'have been'.",
+      "examples": [
+        {
+          "target": "It must be done today.",
+          "known": "Ma meg kell csinálni."
+        },
+        {
+          "target": "It should have been done.",
+          "known": "Meg kellett volna csinálni."
+        }
+      ]
+    },
+    {
+      "heading": "Főnévi igenév és -ing",
+      "body": "'to be done' és 'being done'.",
+      "examples": [
+        {
+          "target": "I hate being told what to do.",
+          "known": "Utálom, ha megmondják, mit tegyek."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "The bridge is ___ repaired at the moment.",
+      "options": [
+        "being",
+        "be",
+        "been"
+      ],
+      "correct_index": 0,
+      "explanation": "Éppen zajlik: 'is being' + harmadik alak."
+    },
+    {
+      "prompt": "The house has ___ sold.",
+      "options": [
+        "been",
+        "be",
+        "being"
+      ],
+      "correct_index": 0,
+      "explanation": "'has been' + harmadik alak."
+    },
+    {
+      "prompt": "The work ___ finished tomorrow.",
+      "options": [
+        "will",
+        "will be",
+        "will been"
+      ],
+      "correct_index": 1,
+      "explanation": "Jövő: 'will be' + harmadik alak."
+    },
+    {
+      "prompt": "This must ___ done today.",
+      "options": [
+        "to be",
+        "been",
+        "be"
+      ],
+      "correct_index": 2,
+      "explanation": "A 'must' után 'be' + harmadik alak áll."
+    },
+    {
+      "prompt": "When we arrived, the room ___ cleaned.",
+      "options": [
+        "was being",
+        "was been",
+        "is being"
+      ],
+      "correct_index": 0,
+      "explanation": "Múltban éppen zajlott: 'was being'."
+    },
+    {
+      "prompt": "The letter ___ sent before I came.",
+      "options": [
+        "has been",
+        "had been",
+        "had being"
+      ],
+      "correct_index": 1,
+      "explanation": "Egy múltbeli pont előtt: 'had been'."
+    },
+    {
+      "prompt": "I don't like ___ at.",
+      "options": [
+        "shouting",
+        "being shouted",
+        "been shouted"
+      ],
+      "correct_index": 1,
+      "explanation": "Itt a 'like' után szenvedő -ing alak áll: 'being' + harmadik alak."
+    },
+    {
+      "prompt": "She wants to ___ invited.",
+      "options": [
+        "being",
+        "be",
+        "been"
+      ],
+      "correct_index": 1,
+      "explanation": "A 'to' után 'be' + harmadik alak áll."
+    },
+    {
+      "prompt": "The bill should have ___ yesterday.",
+      "options": [
+        "paid",
+        "be paid",
+        "been paid"
+      ],
+      "correct_index": 2,
+      "explanation": "Múltbeli módbeli: 'should have been' + harmadik alak."
+    },
+    {
+      "prompt": "He ___ a medal by the mayor last week.",
+      "options": [
+        "was given",
+        "was giving",
+        "gave"
+      ],
+      "correct_index": 0,
+      "explanation": "Ő kapta: szenvedő, 'was given'."
+    },
+    {
+      "prompt": "We ___ to wait outside.",
+      "options": [
+        "were told",
+        "were telling",
+        "told"
+      ],
+      "correct_index": 0,
+      "explanation": "Nekünk mondták: szenvedő, 'were told'."
+    },
+    {
+      "prompt": "New houses ___ here every year.",
+      "options": [
+        "are built",
+        "build",
+        "are building"
+      ],
+      "correct_index": 0,
+      "explanation": "Rendszeres, szenvedő: 'are built'."
+    },
+    {
+      "prompt": "The road ___ closed since Monday.",
+      "options": [
+        "has been",
+        "was",
+        "is being"
+      ],
+      "correct_index": 0,
+      "explanation": "A 'since' a mostanig tart: 'has been'."
+    },
+    {
+      "prompt": "Nothing can ___ about it.",
+      "options": [
+        "be doing",
+        "done",
+        "be done"
+      ],
+      "correct_index": 2,
+      "explanation": "A 'can' után 'be' + harmadik alak áll."
+    },
+    {
+      "prompt": "Is the car ___ at the moment?",
+      "options": [
+        "being washed",
+        "been washed",
+        "washed being"
+      ],
+      "correct_index": 0,
+      "explanation": "Éppen zajlik: 'is being washed'."
+    },
+    {
+      "prompt": "The thief ___ yet.",
+      "options": [
+        "isn't been caught",
+        "hasn't caught",
+        "hasn't been caught"
+      ],
+      "correct_index": 2,
+      "explanation": "A 'yet' miatt 'hasn't been' + harmadik alak."
+    },
+    {
+      "prompt": "There is a lot of work to be ___.",
+      "options": [
+        "done",
+        "did",
+        "do"
+      ],
+      "correct_index": 0,
+      "explanation": "'to be' + harmadik alak."
+    },
+    {
+      "prompt": "The cake was made ___ my mother.",
+      "options": [
+        "of",
+        "by",
+        "from"
+      ],
+      "correct_index": 1,
+      "explanation": "A cselekvőt 'by' vezeti be."
+    },
+    {
+      "prompt": "A 'Most javítják' angolul: ___.",
+      "options": [
+        "It has being repaired",
+        "It is repairing",
+        "It is being repaired"
+      ],
+      "correct_index": 2,
+      "explanation": "Éppen zajló szenvedő: 'is being' + harmadik alak."
+    },
+    {
+      "prompt": "The meeting may ___ cancelled.",
+      "options": [
+        "being",
+        "been",
+        "be"
+      ],
+      "correct_index": 2,
+      "explanation": "A 'may' után 'be' + harmadik alak áll."
+    }
+  ]
+}

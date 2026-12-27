@@ -225,6 +225,46 @@
       ],
       "correct_index": 1,
       "explanation": "After \"blev\" comes the form in -et."
+    },
+    {
+      "prompt": "Maden skal ___ varm. (be served)",
+      "options": [
+        "serveres",
+        "serveret",
+        "serverer"
+      ],
+      "correct_index": 0,
+      "explanation": "After \"skal\" the plain form with -s."
+    },
+    {
+      "prompt": "Han ___ kørt på hospitalet i nat. (was taken)",
+      "options": [
+        "har",
+        "er bliver",
+        "blev"
+      ],
+      "correct_index": 2,
+      "explanation": "A single event in the past: \"blev\"."
+    },
+    {
+      "prompt": "Butikken ___ klokken ni hver dag. (is opened)",
+      "options": [
+        "blev åbne",
+        "åbnet",
+        "åbnes"
+      ],
+      "correct_index": 2,
+      "explanation": "A habit can take the -s form."
+    },
+    {
+      "prompt": "Sangen er skrevet ___ hans søster. (by)",
+      "options": [
+        "fra",
+        "af",
+        "med"
+      ],
+      "correct_index": 1,
+      "explanation": "By is \"af\"."
     }
   ]
 }

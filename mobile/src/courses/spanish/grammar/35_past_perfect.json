@@ -175,6 +175,66 @@
       ],
       "correct_index": 2,
       "explanation": "\"Yo\" takes \"había\"."
+    },
+    {
+      "prompt": "Yo ya ___ comido cuando llegaste.",
+      "options": [
+        "habían",
+        "he",
+        "había"
+      ],
+      "correct_index": 2,
+      "explanation": "Before another past: \"había\"."
+    },
+    {
+      "prompt": "Cuando entré, Ana ya se había ___. (left)",
+      "options": [
+        "ido",
+        "fue",
+        "iba"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Había\" plus -ido: ido."
+    },
+    {
+      "prompt": "Ellos no ___ estudiado, por eso fallaron.",
+      "options": [
+        "había",
+        "haben",
+        "habían"
+      ],
+      "correct_index": 2,
+      "explanation": "They takes \"habían\"."
+    },
+    {
+      "prompt": "Nunca había ___ tanta nieve. (seen)",
+      "options": [
+        "veído",
+        "visto",
+        "vio"
+      ],
+      "correct_index": 1,
+      "explanation": "Ver is irregular: \"visto\"."
+    },
+    {
+      "prompt": "Me dijo que ya lo ___ hecho. (he had)",
+      "options": [
+        "habían",
+        "habrá",
+        "había"
+      ],
+      "correct_index": 2,
+      "explanation": "What came before another past: \"había\"."
+    },
+    {
+      "prompt": "Cuando llamaste, ya habíamos ___. (gone out)",
+      "options": [
+        "salir",
+        "salimos",
+        "salido"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Había\" plus -ido."
     }
   ]
 }

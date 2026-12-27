@@ -225,6 +225,36 @@
       ],
       "correct_index": 0,
       "explanation": "\"Sige\" becomes \"sagt\"."
+    },
+    {
+      "prompt": "Hvor længe har du ___ her? (lived)",
+      "options": [
+        "bor",
+        "boede",
+        "boet"
+      ],
+      "correct_index": 2,
+      "explanation": "After \"har\" comes \"boet\"."
+    },
+    {
+      "prompt": "De ___ blevet gift.",
+      "options": [
+        "er",
+        "var har",
+        "har"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Blive\" takes \"er\"."
+    },
+    {
+      "prompt": "Jeg har ___ mine nøgler. (lost)",
+      "options": [
+        "tabte",
+        "tabt",
+        "taber"
+      ],
+      "correct_index": 1,
+      "explanation": "After \"har\" comes \"tabt\"."
     }
   ]
 }

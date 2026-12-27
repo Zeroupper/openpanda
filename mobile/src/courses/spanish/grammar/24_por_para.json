@@ -181,6 +181,66 @@
       ],
       "correct_index": 1,
       "explanation": "\"In order to\" is \"para\"."
+    },
+    {
+      "prompt": "Esta taza es ___ café. (meant for)",
+      "options": [
+        "para",
+        "de para",
+        "por"
+      ],
+      "correct_index": 0,
+      "explanation": "What it is meant for: \"para\"."
+    },
+    {
+      "prompt": "Te llamo ___ la tarde. (in)",
+      "options": [
+        "de",
+        "para",
+        "por"
+      ],
+      "correct_index": 2,
+      "explanation": "A part of the day takes \"por\"."
+    },
+    {
+      "prompt": "Trabajo ___ ganar dinero. (in order to)",
+      "options": [
+        "para",
+        "de",
+        "sin"
+      ],
+      "correct_index": 0,
+      "explanation": "In order to is \"para\"."
+    },
+    {
+      "prompt": "Entramos ___ la ventana. (through)",
+      "options": [
+        "para",
+        "por",
+        "a"
+      ],
+      "correct_index": 1,
+      "explanation": "Passing through is \"por\"."
+    },
+    {
+      "prompt": "Lo necesito ___ mañana. (a deadline)",
+      "options": [
+        "por",
+        "para",
+        "de"
+      ],
+      "correct_index": 1,
+      "explanation": "A deadline takes \"para\"."
+    },
+    {
+      "prompt": "___ favor, cierra la puerta.",
+      "options": [
+        "Para",
+        "Por",
+        "De"
+      ],
+      "correct_index": 1,
+      "explanation": "The phrase is \"por favor\"."
     }
   ]
 }

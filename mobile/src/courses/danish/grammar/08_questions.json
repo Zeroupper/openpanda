@@ -221,6 +221,46 @@
       ],
       "correct_index": 1,
       "explanation": "One verb, right after the question word."
+    },
+    {
+      "prompt": "___ bil er det? – Det er min.",
+      "options": [
+        "Hvad",
+        "Hvem",
+        "Hvis"
+      ],
+      "correct_index": 2,
+      "explanation": "Whose is \"hvis\". \"Hvem\" is who."
+    },
+    {
+      "prompt": "___ kommer du fra? – Fra Spanien.",
+      "options": [
+        "Hvem",
+        "Hvor",
+        "Hvornår"
+      ],
+      "correct_index": 1,
+      "explanation": "The place: \"hvor ... fra\"."
+    },
+    {
+      "prompt": "\"Does she work here?\" is ___.",
+      "options": [
+        "Gør hun arbejde her?",
+        "Arbejder hun her?",
+        "Arbejde hun her?"
+      ],
+      "correct_index": 1,
+      "explanation": "No \"does\": the verb with -r comes first."
+    },
+    {
+      "prompt": "Har du ikke spist? – ___, det har jeg. (yes)",
+      "options": [
+        "Jo",
+        "Nej",
+        "Ja"
+      ],
+      "correct_index": 0,
+      "explanation": "Yes to a question with \"ikke\" is \"jo\"."
     }
   ]
 }

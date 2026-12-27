@@ -1,0 +1,244 @@
+{
+  "id": "relative_clauses_2",
+  "title": "..., which surprised me",
+  "subtitle": "Mellékes mellékmondatok, whose, whom, elöljárók",
+  "level": "b2",
+  "sections": [
+    {
+      "heading": "Vesszők között",
+      "body": "Csak pluszinformáció. Itt 'that' nem állhat, és a névmás nem hagyható el.",
+      "examples": [
+        {
+          "target": "My brother, who lives in Rome, is a cook.",
+          "known": "A bátyám, aki Rómában él, szakács."
+        }
+      ]
+    },
+    {
+      "heading": "'which' az egész mondatra",
+      "body": "Vessző után az egész előző állításra utal: ami.",
+      "examples": [
+        {
+          "target": "He was late, which surprised me.",
+          "known": "Elkésett, ami meglepett."
+        }
+      ]
+    },
+    {
+      "heading": "whose és elöljáró",
+      "body": "'whose' = akinek a. Hivatalosan az elöljáró előre kerül: 'to whom', 'in which'.",
+      "examples": [
+        {
+          "target": "the man whose car was stolen",
+          "known": "a férfi, akinek ellopták az autóját"
+        },
+        {
+          "target": "the people with whom I work",
+          "known": "az emberek, akikkel dolgozom"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "My brother, ___ lives in Rome, is a cook.",
+      "options": [
+        "who",
+        "which",
+        "that"
+      ],
+      "correct_index": 0,
+      "explanation": "Vesszők között 'that' nem állhat; személyre 'who'."
+    },
+    {
+      "prompt": "He was late, ___ surprised me.",
+      "options": [
+        "which",
+        "that",
+        "what"
+      ],
+      "correct_index": 0,
+      "explanation": "Az egész mondatra vessző után 'which' utal."
+    },
+    {
+      "prompt": "The man ___ car was stolen called the police.",
+      "options": [
+        "whose",
+        "who's",
+        "who"
+      ],
+      "correct_index": 0,
+      "explanation": "Birtoklás: 'whose'. A 'who's' = 'who is' vagy 'who has'."
+    },
+    {
+      "prompt": "Paris, ___ is the capital of France, is beautiful.",
+      "options": [
+        "that",
+        "which",
+        "where"
+      ],
+      "correct_index": 1,
+      "explanation": "Vesszők között dologra 'which'; a 'where' nem lehet alany."
+    },
+    {
+      "prompt": "The people with ___ I work are nice.",
+      "options": [
+        "whom",
+        "that",
+        "who"
+      ],
+      "correct_index": 0,
+      "explanation": "Elöljáró után személyre 'whom'."
+    },
+    {
+      "prompt": "The house in ___ I grew up is gone.",
+      "options": [
+        "that",
+        "which",
+        "where"
+      ],
+      "correct_index": 1,
+      "explanation": "Elöljáró után dologra 'which'."
+    },
+    {
+      "prompt": "I have two sisters, both of ___ are doctors.",
+      "options": [
+        "who",
+        "them",
+        "whom"
+      ],
+      "correct_index": 2,
+      "explanation": "Mellékmondatban 'both of whom'; a 'them' új mondatot kezdene."
+    },
+    {
+      "prompt": "She has many books, most of ___ are old.",
+      "options": [
+        "which",
+        "that",
+        "them"
+      ],
+      "correct_index": 0,
+      "explanation": "Mellékmondatban 'most of which'."
+    },
+    {
+      "prompt": "She passed the exam, ___ made her happy.",
+      "options": [
+        "it",
+        "what",
+        "which"
+      ],
+      "correct_index": 2,
+      "explanation": "Az egész mondatra 'which' utal."
+    },
+    {
+      "prompt": "Tell me ___ you want.",
+      "options": [
+        "which you",
+        "that",
+        "what"
+      ],
+      "correct_index": 2,
+      "explanation": "'what' = azt, amit; előtte nincs főnév."
+    },
+    {
+      "prompt": "The reason ___ I called is simple.",
+      "options": [
+        "because",
+        "which",
+        "why"
+      ],
+      "correct_index": 2,
+      "explanation": "'the reason why' = az ok, amiért."
+    },
+    {
+      "prompt": "The film ___ we saw was boring.",
+      "options": [
+        "that",
+        "who",
+        "what"
+      ],
+      "correct_index": 0,
+      "explanation": "Szükséges információ, dolog: 'that'. A 'what' főnév után nem áll."
+    },
+    {
+      "prompt": "My car, ___ I bought last year, has broken down.",
+      "options": [
+        "which",
+        "what",
+        "that"
+      ],
+      "correct_index": 0,
+      "explanation": "Vesszők között a névmás nem hagyható el, és 'that' sem lehet."
+    },
+    {
+      "prompt": "Is that the woman ___ son plays football?",
+      "options": [
+        "which",
+        "who",
+        "whose"
+      ],
+      "correct_index": 2,
+      "explanation": "Birtoklás: 'whose'."
+    },
+    {
+      "prompt": "2020 was the year ___ everything changed.",
+      "options": [
+        "which",
+        "when",
+        "what"
+      ],
+      "correct_index": 1,
+      "explanation": "Időre: 'when'."
+    },
+    {
+      "prompt": "The chair I was sitting ___ broke.",
+      "options": [
+        "on it",
+        "on",
+        "on which"
+      ],
+      "correct_index": 1,
+      "explanation": "Az elöljáró a végén marad, 'it' nélkül."
+    },
+    {
+      "prompt": "Everything ___ he said was true.",
+      "options": [
+        "what",
+        "that",
+        "who"
+      ],
+      "correct_index": 1,
+      "explanation": "Az 'everything' után 'that' áll, 'what' soha."
+    },
+    {
+      "prompt": "The children, ___ were tired, went to bed.",
+      "options": [
+        "which",
+        "that",
+        "who"
+      ],
+      "correct_index": 2,
+      "explanation": "Vesszők között, személyre: 'who'."
+    },
+    {
+      "prompt": "Az 'Elfelejtette, ami baj' angolul: ___.",
+      "options": [
+        "He forgot it, that is a problem",
+        "He forgot it, what is a problem",
+        "He forgot it, which is a problem"
+      ],
+      "correct_index": 2,
+      "explanation": "Az egész mondatra 'which' utal, a 'what' itt hibás."
+    },
+    {
+      "prompt": "The colleague ___ I spoke to was friendly.",
+      "options": [
+        "who",
+        "which",
+        "whose"
+      ],
+      "correct_index": 0,
+      "explanation": "Személy, az elöljáró a végén áll: 'who'."
+    }
+  ]
+}

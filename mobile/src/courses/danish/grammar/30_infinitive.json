@@ -221,6 +221,46 @@
       ],
       "correct_index": 2,
       "explanation": "After \"se\" there is no \"at\"."
+    },
+    {
+      "prompt": "Det er dejligt ___ se dig.",
+      "options": [
+        "og",
+        "at",
+        "for"
+      ],
+      "correct_index": 1,
+      "explanation": "After \"det er\" plus an adjective comes \"at\"."
+    },
+    {
+      "prompt": "Vi kan ikke ___ dig. (hear)",
+      "options": [
+        "hører",
+        "at høre",
+        "høre"
+      ],
+      "correct_index": 2,
+      "explanation": "After \"kan\" the plain verb, without \"at\"."
+    },
+    {
+      "prompt": "Hun gik ud ___ købe mælk. (in order to)",
+      "options": [
+        "for",
+        "til at",
+        "for at"
+      ],
+      "correct_index": 2,
+      "explanation": "In order to is \"for at\"."
+    },
+    {
+      "prompt": "Jeg er træt af ___. (waiting)",
+      "options": [
+        "at vente",
+        "ventende",
+        "vente"
+      ],
+      "correct_index": 0,
+      "explanation": "After a small word comes \"at\" plus the plain verb."
     }
   ]
 }

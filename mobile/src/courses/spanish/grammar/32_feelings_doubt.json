@@ -187,6 +187,66 @@
       ],
       "correct_index": 0,
       "explanation": "\"No pienso que\" is a doubt: subjunctive."
+    },
+    {
+      "prompt": "Me gusta que tú ___ aquí. (are)",
+      "options": [
+        "estés",
+        "estar",
+        "estás"
+      ],
+      "correct_index": 0,
+      "explanation": "A feeling about somebody else: the subjunctive."
+    },
+    {
+      "prompt": "Creo que Juan ___ en casa. (is)",
+      "options": [
+        "estar",
+        "esté",
+        "está"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Creo que\" takes the normal form."
+    },
+    {
+      "prompt": "No creo que Juan ___ en casa. (is)",
+      "options": [
+        "esté",
+        "estar",
+        "están"
+      ],
+      "correct_index": 0,
+      "explanation": "\"No creo que\" is doubt: the subjunctive."
+    },
+    {
+      "prompt": "Es necesario que ustedes ___ la verdad. (say)",
+      "options": [
+        "digan",
+        "decir",
+        "dicen"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Es necesario que\": the subjunctive."
+    },
+    {
+      "prompt": "Es seguro que ella ___ mañana. (is coming)",
+      "options": [
+        "viene",
+        "venir",
+        "venga"
+      ],
+      "correct_index": 0,
+      "explanation": "Sure facts take the normal form."
+    },
+    {
+      "prompt": "Es raro que él no ___. (answers)",
+      "options": [
+        "conteste",
+        "contestar",
+        "contesta"
+      ],
+      "correct_index": 0,
+      "explanation": "Something is odd, a feeling: the subjunctive."
     }
   ]
 }

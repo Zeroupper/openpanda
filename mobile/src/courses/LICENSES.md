@@ -33,7 +33,7 @@ As Danish, from `tool/es/` and the Spanish entries of Wiktionary.
 
 ## Grammar lessons and speaking sentences
 
-Authored for this project from the standard A1–B1 syllabus. English is explained
+Authored for this project from the standard A1–C1 syllabus. English is explained
 in Hungarian, Danish and Spanish in English. Original content.
 
 ## Sounds and animations

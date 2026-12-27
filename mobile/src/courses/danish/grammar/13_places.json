@@ -225,6 +225,46 @@
       ],
       "correct_index": 2,
       "explanation": "The question \"is there\" is \"er der\"."
+    },
+    {
+      "prompt": "Billedet hænger ___ væggen. (on)",
+      "options": [
+        "på",
+        "til",
+        "i"
+      ],
+      "correct_index": 0,
+      "explanation": "On a surface is \"på\"."
+    },
+    {
+      "prompt": "Der ___ ikke noget at spise. (there is)",
+      "options": [
+        "er",
+        "bliver",
+        "har"
+      ],
+      "correct_index": 0,
+      "explanation": "There is: \"der er\". \"Har\" is to have."
+    },
+    {
+      "prompt": "Hun studerer ___ universitetet. (at)",
+      "options": [
+        "i",
+        "på",
+        "hos"
+      ],
+      "correct_index": 1,
+      "explanation": "It is \"på universitetet\"."
+    },
+    {
+      "prompt": "De bor ___ London.",
+      "options": [
+        "hos",
+        "på",
+        "i"
+      ],
+      "correct_index": 2,
+      "explanation": "Towns take \"i\"."
     }
   ]
 }

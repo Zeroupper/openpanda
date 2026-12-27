@@ -197,6 +197,66 @@
       ],
       "correct_index": 0,
       "explanation": "A person is \"nadie\"; \"nada\" is for things."
+    },
+    {
+      "prompt": "\"We don't have time\" is ___.",
+      "options": [
+        "no hacemos tener tiempo",
+        "tenemos no tiempo",
+        "no tenemos tiempo"
+      ],
+      "correct_index": 2,
+      "explanation": "\"No\" stands right before the verb, and there is no \"do\"."
+    },
+    {
+      "prompt": "Yo ___ vivo aquí. (do not)",
+      "options": [
+        "nada",
+        "no",
+        "nadie"
+      ],
+      "correct_index": 1,
+      "explanation": "Not is \"no\"."
+    },
+    {
+      "prompt": "No veo a ___. (anybody)",
+      "options": [
+        "nadie",
+        "nunca",
+        "nada"
+      ],
+      "correct_index": 0,
+      "explanation": "Anybody after \"no\" is \"nadie\"."
+    },
+    {
+      "prompt": "Aquí no pasa ___. (anything)",
+      "options": [
+        "nadie",
+        "nada",
+        "nunca"
+      ],
+      "correct_index": 1,
+      "explanation": "Anything after \"no\" is \"nada\"."
+    },
+    {
+      "prompt": "Pedro ___ come pescado. (never)",
+      "options": [
+        "nada",
+        "nunca",
+        "nadie"
+      ],
+      "correct_index": 1,
+      "explanation": "Never is \"nunca\"."
+    },
+    {
+      "prompt": "No tengo ___ amigo aquí. (not a single)",
+      "options": [
+        "ninguno",
+        "ningún",
+        "ninguna"
+      ],
+      "correct_index": 1,
+      "explanation": "Before a masculine noun \"ninguno\" becomes \"ningún\"."
     }
   ]
 }

@@ -205,6 +205,66 @@
       ],
       "correct_index": 0,
       "explanation": "One woman: cansada."
+    },
+    {
+      "prompt": "El coche es ___. (new)",
+      "options": [
+        "nuevo",
+        "nuevos",
+        "nueva"
+      ],
+      "correct_index": 0,
+      "explanation": "One, and \"coche\" is masculine."
+    },
+    {
+      "prompt": "Las ventanas están ___. (open)",
+      "options": [
+        "abiertas",
+        "abierta",
+        "abiertos"
+      ],
+      "correct_index": 0,
+      "explanation": "Several, and \"ventanas\" is feminine."
+    },
+    {
+      "prompt": "Ella es una mujer ___. (intelligent)",
+      "options": [
+        "inteligente",
+        "inteligentes",
+        "inteligenta"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Inteligente\" is the same for both."
+    },
+    {
+      "prompt": "Tengo dos camisas ___. (green)",
+      "options": [
+        "verdes",
+        "verdas",
+        "verde"
+      ],
+      "correct_index": 0,
+      "explanation": "Several: add -s."
+    },
+    {
+      "prompt": "Mi padre es ___. (Spanish)",
+      "options": [
+        "española",
+        "español",
+        "españoles"
+      ],
+      "correct_index": 1,
+      "explanation": "One man: \"español\"."
+    },
+    {
+      "prompt": "Son unos ___ amigos. (good)",
+      "options": [
+        "buenos",
+        "buenas",
+        "buen"
+      ],
+      "correct_index": 0,
+      "explanation": "Several, and masculine: \"buenos\". \"Buen\" is for one."
     }
   ]
 }

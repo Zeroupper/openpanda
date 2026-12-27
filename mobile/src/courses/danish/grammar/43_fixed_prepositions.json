@@ -1,0 +1,262 @@
+{
+  "id": "fixed_prepositions",
+  "title": "Glad for, ked af",
+  "subtitle": "Adjectives with their small word",
+  "level": "b2",
+  "sections": [
+    {
+      "heading": "Learn them as a pair",
+      "body": "You can seldom guess the small word from English.",
+      "examples": [
+        {
+          "target": "glad for, bange for, kendt for",
+          "known": "happy with, afraid of, known for"
+        },
+        {
+          "target": "ked af, træt af, stolt af",
+          "known": "sorry about, tired of, proud of"
+        },
+        {
+          "target": "gift med, færdig med, tilfreds med",
+          "known": "married to, done with, satisfied with"
+        }
+      ]
+    },
+    {
+      "heading": "More pairs",
+      "body": "på: vred, sikker, opmærksom. i: forelsket, interesseret. til: vant, god. over: overrasket.",
+      "examples": [
+        {
+          "target": "Er du vred på mig?",
+          "known": "Are you angry with me?"
+        }
+      ]
+    },
+    {
+      "heading": "It stays in place",
+      "body": "The small word also stands before \"at\" and at the end of a question.",
+      "examples": [
+        {
+          "target": "Jeg er træt af at vente.",
+          "known": "I am tired of waiting."
+        },
+        {
+          "target": "Hvad er du bange for?",
+          "known": "What are you afraid of?"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "Jeg er glad ___ min nye cykel.",
+      "options": [
+        "med",
+        "for",
+        "til"
+      ],
+      "correct_index": 1,
+      "explanation": "It is \"glad for\"."
+    },
+    {
+      "prompt": "Hun er stolt ___ sin datter.",
+      "options": [
+        "for",
+        "på",
+        "af"
+      ],
+      "correct_index": 2,
+      "explanation": "It is \"stolt af\"."
+    },
+    {
+      "prompt": "Jeg er ked ___ det. (sorry)",
+      "options": [
+        "over",
+        "for",
+        "af"
+      ],
+      "correct_index": 2,
+      "explanation": "It is \"ked af\"."
+    },
+    {
+      "prompt": "Han er gift ___ en læge.",
+      "options": [
+        "med",
+        "af",
+        "til"
+      ],
+      "correct_index": 0,
+      "explanation": "Married to is \"gift med\"."
+    },
+    {
+      "prompt": "De er vant ___ kulden.",
+      "options": [
+        "på",
+        "med",
+        "til"
+      ],
+      "correct_index": 2,
+      "explanation": "Used to is \"vant til\"."
+    },
+    {
+      "prompt": "Er du vred ___ mig?",
+      "options": [
+        "med",
+        "på",
+        "af"
+      ],
+      "correct_index": 1,
+      "explanation": "Angry with somebody is \"vred på\"."
+    },
+    {
+      "prompt": "Han er forelsket ___ hende.",
+      "options": [
+        "på",
+        "med",
+        "i"
+      ],
+      "correct_index": 2,
+      "explanation": "In love with is \"forelsket i\"."
+    },
+    {
+      "prompt": "Jeg er træt ___ at vente.",
+      "options": [
+        "for",
+        "af",
+        "med"
+      ],
+      "correct_index": 1,
+      "explanation": "Tired of is \"træt af\"."
+    },
+    {
+      "prompt": "Er du færdig ___ avisen?",
+      "options": [
+        "for",
+        "af",
+        "med"
+      ],
+      "correct_index": 2,
+      "explanation": "Done with is \"færdig med\"."
+    },
+    {
+      "prompt": "Vi er afhængige ___ hjælp.",
+      "options": [
+        "fra",
+        "på",
+        "af"
+      ],
+      "correct_index": 2,
+      "explanation": "Dependent on is \"afhængig af\"."
+    },
+    {
+      "prompt": "Børnene er vilde ___ is. (crazy about)",
+      "options": [
+        "for",
+        "på",
+        "med"
+      ],
+      "correct_index": 2,
+      "explanation": "Crazy about is \"vild med\"."
+    },
+    {
+      "prompt": "Jeg er enig ___ dig.",
+      "options": [
+        "til",
+        "i",
+        "med"
+      ],
+      "correct_index": 2,
+      "explanation": "You agree \"med\" a person."
+    },
+    {
+      "prompt": "Jeg er enig ___ det, du siger.",
+      "options": [
+        "til",
+        "på",
+        "i"
+      ],
+      "correct_index": 2,
+      "explanation": "You agree \"i\" what is said."
+    },
+    {
+      "prompt": "Danmark er kendt ___ sit smørrebrød.",
+      "options": [
+        "for",
+        "på",
+        "med"
+      ],
+      "correct_index": 0,
+      "explanation": "Known for is \"kendt for\"."
+    },
+    {
+      "prompt": "Hvad er du bange ___?",
+      "options": [
+        "af",
+        "for",
+        "om"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Bange for\" also keeps its small word at the end of a question."
+    },
+    {
+      "prompt": "Hun er ansvarlig ___ projektet.",
+      "options": [
+        "af",
+        "for",
+        "på"
+      ],
+      "correct_index": 1,
+      "explanation": "Responsible for is \"ansvarlig for\"."
+    },
+    {
+      "prompt": "Jeg blev overrasket ___ svaret.",
+      "options": [
+        "for",
+        "over",
+        "om"
+      ],
+      "correct_index": 1,
+      "explanation": "Surprised at is \"overrasket over\"."
+    },
+    {
+      "prompt": "Han er sikker ___, at hun kommer.",
+      "options": [
+        "på",
+        "til",
+        "af"
+      ],
+      "correct_index": 0,
+      "explanation": "Sure of is \"sikker på\", also before \"at\"."
+    },
+    {
+      "prompt": "Vi er tilfredse ___ resultatet.",
+      "options": [
+        "på",
+        "af",
+        "med"
+      ],
+      "correct_index": 2,
+      "explanation": "Satisfied with is \"tilfreds med\"."
+    },
+    {
+      "prompt": "Min mening er forskellig ___ din.",
+      "options": [
+        "end",
+        "fra",
+        "til"
+      ],
+      "correct_index": 1,
+      "explanation": "Different from is \"forskellig fra\". \"End\" is for comparing with -ere."
+    },
+    {
+      "prompt": "Vær opmærksom ___ trafikken!",
+      "options": [
+        "om",
+        "til",
+        "på"
+      ],
+      "correct_index": 2,
+      "explanation": "Aware of is \"opmærksom på\"."
+    }
+  ]
+}

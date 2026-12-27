@@ -1,0 +1,258 @@
+{
+  "id": "ellipsis",
+  "title": "So do I, I hope so, I'd love to",
+  "subtitle": "Kihagyás és helyettesítés",
+  "level": "c1",
+  "sections": [
+    {
+      "heading": "So do I, neither do I",
+      "body": "Az igéhez illő segédige, majd az alany.",
+      "examples": [
+        {
+          "target": "I'm tired. – So am I.",
+          "known": "Fáradt vagyok. – Én is."
+        },
+        {
+          "target": "I can't swim. – Neither can I.",
+          "known": "Nem tudok úszni. – Én sem."
+        }
+      ]
+    },
+    {
+      "heading": "so, not",
+      "body": "think, hope, suppose, be afraid után az egész mondat helyett.",
+      "examples": [
+        {
+          "target": "Is he coming? – I hope so. / I hope not.",
+          "known": "Jön? – Remélem. / Remélem, nem."
+        }
+      ]
+    },
+    {
+      "heading": "'to' és segédige a végén",
+      "body": "Az ismétlődő ige elhagyható.",
+      "examples": [
+        {
+          "target": "Do you want to come? – I'd love to.",
+          "known": "Eljössz? – Nagyon szívesen."
+        },
+        {
+          "target": "She works harder than I do.",
+          "known": "Keményebben dolgozik, mint én."
+        }
+      ]
+    },
+    {
+      "heading": "one, ones, do so",
+      "body": "Főnév és cselekvés helyett.",
+      "examples": [
+        {
+          "target": "the red one",
+          "known": "a piros"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "I like jazz. – So ___ I.",
+      "options": [
+        "am",
+        "do",
+        "like"
+      ],
+      "correct_index": 1,
+      "explanation": "A 'like' jelen idő, segédigéje 'do'."
+    },
+    {
+      "prompt": "I'm hungry. – So ___ I.",
+      "options": [
+        "am",
+        "have",
+        "do"
+      ],
+      "correct_index": 0,
+      "explanation": "A 'be' ismétlődik: 'am'."
+    },
+    {
+      "prompt": "I can't swim. – ___ can I.",
+      "options": [
+        "Either",
+        "So",
+        "Neither"
+      ],
+      "correct_index": 2,
+      "explanation": "Tagadásra: 'neither can I'."
+    },
+    {
+      "prompt": "She went home, and so ___ he.",
+      "options": [
+        "did",
+        "does",
+        "went"
+      ],
+      "correct_index": 0,
+      "explanation": "Múlt idő segédigéje: 'did'."
+    },
+    {
+      "prompt": "Is it going to rain? – I hope ___. (remélem, nem)",
+      "options": [
+        "not",
+        "no",
+        "don't"
+      ],
+      "correct_index": 0,
+      "explanation": "A 'remélem, nem' megfelelője: 'I hope not'."
+    },
+    {
+      "prompt": "Will they win? – I think ___.",
+      "options": [
+        "so",
+        "yes it",
+        "it"
+      ],
+      "correct_index": 0,
+      "explanation": "A 'think' után 'so' helyettesíti a mondatot."
+    },
+    {
+      "prompt": "Would you like to join us? – I'd love ___.",
+      "options": [
+        "it to",
+        "to",
+        "so"
+      ],
+      "correct_index": 1,
+      "explanation": "A 'to' marad, az ige elhagyható."
+    },
+    {
+      "prompt": "I don't eat meat. – I ___ either.",
+      "options": [
+        "do",
+        "don't",
+        "am not"
+      ],
+      "correct_index": 1,
+      "explanation": "Tagadás 'either' mellett: 'I don't either'."
+    },
+    {
+      "prompt": "He runs faster than I ___.",
+      "options": [
+        "run it",
+        "am",
+        "do"
+      ],
+      "correct_index": 2,
+      "explanation": "Az ige helyett segédige: 'do'."
+    },
+    {
+      "prompt": "Which shirt do you want? – The blue ___.",
+      "options": [
+        "it",
+        "ones",
+        "one"
+      ],
+      "correct_index": 2,
+      "explanation": "Egyes számú főnév helyett 'one'."
+    },
+    {
+      "prompt": "I prefer big dogs to small ___.",
+      "options": [
+        "one",
+        "ones",
+        "them"
+      ],
+      "correct_index": 1,
+      "explanation": "Többes számú főnév helyett 'ones'."
+    },
+    {
+      "prompt": "Have you finished? – Not ___.",
+      "options": [
+        "still",
+        "already",
+        "yet"
+      ],
+      "correct_index": 2,
+      "explanation": "'not yet' = még nem."
+    },
+    {
+      "prompt": "She asked me to help, and I did ___.",
+      "options": [
+        "that so",
+        "it so",
+        "so"
+      ],
+      "correct_index": 2,
+      "explanation": "'do so' = megtette."
+    },
+    {
+      "prompt": "I haven't seen it, but my wife ___.",
+      "options": [
+        "have",
+        "has",
+        "is"
+      ],
+      "correct_index": 1,
+      "explanation": "A 'haven't' párja: 'has'."
+    },
+    {
+      "prompt": "Is he ill? – I'm afraid ___. (sajnos igen)",
+      "options": [
+        "so",
+        "it",
+        "yes"
+      ],
+      "correct_index": 0,
+      "explanation": "'I'm afraid so' = sajnos igen."
+    },
+    {
+      "prompt": "Did you call her? – No, but I meant ___.",
+      "options": [
+        "to",
+        "to it",
+        "so"
+      ],
+      "correct_index": 0,
+      "explanation": "A 'to' marad, az ige elhagyható."
+    },
+    {
+      "prompt": "Az 'Én sem' (I don't like it. –) angolul: ___.",
+      "options": [
+        "Neither do I",
+        "Neither I do",
+        "So don't I"
+      ],
+      "correct_index": 0,
+      "explanation": "'neither' + segédige + alany."
+    },
+    {
+      "prompt": "He said he would come, and he ___. (tényleg eljött)",
+      "options": [
+        "was",
+        "would",
+        "did"
+      ],
+      "correct_index": 2,
+      "explanation": "Múltbeli tény: 'did' a 'came' helyett."
+    },
+    {
+      "prompt": "If you can't do it, I don't know who ___.",
+      "options": [
+        "cans",
+        "can",
+        "is"
+      ],
+      "correct_index": 1,
+      "explanation": "Az ismétlődő ige helyett a segédige marad."
+    },
+    {
+      "prompt": "You can stay if you want ___.",
+      "options": [
+        "to",
+        "so",
+        "it"
+      ],
+      "correct_index": 0,
+      "explanation": "A 'to' marad, az ige elhagyható."
+    }
+  ]
+}

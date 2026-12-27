@@ -1,0 +1,250 @@
+{
+  "id": "conditional_inversion",
+  "title": "Had I known, Should you need",
+  "subtitle": "Feltétel 'if' nélkül",
+  "level": "c1",
+  "sections": [
+    {
+      "heading": "Had",
+      "body": "'If I had known' helyett 'Had I known'.",
+      "examples": [
+        {
+          "target": "Had I known, I would have come.",
+          "known": "Ha tudtam volna, eljövök."
+        }
+      ]
+    },
+    {
+      "heading": "Should",
+      "body": "'If you should need' helyett 'Should you need': udvarias, hivatalos.",
+      "examples": [
+        {
+          "target": "Should you need help, call me.",
+          "known": "Ha segítségre lenne szüksége, hívjon."
+        }
+      ]
+    },
+    {
+      "heading": "Were",
+      "body": "'If I were' helyett 'Were I', és 'Were ... to' + alapalak.",
+      "examples": [
+        {
+          "target": "Were I rich, I would travel.",
+          "known": "Ha gazdag lennék, utaznék."
+        }
+      ]
+    },
+    {
+      "heading": "Főnévvel",
+      "body": "but for, without = valami nélkül.",
+      "examples": [
+        {
+          "target": "But for your help, I would have failed.",
+          "known": "A segítséged nélkül megbuktam volna."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "___ I known, I would have come.",
+      "options": [
+        "Have",
+        "If",
+        "Had"
+      ],
+      "correct_index": 2,
+      "explanation": "'if' nélkül a 'had' kerül előre."
+    },
+    {
+      "prompt": "___ you need help, please call us.",
+      "options": [
+        "Should",
+        "Had",
+        "Would"
+      ],
+      "correct_index": 0,
+      "explanation": "Udvarias feltétel: 'should' elöl."
+    },
+    {
+      "prompt": "___ I in your place, I would refuse.",
+      "options": [
+        "Was",
+        "Were",
+        "Would"
+      ],
+      "correct_index": 1,
+      "explanation": "Fordított szórendben csak 'were' áll."
+    },
+    {
+      "prompt": "Had she ___ earlier, she would have caught the train.",
+      "options": [
+        "leave",
+        "left",
+        "leaving"
+      ],
+      "correct_index": 1,
+      "explanation": "A 'had' után harmadik alak áll."
+    },
+    {
+      "prompt": "Were he ___ now, we would lose.",
+      "options": [
+        "left to",
+        "leave",
+        "to leave"
+      ],
+      "correct_index": 2,
+      "explanation": "'were' + alany + 'to' + alapalak."
+    },
+    {
+      "prompt": "Should you ___ any questions, let me know.",
+      "options": [
+        "having",
+        "had",
+        "have"
+      ],
+      "correct_index": 2,
+      "explanation": "A 'should' után alapalak áll."
+    },
+    {
+      "prompt": "Had it not ___ for you, I would have died.",
+      "options": [
+        "was",
+        "be",
+        "been"
+      ],
+      "correct_index": 2,
+      "explanation": "'had it not been for' = ha nem lett volna."
+    },
+    {
+      "prompt": "___ for your help, I would have failed.",
+      "options": [
+        "If",
+        "Unless",
+        "But"
+      ],
+      "correct_index": 2,
+      "explanation": "'but for' = valami nélkül."
+    },
+    {
+      "prompt": "Had I not ___ it myself, I wouldn't have believed it.",
+      "options": [
+        "see",
+        "saw",
+        "seen"
+      ],
+      "correct_index": 2,
+      "explanation": "A 'had' után harmadik alak áll, a 'not' az alany mögött van."
+    },
+    {
+      "prompt": "___ not for the noise, I would live here.",
+      "options": [
+        "Was",
+        "It were",
+        "Were it"
+      ],
+      "correct_index": 2,
+      "explanation": "'were it not for' = ha nem lenne."
+    },
+    {
+      "prompt": "Should the train ___ late, take a taxi.",
+      "options": [
+        "is",
+        "be",
+        "was"
+      ],
+      "correct_index": 1,
+      "explanation": "A 'should' után alapalak áll."
+    },
+    {
+      "prompt": "Had they asked, we ___ them.",
+      "options": [
+        "would helped",
+        "would have helped",
+        "had helped"
+      ],
+      "correct_index": 1,
+      "explanation": "Meg nem történt eredmény: 'would have' + harmadik alak."
+    },
+    {
+      "prompt": "Were I you, I ___ it.",
+      "options": [
+        "would accept",
+        "accepted",
+        "will accept"
+      ],
+      "correct_index": 0,
+      "explanation": "Képzelt eredmény: 'would' + alapalak."
+    },
+    {
+      "prompt": "Az 'If you should see him' másképp: ___.",
+      "options": [
+        "You should see him",
+        "Should see you him",
+        "Should you see him"
+      ],
+      "correct_index": 2,
+      "explanation": "A 'should' az alany elé kerül, az 'if' eltűnik."
+    },
+    {
+      "prompt": "Az 'If I had had time' másképp: ___.",
+      "options": [
+        "If had I had time",
+        "Had I time had",
+        "Had I had time"
+      ],
+      "correct_index": 2,
+      "explanation": "Csak az első 'had' kerül az alany elé."
+    },
+    {
+      "prompt": "Tell him I'm out ___ he call.",
+      "options": [
+        "should",
+        "were",
+        "would"
+      ],
+      "correct_index": 0,
+      "explanation": "'should he call' = ha hívna."
+    },
+    {
+      "prompt": "Had we ___ the map, we wouldn't be lost now.",
+      "options": [
+        "take",
+        "took",
+        "taken"
+      ],
+      "correct_index": 2,
+      "explanation": "A 'had' után harmadik alak áll."
+    },
+    {
+      "prompt": "Without your advice, I ___ a mistake. (hibáztam volna)",
+      "options": [
+        "would have made",
+        "had made",
+        "will have made"
+      ],
+      "correct_index": 0,
+      "explanation": "Meg nem történt eredmény: 'would have' + harmadik alak."
+    },
+    {
+      "prompt": "Were the company ___ its prices, sales would fall.",
+      "options": [
+        "to raise",
+        "raised to",
+        "raise"
+      ],
+      "correct_index": 0,
+      "explanation": "'were' + alany + 'to' + alapalak."
+    },
+    {
+      "prompt": "Had you ___ me, I could have picked you up.",
+      "options": [
+        "tell",
+        "told",
+        "telling"
+      ],
+      "correct_index": 1,
+      "explanation": "A 'had' után harmadik alak áll."
+    }
+  ]
+}

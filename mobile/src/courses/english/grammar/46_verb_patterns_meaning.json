@@ -1,0 +1,248 @@
+{
+  "id": "verb_patterns_meaning",
+  "title": "stop doing vagy stop to do?",
+  "subtitle": "Amikor az -ing és a 'to' mást jelent",
+  "level": "b2",
+  "sections": [
+    {
+      "heading": "remember, forget, regret",
+      "body": "-ing: visszatekintünk. 'to': előttünk álló teendő; 'regret to' = sajnálattal közöljük.",
+      "examples": [
+        {
+          "target": "I remember locking the door.",
+          "known": "Emlékszem, hogy bezártam."
+        },
+        {
+          "target": "Remember to lock the door!",
+          "known": "Ne felejtsd el bezárni!"
+        }
+      ]
+    },
+    {
+      "heading": "stop, try, go on",
+      "body": "'stop doing' = abbahagy, 'stop to do' = megáll, hogy tegyen valamit. 'try to' = igyekszik, 'try -ing' = kipróbál.",
+      "examples": [
+        {
+          "target": "He stopped smoking.",
+          "known": "Leszokott a dohányzásról."
+        },
+        {
+          "target": "He stopped to smoke.",
+          "known": "Megállt rágyújtani."
+        }
+      ]
+    },
+    {
+      "heading": "mean, need",
+      "body": "'mean to' = szándékozik, 'mean -ing' = azzal jár. 'need -ing' = szorul valamire.",
+      "examples": [
+        {
+          "target": "The car needs washing.",
+          "known": "Az autót le kell mosni."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "I remember ___ him once in Paris. (emlék)",
+      "options": [
+        "to meet",
+        "meeting",
+        "meet"
+      ],
+      "correct_index": 1,
+      "explanation": "Visszaemlékezés: 'remember' + -ing."
+    },
+    {
+      "prompt": "Please remember ___ the lights off when you leave.",
+      "options": [
+        "turning",
+        "to turn",
+        "turn"
+      ],
+      "correct_index": 1,
+      "explanation": "Előttünk álló teendő: 'remember to'."
+    },
+    {
+      "prompt": "My father stopped ___ ten years ago. He's healthier now.",
+      "options": [
+        "to smoke",
+        "smoking",
+        "smoke"
+      ],
+      "correct_index": 1,
+      "explanation": "Abbahagyta: 'stop' + -ing."
+    },
+    {
+      "prompt": "We stopped ___ some petrol. (hogy vegyünk)",
+      "options": [
+        "buy",
+        "buying",
+        "to buy"
+      ],
+      "correct_index": 2,
+      "explanation": "Megálltunk, hogy vegyünk: 'stop to'."
+    },
+    {
+      "prompt": "I'll never forget ___ the sea for the first time.",
+      "options": [
+        "seeing",
+        "see",
+        "to see"
+      ],
+      "correct_index": 0,
+      "explanation": "Emlék: 'forget' + -ing."
+    },
+    {
+      "prompt": "Don't forget ___ your mother tonight.",
+      "options": [
+        "calling",
+        "to call",
+        "call"
+      ],
+      "correct_index": 1,
+      "explanation": "Teendő: 'forget to'."
+    },
+    {
+      "prompt": "I regret ___ that to her. I was rude.",
+      "options": [
+        "say",
+        "to say",
+        "saying"
+      ],
+      "correct_index": 2,
+      "explanation": "Már megtörtént, megbántam: 'regret' + -ing."
+    },
+    {
+      "prompt": "We regret ___ you that the flight is cancelled. (most közöljük)",
+      "options": [
+        "informing",
+        "to inform",
+        "inform"
+      ],
+      "correct_index": 1,
+      "explanation": "Hivatalos rossz hír most: 'regret to'."
+    },
+    {
+      "prompt": "I tried ___ the box, but it was too heavy.",
+      "options": [
+        "lifting it",
+        "to lift",
+        "lift"
+      ],
+      "correct_index": 1,
+      "explanation": "Igyekeztem, nem sikerült: 'try to'."
+    },
+    {
+      "prompt": "If you can't sleep, try ___ some warm milk.",
+      "options": [
+        "to drinking",
+        "drink to",
+        "drinking"
+      ],
+      "correct_index": 2,
+      "explanation": "Próbálj ki egy megoldást: 'try' + -ing."
+    },
+    {
+      "prompt": "I didn't mean ___ you. Sorry!",
+      "options": [
+        "to hurt",
+        "hurt",
+        "hurting"
+      ],
+      "correct_index": 0,
+      "explanation": "Szándék: 'mean to'."
+    },
+    {
+      "prompt": "The new job means ___ to London.",
+      "options": [
+        "to move",
+        "moving",
+        "move"
+      ],
+      "correct_index": 1,
+      "explanation": "Azzal jár: 'mean' + -ing."
+    },
+    {
+      "prompt": "The car needs ___. It's very dirty.",
+      "options": [
+        "washing",
+        "to wash",
+        "wash"
+      ],
+      "correct_index": 0,
+      "explanation": "Szenvedő értelem: 'needs' + -ing."
+    },
+    {
+      "prompt": "After the break she went on ___ the same book. (folytatta)",
+      "options": [
+        "to read",
+        "reading",
+        "read"
+      ],
+      "correct_index": 1,
+      "explanation": "Ugyanazt folytatta: 'go on' + -ing."
+    },
+    {
+      "prompt": "He studied law and went on ___ a judge.",
+      "options": [
+        "become",
+        "becoming",
+        "to become"
+      ],
+      "correct_index": 2,
+      "explanation": "Utána valami új jött: 'go on to'."
+    },
+    {
+      "prompt": "I saw him ___ the street, and then he waved from the other side.",
+      "options": [
+        "to cross",
+        "cross",
+        "crosses"
+      ],
+      "correct_index": 1,
+      "explanation": "Érzékelés + alapalak: a teljes cselekvést láttuk."
+    },
+    {
+      "prompt": "I can smell something ___.",
+      "options": [
+        "burns",
+        "to burn",
+        "burning"
+      ],
+      "correct_index": 2,
+      "explanation": "Éppen zajlik: érzékelés + -ing."
+    },
+    {
+      "prompt": "Az 'Abbahagyta a beszédet' angolul: ___.",
+      "options": [
+        "She stopped talk",
+        "She stopped to talk",
+        "She stopped talking"
+      ],
+      "correct_index": 2,
+      "explanation": "Abbahagyás: 'stop' + -ing."
+    },
+    {
+      "prompt": "A 'Megálltam pihenni' angolul: ___.",
+      "options": [
+        "I stopped to rest",
+        "I stopped rest",
+        "I stopped resting"
+      ],
+      "correct_index": 0,
+      "explanation": "Cél: 'stop to'."
+    },
+    {
+      "prompt": "Did you remember ___ the bread? (nem felejtetted el?)",
+      "options": [
+        "buying",
+        "to buy",
+        "buy"
+      ],
+      "correct_index": 1,
+      "explanation": "Teendő volt: 'remember to'."
+    }
+  ]
+}

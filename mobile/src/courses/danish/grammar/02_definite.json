@@ -225,6 +225,36 @@
       ],
       "correct_index": 1,
       "explanation": "\"Et tog\" takes -et: toget."
+    },
+    {
+      "prompt": "\"The boy\" is ___.",
+      "options": [
+        "drengen",
+        "en drengen",
+        "drenget"
+      ],
+      "correct_index": 0,
+      "explanation": "En dreng, so -en at the end. \"En\" and the ending are not used together."
+    },
+    {
+      "prompt": "\"The room\" is ___.",
+      "options": [
+        "værelset",
+        "et værelset",
+        "værelsen"
+      ],
+      "correct_index": 0,
+      "explanation": "Et værelse, so only -t is added."
+    },
+    {
+      "prompt": "Jeg skal med ___. (the train)",
+      "options": [
+        "et toget",
+        "togen",
+        "toget"
+      ],
+      "correct_index": 2,
+      "explanation": "Et tog, so -et at the end."
     }
   ]
 }

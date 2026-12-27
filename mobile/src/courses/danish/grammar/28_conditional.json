@@ -209,6 +209,46 @@
       ],
       "correct_index": 2,
       "explanation": "After \"ville\" comes the plain verb."
+    },
+    {
+      "prompt": "Hvis jeg ___ hans nummer, ville jeg ringe. (had)",
+      "options": [
+        "havde",
+        "ville have",
+        "har"
+      ],
+      "correct_index": 0,
+      "explanation": "Imagined: the past after \"hvis\"."
+    },
+    {
+      "prompt": "Hvis du havde sagt det, ___ vi have ventet.",
+      "options": [
+        "vil",
+        "ville",
+        "havde"
+      ],
+      "correct_index": 1,
+      "explanation": "Too late: \"ville have\" in the other part."
+    },
+    {
+      "prompt": "Hvis han ___ i morgen, laver vi mad sammen.",
+      "options": [
+        "kommer",
+        "ville komme",
+        "kom"
+      ],
+      "correct_index": 0,
+      "explanation": "It can really happen: the present."
+    },
+    {
+      "prompt": "Hvor ville du bo, hvis du ___ vælge?",
+      "options": [
+        "kan",
+        "kunne",
+        "ville kunne"
+      ],
+      "correct_index": 1,
+      "explanation": "Imagined: the past after \"hvis\"."
     }
   ]
 }

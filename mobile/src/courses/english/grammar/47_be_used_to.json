@@ -1,0 +1,248 @@
+{
+  "id": "be_used_to",
+  "title": "be used to, would rather, had better",
+  "subtitle": "Megszokás, inkább, jobb lenne",
+  "level": "b2",
+  "sections": [
+    {
+      "heading": "be used to, get used to + -ing",
+      "body": "Hozzá van szokva, hozzászokik. A 'to' itt elöljáró. Ne keverd: 'used to do' = régen szokott.",
+      "examples": [
+        {
+          "target": "I'm used to getting up early.",
+          "known": "Hozzászoktam a korán keléshez."
+        },
+        {
+          "target": "I used to get up early.",
+          "known": "Régen korán keltem."
+        }
+      ]
+    },
+    {
+      "heading": "would rather",
+      "body": "Inkább. Utána alapalak; ha másról szól, múlt idő.",
+      "examples": [
+        {
+          "target": "I'd rather stay at home.",
+          "known": "Inkább otthon maradnék."
+        },
+        {
+          "target": "I'd rather you didn't smoke.",
+          "known": "Jobb szeretném, ha nem dohányoznál."
+        }
+      ]
+    },
+    {
+      "heading": "had better",
+      "body": "Jobb lesz, ha. Utána alapalak, 'to' nélkül.",
+      "examples": [
+        {
+          "target": "You'd better hurry.",
+          "known": "Jobb lesz, ha sietsz."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "I'm used to ___ early.",
+      "options": [
+        "getting up",
+        "got up",
+        "get up"
+      ],
+      "correct_index": 0,
+      "explanation": "'be used to' + -ing: hozzá vagyok szokva."
+    },
+    {
+      "prompt": "I used to ___ early when I was a student.",
+      "options": [
+        "getting up",
+        "get up",
+        "got up"
+      ],
+      "correct_index": 1,
+      "explanation": "'used to' + alapalak: régen szokásom volt."
+    },
+    {
+      "prompt": "She is slowly getting used to ___ on the left.",
+      "options": [
+        "driving",
+        "drove",
+        "drive"
+      ],
+      "correct_index": 0,
+      "explanation": "'get used to' + -ing: hozzászokik."
+    },
+    {
+      "prompt": "You'd better ___ now.",
+      "options": [
+        "leaving",
+        "to leave",
+        "leave"
+      ],
+      "correct_index": 2,
+      "explanation": "'had better' + alapalak, 'to' nélkül."
+    },
+    {
+      "prompt": "I'd rather ___ at home tonight.",
+      "options": [
+        "stay",
+        "staying",
+        "to stay"
+      ],
+      "correct_index": 0,
+      "explanation": "'would rather' + alapalak."
+    },
+    {
+      "prompt": "I'd rather you ___ in here.",
+      "options": [
+        "won't smoke",
+        "not smoking",
+        "didn't smoke"
+      ],
+      "correct_index": 2,
+      "explanation": "Másról szól: 'would rather' + múlt idő."
+    },
+    {
+      "prompt": "You'd better ___ late.",
+      "options": [
+        "don't be",
+        "not be",
+        "not to be"
+      ],
+      "correct_index": 1,
+      "explanation": "Tagadás: 'had better not' + alapalak."
+    },
+    {
+      "prompt": "He ___ used to the noise. He sleeps well.",
+      "options": [
+        "was use",
+        "is",
+        "did"
+      ],
+      "correct_index": 1,
+      "explanation": "Megszokás: 'be used to'."
+    },
+    {
+      "prompt": "Did you ___ to play chess?",
+      "options": [
+        "use",
+        "using",
+        "uses"
+      ],
+      "correct_index": 0,
+      "explanation": "A 'did' után alapalak: 'use to'."
+    },
+    {
+      "prompt": "I'd rather have tea ___ coffee. (kávé helyett)",
+      "options": [
+        "as",
+        "then",
+        "than"
+      ],
+      "correct_index": 2,
+      "explanation": "'rather ... than'."
+    },
+    {
+      "prompt": "I would prefer ___ tomorrow.",
+      "options": [
+        "go",
+        "to go",
+        "going to"
+      ],
+      "correct_index": 1,
+      "explanation": "'would prefer' + 'to'."
+    },
+    {
+      "prompt": "I prefer tea ___ coffee.",
+      "options": [
+        "to",
+        "from",
+        "than"
+      ],
+      "correct_index": 0,
+      "explanation": "'prefer A to B'."
+    },
+    {
+      "prompt": "It took me years to get used to ___ alone.",
+      "options": [
+        "living",
+        "lived",
+        "live"
+      ],
+      "correct_index": 0,
+      "explanation": "'get used to' + -ing."
+    },
+    {
+      "prompt": "We ___ better take a taxi. It's late.",
+      "options": [
+        "have",
+        "would",
+        "had"
+      ],
+      "correct_index": 2,
+      "explanation": "A kifejezés 'had better'."
+    },
+    {
+      "prompt": "There ___ to be a cinema here.",
+      "options": [
+        "used",
+        "was used",
+        "is used"
+      ],
+      "correct_index": 0,
+      "explanation": "'there used to be' = régen volt."
+    },
+    {
+      "prompt": "I'd rather she ___ tomorrow, not today.",
+      "options": [
+        "coming",
+        "came",
+        "will come"
+      ],
+      "correct_index": 1,
+      "explanation": "Másról szól: 'would rather' + múlt idő."
+    },
+    {
+      "prompt": "She isn't used to ___ told what to do.",
+      "options": [
+        "be",
+        "being",
+        "been"
+      ],
+      "correct_index": 1,
+      "explanation": "'be used to' + -ing."
+    },
+    {
+      "prompt": "Az 'Inkább gyalog megyek' angolul: ___.",
+      "options": [
+        "I'd rather walking",
+        "I'd rather to walk",
+        "I'd rather walk"
+      ],
+      "correct_index": 2,
+      "explanation": "'would rather' + alapalak."
+    },
+    {
+      "prompt": "A 'Megszoktam a hideget' angolul: ___.",
+      "options": [
+        "I used to the cold",
+        "I'm used to the cold",
+        "I use to the cold"
+      ],
+      "correct_index": 1,
+      "explanation": "Megszokás: 'be used to' + főnév."
+    },
+    {
+      "prompt": "I'd rather not ___ about it.",
+      "options": [
+        "to talk",
+        "talk",
+        "talking"
+      ],
+      "correct_index": 1,
+      "explanation": "'would rather not' + alapalak."
+    }
+  ]
+}

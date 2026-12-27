@@ -1,0 +1,240 @@
+{
+  "id": "mixed_conditionals",
+  "title": "Vegyes feltételes és az 'if' társai",
+  "subtitle": "unless, as long as, provided, in case",
+  "level": "b2",
+  "sections": [
+    {
+      "heading": "Múltbeli ok, mai eredmény",
+      "body": "'If' + 'had' + harmadik alak, utána 'would' + alapalak. Az idő szavai (now, today) segítenek.",
+      "examples": [
+        {
+          "target": "If I had studied medicine, I would be a doctor now.",
+          "known": "Ha orvosnak tanultam volna, most orvos lennék."
+        }
+      ]
+    },
+    {
+      "heading": "Állandó ok, múltbeli eredmény",
+      "body": "'If' + egyszerű múlt, utána 'would have' + harmadik alak.",
+      "examples": [
+        {
+          "target": "If I weren't so shy, I would have asked her.",
+          "known": "Ha nem lennék ilyen félénk, megkérdeztem volna."
+        }
+      ]
+    },
+    {
+      "heading": "Az 'if' helyett",
+      "body": "unless = hacsak nem; as long as, provided (that) = feltéve, hogy; in case = arra az esetre, ha. Utánuk nincs 'will'. Az otherwise = különben, utána lehet.",
+      "examples": [
+        {
+          "target": "I'll go unless it rains.",
+          "known": "Elmegyek, hacsak nem esik."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "If I had studied medicine, I ___ a doctor now.",
+      "options": [
+        "had been",
+        "will be",
+        "would be"
+      ],
+      "correct_index": 2,
+      "explanation": "A 'now' mai eredményt kér: 'would' + alapalak."
+    },
+    {
+      "prompt": "If you had gone to bed earlier, you ___ so tired today.",
+      "options": [
+        "won't be",
+        "wouldn't be",
+        "hadn't been"
+      ],
+      "correct_index": 1,
+      "explanation": "A 'today' mai eredményt kér: 'wouldn't be'."
+    },
+    {
+      "prompt": "If I ___ so shy, I would have talked to her yesterday.",
+      "options": [
+        "am not",
+        "wouldn't be",
+        "weren't"
+      ],
+      "correct_index": 2,
+      "explanation": "Állandó tulajdonság: 'if' + egyszerű múlt."
+    },
+    {
+      "prompt": "If he ___ his leg last week, he would be playing now.",
+      "options": [
+        "wouldn't have broken",
+        "didn't break",
+        "hadn't broken"
+      ],
+      "correct_index": 2,
+      "explanation": "Múltbeli ok: 'hadn't' + harmadik alak."
+    },
+    {
+      "prompt": "If she spoke French, she ___ the job last year.",
+      "options": [
+        "would have got",
+        "will have got",
+        "would get"
+      ],
+      "correct_index": 0,
+      "explanation": "A 'last year' múltbeli eredményt kér: 'would have' + harmadik alak."
+    },
+    {
+      "prompt": "We would be there by now if we ___ the earlier train.",
+      "options": [
+        "would have taken",
+        "had taken",
+        "take"
+      ],
+      "correct_index": 1,
+      "explanation": "Múltbeli ok: 'had' + harmadik alak."
+    },
+    {
+      "prompt": "I'll go for a walk ___ it rains. (hacsak nem)",
+      "options": [
+        "as long as",
+        "unless",
+        "in case"
+      ],
+      "correct_index": 1,
+      "explanation": "'unless' = hacsak nem."
+    },
+    {
+      "prompt": "Unless you ___, you will be late.",
+      "options": [
+        "don't hurry",
+        "hurry",
+        "will hurry"
+      ],
+      "correct_index": 1,
+      "explanation": "Az 'unless' már tagad (hacsak nem), és nincs utána 'will'."
+    },
+    {
+      "prompt": "You can borrow my car ___ you drive carefully. (feltéve, hogy)",
+      "options": [
+        "unless",
+        "as long as",
+        "otherwise"
+      ],
+      "correct_index": 1,
+      "explanation": "'as long as' = feltéve, hogy."
+    },
+    {
+      "prompt": "Take an umbrella ___ it rains. (arra az esetre, ha)",
+      "options": [
+        "unless",
+        "in case",
+        "otherwise"
+      ],
+      "correct_index": 1,
+      "explanation": "'in case' = arra az esetre, ha."
+    },
+    {
+      "prompt": "Hurry up, ___ we'll miss the bus.",
+      "options": [
+        "provided",
+        "unless",
+        "otherwise"
+      ],
+      "correct_index": 2,
+      "explanation": "'otherwise' = különben."
+    },
+    {
+      "prompt": "You may stay, ___ that you are quiet.",
+      "options": [
+        "unless",
+        "provided",
+        "in case"
+      ],
+      "correct_index": 1,
+      "explanation": "'provided that' = feltéve, hogy."
+    },
+    {
+      "prompt": "I'll bring a sandwich in case I ___ hungry.",
+      "options": [
+        "get",
+        "would get",
+        "will get"
+      ],
+      "correct_index": 0,
+      "explanation": "Az 'in case' után jelen idő áll, nem 'will'."
+    },
+    {
+      "prompt": "If they ___ the lottery then, they would be rich now.",
+      "options": [
+        "had won",
+        "have won",
+        "would win"
+      ],
+      "correct_index": 0,
+      "explanation": "Múltbeli ok: 'had' + harmadik alak."
+    },
+    {
+      "prompt": "We'll have the party outside, provided it ___.",
+      "options": [
+        "wouldn't rain",
+        "won't rain",
+        "doesn't rain"
+      ],
+      "correct_index": 2,
+      "explanation": "A 'provided' után jelen idő áll, nem 'will'."
+    },
+    {
+      "prompt": "___ you had a million, what would you buy? (tegyük fel)",
+      "options": [
+        "Otherwise",
+        "Unless",
+        "Suppose"
+      ],
+      "correct_index": 2,
+      "explanation": "'suppose' = tegyük fel, hogy."
+    },
+    {
+      "prompt": "I won't tell anyone ___ you say I can. (hacsak nem)",
+      "options": [
+        "otherwise",
+        "in case",
+        "unless"
+      ],
+      "correct_index": 2,
+      "explanation": "'unless' = hacsak nem."
+    },
+    {
+      "prompt": "You wouldn't have this problem now if you ___ to me.",
+      "options": [
+        "had listened",
+        "listen",
+        "would have listened"
+      ],
+      "correct_index": 0,
+      "explanation": "Múltbeli ok: 'had' + harmadik alak."
+    },
+    {
+      "prompt": "Only call me ___ it's urgent. (csak akkor, ha)",
+      "options": [
+        "if",
+        "otherwise",
+        "unless"
+      ],
+      "correct_index": 0,
+      "explanation": "'only ... if' = csak akkor, ha."
+    },
+    {
+      "prompt": "A 'Hacsak nem fáradt, eljön' angolul: ___.",
+      "options": [
+        "He'll come unless he'll be tired",
+        "He'll come unless he isn't tired",
+        "He'll come unless he's tired"
+      ],
+      "correct_index": 2,
+      "explanation": "Az 'unless' már tagad, és utána jelen idő áll."
+    }
+  ]
+}

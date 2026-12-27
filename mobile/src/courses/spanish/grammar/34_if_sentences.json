@@ -185,6 +185,66 @@
       ],
       "correct_index": 2,
       "explanation": "A dream: the past subjunctive after \"si\", never \"would\"."
+    },
+    {
+      "prompt": "Si ___ hambre, come algo. (you are hungry)",
+      "options": [
+        "tienes",
+        "tendrás",
+        "tengas"
+      ],
+      "correct_index": 0,
+      "explanation": "It may well be so: the present."
+    },
+    {
+      "prompt": "Si yo ___ tiempo, te ayudaría. (had)",
+      "options": [
+        "tendría",
+        "tengo",
+        "tuviera"
+      ],
+      "correct_index": 2,
+      "explanation": "A dream: the -ra form after \"si\"."
+    },
+    {
+      "prompt": "Si lo supiera, te lo ___. (I would tell)",
+      "options": [
+        "digo",
+        "diría",
+        "dijeras"
+      ],
+      "correct_index": 1,
+      "explanation": "The other part takes -ía."
+    },
+    {
+      "prompt": "Si ___ más barato, lo compraría. (it were)",
+      "options": [
+        "sería",
+        "es",
+        "fuera"
+      ],
+      "correct_index": 2,
+      "explanation": "A dream: the -ra form after \"si\". The -ía form goes in the other part."
+    },
+    {
+      "prompt": "Si hubieras venido, te ___ divertido. (you would have)",
+      "options": [
+        "habrías",
+        "habrás",
+        "has"
+      ],
+      "correct_index": 0,
+      "explanation": "Too late: \"habrías\" plus the verb."
+    },
+    {
+      "prompt": "Si ___ el tren, llegaremos a las tres. (we take)",
+      "options": [
+        "tomamos",
+        "tomaremos",
+        "tomemos"
+      ],
+      "correct_index": 0,
+      "explanation": "It may well happen: the present after \"si\"."
     }
   ]
 }

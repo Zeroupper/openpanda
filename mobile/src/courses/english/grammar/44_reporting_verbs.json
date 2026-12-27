@@ -1,0 +1,244 @@
+{
+  "id": "reporting_verbs",
+  "title": "suggest, deny, advise...",
+  "subtitle": "Függő beszéd igéi és szerkezeteik",
+  "level": "b2",
+  "sections": [
+    {
+      "heading": "Ige + -ing",
+      "body": "suggest, deny, admit, recommend + -ing.",
+      "examples": [
+        {
+          "target": "He denied taking the money.",
+          "known": "Tagadta, hogy elvette a pénzt."
+        }
+      ]
+    },
+    {
+      "heading": "Ige + to, ige + személy + to",
+      "body": "promise, refuse, offer, agree + 'to'. advise, warn, remind, ask, tell + személy + 'to'.",
+      "examples": [
+        {
+          "target": "She promised to call.",
+          "known": "Megígérte, hogy hív."
+        },
+        {
+          "target": "He reminded me to lock the door.",
+          "known": "Emlékeztetett, hogy zárjam be az ajtót."
+        }
+      ]
+    },
+    {
+      "heading": "Elöljáróval",
+      "body": "apologise for, insist on, accuse sb of, congratulate sb on + -ing.",
+      "examples": [
+        {
+          "target": "He apologised for being late.",
+          "known": "Elnézést kért a késésért."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "He denied ___ the window.",
+      "options": [
+        "to break",
+        "breaking",
+        "break"
+      ],
+      "correct_index": 1,
+      "explanation": "A 'deny' után -ing áll."
+    },
+    {
+      "prompt": "She suggested ___ to the cinema.",
+      "options": [
+        "us to go",
+        "to go",
+        "going"
+      ],
+      "correct_index": 2,
+      "explanation": "A 'suggest' után -ing áll, soha nem 'to'."
+    },
+    {
+      "prompt": "He promised ___ me.",
+      "options": [
+        "to call",
+        "me to call",
+        "calling"
+      ],
+      "correct_index": 0,
+      "explanation": "A 'promise' után 'to' áll."
+    },
+    {
+      "prompt": "The doctor advised me ___ more water.",
+      "options": [
+        "to drink",
+        "drink",
+        "drinking"
+      ],
+      "correct_index": 0,
+      "explanation": "'advise' + személy + 'to'."
+    },
+    {
+      "prompt": "She refused ___ the question.",
+      "options": [
+        "answer",
+        "answering",
+        "to answer"
+      ],
+      "correct_index": 2,
+      "explanation": "A 'refuse' után 'to' áll."
+    },
+    {
+      "prompt": "He apologised ___ late.",
+      "options": [
+        "for being",
+        "of being",
+        "to be"
+      ],
+      "correct_index": 0,
+      "explanation": "'apologise for' + -ing."
+    },
+    {
+      "prompt": "They accused him ___ the money.",
+      "options": [
+        "of stealing",
+        "to steal",
+        "for stealing"
+      ],
+      "correct_index": 0,
+      "explanation": "'accuse somebody of' + -ing."
+    },
+    {
+      "prompt": "She insisted ___ the bill.",
+      "options": [
+        "in paying",
+        "to pay",
+        "on paying"
+      ],
+      "correct_index": 2,
+      "explanation": "'insist on' + -ing."
+    },
+    {
+      "prompt": "Remind me ___ milk.",
+      "options": [
+        "buying",
+        "to buy",
+        "buy"
+      ],
+      "correct_index": 1,
+      "explanation": "'remind' + személy + 'to'."
+    },
+    {
+      "prompt": "He warned us ___ in the lake.",
+      "options": [
+        "don't swim",
+        "to not swimming",
+        "not to swim"
+      ],
+      "correct_index": 2,
+      "explanation": "Tagadás: 'warn' + személy + 'not to'."
+    },
+    {
+      "prompt": "She admitted ___ a mistake.",
+      "options": [
+        "making",
+        "make",
+        "to make"
+      ],
+      "correct_index": 0,
+      "explanation": "Az 'admit' után -ing áll."
+    },
+    {
+      "prompt": "I offered ___ her with the bags.",
+      "options": [
+        "helping",
+        "to help",
+        "help"
+      ],
+      "correct_index": 1,
+      "explanation": "Az 'offer' után 'to' áll."
+    },
+    {
+      "prompt": "He ___ me that he was leaving.",
+      "options": [
+        "told",
+        "explained",
+        "said"
+      ],
+      "correct_index": 0,
+      "explanation": "Csak a 'tell' után áll közvetlenül a személy."
+    },
+    {
+      "prompt": "She ___ that she was tired.",
+      "options": [
+        "reminded",
+        "told",
+        "said"
+      ],
+      "correct_index": 2,
+      "explanation": "Személy nélkül 'said'. A másik kettő személyt kér."
+    },
+    {
+      "prompt": "They congratulated her ___ the race.",
+      "options": [
+        "on winning",
+        "for win",
+        "to win"
+      ],
+      "correct_index": 0,
+      "explanation": "'congratulate somebody on' + -ing."
+    },
+    {
+      "prompt": "He explained the problem ___.",
+      "options": [
+        "to me",
+        "for me it",
+        "me"
+      ],
+      "correct_index": 0,
+      "explanation": "Az 'explain' után a személy elé 'to' kell."
+    },
+    {
+      "prompt": "I recommend ___ the early train.",
+      "options": [
+        "to take",
+        "taking",
+        "you taking to"
+      ],
+      "correct_index": 1,
+      "explanation": "A 'recommend' után -ing áll."
+    },
+    {
+      "prompt": "She suggested that he ___ a doctor.",
+      "options": [
+        "to see",
+        "see",
+        "seeing"
+      ],
+      "correct_index": 1,
+      "explanation": "'suggest that' + alany + alapalak."
+    },
+    {
+      "prompt": "We agreed ___ at noon.",
+      "options": [
+        "to meet",
+        "meet",
+        "meeting"
+      ],
+      "correct_index": 0,
+      "explanation": "Az 'agree' után 'to' áll."
+    },
+    {
+      "prompt": "A 'Azt javasolta, hogy menjünk' angolul: ___.",
+      "options": [
+        "She suggested that we go",
+        "She suggested to go us",
+        "She suggested us to go"
+      ],
+      "correct_index": 0,
+      "explanation": "A 'suggest' után nem állhat személy + 'to'."
+    }
+  ]
+}

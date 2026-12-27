@@ -1,0 +1,244 @@
+{
+  "id": "hearsay",
+  "title": "Han skal være rig",
+  "subtitle": "How sure are you, and who says so?",
+  "level": "c1",
+  "sections": [
+    {
+      "heading": "Skal: people say",
+      "body": "You heard it and do not promise that it is true.",
+      "examples": [
+        {
+          "target": "Filmen skal være god.",
+          "known": "The film is said to be good."
+        }
+      ]
+    },
+    {
+      "heading": "Må: you work it out. Vil: he claims it",
+      "body": "\"Må\" is your own conclusion. \"Vil have\" is what somebody claims.",
+      "examples": [
+        {
+          "target": "Han må være hjemme.",
+          "known": "He must be at home."
+        },
+        {
+          "target": "Vidnet vil have set en bil.",
+          "known": "The witness claims to have seen a car."
+        }
+      ]
+    },
+    {
+      "heading": "Words that keep a distance",
+      "body": "angiveligt, efter sigende, tilsyneladende, åbenbart, ifølge.",
+      "examples": [
+        {
+          "target": "Ifølge avisen er han rejst.",
+          "known": "According to the paper he has left."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "Filmen ___ være god. (people say)",
+      "options": [
+        "skal",
+        "bør",
+        "må"
+      ],
+      "correct_index": 0,
+      "explanation": "What people say takes \"skal\". \"Må\" is your own conclusion."
+    },
+    {
+      "prompt": "Han ___ være hjemme. Hans bil står der. (I conclude)",
+      "options": [
+        "vil",
+        "skal",
+        "må"
+      ],
+      "correct_index": 2,
+      "explanation": "Your own conclusion takes \"må\"."
+    },
+    {
+      "prompt": "Hun ___ være flyttet til Norge, siger folk. (is said to)",
+      "options": [
+        "må",
+        "skal",
+        "bør"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Siger folk\": what people say takes \"skal\"."
+    },
+    {
+      "prompt": "___ avisen er ministeren gået af. (according to)",
+      "options": [
+        "Ifølge",
+        "Tilsyneladende",
+        "Angiveligt"
+      ],
+      "correct_index": 0,
+      "explanation": "Only \"ifølge\" can take a noun after it."
+    },
+    {
+      "prompt": "Tyven er ___ flygtet til Spanien. (allegedly)",
+      "options": [
+        "sigende",
+        "ifølge",
+        "angiveligt"
+      ],
+      "correct_index": 2,
+      "explanation": "Allegedly is \"angiveligt\". \"Ifølge\" needs a source after it."
+    },
+    {
+      "prompt": "Hun er ___ ikke hjemme. Ingen åbner. (it seems)",
+      "options": [
+        "tilsyneladende",
+        "sigende",
+        "ifølge"
+      ],
+      "correct_index": 0,
+      "explanation": "It seems so: \"tilsyneladende\"."
+    },
+    {
+      "prompt": "Det ___ godt være, at du har ret. (may)",
+      "options": [
+        "kan",
+        "bør",
+        "skal"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Det kan godt være\" is it may be."
+    },
+    {
+      "prompt": "Brevet ___ være her nu. Det blev sendt i mandags. (ought to)",
+      "options": [
+        "kunne",
+        "ville",
+        "burde"
+      ],
+      "correct_index": 2,
+      "explanation": "Ought to is \"burde\"."
+    },
+    {
+      "prompt": "Restauranten ___ være den bedste i byen, har jeg hørt. (is said to)",
+      "options": [
+        "skal",
+        "må",
+        "bør"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Har jeg hørt\": what people say takes \"skal\"."
+    },
+    {
+      "prompt": "Vidnet ___ have set en rød bil. (claims to)",
+      "options": [
+        "vil",
+        "bør",
+        "må"
+      ],
+      "correct_index": 0,
+      "explanation": "What somebody claims about himself takes \"vil have\"."
+    },
+    {
+      "prompt": "Han ___ umuligt vide det. (can't possibly)",
+      "options": [
+        "skal",
+        "kan",
+        "må"
+      ],
+      "correct_index": 1,
+      "explanation": "Impossible is \"kan umuligt\"."
+    },
+    {
+      "prompt": "Det ___ have været svært for dig. (I conclude)",
+      "options": [
+        "skal",
+        "må",
+        "bør"
+      ],
+      "correct_index": 1,
+      "explanation": "Your own conclusion takes \"må\"."
+    },
+    {
+      "prompt": "___ sigende er huset solgt. (rumour has it)",
+      "options": [
+        "Ifølge",
+        "Efter",
+        "Om"
+      ],
+      "correct_index": 1,
+      "explanation": "The phrase is \"efter sigende\"."
+    },
+    {
+      "prompt": "Hun har ___ glemt os. (evidently)",
+      "options": [
+        "ifølge",
+        "åben",
+        "åbenbart"
+      ],
+      "correct_index": 2,
+      "explanation": "Evidently is \"åbenbart\"."
+    },
+    {
+      "prompt": "Der ___ have været ti tusind mennesker, skriver avisen. (are said to)",
+      "options": [
+        "må",
+        "skal",
+        "bør"
+      ],
+      "correct_index": 1,
+      "explanation": "The paper says it, not you: \"skal\"."
+    },
+    {
+      "prompt": "\"She is said to be ill\" is ___.",
+      "options": [
+        "Hun må være syg",
+        "Hun skal være syg",
+        "Hun siger at være syg"
+      ],
+      "correct_index": 1,
+      "explanation": "What people say takes \"skal\"."
+    },
+    {
+      "prompt": "\"He must be ill\" (I conclude) is ___.",
+      "options": [
+        "Han må være syg",
+        "Han bør være syg",
+        "Han skal være syg"
+      ],
+      "correct_index": 0,
+      "explanation": "Your own conclusion takes \"må\". \"Skal\" is what people say."
+    },
+    {
+      "prompt": "De ___ ikke have hørt det. De svarede ikke. (can't)",
+      "options": [
+        "skal",
+        "bør",
+        "kan"
+      ],
+      "correct_index": 2,
+      "explanation": "Impossible is \"kan ikke have\"."
+    },
+    {
+      "prompt": "Hun ___ være træt efter den lange rejse. (surely)",
+      "options": [
+        "vil",
+        "må",
+        "gider"
+      ],
+      "correct_index": 1,
+      "explanation": "Your own conclusion takes \"må\"."
+    },
+    {
+      "prompt": "Rygterne ___ være falske, men ingen ved det. (may)",
+      "options": [
+        "må",
+        "bør",
+        "kan"
+      ],
+      "correct_index": 2,
+      "explanation": "Possible, but not sure: \"kan\"."
+    }
+  ]
+}

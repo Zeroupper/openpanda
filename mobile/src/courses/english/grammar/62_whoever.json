@@ -1,0 +1,250 @@
+{
+  "id": "whoever",
+  "title": "whoever, whatever, no matter how",
+  "subtitle": "Bárki, bármi, akárhogyan",
+  "level": "c1",
+  "sections": [
+    {
+      "heading": "-ever",
+      "body": "whoever = aki csak, whatever = bármi, wherever = bárhol, whenever = bármikor. Utánuk kijelentő szórend, és jövőre is többnyire jelen idő.",
+      "examples": [
+        {
+          "target": "Whatever you do, don't tell him.",
+          "known": "Bármit teszel, ne mondd el neki."
+        }
+      ]
+    },
+    {
+      "heading": "however + melléknév vagy határozó",
+      "body": "Bármennyire is. Ez a szó közvetlenül mellette áll.",
+      "examples": [
+        {
+          "target": "However hard I try, I fail.",
+          "known": "Bármennyire próbálkozom, nem sikerül."
+        }
+      ]
+    },
+    {
+      "heading": "no matter",
+      "body": "no matter who / what / how = ugyanaz, köznyelvibb.",
+      "examples": [
+        {
+          "target": "No matter what happens, I love you.",
+          "known": "Bármi történjék, szeretlek."
+        }
+      ]
+    },
+    {
+      "heading": "Melléknév + as / though",
+      "body": "Tired as he was = bármilyen fáradt volt is.",
+      "examples": [
+        {
+          "target": "Rich as he is, he is unhappy.",
+          "known": "Bármilyen gazdag, boldogtalan."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "___ you do, don't tell him.",
+      "options": [
+        "Whoever",
+        "However",
+        "Whatever"
+      ],
+      "correct_index": 2,
+      "explanation": "Bármit: 'whatever'."
+    },
+    {
+      "prompt": "___ hard I try, I can't remember.",
+      "options": [
+        "However",
+        "Whenever",
+        "Whatever"
+      ],
+      "correct_index": 0,
+      "explanation": "Melléknév vagy határozó előtt 'however'."
+    },
+    {
+      "prompt": "___ told you that was lying.",
+      "options": [
+        "Whomever's",
+        "Whatever",
+        "Whoever"
+      ],
+      "correct_index": 2,
+      "explanation": "Aki csak, alanyként: 'whoever'."
+    },
+    {
+      "prompt": "You can come ___ you like. (bármikor)",
+      "options": [
+        "whoever",
+        "whatever",
+        "whenever"
+      ],
+      "correct_index": 2,
+      "explanation": "Bármikor: 'whenever'."
+    },
+    {
+      "prompt": "No ___ what happens, I love you.",
+      "options": [
+        "matter",
+        "mind",
+        "case"
+      ],
+      "correct_index": 0,
+      "explanation": "A kifejezés 'no matter'."
+    },
+    {
+      "prompt": "No matter how ___, we'll wait.",
+      "options": [
+        "it takes long",
+        "long it takes",
+        "long does it take"
+      ],
+      "correct_index": 1,
+      "explanation": "A 'how' mellett közvetlenül a 'long' áll, utána kijelentő szórend."
+    },
+    {
+      "prompt": "Tired ___ he was, he went on.",
+      "options": [
+        "as",
+        "so",
+        "however"
+      ],
+      "correct_index": 0,
+      "explanation": "Melléknév + 'as' = bármilyen fáradt volt is."
+    },
+    {
+      "prompt": "___ you go, I'll find you.",
+      "options": [
+        "Whatever",
+        "Wherever",
+        "However it"
+      ],
+      "correct_index": 1,
+      "explanation": "Bárhová: 'wherever'."
+    },
+    {
+      "prompt": "Take ___ one you want; there are only two.",
+      "options": [
+        "whoever",
+        "whichever",
+        "however"
+      ],
+      "correct_index": 1,
+      "explanation": "Szűk választék: 'whichever'."
+    },
+    {
+      "prompt": "Whatever ___, stay calm.",
+      "options": [
+        "will happen",
+        "happens",
+        "does happen it"
+      ],
+      "correct_index": 1,
+      "explanation": "Itt a jövőre is jelen idő áll, nem 'will'."
+    },
+    {
+      "prompt": "However rich ___, he is never satisfied.",
+      "options": [
+        "he is",
+        "he will be",
+        "is he"
+      ],
+      "correct_index": 0,
+      "explanation": "Kijelentő szórend: alany + ige."
+    },
+    {
+      "prompt": "No matter ___ you ask, the answer is the same.",
+      "options": [
+        "whoever",
+        "who",
+        "that"
+      ],
+      "correct_index": 1,
+      "explanation": "A 'no matter' után egyszerű kérdőszó áll."
+    },
+    {
+      "prompt": "___ calls, say I'm not here.",
+      "options": [
+        "However",
+        "Whatever",
+        "Whoever"
+      ],
+      "correct_index": 2,
+      "explanation": "Bárki: 'whoever'."
+    },
+    {
+      "prompt": "He was poor, ___ he was generous. (de)",
+      "options": [
+        "as",
+        "however",
+        "but"
+      ],
+      "correct_index": 2,
+      "explanation": "Két mondatot vesszővel a 'but' köt össze; a 'however' új mondatot kezdene."
+    },
+    {
+      "prompt": "Much ___ I like you, I can't help.",
+      "options": [
+        "so",
+        "however",
+        "as"
+      ],
+      "correct_index": 2,
+      "explanation": "'much as' = bármennyire is."
+    },
+    {
+      "prompt": "Do it ___ you like. (akárhogyan)",
+      "options": [
+        "however",
+        "whatever it",
+        "whoever"
+      ],
+      "correct_index": 0,
+      "explanation": "Akárhogyan: 'however'."
+    },
+    {
+      "prompt": "Whatever your reasons ___, it was wrong.",
+      "options": [
+        "were",
+        "being",
+        "will be"
+      ],
+      "correct_index": 0,
+      "explanation": "Kijelentő szórend, múlt idő: 'your reasons were'."
+    },
+    {
+      "prompt": "A 'Bárhol vagy, hívj fel' angolul: ___.",
+      "options": [
+        "Wherever you will be, call me",
+        "Wherever are you, call me",
+        "Wherever you are, call me"
+      ],
+      "correct_index": 2,
+      "explanation": "Kijelentő szórend, 'will' nélkül."
+    },
+    {
+      "prompt": "A 'Bármilyen nehéz, megcsinálom' angolul: ___.",
+      "options": [
+        "Whatever hard it is, I'll do it",
+        "However it is hard, I'll do it",
+        "However hard it is, I'll do it"
+      ],
+      "correct_index": 2,
+      "explanation": "A melléknév közvetlenül a 'however' mellett áll."
+    },
+    {
+      "prompt": "I'll support you, ___ you decide.",
+      "options": [
+        "whatever",
+        "whoever",
+        "however it"
+      ],
+      "correct_index": 0,
+      "explanation": "Bármit: 'whatever'."
+    }
+  ]
+}

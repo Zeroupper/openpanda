@@ -1,0 +1,248 @@
+{
+  "id": "causative",
+  "title": "have something done",
+  "subtitle": "Mással végeztetjük el",
+  "level": "b2",
+  "sections": [
+    {
+      "heading": "have / get + tárgy + harmadik alak",
+      "body": "Nem mi csináljuk, hanem elvégeztetjük. A sorrend számít.",
+      "examples": [
+        {
+          "target": "I had my hair cut.",
+          "known": "Levágattam a hajam."
+        },
+        {
+          "target": "I got the car fixed.",
+          "known": "Megcsináltattam az autót."
+        }
+      ]
+    },
+    {
+      "heading": "Rávenni valakit",
+      "body": "make és have + személy + alapalak, get + személy + 'to'.",
+      "examples": [
+        {
+          "target": "She made me wait.",
+          "known": "Megvárakoztatott."
+        },
+        {
+          "target": "I got him to help.",
+          "known": "Rávettem, hogy segítsen."
+        }
+      ]
+    },
+    {
+      "heading": "Engedni",
+      "body": "let + alapalak, allow + 'to'.",
+      "examples": [
+        {
+          "target": "They let us go.",
+          "known": "Elengedtek minket."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "I had my hair ___ at the hairdresser's yesterday.",
+      "options": [
+        "cut",
+        "cutting",
+        "to cut"
+      ],
+      "correct_index": 0,
+      "explanation": "'have' + tárgy + harmadik alak: 'cut'."
+    },
+    {
+      "prompt": "We are having the kitchen ___.",
+      "options": [
+        "paint",
+        "painted",
+        "to paint"
+      ],
+      "correct_index": 1,
+      "explanation": "'have' + tárgy + harmadik alak."
+    },
+    {
+      "prompt": "I need to get my car ___.",
+      "options": [
+        "repairing",
+        "repair",
+        "repaired"
+      ],
+      "correct_index": 2,
+      "explanation": "'get' + tárgy + harmadik alak."
+    },
+    {
+      "prompt": "She made me ___ for an hour.",
+      "options": [
+        "to wait",
+        "wait",
+        "waiting"
+      ],
+      "correct_index": 1,
+      "explanation": "'make' + személy + alapalak, 'to' nélkül."
+    },
+    {
+      "prompt": "I got him ___ me.",
+      "options": [
+        "help",
+        "to help",
+        "helped"
+      ],
+      "correct_index": 1,
+      "explanation": "'get' + személy + 'to' + alapalak."
+    },
+    {
+      "prompt": "They let us ___ home early.",
+      "options": [
+        "going",
+        "to go",
+        "go"
+      ],
+      "correct_index": 2,
+      "explanation": "'let' + személy + alapalak."
+    },
+    {
+      "prompt": "They allowed us ___ home early.",
+      "options": [
+        "go",
+        "to go",
+        "going"
+      ],
+      "correct_index": 1,
+      "explanation": "'allow' + személy + 'to' + alapalak."
+    },
+    {
+      "prompt": "Where did you have your photo ___?",
+      "options": [
+        "took",
+        "taken",
+        "take"
+      ],
+      "correct_index": 1,
+      "explanation": "Harmadik alak: 'taken'."
+    },
+    {
+      "prompt": "He had his wallet ___ on the bus.",
+      "options": [
+        "steal",
+        "stole",
+        "stolen"
+      ],
+      "correct_index": 2,
+      "explanation": "Rossz tapasztalatra is: 'have' + tárgy + harmadik alak."
+    },
+    {
+      "prompt": "I'll have my assistant ___ you.",
+      "options": [
+        "call",
+        "called",
+        "to call"
+      ],
+      "correct_index": 0,
+      "explanation": "'have' + személy + alapalak."
+    },
+    {
+      "prompt": "You should get your eyes ___.",
+      "options": [
+        "test",
+        "tested",
+        "testing"
+      ],
+      "correct_index": 1,
+      "explanation": "'get' + tárgy + harmadik alak."
+    },
+    {
+      "prompt": "We don't do it ourselves: we ___ every month.",
+      "options": [
+        "have the windows clean",
+        "have cleaned the windows",
+        "have the windows cleaned"
+      ],
+      "correct_index": 2,
+      "explanation": "Mással végeztetjük: a tárgy a két ige között áll."
+    },
+    {
+      "prompt": "I was made ___ the whole room.",
+      "options": [
+        "clean",
+        "to clean",
+        "cleaning"
+      ],
+      "correct_index": 1,
+      "explanation": "Szenvedőben a 'make' után 'to' kell."
+    },
+    {
+      "prompt": "The film made her ___.",
+      "options": [
+        "cry",
+        "crying",
+        "to cry"
+      ],
+      "correct_index": 0,
+      "explanation": "'make' + személy + alapalak."
+    },
+    {
+      "prompt": "How often do you ___?",
+      "options": [
+        "have your car washed",
+        "have your car wash",
+        "have washed your car"
+      ],
+      "correct_index": 0,
+      "explanation": "'have' + tárgy + harmadik alak."
+    },
+    {
+      "prompt": "I can't get the computer ___.",
+      "options": [
+        "to work",
+        "working it",
+        "work"
+      ],
+      "correct_index": 0,
+      "explanation": "'get' + valami + 'to' + alapalak = működésre bír."
+    },
+    {
+      "prompt": "My parents never let me ___ late.",
+      "options": [
+        "staying up",
+        "to stay up",
+        "stay up"
+      ],
+      "correct_index": 2,
+      "explanation": "'let' + személy + alapalak."
+    },
+    {
+      "prompt": "He had a new suit ___ for the wedding.",
+      "options": [
+        "making",
+        "make",
+        "made"
+      ],
+      "correct_index": 2,
+      "explanation": "Csináltatott: harmadik alak."
+    },
+    {
+      "prompt": "A 'Kifestettem a szobát' (egy festővel) angolul: ___.",
+      "options": [
+        "I had the room painted",
+        "I painted the room by a painter",
+        "I had painted the room"
+      ],
+      "correct_index": 0,
+      "explanation": "Elvégeztetés: 'have' + tárgy + harmadik alak."
+    },
+    {
+      "prompt": "Have you had your passport ___ yet?",
+      "options": [
+        "renewed",
+        "renewing",
+        "renew"
+      ],
+      "correct_index": 0,
+      "explanation": "'have' + tárgy + harmadik alak."
+    }
+  ]
+}

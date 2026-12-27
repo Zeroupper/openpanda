@@ -78,6 +78,8 @@ export function differences(built: string[], answer: string[]) {
   return { extra, missed };
 }
 
+export const grammarRoundSize = 20;
+
 type Items = ReadonlySet<string>;
 
 /** `count` questions of a lesson: the failed ones first, then new ones, and

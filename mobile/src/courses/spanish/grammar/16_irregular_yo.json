@@ -189,6 +189,66 @@
       ],
       "correct_index": 1,
       "explanation": "\"Traducir\" is \"traduzco\" with \"yo\"."
+    },
+    {
+      "prompt": "Yo ___ un ruido. (hear)",
+      "options": [
+        "oigo",
+        "oye",
+        "oyo"
+      ],
+      "correct_index": 0,
+      "explanation": "Oír: \"yo oigo\"."
+    },
+    {
+      "prompt": "Yo no ___ nada. (do)",
+      "options": [
+        "hago",
+        "hace",
+        "hazo"
+      ],
+      "correct_index": 0,
+      "explanation": "Hacer: \"yo hago\"."
+    },
+    {
+      "prompt": "Yo ___ la mesa. (set)",
+      "options": [
+        "pone",
+        "pono",
+        "pongo"
+      ],
+      "correct_index": 2,
+      "explanation": "Poner: \"yo pongo\"."
+    },
+    {
+      "prompt": "Tú ___ la verdad. (tell)",
+      "options": [
+        "digas",
+        "dices",
+        "digo"
+      ],
+      "correct_index": 1,
+      "explanation": "Only \"yo\" has the -g-: tú dices."
+    },
+    {
+      "prompt": "Yo ___ cocinar muy bien. (know how to)",
+      "options": [
+        "sabo",
+        "sé",
+        "sabe"
+      ],
+      "correct_index": 1,
+      "explanation": "Saber: \"yo sé\"."
+    },
+    {
+      "prompt": "Yo ___ el autobús desde la ventana. (see)",
+      "options": [
+        "vo",
+        "veo",
+        "ve"
+      ],
+      "correct_index": 1,
+      "explanation": "Ver: \"yo veo\"."
     }
   ]
 }

@@ -183,6 +183,66 @@
       ],
       "correct_index": 2,
       "explanation": "\"Yo\" ends in -o, also after \"no\": cocino."
+    },
+    {
+      "prompt": "Ella ___ en el coro. (sings)",
+      "options": [
+        "canta",
+        "cantan",
+        "canto"
+      ],
+      "correct_index": 0,
+      "explanation": "She takes -a."
+    },
+    {
+      "prompt": "Nosotros ___ español en casa. (speak)",
+      "options": [
+        "hablemos",
+        "hablan",
+        "hablamos"
+      ],
+      "correct_index": 2,
+      "explanation": "We takes -amos."
+    },
+    {
+      "prompt": "Los estudiantes ___ mucho. (they)",
+      "options": [
+        "estudia",
+        "estudian",
+        "estudiamos"
+      ],
+      "correct_index": 1,
+      "explanation": "They takes -an."
+    },
+    {
+      "prompt": "Tú ___ demasiado. (work)",
+      "options": [
+        "trabajas",
+        "trabajan",
+        "trabaja"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Tú\" takes -as."
+    },
+    {
+      "prompt": "\"I am waiting for the bus\" is ___.",
+      "options": [
+        "esperar el autobús",
+        "espero el autobús",
+        "soy espero el autobús"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Espero\" is enough. There is no extra word for \"am\"."
+    },
+    {
+      "prompt": "¿Ellos ___ en este hotel? (work)",
+      "options": [
+        "trabajan",
+        "trabaja",
+        "trabajamos"
+      ],
+      "correct_index": 0,
+      "explanation": "They takes -an."
     }
   ]
 }

@@ -199,6 +199,66 @@
       ],
       "correct_index": 0,
       "explanation": "With \"nosotros\" it is \"nos\", at the end of the infinitive."
+    },
+    {
+      "prompt": "Nosotros ___ acostamos tarde. (we go to bed)",
+      "options": [
+        "nos",
+        "me",
+        "se"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Nosotros\" takes \"nos\"."
+    },
+    {
+      "prompt": "Yo ___ llamo Carlos.",
+      "options": [
+        "se",
+        "me",
+        "mi"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Yo\" takes \"me\"."
+    },
+    {
+      "prompt": "Ella quiere ___ aquí. (to stay)",
+      "options": [
+        "se quedar",
+        "quedar se",
+        "quedarse"
+      ],
+      "correct_index": 2,
+      "explanation": "After an infinitive the word hangs on to it."
+    },
+    {
+      "prompt": "Tú ___ lavas el pelo.",
+      "options": [
+        "te",
+        "se",
+        "tu"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Tú\" takes \"te\"."
+    },
+    {
+      "prompt": "Ellos ___ levantan a las seis. (they get up)",
+      "options": [
+        "les",
+        "se",
+        "los"
+      ],
+      "correct_index": 1,
+      "explanation": "They takes \"se\"."
+    },
+    {
+      "prompt": "\"She gets dressed\" is ___.",
+      "options": [
+        "se viste",
+        "se vestir",
+        "viste"
+      ],
+      "correct_index": 0,
+      "explanation": "Dressing yourself needs \"se\" and the form of \"ella\"."
     }
   ]
 }

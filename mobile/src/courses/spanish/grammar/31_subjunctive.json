@@ -197,6 +197,66 @@
       ],
       "correct_index": 1,
       "explanation": "A wish starts with \"que\" and takes the subjunctive."
+    },
+    {
+      "prompt": "Quiero que ella ___ feliz. (is)",
+      "options": [
+        "ser",
+        "es",
+        "sea"
+      ],
+      "correct_index": 2,
+      "explanation": "After \"quiero que\" with somebody else: the subjunctive."
+    },
+    {
+      "prompt": "Espero que ustedes ___ tiempo. (have)",
+      "options": [
+        "tener",
+        "tienen",
+        "tengan"
+      ],
+      "correct_index": 2,
+      "explanation": "After \"espero que\": the subjunctive."
+    },
+    {
+      "prompt": "Ellos quieren ___ en casa. (to stay)",
+      "options": [
+        "se quedan",
+        "quedarse",
+        "se queden"
+      ],
+      "correct_index": 1,
+      "explanation": "The same person: the infinitive."
+    },
+    {
+      "prompt": "Mi jefe quiere que yo ___ a la reunión. (go)",
+      "options": [
+        "vaya",
+        "ir",
+        "voy"
+      ],
+      "correct_index": 0,
+      "explanation": "Ir is irregular: \"vaya\"."
+    },
+    {
+      "prompt": "Ojalá ___ mi equipo. (wins)",
+      "options": [
+        "gana",
+        "gane",
+        "ganar"
+      ],
+      "correct_index": 1,
+      "explanation": "After \"ojalá\": the subjunctive."
+    },
+    {
+      "prompt": "Te pido que me ___ la verdad. (tell)",
+      "options": [
+        "decir",
+        "dices",
+        "digas"
+      ],
+      "correct_index": 2,
+      "explanation": "After \"pido que\": the subjunctive."
     }
   ]
 }

@@ -221,6 +221,46 @@
       ],
       "correct_index": 2,
       "explanation": "A firm opinion: mener."
+    },
+    {
+      "prompt": "Jeg kan bedre ___ te end kaffe.",
+      "options": [
+        "kan lide",
+        "lide",
+        "lider"
+      ],
+      "correct_index": 1,
+      "explanation": "After \"kan\" comes the plain \"lide\"."
+    },
+    {
+      "prompt": "Hvor er min bog? – Jeg ___, den ligger i køkkenet.",
+      "options": [
+        "tror",
+        "gider",
+        "synes"
+      ],
+      "correct_index": 0,
+      "explanation": "A guess about a fact takes \"tror\"."
+    },
+    {
+      "prompt": "Vil du ___ have et stykke kage? (would you like)",
+      "options": [
+        "bedst",
+        "hellere end",
+        "gerne"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Vil gerne have\" is would like."
+    },
+    {
+      "prompt": "Vi ___, at filmen var for lang. (our opinion)",
+      "options": [
+        "syntes",
+        "gad",
+        "troede på"
+      ],
+      "correct_index": 0,
+      "explanation": "An opinion about something you tried takes \"synes\", past \"syntes\"."
     }
   ]
 }

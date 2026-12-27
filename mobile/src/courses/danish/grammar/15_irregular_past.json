@@ -231,6 +231,26 @@
       ],
       "correct_index": 0,
       "explanation": "\"Sove\" becomes \"sov\"."
+    },
+    {
+      "prompt": "Vi ___ i en bus i fire timer. (rode, sat)",
+      "options": [
+        "sidder",
+        "sat",
+        "sad"
+      ],
+      "correct_index": 2,
+      "explanation": "The past of \"sidde\" is \"sad\"."
+    },
+    {
+      "prompt": "Hun ___ sangen for os i går. (sang)",
+      "options": [
+        "syngede",
+        "sang",
+        "synger"
+      ],
+      "correct_index": 1,
+      "explanation": "The past of \"synge\" is \"sang\"."
     }
   ]
 }

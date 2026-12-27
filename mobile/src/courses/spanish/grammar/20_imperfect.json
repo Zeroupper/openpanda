@@ -183,6 +183,66 @@
       ],
       "correct_index": 1,
       "explanation": "A habit in the past: \"ir\" is \"ibas\" with \"tú\"."
+    },
+    {
+      "prompt": "Cuando era niña, yo ___ con muñecas. (used to play)",
+      "options": [
+        "jugué",
+        "jugaba",
+        "juego"
+      ],
+      "correct_index": 1,
+      "explanation": "A habit in the past takes the imperfect."
+    },
+    {
+      "prompt": "Mis abuelos ___ en una granja. (used to live)",
+      "options": [
+        "vivieran",
+        "viven",
+        "vivían"
+      ],
+      "correct_index": 2,
+      "explanation": "A habit in the past: -ían."
+    },
+    {
+      "prompt": "Nosotros siempre ___ por la tarde. (used to walk)",
+      "options": [
+        "caminan",
+        "caminábamos",
+        "caminábais"
+      ],
+      "correct_index": 1,
+      "explanation": "We takes -ábamos."
+    },
+    {
+      "prompt": "De joven, mi padre ___ muy delgado. (was)",
+      "options": [
+        "fuera",
+        "era",
+        "es"
+      ],
+      "correct_index": 1,
+      "explanation": "Describing the past takes \"era\"."
+    },
+    {
+      "prompt": "Tú ___ siempre tarde. (used to arrive)",
+      "options": [
+        "llegaba",
+        "llegas",
+        "llegabas"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Tú\" takes -abas."
+    },
+    {
+      "prompt": "Todos los días ellas ___ a misa. (used to go)",
+      "options": [
+        "van",
+        "iban",
+        "eran"
+      ],
+      "correct_index": 1,
+      "explanation": "Ir: \"iban\"."
     }
   ]
 }

@@ -207,6 +207,66 @@
       ],
       "correct_index": 0,
       "explanation": "To several people the vowel changes: pasen."
+    },
+    {
+      "prompt": "¡___ la puerta, Ana! (close)",
+      "options": [
+        "Cerrar",
+        "Cierras",
+        "Cierra"
+      ],
+      "correct_index": 2,
+      "explanation": "The simple command is the form of \"ella\"."
+    },
+    {
+      "prompt": "¡No ___ aquí, Luis! (run)",
+      "options": [
+        "corre",
+        "corres",
+        "corras"
+      ],
+      "correct_index": 2,
+      "explanation": "With \"no\" the vowel switches: -as."
+    },
+    {
+      "prompt": "¡___ la mesa, Pedro! (set)",
+      "options": [
+        "Pones",
+        "Pone",
+        "Pon"
+      ],
+      "correct_index": 2,
+      "explanation": "Poner has the short form \"pon\"."
+    },
+    {
+      "prompt": "Señora, ___ su nombre aquí. (write)",
+      "options": [
+        "escribas",
+        "escribe",
+        "escriba"
+      ],
+      "correct_index": 2,
+      "explanation": "Polite, to one person: the vowel switches to -a."
+    },
+    {
+      "prompt": "¡___ bueno, hijo! (be)",
+      "options": [
+        "Está",
+        "Eres",
+        "Sé"
+      ],
+      "correct_index": 2,
+      "explanation": "Ser has the short form \"sé\"."
+    },
+    {
+      "prompt": "¡No ___ eso, Ana! (do)",
+      "options": [
+        "haz",
+        "haces",
+        "hagas"
+      ],
+      "correct_index": 2,
+      "explanation": "With \"no\" you take the form of \"yo hago\": \"hagas\"."
     }
   ]
 }

@@ -187,6 +187,66 @@
       ],
       "correct_index": 1,
       "explanation": "\"On\" is \"en\" here."
+    },
+    {
+      "prompt": "¿Cuántos libros ___ en la mesa?",
+      "options": [
+        "está",
+        "hay",
+        "son"
+      ],
+      "correct_index": 1,
+      "explanation": "How many there are is \"hay\"."
+    },
+    {
+      "prompt": "Tu bolsa ___ en la silla.",
+      "options": [
+        "es",
+        "hay",
+        "está"
+      ],
+      "correct_index": 2,
+      "explanation": "A known thing in a place takes \"estar\"."
+    },
+    {
+      "prompt": "No ___ nadie en la calle.",
+      "options": [
+        "están",
+        "hay",
+        "es"
+      ],
+      "correct_index": 1,
+      "explanation": "There is nobody: \"no hay nadie\"."
+    },
+    {
+      "prompt": "El gato está ___ de la caja. (inside)",
+      "options": [
+        "dentro",
+        "entre",
+        "en"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Dentro de\" is inside. \"En\" takes no \"de\"."
+    },
+    {
+      "prompt": "La farmacia está ___ del banco. (in front)",
+      "options": [
+        "entre",
+        "delante",
+        "debajo"
+      ],
+      "correct_index": 1,
+      "explanation": "In front of is \"delante de\"."
+    },
+    {
+      "prompt": "En mi ciudad ___ un río.",
+      "options": [
+        "están",
+        "hay",
+        "tiene"
+      ],
+      "correct_index": 1,
+      "explanation": "There is one, not known before: \"hay\"."
     }
   ]
 }

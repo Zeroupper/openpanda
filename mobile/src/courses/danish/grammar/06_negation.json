@@ -225,6 +225,46 @@
       ],
       "correct_index": 1,
       "explanation": "After the verb: arbejder ikke."
+    },
+    {
+      "prompt": "\"We are not tired\" is ___.",
+      "options": [
+        "Vi gør ikke trætte",
+        "Vi ikke er trætte",
+        "Vi er ikke trætte"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Ikke\" comes right after the verb, and there is no \"do\"."
+    },
+    {
+      "prompt": "Jeg kan ___ i dag. (not work)",
+      "options": [
+        "ikke arbejder",
+        "arbejde ikke",
+        "ikke arbejde"
+      ],
+      "correct_index": 2,
+      "explanation": "With two verbs \"ikke\" stands between them, and the second is plain."
+    },
+    {
+      "prompt": "Der er ___ mælk i køleskabet. (no)",
+      "options": [
+        "intet nogen",
+        "ingen",
+        "nej"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Ingen\" is no or none. \"Nej\" is only the answer."
+    },
+    {
+      "prompt": "Har du tid? – Nej, det har jeg ___.",
+      "options": [
+        "ikke",
+        "nej",
+        "ingen"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Not\" in a sentence is \"ikke\"."
     }
   ]
 }

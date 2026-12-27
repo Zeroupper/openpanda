@@ -1,0 +1,256 @@
+{
+  "id": "s_verbs",
+  "title": "Vi ses, de skændes",
+  "subtitle": "Verbs that end in -s",
+  "level": "b2",
+  "sections": [
+    {
+      "heading": "Each other",
+      "body": "With -s some verbs mean that people do it to each other.",
+      "examples": [
+        {
+          "target": "Vi ses i morgen.",
+          "known": "See you tomorrow."
+        },
+        {
+          "target": "De skændes hele tiden.",
+          "known": "They argue all the time."
+        }
+      ]
+    },
+    {
+      "heading": "Always with -s",
+      "body": "Others are only used like this and have nothing to do with the passive.",
+      "examples": [
+        {
+          "target": "Der findes mange slags ost.",
+          "known": "There are many kinds of cheese."
+        },
+        {
+          "target": "Hun trives i sit job.",
+          "known": "She is happy in her job."
+        },
+        {
+          "target": "Det lykkes altid for ham.",
+          "known": "He always succeeds."
+        }
+      ]
+    },
+    {
+      "heading": "The past",
+      "body": "The -s comes after the ending of the past.",
+      "examples": [
+        {
+          "target": "Vi mødtes i går.",
+          "known": "We met yesterday."
+        },
+        {
+          "target": "Det lykkedes at finde den.",
+          "known": "We managed to find it."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "Vi ___ i morgen! (see each other)",
+      "options": [
+        "se",
+        "ser",
+        "ses"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Each other\" is the -s. \"Ser\" needs something that you see."
+    },
+    {
+      "prompt": "De ___ hele tiden. (argue with each other)",
+      "options": [
+        "skændes",
+        "skænde",
+        "skænder"
+      ],
+      "correct_index": 0,
+      "explanation": "To argue is \"at skændes\". Without the -s it is to tell somebody off."
+    },
+    {
+      "prompt": "Vi ___ foran biografen i går. (met each other)",
+      "options": [
+        "mødtes",
+        "mødes",
+        "mødte"
+      ],
+      "correct_index": 0,
+      "explanation": "The past plus -s for \"each other\". \"Mødes\" is the present."
+    },
+    {
+      "prompt": "Der ___ mange slags ost. (exist)",
+      "options": [
+        "finde",
+        "finder",
+        "findes"
+      ],
+      "correct_index": 2,
+      "explanation": "To exist is \"at findes\", always with -s."
+    },
+    {
+      "prompt": "Det ___ mig i går at finde nøglen. (I managed)",
+      "options": [
+        "lykkede",
+        "lykkes",
+        "lykkedes"
+      ],
+      "correct_index": 2,
+      "explanation": "Yesterday takes the past, and the -s stays on."
+    },
+    {
+      "prompt": "Dengang ___ jeg, at filmen var god. (thought)",
+      "options": [
+        "synes",
+        "syntes",
+        "synede"
+      ],
+      "correct_index": 1,
+      "explanation": "The past of \"synes\" is \"syntes\"."
+    },
+    {
+      "prompt": "Det er ___ hende at få et job. (she has managed)",
+      "options": [
+        "lykkes",
+        "lykkedes",
+        "lykkede"
+      ],
+      "correct_index": 1,
+      "explanation": "After \"er\" comes \"lykkedes\", the same form as the past."
+    },
+    {
+      "prompt": "Drengene ___ i skolegården. (fight)",
+      "options": [
+        "slås",
+        "slå",
+        "slår"
+      ],
+      "correct_index": 0,
+      "explanation": "To fight each other is \"at slås\". \"Slår\" is to hit somebody or something."
+    },
+    {
+      "prompt": "Hun ___ godt i sit nye job. (is happy)",
+      "options": [
+        "triver",
+        "trives",
+        "trive"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Trives\" always has its -s."
+    },
+    {
+      "prompt": "Vi plejer at ___ om onsdagen. (meet each other)",
+      "options": [
+        "mødes",
+        "møde",
+        "møder"
+      ],
+      "correct_index": 0,
+      "explanation": "After \"at\" the plain form, and it keeps the -s for \"each other\"."
+    },
+    {
+      "prompt": "Jeg ___ efter foråret. (long)",
+      "options": [
+        "længe",
+        "længer",
+        "længes"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Længes\" always has its -s."
+    },
+    {
+      "prompt": "Skal vi ___ hjem? (go together)",
+      "options": [
+        "følger",
+        "følge",
+        "følges"
+      ],
+      "correct_index": 2,
+      "explanation": "Going together is \"at følges\". \"Følge\" needs somebody that you follow."
+    },
+    {
+      "prompt": "De ___ i to timer i går. (argued)",
+      "options": [
+        "skændes",
+        "skændtes",
+        "skændte"
+      ],
+      "correct_index": 1,
+      "explanation": "The past plus -s."
+    },
+    {
+      "prompt": "\"There is no perfect answer\" is ___.",
+      "options": [
+        "Det findes ikke noget perfekt svar",
+        "Der finder ikke noget perfekt svar",
+        "Der findes ikke noget perfekt svar"
+      ],
+      "correct_index": 2,
+      "explanation": "\"There is\" starts with \"der\", and to exist is \"findes\"."
+    },
+    {
+      "prompt": "Jeg ___ ikke, at vi har talt om det. (recall)",
+      "options": [
+        "minde",
+        "minder",
+        "mindes"
+      ],
+      "correct_index": 2,
+      "explanation": "To recall is \"at mindes\". \"Minde\" is to remind."
+    },
+    {
+      "prompt": "Vi har ___ mange gange. (met each other)",
+      "options": [
+        "mødte",
+        "mødes",
+        "mødtes"
+      ],
+      "correct_index": 2,
+      "explanation": "After \"har\" the form is the same as the past: \"mødtes\"."
+    },
+    {
+      "prompt": "Dyret ___ kun i Afrika. (is found)",
+      "options": [
+        "finder",
+        "findes",
+        "finde"
+      ],
+      "correct_index": 1,
+      "explanation": "Without -s the animal would be the one that finds something."
+    },
+    {
+      "prompt": "I går ___ de om bolden. (fought)",
+      "options": [
+        "sloges",
+        "slås",
+        "slog"
+      ],
+      "correct_index": 0,
+      "explanation": "The past of \"slås\" is \"sloges\"."
+    },
+    {
+      "prompt": "Vi ___ ved i morgen! (will talk)",
+      "options": [
+        "tale",
+        "taler",
+        "tales"
+      ],
+      "correct_index": 2,
+      "explanation": "\"At tales ved\" is to talk to each other, with -s."
+    },
+    {
+      "prompt": "Dengang ___ der ingen mobiltelefoner. (existed)",
+      "options": [
+        "findes",
+        "fandt",
+        "fandtes"
+      ],
+      "correct_index": 2,
+      "explanation": "The past of \"findes\" is \"fandtes\"."
+    }
+  ]
+}

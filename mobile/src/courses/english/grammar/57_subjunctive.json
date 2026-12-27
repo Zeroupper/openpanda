@@ -1,0 +1,250 @@
+{
+  "id": "subjunctive",
+  "title": "I suggest that he be there",
+  "subtitle": "Alapalak kérés, javaslat, fontosság után",
+  "level": "c1",
+  "sections": [
+    {
+      "heading": "that + alany + alapalak",
+      "body": "demand, insist, suggest, recommend, request után. Nincs -s, nincs múlt idő. A brit köznyelvben a kijelentő alak is előfordul, itt a hivatalos forma a helyes.",
+      "examples": [
+        {
+          "target": "They demanded that he leave.",
+          "known": "Követelték, hogy menjen el."
+        }
+      ]
+    },
+    {
+      "heading": "be és tagadás",
+      "body": "A 'be' változatlan. Tagadás: 'not' + alapalak.",
+      "examples": [
+        {
+          "target": "I suggest that she not come.",
+          "known": "Azt javaslom, ne jöjjön."
+        }
+      ]
+    },
+    {
+      "heading": "Fontos, hogy",
+      "body": "it is essential / vital / important that.",
+      "examples": [
+        {
+          "target": "It is vital that he be told.",
+          "known": "Létfontosságú, hogy megmondják neki."
+        }
+      ]
+    },
+    {
+      "heading": "Állandó kifejezések",
+      "body": "be that as it may, come what may, as it were.",
+      "examples": [
+        {
+          "target": "Come what may, I'll be there.",
+          "known": "Történjék bármi, ott leszek."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "They demanded that he ___ at once.",
+      "options": [
+        "left",
+        "leaves",
+        "leave"
+      ],
+      "correct_index": 2,
+      "explanation": "A 'demand that' után alapalak áll, -s nélkül."
+    },
+    {
+      "prompt": "I suggest that she ___ a lawyer. (javaslat)",
+      "options": [
+        "see",
+        "saw",
+        "sees"
+      ],
+      "correct_index": 0,
+      "explanation": "A 'suggest that' után alapalak áll."
+    },
+    {
+      "prompt": "It is essential that everyone ___ on time.",
+      "options": [
+        "is",
+        "be",
+        "will be"
+      ],
+      "correct_index": 1,
+      "explanation": "Fontosság után alapalak: 'be'."
+    },
+    {
+      "prompt": "The doctor recommended that he ___ smoking.",
+      "options": [
+        "stops",
+        "stop",
+        "stopped to"
+      ],
+      "correct_index": 1,
+      "explanation": "A 'recommend that' után alapalak áll."
+    },
+    {
+      "prompt": "I insist that he ___ told immediately.",
+      "options": [
+        "be",
+        "will be",
+        "is"
+      ],
+      "correct_index": 0,
+      "explanation": "Követelés: 'be' + harmadik alak."
+    },
+    {
+      "prompt": "It is vital that she ___ this to anyone.",
+      "options": [
+        "not mention",
+        "not mentions",
+        "doesn't mention"
+      ],
+      "correct_index": 0,
+      "explanation": "Tagadás: 'not' + alapalak."
+    },
+    {
+      "prompt": "The rules require that each player ___ a helmet.",
+      "options": [
+        "wears",
+        "wear",
+        "wearing"
+      ],
+      "correct_index": 1,
+      "explanation": "A 'require that' után alapalak áll."
+    },
+    {
+      "prompt": "He asked that the meeting ___ postponed.",
+      "options": [
+        "be",
+        "is",
+        "was"
+      ],
+      "correct_index": 0,
+      "explanation": "Kérés: 'be' + harmadik alak."
+    },
+    {
+      "prompt": "___ what may, I will stand by you.",
+      "options": [
+        "Come",
+        "Coming",
+        "Comes"
+      ],
+      "correct_index": 0,
+      "explanation": "Állandó kifejezés: 'come what may'."
+    },
+    {
+      "prompt": "Be that as it ___, we must go on.",
+      "options": [
+        "may",
+        "is",
+        "can"
+      ],
+      "correct_index": 0,
+      "explanation": "Állandó kifejezés: 'be that as it may'."
+    },
+    {
+      "prompt": "It is important that he ___ the truth.",
+      "options": [
+        "knows",
+        "know",
+        "knowing"
+      ],
+      "correct_index": 1,
+      "explanation": "Fontosság után alapalak áll."
+    },
+    {
+      "prompt": "The committee proposed that the plan ___ rejected.",
+      "options": [
+        "is",
+        "be",
+        "was"
+      ],
+      "correct_index": 1,
+      "explanation": "Javaslat: 'be' + harmadik alak."
+    },
+    {
+      "prompt": "We request that you ___ in the building.",
+      "options": [
+        "not smoking",
+        "don't to smoke",
+        "not smoke"
+      ],
+      "correct_index": 2,
+      "explanation": "Tagadás: 'not' + alapalak."
+    },
+    {
+      "prompt": "She insisted that he ___ with them, so he packed a bag.",
+      "options": [
+        "come",
+        "coming",
+        "comes"
+      ],
+      "correct_index": 0,
+      "explanation": "Követelés múltban is alapalakkal."
+    },
+    {
+      "prompt": "My advice is that he ___ until Monday.",
+      "options": [
+        "wait",
+        "waited",
+        "waits"
+      ],
+      "correct_index": 0,
+      "explanation": "Tanács: alapalak."
+    },
+    {
+      "prompt": "If need ___, I'll walk.",
+      "options": [
+        "be",
+        "was",
+        "is"
+      ],
+      "correct_index": 0,
+      "explanation": "Állandó kifejezés: 'if need be' = ha kell."
+    },
+    {
+      "prompt": "God ___ the King! (Isten óvja)",
+      "options": [
+        "saves",
+        "save",
+        "saved"
+      ],
+      "correct_index": 1,
+      "explanation": "Kívánság: alapalak."
+    },
+    {
+      "prompt": "He was, as it ___, a father to me.",
+      "options": [
+        "is",
+        "was",
+        "were"
+      ],
+      "correct_index": 2,
+      "explanation": "Állandó kifejezés: 'as it were' = mintegy."
+    },
+    {
+      "prompt": "Az 'Azt javaslom, hogy menjen' angolul: ___.",
+      "options": [
+        "I suggest that he goes to",
+        "I suggest that he go",
+        "I suggest him to go"
+      ],
+      "correct_index": 1,
+      "explanation": "A 'suggest that' után alapalak áll; személy + 'to' nem lehet."
+    },
+    {
+      "prompt": "It was crucial that nobody ___ late.",
+      "options": [
+        "been",
+        "is",
+        "be"
+      ],
+      "correct_index": 2,
+      "explanation": "Fontosság után alapalak: 'be'."
+    }
+  ]
+}

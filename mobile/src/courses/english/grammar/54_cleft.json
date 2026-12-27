@@ -1,0 +1,244 @@
+{
+  "id": "cleft",
+  "title": "It was Tom who... / What I need is...",
+  "subtitle": "Kiemelés kettévágott mondattal",
+  "level": "c1",
+  "sections": [
+    {
+      "heading": "It is/was ... that",
+      "body": "Egyetlen elemet emel ki. Személynél 'who' is jó.",
+      "examples": [
+        {
+          "target": "It was Tom who called.",
+          "known": "Tom volt az, aki hívott."
+        },
+        {
+          "target": "It was in Paris that we met.",
+          "known": "Párizsban találkoztunk."
+        }
+      ]
+    },
+    {
+      "heading": "What ... is/was",
+      "body": "'Amire szükségem van, az...'",
+      "examples": [
+        {
+          "target": "What I need is a holiday.",
+          "known": "Amire szükségem van, az egy nyaralás."
+        }
+      ]
+    },
+    {
+      "heading": "All, the thing, the reason",
+      "body": "All I want is... = Csak annyit szeretnék... Cselekvésnél: 'What he did was' + alapalak.",
+      "examples": [
+        {
+          "target": "What he did was call the police.",
+          "known": "Azt tette, hogy hívta a rendőrséget."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "It was Tom ___ broke the window.",
+      "options": [
+        "he",
+        "which",
+        "who"
+      ],
+      "correct_index": 2,
+      "explanation": "Személy kiemelése: 'it was ... who'."
+    },
+    {
+      "prompt": "___ I need is a holiday.",
+      "options": [
+        "It",
+        "That",
+        "What"
+      ],
+      "correct_index": 2,
+      "explanation": "'what' = az, amire."
+    },
+    {
+      "prompt": "It was in Paris ___ we first met.",
+      "options": [
+        "that",
+        "what",
+        "which"
+      ],
+      "correct_index": 0,
+      "explanation": "Helyhatározó kiemelése: 'it was ... that'."
+    },
+    {
+      "prompt": "All I want ___ some peace.",
+      "options": [
+        "it is",
+        "are",
+        "is"
+      ],
+      "correct_index": 2,
+      "explanation": "Az 'all I want' egyes számú alany."
+    },
+    {
+      "prompt": "What he did ___ call the police.",
+      "options": [
+        "did",
+        "is that",
+        "was"
+      ],
+      "correct_index": 2,
+      "explanation": "'what he did was' + alapalak."
+    },
+    {
+      "prompt": "What she did was ___ him a letter.",
+      "options": [
+        "writing",
+        "wrote",
+        "write"
+      ],
+      "correct_index": 2,
+      "explanation": "'what she did was' + alapalak."
+    },
+    {
+      "prompt": "___ was yesterday that I heard the news.",
+      "options": [
+        "It",
+        "There",
+        "That"
+      ],
+      "correct_index": 0,
+      "explanation": "Kiemelés: 'it was ... that'."
+    },
+    {
+      "prompt": "It wasn't until midnight ___ he came home.",
+      "options": [
+        "that",
+        "than",
+        "when that"
+      ],
+      "correct_index": 0,
+      "explanation": "'it wasn't until ... that'."
+    },
+    {
+      "prompt": "What surprised me ___ his age.",
+      "options": [
+        "were",
+        "was",
+        "it was"
+      ],
+      "correct_index": 1,
+      "explanation": "A 'what'-mondat egyes számú alany."
+    },
+    {
+      "prompt": "The reason ___ I left was the noise.",
+      "options": [
+        "why",
+        "what",
+        "because"
+      ],
+      "correct_index": 0,
+      "explanation": "'the reason why ... was'."
+    },
+    {
+      "prompt": "It ___ my parents who taught me that. (múlt)",
+      "options": [
+        "were",
+        "was",
+        "are"
+      ],
+      "correct_index": 1,
+      "explanation": "Az 'it' után mindig egyes szám áll: 'it was'."
+    },
+    {
+      "prompt": "What I don't understand ___ why he lied.",
+      "options": [
+        "is",
+        "are",
+        "it is"
+      ],
+      "correct_index": 0,
+      "explanation": "Az 'it' felesleges, a 'what'-mondat maga az alany."
+    },
+    {
+      "prompt": "It is you ___ I trust.",
+      "options": [
+        "which it",
+        "what",
+        "that"
+      ],
+      "correct_index": 2,
+      "explanation": "Kiemelés: 'it is ... that'."
+    },
+    {
+      "prompt": "The thing ___ worries me is the price.",
+      "options": [
+        "that",
+        "it",
+        "what"
+      ],
+      "correct_index": 0,
+      "explanation": "Főnév után 'that' áll, 'what' nem."
+    },
+    {
+      "prompt": "Az 'I like the food' kiemelve: ___.",
+      "options": [
+        "What do I like is the food",
+        "That I like is the food",
+        "What I like is the food"
+      ],
+      "correct_index": 2,
+      "explanation": "'what' + kijelentő szórend + 'is'."
+    },
+    {
+      "prompt": "A 'Péter volt az, aki segített' angolul: ___.",
+      "options": [
+        "It was Peter who helped",
+        "It was Peter he helped",
+        "He was Peter who helped"
+      ],
+      "correct_index": 0,
+      "explanation": "'it was ... who'."
+    },
+    {
+      "prompt": "The place ___ I feel happiest is home.",
+      "options": [
+        "where",
+        "what",
+        "which"
+      ],
+      "correct_index": 0,
+      "explanation": "Hely: 'the place where'."
+    },
+    {
+      "prompt": "What happened ___ that the car wouldn't start.",
+      "options": [
+        "it was",
+        "was",
+        "were"
+      ],
+      "correct_index": 1,
+      "explanation": "A 'what happened' egyes számú alany."
+    },
+    {
+      "prompt": "All he did was ___ about the food.",
+      "options": [
+        "complains",
+        "complained",
+        "complain"
+      ],
+      "correct_index": 2,
+      "explanation": "'all he did was' + alapalak."
+    },
+    {
+      "prompt": "Is it Monday ___ you are leaving?",
+      "options": [
+        "what",
+        "that",
+        "which"
+      ],
+      "correct_index": 1,
+      "explanation": "Kérdésben is: 'is it ... that'."
+    }
+  ]
+}

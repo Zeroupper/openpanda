@@ -1,0 +1,254 @@
+{
+  "id": "participle_clauses",
+  "title": "Having finished, he left",
+  "subtitle": "Tömör mellékmondatok -ing és -ed alakkal",
+  "level": "c1",
+  "sections": [
+    {
+      "heading": "-ing: cselekvő",
+      "body": "Egyidejűleg, vagy okként. Az alany ugyanaz, mint a főmondatban.",
+      "examples": [
+        {
+          "target": "Walking home, I met Anna.",
+          "known": "Hazafelé menet találkoztam Annával."
+        },
+        {
+          "target": "Not knowing the way, we got lost.",
+          "known": "Mivel nem tudtuk az utat, eltévedtünk."
+        }
+      ]
+    },
+    {
+      "heading": "Having + harmadik alak",
+      "body": "Előbb történt.",
+      "examples": [
+        {
+          "target": "Having finished, he left.",
+          "known": "Miután végzett, elment."
+        }
+      ]
+    },
+    {
+      "heading": "Harmadik alak: szenvedő",
+      "body": "Vele történik valami.",
+      "examples": [
+        {
+          "target": "Built in 1900, the house is still strong.",
+          "known": "Az 1900-ban épült ház még mindig erős."
+        }
+      ]
+    },
+    {
+      "heading": "Főnév után",
+      "body": "a man wearing a hat, the car stolen last night.",
+      "examples": [
+        {
+          "target": "the people living here",
+          "known": "az itt élő emberek"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "___ home, I met an old friend.",
+      "options": [
+        "Walking",
+        "Walk",
+        "Walked"
+      ],
+      "correct_index": 0,
+      "explanation": "Egyidejű és cselekvő: -ing."
+    },
+    {
+      "prompt": "___ in 1900, the house is still strong.",
+      "options": [
+        "Having built",
+        "Building",
+        "Built"
+      ],
+      "correct_index": 2,
+      "explanation": "A házat építették, szenvedő: harmadik alak."
+    },
+    {
+      "prompt": "___ his work, he went home.",
+      "options": [
+        "Having finished",
+        "Being finished",
+        "Finished"
+      ],
+      "correct_index": 0,
+      "explanation": "Előbb történt, és ő végezte: 'having' + harmadik alak."
+    },
+    {
+      "prompt": "Not ___ what to say, I kept quiet.",
+      "options": [
+        "knowing",
+        "know",
+        "known"
+      ],
+      "correct_index": 0,
+      "explanation": "Ok, cselekvő: 'not' + -ing."
+    },
+    {
+      "prompt": "The man ___ a red hat is my uncle.",
+      "options": [
+        "wearing",
+        "wears",
+        "worn"
+      ],
+      "correct_index": 0,
+      "explanation": "Ő viseli, cselekvő: -ing."
+    },
+    {
+      "prompt": "The car ___ last night has been found.",
+      "options": [
+        "stolen",
+        "stole",
+        "stealing"
+      ],
+      "correct_index": 0,
+      "explanation": "Az autót lopták, szenvedő: harmadik alak."
+    },
+    {
+      "prompt": "___ from space, the Earth is blue.",
+      "options": [
+        "Having seen",
+        "Seeing",
+        "Seen"
+      ],
+      "correct_index": 2,
+      "explanation": "A Földet látják, szenvedő: harmadik alak."
+    },
+    {
+      "prompt": "Having ___ the film before, I knew the end.",
+      "options": [
+        "seen",
+        "seeing",
+        "saw"
+      ],
+      "correct_index": 0,
+      "explanation": "A 'having' után harmadik alak áll."
+    },
+    {
+      "prompt": "He sat in the corner, ___ a book.",
+      "options": [
+        "to reading",
+        "reading",
+        "reads"
+      ],
+      "correct_index": 1,
+      "explanation": "Egyidejű és cselekvő: -ing."
+    },
+    {
+      "prompt": "Anyone ___ to come should write to me.",
+      "options": [
+        "wanted",
+        "wanting",
+        "wants"
+      ],
+      "correct_index": 1,
+      "explanation": "Főnév után, cselekvő: -ing."
+    },
+    {
+      "prompt": "___ been told the truth, she calmed down.",
+      "options": [
+        "Having",
+        "Had",
+        "Being"
+      ],
+      "correct_index": 0,
+      "explanation": "Előbb történt, szenvedő: 'having been' + harmadik alak."
+    },
+    {
+      "prompt": "___ properly, the machine lasts for years.",
+      "options": [
+        "Using",
+        "Used",
+        "Having used"
+      ],
+      "correct_index": 1,
+      "explanation": "A gépet használják, szenvedő: harmadik alak."
+    },
+    {
+      "prompt": "The letters ___ yesterday arrived today.",
+      "options": [
+        "sends",
+        "sending",
+        "sent"
+      ],
+      "correct_index": 2,
+      "explanation": "A leveleket küldték, szenvedő: harmadik alak."
+    },
+    {
+      "prompt": "Turning the corner, ___.",
+      "options": [
+        "the church appeared",
+        "I saw the church",
+        "there was the church"
+      ],
+      "correct_index": 1,
+      "explanation": "A két rész alanya azonos: én fordultam be."
+    },
+    {
+      "prompt": "___ tired, she went to bed early.",
+      "options": [
+        "Been",
+        "Being",
+        "Be"
+      ],
+      "correct_index": 1,
+      "explanation": "Ok: 'being' + melléknév = mivel fáradt volt."
+    },
+    {
+      "prompt": "With his eyes ___, he listened to the music.",
+      "options": [
+        "closed",
+        "close",
+        "to close"
+      ],
+      "correct_index": 0,
+      "explanation": "A szeme be van csukva: harmadik alak."
+    },
+    {
+      "prompt": "Not having ___, we were very hungry.",
+      "options": [
+        "ate",
+        "eaten",
+        "eating"
+      ],
+      "correct_index": 1,
+      "explanation": "A 'having' után harmadik alak áll."
+    },
+    {
+      "prompt": "A 'Miután ettünk, elindultunk' angolul: ___.",
+      "options": [
+        "Having ate, we left",
+        "Eaten, we left",
+        "Having eaten, we left"
+      ],
+      "correct_index": 2,
+      "explanation": "Előbb történt: 'having' + harmadik alak."
+    },
+    {
+      "prompt": "The bridge ___ the two cities is closed.",
+      "options": [
+        "connects",
+        "connected",
+        "connecting"
+      ],
+      "correct_index": 2,
+      "explanation": "A híd köti össze, cselekvő: -ing."
+    },
+    {
+      "prompt": "If ___ in water, the paper becomes soft.",
+      "options": [
+        "left",
+        "leave",
+        "leaving"
+      ],
+      "correct_index": 0,
+      "explanation": "A papírt hagyják ott, szenvedő: harmadik alak."
+    }
+  ]
+}

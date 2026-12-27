@@ -1,0 +1,240 @@
+{
+  "id": "third_conditional",
+  "title": "Harmadik feltételes: ha tudtam volna",
+  "subtitle": "If I had known, I would have come",
+  "level": "b2",
+  "sections": [
+    {
+      "heading": "Már nem változtatható meg",
+      "body": "Az 'if' után 'had' + harmadik alak, a másik részben 'would have' + harmadik alak.",
+      "examples": [
+        {
+          "target": "If I had known, I would have come.",
+          "known": "Ha tudtam volna, eljöttem volna."
+        }
+      ]
+    },
+    {
+      "heading": "Nincs 'would' az 'if' után",
+      "body": "A magyar 'volna' miatt könnyű eltéveszteni.",
+      "examples": [
+        {
+          "target": "If you had asked, I would have helped.",
+          "known": "Ha kérted volna, segítettem volna."
+        }
+      ]
+    },
+    {
+      "heading": "could have, might have",
+      "body": "Lehetőség vagy bizonytalan eredmény.",
+      "examples": [
+        {
+          "target": "We might have won if he had played.",
+          "known": "Talán nyertünk volna, ha játszik."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "If I ___ about the party yesterday, I would have come.",
+      "options": [
+        "knew",
+        "would have known",
+        "had known"
+      ],
+      "correct_index": 2,
+      "explanation": "Az 'if' után 'had' + harmadik alak áll, itt nem 'would'."
+    },
+    {
+      "prompt": "If you had asked me, I ___ you yesterday.",
+      "options": [
+        "had helped",
+        "would help",
+        "would have helped"
+      ],
+      "correct_index": 2,
+      "explanation": "A múltbeli, meg nem történt eredmény: 'would have' + harmadik alak."
+    },
+    {
+      "prompt": "She would have passed if she ___ harder.",
+      "options": [
+        "had studied",
+        "has studied",
+        "would have studied"
+      ],
+      "correct_index": 0,
+      "explanation": "Az 'if' után 'had' + harmadik alak áll."
+    },
+    {
+      "prompt": "If it ___ yesterday, we would have gone out.",
+      "options": [
+        "didn't rained",
+        "wouldn't have rained",
+        "hadn't rained"
+      ],
+      "correct_index": 2,
+      "explanation": "Tagadás az 'if' után: 'hadn't' + harmadik alak."
+    },
+    {
+      "prompt": "They wouldn't have got lost if they ___ a map.",
+      "options": [
+        "have taken",
+        "would have taken",
+        "had taken"
+      ],
+      "correct_index": 2,
+      "explanation": "Az 'if' után 'had' + harmadik alak áll."
+    },
+    {
+      "prompt": "If he had driven slowly, the accident ___.",
+      "options": [
+        "hadn't happened",
+        "wouldn't happened",
+        "wouldn't have happened"
+      ],
+      "correct_index": 2,
+      "explanation": "A másik részben 'would have' + harmadik alak áll."
+    },
+    {
+      "prompt": "What ___ if you had missed the plane?",
+      "options": [
+        "would you have done",
+        "had you done",
+        "would you do have"
+      ],
+      "correct_index": 0,
+      "explanation": "Kérdés: 'would' + alany + 'have' + harmadik alak."
+    },
+    {
+      "prompt": "If I had had time, I ___ the museum yesterday.",
+      "options": [
+        "would have visited",
+        "had visited",
+        "will have visited"
+      ],
+      "correct_index": 0,
+      "explanation": "Meg nem történt eredmény: 'would have' + harmadik alak."
+    },
+    {
+      "prompt": "We might ___ the match if he had played.",
+      "options": [
+        "won",
+        "had won",
+        "have won"
+      ],
+      "correct_index": 2,
+      "explanation": "A 'might' után 'have' + harmadik alak áll."
+    },
+    {
+      "prompt": "If you had told me, I could have ___ you.",
+      "options": [
+        "meet",
+        "met",
+        "meeting"
+      ],
+      "correct_index": 1,
+      "explanation": "A 'could have' után harmadik alak áll."
+    },
+    {
+      "prompt": "If she ___ the letter, she would have answered.",
+      "options": [
+        "had received",
+        "receives",
+        "would receive"
+      ],
+      "correct_index": 0,
+      "explanation": "Az 'if' után 'had' + harmadik alak áll."
+    },
+    {
+      "prompt": "I would have bought it if it ___ cheaper.",
+      "options": [
+        "would have been",
+        "had been",
+        "has been"
+      ],
+      "correct_index": 1,
+      "explanation": "Az 'if' után 'had been', nem 'would'."
+    },
+    {
+      "prompt": "If they had left earlier, they ___ the train.",
+      "options": [
+        "had caught",
+        "would catch have",
+        "would have caught"
+      ],
+      "correct_index": 2,
+      "explanation": "'would have' + a 'catch' harmadik alakja."
+    },
+    {
+      "prompt": "You ___ ill if you hadn't eaten that fish.",
+      "options": [
+        "wouldn't have been",
+        "hadn't been",
+        "wouldn't been"
+      ],
+      "correct_index": 0,
+      "explanation": "'wouldn't have been': a 'have' nem maradhat el."
+    },
+    {
+      "prompt": "If nobody ___ us, we would have been late.",
+      "options": [
+        "had woken",
+        "has woken",
+        "would have woken"
+      ],
+      "correct_index": 0,
+      "explanation": "Az 'if' után 'had' + harmadik alak áll."
+    },
+    {
+      "prompt": "Would you have come if I ___ you?",
+      "options": [
+        "have invited",
+        "would have invited",
+        "had invited"
+      ],
+      "correct_index": 2,
+      "explanation": "Az 'if' után 'had' + harmadik alak áll."
+    },
+    {
+      "prompt": "A 'Ha láttam volna, szóltam volna' angolul: ___.",
+      "options": [
+        "If I had seen it, I would have told you",
+        "If I saw it, I had told you",
+        "If I would have seen it, I would have told you"
+      ],
+      "correct_index": 0,
+      "explanation": "Az 'if' mellett 'had', a másik részben 'would have'."
+    },
+    {
+      "prompt": "If he hadn't lied, she ___ him.",
+      "options": [
+        "had forgiven",
+        "would forgave",
+        "would have forgiven"
+      ],
+      "correct_index": 2,
+      "explanation": "'would have' + harmadik alak: forgiven."
+    },
+    {
+      "prompt": "If I had been you, I ___ no.",
+      "options": [
+        "had said",
+        "will have said",
+        "would have said"
+      ],
+      "correct_index": 2,
+      "explanation": "'would have' + harmadik alak."
+    },
+    {
+      "prompt": "He would have died if the ambulance ___ so fast.",
+      "options": [
+        "wouldn't have come",
+        "hadn't come",
+        "hasn't come"
+      ],
+      "correct_index": 1,
+      "explanation": "Az 'if' után 'hadn't' + harmadik alak áll."
+    }
+  ]
+}

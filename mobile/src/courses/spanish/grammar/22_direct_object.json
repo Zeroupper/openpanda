@@ -197,6 +197,66 @@
       ],
       "correct_index": 0,
       "explanation": "\"La película\" is feminine: la."
+    },
+    {
+      "prompt": "¿El vino? ___ traigo ahora.",
+      "options": [
+        "Le",
+        "La",
+        "Lo"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Vino\" is masculine: \"lo\"."
+    },
+    {
+      "prompt": "¿Las llaves? No ___ encuentro.",
+      "options": [
+        "la",
+        "los",
+        "las"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Llaves\" is feminine and several: \"las\"."
+    },
+    {
+      "prompt": "¿Ves a Luis? — Sí, ___ veo.",
+      "options": [
+        "se",
+        "lo",
+        "la"
+      ],
+      "correct_index": 1,
+      "explanation": "Him is \"lo\"."
+    },
+    {
+      "prompt": "Mi madre ___ llama todos los días. (me)",
+      "options": [
+        "mí",
+        "yo",
+        "me"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Me\" stands before the verb."
+    },
+    {
+      "prompt": "Conozco ___ tu hermano.",
+      "options": [
+        "a",
+        "de",
+        "en"
+      ],
+      "correct_index": 0,
+      "explanation": "A person as object takes \"a\"."
+    },
+    {
+      "prompt": "\"I am going to see them\" (los niños) is ___.",
+      "options": [
+        "voy a los ver",
+        "voy a verlos",
+        "voy a ver los"
+      ],
+      "correct_index": 1,
+      "explanation": "It hangs on to the infinitive, in one word."
     }
   ]
 }

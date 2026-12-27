@@ -1,0 +1,254 @@
+{
+  "id": "contrast_linkers",
+  "title": "although, despite, whereas, so that",
+  "subtitle": "Ellentét, ok és cél",
+  "level": "b2",
+  "sections": [
+    {
+      "heading": "Mondat vagy főnév?",
+      "body": "although, even though, while, whereas + mondat. despite, in spite of + főnév vagy -ing.",
+      "examples": [
+        {
+          "target": "Although it rained, we went out.",
+          "known": "Bár esett, kimentünk."
+        },
+        {
+          "target": "Despite the rain, we went out.",
+          "known": "Az eső ellenére kimentünk."
+        }
+      ]
+    },
+    {
+      "heading": "Ok",
+      "body": "because + mondat, because of / due to + főnév.",
+      "examples": [
+        {
+          "target": "due to bad weather",
+          "known": "a rossz idő miatt"
+        }
+      ]
+    },
+    {
+      "heading": "Cél",
+      "body": "so that + mondat, in order to / so as to + alapalak.",
+      "examples": [
+        {
+          "target": "Speak slowly so that I can understand.",
+          "known": "Beszélj lassan, hogy értselek."
+        }
+      ]
+    },
+    {
+      "heading": "Külön mondatban",
+      "body": "However, nevertheless, therefore: vessző jön utánuk.",
+      "examples": [
+        {
+          "target": "It was late. However, we stayed.",
+          "known": "Késő volt. Mégis maradtunk."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "___ it rained, we went out.",
+      "options": [
+        "However,",
+        "Despite",
+        "Although"
+      ],
+      "correct_index": 2,
+      "explanation": "Utána mondat jön: 'although'. A 'despite' főnevet kér."
+    },
+    {
+      "prompt": "___ the rain, we went out.",
+      "options": [
+        "Despite",
+        "Even though",
+        "Although"
+      ],
+      "correct_index": 0,
+      "explanation": "Utána főnév jön: 'despite'."
+    },
+    {
+      "prompt": "In spite ___ being tired, she kept working.",
+      "options": [
+        "from",
+        "–",
+        "of"
+      ],
+      "correct_index": 2,
+      "explanation": "'in spite of', de 'despite' elöljáró nélkül."
+    },
+    {
+      "prompt": "Despite ___ ill, he went to work.",
+      "options": [
+        "be",
+        "he was",
+        "being"
+      ],
+      "correct_index": 2,
+      "explanation": "A 'despite' után főnév vagy -ing áll."
+    },
+    {
+      "prompt": "He is tall, ___ his brother is short.",
+      "options": [
+        "therefore",
+        "despite",
+        "whereas"
+      ],
+      "correct_index": 2,
+      "explanation": "Szembeállítás két mondat között: 'whereas'."
+    },
+    {
+      "prompt": "The flight was late ___ the fog.",
+      "options": [
+        "because",
+        "because of",
+        "although"
+      ],
+      "correct_index": 1,
+      "explanation": "Főnév előtt: 'because of'."
+    },
+    {
+      "prompt": "The match was cancelled ___ it was raining.",
+      "options": [
+        "because",
+        "due to",
+        "because of"
+      ],
+      "correct_index": 0,
+      "explanation": "Mondat előtt: 'because'."
+    },
+    {
+      "prompt": "She spoke slowly ___ everyone could understand.",
+      "options": [
+        "so that",
+        "because of",
+        "in order to"
+      ],
+      "correct_index": 0,
+      "explanation": "Cél mondattal: 'so that'."
+    },
+    {
+      "prompt": "I went to bed early ___ be fresh in the morning.",
+      "options": [
+        "so that",
+        "in order to",
+        "for"
+      ],
+      "correct_index": 1,
+      "explanation": "Cél alapalakkal: 'in order to'."
+    },
+    {
+      "prompt": "He left quietly so ___ to wake the baby.",
+      "options": [
+        "that not",
+        "as not",
+        "not as"
+      ],
+      "correct_index": 1,
+      "explanation": "Tagadott cél: 'so as not to'."
+    },
+    {
+      "prompt": "It was expensive. ___, we bought it.",
+      "options": [
+        "However",
+        "Despite",
+        "Although"
+      ],
+      "correct_index": 0,
+      "explanation": "Külön mondat elején, vesszővel: 'however'."
+    },
+    {
+      "prompt": "He had no money. ___, he couldn't pay.",
+      "options": [
+        "Although",
+        "Therefore",
+        "Whereas"
+      ],
+      "correct_index": 1,
+      "explanation": "Következmény: 'therefore'."
+    },
+    {
+      "prompt": "___ the fact that he was rich, he was unhappy.",
+      "options": [
+        "Although",
+        "Despite",
+        "Even though"
+      ],
+      "correct_index": 1,
+      "explanation": "A 'the fact that' előtt 'despite' áll."
+    },
+    {
+      "prompt": "I like him, even ___ he can be difficult.",
+      "options": [
+        "though",
+        "so",
+        "although"
+      ],
+      "correct_index": 0,
+      "explanation": "A kifejezés 'even though'."
+    },
+    {
+      "prompt": "It's a nice house. It's a bit small, ___.",
+      "options": [
+        "though",
+        "despite",
+        "although"
+      ],
+      "correct_index": 0,
+      "explanation": "A mondat végén csak 'though' állhat."
+    },
+    {
+      "prompt": "Due ___ illness, the shop is closed.",
+      "options": [
+        "for",
+        "of",
+        "to"
+      ],
+      "correct_index": 2,
+      "explanation": "A kifejezés 'due to'."
+    },
+    {
+      "prompt": "___ I like tea, my wife prefers coffee.",
+      "options": [
+        "However",
+        "Despite",
+        "While"
+      ],
+      "correct_index": 2,
+      "explanation": "Szembeállítás mondattal: 'while'."
+    },
+    {
+      "prompt": "She did it ___ my advice. (ellenére)",
+      "options": [
+        "although",
+        "despite",
+        "even though"
+      ],
+      "correct_index": 1,
+      "explanation": "Főnév előtt: 'despite'."
+    },
+    {
+      "prompt": "A 'Bár fáradt volt, eljött' angolul: ___.",
+      "options": [
+        "Although he was tired, he came",
+        "Despite he was tired, he came",
+        "Although he was tired, but he came"
+      ],
+      "correct_index": 0,
+      "explanation": "Az 'although' mellé nem kell 'but'; a 'despite' után nem jön mondat."
+    },
+    {
+      "prompt": "Take a map so that you ___ get lost.",
+      "options": [
+        "aren't",
+        "not",
+        "don't"
+      ],
+      "correct_index": 2,
+      "explanation": "A 'so that' után teljes mondat jön: 'you don't'."
+    }
+  ]
+}

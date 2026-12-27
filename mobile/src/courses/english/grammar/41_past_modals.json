@@ -1,0 +1,244 @@
+{
+  "id": "past_modals",
+  "title": "must have, should have, can't have",
+  "subtitle": "Következtetés és megbánás a múltról",
+  "level": "b2",
+  "sections": [
+    {
+      "heading": "Következtetés",
+      "body": "'must have' = biztosan, 'might / could have' = talán, 'can't have' = kizárt. Utánuk harmadik alak.",
+      "examples": [
+        {
+          "target": "He must have forgotten.",
+          "known": "Biztosan elfelejtette."
+        },
+        {
+          "target": "She can't have seen us.",
+          "known": "Kizárt, hogy látott minket."
+        }
+      ]
+    },
+    {
+      "heading": "Megbánás, szemrehányás",
+      "body": "'should have' = kellett volna, 'shouldn't have' = nem kellett volna.",
+      "examples": [
+        {
+          "target": "You should have called.",
+          "known": "Fel kellett volna hívnod."
+        }
+      ]
+    },
+    {
+      "heading": "Elszalasztott lehetőség",
+      "body": "'could have' = megtehetted volna.",
+      "examples": [
+        {
+          "target": "You could have told me!",
+          "known": "Szólhattál volna!"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "The ground is wet. It ___ rained last night.",
+      "options": [
+        "can't have",
+        "mustn't have",
+        "must have"
+      ],
+      "correct_index": 2,
+      "explanation": "Biztos következtetés: 'must have'."
+    },
+    {
+      "prompt": "You ___ told me! I would have helped.",
+      "options": [
+        "must have",
+        "should have",
+        "can't have"
+      ],
+      "correct_index": 1,
+      "explanation": "Szemrehányás: 'should have' = kellett volna."
+    },
+    {
+      "prompt": "She ___ gone far; her coat is still here.",
+      "options": [
+        "must have",
+        "can't have",
+        "should have"
+      ],
+      "correct_index": 1,
+      "explanation": "Kizárt: 'can't have'."
+    },
+    {
+      "prompt": "I'm not sure where he is. He ___ missed the bus. (talán)",
+      "options": [
+        "must have",
+        "might have",
+        "can't have"
+      ],
+      "correct_index": 1,
+      "explanation": "Bizonytalan: 'might have' = talán."
+    },
+    {
+      "prompt": "You shouldn't have ___ so much.",
+      "options": [
+        "eat",
+        "ate",
+        "eaten"
+      ],
+      "correct_index": 2,
+      "explanation": "A 'have' után harmadik alak áll."
+    },
+    {
+      "prompt": "He must ___ forgotten the meeting.",
+      "options": [
+        "had",
+        "has",
+        "have"
+      ],
+      "correct_index": 2,
+      "explanation": "Módbeli ige után alapalak áll: 'have', nem 'has' vagy 'had'."
+    },
+    {
+      "prompt": "I ___ eaten that cake. Now I feel sick.",
+      "options": [
+        "can't have",
+        "shouldn't have",
+        "mustn't have"
+      ],
+      "correct_index": 1,
+      "explanation": "Megbánás: 'shouldn't have' = nem kellett volna."
+    },
+    {
+      "prompt": "They must have ___ at home; the lights were on.",
+      "options": [
+        "be",
+        "been",
+        "were"
+      ],
+      "correct_index": 1,
+      "explanation": "A 'have' után harmadik alak áll: 'been'."
+    },
+    {
+      "prompt": "We ___ caught the train if you had hurried.",
+      "options": [
+        "should",
+        "must have",
+        "could have"
+      ],
+      "correct_index": 2,
+      "explanation": "Elszalasztott lehetőség: 'could have'."
+    },
+    {
+      "prompt": "Nobody answered. They ___ asleep.",
+      "options": [
+        "must be been",
+        "must have been",
+        "must have be"
+      ],
+      "correct_index": 1,
+      "explanation": "Következtetés a múltról: 'must have been'."
+    },
+    {
+      "prompt": "You ___ seen John yesterday. He's been in China for a month.",
+      "options": [
+        "can't have",
+        "should have",
+        "must have"
+      ],
+      "correct_index": 0,
+      "explanation": "Kizárt: 'can't have'."
+    },
+    {
+      "prompt": "Why didn't you ask? I ___ helped you.",
+      "options": [
+        "must have",
+        "could have",
+        "can have"
+      ],
+      "correct_index": 1,
+      "explanation": "Meglett volna a lehetőség: 'could have'."
+    },
+    {
+      "prompt": "He ___ been driving too fast. That's why he crashed.",
+      "options": [
+        "must have",
+        "can't have",
+        "should have"
+      ],
+      "correct_index": 0,
+      "explanation": "Következtetés az okról: 'must have been' + -ing."
+    },
+    {
+      "prompt": "We ___ left earlier. Now we're late.",
+      "options": [
+        "should have",
+        "can't have",
+        "must have"
+      ],
+      "correct_index": 0,
+      "explanation": "Megbánás: 'should have'."
+    },
+    {
+      "prompt": "I can't find my keys. I ___ left them at work, but I'm not sure. (talán)",
+      "options": [
+        "may have",
+        "can't have",
+        "must have"
+      ],
+      "correct_index": 0,
+      "explanation": "Két lehetőség is van, tehát bizonytalan: 'may have'."
+    },
+    {
+      "prompt": "You were lucky. You ___ been killed!",
+      "options": [
+        "could have",
+        "can't have",
+        "must have"
+      ],
+      "correct_index": 0,
+      "explanation": "Megtörténhetett volna: 'could have'."
+    },
+    {
+      "prompt": "Should I ___ waited for you?",
+      "options": [
+        "have",
+        "has",
+        "had"
+      ],
+      "correct_index": 0,
+      "explanation": "Módbeli ige után alapalak áll: 'have'."
+    },
+    {
+      "prompt": "A 'Biztosan elment' angolul: ___.",
+      "options": [
+        "He must have left",
+        "He should have left",
+        "He must leave"
+      ],
+      "correct_index": 0,
+      "explanation": "Következtetés a múltról: 'must have' + harmadik alak."
+    },
+    {
+      "prompt": "A 'Szólnod kellett volna' angolul: ___.",
+      "options": [
+        "You had to tell me",
+        "You must have told me",
+        "You should have told me"
+      ],
+      "correct_index": 2,
+      "explanation": "'should have' + harmadik alak = kellett volna."
+    },
+    {
+      "prompt": "It ___ been Peter you saw. He was with me.",
+      "options": [
+        "should have",
+        "must have",
+        "can't have"
+      ],
+      "correct_index": 2,
+      "explanation": "Kizárt: 'can't have'."
+    }
+  ]
+}
