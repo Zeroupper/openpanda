@@ -1,7 +1,7 @@
 import * as Haptics from "expo-haptics";
 import { router, Stack } from "expo-router";
 import { memo, useEffect, useState } from "react";
-import { Pressable, ScrollView, useWindowDimensions, View } from "react-native";
+import { Pressable, useWindowDimensions, View } from "react-native";
 import { Mascot } from "../components/mascot";
 import { PandaPicture } from "../components/panda-picture";
 import { plainLook, slots, surpriseLook, wardrobe, type Look, type Slot } from "../core/look";
@@ -85,18 +85,12 @@ export default function PandaScreen() {
               playing
             />
           </View>
-          <ScrollView
-            horizontal
-            showsHorizontalScrollIndicator={false}
-            style={{ flexGrow: 0 }}
-            contentContainerStyle={{ paddingHorizontal: 20 }}
-          >
-            <Chips
-              options={slots.map((value) => ({ value, label: all[value] }))}
-              selected={[slot]}
-              onPress={setSlot}
-            />
-          </ScrollView>
+          <Chips
+            inRow
+            options={slots.map((value) => ({ value, label: all[value] }))}
+            selected={[slot]}
+            onPress={setSlot}
+          />
         </View>
       }
     >

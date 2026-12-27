@@ -1,4 +1,5 @@
-import { Pressable, View } from "react-native";
+import { useRef } from "react";
+import { Pressable, ScrollView, View, type LayoutChangeEvent, type ScrollViewInstance } from "react-native";
 import { levels, type Level } from "../core/level";
 import { tr } from "../languages/tr";
 import { setLevel, useApp } from "../state/app";
@@ -11,14 +12,23 @@ type Props<T> = {
   selected: readonly T[];
   onPress: (value: T) => void;
   disabled?: boolean;
+  /** On one line from edge to edge of the screen, however many there are. */
+  inRow?: boolean;
 };
+
+/** How much of the chip before the selected one stays in sight. */
+const peek = 60;
 
 /** Options to tap; the selected ones have a tick. */
 export function Chips<T extends string | number | null>(props: Props<T>) {
-  const { options, selected, onPress, disabled } = props;
+  const { options, selected, onPress, disabled, inRow } = props;
   const theme = useTheme();
-  return (
-    <View style={{ flexDirection: "row", flexWrap: "wrap", gap: 10 }}>
+  const row = useRef<ScrollViewInstance>(null);
+  // The tick makes a chip wider, so this also runs when one gets selected.
+  const show = ({ nativeEvent }: LayoutChangeEvent) =>
+    row.current?.scrollTo({ x: Math.max(0, nativeEvent.layout.x - peek) });
+  const chips = (
+    <>
       {options.map(({ value, label }) => {
         const on = selected.includes(value);
         const color = on ? theme.onPrimary : theme.onSurface;
@@ -28,6 +38,7 @@ export function Chips<T extends string | number | null>(props: Props<T>) {
             accessibilityRole="button"
             accessibilityState={{ selected: on, disabled }}
             disabled={disabled}
+            onLayout={inRow && on ? show : undefined}
             onPress={() => onPress(value)}
             style={({ pressed }) => [
               {
@@ -52,7 +63,21 @@ export function Chips<T extends string | number | null>(props: Props<T>) {
           </Pressable>
         );
       })}
-    </View>
+    </>
+  );
+  if (!inRow) {
+    return <View style={{ flexDirection: "row", flexWrap: "wrap", gap: 10 }}>{chips}</View>;
+  }
+  return (
+    <ScrollView
+      ref={row}
+      horizontal
+      showsHorizontalScrollIndicator={false}
+      style={{ flexGrow: 0 }}
+      contentContainerStyle={{ gap: 10, paddingHorizontal: 20 }}
+    >
+      {chips}
+    </ScrollView>
   );
 }
 

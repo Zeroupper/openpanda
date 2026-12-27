@@ -2,6 +2,11 @@ import Svg, { G } from "react-native-svg";
 import type { Look } from "../core/look";
 import { Arm, Body, Eyes, Head, Held, OnHead, shape, shoulders, useFur, type Pose } from "./panda-parts";
 
+const wholeBox = "-14 -24 228 214";
+const faceBox = "28 0 144 144";
+/** Has room for the longest beard. */
+const beardBox = "11 0 178 178";
+
 type Props = {
   look: Look;
   size: number;
@@ -14,6 +19,7 @@ type Props = {
 export function PandaPicture({ look, size, isFace = false, pose = "waving" }: Props) {
   const fur = useFur(look);
   const { wide, tall } = shape(look);
+  const headBox = ["none", "moustache"].includes(look.beard) ? faceBox : beardBox;
   const face = (
     <>
       <Head pose={pose} fur={fur} beard={look.beard} />
@@ -22,7 +28,7 @@ export function PandaPicture({ look, size, isFace = false, pose = "waving" }: Pr
     </>
   );
   return (
-    <Svg width={size} height={size} viewBox={isFace ? "28 0 144 144" : "-14 -24 228 214"}>
+    <Svg width={size} height={size} viewBox={isFace ? headBox : wholeBox}>
       {isFace ? (
         face
       ) : (
