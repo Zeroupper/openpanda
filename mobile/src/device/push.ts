@@ -27,7 +27,8 @@ export async function pushPhone(): Promise<Phone> {
     words: {
       challenge: [
         tr("{0} challenges you", who),
-        tr("A race: every right answer makes your panda faster"),
+        // Whatever kind of challenge it is.
+        tr("Every right answer helps your panda win"),
       ],
       ready: [tr("{0} is ready!", who), tr("Your challenge was accepted.")],
       asking: [who, tr("Wants to be friends")],

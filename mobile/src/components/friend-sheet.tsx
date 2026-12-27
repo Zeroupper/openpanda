@@ -5,7 +5,6 @@ import { readLook } from "../core/look";
 import { toast } from "../device/dialogs";
 import { tr } from "../languages/tr";
 import { current, startChallenge, withServer } from "../state/friends";
-import { Button } from "../ui/button";
 import { ErrorBox } from "../ui/feedback";
 import type { IconName } from "../ui/icon";
 import { Group, ListRow } from "../ui/list";
@@ -28,6 +27,16 @@ export function FriendSheet({ friend, onClose }: { friend: Friend; onClose: () =
   const { id, name, tag } = friend;
   const { streak, points } = current(friend);
   const request = useRequest();
+
+  const challenge = (byRight: boolean) =>
+    !request.busy &&
+    request.run(
+      () => startChallenge(id, byRight),
+      (challenge) => {
+        onClose();
+        router.push({ pathname: "/challenge", params: { id: challenge } });
+      },
+    );
 
   const cheer = (kind: Cheer) =>
     request.run(
@@ -62,20 +71,22 @@ export function FriendSheet({ friend, onClose }: { friend: Friend; onClose: () =
       <Text>
         {tr("Streak: {0} days", streak)} · {tr("{0} points this week", points)}
       </Text>
-      <Button
-        icon="sports-esports"
-        label={tr("Challenge")}
-        disabled={request.busy}
-        onPress={() =>
-          request.run(
-            () => startChallenge(id),
-            (challenge) => {
-              onClose();
-              router.push({ pathname: "/challenge", params: { id: challenge } });
-            },
-          )
-        }
-      />
+      <Group title={tr("Challenge")}>
+        <ListRow
+          icon="speed"
+          hue="orange"
+          title={tr("Who is faster")}
+          about={tr("Every right answer makes your panda faster")}
+          onPress={() => challenge(false)}
+        />
+        <ListRow
+          icon="check-circle"
+          hue="green"
+          title={tr("Who knows more")}
+          about={tr("The most right answers win: take your time")}
+          onPress={() => challenge(true)}
+        />
+      </Group>
       <Group title={tr("Cheer")}>
         {Object.entries(cheers()).map(([kind, { text, icon, hue }]) => (
           <ListRow

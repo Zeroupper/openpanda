@@ -551,5 +551,14 @@
   "Accept the rematch": "Aceptar la revancha",
   "A race: every right answer makes your panda faster": "Una carrera: cada respuesta correcta hace más rápido a tu panda",
   "At the finish in {0} s. Can you beat that?": "En la meta en {0} s. ¿Puedes superarlo?",
-  "You": "Tú"
+  "You": "Tú",
+  "Who is faster": "Quién es más rápido",
+  "Every right answer makes your panda faster": "Cada respuesta correcta hace más rápido a tu panda",
+  "Who knows more": "Quién sabe más",
+  "The most right answers win: take your time": "Gana quien más acierte: tómate tu tiempo",
+  "Every right answer helps your panda win": "Cada respuesta correcta ayuda a ganar a tu panda",
+  "{0} of {1} correct. Can you beat that?": "{0} de {1} correctas. ¿Puedes superarlo?",
+  "It starts as soon as you are both here. Every right answer makes your panda jump forward!": "Empieza en cuanto estéis los dos aquí. ¡Con cada respuesta correcta tu panda salta hacia delante!",
+  "All answered! {0} is still playing…": "¡Todo respondido! {0} sigue jugando…",
+  "All answered! Now it is up to {0}.": "¡Todo respondido! Ahora le toca a {0}."
 }

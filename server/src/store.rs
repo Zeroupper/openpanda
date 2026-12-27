@@ -121,6 +121,14 @@ const PHONES: &str = "
   COMMIT;
 ";
 
+/// Whether the most right answers win, and not the fastest.
+const BY_RIGHT: &str = "
+  BEGIN;
+  ALTER TABLE challenges ADD COLUMN by_right INTEGER NOT NULL DEFAULT 0;
+  PRAGMA user_version = 5;
+  COMMIT;
+";
+
 /// Time for 3, 2, 1.
 const COUNTDOWN: i64 = 4000;
 
@@ -182,6 +190,8 @@ pub struct Challenge {
     course: String,
     cards: String,
     total: u32,
+    /// Whether the most right answers win, and not the fastest.
+    by_right: bool,
     accepted: bool,
     /// How many questions each has answered, and how many of them right.
     my_done: u32,
@@ -222,10 +232,14 @@ pub struct Score {
 }
 
 #[derive(Deserialize)]
+#[serde(rename_all = "camelCase")]
 pub struct NewChallenge {
     pub course: String,
     pub cards: String,
     pub total: u32,
+    /// Older apps do not send it.
+    #[serde(default)]
+    pub by_right: bool,
 }
 
 #[derive(Deserialize)]
@@ -312,7 +326,7 @@ impl Store {
         db.set_prepared_statement_cache_capacity(64);
         db.execute_batch(TABLES)?;
         let version: usize = db.query_row("PRAGMA user_version", [], |r| r.get(0))?;
-        for step in [LIVE_CHALLENGES, LOOKS, RACES, PHONES].iter().skip(version) {
+        for step in [LIVE_CHALLENGES, LOOKS, RACES, PHONES, BY_RIGHT].iter().skip(version) {
             db.execute_batch(step)?;
         }
         // From the time, so that it also goes up over a restart.
@@ -550,14 +564,14 @@ impl Store {
         }
         self.must_be_friends(me, friend)?;
         // Both ask at the same time: one race for the two of them.
-        let sql = "SELECT 1 FROM challenges WHERE who = ?2 AND whom = ?1 AND course = ?3 AND at > ?4
+        let sql = "SELECT 1 FROM challenges WHERE who = ?2 AND whom = ?1 AND course = ?3 AND at > ?4 AND by_right = ?5
                    AND who_start + whom_start + who_done + whom_done = 0";
-        if self.one::<i64>(sql, params![me, friend, c.course, now() - CHALLENGES_LAST])?.is_some() {
+        if self.one::<i64>(sql, params![me, friend, c.course, now() - CHALLENGES_LAST, c.by_right])?.is_some() {
             return Ok(vec![]);
         }
         // Sent again because the first answer got lost.
-        let sql = "SELECT 1 FROM challenges WHERE who = ? AND whom = ? AND cards = ? AND whom_done < total";
-        if self.one::<i64>(sql, params![me, friend, c.cards])?.is_some() {
+        let sql = "SELECT 1 FROM challenges WHERE who = ? AND whom = ? AND cards = ? AND by_right = ? AND whom_done < total";
+        if self.one::<i64>(sql, params![me, friend, c.cards, c.by_right])?.is_some() {
             return Ok(vec![]);
         }
         let sql = "SELECT COUNT(*) FROM challenges WHERE who = ? AND whom = ? AND whom_done < total";
@@ -565,9 +579,9 @@ impl Store {
             return Err(No::TooMany);
         }
         self.run(
-            "INSERT INTO challenges (who, whom, course, cards, total, who_right, whom_right, at)
-             VALUES (?, ?, ?, ?, ?, 0, 0, ?)",
-            params![me, friend, c.course, c.cards, c.total, now()],
+            "INSERT INTO challenges (who, whom, course, cards, total, by_right, who_right, whom_right, at)
+             VALUES (?, ?, ?, ?, ?, ?, 0, 0, ?)",
+            params![me, friend, c.course, c.cards, c.total, c.by_right, now()],
         )?;
         Ok(vec![friend])
     }
@@ -702,7 +716,7 @@ impl Store {
                         IIF(who = ?1, who_done, whom_done), IIF(who = ?1, who_right, whom_right),
                         IIF(who = ?1, whom_done, who_done), IIF(who = ?1, whom_right, who_right),
                         IIF(who = ?1, who_start, whom_start), IIF(who = ?1, whom_start, who_start),
-                        IIF(who = ?1, who_run, whom_run), IIF(who = ?1, whom_run, who_run), at
+                        IIF(who = ?1, who_run, whom_run), IIF(who = ?1, whom_run, who_run), at, by_right
                  FROM challenges WHERE (who = ?1 OR whom = ?1) AND at > ?2
                  ORDER BY who_done = total AND whom_done = total, at DESC, id DESC LIMIT 100",
                 [me, now() - CHALLENGES_LAST],
@@ -724,6 +738,7 @@ impl Store {
                         my_run: r.get(13)?,
                         friend_run: r.get(14)?,
                         at: r.get(15)?,
+                        by_right: r.get(16)?,
                     })
                 },
             )?,
@@ -751,8 +766,12 @@ mod tests {
         store.befriend(b, &tag(store, a).to_uppercase().replace('#', "-")).unwrap();
     }
 
-    const ROUND: fn() -> NewChallenge =
-        || NewChallenge { course: "english".into(), cards: ["7:en_hu"; 10].join(","), total: 10 };
+    const ROUND: fn() -> NewChallenge = || NewChallenge {
+        course: "english".into(),
+        cards: ["7:en_hu"; 10].join(","),
+        total: 10,
+        by_right: false,
+    };
 
     #[test]
     fn friends_only_after_both_said_yes() {
@@ -874,6 +893,19 @@ mod tests {
         s.start_race(&[anna, bo], ids[1]).unwrap();
         assert_eq!(starts(ids[1]).0, mine);
         assert!(starts(ids[1]).1 > 0);
+    }
+
+    #[test]
+    fn a_challenge_by_right_answers_is_one_of_its_own() {
+        let (s, anna, bo) = store_of(["Anna", "Bo"]);
+        befriend(&s, anna, bo);
+        s.challenge(anna, bo, &ROUND()).unwrap();
+        s.challenge(bo, anna, &NewChallenge { by_right: true, ..ROUND() }).unwrap();
+        s.challenge(anna, bo, &NewChallenge { by_right: true, ..ROUND() }).unwrap(); // Asked at the same time.
+        let kinds: Vec<_> = s.view(anna).unwrap().challenges.iter().map(|c| (c.mine, c.by_right)).collect();
+        assert_eq!(kinds, [(false, true), (true, false)]);
+        let old: NewChallenge = serde_json::from_str(r#"{"course":"a","cards":"b","total":1}"#).unwrap();
+        assert!(!old.by_right);
     }
 
     #[test]

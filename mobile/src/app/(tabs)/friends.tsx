@@ -5,11 +5,12 @@ import { cheers, FriendSheet } from "../../components/friend-sheet";
 import { PandaPicture } from "../../components/panda-picture";
 import { useRequest } from "../../components/use-request";
 import { readLook } from "../../core/look";
-import { finishMs, leadOf, readRun, seconds } from "../../core/race";
+import { finishMs, isByTime, leadOf, readRun, seconds } from "../../core/race";
 import { inviteLink, type Person, type View } from "../../data/friends-server";
 import { tr } from "../../languages/tr";
 import { myLook, useApp } from "../../state/app";
 import {
+  aboutChallenge,
   current,
   join,
   nameOf,
@@ -186,9 +187,11 @@ function OpenChallenges({ view }: { view: View }) {
           hue="orange"
           title={tr(c.mine ? "Your challenge to {0}" : "{0} challenges you", nameOf(view, c))}
           about={
-            c.friendStart && c.friendDone === c.total
-              ? tr("At the finish in {0} s. Can you beat that?", timeOf(c.friendRun))
-              : tr("A race: every right answer makes your panda faster")
+            !c.friendStart || c.friendDone < c.total
+              ? aboutChallenge(c)
+              : c.byRight
+                ? tr("{0} of {1} correct. Can you beat that?", c.friendRight, c.total)
+                : tr("At the finish in {0} s. Can you beat that?", timeOf(c.friendRun))
           }
           onPress={() => router.push({ pathname: "/challenge", params: { id: c.id } })}
         />
@@ -319,7 +322,7 @@ function Results({ view }: { view: View }) {
         const isOpen = c.friendDone < c.total;
         const lead = leadOf(c);
         const [mine, theirs] =
-          c.myStart && c.friendStart
+          isByTime(c)
             ? [timeOf(c.myRun), `${timeOf(c.friendRun)} s`]
             : [c.myRight, c.friendRight];
         return (

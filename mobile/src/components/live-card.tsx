@@ -6,7 +6,7 @@ import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { readLook } from "../core/look";
 import type { FriendsServer, View as Everything } from "../data/friends-server";
 import { tr } from "../languages/tr";
-import { friendOf, nameOf, useFriends, withServer } from "../state/friends";
+import { aboutChallenge, friendOf, nameOf, useFriends, withServer } from "../state/friends";
 import { Button } from "../ui/button";
 import { Fill, Row } from "../ui/card";
 import { ErrorBox } from "../ui/feedback";
@@ -66,7 +66,7 @@ function newsIn(view: Everything): News[] {
             ...shared,
             key: `challenge ${c.id}`,
             title: tr("{0} challenges you", name),
-            about: tr("A race: every right answer makes your panda faster"),
+            about: aboutChallenge(c),
             yes: accept,
             no: reject,
             reject: (server) => server.dropChallenge(c.id),

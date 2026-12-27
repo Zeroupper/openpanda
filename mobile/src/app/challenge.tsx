@@ -10,11 +10,11 @@ import { RaceTrack } from "../components/race-track";
 import { usePassed } from "../components/use-passed";
 import { useRequest } from "../components/use-request";
 import { readLook, type Look } from "../core/look";
-import { finishMs, readRun, seconds } from "../core/race";
+import { finishMs, isByTime, readRun, seconds } from "../core/race";
 import type { Challenge } from "../data/friends-server";
 import { tr } from "../languages/tr";
 import { finishExercise } from "../state/exercise";
-import { challengeTasks, friendOf, startChallenge, useFriends, withServer } from "../state/friends";
+import { challengeTasks, friendOf, play, startChallenge, useFriends, withAnswered, withServer } from "../state/friends";
 import { Button } from "../ui/button";
 import { ErrorBox } from "../ui/feedback";
 import { Bottom, Screen } from "../ui/screen";
@@ -64,13 +64,13 @@ type Props = {
 const readyEveryMs = 5000;
 const streakAfterMs = 3500;
 
-/** Both run while they answer the same questions, and every right answer makes
- * them faster. A friend who ran before runs again as they did then. */
+/** Both answer the same questions, and every right answer makes their panda run
+ * faster, or jump forward when only the right answers count. A friend who ran before runs again as they did then. */
 function Match({ challenge, name, look, isOnline, isOver }: Props) {
-  const { id, total, myStart, friendStart, friendDone, friendRun } = challenge;
+  const { id, total, byRight, myStart, friendStart, friendDone, friendRun } = challenge;
   const ahead = useFriends((s) => s.ahead);
   // What was answered before leaving stays answered.
-  const [from] = useState(challenge);
+  const [from] = useState(() => withAnswered(challenge));
   const [tasks] = useState(() => challengeTasks(from).tasks.slice(from.myDone));
   const [score, setScore] = useState({ done: from.myDone, right: from.myRight, run: from.myRun });
   const sending = useRequest();
@@ -83,11 +83,13 @@ function Match({ challenge, name, look, isOnline, isOver }: Props) {
   const friendAt = friendStart && myStart ? Math.max(friendStart, myStart) + ahead : undefined;
   const isFriendDone = friendDone === total;
   const hasStarted = usePassed(startAt);
-  const amHome = usePassed(startAt && startAt + myMs) || !myStart;
+  const [hasAnsweredAll, setHasAnsweredAll] = useState(from.myDone === total);
+  const hasRunAll = usePassed(startAt && startAt + myMs) || !myStart;
+  const amHome = byRight ? hasAnsweredAll : hasRunAll;
   const hasArrived = usePassed(friendAt && friendAt + friendMs);
   // Without a word from them, answers may still be on their way. In an app from
   // before there were races, nobody runs.
-  const isFriendHome = isFriendDone && (hasArrived || !friendAt);
+  const isFriendHome = isFriendDone && (byRight || hasArrived || !friendAt);
   useConfirmLeave(!isWaiting && !amHome && !isOver);
 
   // Not while the streak of the last race is on top.
@@ -106,7 +108,7 @@ function Match({ challenge, name, look, isOnline, isOver }: Props) {
   }, [canStart, id]);
 
   const send = (played: typeof score) =>
-    sending.run(() => withServer((server) => server.play(id, played)), () => {});
+    sending.run(() => play(id, played), () => {});
 
   function answered(isRight: boolean) {
     const at = Date.now() - (startAt ?? 0);
@@ -166,7 +168,9 @@ function Match({ challenge, name, look, isOnline, isOver }: Props) {
         {isOnline && <ActivityIndicator size="large" />}
         <Text variant="large" center>
           {isOnline
-            ? tr("The race starts as soon as you are both here. Every right answer makes your panda faster!")
+            ? byRight
+              ? tr("It starts as soon as you are both here. Every right answer makes your panda jump forward!")
+              : tr("The race starts as soon as you are both here. Every right answer makes your panda faster!")
             : tr("{0} is not in the app right now. You can race first, and your friend later.", name)}
         </Text>
         {starting.error && <ErrorBox message={starting.error} />}
@@ -189,12 +193,14 @@ function Match({ challenge, name, look, isOnline, isOver }: Props) {
       top={
         startAt && (
           <RaceTrack
+            jumps={byRight ? total : undefined}
             runners={[
               {
                 name,
                 look,
                 run: friendRun,
-                startAt: friendAt,
+                // Nothing to wait for at the end: it shows how far they are.
+                startAt: byRight && isDone && friendStart ? friendStart + ahead : friendAt,
                 pose: friendAt ? "waving" : "sleepy",
               },
               { name: tr("You"), run: score.run, startAt },
@@ -205,7 +211,13 @@ function Match({ challenge, name, look, isOnline, isOver }: Props) {
     >
       {!isDone ? (
         <View style={{ flex: 1, gap: 14 }}>
-          {hasStarted && <RaceQuestions tasks={tasks} onAnswered={answered} />}
+          {hasStarted && (
+            <RaceQuestions
+              tasks={tasks}
+              onAnswered={answered}
+              onEnd={() => setHasAnsweredAll(true)}
+            />
+          )}
           <Countdown startAt={startAt ?? 0} />
         </View>
       ) : (
@@ -216,7 +228,7 @@ function Match({ challenge, name, look, isOnline, isOver }: Props) {
           right={score.right}
           ms={[myMs, friendMs]}
           isFriendHome={isFriendHome}
-          isFriendRunning={friendAt !== undefined && !hasArrived}
+          isFriendRunning={byRight ? friendStart > 0 : friendAt !== undefined && !hasArrived}
         />
       )}
       {isDone && (
@@ -231,7 +243,7 @@ function Match({ challenge, name, look, isOnline, isOver }: Props) {
               />
             </>
           )}
-          {isFriendHome && !isOver && <Rematch friend={challenge.friend} />}
+          {isFriendHome && !isOver && <Rematch {...challenge} />}
           <Button kind="outlined" label={tr("Finish")} onPress={leave} />
         </Bottom>
       )}
@@ -256,9 +268,13 @@ function Result(props: ResultProps) {
     return (
       <>
         <Text variant="heading" center>
-          {isFriendRunning
-            ? tr("You are at the finish! {0} is still running…", name)
-            : tr("You are at the finish! Now it is up to {0}.", name)}
+          {challenge.byRight
+            ? isFriendRunning
+              ? tr("All answered! {0} is still playing…", name)
+              : tr("All answered! Now it is up to {0}.", name)
+            : isFriendRunning
+              ? tr("You are at the finish! {0} is still running…", name)
+              : tr("You are at the finish! Now it is up to {0}.", name)}
         </Text>
         <Text variant="large" center>
           {tr("{0} of {1} correct", right, total)}
@@ -266,7 +282,7 @@ function Result(props: ResultProps) {
       </>
     );
   }
-  const isRace = challenge.myStart > 0 && challenge.friendStart > 0;
+  const isRace = isByTime(challenge);
   const lead = isRace ? theirs - mine : right - friendRight;
   return (
     <>
@@ -302,10 +318,12 @@ const Score = ({ name, right, total, ms }: ScoreProps) => (
 );
 
 /** Also takes the one the friend asks for. */
-function Rematch({ friend }: { friend: number }) {
+function Rematch({ friend, byRight }: Pick<Challenge, "friend" | "byRight">) {
   const request = useRequest();
   const theirs = useFriends((s) =>
-    s.view?.challenges.find((c) => c.friend === friend && !c.mine && !c.myStart && !c.myDone),
+    s.view?.challenges.find(
+      (c) => c.friend === friend && c.byRight === byRight && !c.mine && !c.myStart && !c.myDone,
+    ),
   );
   const open = (id: number) => router.setParams({ id: String(id) });
   return (
@@ -315,7 +333,7 @@ function Rematch({ friend }: { friend: number }) {
         icon="replay"
         label={theirs ? tr("Accept the rematch") : tr("Rematch")}
         busy={request.busy}
-        onPress={() => (theirs ? open(theirs.id) : request.run(() => startChallenge(friend), open))}
+        onPress={() => (theirs ? open(theirs.id) : request.run(() => startChallenge(friend, byRight), open))}
       />
     </>
   );

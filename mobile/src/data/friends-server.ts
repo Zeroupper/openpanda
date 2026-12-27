@@ -30,6 +30,8 @@ export type Challenge = {
   course: string;
   cards: string;
   total: number;
+  /** Whether the most right answers win, and not the fastest. */
+  byRight: boolean;
   accepted: boolean;
   /** How many questions each has answered, and how many of them right. */
   myDone: number;
@@ -60,7 +62,8 @@ export type View = {
 };
 
 export type Score = { streak: number; points: number; week: string; day: string; look: string };
-export type NewChallenge = { course: string; cards: string; total: number };
+export type Played = { done: number; right: number; run: string };
+export type NewChallenge = { course: string; cards: string; total: number; byRight: boolean };
 
 /** The profile is gone, or has moved to another phone. */
 export class SignedOut extends ShownError {}
@@ -144,7 +147,7 @@ export const friendsServer = (token: string) => ({
   /** Together starts when the friend is ready too, or has run already. */
   start: (id: number, ready: "together" | "alone" | "no") =>
     act(token, `/challenges/${id}/start`, { ready }),
-  play: (id: number, score: { done: number; right: number; run: string }) =>
+  play: (id: number, score: Played) =>
     act(token, `/challenges/${id}`, score),
   dropChallenge: (id: number) => act(token, `/challenges/${id}`, undefined, "DELETE"),
   deleteProfile: () => call("/profile", { token, method: "DELETE" }),

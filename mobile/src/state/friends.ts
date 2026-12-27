@@ -19,6 +19,7 @@ import {
   type Challenge,
   type Friend,
   type FriendsServer,
+  type Played,
   type Score,
   type View,
 } from "../data/friends-server";
@@ -58,6 +59,10 @@ export const waiting = (view?: View) => (view?.asking.length ?? 0) + openChallen
 
 export const friendOf = (view: View, { friend }: Challenge) =>
   view.friends.find((f) => f.id === friend);
+export const aboutChallenge = ({ byRight }: Challenge) =>
+  byRight
+    ? tr("The most right answers win: take your time")
+    : tr("A race: every right answer makes your panda faster");
 export const nameOf = (view: View, c: Challenge) => friendOf(view, c)?.name ?? "?";
 
 const lastPractisedAt = (db: SQLiteDatabase) =>
@@ -258,14 +263,30 @@ export async function leaveFriends() {
 }
 
 /** Invites the friend to one, or takes what they just invited me to. Returns its id. */
-export async function startChallenge(friend: number): Promise<number> {
+export async function startChallenge(friend: number, byRight: boolean): Promise<number> {
   const course = useApp.getState().course.id;
   const { cards, tasks } = challengeTasks();
-  await withServer((server) => server.challenge(friend, { course, cards, total: tasks.length }));
-  const all = useFriends.getState().view?.challenges.filter((c) => c.friend === friend) ?? [];
+  const total = tasks.length;
+  await withServer((server) => server.challenge(friend, { course, cards, total, byRight }));
+  const { view } = useFriends.getState();
+  const all = view?.challenges.filter((c) => c.friend === friend && c.byRight === byRight) ?? [];
   const made = all.find((c) => c.mine && c.cards === cards) ?? all.find(isUntouched);
   if (!made) throw new Error("The new challenge did not come back");
   return made.id;
+}
+
+/** What I answered since the app was opened: the server may not know all of it yet. */
+const answered = new Map<number, Played>();
+
+export function play(id: number, played: Played) {
+  answered.set(id, played);
+  return withServer((server) => server.play(id, played));
+}
+
+export function withAnswered(c: Challenge): Challenge {
+  const mine = answered.get(c.id);
+  if (!mine || mine.done <= c.myDone) return c;
+  return { ...c, myDone: mine.done, myRight: mine.right, myRun: mine.run };
 }
 
 /** Asked by the friend, and nobody has begun. */
