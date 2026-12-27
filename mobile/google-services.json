@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "61540970308",
+    "project_id": "openpanda-97d71",
+    "storage_bucket": "openpanda-97d71.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:61540970308:android:eec5071a45537d03db3111",
+        "android_client_info": {
+          "package_name": "io.github.zeroupper.openpanda"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC5OhQVn7vWfj2VJjUrQwX-c1cVURTbV8w"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

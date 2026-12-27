@@ -3,7 +3,7 @@
     "name": "OpenPanda",
     "slug": "openpanda",
     "scheme": "openpanda",
-    "version": "3.0.1",
+    "version": "3.1.0",
     "runtimeVersion": {
       "policy": "fingerprint"
     },
@@ -12,19 +12,21 @@
     "userInterfaceStyle": "automatic",
     "ios": {
       "bundleIdentifier": "io.github.zeroupper.openpanda",
-      "supportsTablet": true,
+      "supportsTablet": false,
       "infoPlist": {
         "NSSpeechRecognitionUsageDescription": "OpenPanda turns what you say into text to check it.",
-        "NSMicrophoneUsageDescription": "OpenPanda listens when you practise speaking or dictate an answer."
+        "NSMicrophoneUsageDescription": "OpenPanda listens when you practise speaking or dictate an answer.",
+        "NSPhotoLibraryUsageDescription": "OpenPanda does not open your photos. The part that saves your progress to a file could."
+      },
+      "buildNumber": "3",
+      "config": {
+        "usesNonExemptEncryption": false
       }
     },
     "android": {
       "package": "io.github.zeroupper.openpanda",
-      "versionCode": 13,
+      "versionCode": 14,
       "blockedPermissions": [
-        "android.permission.SYSTEM_ALERT_WINDOW",
-        "android.permission.READ_EXTERNAL_STORAGE",
-        "android.permission.WRITE_EXTERNAL_STORAGE",
         "android.permission.SYSTEM_ALERT_WINDOW",
         "android.permission.READ_EXTERNAL_STORAGE",
         "android.permission.WRITE_EXTERNAL_STORAGE"
@@ -37,7 +39,8 @@
       "permissions": [
         "android.permission.MODIFY_AUDIO_SETTINGS",
         "android.permission.RECORD_AUDIO"
-      ]
+      ],
+      "googleServicesFile": "./google-services.json"
     },
     "experiments": {
       "reactCompiler": true,
@@ -53,7 +56,7 @@
       [
         "expo-audio",
         {
-          "microphonePermission": false,
+          "microphonePermission": "OpenPanda listens when you practise speaking or dictate an answer.",
           "recordAudioAndroid": false,
           "enableBackgroundPlayback": false
         }
@@ -70,7 +73,7 @@
         {
           "icon": "./assets/notification.png",
           "color": "#ffc52e",
-          "enableRemoteNotifications": false
+          "mode": "production"
         }
       ],
       [
