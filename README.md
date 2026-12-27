@@ -23,7 +23,7 @@ Free, without an API key:
 - **Grammar lessons** with exercises
 - **Speaking practice**: say a sentence and see which words were understood
 - **A level check, a weekly plan and a daily streak**
-- **Friends**, if you want: compare your week, cheer and challenge each other. No
+- **Friends**, if you want: compare your week, cheer and race each other live. No
   login, just a nickname
 
 With the AI tutor, on your own key:

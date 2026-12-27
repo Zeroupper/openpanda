@@ -1,0 +1,80 @@
+import * as Haptics from "expo-haptics";
+import { useEffect, useRef, useState } from "react";
+import type { ChoiceTask } from "../core/task";
+import { playVerdict } from "../device/sounds";
+import { tr } from "../languages/tr";
+import { logAnswer } from "../state/app";
+import { Text } from "../ui/text";
+import { ChoiceQuestion } from "./choice-question";
+
+/** Until the next question. A wrong answer costs the time to see the right one. */
+const wait = { right: 450, wrong: 2000 };
+
+type Props = { tasks: ChoiceTask[]; onAnswered: (isRight: boolean) => void };
+
+/** One question after the other, without a button in between. */
+export function RaceQuestions({ tasks, onAnswered }: Props) {
+  const [index, setIndex] = useState(0);
+  const [chosen, setChosen] = useState<number>();
+  /** A second tap can come before the screen has changed. */
+  const answered = useRef(-1);
+  const task = tasks.at(index);
+  const isRight = chosen === task?.correctIndex;
+
+  useEffect(() => {
+    if (chosen === undefined) return;
+    const timer = setTimeout(
+      () => {
+        setChosen(undefined);
+        setIndex(index + 1);
+      },
+      isRight ? wait.right : wait.wrong,
+    );
+    return () => clearTimeout(timer);
+  }, [chosen, index, isRight]);
+
+  if (!task) {
+    return (
+      <Text variant="heading" center>
+        {tr("All answered! Run!")}
+      </Text>
+    );
+  }
+  const { question, options, correctIndex, topic, item, explanation, instruction } = task;
+
+  function choose(option: number) {
+    if (answered.current === index) return;
+    answered.current = index;
+    const right = option === correctIndex;
+    setChosen(option);
+    playVerdict(right);
+    Haptics.impactAsync(Haptics.ImpactFeedbackStyle[right ? "Light" : "Heavy"]);
+    logAnswer({
+      skill: "words",
+      topic,
+      item,
+      note: explanation,
+      question,
+      given: options[option],
+      correct: options[correctIndex],
+      right,
+      firstTry: true,
+    });
+    onAnswered(right);
+  }
+
+  return (
+    <>
+      <Text variant="small">{instruction}</Text>
+      <ChoiceQuestion
+        key={index}
+        question={question}
+        options={options}
+        correctIndex={correctIndex}
+        chosen={chosen}
+        onChoose={choose}
+        isSecret
+      />
+    </>
+  );
+}

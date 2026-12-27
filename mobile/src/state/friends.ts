@@ -30,12 +30,15 @@ import { tr } from "../languages/tr";
 import { myLook, switchCourse, useApp } from "./app";
 import { readCards, wordChoice, writeCards } from "./cards";
 
-const challengeSize = 10;
+/** More than anyone needs to get to the finish. */
+const challengeSize = 15;
 
 type Friends = {
   /** None until the learner wants friends. Nothing is sent before that. */
   profile?: Profile;
   view?: View;
+  /** How far the clock of this phone is ahead of the server. */
+  ahead: number;
   /** My own, as last sent. */
   week?: Score;
   /** Whether another phone has taken the profile over. */
@@ -43,6 +46,7 @@ type Friends = {
 };
 
 export const useFriends = create<Friends>()(() => ({
+  ahead: Infinity,
   profile: profileIsHere() ? loadProfile() : undefined,
 }));
 
@@ -87,9 +91,19 @@ export const current = (friend: Friend, now = Date.now()) => ({
 
 const isMine = (profile: Profile) => useFriends.getState().profile?.token === profile.token;
 
-/** An answer can arrive after a newer one. */
+/** Longer than any answer takes. */
+const clockJumpMs = 60_000;
+
+/** An answer can arrive after a newer one. The quickest one tells the time best,
+ * until someone sets the clock. */
 const show = (view: View) =>
-  useFriends.setState((s) => (s.view && view.version < s.view.version ? s : { view }));
+  useFriends.setState((s) => {
+    const ahead = Date.now() - view.now;
+    return {
+      ahead: Math.abs(ahead - s.ahead) > clockJumpMs ? ahead : Math.min(ahead, s.ahead),
+      view: s.view && view.version < s.view.version ? s.view : view,
+    };
+  });
 
 /** The last action. Each waits for the one before: a late answer would show how
  * everything was before a newer one. */
@@ -184,9 +198,10 @@ async function sendProgress(since: number) {
   if (isMine(profile)) keep({ ...profile, uploadedAt });
 }
 
-function keep(profile: Profile, view = useFriends.getState().view) {
+function keep(profile: Profile, view?: View) {
   saveProfile(profile);
-  useFriends.setState({ profile, view, moved: false });
+  useFriends.setState({ profile, moved: false });
+  if (view) show(view);
 }
 
 export async function join(name: string) {
@@ -232,15 +247,20 @@ export async function leaveFriends() {
   useFriends.setState({ profile: undefined, view: undefined });
 }
 
-/** Invites the friend to one. Returns its id. */
+/** Invites the friend to one, or takes what they just invited me to. Returns its id. */
 export async function startChallenge(friend: number): Promise<number> {
   const course = useApp.getState().course.id;
   const { cards, tasks } = challengeTasks();
   await withServer((server) => server.challenge(friend, { course, cards, total: tasks.length }));
-  const made = useFriends.getState().view?.challenges.find((c) => c.mine && c.cards === cards);
+  const all = useFriends.getState().view?.challenges.filter((c) => c.friend === friend) ?? [];
+  const made = all.find((c) => c.mine && c.cards === cards) ?? all.find(isUntouched);
   if (!made) throw new Error("The new challenge did not come back");
   return made.id;
 }
+
+/** Asked by the friend, and nobody has begun. */
+export const isUntouched = (c: Challenge) =>
+  !c.mine && !c.myStart && !c.friendStart && !c.myDone && !c.friendDone;
 
 /** The questions of a challenge: the same as the friend had, if we learn the same
  * language. Otherwise as many of my own. */

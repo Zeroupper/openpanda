@@ -36,6 +36,12 @@ export type Challenge = {
   myRight: number;
   friendDone: number;
   friendRight: number;
+  /** When each ran off, on the clock of the server, or 0. */
+  myStart: number;
+  friendStart: number;
+  /** For `readRun`. */
+  myRun: string;
+  friendRun: string;
   at: number;
 };
 
@@ -43,6 +49,8 @@ export type Challenge = {
 export type View = {
   /** A higher one is newer. */
   version: number;
+  /** The time on the server. */
+  now: number;
   me: Person;
   friends: Friend[];
   asking: Person[];
@@ -126,8 +134,10 @@ export const friendsServer = (token: string) => ({
   block: (id: number) => act(token, `/friends/${id}/block`),
   cheer: (id: number, kind: Cheer) => act(token, `/friends/${id}/cheer`, { kind }),
   challenge: (id: number, round: NewChallenge) => act(token, `/friends/${id}/challenge`, round),
-  accept: (id: number) => act(token, `/challenges/${id}/accept`),
-  play: (id: number, score: { done: number; right: number }) =>
+  /** Together starts when the friend is ready too, or has run already. */
+  start: (id: number, ready: "together" | "alone" | "no") =>
+    act(token, `/challenges/${id}/start`, { ready }),
+  play: (id: number, score: { done: number; right: number; run: string }) =>
     act(token, `/challenges/${id}`, score),
   dropChallenge: (id: number) => act(token, `/challenges/${id}`, undefined, "DELETE"),
   deleteProfile: () => call("/profile", { token, method: "DELETE" }),

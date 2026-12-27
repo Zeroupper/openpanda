@@ -8,6 +8,7 @@ import {
   Body,
   canvas,
   Eyes,
+  Foot,
   Head,
   Held,
   OnHead,
@@ -106,15 +107,27 @@ const moves: Record<Pose, Moves> = {
     leftArm: clap,
     rightArm: clap,
   },
+  running: {
+    y: (t) => -9 * Math.abs(Math.sin(2 * Math.PI * 4 * t)),
+    stretch: wave(8, 0.03, 1),
+    leftArm: wave(4, 50, 30),
+    rightArm: wave(4, -50, 30),
+  },
 };
+
+/** Of a run, in one cycle. */
+const strides = 4;
+const stride = wave(strides, 1);
 
 const samples = Array.from({ length: 121 }, (_, i) => i / 120);
 
+type Clock = Animated.AnimatedInterpolation<number>;
+
 /** The native side only knows straight lines, so a motion becomes many short
  * ones. */
-const along = (clock: Animated.Value, motion: Motion) =>
+const along = (clock: Clock, motion: Motion) =>
   clock.interpolate({ inputRange: samples, outputRange: samples.map(motion) });
-const turning = (clock: Animated.Value, motion: Motion) =>
+const turning = (clock: Clock, motion: Motion) =>
   clock.interpolate({ inputRange: samples, outputRange: samples.map((t) => `${motion(t)}deg`) });
 
 function useClock(pose: Pose, playing: boolean) {
@@ -152,15 +165,19 @@ type Props = {
   look?: Look;
   size: number;
   playing: boolean;
+  /** Moves it instead of the time: goes from 0 to 1 again and again. */
+  clock?: Clock;
 };
 
 /** A little panda, drawn in layers that each move on their own. */
-export function Mascot({ pose, look: theirs, size, playing }: Props) {
-  const clock = useClock(pose, playing);
+export function Mascot({ pose, look: theirs, size, playing, clock: given }: Props) {
+  const own = useClock(pose, playing && !given);
+  const clock = given ?? own;
   const mine = useApp(myLook);
   const look = theirs ?? mine;
   const fur = useFur(look);
   const { wide, tall } = shape(look);
+  const isRunning = pose === "running";
   const sideways = pose === "falling" || pose === "flat";
   const move = moves[pose];
   const unit = size / canvas;
@@ -189,6 +206,7 @@ export function Mascot({ pose, look: theirs, size, playing }: Props) {
             transformOrigin: origin(100, ground),
             transform: [
               { scale: sideways ? 1 : tall },
+              { rotate: isRunning ? "9deg" : "0deg" },
               { translateY: along(clock, (t) => unit * move.y(t)) },
               { scaleX: along(clock, (t) => 2 - move.stretch(t)) },
               { scaleY: along(clock, move.stretch) },
@@ -219,8 +237,28 @@ export function Mascot({ pose, look: theirs, size, playing }: Props) {
         ) : (
           <>
             <Layer style={{ transform: [{ scaleX: wide }] }}>
-              <Body look={look} fur={fur} />
+              <Body look={look} fur={fur} hasFeet={!isRunning} />
             </Layer>
+            {isRunning &&
+              [-1, 1].map((side) => (
+                <Layer
+                  key={side}
+                  style={{
+                    transform: [
+                      { scaleX: wide },
+                      { translateX: along(clock, (t) => unit * 16 * side * stride(t)) },
+                      {
+                        translateY: along(
+                          clock,
+                          (t) => unit * -16 * Math.max(0, side * stride(t + 1 / 4 / strides)),
+                        ),
+                      },
+                    ],
+                  }}
+                >
+                  <Foot side={side} fur={fur} />
+                </Layer>
+              ))}
             <View style={[StyleSheet.absoluteFill, { transform: [{ translateY: unit * headY }] }]}>
               <Layer>
                 <Head pose={pose} fur={fur} beard={look.beard} />

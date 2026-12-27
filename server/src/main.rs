@@ -21,7 +21,7 @@ use std::{
     env,
     net::{IpAddr, Ipv4Addr, Ipv6Addr},
     sync::{Arc, Mutex, MutexGuard},
-    time::Duration,
+    time::{Duration, Instant},
 };
 use store::{NewChallenge, No, Progress, Score, Store, View, read_tag};
 use tokio::{
@@ -36,12 +36,16 @@ const UPLOADS_AT_ONCE: usize = 12;
 const UPLOAD_LASTS: Duration = Duration::from_secs(60);
 /// How often an open app has to show that it is still there.
 const BEAT: Duration = Duration::from_secs(25);
+/// The app says it every 5 seconds.
+const READY_LASTS: Duration = Duration::from_secs(12);
 const SEND_LASTS: Duration = Duration::from_secs(10);
 
 struct Server {
     store: Mutex<Store>,
     /// Who has the app open. Woken when something they see has changed.
     live: Mutex<HashMap<i64, Arc<Notify>>>,
+    /// Who waits at the start of which race, and when they last said so.
+    ready: Mutex<HashMap<i64, (i64, Instant)>>,
     uploads: Semaphore,
     calls: Limit,
     /// Of what makes or opens a profile.
@@ -58,6 +62,10 @@ impl Server {
     /// Never while waiting for the store: that is always locked first.
     fn live(&self) -> MutexGuard<'_, HashMap<i64, Arc<Notify>>> {
         self.live.lock().expect("a panic ends the server")
+    }
+    /// Also only after the store.
+    fn ready(&self) -> MutexGuard<'_, HashMap<i64, (i64, Instant)>> {
+        self.ready.lock().expect("a panic ends the server")
     }
     fn wake(&self, users: &[i64]) {
         let live = self.live();
@@ -173,6 +181,19 @@ struct Cheer {
     kind: String,
 }
 
+/// `No` when leaving the start again.
+#[derive(Deserialize)]
+#[serde(rename_all = "lowercase")]
+enum Ready {
+    Together,
+    Alone,
+    No,
+}
+#[derive(Deserialize)]
+struct Start {
+    ready: Ready,
+}
+
 #[derive(Serialize)]
 struct Opened {
     token: String,
@@ -252,6 +273,34 @@ async fn play(State(app): App, Me(me): Me, Path(id): Path<i64>, Json(p): Json<Pr
     act(&app, me, |s| s.play_challenge(me, id, &p))
 }
 
+/// Two who are both ready run off at the same moment.
+async fn start(State(app): App, Me(me): Me, Path(id): Path<i64>, Json(s): Json<Start>) -> Reply<View> {
+    act(&app, me, |store| {
+        let rival = store.rival(me, id)?;
+        let mut ready = app.ready();
+        ready.remove(&me);
+        let runners = match s.ready {
+            Ready::No => return Ok(vec![]),
+            Ready::Alone => vec![me],
+            Ready::Together if store.rival_has_started(me, id)? => vec![me],
+            Ready::Together => match rival.iter().find(|r| {
+                ready.get(r).is_some_and(|(race, at)| *race == id && at.elapsed() < READY_LASTS)
+            }) {
+                Some(rival) => {
+                    ready.remove(rival);
+                    vec![me, *rival]
+                }
+                None => {
+                    ready.insert(me, (id, Instant::now()));
+                    return store.accept_challenge(me, id);
+                }
+            },
+        };
+        store.start_race(&runners, id)?;
+        Ok(rival)
+    })
+}
+
 async fn drop_challenge(State(app): App, Me(me): Me, Path(id): Path<i64>) -> Reply<View> {
     act(&app, me, |s| s.drop_challenge(me, id))
 }
@@ -283,6 +332,7 @@ async fn live(
             let mut live = app.live();
             if live.get(&me).is_some_and(|n| Arc::ptr_eq(n, &news)) {
                 live.remove(&me);
+                app.ready().remove(&me);
             }
         }
         show_online(&app, me);
@@ -379,6 +429,7 @@ async fn main() -> Result<(), Box<dyn std::error::Error>> {
     let app = Arc::new(Server {
         store: Mutex::new(Store::open(&format!("{data}/friends.db"))?),
         live: Mutex::default(),
+        ready: Mutex::default(),
         uploads: Semaphore::new(UPLOADS_AT_ONCE),
         calls: Limit::new(number("CALLS_PER_MINUTE", 300)),
         logins: Limit::new(number("LOGINS_PER_HOUR", 30)),
@@ -410,6 +461,7 @@ async fn main() -> Result<(), Box<dyn std::error::Error>> {
         .route("/friends/{id}/challenge", post(challenge))
         .route("/challenges/{id}", post(play).delete(drop_challenge))
         .route("/challenges/{id}/accept", post(accept))
+        .route("/challenges/{id}/start", post(start))
         .route("/live", get(live))
         .route("/progress", get(saved_courses))
         .route("/progress/{course}", put(save_progress).get(progress))

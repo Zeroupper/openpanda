@@ -1,22 +1,22 @@
-import { Redirect, router, Stack, useLocalSearchParams } from "expo-router";
-import { useEffect, useState } from "react";
+import { Redirect, router, Stack, useIsFocused, useLocalSearchParams } from "expo-router";
+import { useEffect, useEffectEvent, useRef, useState } from "react";
 import { ActivityIndicator, View } from "react-native";
 import { useConfirmLeave } from "../components/confirm";
+import { Countdown } from "../components/countdown";
 import { Mascot } from "../components/mascot";
-import { RoundResult } from "../components/round-result";
-import { TaskRunner } from "../components/task-runner";
-import { PandaPicture } from "../components/panda-picture";
 import type { Pose } from "../components/panda-parts";
+import { RaceQuestions } from "../components/race-questions";
+import { RaceTrack } from "../components/race-track";
+import { usePassed } from "../components/use-passed";
 import { useRequest } from "../components/use-request";
 import { readLook, type Look } from "../core/look";
+import { finishMs, readRun, seconds } from "../core/race";
 import type { Challenge } from "../data/friends-server";
 import { tr } from "../languages/tr";
 import { finishExercise } from "../state/exercise";
 import { challengeTasks, friendOf, startChallenge, useFriends, withServer } from "../state/friends";
 import { Button } from "../ui/button";
-import { Fill, Row } from "../ui/card";
 import { ErrorBox } from "../ui/feedback";
-import { ProgressBar } from "../ui/progress";
 import { Bottom, Screen } from "../ui/screen";
 import { Text } from "../ui/text";
 
@@ -61,40 +61,88 @@ type Props = {
   isOver: boolean;
 };
 
-/** Both answer the same questions, and see how far the other one is. */
+const readyEveryMs = 5000;
+const streakAfterMs = 3500;
+
+/** Both run while they answer the same questions, and every right answer makes
+ * them faster. A friend who ran before runs again as they did then. */
 function Match({ challenge, name, look, isOnline, isOver }: Props) {
-  const { id, mine, accepted, total, friendDone, friendRight } = challenge;
+  const { id, total, myStart, friendStart, friendDone, friendRun } = challenge;
+  const ahead = useFriends((s) => s.ahead);
   // What was answered before leaving stays answered.
   const [from] = useState(challenge);
   const [tasks] = useState(() => challengeTasks(from).tasks.slice(from.myDone));
-  const [isAlone, setIsAlone] = useState(from.myDone > 0);
-  const [score, setScore] = useState({ done: from.myDone, right: from.myRight });
-  const [isPlayed, setIsPlayed] = useState(tasks.length === 0);
+  const [score, setScore] = useState({ done: from.myDone, right: from.myRight, run: from.myRun });
   const sending = useRequest();
-  const rematch = useRequest();
-  const isWaiting = mine && !accepted && !isAlone;
-  useConfirmLeave(!isWaiting && !isPlayed && !isOver);
+  const starting = useRequest();
 
-  const mustAccept = !mine && !accepted;
+  const isWaiting = !myStart && from.myDone < total;
+  const myMs = finishMs(readRun(score.run));
+  const friendMs = finishMs(readRun(friendRun));
+  const startAt = myStart ? myStart + ahead : undefined;
+  const friendAt = friendStart && myStart ? Math.max(friendStart, myStart) + ahead : undefined;
+  const isFriendDone = friendDone === total;
+  const hasStarted = usePassed(startAt);
+  const amHome = usePassed(startAt && startAt + myMs) || !myStart;
+  const hasArrived = usePassed(friendAt && friendAt + friendMs);
+  // Without a word from them, answers may still be on their way. In an app from
+  // before there were races, nobody runs.
+  const isFriendHome = isFriendDone && (hasArrived || !friendAt);
+  useConfirmLeave(!isWaiting && !amHome && !isOver);
+
+  // Not while the streak of the last race is on top.
+  const canStart = useIsFocused() && isWaiting && !isOver;
   useEffect(() => {
-    // Without internet the first answer accepts it too.
-    if (mustAccept) withServer((server) => server.accept(id)).catch(() => {});
-  }, [mustAccept, id]);
+    if (!canStart) return;
+    const say = (ready: "together" | "no") =>
+      withServer((server) => server.start(id, ready)).catch(() => {});
+    say("together");
+    // Again and again: the connection may have been gone for a moment.
+    const timer = setInterval(() => say("together"), readyEveryMs);
+    return () => {
+      clearInterval(timer);
+      say("no");
+    };
+  }, [canStart, id]);
 
   const send = (played: typeof score) =>
     sending.run(() => withServer((server) => server.play(id, played)), () => {});
 
   function answered(isRight: boolean) {
-    const next = { done: score.done + 1, right: score.right + (isRight ? 1 : 0) };
+    const at = Date.now() - (startAt ?? 0);
+    const next = {
+      done: score.done + 1,
+      right: score.right + (isRight ? 1 : 0),
+      run: isRight ? [...readRun(score.run), at].join() : score.run,
+    };
     setScore(next);
     send(next);
   }
 
-  const rival = (
-    <Rival name={name} look={look} done={friendDone} right={friendRight} total={total} />
-  );
+  const [wasHome] = useState(!isWaiting && amHome);
+  const isDone = !isWaiting && amHome;
+  const arrive = useEffectEvent(() => {
+    if (challenge.myDone < total) send({ ...score, done: total });
+  });
+  const counted = useRef(wasHome);
+  const count = useEffectEvent(() => {
+    if (!counted.current) finishExercise("words");
+    counted.current = true;
+  });
+  useEffect(() => {
+    if (!isDone) return;
+    arrive();
+    return () => count();
+  }, [isDone]);
+  // The streak would hide who wins.
+  const isSettled = isDone && (isFriendHome || !friendAt);
+  useEffect(() => {
+    if (!isSettled) return;
+    const timer = setTimeout(() => count(), streakAfterMs);
+    return () => clearTimeout(timer);
+  }, [isSettled]);
 
-  if (isOver && !isPlayed) {
+  if (isOver && !isDone) {
     return (
       <Screen>
         <Pandas look={look} theirs="sad" />
@@ -118,90 +166,135 @@ function Match({ challenge, name, look, isOnline, isOver }: Props) {
         {isOnline && <ActivityIndicator size="large" />}
         <Text variant="large" center>
           {isOnline
-            ? tr("You both start as soon as your friend accepts.")
-            : tr("{0} is not in the app right now. You can play first, and your friend later.", name)}
+            ? tr("The race starts as soon as you are both here. Every right answer makes your panda faster!")
+            : tr("{0} is not in the app right now. You can race first, and your friend later.", name)}
         </Text>
+        {starting.error && <ErrorBox message={starting.error} />}
         <Bottom>
           <Button
             kind={isOnline ? "outlined" : "filled"}
-            label={tr("Play without waiting")}
-            onPress={() => setIsAlone(true)}
+            label={tr("Race without waiting")}
+            busy={starting.busy}
+            onPress={() =>
+              starting.run(() => withServer((server) => server.start(id, "alone")), () => {})
+            }
           />
         </Bottom>
       </Screen>
     );
   }
 
-  if (!isPlayed) {
+  return (
+    <Screen
+      top={
+        startAt && (
+          <RaceTrack
+            runners={[
+              {
+                name,
+                look,
+                run: friendRun,
+                startAt: friendAt,
+                pose: friendAt ? "waving" : "sleepy",
+              },
+              { name: tr("You"), run: score.run, startAt },
+            ]}
+          />
+        )
+      }
+    >
+      {!isDone ? (
+        <View style={{ flex: 1, gap: 14 }}>
+          {hasStarted && <RaceQuestions tasks={tasks} onAnswered={answered} />}
+          <Countdown startAt={startAt ?? 0} />
+        </View>
+      ) : (
+        <Result
+          challenge={challenge}
+          name={name}
+          look={look}
+          ms={[myMs, friendMs]}
+          isFriendHome={isFriendHome}
+          isFriendRunning={friendAt !== undefined && !hasArrived}
+        />
+      )}
+      {isDone && (
+        <Bottom>
+          {sending.error && challenge.myDone < total && !isOver && (
+            <>
+              <ErrorBox message={sending.error} />
+              <Button
+                label={tr("Send again")}
+                busy={sending.busy}
+                onPress={() => send({ ...score, done: total })}
+              />
+            </>
+          )}
+          {isFriendHome && !isOver && <Rematch friend={challenge.friend} />}
+          <Button kind="outlined" label={tr("Finish")} onPress={leave} />
+        </Bottom>
+      )}
+    </Screen>
+  );
+}
+
+type ResultProps = Pick<Props, "challenge" | "name" | "look"> & {
+  /** Mine and the friend's, from the start to the finish. */
+  ms: [number, number];
+  isFriendHome: boolean;
+  isFriendRunning: boolean;
+};
+
+function Result(props: ResultProps) {
+  const { challenge, name, look, isFriendHome, isFriendRunning } = props;
+  const [mine, theirs] = props.ms;
+  if (!isFriendHome) {
     return (
-      <TaskRunner
-        skill="words"
-        tasks={tasks}
-        isTest
-        top={rival}
-        onAnswered={answered}
-        onDone={() => {
-          setIsPlayed(true);
-          finishExercise("words");
-        }}
-      />
+      <Text variant="heading" center>
+        {isFriendRunning
+          ? tr("You are at the finish! {0} is still running…", name)
+          : tr("You are at the finish! Now it is up to {0}.", name)}
+      </Text>
     );
   }
-
-  const isSent = challenge.myDone === total;
-  const isFriendDone = friendDone === total;
-  const lead = isFriendDone ? score.right - friendRight : 0;
+  const isRace = challenge.myStart > 0 && challenge.friendStart > 0;
+  const lead = isRace ? theirs - mine : challenge.myRight - challenge.friendRight;
   return (
-    <Screen>
+    <>
       <Pandas
         look={look}
         mine={lead < 0 ? "clapping" : "excited"}
-        theirs={!isFriendDone ? "waving" : lead > 0 ? "clapping" : "excited"}
+        theirs={lead > 0 ? "clapping" : "excited"}
       />
-      <RoundResult right={score.right} total={total} />
-      {isFriendDone ? (
-        <Text variant="heading" center>
-          {lead > 0
-            ? tr("You beat {0}, who had {1}!", name, friendRight)
-            : lead === 0
-              ? tr("A draw: {0} had {1} too.", name, friendRight)
-              : tr("{0} won with {1}. Ask for a rematch!", name, friendRight)}
-        </Text>
-      ) : isOver ? (
+      <Text variant="headline" center>
+        {lead > 0 ? tr("You won!") : lead === 0 ? tr("A draw!") : tr("{0} won!", name)}
+      </Text>
+      {isRace && (
         <Text variant="large" center>
-          {tr("{0} can’t play right now.", name)}
+          {tr("You: {0} s, {1}: {2} s", seconds(mine), name, seconds(theirs))}
         </Text>
-      ) : friendDone > 0 ? (
-        rival
-      ) : (
-        isSent && (
-          <Text variant="large" center>
-            {tr("Sent! Now it is up to {0}.", name)}
-          </Text>
-        )
       )}
-      {!isSent && !isOver && sending.error && <ErrorBox message={sending.error} />}
-      {rematch.error && <ErrorBox message={rematch.error} />}
-      <Bottom>
-        {!isSent && !isOver && sending.error && (
-          <Button label={tr("Send again")} busy={sending.busy} onPress={() => send(score)} />
-        )}
-        {isFriendDone && isSent && (
-          <Button
-            icon="replay"
-            label={tr("Rematch")}
-            busy={rematch.busy}
-            onPress={() =>
-              rematch.run(
-                () => startChallenge(challenge.friend),
-                (next) => router.setParams({ id: String(next) }),
-              )
-            }
-          />
-        )}
-        <Button kind="outlined" label={tr("Finish")} onPress={leave} />
-      </Bottom>
-    </Screen>
+    </>
+  );
+}
+
+/** Also takes the one the friend asks for. */
+function Rematch({ friend }: { friend: number }) {
+  const request = useRequest();
+  const theirs = useFriends((s) =>
+    s.view?.challenges.find((c) => c.friend === friend && !c.mine && !c.myStart && !c.myDone),
+  );
+  const open = (id: number) => router.setParams({ id: String(id) });
+  return (
+    <>
+      {request.error && <ErrorBox message={request.error} />}
+      <Button
+        icon="replay"
+        label={theirs ? tr("Accept the rematch") : tr("Rematch")}
+        busy={request.busy}
+        onPress={() => (theirs ? open(theirs.id) : request.run(() => startChallenge(friend), open))}
+      />
+    </>
   );
 }
 
@@ -213,19 +306,4 @@ const Pandas = ({ look, mine = "waving", theirs }: PandasProps) => (
     <Mascot pose={mine} size={140} playing />
     <Mascot pose={theirs} look={look} size={140} playing />
   </View>
-);
-
-type RivalProps = { name: string; look: Look; done: number; right: number; total: number };
-
-const Rival = ({ name, look, done, right, total }: RivalProps) => (
-  <Row>
-    <PandaPicture look={look} size={40} isFace />
-    <Text variant="small" weight={800} numberOfLines={1} style={{ maxWidth: "35%" }}>
-      {name}
-    </Text>
-    <Fill>
-      <ProgressBar value={done / total} />
-    </Fill>
-    <Text variant="small">{tr("{0} right", right)}</Text>
-  </Row>
 );

@@ -5,6 +5,7 @@ import { cheers, FriendSheet } from "../../components/friend-sheet";
 import { PandaPicture } from "../../components/panda-picture";
 import { useRequest } from "../../components/use-request";
 import { readLook } from "../../core/look";
+import { finishMs, leadOf, readRun, seconds } from "../../core/race";
 import { inviteLink, type Person, type View } from "../../data/friends-server";
 import { tr } from "../../languages/tr";
 import { myLook, useApp } from "../../state/app";
@@ -185,9 +186,9 @@ function OpenChallenges({ view }: { view: View }) {
           hue="orange"
           title={tr(c.mine ? "Your challenge to {0}" : "{0} challenges you", nameOf(view, c))}
           about={
-            c.friendDone === c.total
-              ? tr("{0} of {1} right. Can you beat that?", c.friendRight, c.total)
-              : tr("{0} questions, the same for both of you", c.total)
+            c.friendStart && c.friendDone === c.total
+              ? tr("At the finish in {0} s. Can you beat that?", timeOf(c.friendRun))
+              : tr("A race: every right answer makes your panda faster")
           }
           onPress={() => router.push({ pathname: "/challenge", params: { id: c.id } })}
         />
@@ -305,6 +306,8 @@ function AddFriend({ view: { me, asked } }: { view: View }) {
   );
 }
 
+const timeOf = (run: string) => seconds(finishMs(readRun(run)));
+
 const resultsShown = 5;
 
 function Results({ view }: { view: View }) {
@@ -313,29 +316,28 @@ function Results({ view }: { view: View }) {
   return (
     <Group title={tr("Challenges")}>
       {played.map((c) => {
-        const mine = c.myRight;
-        const theirs = c.friendDone === c.total ? c.friendRight : null;
-        const won = theirs !== null && mine > theirs;
+        const isOpen = c.friendDone < c.total;
+        const lead = leadOf(c);
+        const [mine, theirs] =
+          c.myStart && c.friendStart
+            ? [timeOf(c.myRun), `${timeOf(c.friendRun)} s`]
+            : [c.myRight, c.friendRight];
         return (
           <ListRow
             key={c.id}
-            icon={theirs === null ? "hourglass-empty" : won ? "emoji-events" : "sports-esports"}
-            hue={theirs === null ? "grey" : won ? "green" : mine === theirs ? "blue" : "coral"}
+            icon={isOpen ? "hourglass-empty" : lead > 0 ? "emoji-events" : "sports-esports"}
+            hue={isOpen ? "grey" : lead > 0 ? "green" : lead === 0 ? "blue" : "coral"}
             title={nameOf(view, c)}
             about={
-              theirs === null
+              isOpen
                 ? tr("Has not played yet")
-                : won
+                : lead > 0
                   ? tr("You won!")
-                  : mine === theirs
+                  : lead === 0
                     ? tr("A draw!")
                     : tr("Your friend won. Ask for a rematch!")
             }
-            end={
-              <Text variant="title">
-                {mine} : {theirs ?? "?"}
-              </Text>
-            }
+            end={!isOpen && <Text variant="title">{`${mine} : ${theirs}`}</Text>}
           />
         );
       })}

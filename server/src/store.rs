@@ -99,6 +99,19 @@ const LOOKS: &str = "
   COMMIT;
 ";
 
+/// When each one ran off, or 0, and the ms from there to each right answer.
+const RACES: &str = "
+  BEGIN;
+  ALTER TABLE challenges ADD COLUMN who_start INTEGER NOT NULL DEFAULT 0;
+  ALTER TABLE challenges ADD COLUMN whom_start INTEGER NOT NULL DEFAULT 0;
+  ALTER TABLE challenges ADD COLUMN who_run TEXT NOT NULL DEFAULT '';
+  ALTER TABLE challenges ADD COLUMN whom_run TEXT NOT NULL DEFAULT '';
+  PRAGMA user_version = 3;
+  COMMIT;
+";
+/// Time for 3, 2, 1.
+const COUNTDOWN: i64 = 4000;
+
 /// Why not. The app has the words for each.
 #[derive(Debug, PartialEq)]
 pub enum No {
@@ -163,6 +176,10 @@ pub struct Challenge {
     my_right: u32,
     friend_done: u32,
     friend_right: u32,
+    pub my_start: i64,
+    pub friend_start: i64,
+    my_run: String,
+    friend_run: String,
     at: i64,
 }
 
@@ -171,6 +188,8 @@ pub struct Challenge {
 pub struct View {
     /// A higher one is newer.
     version: i64,
+    /// The time here: a phone has its own.
+    now: i64,
     pub me: Person,
     pub friends: Vec<Friend>,
     /// Who asks to be friends, and who has not answered yet.
@@ -201,6 +220,8 @@ pub struct NewChallenge {
 pub struct Progress {
     pub done: u32,
     pub right: u32,
+    /// Older apps do not send it.
+    pub run: Option<String>,
 }
 
 pub fn hash(secret: &str) -> [u8; 32] {
@@ -262,7 +283,7 @@ impl Store {
         db.set_prepared_statement_cache_capacity(64);
         db.execute_batch(TABLES)?;
         let version: usize = db.query_row("PRAGMA user_version", [], |r| r.get(0))?;
-        for step in [LIVE_CHALLENGES, LOOKS].iter().skip(version) {
+        for step in [LIVE_CHALLENGES, LOOKS, RACES].iter().skip(version) {
             db.execute_batch(step)?;
         }
         // From the time, so that it also goes up over a restart.
@@ -459,6 +480,12 @@ impl Store {
             return Err(No::BadRequest);
         }
         self.must_be_friends(me, friend)?;
+        // Both ask at the same time: one race for the two of them.
+        let sql = "SELECT 1 FROM challenges WHERE who = ?2 AND whom = ?1 AND course = ?3 AND at > ?4
+                   AND who_start + whom_start + who_done + whom_done = 0";
+        if self.one::<i64>(sql, params![me, friend, c.course, now() - CHALLENGES_LAST])?.is_some() {
+            return Ok(vec![]);
+        }
         // Sent again because the first answer got lost.
         let sql = "SELECT 1 FROM challenges WHERE who = ? AND whom = ? AND cards = ? AND whom_done < total";
         if self.one::<i64>(sql, params![me, friend, c.cards])?.is_some() {
@@ -477,7 +504,7 @@ impl Store {
     }
 
     /// The other one in a challenge of mine.
-    fn rival(&self, me: i64, id: i64) -> Changed {
+    pub fn rival(&self, me: i64, id: i64) -> Changed {
         let sql = "SELECT IIF(who = ?2, whom, who) FROM challenges WHERE id = ?1 AND ?2 IN (who, whom)";
         Ok(self.all(sql, [id, me], |r| r.get(0))?)
     }
@@ -487,17 +514,42 @@ impl Store {
         self.rival(me, id)
     }
 
+    /// These run off together, except who already did.
+    pub fn start_race(&self, runners: &[i64], id: i64) -> Sql<()> {
+        let start = now() + COUNTDOWN;
+        for side in ["who", "whom"] {
+            let sql = format!(
+                "UPDATE challenges SET {side}_start = ?1, accepted = accepted OR whom = ?3
+                 WHERE id = ?2 AND {side} = ?3 AND {side}_start = 0"
+            );
+            for me in runners {
+                self.run(&sql, [start, id, *me])?;
+            }
+        }
+        Ok(())
+    }
+
+    /// Whether the one I race against is already on the way, or was. Older apps
+    /// only say what they answered.
+    pub fn rival_has_started(&self, me: i64, id: i64) -> Sql<bool> {
+        let sql = "SELECT IIF(who = ?2, whom_start + whom_done, who_start + who_done) FROM challenges WHERE id = ?1";
+        Ok(self.one::<i64>(sql, [id, me])?.is_some_and(|start| start > 0))
+    }
+
     /// Only ever goes forward: the first answer to a question counts.
     pub fn play_challenge(&self, me: i64, id: i64, p: &Progress) -> Changed {
-        if p.right > p.done {
+        let run = p.run.as_deref().unwrap_or_default();
+        let run_ok = run.len() <= 200 && run.bytes().all(|b| b.is_ascii_digit() || b == b',');
+        if p.right > p.done || !run_ok {
             return Err(No::BadRequest);
         }
         for side in ["who", "whom"] {
             let sql = format!(
-                "UPDATE challenges SET {side}_done = ?1, {side}_right = ?2, accepted = accepted OR whom = ?4
+                "UPDATE challenges SET {side}_done = ?1, {side}_right = ?2, {side}_run = ?5,
+                   accepted = accepted OR whom = ?4
                  WHERE id = ?3 AND {side} = ?4 AND {side}_done < ?1 AND ?1 <= total"
             );
-            self.run(&sql, params![p.done, p.right, id, me])?;
+            self.run(&sql, params![p.done, p.right, id, me, run])?;
         }
         self.rival(me, id)
     }
@@ -542,6 +594,7 @@ impl Store {
         self.version.set(self.version.get() + 1);
         Ok(View {
             version: self.version.get(),
+            now: now(),
             me: self.all(myself, [me], person)?.pop().ok_or(No::Auth)?,
             friends: self.all(
                 "SELECT u.id, u.name, u.digits, u.streak, u.points, u.week, u.day, u.look, c.kind
@@ -575,7 +628,9 @@ impl Store {
             challenges: self.all(
                 "SELECT id, IIF(who = ?1, whom, who), who = ?1, course, cards, total, accepted,
                         IIF(who = ?1, who_done, whom_done), IIF(who = ?1, who_right, whom_right),
-                        IIF(who = ?1, whom_done, who_done), IIF(who = ?1, whom_right, who_right), at
+                        IIF(who = ?1, whom_done, who_done), IIF(who = ?1, whom_right, who_right),
+                        IIF(who = ?1, who_start, whom_start), IIF(who = ?1, whom_start, who_start),
+                        IIF(who = ?1, who_run, whom_run), IIF(who = ?1, whom_run, who_run), at
                  FROM challenges WHERE (who = ?1 OR whom = ?1) AND at > ?2
                  ORDER BY who_done = total AND whom_done = total, at DESC, id DESC LIMIT 100",
                 [me, now() - CHALLENGES_LAST],
@@ -592,7 +647,11 @@ impl Store {
                         my_right: r.get(8)?,
                         friend_done: r.get(9)?,
                         friend_right: r.get(10)?,
-                        at: r.get(11)?,
+                        my_start: r.get(11)?,
+                        friend_start: r.get(12)?,
+                        my_run: r.get(13)?,
+                        friend_run: r.get(14)?,
+                        at: r.get(15)?,
                     })
                 },
             )?,
@@ -673,14 +732,44 @@ mod tests {
         assert!(!s.view(anna).unwrap().challenges[0].accepted);
         assert_eq!(s.accept_challenge(bo, id), Ok(vec![anna]));
         for (who, done, right) in [(anna, 2, 1), (bo, 5, 4), (bo, 3, 3), (bo, 11, 9)] {
-            s.play_challenge(who, id, &Progress { done, right }).unwrap();
+            s.play_challenge(who, id, &Progress { done, right, run: Some("900,1800".into()) }).unwrap();
         }
-        assert_eq!(s.play_challenge(bo, id, &Progress { done: 6, right: 7 }), Err(No::BadRequest));
+        assert_eq!(s.play_challenge(bo, id, &Progress { done: 6, right: 7, run: None }), Err(No::BadRequest));
         let c = &s.view(anna).unwrap().challenges[0];
         assert!(c.mine && c.accepted);
         assert_eq!((c.my_done, c.my_right, c.friend_done, c.friend_right), (2, 1, 5, 4));
+        assert_eq!(c.friend_run, "900,1800");
+        let bad = Progress { done: 7, right: 5, run: Some("<b>".into()) };
+        assert_eq!(s.play_challenge(bo, id, &bad), Err(No::BadRequest));
         assert_eq!(s.drop_challenge(bo, id), Ok(vec![anna]));
         assert!(s.view(anna).unwrap().challenges.is_empty());
+    }
+
+    #[test]
+    fn a_race_starts_once_for_each() {
+        let (s, anna, bo) = store_of(["Anna", "Bo"]);
+        befriend(&s, anna, bo);
+        s.challenge(anna, bo, &ROUND()).unwrap();
+        s.challenge(anna, bo, &NewChallenge { cards: ["8:en_hu"; 10].join(","), ..ROUND() }).unwrap();
+        let ids: Vec<i64> = s.view(bo).unwrap().challenges.iter().map(|c| c.id).collect();
+        let starts = |id: i64| {
+            let all = s.view(anna).unwrap().challenges;
+            let c = all.iter().find(|c| c.id == id).unwrap();
+            (c.my_start, c.friend_start, c.accepted)
+        };
+        s.challenge(bo, anna, &ROUND()).unwrap(); // Asked at the same time.
+        assert_eq!(s.view(bo).unwrap().challenges.len(), 2);
+        s.start_race(&[anna, bo], ids[0]).unwrap();
+        let (mine, theirs, accepted) = starts(ids[0]);
+        assert!(mine > now() && mine == theirs && accepted);
+
+        s.start_race(&[anna], ids[1]).unwrap(); // Alone.
+        let (mine, theirs, accepted) = starts(ids[1]);
+        assert!(mine > 0 && theirs == 0 && !accepted);
+        assert!(s.rival_has_started(bo, ids[1]).unwrap() && !s.rival_has_started(anna, ids[1]).unwrap());
+        s.start_race(&[anna, bo], ids[1]).unwrap();
+        assert_eq!(starts(ids[1]).0, mine);
+        assert!(starts(ids[1]).1 > 0);
     }
 
     #[test]

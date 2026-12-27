@@ -6,7 +6,7 @@ import { beards, eyewear, hats, held, neckwear, outfits, Sleeve, wristwear } fro
 
 /** `flat` is knocked out, lying on its side; `pointing` is at what it stands on;
  * `falling` and `flat` are without colour. */
-export type Pose = Mood | "pointing" | "falling" | "flat" | "clapping";
+export type Pose = Mood | "pointing" | "falling" | "flat" | "clapping" | "running";
 
 /** Everything is drawn on a square of this size. */
 export const canvas = 200;
@@ -69,8 +69,9 @@ const mouths: Record<Pose, string> = {
   falling: "M92 113A8 9 0 0 0 108 113A8 9 0 0 0 92 113Z",
   flat: "M91 110Q94 105 97 109Q100 113 103 109Q106 105 109 110",
   clapping: "M91 105H109Q108 119 100 119Q92 119 91 105Z",
+  running: "M91 105H109Q108 119 100 119Q92 119 91 105Z",
 };
-const open: Pose[] = ["excited", "falling", "clapping"];
+const open: Pose[] = ["excited", "falling", "clapping", "running"];
 
 type HeadProps = { pose: Pose; fur: Fur; beard?: Look["beard"] };
 
@@ -129,7 +130,7 @@ export const Eyes = ({ pose, fur: { dark, shine } }: { pose: Pose; fur: Fur }) =
       ) : (
         <Circle
           key={side}
-          cx={pose === "pointing" ? x + 4 : x - side * 2}
+          cx={pose === "pointing" ? x + 4 : pose === "running" ? x + 5 : x - side * 2}
           cy={pose === "pointing" ? 86 : 76}
           r={6}
           fill={shine}
@@ -148,15 +149,26 @@ export const OnHead = ({ look: { eyes, hat } }: { look: Look }) => (
   </G>
 );
 
-export const Body = ({ look, fur: { dark, light, edge } }: { look: Look; fur: Fur }) => {
+export const Foot = ({ side, fur }: { side: number; fur: Fur }) => (
+  <Ellipse cx={100 + side * 24} cy={174} rx={16} ry={11} fill={fur.dark} />
+);
+
+type BodyProps = { look: Look; fur: Fur; hasFeet?: boolean };
+
+export const Body = ({ look, fur, hasFeet = true }: BodyProps) => {
+  const { light, edge } = fur;
   const outfit = look.outfit === "none" ? undefined : outfits[look.outfit];
   return (
     <>
       {outfit?.back}
       <Ellipse cx={100} cy={150} rx={37} ry={32} fill={light} stroke={edge} strokeWidth={2.5} />
       {outfit?.body}
-      <Ellipse cx={76} cy={174} rx={16} ry={11} fill={dark} />
-      <Ellipse cx={124} cy={174} rx={16} ry={11} fill={dark} />
+      {hasFeet && (
+        <>
+          <Foot side={-1} fur={fur} />
+          <Foot side={1} fur={fur} />
+        </>
+      )}
       {look.neck !== "none" && neckwear[look.neck]}
     </>
   );

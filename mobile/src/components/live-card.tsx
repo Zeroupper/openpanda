@@ -48,7 +48,7 @@ function newsIn(view: Everything): News[] {
     }),
   );
   const challenges = view.challenges
-    .filter((c) => c.myDone === 0 && c.mine === c.accepted)
+    .filter((c) => c.myDone === 0 && !c.myStart && c.mine === c.accepted)
     .map((c): News => {
       const { look } = friendOf(view, c) ?? {};
       const shared = { icon: "sports-esports", hue: "orange", look, accept: c.id } as const;
@@ -66,7 +66,7 @@ function newsIn(view: Everything): News[] {
             ...shared,
             key: `challenge ${c.id}`,
             title: tr("{0} challenges you", name),
-            about: tr("{0} questions, the same for both of you", c.total),
+            about: tr("A race: every right answer makes your panda faster"),
             yes: accept,
             no: reject,
             reject: (server) => server.dropChallenge(c.id),

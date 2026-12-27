@@ -1,4 +1,4 @@
-import { fireEvent, screen } from "@testing-library/react-native";
+import { fireEvent, screen, waitFor } from "@testing-library/react-native";
 import { router } from "expo-router";
 import { renderRouter } from "expo-router/testing-library";
 import { act } from "react";
@@ -23,7 +23,7 @@ jest.mock("../src/device/celebration", () => ({ celebrate: () => () => {} }));
 jest.mock("../src/device/reminders", () => ({ scheduleReminders: async () => {} }));
 jest.mock("../src/device/speech", () => ({ speak: () => {}, praise: () => {}, stopSpeaking: () => {} }));
 jest.mock("../src/device/microphone", () => ({ canListen: async () => false, micWorks: () => false }));
-jest.mock("../src/device/sounds", () => ({ playVerdict: () => {} }));
+jest.mock("../src/device/sounds", () => ({ playSound: () => {}, playVerdict: () => {} }));
 jest.mock("expo-secure-store", () => {
   const kept = new Map<string, string>();
   return {
@@ -39,7 +39,7 @@ jest.mock("expo", () => ({
 
 const anna = { id: 1, name: "Anna", tag: "Anna#0001" };
 const bo = { id: 2, name: "Bo", tag: "Bo#0002" };
-const empty: View = { version: 1, me: anna, friends: [], asking: [], asked: [], blocked: [], challenges: [] };
+const empty: View = { version: 1, now: 0, me: anna, friends: [], asking: [], asked: [], blocked: [], challenges: [] };
 const old = { week: "2020-01-06", day: "2020-01-07", look: "", cheer: null, online: true };
 
 const round = {
@@ -54,8 +54,14 @@ const round = {
   myRight: 0,
   friendDone: 0,
   friendRight: 0,
+  myStart: 0,
+  friendStart: 0,
+  myRun: "",
+  friendRun: "",
   at: 1,
 };
+
+const sameWords = () => ({ course: useApp.getState().course.id, cards: challengeTasks().cards, total: 15 });
 
 /** Files by address, and what every action answers. */
 const files = new Map<string, Uint8Array<ArrayBuffer>>();
@@ -78,8 +84,8 @@ beforeEach(() => {
     }
     if (path === "/progress") return Response.json([...files.keys()].map((f) => f.split("/")[2]));
     if (files.has(path)) return new Response(files.get(path));
-    if (path === "/profile" || path === "/login") return Response.json({ token: "t", view });
-    return Response.json(view);
+    if (path === "/profile" || path === "/login") return Response.json({ token: "t", view: { ...view, now: Date.now() } });
+    return Response.json({ ...view, now: Date.now() });
   });
   jest.spyOn(console, "warn").mockImplementation(() => {});
 });
@@ -159,7 +165,7 @@ test("the old phone hears that the profile has moved", async () => {
 
 test("the same words for the same course, my own for another", () => {
   const mine = challengeTasks();
-  expect(mine.tasks).toHaveLength(10);
+  expect(mine.tasks).toHaveLength(15);
   const from = { ...round, total: 10 };
   const { id } = useApp.getState().course;
   expect(challengeTasks({ ...from, course: id, cards: mine.cards }).cards).toBe(mine.cards);
@@ -168,14 +174,14 @@ test("the same words for the same course, my own for another", () => {
   expect(challengeTasks({ ...from, course: id, cards: "99999999:en_hu" }).tasks).toHaveLength(10);
 });
 
-test("joining, a request, and a challenge played to the end", async () => {
+test("joining, a request, and a race against who ran before", async () => {
   await renderRouter("src/app", { initialUrl: "/friends?add=Bo-0002" });
   await act(async () => fireEvent.changeText(screen.getByPlaceholderText("Anna"), "Anna"));
   view = {
     ...empty,
     asking: [{ id: 3, name: "Cy", tag: "Cy#0003" }],
     friends: [{ ...bo, ...old, streak: 9, points: 500 }],
-    challenges: [{ ...round, friendDone: 10 }],
+    challenges: [{ ...round, ...sameWords(), friendDone: 15, friendStart: 1 }],
   };
   await act(async () => fireEvent.press(screen.getByText("Find friends")));
   expect(screen.getByText("Anna#0001")).toBeTruthy();
@@ -184,20 +190,40 @@ test("joining, a request, and a challenge played to the end", async () => {
   await act(async () => fireEvent.press(screen.getByLabelText("Accept: Cy#0003")));
   expect(calls).toContain("POST /friends");
 
-  await act(async () => fireEvent.press(screen.getAllByText("Bo challenges you").at(-1)!));
-  await playAll();
-  expect(calls).toContain("POST /challenges/5/accept");
-  expect(calls.filter((c) => c === "POST /challenges/5")).toHaveLength(10);
+  await act(async () => fireEvent.press(screen.getByText("Accept")));
+  await waitFor(() => expect(calls).toContain("POST /challenges/5/start"));
+  await race();
+  // Each answer, and the finish.
+  expect(calls.filter((c) => c === "POST /challenges/5")).toHaveLength(16);
+  expect(screen.getByText("You won!")).toBeTruthy();
 });
 
 const seen = async (next: Partial<View>) =>
-  act(async () => mockSay((view = { ...view, ...next, version: view.version + 1 })));
+  act(async () => mockSay((view = { ...view, now: Date.now(), ...next, version: view.version + 1 })));
 
-/** Any option will do. */
-async function playAll() {
-  for (let i = 0; i < 25 && !screen.queryByText("Finish"); i++) {
-    const next = screen.queryByText("Next");
-    await act(async () => fireEvent.press(next ?? screen.getAllByRole("button").at(-1)!));
+/** Starts when the server says so, answers everything right, and runs to the end. */
+async function race(friend: Partial<View["challenges"][number]> = {}) {
+  jest.useFakeTimers();
+  try {
+    const now = Date.now();
+    const [before] = view.challenges;
+    const started = { ...before, accepted: true, myStart: now + 4000, friendStart: 1, ...friend };
+    await seen({ challenges: [started] });
+    expect(screen.getByText("Get ready!")).toBeTruthy();
+    await act(async () => jest.advanceTimersByTime(1100));
+    expect(screen.getByText("3")).toBeTruthy();
+    const { tasks } = challengeTasks(started);
+    expect(screen.queryByText(tasks[0].question)).toBeNull(); // No answers before the start.
+    await act(async () => jest.advanceTimersByTime(3000));
+    expect(screen.getByText("GO!")).toBeTruthy();
+    for (const { options, correctIndex } of tasks) {
+      await act(async () => fireEvent.press(screen.getByText(options[correctIndex])));
+      await act(async () => jest.advanceTimersByTime(1000));
+    }
+    expect(screen.getByText("All answered! Run!")).toBeTruthy();
+    await act(async () => jest.advanceTimersByTime(90_000));
+  } finally {
+    jest.useRealTimers();
   }
 }
 
@@ -221,25 +247,29 @@ test("what a friend wants shows up on any screen, and an older answer changes no
   expect(screen.queryByText("Bo challenges you")).toBeNull();
 });
 
-test("both start when the friend accepts, and see each other to the end", async () => {
+test("both run off together, and the times say who won", async () => {
   view = { ...empty, friends: [{ ...bo, ...old, streak: 1, points: 1 }] };
   await join("Anna");
-  const mine = { ...round, mine: true, course: "english" };
+  const mine = { ...round, ...sameWords(), mine: true };
   await renderRouter("src/app", { initialUrl: "/friends" });
   await seen({ challenges: [mine] });
   await act(async () => router.push("/challenge?id=5"));
   expect(screen.getByText("Waiting for Bo…")).toBeTruthy();
   await seen({ challenges: [{ ...mine, accepted: true }] });
-  expect(screen.queryByText("Waiting for Bo…")).toBeNull();
-  await seen({ challenges: [{ ...mine, accepted: true, friendDone: 4, friendRight: 3 }] });
-  expect(screen.getByText("3 right")).toBeTruthy();
-  await playAll();
-  // The streak is on top of the result.
-  if (screen.queryByText("Continue")) await act(async () => router.back());
-  expect(screen.queryByText("Rematch")).toBeNull();
-  await seen({ challenges: [{ ...mine, accepted: true, myDone: 10, friendDone: 10, friendRight: 11 }] });
-  expect(screen.getByText("Bo won with 11. Ask for a rematch!")).toBeTruthy();
+  expect(screen.getByText("Waiting for Bo…")).toBeTruthy();
+  const friendRun = Array.from({ length: 15 }, (_, i) => 500 * (i + 1)).join();
+  await race({ friendDone: 14, friendRight: 14, friendRun });
+  // Nobody has won before the last word of both.
+  expect(screen.getByText("You are at the finish! Now it is up to Bo.")).toBeTruthy();
+  await seen({ challenges: view.challenges.map((c) => ({ ...c, friendDone: 15 })) });
+  expect(screen.getByText("Bo won!")).toBeTruthy();
   expect(screen.getByText("Rematch")).toBeTruthy();
+  await seen({ challenges: [...view.challenges, { ...round, id: 6 }] });
+  await act(async () => fireEvent.press(screen.getByText("Accept the rematch")));
+  // The streak is on top.
+  if (screen.queryByText("Continue")) await act(async () => router.back());
+  expect(screen.getByText("Waiting for Bo…")).toBeTruthy();
+  await waitFor(() => expect(calls).toContain("POST /challenges/6/start"));
 });
 
 test("a challenge that is turned down ends the waiting", async () => {

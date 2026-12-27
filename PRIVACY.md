@@ -21,7 +21,7 @@ from Hetzner in Germany. It keeps:
 - your nickname and tag, and how your panda looks,
 - your streak, your points of the week and the last day you practised,
 - who your friends are, who you asked and who you blocked,
-- your challenges for 14 days (the words asked and the scores) and the last cheer
+- your challenges for 14 days (the words asked, the scores and the times) and the last cheer
   to each friend for 3 days,
 - a copy of your progress. The app locks it with your recovery code before
   sending it. We do not have the code, so we cannot open the copy, and cannot
