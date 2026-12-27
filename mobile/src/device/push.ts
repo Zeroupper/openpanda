@@ -5,10 +5,15 @@ import { tr } from "../languages/tr";
 /** The server sends to this one. */
 const channel = "friends";
 
+/** Only once: Android puts the app in the background to ask, even when it already
+ * may, and coming back from there gets here again. */
+let asked: Promise<unknown> | undefined;
+
 /** Where the server reaches this phone when the app is closed, and what it says
  * there. Nowhere without permission. */
 export async function pushPhone(): Promise<Phone> {
-  const { granted } = await Notifications.requestPermissionsAsync();
+  await (asked ??= Notifications.requestPermissionsAsync());
+  const { granted } = await Notifications.getPermissionsAsync();
   if (!granted) return { token: "", words: {} };
   await Notifications.setNotificationChannelAsync(channel, {
     name: tr("Friends"),
