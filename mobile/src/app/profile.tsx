@@ -1,31 +1,31 @@
-import { router } from "expo-router";
+import { router, Stack } from "expo-router";
 import { useState } from "react";
 import { Pressable } from "react-native";
-import { confirm } from "../../components/confirm";
-import { CourseSheet } from "../../components/course-sheet";
-import { PickerSheet } from "../../components/picker-sheet";
-import { setAppSetting } from "../../data/settings";
-import { toast } from "../../device/dialogs";
-import { pickProgress, saveProgress, shareProgress } from "../../device/progress-file";
-import { tr } from "../../languages/tr";
+import { confirm } from "../components/confirm";
+import { CourseSheet } from "../components/course-sheet";
+import { PickerSheet } from "../components/picker-sheet";
+import { setAppSetting } from "../data/settings";
+import { toast } from "../device/dialogs";
+import { pickProgress, saveProgress, shareProgress } from "../device/progress-file";
+import { tr } from "../languages/tr";
 import {
   restoreProgress,
   setTextScale,
   textScales,
   useApp,
-} from "../../state/app";
-import { sessionSize } from "../../state/cards";
-import { Row } from "../../ui/card";
-import { Group, ListRow } from "../../ui/list";
-import { Screen } from "../../ui/screen";
-import { Text } from "../../ui/text";
-import { useTheme } from "../../ui/theme";
+} from "../state/app";
+import { sessionSize } from "../state/cards";
+import { Row } from "../ui/card";
+import { Group, ListRow } from "../ui/list";
+import { Screen } from "../ui/screen";
+import { Text } from "../ui/text";
+import { useTheme } from "../ui/theme";
 
 export default function Profile() {
   const hasKey = useApp((s) => s.hasKey);
   return (
     <Screen>
-      <Text variant="headline">{tr("Profile")}</Text>
+      <Stack.Screen options={{ title: tr("Profile") }} />
       <Group>
         <ListRow
           icon="insights"

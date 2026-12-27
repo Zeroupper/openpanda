@@ -1,25 +1,24 @@
-import { router, useFocusEffect } from "expo-router";
+import { router, Stack, useFocusEffect } from "expo-router";
 import { useCallback, useState } from "react";
 import { Pressable } from "react-native";
-import { AddKey } from "../../components/add-key";
-import { Words } from "../../components/words";
-import { examResult, minimumPercent, passAveragePercent, passedLevels } from "../../core/exam";
-import { shortDate } from "../../core/lesson";
-import { levels, type Level } from "../../core/level";
-import { tr } from "../../languages/tr";
-import { useApp } from "../../state/app";
-import { pastExams, startedExam } from "../../state/exams";
-import { Button } from "../../ui/button";
-import { Card, Divider, Fill, Row } from "../../ui/card";
-import { Chips, levelOptions } from "../../ui/choice";
-import { Icon } from "../../ui/icon";
-import { Bottom, Screen } from "../../ui/screen";
-import { Text } from "../../ui/text";
-import { useTheme } from "../../ui/theme";
+import { AddKey } from "../components/add-key";
+import { Words } from "../components/words";
+import { examResult, minimumPercent, passAveragePercent, passedLevels } from "../core/exam";
+import { shortDate } from "../core/lesson";
+import { levels, type Level } from "../core/level";
+import { tr } from "../languages/tr";
+import { useApp } from "../state/app";
+import { pastExams, startedExam } from "../state/exams";
+import { Button } from "../ui/button";
+import { Card, Divider, Fill, Row } from "../ui/card";
+import { Chips, levelOptions } from "../ui/choice";
+import { Icon } from "../ui/icon";
+import { Bottom, Screen } from "../ui/screen";
+import { Text } from "../ui/text";
+import { useTheme } from "../ui/theme";
 
-/** Pick a level, or look back at an exam. The exam itself has a screen without
- * tabs, so that nothing leads out of it by accident. */
-export default function ExamTab() {
+/** Pick a level, or look back at an exam. */
+export default function Exams() {
   const { verdicts } = useTheme();
   const { hasKey, level: current } = useApp();
   const [picked, setPicked] = useState<Level>();
@@ -29,7 +28,7 @@ export default function ExamTab() {
   const passed = passedLevels(past);
   return (
     <Screen>
-      <Text variant="headline">{tr("Level exam")}</Text>
+      <Stack.Screen options={{ title: tr("Level exam") }} />
       <Words variant="large">
         {tr(
           "Five parts, each on its own screen: 20 grammar, 20 vocabulary, two reading texts, two recordings and two writing tasks. You can move back and forth between screens and submit everything at the end. The AI marks it and explains every mistake.",

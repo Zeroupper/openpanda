@@ -1,3 +1,4 @@
+import { router } from "expo-router";
 import { Tabs } from "expo-router/js-tabs";
 import { useState } from "react";
 import { Pressable } from "react-native";
@@ -31,21 +32,17 @@ export default function TabsLayout() {
         tabBarStyle: { backgroundColor: theme.card, borderTopWidth: 0 },
         tabBarActiveTintColor: theme.accent,
         tabBarInactiveTintColor: theme.onSurfaceVariant,
-        // Six of them have to fit.
-        tabBarItemStyle: { paddingHorizontal: 0 },
-        tabBarLabelStyle: { fontSize: 12, fontFamily: fonts[800] },
+        tabBarLabelStyle: { fontSize: 13, fontFamily: fonts[800] },
         tabBarAllowFontScaling: false,
       }}
     >
       <Tabs.Screen name="index" options={tab(tr("Home"), "home")} />
       <Tabs.Screen name="practice" options={tab(tr("Practice"), "forum")} />
       <Tabs.Screen name="grammar" options={tab(tr("Grammar"), skillIcons.grammar)} />
-      <Tabs.Screen name="exam" options={tab(tr("Exam"), skillIcons.exam)} />
       <Tabs.Screen
         name="friends"
         options={{ ...tab(tr("Friends"), "group"), tabBarBadge: news || undefined }}
       />
-      <Tabs.Screen name="profile" options={tab(tr("Profile"), "person")} />
     </Tabs>
   );
 }
@@ -96,6 +93,14 @@ function Header() {
               : tr("Hearts — words to the next one: {0}", wordsToNextHeart)
           }
         />
+        <Pressable
+          accessibilityRole="button"
+          accessibilityLabel={tr("Profile")}
+          hitSlop={10}
+          onPress={() => router.push("/profile")}
+        >
+          <Icon name="account-circle" size={32} />
+        </Pressable>
       </Row>
       {picking && <CourseSheet onClose={() => setPicking(false)} />}
     </Row>

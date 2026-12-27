@@ -47,6 +47,7 @@ export default function Practice() {
           {tile("writing", tr("Write in {0} and see what to fix.", language))}
           {tile("reading", tr("Read a short text at your level."))}
           {tile("listening", tr("Listen, then answer the questions."))}
+          {tile("exam", tr("See if you pass your level."))}
         </>
       ) : (
         <AddKey about={tr("Opens conversations, role-play, writing, reading, listening and exams")} />
