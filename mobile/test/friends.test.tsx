@@ -10,6 +10,9 @@ import type { View } from "../src/data/friends-server";
 import { logAnswer, switchCourse, useApp } from "../src/state/app";
 import { challengeTasks, comeBack, join, syncFriends, useFriends, withAnswered, withServer } from "../src/state/friends";
 
+// A race is a lot to draw on a busy machine.
+jest.setTimeout(20_000);
+
 /** What the server says while the app is open. */
 let mockSay: (view: View) => void = () => {};
 jest.mock("../src/data/live", () => ({

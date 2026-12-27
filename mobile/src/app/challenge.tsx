@@ -286,7 +286,11 @@ function Result(props: ResultProps) {
   const lead = isRace ? theirs - mine : right - friendRight;
   return (
     <>
+      <Text variant="headline" center>
+        {lead > 0 ? tr("You won!") : lead === 0 ? tr("A draw!") : tr("{0} won!", name)}
+      </Text>
       <Pandas
+        size={110}
         look={look}
         mine={lead < 0 ? "clapping" : "excited"}
         theirs={lead > 0 ? "clapping" : "excited"}
@@ -295,9 +299,6 @@ function Result(props: ResultProps) {
         <Score name={tr("You")} right={right} total={total} ms={isRace ? mine : undefined} />
         <Score name={name} right={friendRight} total={total} ms={isRace ? theirs : undefined} />
       </View>
-      <Text variant="headline" center>
-        {lead > 0 ? tr("You won!") : lead === 0 ? tr("A draw!") : tr("{0} won!", name)}
-      </Text>
     </>
   );
 }
@@ -339,12 +340,12 @@ function Rematch({ friend, byRight }: Pick<Challenge, "friend" | "byRight">) {
   );
 }
 
-type PandasProps = { look: Look; mine?: Pose; theirs: Pose };
+type PandasProps = { size?: number; look: Look; mine?: Pose; theirs: Pose };
 
 /** Mine and the friend's. */
-const Pandas = ({ look, mine = "waving", theirs }: PandasProps) => (
-  <View style={{ flexDirection: "row", justifyContent: "center", paddingTop: 24 }}>
-    <Mascot pose={mine} size={140} playing />
-    <Mascot pose={theirs} look={look} size={140} playing />
+const Pandas = ({ size = 140, look, mine = "waving", theirs }: PandasProps) => (
+  <View style={{ flexDirection: "row", justifyContent: "center" }}>
+    <Mascot pose={mine} size={size} playing />
+    <Mascot pose={theirs} look={look} size={size} playing />
   </View>
 );

@@ -83,7 +83,7 @@ test("open mistakes are counted by what they were in, also those of lessons and 
     answer(word),
     answer({ ...word, skill: "words" }),
     answer({ skill: "exam", topic: "exam:vocabulary" }),
-    answer({ skill: "listening", topic: "listening" }),
+    answer({ skill: "listening", topic: "listening", at: 2 }),
     answer({ skill: "speaking", topic: "say:I eat." }),
     answer({ skill: "speaking", topic: "say:I eat.", right: true }),
   ];

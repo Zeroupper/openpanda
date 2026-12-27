@@ -163,6 +163,8 @@ function Lane(props: LaneProps) {
           gap: 10,
           paddingHorizontal: 12,
           height: headerHeight * textScale,
+          // Whoever jumps goes behind it.
+          zIndex: 1,
         }}
       >
         <Text
