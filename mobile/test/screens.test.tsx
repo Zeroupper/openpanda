@@ -1,4 +1,4 @@
-import { fireEvent, render, screen } from "@testing-library/react-native";
+import { fireEvent, render, screen, within } from "@testing-library/react-native";
 import { router, Stack } from "expo-router";
 import { renderRouter } from "expo-router/testing-library";
 import { act } from "react";
@@ -9,7 +9,7 @@ import { answerTalk, markTalk } from "../src/ai/talk";
 import { SentenceBuilder } from "../src/components/sentence-builder";
 import { TaskRunner } from "../src/components/task-runner";
 import { promptFor } from "../src/core/prompt";
-import type { Task } from "../src/core/task";
+import { sentenceTiles, type Task } from "../src/core/task";
 import { reviewStates } from "../src/data/reviews";
 import { saveExam } from "../src/data/settings";
 import { playVerdict } from "../src/device/sounds";
@@ -513,6 +513,26 @@ describe.each(courses.map((c) => c.id))("%s", (id) => {
     expect(screen.getByText(tr("Not quite"))).toBeTruthy();
     await press(tr("Next"));
     expect(onDone.mock.lastCall![0]).toEqual([tasks[0]]);
+  });
+
+  test.each([
+    ["means", "I have a dog.", async () => Response.json(["…"]), "…"],
+    ["is, without internet", "I have a cat.", () => Promise.reject(new Error("offline")), "I have a cat."],
+  ])("a sentence built by ear shows what it %s", async (_, sentence, answer, shown) => {
+    const asked = jest.spyOn(globalThis, "fetch").mockImplementation(answer);
+    const task: Task = { kind: "build", topic: "say:", item: "", sentence, meaning: "" };
+    await renderRouter({
+      _layout: () => <Stack />,
+      index: () => <TaskRunner skill="lesson" tasks={[task]} onDone={() => {}} />,
+    });
+    for (const word of sentenceTiles(sentence)) {
+      const tile = screen.getAllByRole("button").find((b) => within(b).queryByText(word))!;
+      await act(async () => fireEvent(tile, "accessibilityAction"));
+    }
+    await act(async () => fireEvent.press(screen.getByText(tr("Check"))));
+    expect(screen.getByText(tr("Correct!"))).toBeTruthy();
+    expect(screen.getByText(shown)).toBeTruthy();
+    asked.mockRestore();
   });
 
   test("a wrong answer has its own sound", async () => {

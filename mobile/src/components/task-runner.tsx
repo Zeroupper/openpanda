@@ -20,6 +20,7 @@ import { saveFirstTry } from "../state/cards";
 import { Button } from "../ui/button";
 import { Card, Fill, Row } from "../ui/card";
 import { FeedbackCard } from "../ui/feedback";
+import { SpeakButton } from "../ui/icon";
 import { ProgressBar } from "../ui/progress";
 import { Bottom, Screen } from "../ui/screen";
 import { Input, Text } from "../ui/text";
@@ -30,7 +31,7 @@ import { Recording } from "./recording";
 import { Correction, SentenceBuilder } from "./sentence-builder";
 import { useSpeech } from "./use-speech";
 import { WordFeedback, WordQuestion } from "./word-question";
-import { Words } from "./words";
+import { Meaning, Words } from "./words";
 
 /** What the learner did with a task. */
 type Result = { grade: Grade; question: string; given: string; correct: string; note?: string };
@@ -255,7 +256,11 @@ function Build({ task, result, isTest, onAnswer, onNext }: TaskProps<BuildTask>)
       />
       {result ? (
         <Verdict result={result} onNext={onNext}>
-          <Correction sentence={sentence} built={picked.map((i) => tiles[i])} />
+          <Solution
+            sentence={sentence}
+            meaning={meaning}
+            built={result.grade === "correct" ? undefined : picked.map((i) => tiles[i])}
+          />
         </Verdict>
       ) : (
         <Bottom>
@@ -305,7 +310,10 @@ function WriteDown({ task: { sentence }, result, onAnswer, onNext }: TaskProps<W
       />
       {result ? (
         <Verdict result={result} onNext={onNext}>
-          <Correction sentence={sentence} built={sentenceTiles(result.given)} />
+          <Solution
+            sentence={sentence}
+            built={result.grade === "correct" ? undefined : sentenceTiles(result.given)}
+          />
         </Verdict>
       ) : (
         <Bottom>
@@ -317,6 +325,30 @@ function WriteDown({ task: { sentence }, result, onAnswer, onNext }: TaskProps<W
         </Bottom>
       )}
     </>
+  );
+}
+
+/** What the sentence means. The sentence itself is on the screen already, so it
+ * only comes back to correct what was `built`. */
+function Solution(props: { sentence: string; meaning?: string; built?: string[] }) {
+  const { sentence, meaning, built } = props;
+  const known = (
+    <Meaning
+      phrase={sentence}
+      meaning={meaning || undefined}
+      fallback={built ? undefined : sentence}
+    />
+  );
+  return built ? (
+    <>
+      <Correction sentence={sentence} built={built} />
+      {known}
+    </>
+  ) : (
+    <Row gap={4}>
+      {known}
+      <SpeakButton text={sentence} />
+    </Row>
   );
 }
 
@@ -356,7 +388,7 @@ function Say({ task: { sentence }, result, onAnswer, onNext }: TaskProps<SayTask
       {heard !== "" && <Text>{`${tr("I heard:")} “${heard}”`}</Text>}
       {result ? (
         <Verdict result={result} onNext={onNext}>
-          <Words weight={800}>{sentence}</Words>
+          <Solution sentence={sentence} />
         </Verdict>
       ) : (
         <Bottom>

@@ -41,8 +41,9 @@ once.
   write and say (as text) in AI exercises, with your level, goals and mistakes,
   goes to [OpenRouter](https://openrouter.ai/privacy) and the company whose AI
   model answers. It is sent under your own OpenRouter account and its settings.
-- **Translation: Google.** Words and sentences you ask to translate that are not
-  in the app are sent to Google Translate
+- **Translation: Google.** Words and sentences you ask to translate, and the
+  sentence of an exercise you just answered, are sent to Google Translate if
+  their translation is not in the app
   ([privacy policy](https://policies.google.com/privacy)).
 - **Speech: your phone's speech recognition.** When you turn on the microphone,
   your voice goes to the speech recognition of your phone, from Apple or Google.
