@@ -218,7 +218,9 @@ async function race(friend: Partial<View["challenges"][number]> = {}) {
     await act(async () => jest.advanceTimersByTime(3000));
     expect(screen.getByText("GO!")).toBeTruthy();
     for (const { options, correctIndex } of tasks) {
-      await act(async () => fireEvent.press(screen.getByText(options[correctIndex])));
+      // Some words are the same in both languages: the question comes first.
+      const [answer] = screen.getAllByText(options[correctIndex]).slice(-1);
+      await act(async () => fireEvent.press(answer));
       await act(async () => jest.advanceTimersByTime(1000));
     }
     expect(screen.getByText("All answered! Run!")).toBeTruthy();
