@@ -1,9 +1,9 @@
 import { aiModel, defaultModel } from "../data/settings";
 import { loadApiKey } from "../data/api-key";
+import { ShownError } from "../core/shown-error";
 import { tr } from "../languages/tr";
 
-/** Its message is shown to the learner. */
-export class AiError extends Error {}
+export class AiError extends ShownError {}
 
 export type Schema = Record<string, unknown>;
 

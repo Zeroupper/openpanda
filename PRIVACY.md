@@ -1,9 +1,10 @@
 # OpenPanda privacy policy
 
-Last changed: 26 December 2026
+Last changed: 27 December 2026
 
-OpenPanda has no accounts, no ads, no tracking and no server of its own. The
-developer does not receive anything you write, say or answer in the app.
+OpenPanda has no ads and no tracking, and works without an account. The
+developer does not receive anything you write, say or answer in the app. Only if
+you turn on Friends does a server of ours keep something about you: see below.
 
 ## What stays on your phone
 
@@ -11,6 +12,28 @@ Your progress, answers, goals and settings are stored on your phone. Your
 OpenRouter key is in its encrypted storage. Deleting the app deletes the
 progress. A backup of the phone, or a progress file you save or send yourself,
 can hold a copy.
+
+## Friends, only if you turn it on
+
+Choosing a nickname under Friends makes a profile on our server, which is rented
+from Hetzner in Germany. It keeps:
+
+- your nickname and tag,
+- your streak, your points of the week and the last day you practised,
+- who your friends are, who you asked and who you blocked,
+- your challenges for 14 days (the words asked and the scores) and the last cheer
+  to each friend for 3 days,
+- a copy of your progress. The app locks it with your recovery code before
+  sending it. We do not have the code, so we cannot open the copy, and cannot
+  bring it back if you lose the code.
+
+Friends you accepted see your nickname, tag, streak, points, last day, cheers and
+the challenges between you. Someone you ask to be friends sees your tag. Nobody
+else sees anything. The server uses your IP address for a moment to stop abuse
+and does not store it.
+
+"Delete my friends profile" in the app deletes all of this from the server at
+once.
 
 ## What is sent, and to whom
 
@@ -34,6 +57,7 @@ can hold a copy.
 
 ## Your choices
 
+- Delete your friends profile in the app, or never make one.
 - Delete your OpenRouter key in the app to stop everything sent to OpenRouter.
 - Refuse or turn off the microphone and notifications in the phone's settings.
   The rest of the app keeps working.

@@ -8,6 +8,7 @@ import { skillIcons } from "../../components/skills";
 import { toast } from "../../device/dialogs";
 import { tr } from "../../languages/tr";
 import { useApp } from "../../state/app";
+import { useFriends, waiting } from "../../state/friends";
 import { Row } from "../../ui/card";
 import { Icon, type IconName } from "../../ui/icon";
 import { fonts, Text } from "../../ui/text";
@@ -22,6 +23,7 @@ const tab = (title: string, icon: IconName) => ({
 
 export default function TabsLayout() {
   const theme = useTheme();
+  const news = useFriends((s) => waiting(s.view));
   return (
     <Tabs
       screenOptions={{
@@ -29,7 +31,9 @@ export default function TabsLayout() {
         tabBarStyle: { backgroundColor: theme.card, borderTopWidth: 0 },
         tabBarActiveTintColor: theme.accent,
         tabBarInactiveTintColor: theme.onSurfaceVariant,
-        tabBarLabelStyle: { fontSize: 13, fontFamily: fonts[800] },
+        // Six of them have to fit.
+        tabBarItemStyle: { paddingHorizontal: 0 },
+        tabBarLabelStyle: { fontSize: 12, fontFamily: fonts[800] },
         tabBarAllowFontScaling: false,
       }}
     >
@@ -37,6 +41,10 @@ export default function TabsLayout() {
       <Tabs.Screen name="practice" options={tab(tr("Practice"), "forum")} />
       <Tabs.Screen name="grammar" options={tab(tr("Grammar"), skillIcons.grammar)} />
       <Tabs.Screen name="exam" options={tab(tr("Exam"), skillIcons.exam)} />
+      <Tabs.Screen
+        name="friends"
+        options={{ ...tab(tr("Friends"), "group"), tabBarBadge: news || undefined }}
+      />
       <Tabs.Screen name="profile" options={tab(tr("Profile"), "person")} />
     </Tabs>
   );

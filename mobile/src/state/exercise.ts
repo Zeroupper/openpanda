@@ -3,6 +3,7 @@ import type { Skill } from "../core/answers";
 import { markExerciseDone } from "../data/settings";
 import { scheduleReminders } from "../device/reminders";
 import { refreshProgress, useApp } from "./app";
+import { syncFriends } from "./friends";
 import { tickDay } from "./week";
 
 /** Counts a finished exercise towards the streak, and celebrates the first one
@@ -13,5 +14,6 @@ export function finishExercise(skill: Skill, lessonId?: string) {
   tickDay(skill);
   refreshProgress();
   scheduleReminders();
+  syncFriends();
   if (useApp.getState().stats.exercisesToday === 1) router.push("/streak");
 }

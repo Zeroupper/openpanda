@@ -32,15 +32,29 @@ export function database(course: Course): SQLiteDatabase {
 
 export const backup = (course: Course): Uint8Array => database(course).serializeSync();
 
-/** Replaces all progress in a course with a backup, also one from an older
- * version. Throws, leaving the progress as it was, if the file is not one. */
-export function restore(course: Course, file: Uint8Array) {
+/** Throws if it is not a backup, or one from a newer version. */
+function openBackup(file: Uint8Array): SQLiteDatabase {
   const incoming = deserializeDatabaseSync(file);
   try {
     for (const table of ["review_state", "review_log", "settings"]) {
       incoming.getFirstSync(`SELECT * FROM ${table}`);
     }
+    if (versionOf(incoming) > version) throw new Error("From a newer version of the app");
     migrate(incoming);
+    return incoming;
+  } catch (e) {
+    incoming.closeSync();
+    throw e;
+  }
+}
+
+export const checkBackup = (file: Uint8Array) => openBackup(file).closeSync();
+
+/** Replaces all progress in a course with a backup, also one from an older
+ * version. Throws, leaving the progress as it was, if the file is not one. */
+export function restore(course: Course, file: Uint8Array) {
+  const incoming = openBackup(file);
+  try {
     backupDatabaseSync({ sourceDatabase: incoming, destDatabase: database(course) });
   } finally {
     incoming.closeSync();
@@ -56,8 +70,11 @@ export function deleteAll() {
   opened.clear();
 }
 
+const versionOf = (db: SQLiteDatabase) =>
+  db.getFirstSync<{ user_version: number }>("PRAGMA user_version")!.user_version;
+
 export function migrate(db: SQLiteDatabase) {
-  const from = db.getFirstSync<{ user_version: number }>("PRAGMA user_version")!.user_version;
+  const from = versionOf(db);
   if (from >= version) return;
   db.withTransactionSync(() => {
     if (from === 0) db.execSync(tables + answerLog);

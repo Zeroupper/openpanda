@@ -46,6 +46,17 @@ export const recentAnswers = (db: SQLiteDatabase, book: WordBook, now = Date.now
     )
     .filter((a) => a !== null);
 
+/** How many were right on the first try since then. */
+export const rightSince = (db: SQLiteDatabase, since: number): number =>
+  db.getFirstSync<{ count: number }>(
+    "SELECT COUNT(*) AS count FROM answer_log WHERE is_right AND first_try AND answered_at >= ?",
+    [since],
+  )!.count;
+
+/** 0 without any. */
+export const lastAnswerAt = (db: SQLiteDatabase): number =>
+  db.getFirstSync<{ at: number }>("SELECT IFNULL(MAX(answered_at), 0) AS at FROM answer_log")!.at;
+
 /** Reviews from before this log existed only know their card, so their texts
  * come from the word list. Null when the word is gone. */
 function named(a: Answer, book: WordBook): Answer | null {

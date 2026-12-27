@@ -1,14 +1,14 @@
 import { useEffect, useRef, useState } from "react";
-import { AiError } from "../ai/chat";
+import { ShownError } from "../core/shown-error";
 import { tr } from "../languages/tr";
 
 export function errorMessage(e: unknown): string {
-  if (e instanceof AiError) return e.message;
+  if (e instanceof ShownError) return e.message;
   console.warn(e);
   return tr("Something went wrong, try again.");
 }
 
-/** Runs one request to the AI at a time. */
+/** Runs one request at a time. */
 export function useRequest() {
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string>();

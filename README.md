@@ -23,6 +23,8 @@ Free, without an API key:
 - **Grammar lessons** with exercises
 - **Speaking practice**: say a sentence and see which words were understood
 - **A level check, a weekly plan and a daily streak**
+- **Friends**, if you want: compare your week, cheer and challenge each other. No
+  login, just a nickname
 
 With the AI tutor, on your own key:
 
@@ -68,8 +70,9 @@ device's encrypted storage and is never built into the app.
 
 ## Privacy
 
-No account, no ads, no tracking and no server of ours. Your progress stays on
-your phone. What is sent to OpenRouter, Google, Apple and Expo, and when, is in
+No login, no ads and no tracking. Your progress stays on your phone. Only if you
+turn on Friends does our server keep your nickname, scores and a copy of your
+progress that only you can open. What is sent to OpenRouter, Google, Apple and Expo, and when, is in
 the [privacy policy](PRIVACY.md).
 
 ## Install
@@ -111,6 +114,16 @@ APK from `deploy.sh`.
 | `device/` | Speech, microphone, reminders, files |
 | `ui/`, `components/` | Building blocks of the screens |
 | `app/` | The screens: one file per route |
+
+The server for Friends is in `server/`: Rust, axum and one SQLite file.
+
+```bash
+cd server
+cargo test
+cargo run         # on 127.0.0.1:8140, data in ./data
+./deploy.sh       # builds for Linux and puts it live
+bun load.ts       # simulated players
+```
 
 The scripts in `tool/` read the OpenRouter key from `.env` (gitignored, see
 `.env.example`).

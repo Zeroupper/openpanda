@@ -10,6 +10,13 @@ export function addDays(ms: number, days: number): number {
   return new Date(d.getFullYear(), d.getMonth(), d.getDate() + days).getTime();
 }
 
+/** `2026-12-27`, by the calendar of the phone. */
+export function dateOf(ms: number): string {
+  const d = new Date(ms);
+  const two = (n: number) => String(n).padStart(2, "0");
+  return `${d.getFullYear()}-${two(d.getMonth() + 1)}-${two(d.getDate())}`;
+}
+
 /** 0 is Monday. */
 export const weekday = (ms: number): number => (new Date(ms).getDay() + 6) % 7;
 
