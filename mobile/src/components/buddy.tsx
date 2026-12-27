@@ -3,7 +3,7 @@ import { useIsFocused } from "expo-router";
 import { useEffect, useState } from "react";
 import { Pressable, View } from "react-native";
 import { dayOf } from "../core/days";
-import { daysAway, moodOf, scarfWords, type Mood } from "../core/mascot";
+import { daysAway, moodOf, type Mood } from "../core/mascot";
 import type { Stats } from "../core/stats";
 import { tr } from "../languages/tr";
 import { useApp } from "../state/app";
@@ -65,7 +65,6 @@ export function Buddy({ news }: { news?: string }) {
       >
         <Mascot
           pose={pets > 0 ? "excited" : news ? "pointing" : mood}
-          scarf={stats.learned >= scarfWords}
           size={size}
           playing={playing}
         />

@@ -187,7 +187,7 @@ export default function LevelCheck() {
     <Screen>
       {title}
       <View style={{ alignItems: "center" }}>
-        <Mascot pose="waving" scarf={false} size={150} playing />
+        <Mascot pose="waving" size={150} playing />
       </View>
       {weekly ? (
         <Words variant="large" center>

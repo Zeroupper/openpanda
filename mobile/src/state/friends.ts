@@ -2,6 +2,7 @@ import type { SQLiteDatabase } from "expo-sqlite";
 import { create } from "zustand";
 import { addDays, dateOf, weekStart } from "../core/days";
 import { decrypt, encrypt, newCode, profileKey } from "../core/recovery-code";
+import { writeLook } from "../core/look";
 import type { Card } from "../core/session";
 import { ShownError } from "../core/shown-error";
 import { shuffle } from "../core/shuffle";
@@ -26,7 +27,7 @@ import { deleteProfile, loadProfile, profileIsHere, saveProfile, type Profile } 
 import { correctAnswers } from "../data/reviews";
 import { appSetting, exerciseTimes } from "../data/settings";
 import { tr } from "../languages/tr";
-import { switchCourse, useApp } from "./app";
+import { myLook, switchCourse, useApp } from "./app";
 import { readCards, wordChoice, writeCards } from "./cards";
 
 const challengeSize = 10;
@@ -50,8 +51,9 @@ export const openChallenges = (view?: View) =>
   view?.challenges.filter((c) => c.myDone < c.total) ?? [];
 export const waiting = (view?: View) => (view?.asking.length ?? 0) + openChallenges(view).length;
 
-export const nameOf = (view: View, { friend }: Challenge) =>
-  view.friends.find((f) => f.id === friend)?.name ?? "?";
+export const friendOf = (view: View, { friend }: Challenge) =>
+  view.friends.find((f) => f.id === friend);
+export const nameOf = (view: View, c: Challenge) => friendOf(view, c)?.name ?? "?";
 
 const lastPractisedAt = (db: SQLiteDatabase) =>
   exerciseTimes(db).reduce((last, at) => Math.max(last, at), lastAnswerAt(db));
@@ -70,6 +72,7 @@ function score(now = Date.now()): Score {
     points: all.reduce((sum, db) => sum + rightSince(db, weekStart(now)), 0),
     week: dateOf(weekStart(now)),
     day: dateOf(Math.max(...all.map(lastPractisedAt))),
+    look: writeLook(myLook(useApp.getState())),
   };
 }
 

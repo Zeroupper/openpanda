@@ -13,6 +13,8 @@ export type Friend = Person & {
   /** The Monday the points are of, and the day the friend last practised. */
   week: string;
   day: string;
+  /** Of their panda, for `readLook`. */
+  look: string;
   cheer: Cheer | null;
   /** Whether they have the app open. */
   online: boolean;
@@ -49,7 +51,7 @@ export type View = {
   challenges: Challenge[];
 };
 
-export type Score = { streak: number; points: number; week: string; day: string };
+export type Score = { streak: number; points: number; week: string; day: string; look: string };
 export type NewChallenge = { course: string; cards: string; total: number };
 
 /** The profile is gone, or has moved to another phone. */

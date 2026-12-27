@@ -482,7 +482,7 @@
   "Nobody has this tag. It looks like Anna#1234.": "Ingen har dette tag. Det ser ud som Anna#1234.",
   "One point for every answer right the first time.": "Ét point for hvert svar, der er rigtigt første gang.",
   "Open my profile": "Åbn min profil",
-  "Our server then keeps your nickname, streak, points and challenges for your friends, and a locked copy of your progress that only you can open. You can delete it all at any time.": "Vores server gemmer så dit kaldenavn, din stime, dine point og dine udfordringer til dine venner og en låst kopi af dine fremskridt, som kun du kan åbne. Du kan altid slette det hele.",
+  "Our server then keeps your nickname, panda, streak, points and challenges for your friends, and a locked copy of your progress that only you can open. You can delete it all at any time.": "Vores server gemmer så dit kaldenavn, din panda, din stime, dine point og dine udfordringer til dine venner og en låst kopi af dine fremskridt, som kun du kan åbne. Du kan altid slette det hele.",
   "Recovery code": "Gendannelseskode",
   "Remove": "Fjern",
   "Remove friend": "Fjern ven",
@@ -535,5 +535,17 @@
   "{0} challenges you": "{0} udfordrer dig",
   "{0} of {1} right. Can you beat that?": "{0} af {1} rigtige. Kan du slå det?",
   "{0} points this week": "{0} point i denne uge",
-  "{0} won with {1}. Ask for a rematch!": "{0} vandt med {1}. Bed om revanche!"
+  "{0} won with {1}. Ask for a rematch!": "{0} vandt med {1}. Bed om revanche!",
+  "Fur": "Pels",
+  "Hat": "Hat",
+  "Glasses": "Briller",
+  "Beard": "Skæg",
+  "Clothes": "Tøj",
+  "Neck": "Hals",
+  "Wrist": "Håndled",
+  "Paw": "Pote",
+  "Shape": "Form",
+  "Size": "Størrelse",
+  "My panda": "Min panda",
+  "Customize panda": "Tilpas din panda"
 }

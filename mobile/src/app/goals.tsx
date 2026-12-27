@@ -33,7 +33,7 @@ export default function GoalsScreen() {
     <Screen>
       <Stack.Screen options={{ title: tr("Your goals") }} />
       <View style={{ alignItems: "center" }}>
-        <Mascot pose="waving" scarf={false} size={130} playing />
+        <Mascot pose="waving" size={130} playing />
       </View>
       <Words variant="heading">{tr("Why are you learning {0}?", language)}</Words>
       <Words>{tr("Pick all that fit. Your lessons and conversations will be about them.")}</Words>

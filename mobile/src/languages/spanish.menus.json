@@ -482,7 +482,7 @@
   "Nobody has this tag. It looks like Anna#1234.": "Nadie tiene esta etiqueta. Es como Anna#1234.",
   "One point for every answer right the first time.": "Un punto por cada respuesta correcta a la primera.",
   "Open my profile": "Abrir mi perfil",
-  "Our server then keeps your nickname, streak, points and challenges for your friends, and a locked copy of your progress that only you can open. You can delete it all at any time.": "Nuestro servidor guarda entonces tu apodo, tu racha, tus puntos y tus retos para tus amigos, y una copia cerrada de tu progreso que solo tú puedes abrir. Puedes borrarlo todo cuando quieras.",
+  "Our server then keeps your nickname, panda, streak, points and challenges for your friends, and a locked copy of your progress that only you can open. You can delete it all at any time.": "Nuestro servidor guarda entonces tu apodo, tu panda, tu racha, tus puntos y tus retos para tus amigos, y una copia cerrada de tu progreso que solo tú puedes abrir. Puedes borrarlo todo cuando quieras.",
   "Recovery code": "Código de recuperación",
   "Remove": "Quitar",
   "Remove friend": "Quitar amigo",
@@ -535,5 +535,17 @@
   "{0} challenges you": "{0} te reta",
   "{0} of {1} right. Can you beat that?": "{0} de {1} correctas. ¿Puedes superarlo?",
   "{0} points this week": "{0} puntos esta semana",
-  "{0} won with {1}. Ask for a rematch!": "{0} ganó con {1}. ¡Pide la revancha!"
+  "{0} won with {1}. Ask for a rematch!": "{0} ganó con {1}. ¡Pide la revancha!",
+  "Fur": "Pelaje",
+  "Hat": "Sombrero",
+  "Glasses": "Gafas",
+  "Beard": "Barba",
+  "Clothes": "Ropa",
+  "Neck": "Cuello",
+  "Wrist": "Muñeca",
+  "Paw": "Pata",
+  "Shape": "Forma",
+  "Size": "Tamaño",
+  "My panda": "Mi panda",
+  "Customize panda": "Personalizar panda"
 }

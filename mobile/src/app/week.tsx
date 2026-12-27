@@ -51,7 +51,7 @@ export default function WeekPlan() {
     <Screen>
       <Stack.Screen options={{ title: tr("Your week") }} />
       <View style={{ alignItems: "center" }}>
-        <Mascot pose="pointing" scarf={false} size={130} playing />
+        <Mascot pose="pointing" size={130} playing />
       </View>
       {review ? (
         <Words isKnown variant="large">{review.summary}</Words>

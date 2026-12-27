@@ -2,9 +2,12 @@ import { router, useFocusEffect, useLocalSearchParams } from "expo-router";
 import { useCallback, useState } from "react";
 import { ActivityIndicator, Linking, Share } from "react-native";
 import { cheers, FriendSheet } from "../../components/friend-sheet";
+import { PandaPicture } from "../../components/panda-picture";
 import { useRequest } from "../../components/use-request";
+import { readLook } from "../../core/look";
 import { inviteLink, type Person, type View } from "../../data/friends-server";
 import { tr } from "../../languages/tr";
+import { myLook, useApp } from "../../state/app";
 import {
   current,
   join,
@@ -29,8 +32,27 @@ export default function Friends() {
   return (
     <Screen>
       <Text variant="headline">{tr("Friends")}</Text>
+      <MyPanda />
       {hasProfile ? <Everyone /> : <Join />}
     </Screen>
+  );
+}
+
+function MyPanda() {
+  const look = useApp(myLook);
+  return (
+    <Card>
+      <Row>
+        <PandaPicture look={look} size={104} />
+        <Fill>
+          <Button
+            icon="checkroom"
+            label={tr("Customize panda")}
+            onPress={() => router.push("/panda")}
+          />
+        </Fill>
+      </Row>
+    </Card>
   );
 }
 
@@ -68,7 +90,7 @@ function Join() {
       />
       <Text variant="small">
         {tr(
-          "Our server then keeps your nickname, streak, points and challenges for your friends, and a locked copy of your progress that only you can open. You can delete it all at any time.",
+          "Our server then keeps your nickname, panda, streak, points and challenges for your friends, and a locked copy of your progress that only you can open. You can delete it all at any time.",
         )}
       </Text>
       <Button
@@ -176,23 +198,27 @@ function OpenChallenges({ view }: { view: View }) {
 
 function Leaderboard({ view }: { view: View }) {
   const myWeek = useFriends((s) => s.week);
+  const look = useApp(myLook);
   const [picked, setPicked] = useState<number>();
   const friend = view.friends.find((f) => f.id === picked);
   const rows = [
-    { ...view.me, points: myWeek?.points ?? 0, streak: myWeek?.streak ?? 0, cheer: null, online: false },
-    ...view.friends.map((f) => ({ ...f, ...current(f) })),
+    { ...view.me, points: myWeek?.points ?? 0, streak: myWeek?.streak ?? 0, cheer: null, online: false, look },
+    ...view.friends.map((f) => ({ ...f, ...current(f), look: readLook(f.look) })),
   ].sort((a, b) => b.points - a.points);
   const about = cheers();
   return (
     <>
       <Group title={tr("This week")}>
-        {rows.map(({ id, name, points, streak, cheer, online }, i) => (
+        {rows.map(({ id, name, points, streak, cheer, online, look }, i) => (
           <ListRow
             key={id}
             start={
-              <Text variant="heading" center style={{ minWidth: 28 }}>
-                {i + 1}
-              </Text>
+              <Row gap={6}>
+                <Text variant="heading" center style={{ minWidth: 24 }}>
+                  {i + 1}
+                </Text>
+                <PandaPicture look={look} size={48} isFace />
+              </Row>
             }
             title={id === view.me.id ? `${name} (${tr("you")})` : name}
             about={[

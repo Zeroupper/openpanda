@@ -17,7 +17,6 @@ import Svg, { Circle, Defs, LinearGradient, Path, RadialGradient, Stop } from "r
 import { Confetti } from "../components/confetti";
 import { HeroPanda } from "../components/hero-panda";
 import { Mascot } from "../components/mascot";
-import { scarfWords } from "../core/mascot";
 import { celebrate } from "../device/celebration";
 import { tr } from "../languages/tr";
 import { useApp } from "../state/app";
@@ -216,7 +215,6 @@ type StageProps = {
 /** Where the panda turns into fire. */
 function Stage({ ref, clock, reached, drop, party }: StageProps) {
   const { height } = useWindowDimensions();
-  const scarf = useApp((s) => s.stats.learned >= scarfWords);
   const size = Math.min(230, height * 0.25);
   const hover = -size * 0.2;
   /** There is some air under the panda in its picture. */
@@ -340,12 +338,7 @@ function Stage({ ref, clock, reached, drop, party }: StageProps) {
           />
         ) : (
           <Animated.View style={{ transformOrigin: "50% 56%", transform: [{ rotate: tumble }] }}>
-            <Mascot
-              pose={reached("splat") ? "flat" : "falling"}
-              scarf={scarf}
-              size={size}
-              playing
-            />
+            <Mascot pose={reached("splat") ? "flat" : "falling"} size={size} playing />
           </Animated.View>
         )}
         <Whirl clock={clock} />

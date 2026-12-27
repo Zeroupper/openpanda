@@ -92,6 +92,13 @@ const LIVE_CHALLENGES: &str = "
   COMMIT;
 ";
 
+const LOOKS: &str = "
+  BEGIN;
+  ALTER TABLE users ADD COLUMN look TEXT NOT NULL DEFAULT '';
+  PRAGMA user_version = 2;
+  COMMIT;
+";
+
 /// Why not. The app has the words for each.
 #[derive(Debug, PartialEq)]
 pub enum No {
@@ -132,6 +139,8 @@ pub struct Friend {
     /// The Monday the points are of, and the day the friend was last here.
     week: String,
     day: String,
+    /// How their panda looks, as the app wrote it.
+    look: String,
     /// The last one from them.
     cheer: Option<String>,
     /// Whether they have the app open.
@@ -177,6 +186,8 @@ pub struct Score {
     pub points: u32,
     pub week: String,
     pub day: String,
+    /// Older apps do not send it.
+    pub look: Option<String>,
 }
 
 #[derive(Deserialize)]
@@ -219,6 +230,10 @@ fn valid_course(course: &str) -> bool {
     (2..=20).contains(&course.len()) && course.bytes().all(|b| b.is_ascii_lowercase())
 }
 
+fn valid_look(look: &str) -> bool {
+    look.len() <= 300 && look.bytes().all(|b| b.is_ascii_alphanumeric() || b":,".contains(&b))
+}
+
 fn valid_date(date: &str) -> bool {
     date.len() == 10 && date.bytes().all(|b| b.is_ascii_digit() || b == b'-')
 }
@@ -246,8 +261,9 @@ impl Store {
         let db = Connection::open(path)?;
         db.set_prepared_statement_cache_capacity(64);
         db.execute_batch(TABLES)?;
-        if db.query_row("PRAGMA user_version", [], |r| r.get::<_, i64>(0))? == 0 {
-            db.execute_batch(LIVE_CHALLENGES)?;
+        let version: usize = db.query_row("PRAGMA user_version", [], |r| r.get(0))?;
+        for step in [LIVE_CHALLENGES, LOOKS].iter().skip(version) {
+            db.execute_batch(step)?;
         }
         // From the time, so that it also goes up over a restart.
         Ok(Self { db, version: Cell::new(now()) })
@@ -343,12 +359,13 @@ impl Store {
     }
 
     pub fn score(&self, me: i64, s: &Score) -> Changed {
-        if !valid_date(&s.week) || !valid_date(&s.day) {
+        let look_ok = s.look.as_deref().is_none_or(valid_look);
+        if !valid_date(&s.week) || !valid_date(&s.day) || !look_ok {
             return Err(No::BadRequest);
         }
         self.run(
-            "UPDATE users SET streak = ?, points = ?, week = ?, day = ? WHERE id = ?",
-            params![s.streak.min(9_999), s.points.min(99_999), s.week, s.day, me],
+            "UPDATE users SET streak = ?, points = ?, week = ?, day = ?, look = IFNULL(?, look) WHERE id = ?",
+            params![s.streak.min(9_999), s.points.min(99_999), s.week, s.day, s.look, me],
         )?;
         self.friends(me)
     }
@@ -527,7 +544,7 @@ impl Store {
             version: self.version.get(),
             me: self.all(myself, [me], person)?.pop().ok_or(No::Auth)?,
             friends: self.all(
-                "SELECT u.id, u.name, u.digits, u.streak, u.points, u.week, u.day, c.kind
+                "SELECT u.id, u.name, u.digits, u.streak, u.points, u.week, u.day, u.look, c.kind
                  FROM links l JOIN users u ON u.id = l.whom
                  LEFT JOIN cheers c ON c.whom = l.who AND c.who = l.whom AND c.at > ?
                  WHERE l.who = ? AND l.kind = 'friend' ORDER BY u.lower_name",
@@ -539,7 +556,8 @@ impl Store {
                         points: r.get(4)?,
                         week: r.get(5)?,
                         day: r.get(6)?,
-                        cheer: r.get(7)?,
+                        look: r.get(7)?,
+                        cheer: r.get(8)?,
                         online: false,
                     })
                 },
@@ -663,6 +681,23 @@ mod tests {
         assert_eq!((c.my_done, c.my_right, c.friend_done, c.friend_right), (2, 1, 5, 4));
         assert_eq!(s.drop_challenge(bo, id), Ok(vec![anna]));
         assert!(s.view(anna).unwrap().challenges.is_empty());
+    }
+
+    #[test]
+    fn friends_see_how_the_panda_looks() {
+        let (s, anna, bo) = store_of(["Anna", "Bo"]);
+        befriend(&s, anna, bo);
+        let score = |look: Option<&str>| {
+            let day = "2026-12-21".to_string();
+            s.score(anna, &Score { streak: 1, points: 1, week: day.clone(), day, look: look.map(Into::into) })
+        };
+        assert_eq!(score(Some("fur:red,hat:crown")), Ok(vec![bo]));
+        score(None).unwrap();
+        assert_eq!(s.view(bo).unwrap().friends[0].look, "fur:red,hat:crown");
+        assert_eq!(score(Some("<b>")), Err(No::BadRequest));
+        assert_eq!(score(Some(&"a".repeat(301))), Err(No::BadRequest));
+        score(Some("")).unwrap();
+        assert_eq!(s.view(bo).unwrap().friends[0].look, "");
     }
 
     #[test]

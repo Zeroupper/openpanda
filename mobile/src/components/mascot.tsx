@@ -1,28 +1,28 @@
 import { useEffect, useState, type ReactNode, useLayoutEffect } from "react";
 import { AccessibilityInfo, Animated, Easing, StyleSheet, View } from "react-native";
-import Svg, { Circle, Ellipse, G, Path, Rect } from "react-native-svg";
-import type { Mood } from "../core/mascot";
-import { useTheme } from "../ui/theme";
+import Svg, { Ellipse, Path } from "react-native-svg";
+import type { Look } from "../core/look";
+import { myLook, useApp } from "../state/app";
+import {
+  Arm,
+  Body,
+  canvas,
+  Eyes,
+  Head,
+  Held,
+  OnHead,
+  paw,
+  shape,
+  shoulders,
+  SideArm,
+  SideBody,
+  SideLeg,
+  useFur,
+  type Pose,
+} from "./panda-parts";
 
-/** `flat` is knocked out, lying on its side; `pointing` is at what it stands on;
- * `falling` and `flat` are without colour. */
-export type Pose = Mood | "pointing" | "falling" | "flat" | "clapping";
-
-/** Everything is drawn on a square of this size. */
-const canvas = 200;
 const cycleMs = 4000;
 const ground = 185;
-
-const white = "#ffffff";
-const edge = "#dfe5f1";
-const pink = "#ffb3c1";
-const pale = "#d3d6dd";
-
-/** The head as in `assets/icon.svg`, wide at the cheeks. */
-export const headShape =
-  "M100 34C130 34 150 50 157 76C166 108 146 142 100 142C54 142 34 108 43 76C50 50 70 34 100 34Z";
-/** Fits it on the neck. */
-const onNeck = "translate(100 134) scale(0.94) translate(-100 -142)";
 
 /** Where something is at a moment of the cycle, from 0 to 1. A cycle ends as it
  * starts. */
@@ -55,7 +55,8 @@ type Moves = {
   rightArm: Motion;
 };
 
-const hanging: Motion = () => 10;
+const hangs = 10;
+const hanging: Motion = () => hangs;
 
 const clap: Motion = (t) => -35 - 52 * Math.cos(2 * Math.PI * 10 * t);
 const still: Motion = () => 0;
@@ -147,22 +148,29 @@ function useClock(pose: Pose, playing: boolean) {
 
 type Props = {
   pose: Pose;
-  scarf: boolean;
+  /** Of a friend's panda. Mine without it. */
+  look?: Look;
   size: number;
   playing: boolean;
 };
 
 /** A little panda, drawn in layers that each move on their own. */
-export function Mascot({ pose, scarf, size, playing }: Props) {
+export function Mascot({ pose, look: theirs, size, playing }: Props) {
   const clock = useClock(pose, playing);
+  const mine = useApp(myLook);
+  const look = theirs ?? mine;
+  const fur = useFur(look);
+  const { wide, tall } = shape(look);
   const sideways = pose === "falling" || pose === "flat";
-  // The black parts must stand out from a dark screen too.
-  const black = useTheme().dark && !sideways ? "#4a5070" : "#33364a";
   const move = moves[pose];
   const unit = size / canvas;
   const headY = pose === "sad" || pose === "pointing" ? 6 : 0;
   // Close enough for the paws to meet.
-  const shoulder = pose === "clapping" ? 28 : 36;
+  const shoulder = pose === "clapping" ? 28 : shoulders.x * wide;
+  const arm = (side: number): Motion => {
+    const up = side < 0 ? move.leftArm : move.rightArm;
+    return (t) => -side * up(t);
+  };
   return (
     // Its turning layers reach far outside it and would catch taps meant for others.
     <View pointerEvents="none" style={{ width: size, height: size }}>
@@ -180,6 +188,7 @@ export function Mascot({ pose, scarf, size, playing }: Props) {
           {
             transformOrigin: origin(100, ground),
             transform: [
+              { scale: sideways ? 1 : tall },
               { translateY: along(clock, (t) => unit * move.y(t)) },
               { scaleX: along(clock, (t) => 2 - move.stretch(t)) },
               { scaleY: along(clock, move.stretch) },
@@ -192,50 +201,32 @@ export function Mascot({ pose, scarf, size, playing }: Props) {
           // where the feet are when it sits, so both rest on the same line.
           <View style={[StyleSheet.absoluteFill, { transform: [{ translateY: unit * 36 }] }]}>
             <Layer>
-              <SideBody pose={pose} black={black} scarf={scarf} />
+              <SideBody pose={pose} scarf={look.neck === "scarf"} />
             </Layer>
             <Layer
               origin={[94, 120]}
               style={{ transform: [{ rotate: turning(clock, move.leftArm) }] }}
             >
-              <Ellipse
-                cx={92}
-                cy={140}
-                rx={12}
-                ry={21}
-                fill={black}
-                transform="rotate(-8 92 140)"
-              />
+              <SideArm />
             </Layer>
             <Layer
               origin={[160, 116]}
               style={{ transform: [{ rotate: turning(clock, move.rightArm) }] }}
             >
-              <SideLeg black={black} />
+              <SideLeg />
             </Layer>
           </View>
         ) : (
           <>
-            <Layer>
-              <Ellipse
-                cx={100}
-                cy={150}
-                rx={37}
-                ry={32}
-                fill={white}
-                stroke={edge}
-                strokeWidth={2.5}
-              />
-              <Ellipse cx={76} cy={174} rx={16} ry={11} fill={black} />
-              <Ellipse cx={124} cy={174} rx={16} ry={11} fill={black} />
-              {scarf && <Scarf />}
+            <Layer style={{ transform: [{ scaleX: wide }] }}>
+              <Body look={look} fur={fur} />
             </Layer>
             <View style={[StyleSheet.absoluteFill, { transform: [{ translateY: unit * headY }] }]}>
               <Layer>
-                <Head pose={pose} black={black} />
+                <Head pose={pose} fur={fur} beard={look.beard} />
               </Layer>
               <Layer origin={[100, 76]} style={{ transform: [{ scaleY: along(clock, blink) }] }}>
-                <Eyes pose={pose} black={black} />
+                <Eyes pose={pose} fur={fur} />
               </Layer>
               {pose === "sad" && (
                 <Layer
@@ -247,24 +238,39 @@ export function Mascot({ pose, scarf, size, playing }: Props) {
                   <Path d="M131 95Q137 104 131 107Q125 104 131 95Z" fill="#5cc3ff" />
                 </Layer>
               )}
+              <Layer>
+                <OnHead look={look} />
+              </Layer>
             </View>
             {[-1, 1].map((side) => (
-              <Layer
+              <Animated.View
                 key={side}
-                origin={[100 + side * shoulder, 140]}
-                style={{
-                  transform: [
-                    {
-                      rotate: turning(
-                        clock,
-                        (t) => -side * (side < 0 ? move.leftArm : move.rightArm)(t),
-                      ),
-                    },
-                  ],
-                }}
+                style={[
+                  StyleSheet.absoluteFill,
+                  {
+                    transformOrigin: origin(100 + side * shoulders.x, shoulders.y),
+                    transform: [
+                      { translateX: unit * side * (shoulder - shoulders.x) },
+                      { rotate: turning(clock, arm(side)) },
+                    ],
+                  },
+                ]}
               >
-                <Ellipse cx={100 + side * shoulder} cy={153} rx={9.5} ry={17} fill={black} />
-              </Layer>
+                {side < 0 && look.hand !== "none" && (
+                  // Stays upright, however the arm moves.
+                  <Layer
+                    origin={[100 - shoulders.x, paw]}
+                    style={{
+                      transform: [{ rotate: turning(clock, (t) => hangs - arm(side)(t)) }],
+                    }}
+                  >
+                    <Held look={look} />
+                  </Layer>
+                )}
+                <Layer>
+                  <Arm side={side} look={look} fur={fur} />
+                </Layer>
+              </Animated.View>
             ))}
           </>
         )}
@@ -279,7 +285,14 @@ export function Mascot({ pose, scarf, size, playing }: Props) {
             ],
           }}
         >
-          <Path d="M168 34H179L168 47H179" {...line} stroke="#8b9be0" strokeWidth={4} />
+          <Path
+            d="M168 34H179L168 47H179"
+            fill="none"
+            stroke="#8b9be0"
+            strokeWidth={4}
+            strokeLinecap="round"
+            strokeLinejoin="round"
+          />
         </Layer>
       )}
     </View>
@@ -303,114 +316,4 @@ export const Layer = ({ origin: around = [100, 100], style, children }: LayerPro
       {children}
     </Svg>
   </Animated.View>
-);
-
-const line = { fill: "none", strokeLinecap: "round", strokeLinejoin: "round" } as const;
-
-const mouths: Record<Pose, string> = {
-  waving: "M94 106Q100 113 106 106",
-  excited: "M91 105H109Q108 119 100 119Q92 119 91 105Z",
-  worried: "M91 110Q94 105 97 109Q100 113 103 109Q106 105 109 110",
-  sad: "M94 112Q100 105 106 112",
-  sleepy: "M97 110A3 3 0 0 0 103 110A3 3 0 0 0 97 110Z",
-  pointing: "M94 106Q100 113 106 106",
-  falling: "M92 113A8 9 0 0 0 108 113A8 9 0 0 0 92 113Z",
-  flat: "M91 110Q94 105 97 109Q100 113 103 109Q106 105 109 110",
-  clapping: "M91 105H109Q108 119 100 119Q92 119 91 105Z",
-};
-const open: Pose[] = ["excited", "falling", "clapping"];
-
-const SideBody = ({ pose, black, scarf }: { pose: Pose; black: string; scarf: boolean }) => (
-  <>
-    <Circle cx={180} cy={108} r={9} fill={white} stroke={edge} strokeWidth={2.5} />
-    <Ellipse cx={132} cy={116} rx={50} ry={29} fill={white} stroke={edge} strokeWidth={2.5} />
-    {scarf && <Path d="M92 92Q106 118 90 142L104 144Q122 118 106 90Z" fill="#9a9ea8" />}
-    <G transform="translate(64 106) rotate(-40) scale(0.78) translate(-100 -86)">
-      <Head pose={pose} black={black} />
-      <Eyes pose={pose} black={black} />
-    </G>
-  </>
-);
-
-const SideLeg = ({ black }: { black: string }) => (
-  <G transform="rotate(8 160 137)">
-    <Ellipse cx={160} cy={137} rx={17} ry={24} fill={black} />
-    <Ellipse cx={162} cy={149} rx={7} ry={6} fill={pale} />
-    <Circle cx={154} cy={156} r={2.4} fill={pale} />
-    <Circle cx={161} cy={158} r={2.4} fill={pale} />
-    <Circle cx={168} cy={156} r={2.4} fill={pale} />
-  </G>
-);
-
-const Head = ({ pose, black }: { pose: Pose; black: string }) => {
-  const cheek = pose === "falling" || pose === "flat" ? pale : pink;
-  const tongue = pose === "falling" ? "#8a8e98" : "#f0577a";
-  return (
-    <G transform={onNeck}>
-      <Circle cx={55} cy={45} r={20} fill={black} />
-      <Circle cx={145} cy={45} r={20} fill={black} />
-      <Path d={headShape} fill={white} stroke={edge} strokeWidth={2.5} />
-      <Circle cx={55} cy={109} r={8.5} fill={cheek} />
-      <Circle cx={145} cy={109} r={8.5} fill={cheek} />
-      <Ellipse cx={100} cy={95} rx={8.5} ry={5.5} fill="#33364a" />
-      <Path
-        d={mouths[pose]}
-        {...line}
-        fill={open.includes(pose) ? tongue : pose === "sleepy" ? "#33364a" : "none"}
-        stroke="#33364a"
-        strokeWidth={3.2}
-      />
-    </G>
-  );
-};
-
-/** The patches are the eyes, with a dot of light or closed. */
-const Eyes = ({ pose, black }: { pose: Pose; black: string }) => {
-  const eyes = [-1, 1].map((side) => {
-    const x = 100 + side * 26;
-    const tilt = -side * (pose === "sad" || pose === "worried" ? 48 : 32);
-    const closed = {
-      excited: "M-6 2Q0 -7 6 2",
-      clapping: "M-6 2Q0 -7 6 2",
-      sleepy: "M-6 0Q0 6 6 0",
-      flat: "M-6 0Q0 6 6 0",
-    }[pose as string];
-    return [
-      <Ellipse
-        key={`patch${side}`}
-        cx={x}
-        cy={80}
-        rx={16}
-        ry={20}
-        fill={black}
-        transform={`rotate(${tilt} ${x} 80)`}
-      />,
-      closed ? (
-        <Path
-          key={side}
-          d={closed}
-          {...line}
-          stroke={white}
-          strokeWidth={3.5}
-          transform={`translate(${x} 80)`}
-        />
-      ) : (
-        <Circle
-          key={side}
-          cx={pose === "pointing" ? x + 4 : x - side * 2}
-          cy={pose === "pointing" ? 86 : 76}
-          r={6}
-          fill={white}
-        />
-      ),
-    ];
-  });
-  return <G transform={onNeck}>{eyes}</G>;
-};
-
-const Scarf = () => (
-  <>
-    <Rect x={110} y={134} width={13} height={30} rx={5} fill="#c4203f" />
-    <Path d="M68 126Q100 142 132 126V137Q100 152 68 137Z" fill="#ec3b5c" />
-  </>
 );

@@ -1,7 +1,10 @@
 import { useEffect, useState } from "react";
 import { Animated, Easing, StyleSheet, View } from "react-native";
 import { Circle, Ellipse, Path } from "react-native-svg";
-import { headShape, Layer } from "./mascot";
+import { myLook, useApp } from "../state/app";
+import { Layer } from "./mascot";
+import { beards, hats, Sunglasses } from "./panda-clothes";
+import { furs, headShape } from "./panda-parts";
 
 type Value = Animated.AnimatedInterpolation<number>;
 
@@ -27,15 +30,15 @@ const right = (turns: number, at: number) => Math.sin(2 * Math.PI * turns + (at 
 const clamp = (x: number, low: number, high: number) => Math.min(high, Math.max(low, x));
 const visible = (depth: number) => clamp(8 * depth, 0, 1);
 
-const white = "#ffffff";
-const edge = "#dfe5f1";
-
 /** The panda as a superhero, with a cape. It turns like a round thing: its shape
  * stays, and what is on it travels around it. */
 export function HeroPanda({ size, spin, fist, flight, fire }: Props) {
   const unit = size / 200;
   const flap = useFlap();
-  const black = fire ? "#a8330c" : "#33364a";
+  const { fur, hat, beard } = useApp(myLook);
+  // The fire brings its colours and its hat back.
+  const { dark, light, edge, cheek } = furs[fire ? fur : "classic"];
+  const black = fire && fur === "classic" ? "#a8330c" : dark;
   const [cloth, lining] = fire ? ["#e8274b", "#b5143a"] : ["#c9ccd4", "#a3a7b1"];
 
   const turning = (f: (turns: number) => number) =>
@@ -137,10 +140,10 @@ export function HeroPanda({ size, spin, fist, flight, fire }: Props) {
         </Layer>
       ))}
       <Layer>
-        <Ellipse cx={100} cy={148} rx={35} ry={31} fill={white} stroke={edge} strokeWidth={2.5} />
+        <Ellipse cx={100} cy={148} rx={35} ry={31} fill={light} stroke={edge} strokeWidth={2.5} />
       </Layer>
       <Layer style={on(30, 180)}>
-        <Circle cx={100} cy={166} r={8} fill={white} stroke={edge} strokeWidth={2.5} />
+        <Circle cx={100} cy={166} r={8} fill={light} stroke={edge} strokeWidth={2.5} />
       </Layer>
       {[-1, 1].map((side) => (
         <Layer
@@ -169,7 +172,7 @@ export function HeroPanda({ size, spin, fist, flight, fire }: Props) {
           </Layer>
         ))}
         <Layer>
-          <Path d={headShape} fill={white} stroke={edge} strokeWidth={2.5} />
+          <Path d={headShape} fill={light} stroke={edge} strokeWidth={2.5} />
         </Layer>
         {/* It looks up to where it flies. */}
         <Animated.View
@@ -180,7 +183,7 @@ export function HeroPanda({ size, spin, fist, flight, fire }: Props) {
         >
           {[-1, 1].map((side) => (
             <Layer key={`cheek${side}`} style={on(50, side * 66)}>
-              <Circle cx={100} cy={109} r={8.5} fill={fire ? "#ffb3c1" : "#d3d6dd"} />
+              <Circle cx={100} cy={109} r={8.5} fill={fire ? cheek : "#d3d6dd"} />
             </Layer>
           ))}
           {!fire &&
@@ -196,12 +199,13 @@ export function HeroPanda({ size, spin, fist, flight, fire }: Props) {
                 />
                 <Path
                   d="M-7.5 -5L7 0.5A7.5 7.5 0 0 1 -7.5 -5Z"
-                  fill={white}
+                  fill="#ffffff"
                   transform={`translate(${100 - side * 2} 79) scale(${-side} 1)`}
                 />
               </Layer>
             ))}
           <Layer style={on(50, 0)}>
+            {fire && beard !== "none" && beards[beard]}
             <Ellipse cx={100} cy={95} rx={8.5} ry={5.5} fill="#33364a" />
             <Path
               d={fire ? "M87 107Q100 111 114 105Q113 123 101 123Q89 122 87 107Z" : mouth}
@@ -211,9 +215,10 @@ export function HeroPanda({ size, spin, fist, flight, fire }: Props) {
               strokeLinecap="round"
               strokeLinejoin="round"
             />
-            {fire && <Sunglasses />}
+            {fire && <Sunglasses color="#3a1408" />}
           </Layer>
         </Animated.View>
+        {fire && hat !== "none" && <Layer>{hats[hat]}</Layer>}
       </View>
     </View>
   );
@@ -225,17 +230,6 @@ const styles = StyleSheet.create({
   // On the neck, and out of the way of the arm.
   head: { transformOrigin: "50% 67%", transform: [{ rotate: "11deg" }, { scale: 0.94 }] },
 });
-
-const Sunglasses = () => (
-  <>
-    <Path
-      d="M44 66Q100 60 156 66L154 74Q150 98 128 98Q108 98 104 78Q100 74 96 78Q92 98 72 98Q50 98 46 74Z"
-      fill="#3a1408"
-    />
-    <Path d="M58 72L72 71L62 90Q56 84 55 76Z" fill="#ffffff" opacity={0.85} />
-    <Path d="M114 72L128 71L118 90Q112 84 111 76Z" fill="#ffffff" opacity={0.85} />
-  </>
-);
 
 /** Swings between -1 and 1, for as long as it is there. */
 function useFlap() {

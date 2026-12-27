@@ -3,9 +3,10 @@ import { router, usePathname } from "expo-router";
 import { useEffect, useState } from "react";
 import { Animated, View } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
+import { readLook } from "../core/look";
 import type { FriendsServer, View as Everything } from "../data/friends-server";
 import { tr } from "../languages/tr";
-import { nameOf, useFriends, withServer } from "../state/friends";
+import { friendOf, nameOf, useFriends, withServer } from "../state/friends";
 import { Button } from "../ui/button";
 import { Fill, Row } from "../ui/card";
 import { ErrorBox } from "../ui/feedback";
@@ -13,12 +14,15 @@ import { IconBadge, IconButton, type IconName } from "../ui/icon";
 import type { Hue } from "../ui/palettes";
 import { Text } from "../ui/text";
 import { useTheme } from "../ui/theme";
+import { PandaPicture } from "./panda-picture";
 import { useRequest } from "./use-request";
 
 type News = {
   key: string;
   icon: IconName;
   hue: Hue;
+  /** Of the friend's panda, instead of the icon. */
+  look?: string;
   title: string;
   about: string;
   yes: string;
@@ -46,7 +50,8 @@ function newsIn(view: Everything): News[] {
   const challenges = view.challenges
     .filter((c) => c.myDone === 0 && c.mine === c.accepted)
     .map((c): News => {
-      const shared = { icon: "sports-esports", hue: "orange", accept: c.id } as const;
+      const { look } = friendOf(view, c) ?? {};
+      const shared = { icon: "sports-esports", hue: "orange", look, accept: c.id } as const;
       const name = nameOf(view, c);
       return c.mine
         ? {
@@ -84,7 +89,7 @@ export function LiveCard() {
 }
 
 function Shown({ news, onClose }: { news: News; onClose: () => void }) {
-  const { icon, hue, title, about, yes, no, accept, reject } = news;
+  const { icon, hue, look, title, about, yes, no, accept, reject } = news;
   const { card, line } = useTheme();
   const insets = useSafeAreaInsets();
   const request = useRequest();
@@ -124,7 +129,11 @@ function Shown({ news, onClose }: { news: News; onClose: () => void }) {
       }}
     >
       <Row>
-        <IconBadge name={icon} hue={hue} />
+        {look === undefined ? (
+          <IconBadge name={icon} hue={hue} />
+        ) : (
+          <PandaPicture look={readLook(look)} size={60} isFace />
+        )}
         <Fill>
           <Text variant="title">{title}</Text>
           <Text variant="small">{about}</Text>

@@ -1,5 +1,7 @@
 import { router } from "expo-router";
+import { View } from "react-native";
 import type { Cheer, Friend } from "../data/friends-server";
+import { readLook } from "../core/look";
 import { toast } from "../device/dialogs";
 import { tr } from "../languages/tr";
 import { current, startChallenge, withServer } from "../state/friends";
@@ -11,6 +13,7 @@ import type { Hue } from "../ui/palettes";
 import { Sheet } from "../ui/sheet";
 import { Text } from "../ui/text";
 import { confirm } from "./confirm";
+import { Mascot } from "./mascot";
 import { useRequest } from "./use-request";
 
 /** Ready-made: friends cannot write to each other. */
@@ -52,6 +55,9 @@ export function FriendSheet({ friend, onClose }: { friend: Friend; onClose: () =
 
   return (
     <Sheet onClose={onClose}>
+      <View style={{ alignItems: "center" }}>
+        <Mascot pose="waving" look={readLook(friend.look)} size={130} playing />
+      </View>
       <Text variant="heading">{tag}</Text>
       <Text>
         {tr("Streak: {0} days", streak)} · {tr("{0} points this week", points)}

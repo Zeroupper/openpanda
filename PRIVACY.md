@@ -18,7 +18,7 @@ can hold a copy.
 Choosing a nickname under Friends makes a profile on our server, which is rented
 from Hetzner in Germany. It keeps:
 
-- your nickname and tag,
+- your nickname and tag, and how your panda looks,
 - your streak, your points of the week and the last day you practised,
 - who your friends are, who you asked and who you blocked,
 - your challenges for 14 days (the words asked and the scores) and the last cheer
@@ -27,7 +27,7 @@ from Hetzner in Germany. It keeps:
   sending it. We do not have the code, so we cannot open the copy, and cannot
   bring it back if you lose the code.
 
-Friends you accepted see your nickname, tag, streak, points, last day, cheers,
+Friends you accepted see your nickname, tag, panda, streak, points, last day, cheers,
 whether you have the app open, and the challenges between you with your score as
 you play. Someone you ask to be friends sees your tag. Nobody
 else sees anything. The server uses your IP address for a moment to stop abuse

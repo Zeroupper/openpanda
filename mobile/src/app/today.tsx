@@ -95,7 +95,7 @@ export default function Today() {
     <Screen>
       {title}
       <View style={{ alignItems: "center" }}>
-        <Mascot pose="waving" scarf={false} size={140} playing />
+        <Mascot pose="waving" size={140} playing />
       </View>
       {tutor ? (
         <>

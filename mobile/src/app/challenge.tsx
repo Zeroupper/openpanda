@@ -5,11 +5,14 @@ import { useConfirmLeave } from "../components/confirm";
 import { Mascot } from "../components/mascot";
 import { RoundResult } from "../components/round-result";
 import { TaskRunner } from "../components/task-runner";
+import { PandaPicture } from "../components/panda-picture";
+import type { Pose } from "../components/panda-parts";
 import { useRequest } from "../components/use-request";
+import { readLook, type Look } from "../core/look";
 import type { Challenge } from "../data/friends-server";
 import { tr } from "../languages/tr";
 import { finishExercise } from "../state/exercise";
-import { challengeTasks, nameOf, startChallenge, useFriends, withServer } from "../state/friends";
+import { challengeTasks, friendOf, startChallenge, useFriends, withServer } from "../state/friends";
 import { Button } from "../ui/button";
 import { Fill, Row } from "../ui/card";
 import { ErrorBox } from "../ui/feedback";
@@ -27,6 +30,7 @@ export default function ChallengeScreen() {
   const [known, setKnown] = useState(live);
   if (live && live !== known) setKnown(live);
   const challenge = live ?? known;
+  const friend = view && challenge && friendOf(view, challenge);
   if (!profile || (view && !challenge)) return <Redirect href="/friends" />;
   return (
     <>
@@ -35,8 +39,9 @@ export default function ChallengeScreen() {
         <Match
           key={challenge.id}
           challenge={challenge}
-          name={nameOf(view, challenge)}
-          isOnline={view.friends.some((f) => f.id === challenge.friend && f.online)}
+          name={friend?.name ?? "?"}
+          look={readLook(friend?.look)}
+          isOnline={friend?.online ?? false}
           isOver={!live}
         />
       ) : (
@@ -49,13 +54,15 @@ export default function ChallengeScreen() {
 type Props = {
   challenge: Challenge;
   name: string;
+  /** Of the friend's panda. */
+  look: Look;
   isOnline: boolean;
   /** Turned down, or gone with the friend. */
   isOver: boolean;
 };
 
 /** Both answer the same questions, and see how far the other one is. */
-function Match({ challenge, name, isOnline, isOver }: Props) {
+function Match({ challenge, name, look, isOnline, isOver }: Props) {
   const { id, mine, accepted, total, friendDone, friendRight } = challenge;
   // What was answered before leaving stays answered.
   const [from] = useState(challenge);
@@ -83,10 +90,14 @@ function Match({ challenge, name, isOnline, isOver }: Props) {
     send(next);
   }
 
+  const rival = (
+    <Rival name={name} look={look} done={friendDone} right={friendRight} total={total} />
+  );
+
   if (isOver && !isPlayed) {
     return (
       <Screen>
-        <Panda />
+        <Pandas look={look} theirs="sad" />
         <Text variant="heading" center>
           {tr("{0} can’t play right now.", name)}
         </Text>
@@ -100,7 +111,7 @@ function Match({ challenge, name, isOnline, isOver }: Props) {
   if (isWaiting) {
     return (
       <Screen>
-        <Panda />
+        <Pandas look={look} theirs={isOnline ? "waving" : "sleepy"} />
         <Text variant="heading" center>
           {tr("Waiting for {0}…", name)}
         </Text>
@@ -127,7 +138,7 @@ function Match({ challenge, name, isOnline, isOver }: Props) {
         skill="words"
         tasks={tasks}
         isTest
-        top={<Rival name={name} done={friendDone} right={friendRight} total={total} />}
+        top={rival}
         onAnswered={answered}
         onDone={() => {
           setIsPlayed(true);
@@ -139,14 +150,20 @@ function Match({ challenge, name, isOnline, isOver }: Props) {
 
   const isSent = challenge.myDone === total;
   const isFriendDone = friendDone === total;
+  const lead = isFriendDone ? score.right - friendRight : 0;
   return (
     <Screen>
+      <Pandas
+        look={look}
+        mine={lead < 0 ? "clapping" : "excited"}
+        theirs={!isFriendDone ? "waving" : lead > 0 ? "clapping" : "excited"}
+      />
       <RoundResult right={score.right} total={total} />
       {isFriendDone ? (
         <Text variant="heading" center>
-          {score.right > friendRight
+          {lead > 0
             ? tr("You beat {0}, who had {1}!", name, friendRight)
-            : score.right === friendRight
+            : lead === 0
               ? tr("A draw: {0} had {1} too.", name, friendRight)
               : tr("{0} won with {1}. Ask for a rematch!", name, friendRight)}
         </Text>
@@ -155,7 +172,7 @@ function Match({ challenge, name, isOnline, isOver }: Props) {
           {tr("{0} can’t play right now.", name)}
         </Text>
       ) : friendDone > 0 ? (
-        <Rival name={name} done={friendDone} right={friendRight} total={total} />
+        rival
       ) : (
         isSent && (
           <Text variant="large" center>
@@ -188,16 +205,21 @@ function Match({ challenge, name, isOnline, isOver }: Props) {
   );
 }
 
-const Panda = () => (
-  <View style={{ alignItems: "center" }}>
-    <Mascot pose="waving" scarf={false} size={150} playing />
+type PandasProps = { look: Look; mine?: Pose; theirs: Pose };
+
+/** Mine and the friend's. */
+const Pandas = ({ look, mine = "waving", theirs }: PandasProps) => (
+  <View style={{ flexDirection: "row", justifyContent: "center", paddingTop: 24 }}>
+    <Mascot pose={mine} size={140} playing />
+    <Mascot pose={theirs} look={look} size={140} playing />
   </View>
 );
 
-type RivalProps = { name: string; done: number; right: number; total: number };
+type RivalProps = { name: string; look: Look; done: number; right: number; total: number };
 
-const Rival = ({ name, done, right, total }: RivalProps) => (
+const Rival = ({ name, look, done, right, total }: RivalProps) => (
   <Row>
+    <PandaPicture look={look} size={40} isFace />
     <Text variant="small" weight={800} numberOfLines={1} style={{ maxWidth: "35%" }}>
       {name}
     </Text>

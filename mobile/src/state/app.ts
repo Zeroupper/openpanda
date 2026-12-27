@@ -3,6 +3,8 @@ import { PixelRatio } from "react-native";
 import { create } from "zustand";
 import { topics, type Answer } from "../core/answers";
 import { levels, type Level } from "../core/level";
+import { plainLook, readLook, scarfLook, writeLook, type Look } from "../core/look";
+import { scarfWords } from "../core/mascot";
 import { computeStats, type Stats } from "../core/stats";
 import { wordBook, type WordBook } from "../core/word-book";
 import { courses, setCurrentCourse, type Course, type GrammarLesson } from "../courses";
@@ -34,6 +36,8 @@ type App = {
   level: Level;
   hasKey: boolean;
   textScale: number;
+  /** Of my panda, once it was changed. */
+  look?: Look;
   /** Changes when everything on screen has to be built again. */
   opened: number;
 };
@@ -70,19 +74,25 @@ function load(course: Course) {
   };
 }
 
-const savedTextScale = () =>
-  Number(appSetting("text_scale")) || Math.max(defaultTextScale, PixelRatio.getFontScale());
+function savedSettings() {
+  const panda = appSetting("panda");
+  return {
+    textScale:
+      Number(appSetting("text_scale")) || Math.max(defaultTextScale, PixelRatio.getFontScale()),
+    look: panda === null ? undefined : readLook(panda),
+  };
+}
 
 export const useApp = create<App>()(() => ({
   ...load(courses.find((c) => c.id === appSetting("course")) ?? courses[0]),
-  textScale: savedTextScale(),
+  ...savedSettings(),
   hasKey: loadApiKey() !== "",
   opened: 0,
 }));
 
 export function switchCourse(course: Course) {
   setAppSetting("course", course.id);
-  useApp.setState((s) => ({ ...load(course), textScale: savedTextScale(), opened: s.opened + 1 }));
+  useApp.setState((s) => ({ ...load(course), ...savedSettings(), opened: s.opened + 1 }));
 }
 
 /** Throws if the file is not a backup. */
@@ -120,6 +130,14 @@ export function setLevel(level: Level) {
 export function setTextScale(textScale: number) {
   setAppSetting("text_scale", textScale.toFixed(2));
   useApp.setState({ textScale });
+}
+
+export const myLook = ({ look, stats }: App): Look =>
+  look ?? (stats.learned >= scarfWords ? scarfLook : plainLook);
+
+export function setLook(look: Look) {
+  setAppSetting("panda", writeLook(look));
+  useApp.setState({ look });
 }
 
 export function setApiKey(key: string) {

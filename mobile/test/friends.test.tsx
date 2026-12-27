@@ -40,7 +40,7 @@ jest.mock("expo", () => ({
 const anna = { id: 1, name: "Anna", tag: "Anna#0001" };
 const bo = { id: 2, name: "Bo", tag: "Bo#0002" };
 const empty: View = { version: 1, me: anna, friends: [], asking: [], asked: [], blocked: [], challenges: [] };
-const old = { week: "2020-01-06", day: "2020-01-07", cheer: null, online: true };
+const old = { week: "2020-01-06", day: "2020-01-07", look: "", cheer: null, online: true };
 
 const round = {
   id: 5,
@@ -248,4 +248,20 @@ test("a challenge that is turned down ends the waiting", async () => {
   await renderRouter("src/app", { initialUrl: "/challenge?id=5" });
   await seen({ challenges: [] });
   expect(screen.getByText("Bo can’t play right now.")).toBeTruthy();
+});
+
+test("the panda is dressed under Friends, and friends see it", async () => {
+  await renderRouter("src/app", { initialUrl: "/friends" });
+  await act(async () => fireEvent.press(screen.getByText("Customize panda")));
+  await act(async () => fireEvent.press(screen.getByLabelText("Hat 3")));
+  await act(async () => fireEvent.press(screen.getByText("Save")));
+  expect(useApp.getState().look?.hat).toBe("crown");
+  switchCourse(courses[1]);
+  expect(useApp.getState().look?.hat).toBe("crown");
+  switchCourse(courses[0]);
+
+  await join("Anna");
+  await act(async () => syncFriends());
+  const sync = jest.mocked(fetch).mock.calls.find(([url]) => String(url).endsWith("/sync"));
+  expect(JSON.parse(String(sync?.[1]?.body)).look).toContain("hat:crown");
 });
