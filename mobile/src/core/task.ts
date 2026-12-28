@@ -32,7 +32,13 @@ export type ChoiceTask = Logged & {
 export type WordTask = Logged & { kind: "word"; prompt: Prompt };
 
 /** Put together from its words, from `meaning` or, without one, by ear. */
-export type BuildTask = Logged & { kind: "build"; sentence: string; meaning: string };
+export type BuildTask = Logged & {
+  kind: "build";
+  sentence: string;
+  meaning: string;
+  /** Words that do not belong. Without them the course gives some. */
+  wrong?: string[];
+};
 
 /** Written down by ear. */
 export type WriteDownTask = Logged & { kind: "writeDown"; sentence: string };
@@ -47,7 +53,7 @@ export type Task = ChoiceTask | WordTask | BuildTask | WriteDownTask | SayTask;
 export const sentenceTiles = (sentence: string): string[] =>
   sentence
     .split(/\s+/)
-    .map((t) => t.replace(/[.,!?;:"]/g, ""))
+    .map((t) => t.replace(/[.,!?;:"¿¡]/g, ""))
     .filter(Boolean);
 
 /** Where a built sentence differs from the right one: the places of the words in

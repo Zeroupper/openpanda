@@ -1,4 +1,5 @@
-import type { Task } from "../core/task";
+import { sentenceTiles, type Task } from "../core/task";
+import { usableWrong } from "../core/wrong-words";
 import { tr } from "../languages/tr";
 import { choices, choiceTasks, gapRules, type Choices } from "./check-questions";
 import { AiError, chat, integer, list, object, text } from "./chat";
@@ -24,7 +25,7 @@ type Raw = {
   about: string;
   mistakes: number[];
   questions: Choices[];
-  sentences: { sentence: string; meaning: string }[];
+  sentences: { sentence: string; meaning: string; wrong: string[] }[];
 };
 
 export async function tutorLesson(record: string): Promise<TutorLesson> {
@@ -37,7 +38,7 @@ export async function tutorLesson(record: string): Promise<TutorLesson> {
 - "about": 2-4 short sentences in simple ${known}: the rule, with one ${target} example.
 - "mistakes": the numbers of the open mistakes that this rule explains; empty if none.
 - "questions": ${questionCount + 3} questions on exactly this, easiest first. "question": a ${target} sentence with one gap written as ___. "options": 3 ${target} ways to fill it, exactly one correct; the wrong ones are mistakes this student would make. ${gapRules} Vary the position of the correct option.
-- "sentences": 3 short ${target} sentences that use the same rule, with words the student got wrong where they fit. Normal written sentences, each with only one natural word order. "meaning": the ${known} translation.
+- "sentences": 3 short ${target} sentences that use the same rule, with words the student got wrong where they fit. Normal written sentences, each with only one natural word order. "meaning": the ${known} translation. "wrong": 4 single ${target} words that are NOT part of the sentence, as tempting mistakes: another form of a word in it, a look-alike, a wrong preposition. None may fit into the sentence and leave it a correct translation of "meaning": where that does not tell the gender or person, do not offer the other one.
 If the record says what the student learns for, take the sentences from that part of life. Never go above the student's level. Return JSON only.`,
     user: record,
     schema: object({
@@ -46,7 +47,7 @@ If the record says what the student learns for, take the sentences from that par
       about: text,
       mistakes: list(integer),
       questions: list(choices),
-      sentences: list(object({ sentence: text, meaning: text })),
+      sentences: list(object({ sentence: text, meaning: text, wrong: list(text) })),
     }),
     maxTokens: 3072,
     timeoutMs: 40_000,
@@ -61,6 +62,7 @@ If the record says what the student learns for, take the sentences from that par
         item: s.sentence,
         sentence: s.sentence,
         meaning: s.meaning,
+        wrong: usableWrong(s.wrong, sentenceTiles(s.sentence)),
       })),
   ];
   // A lesson of one or two would say too little about what was learned.

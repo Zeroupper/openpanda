@@ -13,6 +13,7 @@ import {
   type Task,
   type WriteDownTask,
 } from "../core/task";
+import { wrongByEar, wrongByMeaning } from "../core/wrong-words";
 import { praise, speak, stopSpeaking } from "../device/speech";
 import { tr } from "../languages/tr";
 import { logAnswer, useApp } from "../state/app";
@@ -220,9 +221,20 @@ const Reason = ({ option, why }: { option: string; why: string }) => (
   </View>
 );
 
+function wrongFor(sentence: string, byEar: boolean): string[] {
+  const { book, course, level } = useApp.getState();
+  const source = { book, language: course.target };
+  if (!byEar) return wrongByMeaning(sentence, source);
+  const others = course.content().speakingSentences.filter((s) => s.level === level);
+  return wrongByEar(sentence, others.map((s) => s.text), source);
+}
+
 function Build({ task, result, isTest, onAnswer, onNext }: TaskProps<BuildTask>) {
   const { sentence, meaning } = task;
-  const [tiles] = useState(() => shuffle(sentenceTiles(sentence)));
+  const [tiles] = useState(() => {
+    const wrong = task.wrong?.length ? task.wrong : wrongFor(sentence, !meaning);
+    return shuffle([...sentenceTiles(sentence), ...wrong]);
+  });
   const [picked, setPicked] = useState<number[]>([]);
   const target = useApp((s) => s.course.target);
 

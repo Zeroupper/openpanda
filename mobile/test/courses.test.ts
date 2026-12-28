@@ -1,6 +1,7 @@
 import { wordBook } from "../src/core/word-book";
 import { grammarLevels, levels } from "../src/core/level";
-import { grammarRoundSize } from "../src/core/task";
+import { grammarRoundSize, sentenceTiles } from "../src/core/task";
+import { usableWrong, wrongByEar } from "../src/core/wrong-words";
 import { courses } from "../src/courses";
 
 describe.each(courses.map((c) => [c.id, c] as const))("%s course", (_, course) => {
@@ -25,6 +26,16 @@ describe.each(courses.map((c) => [c.id, c] as const))("%s course", (_, course) =
   test("every grammar lesson fills a round", () =>
     expect(grammar.filter((l) => l.exercises.length < grammarRoundSize).map((l) => l.id)).toEqual([]));
 
+  test("a sentence said out loud is built from more words than it needs", () => {
+    const source = { book: wordBook(vocabulary, course), language: course.target };
+    const all = speakingSentences.map((s) => s.text);
+    for (const text of all) {
+      const wrong = wrongByEar(text, all, source);
+      expect(wrong).toHaveLength(4);
+      expect(usableWrong(wrong, sentenceTiles(text))).toEqual(wrong);
+    }
+  });
+
   test("grammar exercises have distinct options and a valid solution", () => {
     expect(new Set(grammar.map((l) => l.id)).size).toBe(grammar.length);
     const broken = grammar.flatMap((l) =>
@@ -35,6 +46,9 @@ describe.each(courses.map((c) => [c.id, c] as const))("%s course", (_, course) =
     expect(broken).toEqual([]);
   });
 });
+
+test("a word that is spelled in two ways is not offered as a wrong one", () =>
+  expect(usableWrong(["travelled", "travels", "Travels"], ["She", "traveled"])).toEqual(["travels"]));
 
 test("words asked by the same meaning are accepted for each other", () => {
   const word = (id: number, target: string, known: string[]) =>

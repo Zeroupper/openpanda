@@ -1,6 +1,7 @@
 import { bare } from "../core/check-answer";
 import type { Level } from "../core/level";
 import { sentenceTiles } from "../core/task";
+import { usableWrong } from "../core/wrong-words";
 import { currentCourse, type Word } from "../courses";
 import { tr } from "../languages/tr";
 import { AiError, chat, list, object, oneOf, text } from "./chat";
@@ -130,15 +131,11 @@ Return JSON only.`,
 export function usableTurn(raw: RawTurn, missed: Word[]): Turn | null {
   const answer = sentenceTiles(raw.answer);
   if (!raw.question || answer.length < 2) return null;
-  const used = new Set(answer.map((t) => t.toLowerCase()));
   return {
     question: raw.question,
     meaning: raw.meaning,
     answer,
-    wrong: raw.wrong
-      .flatMap(sentenceTiles)
-      .filter((t) => !used.has(t.toLowerCase()))
-      .slice(0, 4),
+    wrong: usableWrong(raw.wrong, answer),
     // Only a word the answer really uses may be announced.
     word: missed.find((w) => w.target === raw.word && says(answer.join(" "), w)),
   };
