@@ -17,6 +17,7 @@ import {
 import { speak, stopSpeaking } from "../device/speech";
 import { tr } from "../languages/tr";
 import { Button } from "../ui/button";
+import { Card } from "../ui/card";
 import { Group, ListRow } from "../ui/list";
 import { ProgressBar } from "../ui/progress";
 import { Screen } from "../ui/screen";
@@ -29,11 +30,27 @@ export const voiceName = (voice: Voice) =>
       ? tr("A mix")
       : tr("Voice {0}", voice);
 
+/** The same for every voice, to compare them. */
+const sample = () =>
+  currentCourse()
+    .content()
+    .speakingSentences.find((s) => s.level === "b1")!.text;
+
 export default function VoiceScreen() {
   const { isDownloaded, tookMs } = useVoices();
   useEffect(() => stopSpeaking, []);
   return (
-    <Screen>
+    <Screen
+      top={
+        isDownloaded && (
+          <Card style={{ marginHorizontal: 20, marginTop: 12 }}>
+            <Text variant="large" center>
+              {sample()}
+            </Text>
+          </Card>
+        )
+      }
+    >
       <Stack.Screen options={{ title: tr("Voice") }} />
       <Text variant="large">
         {tr("Natural voices, made on your phone. Every voice speaks every language in the app.")}
@@ -87,8 +104,7 @@ function Choice({ voice, about }: { voice: Voice; about?: string }) {
       selected={selected}
       onPress={() => {
         setVoice(voice);
-        const { speakingSentences } = currentCourse().content();
-        speak(speakingSentences[Math.floor(Math.random() * speakingSentences.length)].text);
+        speak(sample());
       }}
     />
   );
