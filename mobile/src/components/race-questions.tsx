@@ -44,7 +44,7 @@ export function RaceQuestions({ tasks, onAnswered, onEnd }: Props) {
       </Text>
     );
   }
-  const { question, options, correctIndex, topic, item, explanation, instruction } = task;
+  const { question, options, correctIndex, topic, item, explanation } = task;
 
   function choose(option: number) {
     if (answered.current === index) return;
@@ -69,7 +69,6 @@ export function RaceQuestions({ tasks, onAnswered, onEnd }: Props) {
 
   return (
     <>
-      <Text variant="small">{instruction}</Text>
       <ChoiceQuestion
         key={index}
         question={question}

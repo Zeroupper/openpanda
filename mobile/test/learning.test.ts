@@ -1,5 +1,5 @@
 import type { Answer } from "../src/core/answers";
-import { buildSession } from "../src/core/session";
+import { buildSession, cardKey } from "../src/core/session";
 import { applyReview, newState, quality, type ReviewState } from "../src/core/srs";
 import { weekday, weekStart } from "../src/core/days";
 import {
@@ -52,15 +52,16 @@ describe("session", () => {
     expect(ids([due(3, now - 1), due(9, now - 5), due(2, now + 5)], 5)).toEqual([9, 3, 1, 4, 5]);
   });
 
-  test("directions take turns", () => {
-    const cards = buildSession({
-      words,
-      directions: ["toKnown", "toTarget"],
-      states: [],
-      size: 4,
-      now,
-    });
-    expect(cards.map((c) => c.direction)).toEqual(["toKnown", "toTarget", "toKnown", "toTarget"]);
+  const bothWays = (states: ReviewState[], size: number) =>
+    buildSession({ words, directions: ["toKnown", "toTarget"], states, size, now }).map(cardKey);
+
+  test("a new word is met one way before the other", () => {
+    expect(bothWays([], 3)).toEqual(["1:en_hu", "2:en_hu", "3:en_hu"]);
+  });
+
+  test("directions take turns, each word once, also with many cards due", () => {
+    const states = [1, 2, 3, 4, 5, 6].map((id) => due(id, now - 10 + id));
+    expect(bothWays(states, 4)).toEqual(["1:en_hu", "2:hu_en", "3:en_hu", "4:hu_en"]);
   });
 });
 

@@ -2,6 +2,7 @@ import type { Course, GrammarLesson, GrammarSection } from "../courses";
 import { tr } from "../languages/tr";
 import { topics, type Answer, type Skill } from "./answers";
 import { promptFor } from "./prompt";
+import { cardKey } from "./session";
 import { directionOf } from "./srs";
 import { grammarTasks, type Task, type WordTask } from "./task";
 import type { WeakSpot } from "./weak-spots";
@@ -32,10 +33,13 @@ type LessonSource = {
   course: Course;
   book: WordBook;
   grammar: GrammarLesson[];
+  /** Whether a word is also asked the other way round. */
+  isBothWays?: boolean;
 };
 
 /** The lesson for the most persistent weak spots. */
-export function buildLesson({ spots, ownSentences, course, book, grammar }: LessonSource) {
+export function buildLesson(source: LessonSource) {
+  const { spots, ownSentences, course, book, grammar, isBothWays = false } = source;
   const top = (prefix: string, max: number) =>
     spots.filter((s) => s.topic.startsWith(prefix)).slice(0, max);
   const points = (picked: WeakSpot[]) =>
@@ -43,12 +47,14 @@ export function buildLesson({ spots, ownSentences, course, book, grammar }: Less
   const parts: LessonPart[] = [];
 
   const words = top(topics.word, maxWords);
-  const wordTasks = words.map((s) => wordTask(s, course, book)).filter((t) => t !== null);
+  const wordTopics = words.map((s) => s.topic);
+  const asked = new Set([...wordTopics, ...(isBothWays ? wordTopics.map(otherWay) : [])]);
+  const wordTasks = [...asked].map((t) => wordTask(t, course, book)).filter((t) => t !== null);
   if (wordTasks.length > 0) {
     const slipped = words.filter((s) => s.knownOn !== null).length;
     parts.push({
       skill: "words",
-      title: wordTasks.length === 1 ? tr("1 word") : tr("{0} words", wordTasks.length),
+      title: words.length === 1 ? tr("1 word") : tr("{0} words", words.length),
       about:
         slipped === 0
           ? tr("These words keep going wrong. Look at them once, then try from memory.")
@@ -70,7 +76,7 @@ export function buildLesson({ spots, ownSentences, course, book, grammar }: Less
     parts.push({
       skill: "grammar",
       title: lesson.title,
-      about: tr("{0} Read the rule again, then practise it.", reasonFor(spot)),
+      about: tr("{0} Read the rule again, then practise it.", reasonFor(spot)).trim(),
       points: spot.misses.slice(0, 3).map((miss) => ({ miss, reason: miss.note })),
       rules: lesson.sections,
       tasks: grammarTasks(lesson, {
@@ -117,7 +123,13 @@ export function buildLesson({ spots, ownSentences, course, book, grammar }: Less
   return parts;
 }
 
-function wordTask({ topic }: WeakSpot, course: Course, book: WordBook): WordTask | null {
+function otherWay(topic: string): string {
+  const [id, code] = topic.slice(topics.word.length).split(":");
+  const direction = directionOf(code) === "toKnown" ? "toTarget" : "toKnown";
+  return topics.word + cardKey({ wordId: Number(id), direction });
+}
+
+function wordTask(topic: string, course: Course, book: WordBook): WordTask | null {
   const [id, code] = topic.slice(topics.word.length).split(":");
   const word = book.byId(Number(id));
   if (!word) return null;
@@ -128,7 +140,7 @@ function wordTask({ topic }: WeakSpot, course: Course, book: WordBook): WordTask
 function reasonFor({ knownOn, badDays }: WeakSpot): string {
   const again = badDays > 1;
   if (knownOn === null) {
-    return again ? tr("Wrong on {0} different days.", badDays) : tr("New mistake.");
+    return again ? tr("Wrong on {0} different days.", badDays) : "";
   }
   const day = shortDate(knownOn);
   return again

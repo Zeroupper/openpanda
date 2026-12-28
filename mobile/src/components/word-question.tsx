@@ -35,7 +35,6 @@ export function WordQuestion({ prompt, onSubmit, isTyped = false, feedback }: Pr
   const input = useRef<ComponentRef<typeof TextInput>>(null);
   const mic = useRef<Dictation>(null);
   const answered = useRef(false);
-  const language = tr(prompt.answerLanguage.name);
   const inTarget = prompt.question === prompt.word.target;
   // Holding it before the answer would give that away.
   const Question = inTarget && feedback ? Words : Text;
@@ -70,9 +69,6 @@ export function WordQuestion({ prompt, onSubmit, isTyped = false, feedback }: Pr
 
   return (
     <>
-      <Words variant="large" center>
-        {tr("What is this in {0}?", language)}
-      </Words>
       <Row gap={4} style={{ justifyContent: "center" }}>
         <Question isSecret variant="word" center style={{ flexShrink: 1 }}>
           {prompt.question}
@@ -97,7 +93,7 @@ export function WordQuestion({ prompt, onSubmit, isTyped = false, feedback }: Pr
             onFocus={() => mic.current?.cancel()}
             onSubmitEditing={() => text.trim() && submit(text)}
             submitBehavior="submit"
-            placeholder={tr("Type in {0}", language)}
+            placeholder={tr("Type in {0}", tr(prompt.answerLanguage.name))}
             autoCorrect={false}
             autoCapitalize="none"
             autoComplete="off"

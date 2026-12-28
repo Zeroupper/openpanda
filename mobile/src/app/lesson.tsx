@@ -160,7 +160,6 @@ export default function Lesson() {
 function PartOpening({ part, onPractise }: { part: LessonPart; onPractise: () => void }) {
   return (
     <>
-      <Words variant="large">{part.about}</Words>
       <Rules sections={part.rules} />
       {part.rules.length > 0 && <Text variant="title">{tr("What went wrong")}</Text>}
       {part.points.map(({ miss, reason }) => (

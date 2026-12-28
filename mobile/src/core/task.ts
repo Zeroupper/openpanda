@@ -20,8 +20,6 @@ export type ChoiceTask = Logged & {
   passage?: string;
   /** The word it asks. */
   word?: Word;
-  /** Says what to do, where the question doesn't. */
-  instruction?: string;
   question: string;
   options: string[];
   correctIndex: number;

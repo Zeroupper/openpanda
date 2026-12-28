@@ -22,6 +22,8 @@ export function AnswerCard({ answer, note, showSkill }: Props) {
     (topic.startsWith(topics.word) && !toKnown) ||
     // A sentence of the tutor, built from its translation.
     item === correct;
+  // Else it only says how the sentence was asked.
+  const hasQuestion = !topic.startsWith(topics.sentence) || answer.skill === "rolePlay";
   return (
     <Card style={{ gap: 6 }}>
       {showSkill && (
@@ -30,9 +32,11 @@ export function AnswerCard({ answer, note, showSkill }: Props) {
           <Text variant="small">{skillLabel(answer.skill)}</Text>
         </Row>
       )}
-      <Words isKnown={toTarget} variant="title">
-        {question}
-      </Words>
+      {hasQuestion && (
+        <Words isKnown={toTarget} variant="title">
+          {question}
+        </Words>
+      )}
       {given !== "" && <Line verdict="wrong" text={given} inTarget={!toKnown} />}
       <Line verdict="correct" text={correct} inTarget={!toKnown} />
       {note !== "" && <Words isKnown variant="small">{note}</Words>}

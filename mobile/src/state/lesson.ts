@@ -4,6 +4,7 @@ import { grammarTasks } from "../core/task";
 import { findWeakSpots, sentenceMistakes } from "../core/weak-spots";
 import type { GrammarLesson } from "../courses";
 import { useApp } from "./app";
+import { cardChoice } from "./cards";
 
 const week = 7 * 24 * 60 * 60_000;
 
@@ -17,6 +18,7 @@ export function personalLesson(): LessonPart[] {
     course,
     book,
     grammar,
+    isBothWays: cardChoice().answerIn === "mixed",
   });
 }
 

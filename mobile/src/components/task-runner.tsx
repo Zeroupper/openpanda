@@ -130,7 +130,6 @@ export function TaskRunner(props: Props) {
         </View>
       }
     >
-      {isRepeat && <Words variant="label">{tr("Once more")}</Words>}
       {task.kind === "choice" ? (
         <Choice key={index} task={task} {...shared} />
       ) : task.kind === "build" ? (
@@ -193,11 +192,6 @@ function Choice({ task, result, isTest, onAnswer, onNext }: TaskProps<ChoiceTask
         <Card>
           <Text variant="large">{passage}</Text>
         </Card>
-      )}
-      {task.instruction && (
-        <Words variant="large" center>
-          {task.instruction}
-        </Words>
       )}
       <ChoiceQuestion
         question={question}

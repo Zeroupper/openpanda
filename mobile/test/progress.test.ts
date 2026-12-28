@@ -1,13 +1,22 @@
 import { readFileSync } from "node:fs";
 import type { Answer } from "../src/core/answers";
+import { buildLesson } from "../src/core/lesson";
 import { newState, type Direction } from "../src/core/srs";
 import { computeStats } from "../src/core/stats";
 import { wordBook } from "../src/core/word-book";
 import { courses } from "../src/courses";
+import { findWeakSpots } from "../src/core/weak-spots";
 import { recentAnswers, saveAnswer, saveFixed } from "../src/data/answers";
 import { backup, database, deleteAll, migrate, restore } from "../src/data/database";
 import { correctAnswers, reviewStates, reviewTimes, saveReview } from "../src/data/reviews";
-import { exerciseTimes, finishedLessons, markExerciseDone, parseTime } from "../src/data/settings";
+import {
+  courseSetting,
+  exerciseTimes,
+  finishedLessons,
+  markExerciseDone,
+  parseTime,
+  setCourseSetting,
+} from "../src/data/settings";
 
 const course = courses[0];
 afterEach(deleteAll);
@@ -66,6 +75,39 @@ test("answers from before mistakes could be fixed are kept", () => {
   expect(recentAnswers(db, book)).toEqual([miss]);
   saveFixed(db, miss, 5);
   expect(recentAnswers(db, book)).toEqual([{ ...miss, fixedAt: 5 }]);
+});
+
+test("an older version's digits and one-way default are put right", () => {
+  const db = database(course);
+  const at = Date.now();
+  const miss = { skill: "speaking", item: "", question: "", note: "", right: false } as const;
+  const said = (given: string, correct: string) =>
+    saveAnswer(db, { ...miss, topic: `say:${correct}`, given, correct, firstTry: true, at });
+  said("I am 30", "I am thirty.");
+  said("I am dirty", "I am thirsty.");
+  setCourseSetting(db, "card_direction", "toKnown");
+  setCourseSetting(db, "card_levels", "a1,a2");
+  db.execSync("PRAGMA user_version = 4");
+  migrate(db);
+  const answers = recentAnswers(db, wordBook(course.content().vocabulary, course));
+  expect(answers.map((a) => a.fixedAt !== undefined)).toEqual([true, false]);
+  expect(courseSetting(db, "card_direction")).toBeNull();
+  expect(courseSetting(db, "card_levels")).toBe("a1,a2");
+});
+
+test("a missed word is practised both ways, the missed way first", () => {
+  const { vocabulary, grammar } = course.content();
+  const book = wordBook(vocabulary, course);
+  const [{ id }] = vocabulary;
+  const db = database(course);
+  const miss = { skill: "words", item: "", question: "?", given: "?", correct: "x", note: "" } as const;
+  saveAnswer(db, { ...miss, topic: `word:${id}:hu_en`, right: false, firstTry: true, at: Date.now() });
+  const spots = findWeakSpots(recentAnswers(db, book), Date.now());
+  const source = { spots, ownSentences: [], course, book, grammar };
+  const topics = (isBothWays: boolean) =>
+    buildLesson({ ...source, isBothWays })[0].tasks.map((t) => t.topic);
+  expect(topics(true)).toEqual([`word:${id}:hu_en`, `word:${id}:en_hu`]);
+  expect(topics(false)).toEqual([`word:${id}:hu_en`]);
 });
 
 test("a word is as strong as its weaker side", () => {

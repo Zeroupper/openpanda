@@ -58,6 +58,7 @@ export function DictationButton(props: Props) {
         round.current = null;
         if (!heard.current && !error && restarts > 0) start(restarts - 1);
         else setListening(false);
+        if (error === "language-not-supported") onUnavailable();
       },
     });
   }

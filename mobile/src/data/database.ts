@@ -16,7 +16,7 @@ const directory: string =
     ? defaultDatabaseDirectory.replace(/files\/SQLite$/, "databases")
     : defaultDatabaseDirectory;
 
-const version = 4;
+const version = 5;
 const opened = new Map<string, SQLiteDatabase>();
 
 /** The progress in a course. Every course has its own file. */
@@ -80,7 +80,8 @@ export function migrate(db: SQLiteDatabase) {
     if (from === 0) db.execSync(tables + answerLog);
     if (from === 1) db.execSync(answerLog + answersFromReviews);
     if (from === 1 || from === 2) db.execSync(renameExamKeys);
-    db.execSync(fixedMistakes);
+    if (from < 4) db.execSync(fixedMistakes);
+    db.execSync(misheardNumbers + askBothWays);
     db.execSync(`PRAGMA user_version = ${version}`);
   });
 }
@@ -149,3 +150,14 @@ const renameExamKeys = `
 `;
 
 const fixedMistakes = "ALTER TABLE answer_log ADD COLUMN fixed_at INTEGER";
+
+/** Numbers were once heard as digits, which made a right sentence wrong. */
+const misheardNumbers = `
+  UPDATE answer_log SET fixed_at = answered_at
+  WHERE is_right = 0 AND fixed_at IS NULL AND topic LIKE 'say:%' AND given GLOB '*[0-9]*';
+`;
+
+/** The old default, also stored by picking a level. */
+const askBothWays = `
+  DELETE FROM settings WHERE key = 'card_direction' AND value = 'toKnown';
+`;

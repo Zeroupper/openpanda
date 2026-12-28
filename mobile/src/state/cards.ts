@@ -30,7 +30,7 @@ export function cardChoice(): CardChoice {
   const answerIn = courseSetting(db, "card_direction");
   const chosen = courseSetting(db, "card_levels")?.split(",");
   return {
-    answerIn: answerIn === "toTarget" || answerIn === "mixed" ? answerIn : "toKnown",
+    answerIn: answerIn === "toTarget" || answerIn === "toKnown" ? answerIn : "mixed",
     levels: chosen ? levels.filter((l) => chosen.includes(l)) : [level],
   };
 }
@@ -66,7 +66,7 @@ export const wordTask = (card: Card): WordTask => ({
 
 /** Its meaning to pick out of three. */
 export function wordChoice(card: Card): ChoiceTask {
-  const { word, question, answer, accepted, answerLanguage } = promptOf(card);
+  const { word, question, answer, accepted } = promptOf(card);
   const others = shuffle(
     useApp
       .getState()
@@ -86,7 +86,6 @@ export function wordChoice(card: Card): ChoiceTask {
     topic: topics.word + cardKey(card),
     item: "",
     word,
-    instruction: tr("What is this in {0}?", tr(answerLanguage.name)),
     question,
     options,
     correctIndex: options.indexOf(answer),

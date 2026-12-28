@@ -47,7 +47,8 @@ export function todayLesson(tutor?: TutorLesson): Task[] {
 
   const started = new Set(reviewStates(db).map(cardKey));
   const cards = sessionCards(cardChoice());
-  const others = cards.filter((c) => !fixed.has(topics.word + cardKey(c)));
+  const fixedWords = new Set(fixes.map((t) => t.kind === "word" && t.prompt.word.id));
+  const others = cards.filter((c) => !fixedWords.has(c.wordId));
   const due = others.filter((c) => started.has(cardKey(c))).slice(0, fit(reviews));
   const fresh = others.filter((c) => !started.has(cardKey(c))).slice(0, fit(newWords));
 

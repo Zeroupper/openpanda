@@ -148,7 +148,7 @@ test("a copy from a newer app does not sign the other phone out", async () => {
   const [code, db] = [newCode(), database(courses[0])];
   db.execSync("PRAGMA user_version = 99");
   files.set("/progress/english", encrypt(db.serializeSync() as Uint8Array<ArrayBuffer>, code));
-  db.execSync("PRAGMA user_version = 4");
+  db.execSync("PRAGMA user_version = 5");
   await expect(comeBack(code)).rejects.toThrow();
   expect(calls).not.toContain("POST /login");
 });
