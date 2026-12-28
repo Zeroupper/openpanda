@@ -589,5 +589,15 @@
   "You get a topic and write a few sentences. The AI corrects them and explains every mistake.": "Kapsz egy témát, és írsz pár mondatot. Az AI kijavítja, és minden hibát elmagyaráz.",
   "You hear a new text at your level, as often and as slowly as you like, and answer questions about it.": "Új szöveget hallgatsz a szinteden, ahányszor és amilyen lassan szeretnéd, aztán kérdésekre válaszolsz.",
   "You talk out loud for up to 3 minutes. Then you see your level, what went well, and a better way to say what went wrong.": "Legfeljebb 3 percig hangosan beszélgetsz. Utána látod a szintedet, mi ment jól, és hogyan mondhattad volna jobban, ami nem sikerült.",
-  "Your phone will ask to use the microphone, so that the app can hear you say the answer.": "A telefon engedélyt kér a mikrofonhoz, hogy az alkalmazás hallja a válaszodat."
+  "Your phone will ask to use the microphone, so that the app can hear you say the answer.": "A telefon engedélyt kér a mikrofonhoz, hogy az alkalmazás hallja a válaszodat.",
+  "Take the topics in order: read the rule, then answer {0} questions. With {1} right first time, the topic is done.": "Haladj sorban a témákkal: olvasd el a szabályt, aztán válaszolj {0} kérdésre. Ha {1} elsőre jó, kész a téma.",
+  "{0} of {1} done": "{0} / {1} kész",
+  "Beginner": "Kezdő",
+  "Elementary": "Alapszint",
+  "Intermediate": "Középszint",
+  "Upper intermediate": "Erős középszint",
+  "Next topic: {0}": "Következő téma: {0}",
+  "You need {0} right first time to finish this topic.": "{0} elsőre jó válasz kell, hogy kész legyen a téma.",
+  "Proficient": "Felsőfok",
+  "Below your level, so you can skip it": "A szinted alatt van, kihagyhatod"
 }

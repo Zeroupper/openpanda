@@ -588,5 +588,15 @@
   "You get a topic and write a few sentences. The AI corrects them and explains every mistake.": "Du får et emne og skriver et par sætninger. AI’en retter dem og forklarer hver fejl.",
   "You hear a new text at your level, as often and as slowly as you like, and answer questions about it.": "Du hører en ny tekst på dit niveau, så ofte og så langsomt du vil, og svarer på spørgsmål om den.",
   "You talk out loud for up to 3 minutes. Then you see your level, what went well, and a better way to say what went wrong.": "Du taler højt i op til 3 minutter. Så ser du dit niveau, hvad der gik godt, og en bedre måde at sige det på, der gik galt.",
-  "Your phone will ask to use the microphone, so that the app can hear you say the answer.": "Telefonen spørger, om appen må bruge mikrofonen, så den kan høre dit svar."
+  "Your phone will ask to use the microphone, so that the app can hear you say the answer.": "Telefonen spørger, om appen må bruge mikrofonen, så den kan høre dit svar.",
+  "Take the topics in order: read the rule, then answer {0} questions. With {1} right first time, the topic is done.": "Tag emnerne i rækkefølge: læs reglen, og svar så på {0} spørgsmål. Med {1} rigtige i første forsøg er emnet færdigt.",
+  "{0} of {1} done": "{0} af {1} færdige",
+  "Beginner": "Begynder",
+  "Elementary": "Grundniveau",
+  "Intermediate": "Mellemniveau",
+  "Upper intermediate": "Højere mellemniveau",
+  "Next topic: {0}": "Næste emne: {0}",
+  "You need {0} right first time to finish this topic.": "Du skal have {0} rigtige i første forsøg for at blive færdig med emnet.",
+  "Proficient": "Avanceret",
+  "Below your level, so you can skip it": "Under dit niveau, så du kan springe det over"
 }

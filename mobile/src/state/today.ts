@@ -1,5 +1,6 @@
 import { tutorLesson, type TutorLesson } from "../ai/tutor";
 import { isLearned, taskId, topics, type Answer } from "../core/answers";
+import { topicsLeft } from "../core/grammar-path";
 import { buildLesson } from "../core/lesson";
 import { openMistakes, quotableMistake, studentRecord } from "../core/record";
 import { cardKey, type Card } from "../core/session";
@@ -58,9 +59,8 @@ export function todayLesson(tutor?: TutorLesson): Task[] {
     prompt: promptOf(card),
   });
   const right = new Set(answers.filter((a) => a.right).map((a) => `${a.topic} ${a.item}`));
-  const next = grammar.find(
+  const next = topicsLeft(grammar, finishedLessons, level).find(
     (l) =>
-      !finishedLessons.has(l.id) &&
       !fixed.has(topics.grammar + l.id) &&
       l.exercises.some((_, i) => !right.has(`${topics.grammar + l.id} ${i}`)),
   );

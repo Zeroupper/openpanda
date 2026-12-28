@@ -40,6 +40,9 @@ export const taskId = (a: Pick<Answer, "topic" | "item" | "question" | "correct"
     : JSON.stringify([a.topic, a.item, a.question, a.correct]);
 
 /** Whether a round went well enough to call its subject learned. */
-export const isLearned = (right: number, total: number) => total > 0 && right / total >= 0.8;
+export const isLearned = (right: number, total: number) => total > 0 && right >= toLearn(total);
+
+/** How many have to be right for that. */
+export const toLearn = (total: number) => Math.ceil((total * 4) / 5);
 
 export const topics = { word: "word:", grammar: "grammar:", sentence: "say:" } as const;

@@ -274,6 +274,10 @@ describe.each(courses.map((c) => c.id))("%s", (id) => {
     const buttons = screen.getAllByRole("button");
     await act(async () => fireEvent.press(buttons.at(-1)!));
     expect(screen.getByText(`0 / ${grammarRoundSize}`)).toBeTruthy();
+
+    const { id } = useApp.getState().grammar[1];
+    await act(async () => router.replace({ pathname: "/grammar/[id]", params: { id } }));
+    expect(screen.queryByText(`0 / ${grammarRoundSize}`)).toBeNull();
   });
 
   test("holding a word translates it", async () => {

@@ -588,5 +588,15 @@
   "You get a topic and write a few sentences. The AI corrects them and explains every mistake.": "Recibes un tema y escribes unas frases. La IA las corrige y explica cada error.",
   "You hear a new text at your level, as often and as slowly as you like, and answer questions about it.": "Escuchas un texto nuevo de tu nivel, tantas veces y tan despacio como quieras, y respondes preguntas.",
   "You talk out loud for up to 3 minutes. Then you see your level, what went well, and a better way to say what went wrong.": "Hablas en voz alta hasta 3 minutos. Después ves tu nivel, qué salió bien y una forma mejor de decir lo que salió mal.",
-  "Your phone will ask to use the microphone, so that the app can hear you say the answer.": "El teléfono pedirá permiso para usar el micrófono, para que la aplicación pueda oír tu respuesta."
+  "Your phone will ask to use the microphone, so that the app can hear you say the answer.": "El teléfono pedirá permiso para usar el micrófono, para que la aplicación pueda oír tu respuesta.",
+  "Take the topics in order: read the rule, then answer {0} questions. With {1} right first time, the topic is done.": "Sigue los temas en orden: lee la regla y luego contesta {0} preguntas. Con {1} bien a la primera, el tema está terminado.",
+  "{0} of {1} done": "{0} de {1} terminados",
+  "Beginner": "Principiante",
+  "Elementary": "Elemental",
+  "Intermediate": "Intermedio",
+  "Upper intermediate": "Intermedio alto",
+  "Next topic: {0}": "Siguiente tema: {0}",
+  "You need {0} right first time to finish this topic.": "Necesitas {0} bien a la primera para terminar este tema.",
+  "Proficient": "Avanzado",
+  "Below your level, so you can skip it": "Por debajo de tu nivel: puedes saltártelo"
 }
