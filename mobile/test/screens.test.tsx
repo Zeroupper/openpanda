@@ -2,12 +2,16 @@ import { fireEvent, render, screen, within } from "@testing-library/react-native
 import { router, Stack } from "expo-router";
 import { renderRouter } from "expo-router/testing-library";
 import { act } from "react";
+import { setItem } from "expo-secure-store";
+import { createHash } from "node:crypto";
 import { readFileSync } from "node:fs";
+import { Linking } from "react-native";
 import { courses } from "../src/courses";
 import { markExam, writeExam } from "../src/ai/exam";
 import { answerTalk, markTalk } from "../src/ai/talk";
 import { SentenceBuilder } from "../src/components/sentence-builder";
 import { TaskRunner } from "../src/components/task-runner";
+import { bare } from "../src/core/check-answer";
 import { promptFor } from "../src/core/prompt";
 import { placeAt } from "../src/core/place-at";
 import { grammarRoundSize, sentenceTiles, type Task } from "../src/core/task";
@@ -16,15 +20,18 @@ import { saveExam } from "../src/data/settings";
 import { playVerdict } from "../src/device/sounds";
 import { canListen, listen } from "../src/device/microphone";
 import { speak } from "../src/device/speech";
-import { tr } from "../src/languages/tr";
-import { logAnswer, restoreProgress, switchCourse, useApp } from "../src/state/app";
+import { tr, trKnown, trTarget } from "../src/languages/tr";
+import { logAnswer, restoreProgress, setMenuLanguage, switchCourse, useApp } from "../src/state/app";
 import { cardChoice, sessionCards, writeCards } from "../src/state/cards";
 import { allChecks, saveLevelCheck, saveWeekly } from "../src/state/checks";
 import { goals, saveGoals } from "../src/state/goals";
+import { startLogin } from "../src/state/openrouter-login";
 import { useShown } from "../src/state/shown-word";
 import { currentWeek, writeReview } from "../src/state/week";
 import { finishLesson, writeLesson } from "../src/state/today";
 
+// English menus in the course from Hungarian, to find things by.
+jest.mock("../src/languages/hungarian.menus.json", () => ({}));
 jest.mock(
   "lottie-react-native",
   () =>
@@ -48,7 +55,9 @@ jest.mock("../src/device/speech", () => ({
 jest.mock("../src/device/sounds", () => ({ playVerdict: jest.fn() }));
 jest.mock("../src/device/microphone", () => ({
   canListen: jest.fn(async () => false),
+  mayListen: jest.fn(async () => false),
   micWorks: () => true,
+  hasSpeech: () => true,
   cannotListen: () => "",
   listen: jest.fn(),
 }));
@@ -126,11 +135,14 @@ jest.mock("../src/ai/review", () => ({
     focus: ["listening", "speaking"],
   }),
 }));
-jest.mock("expo-secure-store", () => ({
-  getItem: () => "sk-or-test",
-  setItem: jest.fn(),
-  deleteItemAsync: jest.fn(),
-}));
+jest.mock("expo-secure-store", () => {
+  const saved = new Map([["openrouter_api_key", "sk-or-test"]]);
+  return {
+    getItem: (name: string) => saved.get(name) ?? null,
+    setItem: jest.fn((name: string, value: string) => void saved.set(name, value)),
+    deleteItemAsync: jest.fn(),
+  };
+});
 
 const open = async (initialUrl: string) => {
   await renderRouter("src/app", { initialUrl });
@@ -178,12 +190,12 @@ describe.each(courses.map((c) => c.id))("%s", (id) => {
     expect(screen.queryByText(/Unmatched/)).toBeNull();
   });
 
-  test("home shows every level that has words", async () => {
-    await open("/");
+  test("progress shows every level that has words", async () => {
+    await open("/progress");
     await act(async () => fireEvent.press(screen.getByText(tr("Word strength"))));
     const withWords = useApp.getState().stats.levels.filter((l) => l.words > 0);
     for (const { level } of withWords) {
-      expect(screen.getByText(level.toUpperCase())).toBeTruthy();
+      expect(screen.getAllByText(level.toUpperCase())).not.toHaveLength(0);
     }
   });
 
@@ -202,7 +214,7 @@ describe.each(courses.map((c) => c.id))("%s", (id) => {
     expect(screen.getByText(tr("Hihi, that tickles!"))).toBeTruthy();
   });
 
-  test("home shows where it goes wrong, and a tap practises that", async () => {
+  test("home shows what to practise again, and a tap practises that", async () => {
     const before = useApp.getState().answers;
     for (const item of ["a", "b"]) {
       logAnswer({
@@ -217,7 +229,7 @@ describe.each(courses.map((c) => c.id))("%s", (id) => {
       });
     }
     await open("/");
-    expect(screen.getByText(tr("Where it goes wrong").split(/(?<=\s)/)[0])).toBeTruthy();
+    expect(screen.getByText(tr("Ready to practise").split(/(?<=\s)/)[0])).toBeTruthy();
     await act(async () => fireEvent.press(screen.getByLabelText(`${tr("Listening")}: 2`)));
     expect(screen.getByText(tr("Start listening"))).toBeTruthy();
     useApp.setState({ answers: before });
@@ -232,7 +244,7 @@ describe.each(courses.map((c) => c.id))("%s", (id) => {
   });
 
   test("a day of the chart can be touched", async () => {
-    await open("/");
+    await open("/progress");
     const chart = screen.getByTestId("history");
     await act(async () => fireEvent(chart, "layout", { nativeEvent: { layout: { width: 300 } } }));
     await act(async () => fireEvent(chart, "responderGrant", { nativeEvent: { locationX: 0 } }));
@@ -261,7 +273,7 @@ describe.each(courses.map((c) => c.id))("%s", (id) => {
     await open(`/grammar/${useApp.getState().grammar[0].id}`);
     const buttons = screen.getAllByRole("button");
     await act(async () => fireEvent.press(buttons.at(-1)!));
-    expect(screen.getByText(`1 / ${grammarRoundSize}`)).toBeTruthy();
+    expect(screen.getByText(`0 / ${grammarRoundSize}`)).toBeTruthy();
   });
 
   test("holding a word translates it", async () => {
@@ -325,9 +337,9 @@ describe.each(courses.map((c) => c.id))("%s", (id) => {
     asked.mockRestore();
   });
 
-  test("words on Home can be held", async () => {
-    await open("/");
-    const first = tr("Mistakes left: {0}").split(/(?<=\s)/)[0];
+  test("words on Progress can be held", async () => {
+    await open("/progress");
+    const first = tr("Ready to practise: {0}").split(/(?<=\s)/)[0];
     await act(async () => fireEvent(screen.getAllByText(first)[0], "longPress"));
     expect(screen.getByText(tr("Open in Google Translate"))).toBeTruthy();
     await act(async () => fireEvent.press(screen.getAllByLabelText(tr("Back")).at(-1)!));
@@ -373,6 +385,64 @@ describe.each(courses.map((c) => c.id))("%s", (id) => {
     };
     expect(inScroll("Level")).toBe(true);
     expect(inScroll("Start")).toBe(false);
+  });
+
+  test("the menus can be in the language being learnt", async () => {
+    const { course } = useApp.getState();
+    const { menus } = course.target;
+    await act(async () => setMenuLanguage(true));
+    await open("/practice");
+    expect(screen.getAllByText(menus?.Practice ?? "Practice")).not.toHaveLength(0);
+    await act(async () => setMenuLanguage(false));
+    // What they agree to and what is said out loud do not follow it.
+    expect(trTarget("Practice")).toBe(menus?.Practice ?? "Practice");
+    expect(trKnown("Practice")).toBe(tr("Practice"));
+  });
+
+  test("without a key an exercise shows what the AI does in it", async () => {
+    const { hasKey } = useApp.getState();
+    useApp.setState({ hasKey: false });
+    await open("/practice");
+    await act(async () => fireEvent.press(screen.getByText(tr("Writing"))));
+    await act(async () => fireEvent.press(screen.getByText(tr("Unlock with OpenRouter"))));
+    expect(screen.getByText(tr("Agree and sign in with OpenRouter"))).toBeTruthy();
+    useApp.setState({ hasKey });
+  });
+
+  test("signing in with OpenRouter saves the key it gives", async () => {
+    const opened = jest.spyOn(Linking, "openURL").mockResolvedValue();
+    const asked = jest
+      .spyOn(globalThis, "fetch")
+      .mockImplementation(async () => Response.json({ key: "sk-or-new" }));
+    await startLogin();
+    const sent = new URL(opened.mock.lastCall![0]).searchParams;
+    await open("/openrouter?code=abc");
+    const { code, code_verifier } = JSON.parse(String(asked.mock.lastCall![1]!.body));
+    expect(code).toBe("abc");
+    expect(sent.get("code_challenge")).toBe(
+      createHash("sha256").update(code_verifier).digest("base64url"),
+    );
+    expect(setItem).toHaveBeenLastCalledWith(expect.any(String), "sk-or-new");
+    opened.mockRestore();
+    asked.mockRestore();
+  });
+
+  test("a login that was not started here is refused", async () => {
+    const asked = jest.spyOn(globalThis, "fetch");
+    await open("/openrouter?code=abc");
+    expect(screen.getByText(tr("Signing in did not work. Try again."))).toBeTruthy();
+    expect(asked).not.toHaveBeenCalled();
+    asked.mockRestore();
+  });
+
+  test("an example has the word itself in it", () => {
+    const { course, book } = useApp.getState();
+    const { examples } = course.content();
+    for (const [id, text] of Object.entries(examples)) {
+      const word = book.byId(Number(id))!;
+      const forms = [word.target, ...(word.forms ?? [])].map((f) => bare(f, course.target));
+      expect(forms.some((f) => text.toLowerCase().includes(f.toLowerCase()))).toBe(true);
+    }
   });
 
   test("a word is said when it is added to the sentence", async () => {

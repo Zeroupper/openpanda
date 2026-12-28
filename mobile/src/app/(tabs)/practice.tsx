@@ -1,6 +1,6 @@
 import { router, useFocusEffect } from "expo-router";
 import { useCallback, useState } from "react";
-import { AddKey } from "../../components/add-key";
+import { AiPreview, type Preview } from "../../components/ai-preview";
 import { skillHues, skillIcons, skillLabel, skillRoutes } from "../../components/skills";
 import type { Skill } from "../../core/answers";
 import { tr } from "../../languages/tr";
@@ -13,6 +13,7 @@ import { Tile } from "../../ui/tile";
 export default function Practice() {
   const hasKey = useApp((s) => s.hasKey);
   const language = tr(useApp((s) => s.course).target.name);
+  const [shown, setShown] = useState<Preview>();
   const [lesson, setLesson] = useState(personalLesson);
   useFocusEffect(useCallback(() => setLesson(personalLesson()), []));
   const tile = (skill: Skill, about: string, title = skillLabel(skill)) => (
@@ -25,6 +26,17 @@ export default function Practice() {
       onPress={() => router.push(skillRoutes[skill])}
     />
   );
+  const withAi = (skill: Exclude<Preview, "talk">, about: string) => (
+    <Tile
+      wide
+      isLocked={!hasKey}
+      icon={skillIcons[skill]}
+      hue={skillHues[skill]}
+      title={skillLabel(skill)}
+      about={about}
+      onPress={() => (hasKey ? router.push(skillRoutes[skill]) : setShown(skill))}
+    />
+  );
   return (
     <Screen>
       <Text variant="headline">{tr("Practice")}</Text>
@@ -33,24 +45,31 @@ export default function Practice() {
       {/* Without the AI, so they need no key. */}
       {tile("words", tr("Cards with the words you need next."))}
       {tile("speaking", tr("Say a sentence out loud."))}
-      {hasKey ? (
-        <>
-          <Tile
-            wide
-            icon="record-voice-over"
-            hue="teal"
-            title={tr("Conversation")}
-            about={tr("Talk with the tutor out loud, about real situations.")}
-            onPress={() => router.push("/talk")}
-          />
-          {tile("rolePlay", tr("Talk in a real situation, word by word."))}
-          {tile("writing", tr("Write in {0} and see what to fix.", language))}
-          {tile("reading", tr("Read a short text at your level."))}
-          {tile("listening", tr("Listen, then answer the questions."))}
-          {tile("exam", tr("See if you pass your level."))}
-        </>
-      ) : (
-        <AddKey about={tr("Opens conversations, role-play, writing, reading, listening and exams")} />
+      {!hasKey && (
+        <Text variant="title" style={{ marginTop: 8 }}>
+          {tr("With the AI tutor")}
+        </Text>
+      )}
+      <Tile
+        wide
+        isLocked={!hasKey}
+        icon="record-voice-over"
+        hue="teal"
+        title={tr("Conversation")}
+        about={tr("Talk with the tutor out loud, about real situations.")}
+        onPress={() => (hasKey ? router.push("/talk") : setShown("talk"))}
+      />
+      {withAi("rolePlay", tr("Talk in a real situation, word by word."))}
+      {withAi("writing", tr("Write in {0} and see what to fix.", language))}
+      {withAi("reading", tr("Read a short text at your level."))}
+      {withAi("listening", tr("Listen, then answer the questions."))}
+      {withAi("exam", tr("See if you pass your level."))}
+      {shown && (
+        <AiPreview
+          title={shown === "talk" ? tr("Conversation") : skillLabel(shown)}
+          preview={shown}
+          onClose={() => setShown(undefined)}
+        />
       )}
     </Screen>
   );

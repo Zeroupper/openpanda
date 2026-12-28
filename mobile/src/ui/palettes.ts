@@ -22,6 +22,10 @@ export const palettes = {
     card: "#ffffff",
     field: "#e2e8f5",
     line: "#ccd5e8",
+    /** Around what can be tapped or filled in: 3 to 1 against what is behind it. */
+    outline: "#7d8aa8",
+    /** How far something is. */
+    progress: "#12824f",
   },
   dark: {
     primary: "#ffc52e",
@@ -33,6 +37,8 @@ export const palettes = {
     card: "#1d2840",
     field: "#2b3753",
     line: "#364566",
+    outline: "#6b7c9e",
+    progress: "#3ecf8e",
   },
 };
 

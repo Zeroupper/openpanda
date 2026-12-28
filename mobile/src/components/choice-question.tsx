@@ -1,5 +1,6 @@
 import { View } from "react-native";
-import { Icon } from "../ui/icon";
+import { Row } from "../ui/card";
+import { Icon, SpeakButton } from "../ui/icon";
 import { Pressable } from "../ui/pressable";
 import { Text } from "../ui/text";
 import { raised, useTheme } from "../ui/theme";
@@ -12,6 +13,10 @@ type Props = {
   /** Undefined until answered. */
   chosen: number | undefined;
   onChoose: (option: number) => void;
+  /** One word, asked as large as on a card. */
+  isWord?: boolean;
+  /** Whether the question is said out loud on a tap. */
+  isSpoken?: boolean;
   /** Holding a word would give the answer away. */
   isSecret?: boolean;
 };
@@ -19,15 +24,23 @@ type Props = {
 /** A question with large options. Once answered, the right one gets a tick and
  * a wrong choice a cross, not just a colour. */
 export function ChoiceQuestion(props: Props) {
-  const { question, options, correctIndex, chosen, onChoose, isSecret } = props;
+  const { question, options, correctIndex, chosen, onChoose, isWord, isSpoken, isSecret } = props;
   const theme = useTheme();
   const answered = chosen !== undefined;
   const Question = isSecret && !answered ? Text : Words;
   return (
     <View style={{ gap: 10 }}>
-      <Question isSecret variant="heading" style={{ marginBottom: 6 }}>
-        {question}
-      </Question>
+      <Row gap={4} style={{ justifyContent: "center", marginVertical: 12 }}>
+        <Question
+          isSecret
+          variant={isWord ? "word" : "headline"}
+          center
+          style={{ flexShrink: 1 }}
+        >
+          {question}
+        </Question>
+        {isSpoken && <SpeakButton text={question} size={32} />}
+      </Row>
       {options.map((option, i) => {
         const verdict =
           answered && i === correctIndex ? "correct" : answered && i === chosen ? "wrong" : null;
@@ -46,7 +59,7 @@ export function ChoiceQuestion(props: Props) {
                 padding: 16,
                 borderRadius: 18,
                 borderWidth: 2,
-                borderColor: tint?.text ?? theme.line,
+                borderColor: tint?.text ?? theme.outline,
                 backgroundColor: tint?.background ?? theme.card,
               },
               raised({ edge: tint?.text ?? theme.line }, pressed),

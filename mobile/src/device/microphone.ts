@@ -4,17 +4,28 @@ import { tr } from "../languages/tr";
 
 let isRefused = false;
 
+/** Whether this device can recognize speech at all. */
+export const hasSpeech = () => recognizer.isRecognitionAvailable();
+
 /** Asks for the permission the first time. False when speech cannot be
  * recognized on this device. */
 export async function canListen(): Promise<boolean> {
-  if (!recognizer.isRecognitionAvailable()) return false;
+  if (!hasSpeech()) return false;
   const { granted } = await recognizer.requestPermissionsAsync();
   isRefused = !granted;
   return granted;
 }
 
+/** Whether it may be used already. Never asks. */
+export async function mayListen(): Promise<boolean> {
+  if (!hasSpeech()) return false;
+  const { granted } = await recognizer.getPermissionsAsync();
+  if (granted) isRefused = false;
+  return granted;
+}
+
 /** As far as is known without asking. */
-export const micWorks = () => recognizer.isRecognitionAvailable() && !isRefused;
+export const micWorks = () => hasSpeech() && !isRefused;
 
 /** Said when it does not work, with what to do about it. */
 export const cannotListen = () =>

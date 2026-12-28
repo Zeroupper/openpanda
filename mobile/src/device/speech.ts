@@ -1,7 +1,7 @@
 import * as Speech from "expo-speech";
 import { Platform } from "react-native";
 import { currentCourse } from "../courses";
-import { tr } from "../languages/tr";
+import { trTarget } from "../languages/tr";
 import { isNatural, prepareNatural, sayNatural, stopNatural } from "./natural-voice";
 
 /** 1 is the voice's own speed; the default is clear for learners. */
@@ -59,7 +59,7 @@ export function prepare(texts: string[]) {
   if (!isNatural()) return;
   prepareNatural([
     ...texts.map((text) => ({ text, speed: speeds.normal })),
-    { text: tr(nextPraise), speed: praiseSpeed },
+    { text: trTarget(nextPraise), speed: praiseSpeed },
   ]);
 }
 
@@ -82,6 +82,6 @@ const anyPraise = () => praises[Math.floor(Math.random() * praises.length)];
 let nextPraise = anyPraise();
 
 export function praise() {
-  speak(tr(nextPraise), { rate: praiseSpeed });
+  speak(trTarget(nextPraise), { rate: praiseSpeed });
   nextPraise = anyPraise();
 }

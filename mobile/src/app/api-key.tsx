@@ -4,8 +4,9 @@ import { Linking } from "react-native";
 import { evaluateWriting } from "../ai/writing";
 import { errorMessage } from "../components/use-request";
 import { toast } from "../device/dialogs";
-import { tr } from "../languages/tr";
+import { tr, trKnown } from "../languages/tr";
 import { removeApiKey, setApiKey, useApp } from "../state/app";
+import { startLogin } from "../state/openrouter-login";
 import { Button } from "../ui/button";
 import { Card, Row } from "../ui/card";
 import { Icon } from "../ui/icon";
@@ -25,11 +26,11 @@ export default function ApiKey() {
   const [busy, setBusy] = useState(false);
 
   /** Reports how it went. */
-  async function run(action: () => unknown, success: string) {
+  async function run(action: () => unknown, success?: string) {
     setBusy(true);
     try {
       await action();
-      toast(success);
+      if (success) toast(success);
     } catch (e) {
       toast(errorMessage(e));
     } finally {
@@ -47,7 +48,7 @@ export default function ApiKey() {
     <Screen>
       <Stack.Screen options={{ title: tr("OpenRouter key") }} />
       <Text variant="large">
-        {tr("The AI tutor runs on your own OpenRouter account. You only pay for what you use.")}
+        {trKnown("The AI tutor runs on your own OpenRouter account. You only pay for what you use.")}
       </Text>
       {hasKey && !replacing ? (
         <>
@@ -79,13 +80,27 @@ export default function ApiKey() {
         </>
       ) : (
         <>
+          <Text variant="small">
+            {trKnown(
+              "To correct and answer you, the AI tutor sends what you write and say in its exercises, with your level, goals and mistakes, to OpenRouter and the AI model it runs. Without a key nothing is sent there.",
+            )}
+          </Text>
           <Button
-            kind="outlined"
-            icon="open-in-new"
-            label={tr("Get a key")}
-            onPress={() => Linking.openURL("https://openrouter.ai/keys")}
+            kind="text"
+            label={trKnown("Privacy policy")}
+            onPress={() => Linking.openURL(privacyPolicy)}
           />
-          <Text variant="title">{tr("Paste it here")}</Text>
+          <Button
+            icon="open-in-new"
+            label={trKnown("Agree and sign in with OpenRouter")}
+            onPress={() => {
+              setReplacing(false);
+              run(startLogin);
+            }}
+          />
+          <Text variant="title" style={{ marginTop: 12 }}>
+            {tr("Or paste a key")}
+          </Text>
           <Input
             value={text}
             onChangeText={setText}
@@ -94,24 +109,21 @@ export default function ApiKey() {
             autoCorrect={false}
             autoCapitalize="none"
           />
-          <Text variant="small">
-            {tr(
-              "To correct and answer you, the AI tutor sends what you write and say in its exercises, with your level, goals and mistakes, to OpenRouter and the AI model it runs. Without a key nothing is sent there.",
-            )}
-          </Text>
           <Button
             kind="text"
-            label={tr("Privacy policy")}
-            onPress={() => Linking.openURL(privacyPolicy)}
+            icon="open-in-new"
+            label={tr("Get a key")}
+            onPress={() => Linking.openURL("https://openrouter.ai/keys")}
           />
-          <Bottom>
-            <Button
-              label={tr("Agree and save")}
-              disabled={text.trim() === ""}
-              busy={busy}
-              onPress={() => run(save, tr("API key saved."))}
-            />
-          </Bottom>
+          {text.trim() !== "" && (
+            <Bottom>
+              <Button
+                label={trKnown("Agree and save")}
+                busy={busy}
+                onPress={() => run(save, tr("API key saved."))}
+              />
+            </Bottom>
+          )}
         </>
       )}
     </Screen>

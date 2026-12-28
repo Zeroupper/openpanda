@@ -1,6 +1,6 @@
-import { Nunito_600SemiBold } from "@expo-google-fonts/nunito/600SemiBold";
+import { Nunito_500Medium } from "@expo-google-fonts/nunito/500Medium";
+import { Nunito_700Bold } from "@expo-google-fonts/nunito/700Bold";
 import { Nunito_800ExtraBold } from "@expo-google-fonts/nunito/800ExtraBold";
-import { Nunito_900Black } from "@expo-google-fonts/nunito/900Black";
 import { useFonts } from "expo-font";
 import { DarkTheme, DefaultTheme, Stack, ThemeProvider } from "expo-router";
 import { StatusBar } from "expo-status-bar";
@@ -29,6 +29,9 @@ function useFreshStart() {
   }, []);
 }
 
+/** A link that starts the app opens on top of the tabs, so there is a way back. */
+export const unstable_settings = { anchor: "(tabs)" };
+
 export default function App() {
   const theme = useTheme();
   const header = useHeaderStyle();
@@ -43,7 +46,7 @@ export default function App() {
   useLive();
 
   // Without them the phone's own font still works.
-  const [loaded, failed] = useFonts({ Nunito_600SemiBold, Nunito_800ExtraBold, Nunito_900Black });
+  const [loaded, failed] = useFonts({ Nunito_500Medium, Nunito_700Bold, Nunito_800ExtraBold });
   if (!loaded && !failed) return null;
 
   const base = theme.dark ? DarkTheme : DefaultTheme;

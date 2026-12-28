@@ -48,7 +48,7 @@ export function Button(props: Props) {
           paddingVertical: 12,
           backgroundColor: background,
           borderWidth: kind === "outlined" ? 2 : 0,
-          borderColor: theme.line,
+          borderColor: theme.outline,
           opacity: disabled || busy ? 0.5 : 1,
         },
         raised(edge ? { edge } : { color: background }, pressed),
@@ -57,7 +57,7 @@ export function Button(props: Props) {
     >
       {busy && <ActivityIndicator color={color} />}
       {icon && <Icon name={icon} color={color} />}
-      <Text variant="label" size={19} weight={900} color={color} center style={{ flexShrink: 1 }}>
+      <Text variant="label" size={19} weight={800} color={color} center style={{ flexShrink: 1 }}>
         {label}
       </Text>
     </Pressable>

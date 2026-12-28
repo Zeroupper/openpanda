@@ -83,7 +83,7 @@ export function Buddy({ news }: { news?: string }) {
           }}
         />
         <View style={{ flexShrink: 1, backgroundColor: card, borderRadius: 22, padding: 14 }}>
-          <Words weight={800}>
+          <Words weight={700}>
             {pets > 0 ? tr("Hihi, that tickles!") : news || words(mood, stats, now)}
           </Words>
         </View>

@@ -1,4 +1,4 @@
-import type { GrammarLesson } from "../courses";
+import type { GrammarLesson, Word } from "../courses";
 import { topics, type Skill } from "./answers";
 import type { Prompt } from "./prompt";
 import type { Card } from "./session";
@@ -18,6 +18,8 @@ export type ChoiceTask = Logged & {
   kind: "choice";
   /** The text it is about. */
   passage?: string;
+  /** The word it asks. */
+  word?: Word;
   /** Says what to do, where the question doesn't. */
   instruction?: string;
   question: string;

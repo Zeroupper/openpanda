@@ -8,7 +8,7 @@ export function useHeaderStyle() {
     headerTintColor: theme.onSurface,
     /** At one size, so that it always fits. */
     headerTitle: ({ children }: { children: string }) => (
-      <Text weight={900} numberOfLines={1} style={{ fontSize: 24, lineHeight: 32 }}>
+      <Text weight={800} numberOfLines={1} style={{ fontSize: 24, lineHeight: 32 }}>
         {children}
       </Text>
     ),

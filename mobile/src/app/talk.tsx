@@ -2,6 +2,7 @@ import { Stack } from "expo-router";
 import { useState } from "react";
 import { scenes, type Scene } from "../ai/role-play";
 import { useConfirmLeave } from "../components/confirm";
+import { MicNote } from "../components/mic-note";
 import { SceneCard } from "../components/scene-card";
 import { TalkSession } from "../components/talk-session";
 import { TaskEnd } from "../components/task-end";
@@ -52,6 +53,7 @@ export default function TalkScreen() {
   return (
     <Screen>
       {title}
+      <MicNote />
       <LevelPicker />
       <Text variant="title" style={{ marginTop: 12 }}>
         {tr("Pick a scene")}

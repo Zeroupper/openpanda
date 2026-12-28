@@ -664,7 +664,7 @@ const Digits = ({ value, style }: DigitsProps) => (
         // Room for the shadow.
         paddingHorizontal: 20,
         fontSize: value > 999 ? 76 : 100,
-        fontFamily: fonts[900],
+        fontFamily: fonts[800],
         textAlign: "center",
       },
       style,

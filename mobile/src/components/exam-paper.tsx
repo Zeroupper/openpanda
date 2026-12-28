@@ -58,7 +58,7 @@ export function ExamPaper({ exam, answers, onAnswer, plays, onPlay, error, onSub
                   flex: 1,
                   height: 10,
                   borderRadius: 5,
-                  backgroundColor: i <= step ? theme.primary : theme.field,
+                  backgroundColor: i <= step ? theme.progress : theme.field,
                 }}
               />
             ))}

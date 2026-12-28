@@ -20,14 +20,14 @@ type Props = {
   mistake?: Quote;
 };
 
-/** Where the learner goes wrong; a tap on it practises that. */
+/** What is worth another try; a tap on it practises that. */
 export function TroubleCard({ areas, mistake }: Props) {
   const inTarget = !!mistake && !isAnsweredInKnown(mistake.mistake);
   return (
     <Card style={{ gap: 14 }}>
       <View>
-        <Words variant="headline">{tr("Where it goes wrong")}</Words>
-        <Words variant="small">{tr("Mistakes of the last two weeks, still to fix")}</Words>
+        <Words variant="heading">{tr("Ready to practise")}</Words>
+        <Words variant="small">{tr("From your last two weeks. Each one you get right is gone.")}</Words>
       </View>
       {areas.slice(0, maxAreas).map((area) => (
         <Area key={area.skill} {...area} share={area.count / areas[0].count} />
@@ -35,7 +35,7 @@ export function TroubleCard({ areas, mistake }: Props) {
       {mistake && (
         <View style={{ gap: 6 }}>
           <Divider />
-          <Words weight={800}>{tr("Your next lesson works on this:")}</Words>
+          <Words weight={700}>{tr("Your next lesson works on this:")}</Words>
           <Line verdict="wrong" text={mistake.given} inTarget={inTarget} />
           <Line verdict="correct" text={mistake.correct} inTarget={inTarget} />
         </View>
@@ -57,10 +57,10 @@ function Area({ skill, count, share }: MistakeArea & { share: number }) {
         <IconBadge name={skillIcons[skill]} hue={skillHues[skill]} />
         <View style={{ flex: 1, gap: 6 }}>
           <Row>
-            <Text weight={800} style={{ flex: 1 }}>
+            <Text weight={700} style={{ flex: 1 }}>
               {skillLabel(skill)}
             </Text>
-            <Text weight={900}>{count}</Text>
+            <Text weight={800}>{count}</Text>
           </Row>
           <View style={{ height: 10, borderRadius: 5, backgroundColor: field }}>
             <View

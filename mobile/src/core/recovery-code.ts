@@ -10,7 +10,7 @@ const nonceBytes = 24;
 
 /** From the phone's own secure randomness, which is all of it that a live update
  * can use. */
-const randomBytes = () => sha256(utf8ToBytes(uuid.v4() + uuid.v4()));
+export const randomBytes = () => sha256(utf8ToBytes(uuid.v4() + uuid.v4()));
 
 export function newCode(): string {
   const bytes = randomBytes();

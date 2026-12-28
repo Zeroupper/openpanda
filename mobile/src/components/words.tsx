@@ -2,7 +2,7 @@ import { useEffect, useState, type ComponentProps } from "react";
 import { ActivityIndicator, Text as NativeText } from "react-native";
 import { isWord, phraseOf, tokensOf, type Place } from "../core/translate";
 import { openGoogleTranslate, translate, translateKnown } from "../device/translate";
-import { tr } from "../languages/tr";
+import { isFixedInKnown, tr } from "../languages/tr";
 import { useApp } from "../state/app";
 import { showWord, useShown, type Shown } from "../state/shown-word";
 import { Button } from "../ui/button";
@@ -15,7 +15,7 @@ import { useTheme } from "../ui/theme";
 type Props = Omit<ComponentProps<typeof Text>, "children" | "onPress" | "onLongPress"> & {
   children: string;
   /** In the language already known: a held word is translated into the one
-   * being learnt. */
+   * being learnt. What the app itself says needs no telling. */
   isKnown?: boolean;
   /** Gets the word that is tapped. */
   onPress?: (place: Place) => void;
@@ -23,10 +23,11 @@ type Props = Omit<ComponentProps<typeof Text>, "children" | "onPress" | "onLongP
 };
 
 /** Text to hold a word of, to translate it. */
-export function Words({ children, isKnown, onPress, onLongPress = showWord, ...props }: Props) {
+export function Words({ children, onPress, onLongPress = showWord, ...props }: Props) {
+  const { isKnown = isFixedInKnown(children), ...style } = props;
   const tokens = tokensOf(children, isKnown);
   return (
-    <Text {...props}>
+    <Text {...style}>
       {tokens.map((token, index) =>
         isWord(token) ? (
           <NativeText

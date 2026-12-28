@@ -16,9 +16,9 @@ const order: Strength[] = ["strong", "growing", "weak"];
 
 /** How well the practised words are known, then level by level. */
 export function WordStrength() {
-  const { primary, field, hues } = useTheme();
+  const { field, hues } = useTheme();
   const levels = useApp((s) => s.stats.levels).filter((l) => l.words > 0);
-  const colors = { strong: hues.green, growing: primary, weak: hues.coral };
+  const colors = { strong: hues.green, growing: hues.blue, weak: hues.grey };
   const labels = { strong: tr("Strong"), growing: tr("Getting there"), weak: tr("Needs work") };
   const counts = order.map((s) => levels.reduce((sum, l) => sum + l.strength[s], 0));
   const total = counts.reduce((sum, n) => sum + n, 0);
@@ -54,11 +54,11 @@ export function WordStrength() {
                 style={{ width: 14, height: 14, borderRadius: 7, backgroundColor: colors[s] }}
               />
               <Fill>
-                <Words variant="small" weight={800}>
+                <Words variant="small" weight={700}>
                   {labels[s]}
                 </Words>
               </Fill>
-              <Text weight={900}>{counts[i]}</Text>
+              <Text weight={800}>{counts[i]}</Text>
             </Row>
           ))}
         </View>

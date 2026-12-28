@@ -28,10 +28,12 @@ import { Input, Text } from "../ui/text";
 import { useTheme } from "../ui/theme";
 import { ChoiceQuestion } from "./choice-question";
 import { MicButton } from "./mic-button";
+import { MicNote } from "./mic-note";
 import { Recording } from "./recording";
 import { Correction, SentenceBuilder } from "./sentence-builder";
 import { useSpeech } from "./use-speech";
 import { WordFeedback, WordQuestion } from "./word-question";
+import { Example } from "./example";
 import { Meaning, Words } from "./words";
 
 /** What the learner did with a task. */
@@ -80,6 +82,9 @@ export function TaskRunner(props: Props) {
     prepare([now, ...soon].flatMap(spokenIn).concat(tiles));
   }, [queue, index]);
 
+  /** One that comes back is not done yet, so the total stays the same. */
+  const done = tasks.length - (queue.length - index - (result ? 1 : 0));
+
   function answer({ grade, note = "", ...given }: Result) {
     if (answered.current === index) return;
     answered.current = index;
@@ -115,10 +120,10 @@ export function TaskRunner(props: Props) {
         <View style={{ paddingHorizontal: 20, paddingTop: 12, gap: 8 }}>
           <Row>
             <Fill>
-              <ProgressBar value={(index + (result ? 1 : 0)) / queue.length} />
+              <ProgressBar value={done / tasks.length} />
             </Fill>
             <Text>
-              {index + 1} / {queue.length}
+              {done} / {tasks.length}
             </Text>
           </Row>
           {top}
@@ -171,7 +176,7 @@ type TaskProps<T> = {
 
 function Choice({ task, result, isTest, onAnswer, onNext }: TaskProps<ChoiceTask>) {
   const [chosen, setChosen] = useState<number>();
-  const { question, options, correctIndex, explanation, passage } = task;
+  const { question, options, correctIndex, explanation, passage, word } = task;
   const choose = (i: number) => {
     setChosen(i);
     onAnswer({
@@ -189,13 +194,19 @@ function Choice({ task, result, isTest, onAnswer, onNext }: TaskProps<ChoiceTask
           <Text variant="large">{passage}</Text>
         </Card>
       )}
-      {task.instruction && <Words variant="large">{task.instruction}</Words>}
+      {task.instruction && (
+        <Words variant="large" center>
+          {task.instruction}
+        </Words>
+      )}
       <ChoiceQuestion
         question={question}
         options={options}
         correctIndex={correctIndex}
         chosen={chosen}
         onChoose={choose}
+        isWord={word !== undefined}
+        isSpoken={word?.target === question}
         isSecret={isTest || task.topic.startsWith(topics.word)}
       />
       {isTest && !result && <Pass onPress={() => choose(unknown)} />}
@@ -209,6 +220,7 @@ function Choice({ task, result, isTest, onAnswer, onNext }: TaskProps<ChoiceTask
           ) : (
             <Words isKnown>{explanation}</Words>
           )}
+          {word && <Example word={word} />}
         </Verdict>
       )}
     </>
@@ -226,7 +238,7 @@ const Pass = ({ onPress }: { onPress: () => void }) => (
 
 const Reason = ({ option, why }: { option: string; why: string }) => (
   <View>
-    <Words weight={900}>{option}</Words>
+    <Words weight={800}>{option}</Words>
     <Words isKnown>{why}</Words>
   </View>
 );
@@ -403,13 +415,13 @@ function Say({ task: { sentence }, result, onAnswer, onNext }: TaskProps<SayTask
   return (
     <>
       <Words variant="large">{tr("Say it out loud:")}</Words>
-      <Text isSecret size={26} weight={800}>
+      <Text isSecret size={26} weight={700}>
         {sentence.split(/\s+/).map((word, i) => (
           <Text
             key={i}
             isSecret
             size={26}
-            weight={800}
+            weight={700}
             color={matched[i] ? verdicts.correct.text : undefined}
           >
             {word}{" "}
@@ -430,6 +442,7 @@ function Say({ task: { sentence }, result, onAnswer, onNext }: TaskProps<SayTask
           {misses > 0 && !listening && (
             <Text center>{tr("Not a match. Try again. (Attempt {0})", misses)}</Text>
           )}
+          <MicNote />
           <MicButton listening={listening} disabled={!available} onPress={toggle} />
           <Text variant="small" center>
             {listening ? tr("Speak now… tap when you are done") : tr("Tap the microphone")}

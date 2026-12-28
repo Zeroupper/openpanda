@@ -15,6 +15,8 @@ jest.setTimeout(20_000);
 
 /** What the server says while the app is open. */
 let mockSay: (view: View) => void = () => {};
+// English menus in the course from Hungarian, to find things by.
+jest.mock("../src/languages/hungarian.menus.json", () => ({}));
 jest.mock("../src/data/live", () => ({
   openLive: (_token: string, onView: (view: View) => void) => {
     mockSay = onView;

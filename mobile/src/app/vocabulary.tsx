@@ -10,15 +10,12 @@ import {
   type CardChoice,
 } from "../state/cards";
 import { Button } from "../ui/button";
-import { Card } from "../ui/card";
 import { Chips, levelOptions } from "../ui/choice";
 import { Bottom, Screen } from "../ui/screen";
 import { Text } from "../ui/text";
-import { useTheme } from "../ui/theme";
 
 export default function Vocabulary() {
   const { known, target } = useApp((s) => s.course);
-  const { primary, onPrimary } = useTheme();
   const [choice, setChoice] = useState(cardChoice);
   const [count, setCount] = useState(0);
 
@@ -61,12 +58,8 @@ export default function Vocabulary() {
         }}
       />
       <Bottom>
-        <Card color={primary} style={{ gap: 12 }}>
-          <Text variant="heading" color={onPrimary}>
-            {tr("Cards in this session: {0}", count)}
-          </Text>
-          <Button kind="white" label={tr("Start")} onPress={() => startCards(choice)} />
-        </Card>
+        <Text center>{tr("Cards in this session: {0}", count)}</Text>
+        <Button label={tr("Start")} onPress={() => startCards(choice)} />
       </Bottom>
     </Screen>
   );

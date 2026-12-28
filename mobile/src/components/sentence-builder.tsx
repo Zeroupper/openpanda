@@ -100,7 +100,7 @@ export function SentenceBuilder({ tiles, picked, onChange, answer }: Props) {
           minHeight: 120,
           padding: 8,
           borderWidth: 2,
-          borderColor: theme.line,
+          borderColor: theme.outline,
           borderRadius: 18,
           flexDirection: "row",
           flexWrap: "wrap",
@@ -231,7 +231,7 @@ function Tile({ ref, text, mark, locked, onTap, onDrop, onDrag }: TileProps) {
         paddingHorizontal: 14,
         borderRadius: 14,
         borderWidth: 2,
-        borderColor: red ? theme.hues.coral : theme.line,
+        borderColor: red ? theme.hues.coral : theme.outline,
         backgroundColor: red?.background ?? theme.card,
         transform: offset.getTranslateTransform(),
       }}
@@ -239,7 +239,7 @@ function Tile({ ref, text, mark, locked, onTap, onDrop, onDrag }: TileProps) {
       <Text
         isSecret
         size={20}
-        weight={800}
+        weight={700}
         color={red?.text}
         style={mark === "extra" && { textDecorationLine: "line-through" }}
       >

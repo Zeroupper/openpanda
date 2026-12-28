@@ -85,6 +85,7 @@ export function wordChoice(card: Card): ChoiceTask {
     kind: "choice",
     topic: topics.word + cardKey(card),
     item: "",
+    word,
     instruction: tr("What is this in {0}?", tr(answerLanguage.name)),
     question,
     options,

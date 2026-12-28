@@ -13,7 +13,7 @@ export function Group({ title, children }: { title?: string; children: ReactNode
   return (
     <View style={{ gap: 6 }}>
       {title && (
-        <Text variant="small" weight={800} color={onSurfaceVariant} style={{ marginLeft: 6 }}>
+        <Text variant="small" weight={700} color={onSurfaceVariant} style={{ marginLeft: 6 }}>
           {title}
         </Text>
       )}
@@ -55,7 +55,7 @@ export function ListRow(props: Props) {
       {start}
       {icon && <IconBadge name={icon} hue={hue} />}
       <Fill>
-        <Text weight={800}>{title}</Text>
+        <Text weight={700}>{title}</Text>
         {about && (
           <Text variant="small" color={onSurfaceVariant}>
             {about}

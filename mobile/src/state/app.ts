@@ -9,6 +9,7 @@ import { computeStats, type Stats } from "../core/stats";
 import { wordBook, type WordBook } from "../core/word-book";
 import { courses, setCurrentCourse, type Course, type GrammarLesson } from "../courses";
 import { recentAnswers, saveAnswer, saveFixed } from "../data/answers";
+import { setMenusInTarget } from "../languages/tr";
 import { deleteApiKey, loadApiKey, saveApiKey } from "../data/api-key";
 import { database, restore } from "../data/database";
 import { correctAnswers, reviewStates, reviewTimes } from "../data/reviews";
@@ -27,6 +28,8 @@ const defaultTextScale = 1.3;
 type App = {
   course: Course;
   db: SQLiteDatabase;
+  /** Else they are in the language already known. */
+  menusInTarget: boolean;
   book: WordBook;
   grammar: GrammarLesson[];
   /** Recent ones, oldest first. */
@@ -61,11 +64,14 @@ function progress(db: SQLiteDatabase, book: WordBook) {
 function load(course: Course) {
   setCurrentCourse(course);
   const db = database(course);
+  const menusInTarget = courseSetting(db, "menus") === "target";
+  setMenusInTarget(menusInTarget);
   const { vocabulary, grammar } = course.content();
   const book = wordBook(vocabulary, course);
   return {
     course,
     db,
+    menusInTarget,
     book,
     grammar,
     answers: recentAnswers(db, book),
@@ -93,6 +99,12 @@ export const useApp = create<App>()(() => ({
 export function switchCourse(course: Course) {
   setAppSetting("course", course.id);
   useApp.setState((s) => ({ ...load(course), ...savedSettings(), opened: s.opened + 1 }));
+}
+
+export function setMenuLanguage(menusInTarget: boolean) {
+  const { db, course } = useApp.getState();
+  setCourseSetting(db, "menus", menusInTarget ? "target" : "known");
+  switchCourse(course);
 }
 
 /** Throws if the file is not a backup. */

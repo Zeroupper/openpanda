@@ -56,11 +56,13 @@ import heavyAdjectivesLesson from "./grammar/54_heavy_adjectives.json";
 import limitingLesson from "./grammar/55_limiting.json";
 import particlesC1Lesson from "./grammar/56_particles_c1.json";
 import fixedFormsLesson from "./grammar/57_fixed_forms.json";
+import examples from "./examples.json";
 import speakingSentences from "./speaking_sentences.json";
 import vocabulary from "./vocabulary.json";
 
 export default {
   vocabulary,
+  examples,
   speakingSentences,
   /** In the order they are taught. */
   grammar: [

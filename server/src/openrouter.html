@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width" />
+    <meta name="referrer" content="no-referrer" />
+    <title>Back to OpenPanda</title>
+    <style>
+      body {
+        margin: 0;
+        min-height: 100vh;
+        display: grid;
+        place-content: center;
+        padding: 24px;
+        box-sizing: border-box;
+        font: 700 18px/1.4 ui-rounded, Nunito, system-ui, sans-serif;
+        background: #ffc52e;
+      }
+      a {
+        padding: 16px 28px;
+        border-radius: 18px;
+        color: #fff;
+        background: #3a2600;
+        text-decoration: none;
+      }
+    </style>
+  </head>
+  <body>
+    <a>Back to OpenPanda</a>
+    <script>
+      const app = "openpanda://openrouter" + location.search;
+      document.querySelector("a").href = app;
+      location.replace(app);
+    </script>
+  </body>
+</html>

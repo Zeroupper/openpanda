@@ -39,11 +39,13 @@ import seLesson from "./grammar/37_se.json";
 import doublePronounsLesson from "./grammar/38_double_pronouns.json";
 import sinceLesson from "./grammar/39_since.json";
 import connectorsLesson from "./grammar/40_connectors.json";
+import examples from "./examples.json";
 import speakingSentences from "./speaking_sentences.json";
 import vocabulary from "./vocabulary.json";
 
 export default {
   vocabulary,
+  examples,
   speakingSentences,
   /** In the order they are taught. */
   grammar: [

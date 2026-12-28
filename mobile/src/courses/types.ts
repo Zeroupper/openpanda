@@ -40,12 +40,15 @@ export type GrammarLesson = {
 export type CourseContent = {
   /** Most frequent first: new cards come in this order. */
   vocabulary: Word[];
+  /** By the id of the word, a sentence that uses it in the meaning it is asked
+   * in. Picked by reading them: a word may be spelled like another. */
+  examples: Record<string, string>;
   speakingSentences: { level: Level; text: string }[];
   grammar: GrammarLesson[];
 };
 
-/** What is learnt, and the language it is explained in. The menus are in the
- * target language. */
+/** What is learnt, and the language it is explained in. The menus are in either
+ * one. */
 export type Course = {
   /** Stored as the chosen course, and names its database. Never change one. */
   id: string;

@@ -11,6 +11,7 @@ import { FeedbackCard } from "../ui/feedback";
 import { IconButton, SpeakButton } from "../ui/icon";
 import { Bottom } from "../ui/screen";
 import { Input, Text } from "../ui/text";
+import { Example } from "./example";
 import { DictationButton, type Dictation } from "./dictation";
 import { Words } from "./words";
 
@@ -137,7 +138,7 @@ export function WordFeedback({ prompt, given, grade, onNext }: FeedbackProps) {
   const title = {
     correct: tr("Correct!"),
     almost: tr("Almost! Look closely"),
-    wrong: given.trim() ? tr("Incorrect") : tr("The answer is"),
+    wrong: given.trim() ? tr("Not quite") : tr("The answer is"),
   }[grade];
   return (
     <FeedbackCard
@@ -155,6 +156,7 @@ export function WordFeedback({ prompt, given, grade, onNext }: FeedbackProps) {
         </Answer>
         <SpeakButton text={prompt.word.target} />
       </Row>
+      <Example word={prompt.word} />
     </FeedbackCard>
   );
 }

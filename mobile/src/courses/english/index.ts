@@ -61,11 +61,13 @@ import futureInPastLesson from "./grammar/59_future_in_past.json";
 import ellipsisLesson from "./grammar/60_ellipsis.json";
 import modalsNuanceLesson from "./grammar/61_modals_nuance.json";
 import whoeverLesson from "./grammar/62_whoever.json";
+import examples from "./examples.json";
 import speakingSentences from "./speaking_sentences.json";
 import vocabulary from "./vocabulary.json";
 
 export default {
   vocabulary,
+  examples,
   speakingSentences,
   /** In the order they are taught. */
   grammar: [

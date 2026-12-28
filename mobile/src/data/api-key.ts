@@ -12,5 +12,18 @@ export function loadApiKey(): string {
   }
 }
 
-export const saveApiKey = (key: string) => SecureStore.setItem(name, key);
-export const deleteApiKey = () => SecureStore.deleteItemAsync(name);
+/** A key saved or deleted by hand also ends a login still open in the browser. */
+export function saveApiKey(key: string) {
+  saveLoginSecret("");
+  SecureStore.setItem(name, key);
+}
+export function deleteApiKey() {
+  saveLoginSecret("");
+  return SecureStore.deleteItemAsync(name);
+}
+
+/** Proves that a login that comes back was started here. Empty when none is
+ * open. */
+const loginName = "openrouter_login";
+export const saveLoginSecret = (secret: string) => SecureStore.setItem(loginName, secret);
+export const loginSecret = () => SecureStore.getItem(loginName) ?? "";

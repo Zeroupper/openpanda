@@ -32,7 +32,7 @@ export function Chips<T extends string | number | null>(props: Props<T>) {
     <>
       {options.map(({ value, label }) => {
         const on = selected.includes(value);
-        const color = on ? theme.onPrimary : theme.onSurface;
+        const color = on ? theme.accent : theme.onSurface;
         return (
           <Pressable
             key={value}
@@ -50,11 +50,11 @@ export function Chips<T extends string | number | null>(props: Props<T>) {
                 paddingHorizontal: 16,
                 borderRadius: 16,
                 borderWidth: 2,
-                borderColor: on ? theme.primary : theme.line,
-                backgroundColor: on ? theme.primary : theme.card,
+                borderColor: on ? theme.accent : theme.outline,
+                backgroundColor: theme.card,
                 opacity: disabled ? 0.5 : 1,
               },
-              raised(on ? { color: theme.primary } : { edge: theme.line }, pressed),
+              raised({ edge: on ? theme.accent : theme.line }, pressed),
             ]}
           >
             {on && <Icon name="check" size={20} color={color} />}

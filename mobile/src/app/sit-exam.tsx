@@ -8,7 +8,7 @@ import { ExamResult } from "../components/exam-result";
 import { useRequest } from "../components/use-request";
 import { isRight, type Exam, type ExamAttempt } from "../core/exam";
 import { saveExam } from "../data/settings";
-import { canListen } from "../device/microphone";
+import { mayListen } from "../device/microphone";
 import { stopSpeaking } from "../device/speech";
 import { tr } from "../languages/tr";
 import { logAnswer, useApp } from "../state/app";
@@ -41,7 +41,7 @@ export default function SitExam() {
     request.run(
       async () =>
         isWeekly
-          ? writeExam(level, { record: learnerRecord(), canSpeak: await canListen() })
+          ? writeExam(level, { record: learnerRecord(), canSpeak: await mayListen() })
           : writeExam(level),
       setExam,
     );

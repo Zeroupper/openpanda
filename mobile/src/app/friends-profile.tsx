@@ -3,7 +3,7 @@ import { useEffect, useState } from "react";
 import { confirm } from "../components/confirm";
 import { useRequest } from "../components/use-request";
 import { toast } from "../device/dialogs";
-import { tr } from "../languages/tr";
+import { tr, trKnown } from "../languages/tr";
 import { leaveFriends, rename, uploadProgress, useFriends, withServer } from "../state/friends";
 import { Button } from "../ui/button";
 import { Card } from "../ui/card";
@@ -28,7 +28,7 @@ export default function FriendsProfile() {
   async function leave() {
     const sure = await confirm({
       title: tr("Delete your friends profile?"),
-      message: tr(
+      message: trKnown(
         "Your tag, friends, challenges and the copy of your progress are deleted from the server. The progress on this phone stays.",
       ),
       yes: tr("Delete"),
@@ -46,7 +46,7 @@ export default function FriendsProfile() {
         </Text>
       </Card>
       <Text>
-        {tr(
+        {trKnown(
           "Write these 8 words down. On a new phone they bring back your friends and your progress. Without them nobody can, not even we. Never share them.",
         )}
       </Text>

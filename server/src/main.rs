@@ -509,6 +509,9 @@ async fn main() -> Result<(), Box<dyn std::error::Error>> {
         .route("/progress", get(saved_courses))
         .route("/progress/{course}", put(save_progress).get(progress))
         .route("/add/{tag}", get(invite))
+        // OpenRouter only returns to web pages. The code it adds is of no use here:
+        // the app has the secret that goes with it.
+        .route("/openrouter", get(|| async { Html(include_str!("openrouter.html")) }))
         .layer(middleware::from_fn_with_state(app.clone(), limit))
         .route("/health", get(|| async { "ok" }))
         .with_state(app);

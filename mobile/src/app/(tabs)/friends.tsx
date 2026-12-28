@@ -7,7 +7,7 @@ import { useRequest } from "../../components/use-request";
 import { readLook } from "../../core/look";
 import { finishMs, isByTime, leadOf, readRun, seconds } from "../../core/race";
 import { inviteLink, type Person, type View } from "../../data/friends-server";
-import { tr } from "../../languages/tr";
+import { tr, trKnown } from "../../languages/tr";
 import { myLook, useApp } from "../../state/app";
 import {
   aboutChallenge,
@@ -91,7 +91,7 @@ function Join() {
         onPress={() => router.push("/recovery")}
       />
       <Text variant="small">
-        {tr(
+        {trKnown(
           "Our server then keeps your nickname, panda, streak, points and challenges for your friends, and a locked copy of your progress that only you can open. You can delete it all at any time.",
         )}
       </Text>

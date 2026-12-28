@@ -6,20 +6,20 @@ import { useTheme } from "./theme";
 
 /** Each weight is a font of its own. */
 export const fonts = {
-  600: "Nunito_600SemiBold",
+  500: "Nunito_500Medium",
+  700: "Nunito_700Bold",
   800: "Nunito_800ExtraBold",
-  900: "Nunito_900Black",
 } as const;
 
 const variants = {
-  small: { fontSize: 14, weight: 600 },
-  body: { fontSize: 16, weight: 600 },
-  large: { fontSize: 18, weight: 600 },
-  label: { fontSize: 17, weight: 800 },
-  title: { fontSize: 18, weight: 800 },
-  heading: { fontSize: 22, weight: 900 },
-  headline: { fontSize: 25, weight: 900 },
-  word: { fontSize: 40, weight: 900 },
+  small: { fontSize: 14, weight: 500 },
+  body: { fontSize: 16, weight: 500 },
+  large: { fontSize: 18, weight: 500 },
+  label: { fontSize: 17, weight: 700 },
+  title: { fontSize: 18, weight: 700 },
+  heading: { fontSize: 22, weight: 800 },
+  headline: { fontSize: 25, weight: 800 },
+  word: { fontSize: 40, weight: 800 },
 } as const;
 
 /** Whether words are too wide to have something beside them. */
@@ -77,11 +77,11 @@ export function Input({ size = 20, style, ...props }: InputProps) {
       {...props}
       style={[
         {
-          fontFamily: fonts[600],
+          fontFamily: fonts[500],
           fontSize: size * scale,
           color: theme.onSurface,
           backgroundColor: theme.card,
-          borderColor: theme.line,
+          borderColor: theme.outline,
           borderWidth: 2,
           borderRadius: 18,
           padding: 16,

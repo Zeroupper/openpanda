@@ -4,6 +4,7 @@ import { View } from "react-native";
 import { useConfirmLeave } from "../components/confirm";
 import { ReadingPart, WritingPart } from "../components/check-parts";
 import { Mascot } from "../components/mascot";
+import { MicNote } from "../components/mic-note";
 import { TalkSession } from "../components/talk-session";
 import { TaskRunner } from "../components/task-runner";
 import { Words } from "../components/words";
@@ -214,6 +215,7 @@ export default function LevelCheck() {
         </>
       )}
       <Bottom>
+        <MicNote />
         <Button label={tr("Start")} onPress={begin} />
         {!weekly && (
           <Button

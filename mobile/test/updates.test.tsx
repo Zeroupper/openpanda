@@ -5,6 +5,8 @@ import { act } from "react";
 import { AppState } from "react-native";
 import { UpdateSheet } from "../src/components/update-sheet";
 
+// English menus in the course from Hungarian, to find things by.
+jest.mock("../src/languages/hungarian.menus.json", () => ({}));
 jest.mock("expo-router", () => ({ usePathname: jest.fn() }));
 jest.mock("react-native-safe-area-context", () =>
   jest.requireActual("react-native-safe-area-context/jest/mock").default,

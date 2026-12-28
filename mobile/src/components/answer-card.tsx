@@ -52,7 +52,7 @@ export function Line({ verdict, text, inTarget }: LineProps) {
   return (
     <Row gap={8} style={{ alignItems: "flex-start" }}>
       <Icon name={verdict === "correct" ? "check" : "close"} color={color} />
-      <Words isKnown={!inTarget} size={17} weight={800} color={color} style={{ flex: 1 }}>
+      <Words isKnown={!inTarget} size={17} weight={700} color={color} style={{ flex: 1 }}>
         {text}
       </Words>
     </Row>

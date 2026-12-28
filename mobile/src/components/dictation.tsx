@@ -1,9 +1,19 @@
 import { useEffect, useImperativeHandle, useRef, useState, type Ref } from "react";
 import { Keyboard, View } from "react-native";
-import { canListen, listen, type Listening } from "../device/microphone";
+import { toast } from "../device/dialogs";
+import {
+  canListen,
+  cannotListen,
+  hasSpeech,
+  listen,
+  mayListen,
+  micWorks,
+  type Listening,
+} from "../device/microphone";
 import { tr } from "../languages/tr";
 import { Text } from "../ui/text";
 import { MicButton } from "./mic-button";
+import { MicNote } from "./mic-note";
 
 /** The engine gives up after a few silent seconds, while the learner may still
  * be thinking. */
@@ -28,7 +38,8 @@ type Props = {
 /** A microphone button. Renders nothing when speech cannot be recognized. */
 export function DictationButton(props: Props) {
   const { ref, locale, expected, isAuto, onAutoChange, onHeard, onUnavailable } = props;
-  const [available, setAvailable] = useState(false);
+  const allowed = useRef(false);
+  const gone = useRef(false);
   const [listening, setListening] = useState(false);
   const round = useRef<Listening>(null);
   const heard = useRef(false);
@@ -57,9 +68,15 @@ export function DictationButton(props: Props) {
     setListening(false);
   }
 
-  function toggle() {
+  async function toggle() {
     if (!listening) {
       Keyboard.dismiss();
+      allowed.current = await canListen();
+      if (gone.current) return;
+      if (!allowed.current) {
+        toast(cannotListen());
+        return onUnavailable();
+      }
       onAutoChange(true);
       start();
     } else if (heard.current) {
@@ -71,28 +88,29 @@ export function DictationButton(props: Props) {
     }
   }
 
-  useImperativeHandle(ref, () => ({ start: () => available && start(), cancel }));
+  useImperativeHandle(ref, () => ({ start: () => allowed.current && start(), cancel }));
 
   useEffect(() => {
-    let gone = false;
-    canListen().then((can) => {
-      if (gone) return;
-      setAvailable(can);
-      if (can && isAuto()) start();
-      else onUnavailable();
+    gone.current = false;
+    mayListen().then((may) => {
+      if (gone.current) return;
+      allowed.current = may;
+      if (may && isAuto()) start();
+      else if (!isAuto() || !micWorks()) onUnavailable();
     });
     return () => {
-      gone = true;
+      gone.current = true;
       round.current?.cancel();
     };
     // Once per word: the button is built again for the next one.
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
-  if (!available) return null;
+  if (!hasSpeech()) return null;
   return (
     <View style={{ alignItems: "center", gap: 8, marginTop: 12 }}>
       <MicButton listening={listening} onPress={toggle} />
+      {!listening && <MicNote />}
       <Text>{listening ? tr("Listening… say it") : tr("Tap to say it")}</Text>
     </View>
   );

@@ -6,7 +6,7 @@ import { CourseSheet } from "../../components/course-sheet";
 import { Flags } from "../../components/flags";
 import { skillIcons } from "../../components/skills";
 import { toast } from "../../device/dialogs";
-import { tr } from "../../languages/tr";
+import { isFixedInKnown, tr } from "../../languages/tr";
 import { useApp } from "../../state/app";
 import { useFriends, waiting } from "../../state/friends";
 import { showText } from "../../state/shown-word";
@@ -24,7 +24,7 @@ const tab = (title: string, icon: IconName, news = 0) => ({
     ),
     tabBarBadge: news || undefined,
   },
-  listeners: { tabLongPress: () => showText(title) },
+  listeners: { tabLongPress: () => showText(title, isFixedInKnown(title)) },
 });
 
 export default function TabsLayout() {
@@ -37,7 +37,7 @@ export default function TabsLayout() {
         tabBarStyle: { backgroundColor: theme.card, borderTopWidth: 0 },
         tabBarActiveTintColor: theme.accent,
         tabBarInactiveTintColor: theme.onSurfaceVariant,
-        tabBarLabelStyle: { fontSize: 13, fontFamily: fonts[800] },
+        tabBarLabelStyle: { fontSize: 13, fontFamily: fonts[700] },
         tabBarAllowFontScaling: false,
       }}
     >
@@ -122,7 +122,7 @@ const Counter = ({ icon, color, value, label }: CounterProps) => (
     <Row gap={5}>
       <Icon name={icon} size={26} color={color} />
       {/* At one size, so that the row always fits. */}
-      <Text weight={900} color={color} style={{ fontSize: 24, lineHeight: 32 }}>
+      <Text weight={800} color={color} style={{ fontSize: 24, lineHeight: 32 }}>
         {value}
       </Text>
     </Row>

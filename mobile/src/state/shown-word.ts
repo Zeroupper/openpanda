@@ -22,5 +22,5 @@ export function showWord(place: Place, meaning?: string) {
 }
 
 /** Opens the translation of all of `text`, also of what is in brackets. */
-export const showText = (text: string) =>
-  show({ tokens: tokensOf(text, true), index: 0, isWhole: true });
+export const showText = (text: string, isKnown: boolean) =>
+  show({ tokens: tokensOf(text, true), index: 0, isWhole: true, isKnown });

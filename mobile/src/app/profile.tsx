@@ -10,6 +10,7 @@ import { pickProgress, saveProgress, shareProgress } from "../device/progress-fi
 import { tr } from "../languages/tr";
 import {
   restoreProgress,
+  setMenuLanguage,
   setTextScale,
   textScales,
   useApp,
@@ -39,6 +40,7 @@ export default function Profile() {
       </Group>
       <Group title={tr("Learning")}>
         <CourseSetting />
+        <MenuSetting />
         {hasNaturalVoices && <VoiceSetting />}
         <SessionSetting />
         <ListRow
@@ -90,10 +92,42 @@ function CourseSetting() {
         icon="translate"
         hue="blue"
         title={tr("Language")}
-        about={tr("{0} {1}", tr(target.name), target.flag)}
+        about={`${tr(target.name)} ${target.flag}`}
         onPress={() => setOpen(true)}
       />
       {open && <CourseSheet onClose={() => setOpen(false)} />}
+    </>
+  );
+}
+
+/** In the known language, or for practice in the one being learnt. */
+function MenuSetting() {
+  const { course, menusInTarget } = useApp();
+  const [open, setOpen] = useState(false);
+  const title = tr("Menu language");
+  const [known, target] = [course.known, course.target].map(({ name, flag }) => `${tr(name)} ${flag}`);
+  return (
+    <>
+      <ListRow
+        icon="menu"
+        hue="purple"
+        title={title}
+        about={menusInTarget ? target : known}
+        onPress={() => setOpen(true)}
+      />
+      {open && (
+        <PickerSheet
+          title={title}
+          about={tr("Menus in the language you learn are extra practice. Hold any text to see what it means.")}
+          options={[
+            { value: "known", title: known },
+            { value: "target", title: target },
+          ]}
+          selected={menusInTarget ? "target" : "known"}
+          onPick={(value) => setMenuLanguage(value === "target")}
+          onClose={() => setOpen(false)}
+        />
+      )}
     </>
   );
 }
@@ -165,7 +199,7 @@ function TextSizeSetting() {
         opacity: pressed ? 0.5 : 1,
       })}
     >
-      <Text weight={900} style={{ fontSize: size, lineHeight: size * 1.35 }}>
+      <Text weight={800} style={{ fontSize: size, lineHeight: size * 1.35 }}>
         A
       </Text>
     </Pressable>

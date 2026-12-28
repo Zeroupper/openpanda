@@ -208,7 +208,7 @@ export default function Speaking() {
         <Words>{tr("Say it out loud:")}</Words>
         <Card>
           <Row>
-            <Text size={26} weight={800} style={{ flex: 1 }}>
+            <Text size={26} weight={700} style={{ flex: 1 }}>
               {target.split(/\s+/).map((word, i) => (
                 <Text
                   key={i}
@@ -220,7 +220,7 @@ export default function Speaking() {
                         ? theme.verdicts.wrong.text
                         : undefined
                   }
-                  weight={800}
+                  weight={700}
                   onLongPress={() => showWord({ tokens: target.split(/(?<=\s)/), index: i })}
                 >
                   {word}{" "}

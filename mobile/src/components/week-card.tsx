@@ -3,9 +3,10 @@ import { View } from "react-native";
 import type { Skill } from "../core/answers";
 import { tr } from "../languages/tr";
 import { useApp } from "../state/app";
+import { goals } from "../state/goals";
 import { startedExam } from "../state/exams";
 import type { WeekPlan } from "../state/week";
-import { Card, Row } from "../ui/card";
+import { Card, Fill, Row } from "../ui/card";
 import { Icon } from "../ui/icon";
 import { Text } from "../ui/text";
 import { useTheme } from "../ui/theme";
@@ -37,15 +38,21 @@ export function startPlanned(skill: Skill) {
   } else router.push({ pathname: "/level-check", params: { weekly: "1" } });
 }
 
+/** How long a day's practice is. */
+export const minutesToday = () => tr("About {0} minutes", goals()?.minutes ?? 10);
+
 /** The days of the week, ticked when done. Opens the plan. */
 export function WeekCard({ plan: { week, days, planned, isDone } }: { plan: WeekPlan }) {
   const theme = useTheme();
   return (
     <Card style={{ gap: 12, padding: 14 }} onPress={() => router.push("/week")}>
       <Row gap={8}>
-        <Text variant="title" style={{ flex: 1 }}>
-          {isDone ? tr("Done for today!") : tr("Today: {0}", plannedLabel(planned.skill))}
-        </Text>
+        <Fill>
+          <Text variant="headline">
+            {isDone ? tr("Done for today!") : tr("Today: {0}", plannedLabel(planned.skill))}
+          </Text>
+          {!isDone && <Text>{minutesToday()}</Text>}
+        </Fill>
         <Icon name="chevron-right" />
       </Row>
       <View style={{ flexDirection: "row", justifyContent: "space-between" }}>
@@ -59,7 +66,7 @@ export function WeekCard({ plan: { week, days, planned, isDone } }: { plan: Week
               accessibilityLabel={`${weekdayName(day)}: ${plannedLabel(skill)}${done ? " ✓" : ""}`}
               style={{ alignItems: "center", gap: 4 }}
             >
-              <Text variant="small" weight={now ? 900 : 600}>
+              <Text variant="small" weight={now ? 800 : 500}>
                 {weekdayName(day)[0].toUpperCase()}
               </Text>
               <View
@@ -70,7 +77,7 @@ export function WeekCard({ plan: { week, days, planned, isDone } }: { plan: Week
                   alignItems: "center",
                   justifyContent: "center",
                   borderWidth: 3,
-                  borderColor: now ? theme.primary : done ? theme.hues.green : theme.field,
+                  borderColor: now ? theme.accent : done ? theme.hues.green : theme.field,
                   backgroundColor: done ? theme.hues.green : theme.field,
                 }}
               >

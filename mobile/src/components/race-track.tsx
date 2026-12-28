@@ -169,7 +169,7 @@ function Lane(props: LaneProps) {
       >
         <Text
           variant="small"
-          weight={900}
+          weight={800}
           color="#ffffff"
           numberOfLines={1}
           style={{ flexShrink: 1 }}
@@ -244,7 +244,7 @@ function Badge({ right, children }: { right: number; children: string }) {
         transform: [{ scale: size }],
       }}
     >
-      <Text variant="small" weight={900} color="#26283a">
+      <Text variant="small" weight={800} color="#26283a">
         {children}
       </Text>
     </Animated.View>

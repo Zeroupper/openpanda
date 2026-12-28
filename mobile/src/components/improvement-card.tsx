@@ -43,7 +43,7 @@ export function ImprovementCard() {
           <Row gap={8}>
             <Icon name={skillIcons[skill]} size={22} />
             <Text style={{ flex: 1 }}>{skillLabel(skill)}</Text>
-            <Text weight={800}>
+            <Text weight={700}>
               {times > 1 ? `${name(first)} → ${name(latest)}` : name(latest)}
             </Text>
           </Row>

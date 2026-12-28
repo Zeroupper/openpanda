@@ -11,7 +11,7 @@ type Props<T> = {
 
 /** Switches between views of the same thing. */
 export function Tabs<T extends string>({ options, selected, onSelect }: Props<T>) {
-  const { field, primary, onPrimary, onSurfaceVariant } = useTheme();
+  const { field, card, onSurface, onSurfaceVariant } = useTheme();
   return (
     <View
       accessibilityRole="tablist"
@@ -31,10 +31,10 @@ export function Tabs<T extends string>({ options, selected, onSelect }: Props<T>
               justifyContent: "center",
               paddingHorizontal: 6,
               borderRadius: 12,
-              backgroundColor: on ? primary : undefined,
+              backgroundColor: on ? card : undefined,
             }}
           >
-            <Text variant="small" weight={800} center color={on ? onPrimary : onSurfaceVariant}>
+            <Text variant="small" weight={700} center color={on ? onSurface : onSurfaceVariant}>
               {label}
             </Text>
           </Pressable>

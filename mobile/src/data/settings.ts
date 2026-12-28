@@ -9,6 +9,8 @@ type AppSetting = "course" | "ai_model" | "session_size" | "text_scale" | "panda
 /** Of one course. */
 type CourseSetting =
   | "level"
+  /** "target" when they are in the language being learnt. */
+  | "menus"
   | "card_direction"
   | "card_levels"
   | "speaking_progress"

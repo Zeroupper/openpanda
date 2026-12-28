@@ -1,5 +1,6 @@
 import { toCardinal, toOrdinal } from "n2words/hu-HU";
 import { fold } from "../core/fold";
+import menus from "./hungarian.menus.json";
 import type { Language } from "./types";
 
 /** Case endings by vowel harmony, without accents. Only the host word decides
@@ -41,4 +42,5 @@ export const hungarian: Language = {
         endingGroup(answer) === endingGroup(simplified)),
   },
   numbers: { cardinal: toCardinal, ordinal: toOrdinal, alsoHeardAs: { 2: ["két"] } },
+  menus,
 };

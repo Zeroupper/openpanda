@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from "react";
 import { spellNumbers } from "../core/numbers";
 import { addHeard, matchedWords } from "../core/spoken";
 import { toast } from "../device/dialogs";
-import { canListen, listen, type Listening } from "../device/microphone";
+import { canListen, cannotListen, hasSpeech, listen, type Listening } from "../device/microphone";
 import { stopSpeaking } from "../device/speech";
 import { tr } from "../languages/tr";
 import { useApp } from "../state/app";
@@ -13,12 +13,15 @@ export function useSpeech(expected: string, onSaid?: (heard: string) => void) {
   const { target } = useApp((s) => s.course);
   const [heard, setHeard] = useState("");
   const [listening, setListening] = useState(false);
-  const [available, setAvailable] = useState(true);
   const round = useRef<Listening>(null);
 
+  const gone = useRef(false);
   useEffect(() => {
-    canListen().then(setAvailable);
-    return () => round.current?.cancel();
+    gone.current = false;
+    return () => {
+      gone.current = true;
+      round.current?.cancel();
+    };
   }, []);
 
   function reset() {
@@ -28,8 +31,13 @@ export function useSpeech(expected: string, onSaid?: (heard: string) => void) {
     setHeard("");
   }
 
-  function toggle() {
+  async function toggle() {
     if (listening) return round.current?.stop();
+    const can = await canListen();
+    if (gone.current) return;
+    if (!can) return toast(cannotListen());
+    // A second tap may have come in the meantime.
+    round.current?.cancel();
     stopSpeaking();
     setHeard("");
     setListening(true);
@@ -59,5 +67,5 @@ export function useSpeech(expected: string, onSaid?: (heard: string) => void) {
     });
   }
 
-  return { heard, listening, available, toggle, reset };
+  return { heard, listening, available: hasSpeech(), toggle, reset };
 }

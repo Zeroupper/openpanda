@@ -117,7 +117,7 @@ function MarkCard(props: { question: ExamQuestion; mark?: Mark; given: string })
       </Row>
       <Text>{tr("Your answer: {0}", given || tr("(blank)"))}</Text>
       {!right && mark?.expected && (
-        <Words weight={800}>{tr("Correct answer: {0}", mark.expected)}</Words>
+        <Words weight={700}>{tr("Correct answer: {0}", mark.expected)}</Words>
       )}
       {!!mark?.explanation && <Words isKnown>{mark.explanation}</Words>}
     </Card>

@@ -7,7 +7,7 @@ import { useTheme } from "./theme";
 type Props = { value: number };
 
 export function ProgressBar({ value }: Props) {
-  const { primary, field } = useTheme();
+  const { progress, field } = useTheme();
   return (
     <View
       accessibilityRole="progressbar"
@@ -15,7 +15,7 @@ export function ProgressBar({ value }: Props) {
       style={{ height: 14, borderRadius: 7, backgroundColor: field, overflow: "hidden" }}
     >
       <View
-        style={{ height: 14, borderRadius: 7, backgroundColor: primary, width: `${value * 100}%` }}
+        style={{ height: 14, borderRadius: 7, backgroundColor: progress, width: `${value * 100}%` }}
       />
     </View>
   );
@@ -27,7 +27,7 @@ const radius = (size - stroke) / 2;
 const length = 2 * Math.PI * radius;
 
 export function ProgressRing({ value }: Props) {
-  const { primary, field } = useTheme();
+  const { progress, field } = useTheme();
   const ring = { cx: size / 2, cy: size / 2, r: radius, strokeWidth: stroke, fill: "none" };
   return (
     <View
@@ -43,7 +43,7 @@ export function ProgressRing({ value }: Props) {
         <Circle {...ring} stroke={field} />
         <Circle
           {...ring}
-          stroke={primary}
+          stroke={progress}
           strokeLinecap={value > 0 ? "round" : "butt"}
           strokeDasharray={length}
           strokeDashoffset={length * (1 - value)}
@@ -51,7 +51,7 @@ export function ProgressRing({ value }: Props) {
           origin={size / 2}
         />
       </Svg>
-      <Text variant="small" weight={900}>
+      <Text variant="small" weight={800}>
         {Math.round(value * 100)}%
       </Text>
     </View>

@@ -5,7 +5,7 @@ import { useRequest } from "../components/use-request";
 import { readCode } from "../core/recovery-code";
 import { loadProfile } from "../data/profile";
 import { toast } from "../device/dialogs";
-import { tr } from "../languages/tr";
+import { tr, trKnown } from "../languages/tr";
 import { comeBack, useFriends } from "../state/friends";
 import { Button } from "../ui/button";
 import { ErrorBox } from "../ui/feedback";
@@ -29,7 +29,7 @@ export default function Recovery() {
     if (!code) return;
     const sure = await confirm({
       title: tr("Bring your profile here?"),
-      message: tr(
+      message: trKnown(
         "The courses saved with your profile replace the ones on this phone. Other courses here stay. The other phone is signed out of Friends.",
       ),
       yes: tr("Bring it here"),

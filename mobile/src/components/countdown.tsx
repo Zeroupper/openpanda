@@ -64,7 +64,7 @@ function Pop({ children }: { children: string }) {
         transform: [{ scale: size }],
       }}
     >
-      <Text size={90} weight={900} color="#3a2a00" numberOfLines={1} adjustsFontSizeToFit>
+      <Text size={90} weight={800} color="#3a2a00" numberOfLines={1} adjustsFontSizeToFit>
         {children}
       </Text>
     </Animated.View>

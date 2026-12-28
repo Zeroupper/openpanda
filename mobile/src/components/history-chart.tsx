@@ -14,7 +14,7 @@ import { Words } from "./words";
 const height = 170;
 const margin = 10;
 
-/** The words learned so far and the mistakes still to fix, on one scale. Touch
+/** The words learned so far and what is ready to practise again, on one scale. Touch
  * a day for its numbers. */
 export function HistoryChart() {
   const theme = useTheme();
@@ -27,8 +27,8 @@ export function HistoryChart() {
   const last = days.length - 1;
   const index = Math.min(picked ?? last, last);
   const day = days[index];
-  const yellow = theme.primary;
-  const red = theme.hues.coral;
+  const learned = theme.progress;
+  const open = theme.dark ? "#7db8ff" : theme.hues.blue;
 
   const scale = ticks(Math.max(...days.flatMap((d) => [d.words, d.mistakes])));
   const top = scale[scale.length - 1];
@@ -54,10 +54,10 @@ export function HistoryChart() {
     <View style={{ gap: 10 }}>
       <View accessible accessibilityLiveRegion="polite" style={{ gap: 2 }}>
         <Text variant="small">{name(day.day)}</Text>
-        <Legend color={yellow}>
+        <Legend color={learned}>
           {tr("{0} words learned", day.words) + (day.newWords > 0 ? ` (+${day.newWords})` : "")}
         </Legend>
-        <Legend color={red}>{tr("Mistakes left: {0}", day.mistakes)}</Legend>
+        <Legend color={open}>{tr("Ready to practise: {0}", day.mistakes)}</Legend>
       </View>
       <View
         testID="history"
@@ -96,7 +96,7 @@ export function HistoryChart() {
                 x={left - margin - 4}
                 y={y(value) + fontSize * 0.35}
                 textAnchor="end"
-                fontFamily={fonts[600]}
+                fontFamily={fonts[500]}
                 fontSize={fontSize}
                 fill={theme.onSurfaceVariant}
               >
@@ -105,7 +105,7 @@ export function HistoryChart() {
             ))}
             <Polygon
               points={`${x(0)},${y(0)} ${line(words)} ${x(last)},${y(0)}`}
-              fill={yellow}
+              fill={learned}
               opacity={0.18}
             />
             <Line
@@ -116,11 +116,11 @@ export function HistoryChart() {
               stroke={theme.line}
               strokeWidth={2}
             />
-            <Polyline {...stroke} points={line(words)} stroke={yellow} />
-            <Polyline {...stroke} points={line(mistakes)} stroke={red} />
+            <Polyline {...stroke} points={line(words)} stroke={learned} />
+            <Polyline {...stroke} points={line(mistakes)} stroke={open} />
             {[
-              { ...words[index], color: yellow },
-              { ...mistakes[index], color: red },
+              { ...words[index], color: learned },
+              { ...mistakes[index], color: open },
             ].map(({ color, ...at }) => (
               <Circle
                 key={color}
@@ -147,7 +147,7 @@ function Legend({ color, children }: { color: string; children: string }) {
   return (
     <Row gap={8}>
       <View style={{ width: 14, height: 14, borderRadius: 7, backgroundColor: color }} />
-      <Words weight={800} style={{ flex: 1 }}>
+      <Words weight={700} style={{ flex: 1 }}>
         {children}
       </Words>
     </Row>
