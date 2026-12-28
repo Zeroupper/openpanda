@@ -1,0 +1,292 @@
+{
+  "id": "passive",
+  "title": "Das Haus wird gebaut",
+  "subtitle": "What is done",
+  "level": "b1",
+  "sections": [
+    {
+      "heading": "Werden and the second form",
+      "body": "The one who does it is not important.",
+      "examples": [
+        {
+          "target": "Das Haus wird gebaut.",
+          "known": "The house is being built."
+        },
+        {
+          "target": "Hier wird Deutsch gesprochen.",
+          "known": "German is spoken here."
+        },
+        {
+          "target": "Die Briefe werden geschrieben.",
+          "known": "The letters are being written."
+        }
+      ]
+    },
+    {
+      "heading": "In the past",
+      "body": "",
+      "examples": [
+        {
+          "target": "Das Haus wurde 1900 gebaut.",
+          "known": "The house was built in 1900."
+        },
+        {
+          "target": "Das Auto ist verkauft worden.",
+          "known": "The car has been sold."
+        }
+      ]
+    },
+    {
+      "heading": "By",
+      "body": "\"Von\" and the dative.",
+      "examples": [
+        {
+          "target": "Er wurde von einem Hund gebissen.",
+          "known": "He was bitten by a dog."
+        }
+      ]
+    },
+    {
+      "heading": "With a modal verb",
+      "body": "The second form and \"werden\" at the end.",
+      "examples": [
+        {
+          "target": "Das muss gemacht werden.",
+          "known": "That has to be done."
+        }
+      ]
+    },
+    {
+      "heading": "Done already",
+      "body": "If it is finished, use \"sein\".",
+      "examples": [
+        {
+          "target": "Die Tür ist geschlossen.",
+          "known": "The door is closed."
+        }
+      ]
+    },
+    {
+      "heading": "Man",
+      "body": "In conversation people often say \"man\" instead.",
+      "examples": [
+        {
+          "target": "Man spricht hier Deutsch.",
+          "known": "German is spoken here."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "Das Haus ___ gerade gebaut. (is being)",
+      "options": [
+        "wird",
+        "hat",
+        "ist"
+      ],
+      "correct_index": 0,
+      "explanation": "It is happening now: \"werden\"."
+    },
+    {
+      "prompt": "Hier ___ Deutsch gesprochen.",
+      "options": [
+        "wird",
+        "werden",
+        "hat"
+      ],
+      "correct_index": 0,
+      "explanation": "One language: es wird gesprochen."
+    },
+    {
+      "prompt": "Die Briefe ___ heute geschrieben.",
+      "options": [
+        "werden",
+        "haben",
+        "wird"
+      ],
+      "correct_index": 0,
+      "explanation": "Several letters: sie werden geschrieben."
+    },
+    {
+      "prompt": "Die Kirche ___ 1850 gebaut.",
+      "options": [
+        "hat",
+        "wurde",
+        "würde"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Was built\" is \"wurde gebaut\"."
+    },
+    {
+      "prompt": "Das Auto ist verkauft ___.",
+      "options": [
+        "werden",
+        "geworden",
+        "worden"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Has been\" is \"ist ... worden\", without ge-."
+    },
+    {
+      "prompt": "Er wurde ___ einem Hund gebissen.",
+      "options": [
+        "mit",
+        "von",
+        "bei"
+      ],
+      "correct_index": 1,
+      "explanation": "\"By\" is \"von\"."
+    },
+    {
+      "prompt": "Das muss heute gemacht ___.",
+      "options": [
+        "werden",
+        "wird",
+        "worden"
+      ],
+      "correct_index": 0,
+      "explanation": "After a modal verb \"werden\" stays in the basic form."
+    },
+    {
+      "prompt": "Das Essen wird von ___ Vater gekocht. (my)",
+      "options": [
+        "meinem",
+        "meinen",
+        "mein"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Von\" takes the dative: von meinem Vater."
+    },
+    {
+      "prompt": "Die Bäume ___ letztes Jahr gepflanzt.",
+      "options": [
+        "würden",
+        "wurden",
+        "wurde"
+      ],
+      "correct_index": 1,
+      "explanation": "Several trees in the past: sie wurden."
+    },
+    {
+      "prompt": "In Österreich ___ man Deutsch.",
+      "options": [
+        "sprechen",
+        "spricht",
+        "wird gesprochen"
+      ],
+      "correct_index": 1,
+      "explanation": "With \"man\" the verb is like with \"er\": man spricht."
+    },
+    {
+      "prompt": "Das Formular muss ___ werden.",
+      "options": [
+        "unterschreibt",
+        "unterschreiben",
+        "unterschrieben"
+      ],
+      "correct_index": 2,
+      "explanation": "The passive takes the second form: unterschrieben."
+    },
+    {
+      "prompt": "Mein Fahrrad ist gestern gestohlen ___.",
+      "options": [
+        "wurden",
+        "geworden",
+        "worden"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Has been\" is \"ist ... worden\", without ge-."
+    },
+    {
+      "prompt": "Wann ___ du geboren?",
+      "options": [
+        "wurdest",
+        "hast",
+        "würdest"
+      ],
+      "correct_index": 0,
+      "explanation": "\"When were you born?\" is \"Wann wurdest du geboren?\"."
+    },
+    {
+      "prompt": "Der Laden ___ um acht Uhr geöffnet. (every day)",
+      "options": [
+        "wird",
+        "werden",
+        "wurden"
+      ],
+      "correct_index": 0,
+      "explanation": "It happens every day: er wird geöffnet."
+    },
+    {
+      "prompt": "Die Fenster ___ jede Woche geputzt.",
+      "options": [
+        "wird",
+        "werden",
+        "haben"
+      ],
+      "correct_index": 1,
+      "explanation": "Several windows: sie werden geputzt."
+    },
+    {
+      "prompt": "Das Problem kann nicht gelöst ___.",
+      "options": [
+        "wird",
+        "worden",
+        "werden"
+      ],
+      "correct_index": 2,
+      "explanation": "After a modal verb \"werden\" stays in the basic form."
+    },
+    {
+      "prompt": "Der Kuchen wurde von ___ Oma gebacken. (my)",
+      "options": [
+        "meiner",
+        "meine",
+        "meinem"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Von\" takes the dative: von meiner Oma."
+    },
+    {
+      "prompt": "Das Museum wird nächstes Jahr ___. (öffnen)",
+      "options": [
+        "geoffen",
+        "geöffnet",
+        "geöffnen"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Öffnen\" is regular: geöffnet."
+    },
+    {
+      "prompt": "Ich ___ gestern nicht gefragt. (nobody asked me)",
+      "options": [
+        "würde",
+        "wurde",
+        "habe"
+      ],
+      "correct_index": 1,
+      "explanation": "\"I was not asked\" is \"ich wurde nicht gefragt\"."
+    },
+    {
+      "prompt": "Die Rechnung ___ schon bezahlt worden.",
+      "options": [
+        "hat",
+        "ist",
+        "wird"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Has been paid\" is \"ist bezahlt worden\"."
+    },
+    {
+      "prompt": "___ darf hier nicht rauchen.",
+      "options": [
+        "Man",
+        "Es",
+        "Wird"
+      ],
+      "correct_index": 0,
+      "explanation": "\"People, you, one\" is \"man\"."
+    }
+  ]
+}

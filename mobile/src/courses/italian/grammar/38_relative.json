@@ -1,0 +1,292 @@
+{
+  "id": "relative",
+  "title": "Che, cui, dove",
+  "subtitle": "Who, which, where",
+  "level": "b1",
+  "sections": [
+    {
+      "heading": "Che does most of the work",
+      "body": "It stands for people and things and never changes. You can't leave it out.",
+      "examples": [
+        {
+          "target": "la donna che lavora qui",
+          "known": "the woman who works here"
+        },
+        {
+          "target": "il libro che leggo",
+          "known": "the book I'm reading"
+        }
+      ]
+    },
+    {
+      "heading": "After a small word: cui",
+      "body": "",
+      "examples": [
+        {
+          "target": "l'amico con cui vivo",
+          "known": "the friend I live with"
+        },
+        {
+          "target": "la città in cui sono nato",
+          "known": "the city I was born in"
+        },
+        {
+          "target": "il motivo per cui scrivo",
+          "known": "the reason I'm writing"
+        }
+      ]
+    },
+    {
+      "heading": "Dove",
+      "body": "",
+      "examples": [
+        {
+          "target": "la casa dove abito",
+          "known": "the house where I live"
+        }
+      ]
+    },
+    {
+      "heading": "What: quello che",
+      "body": "",
+      "examples": [
+        {
+          "target": "Non capisco quello che dici.",
+          "known": "I don't understand what you're saying."
+        }
+      ]
+    },
+    {
+      "heading": "Whose: il cui",
+      "body": "The article goes with the thing.",
+      "examples": [
+        {
+          "target": "un uomo la cui figlia è famosa",
+          "known": "a man whose daughter is famous"
+        }
+      ]
+    },
+    {
+      "heading": "Chi: anyone who",
+      "body": "",
+      "examples": [
+        {
+          "target": "Chi dorme non piglia pesci.",
+          "known": "You snooze, you lose."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "la ragazza ___ lavora con me",
+      "options": [
+        "che",
+        "chi",
+        "cui"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Who\" is \"che\"."
+    },
+    {
+      "prompt": "il film ___ ho visto ieri",
+      "options": [
+        "chi",
+        "che",
+        "cui"
+      ],
+      "correct_index": 1,
+      "explanation": "\"That\" is \"che\", and you can't leave it out."
+    },
+    {
+      "prompt": "l'amico con ___ vado in vacanza",
+      "options": [
+        "che",
+        "cui",
+        "chi"
+      ],
+      "correct_index": 1,
+      "explanation": "After a small word: con cui."
+    },
+    {
+      "prompt": "la città in ___ sono nata",
+      "options": [
+        "che",
+        "cui",
+        "dove"
+      ],
+      "correct_index": 1,
+      "explanation": "After \"in\": in cui."
+    },
+    {
+      "prompt": "la casa ___ abito",
+      "options": [
+        "cui",
+        "dove",
+        "chi"
+      ],
+      "correct_index": 1,
+      "explanation": "A place without \"in\": dove."
+    },
+    {
+      "prompt": "Non capisco ___ dici.",
+      "options": [
+        "quello",
+        "cui",
+        "quello che"
+      ],
+      "correct_index": 2,
+      "explanation": "\"What\" is \"quello che\"."
+    },
+    {
+      "prompt": "il motivo ___ cui sono qui",
+      "options": [
+        "di",
+        "per",
+        "che"
+      ],
+      "correct_index": 1,
+      "explanation": "\"The reason why\" is \"il motivo per cui\"."
+    },
+    {
+      "prompt": "___ vuole venire, alzi la mano.",
+      "options": [
+        "Chi",
+        "Cui",
+        "Che"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Whoever\" is \"chi\"."
+    },
+    {
+      "prompt": "la persona a ___ ho scritto",
+      "options": [
+        "cui",
+        "la quale",
+        "che"
+      ],
+      "correct_index": 0,
+      "explanation": "After a small word: a cui."
+    },
+    {
+      "prompt": "un autore i ___ libri sono famosi",
+      "options": [
+        "cui",
+        "che",
+        "quali"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Whose books\" is \"i cui libri\"."
+    },
+    {
+      "prompt": "il collega di ___ ti ho parlato",
+      "options": [
+        "che",
+        "cui",
+        "chi"
+      ],
+      "correct_index": 1,
+      "explanation": "After a small word: di cui."
+    },
+    {
+      "prompt": "gli studenti ___ studiano molto",
+      "options": [
+        "quali",
+        "cui",
+        "che"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Who\" is \"che\", also for several people."
+    },
+    {
+      "prompt": "Fai ___ vuoi.",
+      "options": [
+        "cui",
+        "quello che",
+        "quale"
+      ],
+      "correct_index": 1,
+      "explanation": "\"What you want\" is \"quello che vuoi\"."
+    },
+    {
+      "prompt": "la sedia su ___ sono seduto",
+      "options": [
+        "dove",
+        "cui",
+        "che"
+      ],
+      "correct_index": 1,
+      "explanation": "After a small word: su cui."
+    },
+    {
+      "prompt": "Questa è la borsa ___ mi ha regalato Anna.",
+      "options": [
+        "che",
+        "quella",
+        "cui"
+      ],
+      "correct_index": 0,
+      "explanation": "\"That\" is \"che\"."
+    },
+    {
+      "prompt": "una donna la ___ casa è bellissima",
+      "options": [
+        "cui",
+        "quale",
+        "che"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Whose house\" is \"la cui casa\"."
+    },
+    {
+      "prompt": "Tutto ___ che dice è vero.",
+      "options": [
+        "cui",
+        "quello",
+        "chi"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Everything that\" is \"tutto quello che\"."
+    },
+    {
+      "prompt": "___ cerca trova.",
+      "options": [
+        "Chi",
+        "Quello",
+        "Che"
+      ],
+      "correct_index": 0,
+      "explanation": "\"He who seeks finds\": chi cerca trova."
+    },
+    {
+      "prompt": "il ristorante ___ abbiamo mangiato ieri",
+      "options": [
+        "cui",
+        "che",
+        "dove"
+      ],
+      "correct_index": 2,
+      "explanation": "The place where you ate: dove."
+    },
+    {
+      "prompt": "la medicina di ___ ho bisogno",
+      "options": [
+        "che",
+        "quale",
+        "cui"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Avere bisogno di\": di cui ho bisogno."
+    },
+    {
+      "prompt": "il treno ___ parte alle nove",
+      "options": [
+        "che",
+        "dove",
+        "cui"
+      ],
+      "correct_index": 0,
+      "explanation": "\"That\" is \"che\"."
+    }
+  ]
+}

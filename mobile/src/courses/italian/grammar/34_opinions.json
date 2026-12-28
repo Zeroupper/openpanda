@@ -1,0 +1,292 @@
+{
+  "id": "opinions",
+  "title": "Penso che sia",
+  "subtitle": "Opinions, feelings, doubts",
+  "level": "b1",
+  "sections": [
+    {
+      "heading": "Thinking takes the subjunctive",
+      "body": "After \"penso che\", \"credo che\", \"mi sembra che\" it is only an opinion.",
+      "examples": [
+        {
+          "target": "Penso che sia giusto.",
+          "known": "I think it's right."
+        },
+        {
+          "target": "Credo che abbia ragione.",
+          "known": "I think he's right."
+        }
+      ]
+    },
+    {
+      "heading": "Being sure does not",
+      "body": "After \"so che\", \"sono sicuro che\", \"è vero che\", \"vedo che\".",
+      "examples": [
+        {
+          "target": "So che è vero.",
+          "known": "I know that it's true."
+        }
+      ]
+    },
+    {
+      "heading": "Feelings",
+      "body": "",
+      "examples": [
+        {
+          "target": "Sono contento che tu sia qui.",
+          "known": "I'm glad you're here."
+        },
+        {
+          "target": "Mi dispiace che non possa venire.",
+          "known": "I'm sorry he can't come."
+        }
+      ]
+    },
+    {
+      "heading": "\"It is ... that\"",
+      "body": "",
+      "examples": [
+        {
+          "target": "È importante che tu lo sappia.",
+          "known": "It's important that you know."
+        },
+        {
+          "target": "È possibile che piova.",
+          "known": "It may rain."
+        }
+      ]
+    },
+    {
+      "heading": "With \"secondo me\" nothing changes",
+      "body": "",
+      "examples": [
+        {
+          "target": "Secondo me è giusto.",
+          "known": "In my opinion it's right."
+        }
+      ]
+    },
+    {
+      "heading": "Same person: di",
+      "body": "",
+      "examples": [
+        {
+          "target": "Penso di partire domani.",
+          "known": "I think I'll leave tomorrow."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "Penso che Marco ___ a casa. (essere)",
+      "options": [
+        "sarebbe stato",
+        "sia",
+        "è"
+      ],
+      "correct_index": 1,
+      "explanation": "After \"penso che\": sia."
+    },
+    {
+      "prompt": "So che Marco ___ a casa. (essere)",
+      "options": [
+        "sia",
+        "è",
+        "fosse"
+      ],
+      "correct_index": 1,
+      "explanation": "You know it, so no subjunctive: è."
+    },
+    {
+      "prompt": "Credo che loro ___ ragione. (avere)",
+      "options": [
+        "hanno",
+        "abbiano",
+        "avere"
+      ],
+      "correct_index": 1,
+      "explanation": "After \"credo che\": abbiano."
+    },
+    {
+      "prompt": "Secondo me lui ___ ragione. (avere)",
+      "options": [
+        "abbia",
+        "avere",
+        "ha"
+      ],
+      "correct_index": 2,
+      "explanation": "After \"secondo me\" nothing changes: ha."
+    },
+    {
+      "prompt": "Sono contenta che tu ___ qui. (essere, now)",
+      "options": [
+        "sarai",
+        "sei",
+        "sia"
+      ],
+      "correct_index": 2,
+      "explanation": "A feeling takes the subjunctive: sia."
+    },
+    {
+      "prompt": "È importante che voi ___ puntuali. (essere)",
+      "options": [
+        "siete",
+        "siate",
+        "eravate"
+      ],
+      "correct_index": 1,
+      "explanation": "After \"è importante che\": siate."
+    },
+    {
+      "prompt": "Mi sembra che il treno ___ in ritardo. (essere)",
+      "options": [
+        "sia",
+        "è",
+        "essere"
+      ],
+      "correct_index": 0,
+      "explanation": "After \"mi sembra che\": sia."
+    },
+    {
+      "prompt": "È vero che Anna ___ incinta. (essere)",
+      "options": [
+        "sia",
+        "è",
+        "fosse"
+      ],
+      "correct_index": 1,
+      "explanation": "After \"è vero che\" it is a fact: è."
+    },
+    {
+      "prompt": "È possibile che domani ___. (nevicare)",
+      "options": [
+        "nevica",
+        "nevicare",
+        "nevichi"
+      ],
+      "correct_index": 2,
+      "explanation": "After \"è possibile che\": nevichi."
+    },
+    {
+      "prompt": "Penso ___ restare a casa stasera.",
+      "options": [
+        "di",
+        "a",
+        "che"
+      ],
+      "correct_index": 0,
+      "explanation": "The same person thinks and stays: penso di restare."
+    },
+    {
+      "prompt": "Dubito che lui ___ la verità. (dire)",
+      "options": [
+        "dire",
+        "dice",
+        "dica"
+      ],
+      "correct_index": 2,
+      "explanation": "A doubt takes the subjunctive: dica."
+    },
+    {
+      "prompt": "Ho paura che ___ troppo tardi. (essere)",
+      "options": [
+        "è",
+        "sia",
+        "era"
+      ],
+      "correct_index": 1,
+      "explanation": "A fear takes the subjunctive: sia."
+    },
+    {
+      "prompt": "Sono sicuro che lei ___. (venire)",
+      "options": [
+        "venire",
+        "venisse",
+        "verrà"
+      ],
+      "correct_index": 2,
+      "explanation": "When you are sure there is no subjunctive: verrà."
+    },
+    {
+      "prompt": "Mi dispiace che tu ___ male. (stare)",
+      "options": [
+        "stavi",
+        "stia",
+        "stai"
+      ],
+      "correct_index": 1,
+      "explanation": "A feeling takes the subjunctive: stia."
+    },
+    {
+      "prompt": "È meglio che noi ___ adesso. (andare)",
+      "options": [
+        "andremo",
+        "andavamo",
+        "andiamo"
+      ],
+      "correct_index": 2,
+      "explanation": "After \"è meglio che\", with \"noi\": andiamo."
+    },
+    {
+      "prompt": "Bisogna che tu ___ il medico. (chiamare)",
+      "options": [
+        "chiamare",
+        "chiama",
+        "chiami"
+      ],
+      "correct_index": 2,
+      "explanation": "After \"bisogna che\": chiami."
+    },
+    {
+      "prompt": "Bisogna ___ pazienza. (avere)",
+      "options": [
+        "avere",
+        "averai",
+        "avuto"
+      ],
+      "correct_index": 0,
+      "explanation": "Without \"che\" comes the infinitive: avere."
+    },
+    {
+      "prompt": "Credo che ieri Paolo ___ partito. (essere)",
+      "options": [
+        "sia",
+        "è",
+        "abbia"
+      ],
+      "correct_index": 0,
+      "explanation": "Something finished takes \"sia\" and the participle: sia partito."
+    },
+    {
+      "prompt": "Non credo che loro ___ capito. (avere)",
+      "options": [
+        "abbiano",
+        "avevano",
+        "hanno"
+      ],
+      "correct_index": 0,
+      "explanation": "Something finished takes \"abbiano\" and the participle: abbiano capito."
+    },
+    {
+      "prompt": "È strano che lui non ___. (rispondere)",
+      "options": [
+        "risponda",
+        "risponde",
+        "rispondeva"
+      ],
+      "correct_index": 0,
+      "explanation": "After \"è strano che\": risponda."
+    },
+    {
+      "prompt": "Vedo che ___ stanco. (essere, you, one friend)",
+      "options": [
+        "sii",
+        "sia",
+        "sei"
+      ],
+      "correct_index": 2,
+      "explanation": "You see it, so it is a fact: sei."
+    }
+  ]
+}

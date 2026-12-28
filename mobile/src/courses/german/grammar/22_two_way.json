@@ -1,0 +1,281 @@
+{
+  "id": "two_way",
+  "title": "Im Park, in den Park",
+  "subtitle": "Where, and where to",
+  "level": "a2",
+  "sections": [
+    {
+      "heading": "Nine words that can do both",
+      "body": "in, an, auf, unter, über, vor, hinter, neben, zwischen",
+      "examples": []
+    },
+    {
+      "heading": "Where? Dative",
+      "body": "Something is in a place.",
+      "examples": [
+        {
+          "target": "Ich bin im Park.",
+          "known": "I'm in the park."
+        },
+        {
+          "target": "Das Buch liegt auf dem Tisch.",
+          "known": "The book is on the table."
+        }
+      ]
+    },
+    {
+      "heading": "Where to? Accusative",
+      "body": "Something moves to a place.",
+      "examples": [
+        {
+          "target": "Ich gehe in den Park.",
+          "known": "I'm going to the park."
+        },
+        {
+          "target": "Ich lege das Buch auf den Tisch.",
+          "known": "I'm putting the book on the table."
+        }
+      ]
+    },
+    {
+      "heading": "Joined words",
+      "body": "in + dem = im, in + das = ins, an + dem = am, an + das = ans",
+      "examples": [
+        {
+          "target": "Wir gehen ins Kino.",
+          "known": "We're going to the cinema."
+        },
+        {
+          "target": "Wir sind am Meer.",
+          "known": "We're at the seaside."
+        }
+      ]
+    },
+    {
+      "heading": "Pairs of verbs",
+      "body": "stehen – stellen, liegen – legen, sitzen – setzen, hängen – hängen. The first is where, the second where to.",
+      "examples": [
+        {
+          "target": "Die Flasche steht im Kühlschrank.",
+          "known": "The bottle is in the fridge."
+        },
+        {
+          "target": "Ich stelle die Flasche in den Kühlschrank.",
+          "known": "I'm putting the bottle in the fridge."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "Das Buch liegt auf ___ Tisch.",
+      "options": [
+        "der",
+        "den",
+        "dem"
+      ],
+      "correct_index": 2,
+      "explanation": "Where? Dative. Der Tisch: auf dem Tisch."
+    },
+    {
+      "prompt": "Ich lege das Buch auf ___ Tisch.",
+      "options": [
+        "dem",
+        "der",
+        "den"
+      ],
+      "correct_index": 2,
+      "explanation": "Where to? Accusative. Der Tisch: auf den Tisch."
+    },
+    {
+      "prompt": "Wir gehen heute ___ Kino.",
+      "options": [
+        "ins",
+        "in der",
+        "im"
+      ],
+      "correct_index": 0,
+      "explanation": "Where to? In + das is \"ins\"."
+    },
+    {
+      "prompt": "Wir sind gerade ___ Kino.",
+      "options": [
+        "ins",
+        "im",
+        "in den"
+      ],
+      "correct_index": 1,
+      "explanation": "Where? In + dem is \"im\"."
+    },
+    {
+      "prompt": "Die Katze schläft unter ___ Bett.",
+      "options": [
+        "das",
+        "den",
+        "dem"
+      ],
+      "correct_index": 2,
+      "explanation": "Where? Dative. Das Bett: unter dem Bett."
+    },
+    {
+      "prompt": "Die Katze läuft unter ___ Bett. (to there)",
+      "options": [
+        "den",
+        "der",
+        "das"
+      ],
+      "correct_index": 2,
+      "explanation": "Where to? Accusative. Das Bett: unter das Bett."
+    },
+    {
+      "prompt": "Das Bild hängt an ___ Wand.",
+      "options": [
+        "der",
+        "dem",
+        "die"
+      ],
+      "correct_index": 0,
+      "explanation": "Where? Dative. Die Wand: an der Wand."
+    },
+    {
+      "prompt": "Ich hänge das Bild an ___ Wand.",
+      "options": [
+        "der",
+        "die",
+        "den"
+      ],
+      "correct_index": 1,
+      "explanation": "Where to? Accusative. Die Wand: an die Wand."
+    },
+    {
+      "prompt": "Der Hund liegt vor ___ Tür.",
+      "options": [
+        "der",
+        "dem",
+        "die"
+      ],
+      "correct_index": 0,
+      "explanation": "Where? Dative. Die Tür: vor der Tür."
+    },
+    {
+      "prompt": "Im Sommer fahren wir ___ Meer. (to)",
+      "options": [
+        "am",
+        "an der",
+        "ans"
+      ],
+      "correct_index": 2,
+      "explanation": "Where to? An + das is \"ans\"."
+    },
+    {
+      "prompt": "Wir haben zwei Wochen ___ Meer gewohnt.",
+      "options": [
+        "am",
+        "ans",
+        "an das"
+      ],
+      "correct_index": 0,
+      "explanation": "Where? An + dem is \"am\"."
+    },
+    {
+      "prompt": "Stell die Milch bitte in ___ Kühlschrank!",
+      "options": [
+        "das",
+        "dem",
+        "den"
+      ],
+      "correct_index": 2,
+      "explanation": "Where to? Accusative. Der Kühlschrank: in den Kühlschrank."
+    },
+    {
+      "prompt": "Die Milch steht in ___ Kühlschrank.",
+      "options": [
+        "den",
+        "der",
+        "dem"
+      ],
+      "correct_index": 2,
+      "explanation": "Where? Dative. Der Kühlschrank: in dem Kühlschrank."
+    },
+    {
+      "prompt": "Ich ___ die Lampe neben das Sofa.",
+      "options": [
+        "liege",
+        "stehe",
+        "stelle"
+      ],
+      "correct_index": 2,
+      "explanation": "You move it there: stellen."
+    },
+    {
+      "prompt": "Die Lampe ___ neben dem Sofa.",
+      "options": [
+        "steht",
+        "legt",
+        "stellt"
+      ],
+      "correct_index": 0,
+      "explanation": "It is there already: stehen."
+    },
+    {
+      "prompt": "Die Zeitung ___ auf dem Stuhl.",
+      "options": [
+        "setzt",
+        "liegt",
+        "legt"
+      ],
+      "correct_index": 1,
+      "explanation": "It is there already: liegen."
+    },
+    {
+      "prompt": "Der Park ist hinter ___ Kirche.",
+      "options": [
+        "der",
+        "die",
+        "dem"
+      ],
+      "correct_index": 0,
+      "explanation": "Where? Dative. Die Kirche: hinter der Kirche."
+    },
+    {
+      "prompt": "Kinder, geht bitte in ___ Garten!",
+      "options": [
+        "den",
+        "dem",
+        "der"
+      ],
+      "correct_index": 0,
+      "explanation": "Where to? Accusative. Der Garten: in den Garten."
+    },
+    {
+      "prompt": "Zwischen ___ Bank und dem Hotel ist ein Café.",
+      "options": [
+        "die",
+        "dem",
+        "der"
+      ],
+      "correct_index": 2,
+      "explanation": "Where? Dative. Die Bank: zwischen der Bank."
+    },
+    {
+      "prompt": "Oma sitzt auf ___ Sofa.",
+      "options": [
+        "das",
+        "den",
+        "dem"
+      ],
+      "correct_index": 2,
+      "explanation": "Where? Dative. Das Sofa: auf dem Sofa."
+    },
+    {
+      "prompt": "Setz dich auf ___ Stuhl!",
+      "options": [
+        "das",
+        "dem",
+        "den"
+      ],
+      "correct_index": 2,
+      "explanation": "Where to? Accusative. Der Stuhl: auf den Stuhl."
+    }
+  ]
+}

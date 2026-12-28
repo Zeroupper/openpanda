@@ -1,0 +1,292 @@
+{
+  "id": "genders",
+  "title": "Der, die, das",
+  "subtitle": "Every noun has a gender",
+  "level": "a1",
+  "sections": [
+    {
+      "heading": "Three words for \"the\"",
+      "body": "German nouns are masculine (der), feminine (die) or neuter (das). Learn the article together with the word. All nouns are written with a capital letter.",
+      "examples": [
+        {
+          "target": "der Tisch",
+          "known": "the table"
+        },
+        {
+          "target": "die Lampe",
+          "known": "the lamp"
+        },
+        {
+          "target": "das Buch",
+          "known": "the book"
+        }
+      ]
+    },
+    {
+      "heading": "People",
+      "body": "Men are \"der\", women \"die\". But it is \"das Mädchen\".",
+      "examples": [
+        {
+          "target": "der Mann",
+          "known": "the man"
+        },
+        {
+          "target": "die Frau",
+          "known": "the woman"
+        },
+        {
+          "target": "das Kind",
+          "known": "the child"
+        },
+        {
+          "target": "das Mädchen",
+          "known": "the girl"
+        }
+      ]
+    },
+    {
+      "heading": "Endings that help",
+      "body": "Nouns in -ung, -heit, -keit, -schaft, -ion and -in are feminine, and so are most in -e. Nouns in -chen are neuter. Days, months and seasons are masculine.",
+      "examples": [
+        {
+          "target": "die Wohnung",
+          "known": "the apartment"
+        },
+        {
+          "target": "die Lehrerin",
+          "known": "the teacher (a woman)"
+        },
+        {
+          "target": "das Brötchen",
+          "known": "the bread roll"
+        },
+        {
+          "target": "der Montag",
+          "known": "Monday"
+        }
+      ]
+    },
+    {
+      "heading": "Long words",
+      "body": "The last part decides.",
+      "examples": [
+        {
+          "target": "die Karte, das Spiel, das Kartenspiel",
+          "known": "the card, the game, the card game"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "___ Tisch ist neu.",
+      "options": [
+        "Das",
+        "Die",
+        "Der"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Tisch\" is masculine: der Tisch."
+    },
+    {
+      "prompt": "___ Lampe ist kaputt.",
+      "options": [
+        "Die",
+        "Der",
+        "Das"
+      ],
+      "correct_index": 0,
+      "explanation": "Most nouns in -e are feminine: die Lampe."
+    },
+    {
+      "prompt": "___ Buch ist gut.",
+      "options": [
+        "Der",
+        "Das",
+        "Die"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Buch\" is neuter: das Buch."
+    },
+    {
+      "prompt": "___ Kind schläft.",
+      "options": [
+        "Das",
+        "Der",
+        "Die"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Kind\" is neuter: das Kind."
+    },
+    {
+      "prompt": "___ Mädchen ist sechs Jahre alt.",
+      "options": [
+        "Die",
+        "Das",
+        "Der"
+      ],
+      "correct_index": 1,
+      "explanation": "Nouns in -chen are neuter: das Mädchen."
+    },
+    {
+      "prompt": "___ Mann liest.",
+      "options": [
+        "Die",
+        "Der",
+        "Das"
+      ],
+      "correct_index": 1,
+      "explanation": "Men are \"der\": der Mann."
+    },
+    {
+      "prompt": "___ Wohnung ist klein.",
+      "options": [
+        "Das",
+        "Der",
+        "Die"
+      ],
+      "correct_index": 2,
+      "explanation": "Nouns in -ung are feminine: die Wohnung."
+    },
+    {
+      "prompt": "___ Montag ist mein freier Tag.",
+      "options": [
+        "Das",
+        "Die",
+        "Der"
+      ],
+      "correct_index": 2,
+      "explanation": "Days are masculine: der Montag."
+    },
+    {
+      "prompt": "___ Lehrerin ist nett.",
+      "options": [
+        "Die",
+        "Das",
+        "Der"
+      ],
+      "correct_index": 0,
+      "explanation": "Nouns in -in are women: die Lehrerin."
+    },
+    {
+      "prompt": "___ Brötchen ist frisch.",
+      "options": [
+        "Die",
+        "Der",
+        "Das"
+      ],
+      "correct_index": 2,
+      "explanation": "Nouns in -chen are neuter: das Brötchen."
+    },
+    {
+      "prompt": "___ Schule ist groß.",
+      "options": [
+        "Die",
+        "Das",
+        "Der"
+      ],
+      "correct_index": 0,
+      "explanation": "Most nouns in -e are feminine: die Schule."
+    },
+    {
+      "prompt": "___ Sommer ist warm.",
+      "options": [
+        "Die",
+        "Der",
+        "Das"
+      ],
+      "correct_index": 1,
+      "explanation": "Seasons are masculine: der Sommer."
+    },
+    {
+      "prompt": "___ Haus ist alt.",
+      "options": [
+        "Das",
+        "Die",
+        "Der"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Haus\" is neuter: das Haus."
+    },
+    {
+      "prompt": "___ Hund ist braun.",
+      "options": [
+        "Der",
+        "Die",
+        "Das"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Hund\" is masculine: der Hund."
+    },
+    {
+      "prompt": "___ Auto ist rot.",
+      "options": [
+        "Die",
+        "Das",
+        "Der"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Auto\" is neuter: das Auto."
+    },
+    {
+      "prompt": "___ Zeitung ist von heute.",
+      "options": [
+        "Die",
+        "Das",
+        "Der"
+      ],
+      "correct_index": 0,
+      "explanation": "Nouns in -ung are feminine: die Zeitung."
+    },
+    {
+      "prompt": "___ Haustür ist offen.",
+      "options": [
+        "Die",
+        "Der",
+        "Das"
+      ],
+      "correct_index": 0,
+      "explanation": "The last part decides: die Tür, so die Haustür."
+    },
+    {
+      "prompt": "___ Krankenhaus ist neu.",
+      "options": [
+        "Das",
+        "Die",
+        "Der"
+      ],
+      "correct_index": 0,
+      "explanation": "The last part decides: das Haus, so das Krankenhaus."
+    },
+    {
+      "prompt": "___ Kaffee ist heiß.",
+      "options": [
+        "Das",
+        "Der",
+        "Die"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Kaffee\" is masculine: der Kaffee."
+    },
+    {
+      "prompt": "___ Information ist wichtig.",
+      "options": [
+        "Das",
+        "Der",
+        "Die"
+      ],
+      "correct_index": 2,
+      "explanation": "Nouns in -ion are feminine: die Information."
+    },
+    {
+      "prompt": "___ Wasser ist kalt.",
+      "options": [
+        "Der",
+        "Das",
+        "Die"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Wasser\" is neuter: das Wasser."
+    }
+  ]
+}

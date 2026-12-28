@@ -1,0 +1,287 @@
+{
+  "id": "conditional",
+  "title": "Vorrei, potrei, sarebbe",
+  "subtitle": "What you would do",
+  "level": "b1",
+  "sections": [
+    {
+      "heading": "The endings",
+      "body": "The stem is the one of the future, with -ei, -esti, -ebbe, -emmo, -este, -ebbero.",
+      "examples": [
+        {
+          "target": "parlerei, parleresti, parlerebbe",
+          "known": "I would speak ..."
+        },
+        {
+          "target": "sarei, avrei, farei, andrei",
+          "known": "I would be, have, do, go"
+        }
+      ]
+    },
+    {
+      "heading": "Polite",
+      "body": "",
+      "examples": [
+        {
+          "target": "Vorrei un caffè.",
+          "known": "I'd like a coffee."
+        },
+        {
+          "target": "Potresti aiutarmi?",
+          "known": "Could you help me?"
+        }
+      ]
+    },
+    {
+      "heading": "Advice",
+      "body": "\"Dovresti\" is \"you should\".",
+      "examples": [
+        {
+          "target": "Dovresti riposarti.",
+          "known": "You should rest."
+        }
+      ]
+    },
+    {
+      "heading": "One m or two?",
+      "body": "\"Parleremo\" is \"we will speak\", \"parleremmo\" is \"we would speak\".",
+      "examples": []
+    },
+    {
+      "heading": "Would have",
+      "body": "\"Avrei\" or \"sarei\" and the participle.",
+      "examples": [
+        {
+          "target": "Avrei preferito il tè.",
+          "known": "I would have preferred tea."
+        },
+        {
+          "target": "Sarei venuto, ma ero malato.",
+          "known": "I would have come, but I was ill."
+        }
+      ]
+    },
+    {
+      "heading": "Reported future",
+      "body": "",
+      "examples": [
+        {
+          "target": "Ha detto che sarebbe venuto.",
+          "known": "He said he would come."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "___ un bicchiere d'acqua, per favore. (volere, I)",
+      "options": [
+        "Volerei",
+        "Vorrò",
+        "Vorrei"
+      ],
+      "correct_index": 2,
+      "explanation": "\"I would like\" is \"vorrei\"."
+    },
+    {
+      "prompt": "___ aiutarmi? (potere, you, one friend, polite)",
+      "options": [
+        "Poteresti",
+        "Potreste",
+        "Potresti"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Could you\" is \"potresti\"."
+    },
+    {
+      "prompt": "Hai la febbre, ___ stare a letto. (you should)",
+      "options": [
+        "dovrei",
+        "dovresti",
+        "dovevi"
+      ],
+      "correct_index": 1,
+      "explanation": "\"You should\" is \"dovresti\"."
+    },
+    {
+      "prompt": "Al tuo posto io ___ la verità. (dire)",
+      "options": [
+        "dicerei",
+        "dirò",
+        "direi"
+      ],
+      "correct_index": 2,
+      "explanation": "What I would do: direi."
+    },
+    {
+      "prompt": "Mi ___ vivere al mare. (I would like to)",
+      "options": [
+        "piacerebbe",
+        "piacerà",
+        "piacesse"
+      ],
+      "correct_index": 0,
+      "explanation": "\"I would like to\" is \"mi piacerebbe\"."
+    },
+    {
+      "prompt": "Noi ___ volentieri, ma non possiamo. (venire)",
+      "options": [
+        "veniremmo",
+        "verremmo",
+        "verremo"
+      ],
+      "correct_index": 1,
+      "explanation": "\"We would\" has two m: verremmo."
+    },
+    {
+      "prompt": "Che cosa ___ con un milione di euro? (you would do)",
+      "options": [
+        "farai",
+        "facevi",
+        "faresti"
+      ],
+      "correct_index": 2,
+      "explanation": "What you would do: faresti."
+    },
+    {
+      "prompt": "Loro ___ felici di vederti. (they would be)",
+      "options": [
+        "saranno",
+        "sarebbe",
+        "sarebbero"
+      ],
+      "correct_index": 2,
+      "explanation": "They would be: sarebbero."
+    },
+    {
+      "prompt": "Marco ___ una macchina nuova, ma non ha soldi. (comprare, would)",
+      "options": [
+        "comprerà",
+        "comprerebbe",
+        "comprarebbe"
+      ],
+      "correct_index": 1,
+      "explanation": "The a becomes e: comprerebbe."
+    },
+    {
+      "prompt": "___ preferito restare a casa. (I would have)",
+      "options": [
+        "Sarei",
+        "Avrei",
+        "Avrò"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Preferire\" goes with \"avere\": avrei preferito."
+    },
+    {
+      "prompt": "___ venuta prima, ma ho perso il treno. (I would have, a woman)",
+      "options": [
+        "Avrei",
+        "Sarei",
+        "Sarò"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Venire\" goes with \"essere\": sarei venuta."
+    },
+    {
+      "prompt": "Anna ha detto che ___ venuta. (she would)",
+      "options": [
+        "sarà",
+        "sarebbe",
+        "avrebbe"
+      ],
+      "correct_index": 1,
+      "explanation": "After \"ha detto\", \"would\" is \"sarebbe venuta\"."
+    },
+    {
+      "prompt": "Voi ___ più tempo per leggere? (volere)",
+      "options": [
+        "volereste",
+        "vorresti",
+        "vorreste"
+      ],
+      "correct_index": 2,
+      "explanation": "You would like: vorreste."
+    },
+    {
+      "prompt": "Scusi, mi ___ dire l'ora? (potere, polite)",
+      "options": [
+        "potrebbe",
+        "potrebbi",
+        "potesse"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Could you\" to a stranger is \"potrebbe\"."
+    },
+    {
+      "prompt": "Io non lo ___ mai. (fare)",
+      "options": [
+        "facerei",
+        "farai",
+        "farei"
+      ],
+      "correct_index": 2,
+      "explanation": "I would never do it: farei."
+    },
+    {
+      "prompt": "Con più tempo ___ di più. (viaggiare, I)",
+      "options": [
+        "viaggierei",
+        "viaggiarei",
+        "viaggerei"
+      ],
+      "correct_index": 2,
+      "explanation": "Verbs in -giare lose the i: viaggerei."
+    },
+    {
+      "prompt": "I bambini ___ solo gelato. (mangiare)",
+      "options": [
+        "mangerebbe",
+        "mangerebbero",
+        "mangierebbero"
+      ],
+      "correct_index": 1,
+      "explanation": "Verbs in -giare lose the i: mangerebbero."
+    },
+    {
+      "prompt": "___ andare al cinema stasera? – Che bella idea! (we could)",
+      "options": [
+        "Potremo",
+        "Potremmo",
+        "Poteremmo"
+      ],
+      "correct_index": 1,
+      "explanation": "\"We could\" has two m: potremmo."
+    },
+    {
+      "prompt": "Io ___ fame, se avete qualcosa da mangiare. (avere, politely)",
+      "options": [
+        "avrei",
+        "averei",
+        "avrò"
+      ],
+      "correct_index": 0,
+      "explanation": "Short stem: avrei."
+    },
+    {
+      "prompt": "___ dovuto chiamarmi! (you should have, one friend)",
+      "options": [
+        "Avresti",
+        "Saresti",
+        "Avrai"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Should have\" is \"avresti dovuto\"."
+    },
+    {
+      "prompt": "Mi ha promesso che mi ___ aiutato. (would)",
+      "options": [
+        "sarebbe",
+        "avrebbe",
+        "avrà"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Aiutare\" goes with \"avere\": avrebbe aiutato."
+    }
+  ]
+}

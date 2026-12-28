@@ -1,0 +1,274 @@
+{
+  "id": "modals",
+  "title": "Posso, voglio, devo",
+  "subtitle": "Can, want, must",
+  "level": "a2",
+  "sections": [
+    {
+      "heading": "Potere: can, may",
+      "body": "posso, puoi, può, possiamo, potete, possono",
+      "examples": [
+        {
+          "target": "Posso entrare?",
+          "known": "May I come in?"
+        }
+      ]
+    },
+    {
+      "heading": "Volere: to want",
+      "body": "voglio, vuoi, vuole, vogliamo, volete, vogliono",
+      "examples": [
+        {
+          "target": "Vuoi un caffè?",
+          "known": "Do you want a coffee?"
+        },
+        {
+          "target": "Vorrei un tè.",
+          "known": "I'd like a tea."
+        }
+      ]
+    },
+    {
+      "heading": "Dovere: must, to have to",
+      "body": "devo, devi, deve, dobbiamo, dovete, devono",
+      "examples": [
+        {
+          "target": "Devo lavorare.",
+          "known": "I have to work."
+        }
+      ]
+    },
+    {
+      "heading": "The next verb stays in the infinitive",
+      "body": "",
+      "examples": [
+        {
+          "target": "Non posso venire.",
+          "known": "I can't come."
+        }
+      ]
+    },
+    {
+      "heading": "Can you swim?",
+      "body": "A skill you learned takes \"sapere\", not \"potere\".",
+      "examples": [
+        {
+          "target": "So nuotare.",
+          "known": "I can swim."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "Io ___ entrare? (potere)",
+      "options": [
+        "può",
+        "posso",
+        "puoi"
+      ],
+      "correct_index": 1,
+      "explanation": "Potere: io posso."
+    },
+    {
+      "prompt": "Tu ___ venire domani? (potere)",
+      "options": [
+        "puoi",
+        "poti",
+        "può"
+      ],
+      "correct_index": 0,
+      "explanation": "Potere: tu puoi."
+    },
+    {
+      "prompt": "Marco non ___ uscire. (potere)",
+      "options": [
+        "puó",
+        "puoi",
+        "può"
+      ],
+      "correct_index": 2,
+      "explanation": "Potere: lui può, with a grave accent."
+    },
+    {
+      "prompt": "Noi ___ mangiare qui. (potere)",
+      "options": [
+        "potiamo",
+        "possiamo",
+        "potete"
+      ],
+      "correct_index": 1,
+      "explanation": "Potere: noi possiamo."
+    },
+    {
+      "prompt": "Loro non ___ dormire. (potere)",
+      "options": [
+        "potono",
+        "possono",
+        "può"
+      ],
+      "correct_index": 1,
+      "explanation": "Potere: loro possono."
+    },
+    {
+      "prompt": "Io ___ imparare l'italiano. (volere)",
+      "options": [
+        "volo",
+        "vuole",
+        "voglio"
+      ],
+      "correct_index": 2,
+      "explanation": "Volere: io voglio."
+    },
+    {
+      "prompt": "Tu ___ un gelato? (volere)",
+      "options": [
+        "vuole",
+        "vuoi",
+        "voli"
+      ],
+      "correct_index": 1,
+      "explanation": "Volere: tu vuoi."
+    },
+    {
+      "prompt": "Loro ___ comprare una casa. (volere)",
+      "options": [
+        "vuole",
+        "volono",
+        "vogliono"
+      ],
+      "correct_index": 2,
+      "explanation": "Volere: loro vogliono."
+    },
+    {
+      "prompt": "___ un caffè, per favore. (polite, I)",
+      "options": [
+        "Vorrei",
+        "Vuoi",
+        "Vuole"
+      ],
+      "correct_index": 0,
+      "explanation": "\"I would like\" is \"vorrei\"."
+    },
+    {
+      "prompt": "Io ___ studiare. (dovere)",
+      "options": [
+        "deve",
+        "devo",
+        "dovo"
+      ],
+      "correct_index": 1,
+      "explanation": "Dovere: io devo."
+    },
+    {
+      "prompt": "Noi ___ partire presto. (dovere)",
+      "options": [
+        "doviamo",
+        "dovete",
+        "dobbiamo"
+      ],
+      "correct_index": 2,
+      "explanation": "Dovere: noi dobbiamo."
+    },
+    {
+      "prompt": "Voi ___ aspettare. (dovere)",
+      "options": [
+        "dovete",
+        "devete",
+        "dobbiamo"
+      ],
+      "correct_index": 0,
+      "explanation": "Dovere: voi dovete."
+    },
+    {
+      "prompt": "Devo ___ il medico.",
+      "options": [
+        "chiamo",
+        "chiamare",
+        "chiamato"
+      ],
+      "correct_index": 1,
+      "explanation": "After \"devo\" the verb stays in the infinitive."
+    },
+    {
+      "prompt": "Vogliamo ___ una pizza.",
+      "options": [
+        "mangiato",
+        "mangiare",
+        "mangiamo"
+      ],
+      "correct_index": 1,
+      "explanation": "After \"vogliamo\" the verb stays in the infinitive."
+    },
+    {
+      "prompt": "Mia figlia ___ nuotare, ha imparato a scuola. (can)",
+      "options": [
+        "deve",
+        "sa",
+        "vuole"
+      ],
+      "correct_index": 1,
+      "explanation": "A skill you learned takes \"sapere\": sa nuotare."
+    },
+    {
+      "prompt": "Io ___ guidare: ho la patente dal 2010. (can)",
+      "options": [
+        "voglio",
+        "devo",
+        "so"
+      ],
+      "correct_index": 2,
+      "explanation": "A skill you learned takes \"sapere\": so guidare."
+    },
+    {
+      "prompt": "È tardi, ___ andare a casa. (I must)",
+      "options": [
+        "so",
+        "devo",
+        "voglio"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Must\" is \"dovere\": devo."
+    },
+    {
+      "prompt": "Scusi, ___ aprire la finestra? (may I)",
+      "options": [
+        "devo",
+        "so",
+        "posso"
+      ],
+      "correct_index": 2,
+      "explanation": "\"May I\" is \"posso\"."
+    },
+    {
+      "prompt": "Che cosa ___ bere? (volere, you, one friend)",
+      "options": [
+        "vuole",
+        "volete",
+        "vuoi"
+      ],
+      "correct_index": 2,
+      "explanation": "Volere: tu vuoi."
+    },
+    {
+      "prompt": "Voi ___ venire con noi? (volere)",
+      "options": [
+        "voliete",
+        "volete",
+        "vuoi"
+      ],
+      "correct_index": 1,
+      "explanation": "Volere: voi volete."
+    },
+    {
+      "prompt": "I bambini ___ andare a letto. (dovere)",
+      "options": [
+        "dovono",
+        "devono",
+        "deve"
+      ],
+      "correct_index": 1,
+      "explanation": "Dovere: loro devono."
+    }
+  ]
+}

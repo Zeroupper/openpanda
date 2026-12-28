@@ -1,0 +1,292 @@
+{
+  "id": "si",
+  "title": "Si mangia bene",
+  "subtitle": "When nobody in particular does it",
+  "level": "b1",
+  "sections": [
+    {
+      "heading": "People do it",
+      "body": "\"Si\" with the verb means \"you\", \"people\" or \"one\".",
+      "examples": [
+        {
+          "target": "Qui si mangia bene.",
+          "known": "You eat well here."
+        },
+        {
+          "target": "Come si dice \"book\"?",
+          "known": "How do you say \"book\"?"
+        }
+      ]
+    },
+    {
+      "heading": "One thing or several",
+      "body": "With a plural thing the verb is plural.",
+      "examples": [
+        {
+          "target": "Si vende la casa.",
+          "known": "The house is for sale."
+        },
+        {
+          "target": "Si parlano molte lingue.",
+          "known": "Many languages are spoken."
+        }
+      ]
+    },
+    {
+      "heading": "With reflexive verbs: ci si",
+      "body": "",
+      "examples": [
+        {
+          "target": "Ci si alza presto.",
+          "known": "People get up early."
+        }
+      ]
+    },
+    {
+      "heading": "The passive",
+      "body": "\"Essere\" and the participle, which agrees. \"By\" is \"da\".",
+      "examples": [
+        {
+          "target": "Il libro è stato scritto da Eco.",
+          "known": "The book was written by Eco."
+        },
+        {
+          "target": "La casa è stata venduta.",
+          "known": "The house was sold."
+        }
+      ]
+    },
+    {
+      "heading": "Venire",
+      "body": "In simple tenses \"venire\" shows that something happens.",
+      "examples": [
+        {
+          "target": "La cena viene servita alle otto.",
+          "known": "Dinner is served at eight."
+        }
+      ]
+    },
+    {
+      "heading": "Must be done",
+      "body": "\"Andare\" and the participle.",
+      "examples": [
+        {
+          "target": "Va fatto oggi.",
+          "known": "It must be done today."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "In Italia ___ mangia bene.",
+      "options": [
+        "si",
+        "loro",
+        "ci"
+      ],
+      "correct_index": 0,
+      "explanation": "\"People\" is \"si\"."
+    },
+    {
+      "prompt": "Come ___ dice \"thank you\" in italiano?",
+      "options": [
+        "lo",
+        "ti",
+        "si"
+      ],
+      "correct_index": 2,
+      "explanation": "\"How do you say\" is \"come si dice\"."
+    },
+    {
+      "prompt": "In Svizzera si ___ quattro lingue. (parlare)",
+      "options": [
+        "parlano",
+        "parlate",
+        "parla"
+      ],
+      "correct_index": 0,
+      "explanation": "Four languages are plural: si parlano."
+    },
+    {
+      "prompt": "Qui si ___ italiano. (parlare)",
+      "options": [
+        "parlano",
+        "parlare",
+        "parla"
+      ],
+      "correct_index": 2,
+      "explanation": "One language: si parla."
+    },
+    {
+      "prompt": "In questo negozio si ___ libri usati. (vendere)",
+      "options": [
+        "vendere",
+        "vende",
+        "vendono"
+      ],
+      "correct_index": 2,
+      "explanation": "Books are plural: si vendono."
+    },
+    {
+      "prompt": "Non si ___ fumare qui. (potere)",
+      "options": [
+        "puoi",
+        "può",
+        "possono"
+      ],
+      "correct_index": 1,
+      "explanation": "With a verb it stays singular: non si può fumare."
+    },
+    {
+      "prompt": "Il romanzo è stato ___ nel 1980. (scrivere)",
+      "options": [
+        "scritta",
+        "scritto",
+        "scrivuto"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Romanzo\" is masculine: scritto."
+    },
+    {
+      "prompt": "La casa è ___ venduta.",
+      "options": [
+        "stata",
+        "state",
+        "stato"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Casa\" is feminine: è stata venduta."
+    },
+    {
+      "prompt": "Il quadro è stato dipinto ___ Leonardo. (by)",
+      "options": [
+        "per",
+        "da",
+        "di"
+      ],
+      "correct_index": 1,
+      "explanation": "\"By\" is \"da\"."
+    },
+    {
+      "prompt": "La lettera ___ scritta ieri.",
+      "options": [
+        "è stato",
+        "ha stato",
+        "è stata"
+      ],
+      "correct_index": 2,
+      "explanation": "Passive in the past, feminine: è stata scritta."
+    },
+    {
+      "prompt": "D'estate ___ si alza tardi.",
+      "options": [
+        "si",
+        "ci",
+        "loro"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Si si\" becomes \"ci si\"."
+    },
+    {
+      "prompt": "I biglietti ___ controllati all'ingresso. (each time)",
+      "options": [
+        "hanno",
+        "viene",
+        "vengono"
+      ],
+      "correct_index": 2,
+      "explanation": "Something that happens regularly: vengono controllati."
+    },
+    {
+      "prompt": "Questo lavoro ___ fatto subito. (must be)",
+      "options": [
+        "fa",
+        "ha",
+        "va"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Must be done\" is \"va fatto\"."
+    },
+    {
+      "prompt": "Le finestre sono state ___. (aprire)",
+      "options": [
+        "aperto",
+        "aperti",
+        "aperte"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Finestre\" is feminine plural: aperte."
+    },
+    {
+      "prompt": "Il ponte è stato distrutto ___ terremoto. (by)",
+      "options": [
+        "dal",
+        "del",
+        "nel"
+      ],
+      "correct_index": 0,
+      "explanation": "Da + il is \"dal\": by the earthquake."
+    },
+    {
+      "prompt": "A che ora si ___ in Spagna? (cenare)",
+      "options": [
+        "cenate",
+        "cenano",
+        "cena"
+      ],
+      "correct_index": 2,
+      "explanation": "Nobody in particular, no plural thing: si cena."
+    },
+    {
+      "prompt": "Si ___ una camera. (is for rent)",
+      "options": [
+        "affitta",
+        "affittano",
+        "affittare"
+      ],
+      "correct_index": 0,
+      "explanation": "One room: si affitta."
+    },
+    {
+      "prompt": "In questa città si ___ molti turisti. (vedere)",
+      "options": [
+        "vede",
+        "vedono",
+        "vedere"
+      ],
+      "correct_index": 1,
+      "explanation": "Many tourists are plural: si vedono."
+    },
+    {
+      "prompt": "L'America è stata ___ nel 1492. (scoprire)",
+      "options": [
+        "scoperto",
+        "scoperta",
+        "scoprita"
+      ],
+      "correct_index": 1,
+      "explanation": "\"America\" is feminine: scoperta."
+    },
+    {
+      "prompt": "Quando si ___ stanchi, si dorme bene. (essere)",
+      "options": [
+        "siamo",
+        "è",
+        "sono"
+      ],
+      "correct_index": 1,
+      "explanation": "The verb is singular, only the adjective is plural: si è stanchi."
+    },
+    {
+      "prompt": "Il pane ___ fatto ogni mattina.",
+      "options": [
+        "vengono",
+        "ha",
+        "viene"
+      ],
+      "correct_index": 2,
+      "explanation": "One thing that happens regularly: viene fatto."
+    }
+  ]
+}

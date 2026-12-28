@@ -1,0 +1,269 @@
+{
+  "id": "perfect_strong",
+  "title": "Gegessen, getrunken",
+  "subtitle": "Second forms in -en",
+  "level": "a2",
+  "sections": [
+    {
+      "heading": "ge- and -en",
+      "body": "Many common verbs end in -en, and often the vowel changes. Learn them with the verb.",
+      "examples": [
+        {
+          "target": "Ich habe Fisch gegessen.",
+          "known": "I ate fish."
+        },
+        {
+          "target": "Sie hat Tee getrunken.",
+          "known": "She drank tea."
+        }
+      ]
+    },
+    {
+      "heading": "With the same vowel",
+      "body": "geben – gegeben, lesen – gelesen, sehen – gesehen, schlafen – geschlafen, waschen – gewaschen",
+      "examples": []
+    },
+    {
+      "heading": "With another vowel",
+      "body": "nehmen – genommen, sprechen – gesprochen, helfen – geholfen, finden – gefunden, trinken – getrunken, schreiben – geschrieben, schließen – geschlossen",
+      "examples": [
+        {
+          "target": "Ich habe den Schlüssel gefunden.",
+          "known": "I've found the key."
+        }
+      ]
+    },
+    {
+      "heading": "A few mix both",
+      "body": "bringen – gebracht, denken – gedacht, kennen – gekannt, wissen – gewusst",
+      "examples": [
+        {
+          "target": "Was hast du gedacht?",
+          "known": "What did you think?"
+        }
+      ]
+    },
+    {
+      "heading": "Without ge-",
+      "body": "verstehen – verstanden, vergessen – vergessen, bekommen – bekommen, beginnen – begonnen",
+      "examples": [
+        {
+          "target": "Ich habe das Wort vergessen.",
+          "known": "I've forgotten the word."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "Ich habe einen Apfel ___. (essen)",
+      "options": [
+        "gegessen",
+        "geessen",
+        "geesst"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Essen\" is irregular: gegessen."
+    },
+    {
+      "prompt": "Wir haben Wein ___. (trinken)",
+      "options": [
+        "getrunken",
+        "getranken",
+        "getrinkt"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Trinken\" becomes \"getrunken\"."
+    },
+    {
+      "prompt": "Hast du den Film ___? (sehen)",
+      "options": [
+        "gesahen",
+        "geseht",
+        "gesehen"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Sehen\" keeps its vowel: gesehen."
+    },
+    {
+      "prompt": "Lisa hat ein Buch ___. (lesen)",
+      "options": [
+        "gelesen",
+        "gelasen",
+        "gelest"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Lesen\" keeps its vowel: gelesen."
+    },
+    {
+      "prompt": "Ich habe dir eine E-Mail ___. (schreiben)",
+      "options": [
+        "geschreibt",
+        "geschreiben",
+        "geschrieben"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Schreiben\" changes ei to ie: geschrieben."
+    },
+    {
+      "prompt": "Er hat seine Brille ___. (finden)",
+      "options": [
+        "gefindet",
+        "gefunden",
+        "gefanden"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Finden\" becomes \"gefunden\"."
+    },
+    {
+      "prompt": "Mama hat mir ___. (helfen)",
+      "options": [
+        "gehelft",
+        "geholfen",
+        "gehilfen"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Helfen\" becomes \"geholfen\"."
+    },
+    {
+      "prompt": "Habt ihr den Bus ___? (nehmen)",
+      "options": [
+        "genehmt",
+        "genimmt",
+        "genommen"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Nehmen\" becomes \"genommen\"."
+    },
+    {
+      "prompt": "Mit wem hast du ___? (sprechen)",
+      "options": [
+        "gesprecht",
+        "gesprochen",
+        "gesprachen"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Sprechen\" becomes \"gesprochen\"."
+    },
+    {
+      "prompt": "Ich habe gut ___. (schlafen)",
+      "options": [
+        "geschlaft",
+        "geschliefen",
+        "geschlafen"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Schlafen\" keeps its vowel: geschlafen."
+    },
+    {
+      "prompt": "Oma hat einen Kuchen ___. (bringen)",
+      "options": [
+        "gebracht",
+        "gebrungen",
+        "gebringt"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Bringen\" becomes \"gebracht\"."
+    },
+    {
+      "prompt": "Ich habe an dich ___. (denken)",
+      "options": [
+        "gedanken",
+        "gedenkt",
+        "gedacht"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Denken\" becomes \"gedacht\"."
+    },
+    {
+      "prompt": "Wir haben die Frage nicht ___. (verstehen)",
+      "options": [
+        "versteht",
+        "geverstanden",
+        "verstanden"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Verstehen\" becomes \"verstanden\", without ge-."
+    },
+    {
+      "prompt": "Hast du meinen Geburtstag ___? (vergessen)",
+      "options": [
+        "vergessen",
+        "vergesst",
+        "gevergessen"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Vergessen\" stays the same, without ge-."
+    },
+    {
+      "prompt": "Paul hat ein Fahrrad ___. (bekommen)",
+      "options": [
+        "bekommt",
+        "bekommen",
+        "gebekommen"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Bekommen\" stays the same, without ge-."
+    },
+    {
+      "prompt": "Wer hat das ___? (wissen)",
+      "options": [
+        "gewissen",
+        "gewisst",
+        "gewusst"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Wissen\" becomes \"gewusst\"."
+    },
+    {
+      "prompt": "Der Film hat schon ___. (beginnen)",
+      "options": [
+        "beginnt",
+        "begonnen",
+        "gebeginnt"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Beginnen\" becomes \"begonnen\", without ge-."
+    },
+    {
+      "prompt": "Er hat die Tür ___. (schließen)",
+      "options": [
+        "geschließt",
+        "geschließen",
+        "geschlossen"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Schließen\" becomes \"geschlossen\"."
+    },
+    {
+      "prompt": "Sie hat mir die Hand ___. (geben)",
+      "options": [
+        "gegebt",
+        "gegeben",
+        "gegaben"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Geben\" keeps its vowel: gegeben."
+    },
+    {
+      "prompt": "Hast du die Hose ___? (waschen)",
+      "options": [
+        "gewuschen",
+        "gewascht",
+        "gewaschen"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Waschen\" keeps its vowel: gewaschen."
+    },
+    {
+      "prompt": "Ich habe die Familie gut ___. (kennen)",
+      "options": [
+        "gekannen",
+        "gekennt",
+        "gekannt"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Kennen\" becomes \"gekannt\"."
+    }
+  ]
+}

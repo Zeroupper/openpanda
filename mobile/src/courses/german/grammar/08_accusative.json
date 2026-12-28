@@ -1,0 +1,282 @@
+{
+  "id": "accusative",
+  "title": "Den Mann, einen Kaffee",
+  "subtitle": "The object",
+  "level": "a1",
+  "sections": [
+    {
+      "heading": "Only \"der\" changes",
+      "body": "The person or thing that something is done to is in the accusative. \"Der\" becomes \"den\", \"ein\" becomes \"einen\". \"Die\" and \"das\" stay the same.",
+      "examples": [
+        {
+          "target": "Ich sehe den Mann.",
+          "known": "I see the man."
+        },
+        {
+          "target": "Ich trinke einen Kaffee.",
+          "known": "I'm drinking a coffee."
+        },
+        {
+          "target": "Ich kaufe die Lampe und das Buch.",
+          "known": "I'm buying the lamp and the book."
+        }
+      ]
+    },
+    {
+      "heading": "The others follow",
+      "body": "\"Kein\", \"mein\" and \"dein\" do what \"ein\" does.",
+      "examples": [
+        {
+          "target": "Ich habe keinen Hunger.",
+          "known": "I'm not hungry."
+        },
+        {
+          "target": "Suchst du deinen Schlüssel?",
+          "known": "Are you looking for your key?"
+        }
+      ]
+    },
+    {
+      "heading": "Not after \"sein\"",
+      "body": "",
+      "examples": [
+        {
+          "target": "Das ist der Mann.",
+          "known": "That is the man."
+        }
+      ]
+    },
+    {
+      "heading": "There is",
+      "body": "\"Es gibt\" always takes the accusative.",
+      "examples": [
+        {
+          "target": "Hier gibt es einen Park.",
+          "known": "There is a park here."
+        }
+      ]
+    },
+    {
+      "heading": "For and without",
+      "body": "So do \"für\" and \"ohne\".",
+      "examples": [
+        {
+          "target": "Das ist für den Hund.",
+          "known": "That's for the dog."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "Ich sehe ___ Hund.",
+      "options": [
+        "den",
+        "dem",
+        "der"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Der Hund\" is the object here: den Hund."
+    },
+    {
+      "prompt": "___ Hund schläft.",
+      "options": [
+        "Dem",
+        "Der",
+        "Den"
+      ],
+      "correct_index": 1,
+      "explanation": "The dog is the one who sleeps, not the object: der Hund."
+    },
+    {
+      "prompt": "Ich trinke ___ Kaffee.",
+      "options": [
+        "ein",
+        "einen",
+        "eine"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Der Kaffee\" is the object: einen Kaffee."
+    },
+    {
+      "prompt": "Wir kaufen ___ Auto.",
+      "options": [
+        "einen",
+        "eine",
+        "ein"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Das Auto\" stays the same: ein Auto."
+    },
+    {
+      "prompt": "Lisa liest ___ Zeitung.",
+      "options": [
+        "der",
+        "die",
+        "den"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Die Zeitung\" stays the same: die Zeitung."
+    },
+    {
+      "prompt": "Hast du ___ Bruder?",
+      "options": [
+        "einen",
+        "eine",
+        "ein"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Der Bruder\" is the object: einen Bruder."
+    },
+    {
+      "prompt": "Ich habe ___ Schwester.",
+      "options": [
+        "eine",
+        "ein",
+        "einen"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Die Schwester\" stays the same: eine Schwester."
+    },
+    {
+      "prompt": "Das ist ___ Schrank.",
+      "options": [
+        "eine",
+        "ein",
+        "einen"
+      ],
+      "correct_index": 1,
+      "explanation": "After \"sein\" there is no object: ein Schrank."
+    },
+    {
+      "prompt": "Ich brauche ___ Tisch.",
+      "options": [
+        "eine",
+        "einen",
+        "ein"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Der Tisch\" is the object: einen Tisch."
+    },
+    {
+      "prompt": "Wir haben ___ Hunger. (no)",
+      "options": [
+        "kein",
+        "keine",
+        "keinen"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Der Hunger\" is the object: keinen Hunger."
+    },
+    {
+      "prompt": "Ich habe ___ Zeit. (no)",
+      "options": [
+        "kein",
+        "keinen",
+        "keine"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Die Zeit\" stays the same: keine Zeit."
+    },
+    {
+      "prompt": "Er sucht ___ Schlüssel. (his, just one)",
+      "options": [
+        "sein",
+        "seine",
+        "seinen"
+      ],
+      "correct_index": 2,
+      "explanation": "One key, \"der Schlüssel\", is the object: seinen Schlüssel."
+    },
+    {
+      "prompt": "Hier gibt es ___ Supermarkt.",
+      "options": [
+        "einen",
+        "eine",
+        "ein"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Es gibt\" takes the accusative: einen Supermarkt."
+    },
+    {
+      "prompt": "Gibt es hier ___ Apotheke?",
+      "options": [
+        "einen",
+        "ein",
+        "eine"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Die Apotheke\" stays the same: eine Apotheke."
+    },
+    {
+      "prompt": "Das Geschenk ist für ___ Vater. (my)",
+      "options": [
+        "meinen",
+        "meine",
+        "mein"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Für\" takes the accusative: für meinen Vater."
+    },
+    {
+      "prompt": "Ich gehe nicht ohne ___ Hund.",
+      "options": [
+        "der",
+        "dem",
+        "den"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Ohne\" takes the accusative: ohne den Hund."
+    },
+    {
+      "prompt": "Kennst du ___ Mann?",
+      "options": [
+        "den",
+        "dem",
+        "der"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Der Mann\" is the object: den Mann."
+    },
+    {
+      "prompt": "Ich möchte ___ Apfel.",
+      "options": [
+        "ein",
+        "einen",
+        "eine"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Der Apfel\" is the object: einen Apfel."
+    },
+    {
+      "prompt": "Sie isst ___ Brötchen.",
+      "options": [
+        "ein",
+        "eine",
+        "einen"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Das Brötchen\" stays the same: ein Brötchen."
+    },
+    {
+      "prompt": "Ich finde ___ Film gut.",
+      "options": [
+        "den",
+        "der",
+        "dem"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Der Film\" is the object: den Film."
+    },
+    {
+      "prompt": "___ Film ist lang.",
+      "options": [
+        "Dem",
+        "Der",
+        "Den"
+      ],
+      "correct_index": 1,
+      "explanation": "The film is what the sentence is about, not the object: der Film."
+    }
+  ]
+}

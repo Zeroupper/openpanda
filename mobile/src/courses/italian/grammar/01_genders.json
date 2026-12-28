@@ -1,0 +1,300 @@
+{
+  "id": "genders",
+  "title": "Il, la, lo, l'",
+  "subtitle": "Every noun has a gender",
+  "level": "a1",
+  "sections": [
+    {
+      "heading": "Two genders",
+      "body": "English has one \"the\". Italian nouns are masculine or feminine, and \"the\" changes with them. Most nouns in -o are masculine, most in -a feminine. Learn the article together with the word.",
+      "examples": [
+        {
+          "target": "il libro",
+          "known": "the book"
+        },
+        {
+          "target": "la casa",
+          "known": "the house"
+        },
+        {
+          "target": "il ragazzo",
+          "known": "the boy"
+        },
+        {
+          "target": "la ragazza",
+          "known": "the girl"
+        }
+      ]
+    },
+    {
+      "heading": "Lo and l'",
+      "body": "Before a vowel both become \"l'\". Masculine nouns that start with z, or with s and another consonant, take \"lo\".",
+      "examples": [
+        {
+          "target": "l'amico",
+          "known": "the friend (a man)"
+        },
+        {
+          "target": "l'acqua",
+          "known": "the water"
+        },
+        {
+          "target": "lo studente",
+          "known": "the student"
+        },
+        {
+          "target": "lo zucchero",
+          "known": "the sugar"
+        }
+      ]
+    },
+    {
+      "heading": "Nouns in -e",
+      "body": "They can be either, so learn them one by one. Nouns in -zione and -sione are feminine, and so are those in -tà.",
+      "examples": [
+        {
+          "target": "il ristorante",
+          "known": "the restaurant"
+        },
+        {
+          "target": "la notte",
+          "known": "the night"
+        },
+        {
+          "target": "la stazione",
+          "known": "the station"
+        },
+        {
+          "target": "la città",
+          "known": "the city"
+        }
+      ]
+    },
+    {
+      "heading": "The exceptions you meet first",
+      "body": "\"Il problema\" and \"il cinema\" end in -a but are masculine. \"La mano\", \"la foto\" and \"l'auto\" end in -o but are feminine.",
+      "examples": [
+        {
+          "target": "il problema",
+          "known": "the problem"
+        },
+        {
+          "target": "la mano",
+          "known": "the hand"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "___ libro è sul tavolo.",
+      "options": [
+        "La",
+        "Il",
+        "Lo"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Libro\" ends in -o and is masculine: il libro."
+    },
+    {
+      "prompt": "___ casa è grande.",
+      "options": [
+        "Lo",
+        "Il",
+        "La"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Casa\" ends in -a and is feminine: la casa."
+    },
+    {
+      "prompt": "___ studente legge.",
+      "options": [
+        "La",
+        "Lo",
+        "Il"
+      ],
+      "correct_index": 1,
+      "explanation": "S and another consonant takes \"lo\": lo studente."
+    },
+    {
+      "prompt": "___ acqua è fredda.",
+      "options": [
+        "Lo",
+        "La",
+        "L'"
+      ],
+      "correct_index": 2,
+      "explanation": "Before a vowel \"la\" becomes \"l'\": l'acqua."
+    },
+    {
+      "prompt": "___ zucchero è bianco.",
+      "options": [
+        "Lo",
+        "L'",
+        "Il"
+      ],
+      "correct_index": 0,
+      "explanation": "Masculine nouns with z take \"lo\": lo zucchero."
+    },
+    {
+      "prompt": "___ amico di Marco è simpatico.",
+      "options": [
+        "Il",
+        "L'",
+        "Lo"
+      ],
+      "correct_index": 1,
+      "explanation": "Before a vowel \"the\" is \"l'\": l'amico."
+    },
+    {
+      "prompt": "___ stazione è vicina.",
+      "options": [
+        "La",
+        "Il",
+        "Lo"
+      ],
+      "correct_index": 0,
+      "explanation": "Nouns in -zione are feminine: la stazione."
+    },
+    {
+      "prompt": "___ città è bella.",
+      "options": [
+        "La",
+        "Il",
+        "Lo"
+      ],
+      "correct_index": 0,
+      "explanation": "Nouns in -tà are feminine: la città."
+    },
+    {
+      "prompt": "___ problema è serio.",
+      "options": [
+        "Lo",
+        "La",
+        "Il"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Problema\" ends in -a but is masculine: il problema."
+    },
+    {
+      "prompt": "___ mano destra",
+      "options": [
+        "lo",
+        "il",
+        "la"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Mano\" ends in -o but is feminine: la mano."
+    },
+    {
+      "prompt": "___ zio di Anna è italiano.",
+      "options": [
+        "Lo",
+        "L'",
+        "Il"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Zio\" starts with z: lo zio."
+    },
+    {
+      "prompt": "___ ristorante è chiuso.",
+      "options": [
+        "Lo",
+        "La",
+        "Il"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Ristorante\" is masculine: il ristorante."
+    },
+    {
+      "prompt": "___ notte è lunga.",
+      "options": [
+        "Il",
+        "La",
+        "Lo"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Notte\" is feminine, as \"lunga\" also shows: la notte."
+    },
+    {
+      "prompt": "___ foto è bella.",
+      "options": [
+        "Lo",
+        "Il",
+        "La"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Foto\" is short for \"fotografia\", so it is feminine: la foto."
+    },
+    {
+      "prompt": "___ specchio è rotto.",
+      "options": [
+        "Lo",
+        "L'",
+        "Il"
+      ],
+      "correct_index": 0,
+      "explanation": "Sp- is s and another consonant: lo specchio."
+    },
+    {
+      "prompt": "___ isola è piccola.",
+      "options": [
+        "Lo",
+        "La",
+        "L'"
+      ],
+      "correct_index": 2,
+      "explanation": "Before a vowel \"la\" becomes \"l'\": l'isola."
+    },
+    {
+      "prompt": "___ sole è caldo.",
+      "options": [
+        "L'",
+        "Lo",
+        "Il"
+      ],
+      "correct_index": 2,
+      "explanation": "S and a vowel is nothing special: il sole."
+    },
+    {
+      "prompt": "___ cinema è in centro.",
+      "options": [
+        "Il",
+        "La",
+        "Lo"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Cinema\" ends in -a but is masculine: il cinema."
+    },
+    {
+      "prompt": "___ zuppa è calda.",
+      "options": [
+        "Il",
+        "La",
+        "Lo"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Zuppa\" is feminine. \"Lo\" is only for masculine nouns: la zuppa."
+    },
+    {
+      "prompt": "___ albero è alto.",
+      "options": [
+        "Il",
+        "Lo",
+        "L'"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Albero\" starts with a vowel: l'albero."
+    },
+    {
+      "prompt": "___ scuola è vicina.",
+      "options": [
+        "Il",
+        "La",
+        "Lo"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Scuola\" is feminine, so the sc- changes nothing: la scuola."
+    }
+  ]
+}

@@ -1,0 +1,286 @@
+{
+  "id": "adjectives",
+  "title": "Rosso, rossa, rossi",
+  "subtitle": "Words that describe",
+  "level": "a1",
+  "sections": [
+    {
+      "heading": "They agree",
+      "body": "An adjective in -o has four forms, like the noun it describes.",
+      "examples": [
+        {
+          "target": "un gatto nero, una borsa nera",
+          "known": "a black cat, a black bag"
+        },
+        {
+          "target": "due gatti neri, due borse nere",
+          "known": "two black cats, two black bags"
+        }
+      ]
+    },
+    {
+      "heading": "Adjectives in -e",
+      "body": "They have only two: -e for one, -i for several.",
+      "examples": [
+        {
+          "target": "un uomo gentile, una donna gentile",
+          "known": "a kind man, a kind woman"
+        },
+        {
+          "target": "persone gentili",
+          "known": "kind people"
+        }
+      ]
+    },
+    {
+      "heading": "After the noun",
+      "body": "Most come after it. Colors and nationalities always do.",
+      "examples": [
+        {
+          "target": "una macchina rossa",
+          "known": "a red car"
+        },
+        {
+          "target": "un ristorante italiano",
+          "known": "an Italian restaurant"
+        }
+      ]
+    },
+    {
+      "heading": "Before the noun",
+      "body": "Short common ones often come first: bello, buono, grande, piccolo, nuovo, vecchio.",
+      "examples": [
+        {
+          "target": "un piccolo problema",
+          "known": "a small problem"
+        },
+        {
+          "target": "un buon vino",
+          "known": "a good wine"
+        }
+      ]
+    },
+    {
+      "heading": "Some never change",
+      "body": "Blu, rosa and viola stay the same.",
+      "examples": [
+        {
+          "target": "due borse blu",
+          "known": "two blue bags"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "una borsa ___ (black)",
+      "options": [
+        "nera",
+        "neri",
+        "nero"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Borsa\" is feminine: nera."
+    },
+    {
+      "prompt": "un gatto ___ (black)",
+      "options": [
+        "nero",
+        "nera",
+        "nere"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Gatto\" is masculine: nero."
+    },
+    {
+      "prompt": "due macchine ___ (red)",
+      "options": [
+        "rossa",
+        "rossi",
+        "rosse"
+      ],
+      "correct_index": 2,
+      "explanation": "Feminine plural: rosse."
+    },
+    {
+      "prompt": "due libri ___ (new)",
+      "options": [
+        "nuovi",
+        "nuovo",
+        "nuove"
+      ],
+      "correct_index": 0,
+      "explanation": "Masculine plural: nuovi."
+    },
+    {
+      "prompt": "una donna ___ (kind)",
+      "options": [
+        "gentile",
+        "gentila",
+        "gentili"
+      ],
+      "correct_index": 0,
+      "explanation": "Adjectives in -e are the same for both: gentile."
+    },
+    {
+      "prompt": "persone ___ (kind)",
+      "options": [
+        "gentile",
+        "gentilie",
+        "gentili"
+      ],
+      "correct_index": 2,
+      "explanation": "Several people: gentili."
+    },
+    {
+      "prompt": "La casa è ___. (small)",
+      "options": [
+        "piccolo",
+        "piccola",
+        "piccole"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Casa\" is feminine: piccola."
+    },
+    {
+      "prompt": "I bambini sono ___. (tired)",
+      "options": [
+        "stanci",
+        "stanchi",
+        "stanche"
+      ],
+      "correct_index": 1,
+      "explanation": "Masculine plural with h to keep the hard sound: stanchi."
+    },
+    {
+      "prompt": "Le mie amiche sono ___. (Italian)",
+      "options": [
+        "italiani",
+        "italiane",
+        "italiana"
+      ],
+      "correct_index": 1,
+      "explanation": "Feminine plural: italiane."
+    },
+    {
+      "prompt": "due borse ___ (blue)",
+      "options": [
+        "blu",
+        "blue",
+        "bli"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Blu\" never changes."
+    },
+    {
+      "prompt": "Marta è ___. (tall)",
+      "options": [
+        "alto",
+        "alte",
+        "alta"
+      ],
+      "correct_index": 2,
+      "explanation": "Marta is a woman: alta."
+    },
+    {
+      "prompt": "Gli esercizi sono ___. (easy)",
+      "options": [
+        "facile",
+        "facili",
+        "facila"
+      ],
+      "correct_index": 1,
+      "explanation": "Plural of an adjective in -e: facili."
+    },
+    {
+      "prompt": "How do you say \"a red car\"? Una ___.",
+      "options": [
+        "macchina rossa",
+        "rossa macchina",
+        "macchina rosso"
+      ],
+      "correct_index": 0,
+      "explanation": "Colors come after the noun and agree."
+    },
+    {
+      "prompt": "È un ___ vino. (good)",
+      "options": [
+        "buono",
+        "buon",
+        "buona"
+      ],
+      "correct_index": 1,
+      "explanation": "Before the noun \"buono\" is short, like \"un\": un buon vino."
+    },
+    {
+      "prompt": "L'acqua è ___. (cold)",
+      "options": [
+        "fredde",
+        "freddo",
+        "fredda"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Acqua\" is feminine: fredda."
+    },
+    {
+      "prompt": "un ristorante ___ (Chinese)",
+      "options": [
+        "cineso",
+        "cinese",
+        "cinesi"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Cinese\" ends in -e: one restaurant, cinese."
+    },
+    {
+      "prompt": "Le strade sono ___. (long)",
+      "options": [
+        "lunghe",
+        "lunge",
+        "lunghi"
+      ],
+      "correct_index": 0,
+      "explanation": "Feminine plural with h to keep the hard sound: lunghe."
+    },
+    {
+      "prompt": "Il film è ___. (interesting)",
+      "options": [
+        "interessanti",
+        "interessante",
+        "interessanto"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Interessante\" ends in -e: one film, interessante."
+    },
+    {
+      "prompt": "Mario e Lucia sono ___. (married)",
+      "options": [
+        "sposate",
+        "sposato",
+        "sposati"
+      ],
+      "correct_index": 2,
+      "explanation": "A man and a woman together are masculine plural: sposati."
+    },
+    {
+      "prompt": "una lezione ___ (difficult)",
+      "options": [
+        "difficili",
+        "difficila",
+        "difficile"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Difficile\" ends in -e: one lesson, difficile."
+    },
+    {
+      "prompt": "un ___ giorno (beautiful)",
+      "options": [
+        "bello",
+        "bel",
+        "bella"
+      ],
+      "correct_index": 1,
+      "explanation": "Before the noun \"bello\" is short, like \"il\": un bel giorno."
+    }
+  ]
+}

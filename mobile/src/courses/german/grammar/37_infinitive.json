@@ -1,0 +1,282 @@
+{
+  "id": "infinitive",
+  "title": "Um zu, ohne zu",
+  "subtitle": "\"To\" with a second verb",
+  "level": "b1",
+  "sections": [
+    {
+      "heading": "Zu before the verb",
+      "body": "At the end, before the basic form.",
+      "examples": [
+        {
+          "target": "Ich habe keine Lust zu kochen.",
+          "known": "I don't feel like cooking."
+        },
+        {
+          "target": "Es ist schwer, das zu verstehen.",
+          "known": "It's hard to understand that."
+        }
+      ]
+    },
+    {
+      "heading": "Verbs in two parts",
+      "body": "\"Zu\" goes in the middle.",
+      "examples": [
+        {
+          "target": "Vergiss nicht, mich anzurufen!",
+          "known": "Don't forget to call me!"
+        }
+      ]
+    },
+    {
+      "heading": "No \"zu\"",
+      "body": "After modal verbs, after \"gehen\", \"sehen\", \"hören\" and \"lassen\".",
+      "examples": [
+        {
+          "target": "Ich gehe schwimmen.",
+          "known": "I'm going swimming."
+        },
+        {
+          "target": "Ich lasse mein Auto reparieren.",
+          "known": "I'm having my car repaired."
+        }
+      ]
+    },
+    {
+      "heading": "In order to, without, instead of",
+      "body": "um ... zu, ohne ... zu, statt ... zu",
+      "examples": [
+        {
+          "target": "Ich lerne, um die Prüfung zu bestehen.",
+          "known": "I'm studying to pass the exam."
+        },
+        {
+          "target": "Er ging, ohne etwas zu sagen.",
+          "known": "He left without saying anything."
+        }
+      ]
+    },
+    {
+      "heading": "Two different people",
+      "body": "Then you need \"damit\" and the verb at the end.",
+      "examples": [
+        {
+          "target": "Ich spreche laut, damit Oma mich hört.",
+          "known": "I speak loudly so that grandma hears me."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "Ich habe keine Lust ___.",
+      "options": [
+        "zu kochen",
+        "um kochen",
+        "kochen"
+      ],
+      "correct_index": 0,
+      "explanation": "After \"Lust haben\" you need \"zu\"."
+    },
+    {
+      "prompt": "Ich möchte heute ___.",
+      "options": [
+        "schlafen",
+        "zu schlafen",
+        "um zu schlafen"
+      ],
+      "correct_index": 0,
+      "explanation": "After a modal verb there is no \"zu\"."
+    },
+    {
+      "prompt": "Vergiss nicht, mich ___!",
+      "options": [
+        "zu anrufen",
+        "anrufen zu",
+        "anzurufen"
+      ],
+      "correct_index": 2,
+      "explanation": "In a verb with two parts \"zu\" goes in the middle: anzurufen."
+    },
+    {
+      "prompt": "Ich lerne viel, ___ die Prüfung zu bestehen.",
+      "options": [
+        "für",
+        "um",
+        "damit"
+      ],
+      "correct_index": 1,
+      "explanation": "\"In order to\" is \"um ... zu\"."
+    },
+    {
+      "prompt": "Er ging, ___ etwas zu sagen.",
+      "options": [
+        "nicht",
+        "außer",
+        "ohne"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Without saying\" is \"ohne ... zu sagen\"."
+    },
+    {
+      "prompt": "Ich spreche laut, ___ Oma mich hört.",
+      "options": [
+        "um",
+        "damit",
+        "ohne"
+      ],
+      "correct_index": 1,
+      "explanation": "Two different people, so it is \"damit\"."
+    },
+    {
+      "prompt": "Wir gehen heute ___.",
+      "options": [
+        "um schwimmen",
+        "zu schwimmen",
+        "schwimmen"
+      ],
+      "correct_index": 2,
+      "explanation": "After \"gehen\" there is no \"zu\"."
+    },
+    {
+      "prompt": "Es ist wichtig, genug ___.",
+      "options": [
+        "schlafen zu",
+        "geschlafen",
+        "zu schlafen"
+      ],
+      "correct_index": 2,
+      "explanation": "After \"es ist wichtig\" you need \"zu\"."
+    },
+    {
+      "prompt": "Ich lasse mein Auto ___.",
+      "options": [
+        "repariert zu",
+        "reparieren",
+        "zu reparieren"
+      ],
+      "correct_index": 1,
+      "explanation": "After \"lassen\" there is no \"zu\"."
+    },
+    {
+      "prompt": "Sie hat vergessen, die Tür ___.",
+      "options": [
+        "abzuschließen",
+        "zu abschließen",
+        "abschließen"
+      ],
+      "correct_index": 0,
+      "explanation": "In a verb with two parts \"zu\" goes in the middle: abzuschließen."
+    },
+    {
+      "prompt": "___ fernzusehen, solltest du lesen. (instead of)",
+      "options": [
+        "Statt",
+        "Ohne",
+        "Um"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Instead of watching\" is \"statt fernzusehen\"."
+    },
+    {
+      "prompt": "Ich hoffe, dich bald ___.",
+      "options": [
+        "zu wiedersehen",
+        "wiedersehen",
+        "wiederzusehen"
+      ],
+      "correct_index": 2,
+      "explanation": "In a verb with two parts \"zu\" goes in the middle: wiederzusehen."
+    },
+    {
+      "prompt": "Er versucht, weniger ___.",
+      "options": [
+        "zu rauchen",
+        "rauchen zu",
+        "geraucht"
+      ],
+      "correct_index": 0,
+      "explanation": "After \"versuchen\" you need \"zu\"."
+    },
+    {
+      "prompt": "Ich höre die Kinder ___.",
+      "options": [
+        "zu lachen",
+        "lachen",
+        "um zu lachen"
+      ],
+      "correct_index": 1,
+      "explanation": "After \"hören\" there is no \"zu\"."
+    },
+    {
+      "prompt": "Es hat aufgehört ___.",
+      "options": [
+        "regnen",
+        "zu regnen",
+        "geregnet"
+      ],
+      "correct_index": 1,
+      "explanation": "After \"aufhören\" you need \"zu\"."
+    },
+    {
+      "prompt": "Du musst nicht ___.",
+      "options": [
+        "gewartet",
+        "warten",
+        "zu warten"
+      ],
+      "correct_index": 1,
+      "explanation": "After a modal verb there is no \"zu\"."
+    },
+    {
+      "prompt": "Ich brauche Geld, um ein Auto ___.",
+      "options": [
+        "zu kaufen",
+        "kaufen",
+        "gekauft"
+      ],
+      "correct_index": 0,
+      "explanation": "After \"um\" you need \"zu\" before the verb."
+    },
+    {
+      "prompt": "Ich gebe dir den Schlüssel, damit du in die Wohnung ___.",
+      "options": [
+        "kommst",
+        "kommen",
+        "zu kommen"
+      ],
+      "correct_index": 0,
+      "explanation": "After \"damit\" the verb goes to the end and agrees: du kommst."
+    },
+    {
+      "prompt": "Hast du Zeit, mir ___?",
+      "options": [
+        "geholfen",
+        "zu helfen",
+        "helfen"
+      ],
+      "correct_index": 1,
+      "explanation": "After \"Zeit haben\" you need \"zu\"."
+    },
+    {
+      "prompt": "Es macht Spaß, neue Leute ___.",
+      "options": [
+        "kennenzulernen",
+        "kennenlernen zu",
+        "zu kennenlernen"
+      ],
+      "correct_index": 0,
+      "explanation": "In a verb with two parts \"zu\" goes in the middle: kennenzulernen."
+    },
+    {
+      "prompt": "Sie hat vor, nach Wien ___.",
+      "options": [
+        "umzuziehen",
+        "umziehen zu",
+        "zu umziehen"
+      ],
+      "correct_index": 0,
+      "explanation": "In a verb with two parts \"zu\" goes in the middle: umzuziehen."
+    }
+  ]
+}

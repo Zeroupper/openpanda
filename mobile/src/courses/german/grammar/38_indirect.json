@@ -1,0 +1,286 @@
+{
+  "id": "indirect",
+  "title": "Weißt du, wo er wohnt?",
+  "subtitle": "Questions inside a sentence",
+  "level": "b1",
+  "sections": [
+    {
+      "heading": "The verb goes to the end",
+      "body": "",
+      "examples": [
+        {
+          "target": "Wo wohnt er?",
+          "known": "Where does he live?"
+        },
+        {
+          "target": "Weißt du, wo er wohnt?",
+          "known": "Do you know where he lives?"
+        }
+      ]
+    },
+    {
+      "heading": "Yes or no: ob",
+      "body": "",
+      "examples": [
+        {
+          "target": "Kommt sie?",
+          "known": "Is she coming?"
+        },
+        {
+          "target": "Ich weiß nicht, ob sie kommt.",
+          "known": "I don't know whether she's coming."
+        }
+      ]
+    },
+    {
+      "heading": "Polite",
+      "body": "",
+      "examples": [
+        {
+          "target": "Können Sie mir sagen, wie spät es ist?",
+          "known": "Can you tell me what time it is?"
+        },
+        {
+          "target": "Darf ich fragen, wie alt Sie sind?",
+          "known": "May I ask how old you are?"
+        }
+      ]
+    },
+    {
+      "heading": "What somebody said",
+      "body": "With \"dass\" the verb goes to the end, without it the order stays normal.\nIn the news and in writing you also see \"sei\" and \"habe\": Er sagt, er sei krank.",
+      "examples": [
+        {
+          "target": "Sie sagt, dass sie krank ist.",
+          "known": "She says that she's ill."
+        },
+        {
+          "target": "Sie sagt, sie ist krank.",
+          "known": "She says she's ill."
+        }
+      ]
+    },
+    {
+      "heading": "Commands",
+      "body": "With \"sollen\".",
+      "examples": [
+        {
+          "target": "Er sagt, ich soll warten.",
+          "known": "He tells me to wait."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "Weißt du, wo Paul ___?",
+      "options": [
+        "wohnst",
+        "wohnen",
+        "wohnt"
+      ],
+      "correct_index": 2,
+      "explanation": "The verb goes to the end: er wohnt."
+    },
+    {
+      "prompt": "Ich weiß nicht, ___ sie kommt. (yes or no)",
+      "options": [
+        "ob",
+        "wenn",
+        "dass"
+      ],
+      "correct_index": 0,
+      "explanation": "A yes or no question takes \"ob\"."
+    },
+    {
+      "prompt": "Können Sie mir sagen, wie spät ___?",
+      "options": [
+        "es ist",
+        "ist es",
+        "es sein"
+      ],
+      "correct_index": 0,
+      "explanation": "The verb goes to the end."
+    },
+    {
+      "prompt": "Ich frage mich, warum er nicht ___.",
+      "options": [
+        "angerufen ist",
+        "angerufen hat",
+        "hat angerufen"
+      ],
+      "correct_index": 1,
+      "explanation": "The verb goes to the end, and \"hat\" is the last word."
+    },
+    {
+      "prompt": "Weißt du, ___ das ist? – Das ist mein Onkel.",
+      "options": [
+        "wer",
+        "ob",
+        "was"
+      ],
+      "correct_index": 0,
+      "explanation": "The answer is a person: wer."
+    },
+    {
+      "prompt": "Darf ich fragen, wie alt ___?",
+      "options": [
+        "Sie sind",
+        "sind Sie",
+        "Sie ist"
+      ],
+      "correct_index": 0,
+      "explanation": "The verb goes to the end."
+    },
+    {
+      "prompt": "Sie sagt, dass sie (she) keine Zeit ___.",
+      "options": [
+        "habt",
+        "haben",
+        "hat"
+      ],
+      "correct_index": 2,
+      "explanation": "After \"dass\" the verb goes to the end: sie hat."
+    },
+    {
+      "prompt": "Sie sagt, sie (she) ___ keine Zeit.",
+      "options": [
+        "haben",
+        "dass hat",
+        "hat"
+      ],
+      "correct_index": 2,
+      "explanation": "Without \"dass\" the order stays normal."
+    },
+    {
+      "prompt": "Er sagt, ich ___ warten. (he tells me to)",
+      "options": [
+        "soll",
+        "will",
+        "darf"
+      ],
+      "correct_index": 0,
+      "explanation": "What somebody wants you to do takes \"sollen\"."
+    },
+    {
+      "prompt": "Ich möchte wissen, was das ___.",
+      "options": [
+        "kosten",
+        "kostet",
+        "gekostet"
+      ],
+      "correct_index": 1,
+      "explanation": "The verb goes to the end: es kostet."
+    },
+    {
+      "prompt": "Frag ihn, ob er ___.",
+      "options": [
+        "will mitkommen",
+        "mitkommen wollen",
+        "mitkommen will"
+      ],
+      "correct_index": 2,
+      "explanation": "With two verbs the one that changes is last: er will."
+    },
+    {
+      "prompt": "Hast du gehört, ___ Lisa heiratet? (it is a fact)",
+      "options": [
+        "das",
+        "ob",
+        "dass"
+      ],
+      "correct_index": 2,
+      "explanation": "A fact takes \"dass\"."
+    },
+    {
+      "prompt": "Ich bin nicht sicher, ___ das stimmt. (maybe, maybe not)",
+      "options": [
+        "ob",
+        "wenn",
+        "was"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Whether\" is \"ob\"."
+    },
+    {
+      "prompt": "Wissen Sie, wann der Zug ___?",
+      "options": [
+        "kommt an",
+        "ankommt",
+        "ankommen"
+      ],
+      "correct_index": 1,
+      "explanation": "At the end the two parts join up: ankommt."
+    },
+    {
+      "prompt": "Er hat gefragt, wo ___.",
+      "options": [
+        "ich wohnt",
+        "ich wohne",
+        "wohne ich"
+      ],
+      "correct_index": 1,
+      "explanation": "The verb goes to the end."
+    },
+    {
+      "prompt": "Mama sagt, wir ___ leise sein. (she tells us to)",
+      "options": [
+        "dürfen",
+        "wollen",
+        "sollen"
+      ],
+      "correct_index": 2,
+      "explanation": "What somebody wants you to do takes \"sollen\"."
+    },
+    {
+      "prompt": "Sag mir bitte, was du gestern ___.",
+      "options": [
+        "gemacht hast",
+        "gemacht bist",
+        "hast gemacht"
+      ],
+      "correct_index": 0,
+      "explanation": "The verb goes to the end, and \"hast\" is the last word."
+    },
+    {
+      "prompt": "Ich weiß nicht, ___ Bus ich nehmen muss.",
+      "options": [
+        "welchen",
+        "was",
+        "welcher"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Der Bus\" is the object: welchen Bus."
+    },
+    {
+      "prompt": "Erklär mir, wie das ___.",
+      "options": [
+        "funktionieren",
+        "zu funktionieren",
+        "funktioniert"
+      ],
+      "correct_index": 2,
+      "explanation": "The verb goes to the end: es funktioniert."
+    },
+    {
+      "prompt": "Er wollte wissen, ob ich Kinder ___.",
+      "options": [
+        "haben",
+        "hat",
+        "habe"
+      ],
+      "correct_index": 2,
+      "explanation": "The verb goes to the end: ich habe."
+    },
+    {
+      "prompt": "Können Sie mir sagen, ___ ich zum Bahnhof komme?",
+      "options": [
+        "was",
+        "wer",
+        "wie"
+      ],
+      "correct_index": 2,
+      "explanation": "You ask the way: wie."
+    }
+  ]
+}

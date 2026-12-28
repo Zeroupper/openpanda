@@ -1,0 +1,272 @@
+{
+  "id": "past_perfect",
+  "title": "Nachdem, als, wenn",
+  "subtitle": "Telling things in order",
+  "level": "b1",
+  "sections": [
+    {
+      "heading": "Before that",
+      "body": "What happened even earlier takes \"hatte\" or \"war\" and the second form.",
+      "examples": [
+        {
+          "target": "Ich war müde, denn ich hatte schlecht geschlafen.",
+          "known": "I was tired because I had slept badly."
+        },
+        {
+          "target": "Der Zug war schon abgefahren.",
+          "known": "The train had already left."
+        }
+      ]
+    },
+    {
+      "heading": "After",
+      "body": "With \"nachdem\" the first thing is one step further back.",
+      "examples": [
+        {
+          "target": "Nachdem wir gegessen hatten, gingen wir spazieren.",
+          "known": "After we had eaten, we went for a walk."
+        }
+      ]
+    },
+    {
+      "heading": "When: als or wenn",
+      "body": "\"Als\" for one time in the past, \"wenn\" for the present, the future and everything that happened again and again.",
+      "examples": [
+        {
+          "target": "Als ich klein war, wohnte ich in Bonn.",
+          "known": "When I was small, I lived in Bonn."
+        },
+        {
+          "target": "Immer wenn es regnete, blieben wir zu Hause.",
+          "known": "Whenever it rained, we stayed at home."
+        }
+      ]
+    },
+    {
+      "heading": "Others",
+      "body": "während (while), bis (until), seitdem (since), sobald (as soon as)",
+      "examples": [
+        {
+          "target": "Ich warte, bis du fertig bist.",
+          "known": "I'll wait until you're ready."
+        },
+        {
+          "target": "Sobald ich da bin, rufe ich an.",
+          "known": "As soon as I'm there, I'll call."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "___ ich klein war, wohnten wir in Bonn.",
+      "options": [
+        "Wenn",
+        "Wann",
+        "Als"
+      ],
+      "correct_index": 2,
+      "explanation": "One time in the past is \"als\"."
+    },
+    {
+      "prompt": "___ ich Zeit habe, lese ich gern.",
+      "options": [
+        "Wann",
+        "Als",
+        "Wenn"
+      ],
+      "correct_index": 2,
+      "explanation": "Again and again, in the present, is \"wenn\"."
+    },
+    {
+      "prompt": "Der Zug war schon ___.",
+      "options": [
+        "abfuhr",
+        "abfahren",
+        "abgefahren"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Had left\" is \"war\" and the second form."
+    },
+    {
+      "prompt": "Ich war müde, denn ich ___ schlecht geschlafen.",
+      "options": [
+        "würde",
+        "hatte",
+        "war"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Schlafen\" takes \"haben\": ich hatte geschlafen."
+    },
+    {
+      "prompt": "___ wir gegessen hatten, gingen wir spazieren. (after)",
+      "options": [
+        "Nach",
+        "Danach",
+        "Nachdem"
+      ],
+      "correct_index": 2,
+      "explanation": "\"After\" before a whole sentence is \"nachdem\"."
+    },
+    {
+      "prompt": "Ich warte, ___ du fertig bist. (until)",
+      "options": [
+        "als",
+        "bis",
+        "nachdem"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Until\" is \"bis\"."
+    },
+    {
+      "prompt": "Immer ___ Oma kam, gab es Kuchen.",
+      "options": [
+        "als",
+        "wenn",
+        "wann"
+      ],
+      "correct_index": 1,
+      "explanation": "Again and again is \"wenn\", also in the past."
+    },
+    {
+      "prompt": "___ er kocht, decke ich den Tisch. (while)",
+      "options": [
+        "Während",
+        "Nachdem",
+        "Bis"
+      ],
+      "correct_index": 0,
+      "explanation": "\"While\" is \"während\"."
+    },
+    {
+      "prompt": "Als ich ankam, ___ alle schon gegangen.",
+      "options": [
+        "hatten",
+        "wurden",
+        "waren"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Gehen\" takes \"sein\": sie waren gegangen."
+    },
+    {
+      "prompt": "___ ich da bin, rufe ich dich an. (as soon as)",
+      "options": [
+        "Bevor",
+        "Sobald",
+        "Während"
+      ],
+      "correct_index": 1,
+      "explanation": "\"As soon as\" is \"sobald\"."
+    },
+    {
+      "prompt": "Nachdem er das gesagt ___, ging er.",
+      "options": [
+        "hatte",
+        "war",
+        "hat er"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Had said\" is \"gesagt hatte\"."
+    },
+    {
+      "prompt": "Weißt du, ___ der Film beginnt?",
+      "options": [
+        "als",
+        "wenn",
+        "wann"
+      ],
+      "correct_index": 2,
+      "explanation": "A question about the time is \"wann\"."
+    },
+    {
+      "prompt": "___ ich gestern nach Hause kam, schlief Paul.",
+      "options": [
+        "Ob",
+        "Wenn",
+        "Als"
+      ],
+      "correct_index": 2,
+      "explanation": "One time in the past is \"als\"."
+    },
+    {
+      "prompt": "Sie hatte ihren Schlüssel ___.",
+      "options": [
+        "vergaß",
+        "vergisst",
+        "vergessen"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Had forgotten\" is \"hatte\" and the second form."
+    },
+    {
+      "prompt": "___ er in Wien wohnt, ist er glücklich. (since)",
+      "options": [
+        "Nachdem",
+        "Seitdem",
+        "Vor"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Since\" before a whole sentence is \"seitdem\"."
+    },
+    {
+      "prompt": "Wir ___ das Haus schon verkauft, als er anrief.",
+      "options": [
+        "wurden",
+        "hatten",
+        "waren"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Verkaufen\" takes \"haben\": wir hatten verkauft."
+    },
+    {
+      "prompt": "Putz dir die Zähne, ___ du ins Bett gehst! (before)",
+      "options": [
+        "nachdem",
+        "vor",
+        "bevor"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Before\" before a whole sentence is \"bevor\"."
+    },
+    {
+      "prompt": "___ du morgen kommst, bring bitte Brot mit.",
+      "options": [
+        "Als",
+        "Wenn",
+        "Wann"
+      ],
+      "correct_index": 1,
+      "explanation": "The future takes \"wenn\"."
+    },
+    {
+      "prompt": "Ich war noch nie dort ___.",
+      "options": [
+        "sein",
+        "war",
+        "gewesen"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Had been\" is \"war gewesen\"."
+    },
+    {
+      "prompt": "___ sie 18 wurde, zog sie nach Berlin.",
+      "options": [
+        "Wenn",
+        "Bis",
+        "Als"
+      ],
+      "correct_index": 2,
+      "explanation": "One time in the past is \"als\"."
+    },
+    {
+      "prompt": "Bevor ich dich kennenlernte, ___ ich allein gelebt.",
+      "options": [
+        "war",
+        "hatte",
+        "wurde"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Leben\" takes \"haben\": ich hatte gelebt."
+    }
+  ]
+}

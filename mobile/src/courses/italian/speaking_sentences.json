@@ -1,0 +1,722 @@
+[
+ {
+  "level": "a1",
+  "text": "Mi chiamo Anna."
+ },
+ {
+  "level": "a1",
+  "text": "Come ti chiami?"
+ },
+ {
+  "level": "a1",
+  "text": "Vengo dall'Inghilterra."
+ },
+ {
+  "level": "a1",
+  "text": "Abito a Roma."
+ },
+ {
+  "level": "a1",
+  "text": "Dove abiti?"
+ },
+ {
+  "level": "a1",
+  "text": "Ho trent'anni."
+ },
+ {
+  "level": "a1",
+  "text": "Lei è mia sorella."
+ },
+ {
+  "level": "a1",
+  "text": "Lui lavora in ospedale."
+ },
+ {
+  "level": "a1",
+  "text": "Abbiamo due figli."
+ },
+ {
+  "level": "a1",
+  "text": "Vorrei un caffè, per favore."
+ },
+ {
+  "level": "a1",
+  "text": "Quanto costa?"
+ },
+ {
+  "level": "a1",
+  "text": "Puoi aiutarmi?"
+ },
+ {
+  "level": "a1",
+  "text": "Non capisco."
+ },
+ {
+  "level": "a1",
+  "text": "Parli inglese?"
+ },
+ {
+  "level": "a1",
+  "text": "Parlo un po' di italiano."
+ },
+ {
+  "level": "a1",
+  "text": "Dov'è il bagno?"
+ },
+ {
+  "level": "a1",
+  "text": "Sono le otto."
+ },
+ {
+  "level": "a1",
+  "text": "Oggi è lunedì."
+ },
+ {
+  "level": "a1",
+  "text": "Oggi piove molto."
+ },
+ {
+  "level": "a1",
+  "text": "Fa bel tempo."
+ },
+ {
+  "level": "a1",
+  "text": "Sono molto stanco."
+ },
+ {
+  "level": "a1",
+  "text": "Hai fame?"
+ },
+ {
+  "level": "a1",
+  "text": "Facciamo colazione alle sette."
+ },
+ {
+  "level": "a1",
+  "text": "Lei beve il tè la mattina."
+ },
+ {
+  "level": "a1",
+  "text": "Vado al lavoro in bicicletta."
+ },
+ {
+  "level": "a1",
+  "text": "L'autobus arriva tra cinque minuti."
+ },
+ {
+  "level": "a1",
+  "text": "Mi piace il pesce."
+ },
+ {
+  "level": "a1",
+  "text": "La mia macchina è rossa."
+ },
+ {
+  "level": "a1",
+  "text": "La casa è molto grande."
+ },
+ {
+  "level": "a1",
+  "text": "I bambini giocano in giardino."
+ },
+ {
+  "level": "a1",
+  "text": "C'è un gatto sul divano."
+ },
+ {
+  "level": "a1",
+  "text": "Il libro è sul tavolo."
+ },
+ {
+  "level": "a1",
+  "text": "Mia madre è insegnante."
+ },
+ {
+  "level": "a1",
+  "text": "Ho un cane piccolo."
+ },
+ {
+  "level": "a1",
+  "text": "Ci vediamo domani."
+ },
+ {
+  "level": "a1",
+  "text": "Grazie mille per la cena."
+ },
+ {
+  "level": "a1",
+  "text": "Scusi, può ripetere?"
+ },
+ {
+  "level": "a1",
+  "text": "Il conto, per favore."
+ },
+ {
+  "level": "a1",
+  "text": "Compro il pane e il latte."
+ },
+ {
+  "level": "a1",
+  "text": "Lei legge un libro."
+ },
+ {
+  "level": "a1",
+  "text": "Stasera andiamo al cinema."
+ },
+ {
+  "level": "a1",
+  "text": "A che ora torni a casa?"
+ },
+ {
+  "level": "a1",
+  "text": "Mi alzo alle sei."
+ },
+ {
+  "level": "a1",
+  "text": "Lui dorme ancora."
+ },
+ {
+  "level": "a1",
+  "text": "La porta è aperta."
+ },
+ {
+  "level": "a1",
+  "text": "In inverno fa freddo."
+ },
+ {
+  "level": "a1",
+  "text": "Mi piace molto il cioccolato."
+ },
+ {
+  "level": "a1",
+  "text": "Mio fratello è più alto di me."
+ },
+ {
+  "level": "a1",
+  "text": "Dov'è il mio telefono?"
+ },
+ {
+  "level": "a1",
+  "text": "Adesso devo andare."
+ },
+ {
+  "level": "a1",
+  "text": "Hai una penna?"
+ },
+ {
+  "level": "a1",
+  "text": "Lei ha i capelli lunghi."
+ },
+ {
+  "level": "a1",
+  "text": "Abitiamo vicino alla stazione."
+ },
+ {
+  "level": "a1",
+  "text": "Voglio comprare un biglietto."
+ },
+ {
+  "level": "a1",
+  "text": "Ti piace la musica?"
+ },
+ {
+  "level": "a1",
+  "text": "Oggi è il mio compleanno."
+ },
+ {
+  "level": "a1",
+  "text": "Buon fine settimana a tutti."
+ },
+ {
+  "level": "a1",
+  "text": "Sto molto bene, grazie."
+ },
+ {
+  "level": "a1",
+  "text": "Piacere, sono il tuo vicino."
+ },
+ {
+  "level": "a1",
+  "text": "La farmacia è a destra."
+ },
+ {
+  "level": "a2",
+  "text": "Ho abitato qui per tre anni."
+ },
+ {
+  "level": "a2",
+  "text": "Nel fine settimana siamo andati al mare."
+ },
+ {
+  "level": "a2",
+  "text": "Ieri lei ha comprato una giacca nuova."
+ },
+ {
+  "level": "a2",
+  "text": "Ho tanta voglia di andare in vacanza."
+ },
+ {
+  "level": "a2",
+  "text": "Puoi parlare più piano, per favore?"
+ },
+ {
+  "level": "a2",
+  "text": "Il treno è in ritardo di dieci minuti."
+ },
+ {
+  "level": "a2",
+  "text": "Preferisco restare a casa stasera."
+ },
+ {
+  "level": "a2",
+  "text": "Da bambino vivevo in campagna."
+ },
+ {
+  "level": "a2",
+  "text": "Se piove, prendo l'autobus."
+ },
+ {
+  "level": "a2",
+  "text": "Ha appena finito di pranzare."
+ },
+ {
+  "level": "a2",
+  "text": "Giovedì ho un appuntamento dal dentista."
+ },
+ {
+  "level": "a2",
+  "text": "Dobbiamo comprare i regali."
+ },
+ {
+  "level": "a2",
+  "text": "Chiama sua madre ogni domenica."
+ },
+ {
+  "level": "a2",
+  "text": "La camicia blu è troppo grande."
+ },
+ {
+  "level": "a2",
+  "text": "Non trovo le mie chiavi."
+ },
+ {
+  "level": "a2",
+  "text": "Hai visto il mio portafoglio?"
+ },
+ {
+  "level": "a2",
+  "text": "Ci siamo conosciuti cinque anni fa."
+ },
+ {
+  "level": "a2",
+  "text": "È il miglior ristorante della città."
+ },
+ {
+  "level": "a2",
+  "text": "Il cibo qui è molto buono."
+ },
+ {
+  "level": "a2",
+  "text": "Credo che lui sia malato."
+ },
+ {
+  "level": "a2",
+  "text": "Giri a sinistra al semaforo."
+ },
+ {
+  "level": "a2",
+  "text": "C'è un supermercato all'angolo."
+ },
+ {
+  "level": "a2",
+  "text": "Mi fa male la schiena."
+ },
+ {
+  "level": "a2",
+  "text": "Prenda la medicina due volte al giorno."
+ },
+ {
+  "level": "a2",
+  "text": "Lei non lavora il venerdì."
+ },
+ {
+  "level": "a2",
+  "text": "Ci vediamo davanti al cinema?"
+ },
+ {
+  "level": "a2",
+  "text": "Ho fretta perché sono in ritardo."
+ },
+ {
+  "level": "a2",
+  "text": "Abbiamo invitato i vicini a cena."
+ },
+ {
+  "level": "a2",
+  "text": "È alto come suo padre."
+ },
+ {
+  "level": "a2",
+  "text": "Vuoi il latte nel caffè?"
+ },
+ {
+  "level": "a2",
+  "text": "Imparo l'italiano perché la mia ragazza è italiana."
+ },
+ {
+  "level": "a2",
+  "text": "Posso provare una taglia più grande?"
+ },
+ {
+  "level": "a2",
+  "text": "È difficile trovare un appartamento economico."
+ },
+ {
+  "level": "a2",
+  "text": "Di solito vado al lavoro a piedi."
+ },
+ {
+  "level": "a2",
+  "text": "Spegni la luce quando esci."
+ },
+ {
+  "level": "a2",
+  "text": "Le hanno regalato una chitarra per il compleanno."
+ },
+ {
+  "level": "a2",
+  "text": "C'è il sole, ma c'è anche molto vento."
+ },
+ {
+  "level": "a2",
+  "text": "Non sono mai stato in Sicilia."
+ },
+ {
+  "level": "a2",
+  "text": "Mi presti il tuo caricabatterie?"
+ },
+ {
+  "level": "a2",
+  "text": "Ceniamo sempre insieme."
+ },
+ {
+  "level": "a2",
+  "text": "È arrivata tardi alla riunione."
+ },
+ {
+  "level": "a2",
+  "text": "Non mi ricordo il suo nome."
+ },
+ {
+  "level": "a2",
+  "text": "Ho bisogno di più tempo."
+ },
+ {
+  "level": "a2",
+  "text": "I bambini si annoiavano in macchina."
+ },
+ {
+  "level": "a2",
+  "text": "Il nostro appartamento è al terzo piano."
+ },
+ {
+  "level": "a2",
+  "text": "Mi puoi consigliare un bel libro?"
+ },
+ {
+  "level": "a2",
+  "text": "Ho prenotato un tavolo per quattro persone."
+ },
+ {
+  "level": "a2",
+  "text": "Il suo italiano è molto migliorato."
+ },
+ {
+  "level": "a2",
+  "text": "Abbiamo fatto una lunga passeggiata sulla spiaggia."
+ },
+ {
+  "level": "a2",
+  "text": "Ti mando un messaggio domani."
+ },
+ {
+  "level": "a2",
+  "text": "Ha dimenticato l'ombrello in treno."
+ },
+ {
+  "level": "a2",
+  "text": "Che cosa hai fatto ieri sera?"
+ },
+ {
+  "level": "a2",
+  "text": "Prendo solo un panino."
+ },
+ {
+  "level": "a2",
+  "text": "Mi piace sedermi vicino al finestrino."
+ },
+ {
+  "level": "a2",
+  "text": "Sto aspettando un'email importante."
+ },
+ {
+  "level": "a2",
+  "text": "Lei parla quattro lingue."
+ },
+ {
+  "level": "a2",
+  "text": "Puliamo la casa prima della festa."
+ },
+ {
+  "level": "a2",
+  "text": "Spero di vederti presto."
+ },
+ {
+  "level": "a2",
+  "text": "Stavo cucinando quando mi hai chiamato."
+ },
+ {
+  "level": "a2",
+  "text": "Dove hai imparato a ballare così?"
+ },
+ {
+  "level": "b1",
+  "text": "Se avessi più tempo, imparerei a suonare il pianoforte."
+ },
+ {
+  "level": "b1",
+  "text": "Sono d'accordo con te, ma non è così semplice."
+ },
+ {
+  "level": "b1",
+  "text": "Ha detto che non poteva venire alla riunione."
+ },
+ {
+  "level": "b1",
+  "text": "L'uomo che abita di sopra suona la batteria ogni notte."
+ },
+ {
+  "level": "b1",
+  "text": "Anche se pioveva, abbiamo fatto una passeggiata nel bosco."
+ },
+ {
+  "level": "b1",
+  "text": "Cerco un nuovo lavoro perché voglio crescere."
+ },
+ {
+  "level": "b1",
+  "text": "È importante che proteggiamo l'ambiente."
+ },
+ {
+  "level": "b1",
+  "text": "Abbiamo dovuto annullare il viaggio per il maltempo."
+ },
+ {
+  "level": "b1",
+  "text": "Più mi esercito, meglio parlo."
+ },
+ {
+  "level": "b1",
+  "text": "Capisco benissimo perché sei deluso."
+ },
+ {
+  "level": "b1",
+  "text": "La casa è stata costruita più di cento anni fa."
+ },
+ {
+  "level": "b1",
+  "text": "Mi ha chiesto se avevo tempo di aiutarlo."
+ },
+ {
+  "level": "b1",
+  "text": "Secondo me passiamo troppo tempo al telefono."
+ },
+ {
+  "level": "b1",
+  "text": "Dipende da quanto costa."
+ },
+ {
+  "level": "b1",
+  "text": "Mi sono abituato al caldo."
+ },
+ {
+  "level": "b1",
+  "text": "Hai ragione, ma credo che tu stia esagerando."
+ },
+ {
+  "level": "b1",
+  "text": "Mi puoi spiegare come funziona?"
+ },
+ {
+  "level": "b1",
+  "text": "Dobbiamo trovare una soluzione che piaccia a tutti."
+ },
+ {
+  "level": "b1",
+  "text": "Magari potessi restare ancora un po'."
+ },
+ {
+  "level": "b1",
+  "text": "Sono sposati da venticinque anni."
+ },
+ {
+  "level": "b1",
+  "text": "Mi hanno rubato la bicicletta mentre ero nel negozio."
+ },
+ {
+  "level": "b1",
+  "text": "Spero che tu non sia arrabbiato con me."
+ },
+ {
+  "level": "b1",
+  "text": "Me ne sono accorto la settimana scorsa."
+ },
+ {
+  "level": "b1",
+  "text": "Oggi tocca a me cucinare."
+ },
+ {
+  "level": "b1",
+  "text": "Il governo ha proposto una nuova legge sulle tasse."
+ },
+ {
+  "level": "b1",
+  "text": "Molti giovani si trasferiscono in città per studiare."
+ },
+ {
+  "level": "b1",
+  "text": "Sono cresciuta in un piccolo paese vicino al mare."
+ },
+ {
+  "level": "b1",
+  "text": "Sta pensando di cambiare lavoro."
+ },
+ {
+  "level": "b1",
+  "text": "Ci sono vantaggi e svantaggi."
+ },
+ {
+  "level": "b1",
+  "text": "Non mi hanno ancora risposto."
+ },
+ {
+  "level": "b1",
+  "text": "Che cosa faresti al mio posto?"
+ },
+ {
+  "level": "b1",
+  "text": "Il film che abbiamo visto ieri mi ha colpito molto."
+ },
+ {
+  "level": "b1",
+  "text": "Ha chiesto scusa per quello che aveva detto."
+ },
+ {
+  "level": "b1",
+  "text": "Vivere nelle grandi città è sempre più caro."
+ },
+ {
+  "level": "b1",
+  "text": "Mi fido di te, e mi sono sempre fidato."
+ },
+ {
+  "level": "b1",
+  "text": "La riunione è stata spostata a mercoledì alle dieci."
+ },
+ {
+  "level": "b1",
+  "text": "Mi ha sorpreso quanto fossero gentili tutti."
+ },
+ {
+  "level": "b1",
+  "text": "Ci vuole tempo per imparare una lingua."
+ },
+ {
+  "level": "b1",
+  "text": "Arriveremo in tempo se ci sbrighiamo."
+ },
+ {
+  "level": "b1",
+  "text": "Non mi ero accorto che se n'era andato."
+ },
+ {
+  "level": "b1",
+  "text": "Non ha né la macchina né la patente."
+ },
+ {
+  "level": "b1",
+  "text": "I bambini imparano più in fretta quando si divertono."
+ },
+ {
+  "level": "b1",
+  "text": "Vorrei lamentarmi del rumore dei vicini."
+ },
+ {
+  "level": "b1",
+  "text": "C'è una grande differenza tra leggere e parlare."
+ },
+ {
+  "level": "b1",
+  "text": "Ha promesso di restituire i soldi prima di Natale."
+ },
+ {
+  "level": "b1",
+  "text": "Non sono abituato ad alzarmi così presto."
+ },
+ {
+  "level": "b1",
+  "text": "Inoltre, ci manca ancora una persona nella squadra."
+ },
+ {
+  "level": "b1",
+  "text": "Non ti preoccupare, andrà tutto bene."
+ },
+ {
+  "level": "b1",
+  "text": "È stata la decisione migliore della mia vita."
+ },
+ {
+  "level": "b1",
+  "text": "Ha studiato medicina, ma lavora come insegnante."
+ },
+ {
+  "level": "b1",
+  "text": "Tuttavia, abbiamo deciso di comprare la casa."
+ },
+ {
+  "level": "b1",
+  "text": "Mi manca la mia famiglia, soprattutto a Natale."
+ },
+ {
+  "level": "b1",
+  "text": "Possiamo parlare di qualcos'altro?"
+ },
+ {
+  "level": "b1",
+  "text": "Dicono che valga la pena vedere la mostra."
+ },
+ {
+  "level": "b1",
+  "text": "Quando arrivi in aeroporto, chiamami."
+ },
+ {
+  "level": "b1",
+  "text": "Voglio che tu mi dica la verità."
+ },
+ {
+  "level": "b1",
+  "text": "Siamo rimasti a parlare fino a tardi."
+ },
+ {
+  "level": "b1",
+  "text": "In generale è stato un buon anno."
+ },
+ {
+  "level": "b1",
+  "text": "Cerco qualcuno che sappia riparare i computer."
+ },
+ {
+  "level": "b1",
+  "text": "Mi sono dimenticato di comprare i biglietti."
+ }
+]

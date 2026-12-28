@@ -1,0 +1,272 @@
+{
+  "id": "present",
+  "title": "Ich mache, du machst",
+  "subtitle": "Verbs in the present",
+  "level": "a1",
+  "sections": [
+    {
+      "heading": "The endings",
+      "body": "Take off -en and add: ich -e, du -st, er/sie/es -t, wir -en, ihr -t, sie/Sie -en.",
+      "examples": [
+        {
+          "target": "ich mache, du machst, er macht",
+          "known": "I do, you do, he does"
+        },
+        {
+          "target": "wir machen, ihr macht, sie machen",
+          "known": "we do, you do, they do"
+        }
+      ]
+    },
+    {
+      "heading": "Also \"am doing\"",
+      "body": "\"Ich lerne\" means both \"I learn\" and \"I'm learning\".",
+      "examples": [
+        {
+          "target": "Ich arbeite heute.",
+          "known": "I'm working today."
+        },
+        {
+          "target": "Wohnst du hier?",
+          "known": "Do you live here?"
+        }
+      ]
+    },
+    {
+      "heading": "An extra e",
+      "body": "Stems in -t and -d get an e before -st and -t.",
+      "examples": [
+        {
+          "target": "du arbeitest, er arbeitet",
+          "known": "you work, he works"
+        },
+        {
+          "target": "er findet",
+          "known": "he finds"
+        }
+      ]
+    },
+    {
+      "heading": "After s, ß and z",
+      "body": "\"Du\" adds only -t.",
+      "examples": [
+        {
+          "target": "du heißt, du tanzt",
+          "known": "your name is, you dance"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "Ich ___ Deutsch. (lernen)",
+      "options": [
+        "lernt",
+        "lernst",
+        "lerne"
+      ],
+      "correct_index": 2,
+      "explanation": "Ich takes -e: lerne."
+    },
+    {
+      "prompt": "Du ___ gut. (kochen)",
+      "options": [
+        "kocht",
+        "kochst",
+        "koche"
+      ],
+      "correct_index": 1,
+      "explanation": "Du takes -st: kochst."
+    },
+    {
+      "prompt": "Anna ___ in Berlin. (wohnen)",
+      "options": [
+        "wohnst",
+        "wohnt",
+        "wohnen"
+      ],
+      "correct_index": 1,
+      "explanation": "Sie (she) takes -t: wohnt."
+    },
+    {
+      "prompt": "Wir ___ Tennis. (spielen)",
+      "options": [
+        "spiele",
+        "spielt",
+        "spielen"
+      ],
+      "correct_index": 2,
+      "explanation": "Wir takes -en: spielen."
+    },
+    {
+      "prompt": "Ihr ___ viel. (lachen)",
+      "options": [
+        "lacht",
+        "lachen",
+        "lachst"
+      ],
+      "correct_index": 0,
+      "explanation": "Ihr takes -t: lacht."
+    },
+    {
+      "prompt": "Meine Eltern ___ ein Haus. (kaufen)",
+      "options": [
+        "kaufen",
+        "kaufst",
+        "kauft"
+      ],
+      "correct_index": 0,
+      "explanation": "They take -en: kaufen."
+    },
+    {
+      "prompt": "Wo ___ Sie, Frau Braun? (wohnen)",
+      "options": [
+        "wohnen",
+        "wohnt",
+        "wohnst"
+      ],
+      "correct_index": 0,
+      "explanation": "The polite \"Sie\" takes -en: wohnen."
+    },
+    {
+      "prompt": "Er ___ in einer Bank. (arbeiten)",
+      "options": [
+        "arbeitet",
+        "arbeiten",
+        "arbeit"
+      ],
+      "correct_index": 0,
+      "explanation": "Stems in -t get an extra e: arbeitet."
+    },
+    {
+      "prompt": "Du ___ zu viel. (arbeiten)",
+      "options": [
+        "arbeitest",
+        "arbeitet",
+        "arbeitst"
+      ],
+      "correct_index": 0,
+      "explanation": "Stems in -t get an extra e: arbeitest."
+    },
+    {
+      "prompt": "Wie ___ du? (heißen)",
+      "options": [
+        "heißst",
+        "heiße",
+        "heißt"
+      ],
+      "correct_index": 2,
+      "explanation": "After ß \"du\" adds only -t: heißt."
+    },
+    {
+      "prompt": "Du ___ sehr schön. (tanzen)",
+      "options": [
+        "tanzst",
+        "tanzt",
+        "tanzen"
+      ],
+      "correct_index": 1,
+      "explanation": "After z \"du\" adds only -t: tanzt."
+    },
+    {
+      "prompt": "Ich ___ einen Kaffee. (trinken)",
+      "options": [
+        "trinken",
+        "trinkt",
+        "trinke"
+      ],
+      "correct_index": 2,
+      "explanation": "Ich takes -e: trinke."
+    },
+    {
+      "prompt": "Das Kind ___ mit dem Ball. (spielen)",
+      "options": [
+        "spielt",
+        "spielst",
+        "spielen"
+      ],
+      "correct_index": 0,
+      "explanation": "Es takes -t: spielt."
+    },
+    {
+      "prompt": "Was ___ das? (kosten)",
+      "options": [
+        "kosten",
+        "kostt",
+        "kostet"
+      ],
+      "correct_index": 2,
+      "explanation": "Stems in -t get an extra e: kostet."
+    },
+    {
+      "prompt": "Paul und Mia ___ Musik. (hören)",
+      "options": [
+        "hören",
+        "hört",
+        "hörst"
+      ],
+      "correct_index": 0,
+      "explanation": "They take -en: hören."
+    },
+    {
+      "prompt": "Ich ___ aus Spanien. (kommen)",
+      "options": [
+        "komme",
+        "kommt",
+        "kommst"
+      ],
+      "correct_index": 0,
+      "explanation": "Ich takes -e: komme."
+    },
+    {
+      "prompt": "Ihr ___ zu laut! (singen)",
+      "options": [
+        "singen",
+        "singt",
+        "singst"
+      ],
+      "correct_index": 1,
+      "explanation": "Ihr takes -t: singt."
+    },
+    {
+      "prompt": "Wir ___ heute ins Kino. (gehen)",
+      "options": [
+        "gehen",
+        "gehe",
+        "geht"
+      ],
+      "correct_index": 0,
+      "explanation": "Wir takes -en: gehen."
+    },
+    {
+      "prompt": "___ du den Film gut? (finden)",
+      "options": [
+        "Findet",
+        "Findest",
+        "Findst"
+      ],
+      "correct_index": 1,
+      "explanation": "Stems in -d get an extra e: findest."
+    },
+    {
+      "prompt": "Es ___ heute. (regnen)",
+      "options": [
+        "regnet",
+        "regnt",
+        "regnen"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Regnen\" gets an extra e before -t: regnet."
+    },
+    {
+      "prompt": "Mein Bruder ___ Medizin. (studieren)",
+      "options": [
+        "studierst",
+        "studiert",
+        "studieren"
+      ],
+      "correct_index": 1,
+      "explanation": "Er takes -t: studiert."
+    }
+  ]
+}

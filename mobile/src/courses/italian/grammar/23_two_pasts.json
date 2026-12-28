@@ -1,0 +1,264 @@
+{
+  "id": "two_pasts",
+  "title": "Leggevo quando hai chiamato",
+  "subtitle": "Which past?",
+  "level": "a2",
+  "sections": [
+    {
+      "heading": "A film and a photo",
+      "body": "The imperfect is the film in the background, the perfect the photo of what happened.",
+      "examples": [
+        {
+          "target": "Dormivo quando è arrivato Marco.",
+          "known": "I was sleeping when Marco arrived."
+        },
+        {
+          "target": "Pioveva, così ho preso l'ombrello.",
+          "known": "It was raining, so I took the umbrella."
+        }
+      ]
+    },
+    {
+      "heading": "Words that help",
+      "body": "Perfect: ieri, una volta, all'improvviso, l'anno scorso.\nImperfect: di solito, sempre, ogni giorno, da bambino, mentre.",
+      "examples": [
+        {
+          "target": "Di solito andavo a piedi, ieri ho preso l'autobus.",
+          "known": "I usually walked, yesterday I took the bus."
+        }
+      ]
+    },
+    {
+      "heading": "A clear length of time",
+      "body": "If you say for how long it went on, and it is over, use the perfect.",
+      "examples": [
+        {
+          "target": "Ho vissuto a Roma per tre anni.",
+          "known": "I lived in Rome for three years."
+        }
+      ]
+    },
+    {
+      "heading": "Two films at once",
+      "body": "",
+      "examples": [
+        {
+          "target": "Mentre cucinavo, ascoltavo la radio.",
+          "known": "While I was cooking, I was listening to the radio."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "Mentre ___, è suonato il telefono. (mangiare, I)",
+      "options": [
+        "mangio",
+        "mangiavo",
+        "ho mangiato"
+      ],
+      "correct_index": 1,
+      "explanation": "In the background: mangiavo."
+    },
+    {
+      "prompt": "Ieri ___ un nuovo telefono. (comprare, I)",
+      "options": [
+        "ho comprato",
+        "compravo",
+        "compro"
+      ],
+      "correct_index": 0,
+      "explanation": "It happened once: ho comprato."
+    },
+    {
+      "prompt": "Da bambina Anna ___ paura del buio. (avere)",
+      "options": [
+        "aveva",
+        "ha",
+        "ha avuto"
+      ],
+      "correct_index": 0,
+      "explanation": "How things were: aveva."
+    },
+    {
+      "prompt": "All'improvviso la porta si ___. (aprire, past)",
+      "options": [
+        "apriva",
+        "è aperta",
+        "apre"
+      ],
+      "correct_index": 1,
+      "explanation": "Suddenly something happened: si è aperta."
+    },
+    {
+      "prompt": "Da bambini, ogni estate ___ dai nonni. (andare, we)",
+      "options": [
+        "siamo andati",
+        "andiamo",
+        "andavamo"
+      ],
+      "correct_index": 2,
+      "explanation": "A habit in the past: andavamo."
+    },
+    {
+      "prompt": "L'estate scorsa ___ in Grecia. (andare, we)",
+      "options": [
+        "andiamo",
+        "siamo andati",
+        "andavamo"
+      ],
+      "correct_index": 1,
+      "explanation": "Once, last summer: siamo andati."
+    },
+    {
+      "prompt": "Quando sono uscito, ___. (piovere)",
+      "options": [
+        "piove",
+        "è piovuto",
+        "pioveva"
+      ],
+      "correct_index": 2,
+      "explanation": "The rain is the background: pioveva."
+    },
+    {
+      "prompt": "Ho vissuto a Parigi ___ due anni.",
+      "options": [
+        "per",
+        "in",
+        "da"
+      ],
+      "correct_index": 0,
+      "explanation": "How long it lasted, and it is over: per due anni."
+    },
+    {
+      "prompt": "Ieri sera ___ la televisione quando è arrivata Lucia. (guardare, I)",
+      "options": [
+        "guardavo",
+        "ho guardato",
+        "guardo"
+      ],
+      "correct_index": 0,
+      "explanation": "It was going on: guardavo."
+    },
+    {
+      "prompt": "Il film ___ due ore. (durare, it is over)",
+      "options": [
+        "è durato",
+        "durava",
+        "durerà"
+      ],
+      "correct_index": 0,
+      "explanation": "A clear length of time, now over: è durato."
+    },
+    {
+      "prompt": "Ieri sera ___ stanco, così sono andato a letto. (essere, I)",
+      "options": [
+        "sono",
+        "ero",
+        "sono stato"
+      ],
+      "correct_index": 1,
+      "explanation": "How you were at that moment: ero."
+    },
+    {
+      "prompt": "Mentre io cucinavo, Marco ___ la tavola. (preparare)",
+      "options": [
+        "preparava",
+        "ha preparata",
+        "prepara"
+      ],
+      "correct_index": 0,
+      "explanation": "Two things going on at once: preparava."
+    },
+    {
+      "prompt": "Un giorno ___ un vecchio amico. (incontrare, I, past)",
+      "options": [
+        "ho incontrato",
+        "incontro",
+        "incontravo"
+      ],
+      "correct_index": 0,
+      "explanation": "It happened once: ho incontrato."
+    },
+    {
+      "prompt": "Di solito mio padre ___ alle sette. (tornare, when I was a child)",
+      "options": [
+        "è tornato",
+        "torna",
+        "tornava"
+      ],
+      "correct_index": 2,
+      "explanation": "A habit in the past: tornava."
+    },
+    {
+      "prompt": "Ieri mio padre ___ alle nove. (tornare)",
+      "options": [
+        "torna",
+        "tornava",
+        "è tornato"
+      ],
+      "correct_index": 2,
+      "explanation": "Once, yesterday: è tornato."
+    },
+    {
+      "prompt": "La ragazza ___ i capelli lunghi. (avere, describing her)",
+      "options": [
+        "ha avuto",
+        "avuto",
+        "aveva"
+      ],
+      "correct_index": 2,
+      "explanation": "A description: aveva."
+    },
+    {
+      "prompt": "Lavoravo a casa quando il computer si ___. (rompere)",
+      "options": [
+        "è rotto",
+        "rompe",
+        "rompeva"
+      ],
+      "correct_index": 0,
+      "explanation": "It happened in the middle: si è rotto."
+    },
+    {
+      "prompt": "___ leggevo, i bambini giocavano.",
+      "options": [
+        "Durante",
+        "Mentre",
+        "Quando mai"
+      ],
+      "correct_index": 1,
+      "explanation": "\"While\" with a verb is \"mentre\"."
+    },
+    {
+      "prompt": "Nel 1998 ___ in Italia per la prima volta. (venire, a man speaking)",
+      "options": [
+        "vengo",
+        "sono venuto",
+        "venivo"
+      ],
+      "correct_index": 1,
+      "explanation": "\"For the first time\" is one event: sono venuto."
+    },
+    {
+      "prompt": "Quando avevo sei anni, ___ a leggere. (imparare, I)",
+      "options": [
+        "ho imparato",
+        "imparerò",
+        "imparo"
+      ],
+      "correct_index": 0,
+      "explanation": "Something you achieved: ho imparato."
+    },
+    {
+      "prompt": "Che cosa ___ quando ti ho chiamato? (were you doing)",
+      "options": [
+        "fai",
+        "facevi",
+        "hai fatto"
+      ],
+      "correct_index": 1,
+      "explanation": "What was going on at that moment: facevi."
+    }
+  ]
+}

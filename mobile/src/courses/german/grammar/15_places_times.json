@@ -1,0 +1,294 @@
+{
+  "id": "places_times",
+  "title": "In, nach, zu; um, am, im",
+  "subtitle": "Where and when",
+  "level": "a1",
+  "sections": [
+    {
+      "heading": "Where to",
+      "body": "Cities and most countries take \"nach\". People and most buildings take \"zu\": zum (der, das), zur (die).",
+      "examples": [
+        {
+          "target": "Ich fahre nach Berlin.",
+          "known": "I'm going to Berlin."
+        },
+        {
+          "target": "Sie geht zum Arzt.",
+          "known": "She's going to the doctor's."
+        }
+      ]
+    },
+    {
+      "heading": "Where",
+      "body": "\"In\" for cities, countries and rooms: im (der, das), in der (die). \"Bei\" for a person or a company.",
+      "examples": [
+        {
+          "target": "Ich wohne in Österreich.",
+          "known": "I live in Austria."
+        },
+        {
+          "target": "Sie ist im Büro.",
+          "known": "She's at the office."
+        },
+        {
+          "target": "Ich bin bei Paul.",
+          "known": "I'm at Paul's."
+        }
+      ]
+    },
+    {
+      "heading": "At home, home",
+      "body": "",
+      "examples": [
+        {
+          "target": "Ich bin zu Hause.",
+          "known": "I'm at home."
+        },
+        {
+          "target": "Ich gehe nach Hause.",
+          "known": "I'm going home."
+        }
+      ]
+    },
+    {
+      "heading": "From",
+      "body": "\"Aus\" for the place you come from.",
+      "examples": [
+        {
+          "target": "Ich komme aus England.",
+          "known": "I'm from England."
+        }
+      ]
+    },
+    {
+      "heading": "When",
+      "body": "\"Um\" for the clock, \"am\" for days and parts of the day, \"im\" for months and seasons.\nBut \"at night\" is \"in der Nacht\".",
+      "examples": [
+        {
+          "target": "um acht Uhr",
+          "known": "at eight o'clock"
+        },
+        {
+          "target": "am Montag, am Abend",
+          "known": "on Monday, in the evening"
+        },
+        {
+          "target": "im Mai, im Winter",
+          "known": "in May, in winter"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "Ich fahre ___ Berlin. (to)",
+      "options": [
+        "in",
+        "zu",
+        "nach"
+      ],
+      "correct_index": 2,
+      "explanation": "To a city it is \"nach\"."
+    },
+    {
+      "prompt": "Wir fliegen ___ Spanien.",
+      "options": [
+        "bei",
+        "nach",
+        "zu"
+      ],
+      "correct_index": 1,
+      "explanation": "To a country it is \"nach\"."
+    },
+    {
+      "prompt": "Ich wohne ___ Hamburg.",
+      "options": [
+        "in",
+        "nach",
+        "zu"
+      ],
+      "correct_index": 0,
+      "explanation": "You live \"in\" a city."
+    },
+    {
+      "prompt": "Woher kommst du? – Ich komme ___ England.",
+      "options": [
+        "aus",
+        "nach",
+        "in"
+      ],
+      "correct_index": 0,
+      "explanation": "The place you are from takes \"aus\"."
+    },
+    {
+      "prompt": "Anna geht ___ Arzt.",
+      "options": [
+        "nach",
+        "zum",
+        "im"
+      ],
+      "correct_index": 1,
+      "explanation": "To a person it is \"zu\". Der Arzt: zum Arzt."
+    },
+    {
+      "prompt": "Ich bin ___ Hause.",
+      "options": [
+        "nach",
+        "zu",
+        "bei"
+      ],
+      "correct_index": 1,
+      "explanation": "\"At home\" is \"zu Hause\"."
+    },
+    {
+      "prompt": "Ich gehe jetzt ___ Hause.",
+      "options": [
+        "nach",
+        "zu",
+        "in"
+      ],
+      "correct_index": 0,
+      "explanation": "Going home is \"nach Hause\"."
+    },
+    {
+      "prompt": "Der Film beginnt ___ acht Uhr.",
+      "options": [
+        "im",
+        "am",
+        "um"
+      ],
+      "correct_index": 2,
+      "explanation": "The clock takes \"um\"."
+    },
+    {
+      "prompt": "___ Montag habe ich frei.",
+      "options": [
+        "Um",
+        "Im",
+        "Am"
+      ],
+      "correct_index": 2,
+      "explanation": "Days take \"am\"."
+    },
+    {
+      "prompt": "___ Sommer ist es warm.",
+      "options": [
+        "Um",
+        "Im",
+        "Am"
+      ],
+      "correct_index": 1,
+      "explanation": "Seasons take \"im\"."
+    },
+    {
+      "prompt": "Ich habe ___ Mai Geburtstag.",
+      "options": [
+        "um",
+        "im",
+        "am"
+      ],
+      "correct_index": 1,
+      "explanation": "Months take \"im\"."
+    },
+    {
+      "prompt": "___ Abend lese ich.",
+      "options": [
+        "Im",
+        "Am",
+        "Um"
+      ],
+      "correct_index": 1,
+      "explanation": "Parts of the day take \"am\"."
+    },
+    {
+      "prompt": "Heute esse ich ___ Paul. (at his place)",
+      "options": [
+        "in",
+        "zu",
+        "bei"
+      ],
+      "correct_index": 2,
+      "explanation": "At a person's place it is \"bei\"."
+    },
+    {
+      "prompt": "Mama ist ___ Büro.",
+      "options": [
+        "ins",
+        "zum",
+        "im"
+      ],
+      "correct_index": 2,
+      "explanation": "Inside a place: in + dem is \"im\"."
+    },
+    {
+      "prompt": "Die Kinder sind ___ der Schule.",
+      "options": [
+        "nach",
+        "in",
+        "zu"
+      ],
+      "correct_index": 1,
+      "explanation": "Inside a place it is \"in\"."
+    },
+    {
+      "prompt": "Wie komme ich ___ Bahnhof?",
+      "options": [
+        "im",
+        "zum",
+        "nach"
+      ],
+      "correct_index": 1,
+      "explanation": "To a building it is \"zu\". Der Bahnhof: zum Bahnhof."
+    },
+    {
+      "prompt": "Ich muss ___ Post.",
+      "options": [
+        "nach",
+        "zur",
+        "zum"
+      ],
+      "correct_index": 1,
+      "explanation": "To a building it is \"zu\". Die Post: zur Post."
+    },
+    {
+      "prompt": "___ der Nacht schlafen wir.",
+      "options": [
+        "An",
+        "In",
+        "Um"
+      ],
+      "correct_index": 1,
+      "explanation": "The night is the exception: in der Nacht."
+    },
+    {
+      "prompt": "Ich fahre ___ dem Bus.",
+      "options": [
+        "mit",
+        "bei",
+        "nach"
+      ],
+      "correct_index": 0,
+      "explanation": "You go \"with\" the bus: mit dem Bus."
+    },
+    {
+      "prompt": "Ich arbeite von neun ___ fünf Uhr.",
+      "options": [
+        "zu",
+        "bis",
+        "nach"
+      ],
+      "correct_index": 1,
+      "explanation": "\"From nine to five\" is \"von neun bis fünf\"."
+    },
+    {
+      "prompt": "___ Wochenende besuchen wir Oma.",
+      "options": [
+        "Am",
+        "Um",
+        "Im"
+      ],
+      "correct_index": 0,
+      "explanation": "It is \"am Wochenende\"."
+    }
+  ]
+}

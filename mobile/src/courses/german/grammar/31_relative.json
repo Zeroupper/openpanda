@@ -1,0 +1,292 @@
+{
+  "id": "relative",
+  "title": "Der Mann, der dort steht",
+  "subtitle": "Who, which, that",
+  "level": "b1",
+  "sections": [
+    {
+      "heading": "The same word as \"the\"",
+      "body": "\"Who\", \"which\" and \"that\" are der, die, das. There is always a comma, and the verb goes to the end.",
+      "examples": [
+        {
+          "target": "der Mann, der dort steht",
+          "known": "the man who is standing there"
+        },
+        {
+          "target": "die Frau, die hier wohnt",
+          "known": "the woman who lives here"
+        },
+        {
+          "target": "das Buch, das mir gefällt",
+          "known": "the book that I like"
+        }
+      ]
+    },
+    {
+      "heading": "As the object",
+      "body": "Only \"der\" changes: den.\nYou can never leave the word out, as English does.",
+      "examples": [
+        {
+          "target": "der Film, den ich gesehen habe",
+          "known": "the film that I saw"
+        }
+      ]
+    },
+    {
+      "heading": "In the dative",
+      "body": "dem, der, dem, and in the plural \"denen\"",
+      "examples": [
+        {
+          "target": "der Freund, dem ich helfe",
+          "known": "the friend I'm helping"
+        },
+        {
+          "target": "die Leute, mit denen ich arbeite",
+          "known": "the people I work with"
+        }
+      ]
+    },
+    {
+      "heading": "Small words go first",
+      "body": "You can also say \"wo\" for a place: die Stadt, wo ich wohne.",
+      "examples": [
+        {
+          "target": "die Stadt, in der ich wohne",
+          "known": "the town I live in"
+        }
+      ]
+    },
+    {
+      "heading": "Whose",
+      "body": "dessen after der and das, deren after die and the plural",
+      "examples": [
+        {
+          "target": "der Mann, dessen Auto kaputt ist",
+          "known": "the man whose car is broken"
+        }
+      ]
+    },
+    {
+      "heading": "After alles, etwas, nichts",
+      "body": "",
+      "examples": [
+        {
+          "target": "alles, was ich weiß",
+          "known": "everything I know"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "Der Mann, ___ dort steht, ist mein Chef.",
+      "options": [
+        "der",
+        "wer",
+        "den"
+      ],
+      "correct_index": 0,
+      "explanation": "The man is the one who is standing: der."
+    },
+    {
+      "prompt": "Die Frau, ___ hier wohnt, ist Ärztin.",
+      "options": [
+        "die",
+        "der",
+        "wer"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Die Frau\" is the one who lives here: die."
+    },
+    {
+      "prompt": "Das Buch, ___ auf dem Tisch liegt, ist neu.",
+      "options": [
+        "dass",
+        "das",
+        "was"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Das Buch\" gives \"das\", with one s."
+    },
+    {
+      "prompt": "Der Film, ___ ich gestern gesehen habe, war toll.",
+      "options": [
+        "der",
+        "dem",
+        "den"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Der Film\" is what I saw, the object: den."
+    },
+    {
+      "prompt": "Die Kinder, ___ im Garten spielen, sind laut.",
+      "options": [
+        "den",
+        "die",
+        "der"
+      ],
+      "correct_index": 1,
+      "explanation": "The plural is \"die\"."
+    },
+    {
+      "prompt": "Der Freund, ___ ich helfe, heißt Tim.",
+      "options": [
+        "der",
+        "dem",
+        "den"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Helfen\" takes the dative: dem."
+    },
+    {
+      "prompt": "Die Leute, mit ___ ich arbeite, sind nett.",
+      "options": [
+        "denen",
+        "die",
+        "den"
+      ],
+      "correct_index": 0,
+      "explanation": "The dative plural is \"denen\"."
+    },
+    {
+      "prompt": "Die Stadt, in ___ ich wohne, ist klein.",
+      "options": [
+        "dem",
+        "der",
+        "die"
+      ],
+      "correct_index": 1,
+      "explanation": "In + dative. Die Stadt: in der."
+    },
+    {
+      "prompt": "Das Hotel, in ___ wir schlafen, ist teuer.",
+      "options": [
+        "das",
+        "der",
+        "dem"
+      ],
+      "correct_index": 2,
+      "explanation": "In + dative. Das Hotel: in dem."
+    },
+    {
+      "prompt": "Der Mann, ___ Auto kaputt ist, wartet dort.",
+      "options": [
+        "deren",
+        "der",
+        "dessen"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Whose\" after \"der Mann\" is \"dessen\"."
+    },
+    {
+      "prompt": "Die Frau, ___ Sohn krank ist, bleibt zu Hause.",
+      "options": [
+        "dessen",
+        "deren",
+        "die"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Whose\" after \"die Frau\" is \"deren\"."
+    },
+    {
+      "prompt": "Alles, ___ er sagt, ist wahr.",
+      "options": [
+        "wer",
+        "was",
+        "dass"
+      ],
+      "correct_index": 1,
+      "explanation": "After \"alles\" it is \"was\"."
+    },
+    {
+      "prompt": "Das ist die Jacke, die ich ___.",
+      "options": [
+        "gekauft habe",
+        "habe gekauft",
+        "kaufen"
+      ],
+      "correct_index": 0,
+      "explanation": "The verb goes to the end, and \"habe\" is the last word."
+    },
+    {
+      "prompt": "Der Schlüssel, ___ du suchst, liegt hier.",
+      "options": [
+        "den",
+        "dem",
+        "der"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Der Schlüssel\" is what you are looking for, the object: den."
+    },
+    {
+      "prompt": "Die Freundin, ___ ich schreibe, wohnt in Rom. (to whom)",
+      "options": [
+        "der",
+        "den",
+        "die"
+      ],
+      "correct_index": 0,
+      "explanation": "You write \"to her\", in the dative: der."
+    },
+    {
+      "prompt": "Das ist etwas, ___ ich nicht verstehe.",
+      "options": [
+        "dass",
+        "was",
+        "wer"
+      ],
+      "correct_index": 1,
+      "explanation": "After \"etwas\" it is \"was\"."
+    },
+    {
+      "prompt": "Der Zug, mit ___ wir fahren, kommt um acht.",
+      "options": [
+        "dem",
+        "den",
+        "der"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Mit\" takes the dative. Der Zug: mit dem."
+    },
+    {
+      "prompt": "Die Schuhe, ___ ich trage, sind bequem.",
+      "options": [
+        "die",
+        "den",
+        "denen"
+      ],
+      "correct_index": 0,
+      "explanation": "The plural stays the same as an object: die."
+    },
+    {
+      "prompt": "Der Kollege, auf ___ ich warte, kommt zu spät.",
+      "options": [
+        "den",
+        "der",
+        "dem"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Warten auf\" takes the accusative: auf den."
+    },
+    {
+      "prompt": "Das Kind, ___ weint, hat Hunger.",
+      "options": [
+        "der",
+        "dass",
+        "das"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Das Kind\" gives \"das\", with one s."
+    },
+    {
+      "prompt": "Es gibt nichts, ___ mir hier gefällt.",
+      "options": [
+        "wer",
+        "dass",
+        "was"
+      ],
+      "correct_index": 2,
+      "explanation": "After \"nichts\" it is \"was\"."
+    }
+  ]
+}

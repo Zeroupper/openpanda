@@ -1,0 +1,300 @@
+{
+  "id": "plurals",
+  "title": "I libri, le case",
+  "subtitle": "More than one",
+  "level": "a1",
+  "sections": [
+    {
+      "heading": "The noun changes its last vowel",
+      "body": "There is no -s. Nouns in -o and -e get -i, nouns in -a get -e.",
+      "examples": [
+        {
+          "target": "il libro – i libri",
+          "known": "the book – the books"
+        },
+        {
+          "target": "la casa – le case",
+          "known": "the house – the houses"
+        },
+        {
+          "target": "la notte – le notti",
+          "known": "the night – the nights"
+        }
+      ]
+    },
+    {
+      "heading": "\"The\" for several things",
+      "body": "\"Il\" becomes \"i\". \"Lo\" and the masculine \"l'\" become \"gli\". \"La\" and the feminine \"l'\" become \"le\".",
+      "examples": [
+        {
+          "target": "i ragazzi",
+          "known": "the boys"
+        },
+        {
+          "target": "gli studenti",
+          "known": "the students"
+        },
+        {
+          "target": "gli amici",
+          "known": "the friends"
+        },
+        {
+          "target": "le ragazze",
+          "known": "the girls"
+        },
+        {
+          "target": "le isole",
+          "known": "the islands"
+        }
+      ]
+    },
+    {
+      "heading": "Some never change",
+      "body": "Words with an accent at the end, foreign words and short forms stay the same. Only the article shows how many there are.",
+      "examples": [
+        {
+          "target": "la città – le città",
+          "known": "the city – the cities"
+        },
+        {
+          "target": "il film – i film",
+          "known": "the film – the films"
+        },
+        {
+          "target": "la foto – le foto",
+          "known": "the photo – the photos"
+        }
+      ]
+    },
+    {
+      "heading": "Three you need early",
+      "body": "",
+      "examples": [
+        {
+          "target": "l'uomo – gli uomini",
+          "known": "the man – the men"
+        },
+        {
+          "target": "l'uovo – le uova",
+          "known": "the egg – the eggs"
+        },
+        {
+          "target": "la mano – le mani",
+          "known": "the hand – the hands"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "The plural of \"libro\" is ___.",
+      "options": [
+        "libri",
+        "libre",
+        "libros"
+      ],
+      "correct_index": 0,
+      "explanation": "Nouns in -o get -i: libri."
+    },
+    {
+      "prompt": "The plural of \"casa\" is ___.",
+      "options": [
+        "casas",
+        "casi",
+        "case"
+      ],
+      "correct_index": 2,
+      "explanation": "Nouns in -a get -e: case."
+    },
+    {
+      "prompt": "The plural of \"notte\" is ___.",
+      "options": [
+        "notta",
+        "notte",
+        "notti"
+      ],
+      "correct_index": 2,
+      "explanation": "Nouns in -e get -i: notti."
+    },
+    {
+      "prompt": "___ ragazzi giocano a calcio.",
+      "options": [
+        "Gli",
+        "Le",
+        "I"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Il ragazzo\" becomes \"i ragazzi\"."
+    },
+    {
+      "prompt": "___ studenti sono in classe.",
+      "options": [
+        "I",
+        "Le",
+        "Gli"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Lo studente\" becomes \"gli studenti\"."
+    },
+    {
+      "prompt": "___ amici di Paolo sono simpatici.",
+      "options": [
+        "Le",
+        "Gli",
+        "I"
+      ],
+      "correct_index": 1,
+      "explanation": "Masculine and a vowel: gli amici."
+    },
+    {
+      "prompt": "___ ragazze parlano.",
+      "options": [
+        "I",
+        "Gli",
+        "Le"
+      ],
+      "correct_index": 2,
+      "explanation": "\"La ragazza\" becomes \"le ragazze\"."
+    },
+    {
+      "prompt": "___ isole sono belle.",
+      "options": [
+        "Le",
+        "Gli",
+        "I"
+      ],
+      "correct_index": 0,
+      "explanation": "Feminine plural is always \"le\": le isole."
+    },
+    {
+      "prompt": "Mi piacciono i ___.",
+      "options": [
+        "film",
+        "filmi",
+        "films"
+      ],
+      "correct_index": 0,
+      "explanation": "Foreign words do not change: i film."
+    },
+    {
+      "prompt": "Roma e Milano sono due ___.",
+      "options": [
+        "cittài",
+        "città",
+        "citte"
+      ],
+      "correct_index": 1,
+      "explanation": "A word with an accent at the end does not change: due città."
+    },
+    {
+      "prompt": "The plural of \"uomo\" is ___.",
+      "options": [
+        "uomi",
+        "uome",
+        "uomini"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Uomo\" is irregular: gli uomini."
+    },
+    {
+      "prompt": "Compro sei ___.",
+      "options": [
+        "uove",
+        "uova",
+        "uovi"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Uovo\" becomes \"uova\" in the plural."
+    },
+    {
+      "prompt": "Ho le ___ fredde.",
+      "options": [
+        "mane",
+        "mani",
+        "mano"
+      ],
+      "correct_index": 1,
+      "explanation": "\"La mano\" becomes \"le mani\"."
+    },
+    {
+      "prompt": "The plural of \"chiave\" is ___.",
+      "options": [
+        "chiava",
+        "chiavi",
+        "chiave"
+      ],
+      "correct_index": 1,
+      "explanation": "Nouns in -e get -i: chiavi."
+    },
+    {
+      "prompt": "___ zaini sono pesanti.",
+      "options": [
+        "I",
+        "Gli",
+        "Le"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Lo zaino\" becomes \"gli zaini\"."
+    },
+    {
+      "prompt": "___ libri sono nuovi.",
+      "options": [
+        "Le",
+        "I",
+        "Gli"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Il libro\" becomes \"i libri\"."
+    },
+    {
+      "prompt": "___ uova sono fresche.",
+      "options": [
+        "Le",
+        "I",
+        "Gli"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Uovo\" is masculine, but its plural is feminine: le uova."
+    },
+    {
+      "prompt": "Due ___, per favore.",
+      "options": [
+        "caffè",
+        "caffi",
+        "caffes"
+      ],
+      "correct_index": 0,
+      "explanation": "The accent at the end means no change: due caffè."
+    },
+    {
+      "prompt": "The plural of \"mela\" is ___.",
+      "options": [
+        "mela",
+        "meli",
+        "mele"
+      ],
+      "correct_index": 2,
+      "explanation": "Nouns in -a get -e: mele."
+    },
+    {
+      "prompt": "___ foto sono belle.",
+      "options": [
+        "Le",
+        "I",
+        "Gli"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Foto\" is feminine and does not change: le foto."
+    },
+    {
+      "prompt": "Ho tre ___.",
+      "options": [
+        "fratelle",
+        "fratello",
+        "fratelli"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Fratello\" ends in -o: tre fratelli."
+    }
+  ]
+}

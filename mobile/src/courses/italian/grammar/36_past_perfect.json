@@ -1,0 +1,268 @@
+{
+  "id": "past_perfect",
+  "title": "Avevo mangiato",
+  "subtitle": "Before the past",
+  "level": "b1",
+  "sections": [
+    {
+      "heading": "Avevo or ero, and the participle",
+      "body": "It is one step further back than the rest of the story.",
+      "examples": [
+        {
+          "target": "Avevo già mangiato.",
+          "known": "I had already eaten."
+        },
+        {
+          "target": "Il treno era partito.",
+          "known": "The train had left."
+        }
+      ]
+    },
+    {
+      "heading": "Which one?",
+      "body": "The same choice as in the perfect: \"essere\" for going, staying, becoming and reflexive verbs, and then the ending agrees.",
+      "examples": [
+        {
+          "target": "Anna era uscita.",
+          "known": "Anna had gone out."
+        },
+        {
+          "target": "Si erano alzati presto.",
+          "known": "They had got up early."
+        }
+      ]
+    },
+    {
+      "heading": "Typical words",
+      "body": "già (already), non ancora (not yet), mai (never), prima (before)",
+      "examples": [
+        {
+          "target": "Non avevo mai visto la neve.",
+          "known": "I had never seen snow."
+        }
+      ]
+    },
+    {
+      "heading": "Telling what somebody said",
+      "body": "",
+      "examples": [
+        {
+          "target": "Ha detto che aveva finito.",
+          "known": "He said that he had finished."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "Quando sono arrivato, Marco ___ già mangiato.",
+      "options": [
+        "aveva",
+        "era",
+        "avrà"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Mangiare\" goes with \"avere\": aveva mangiato."
+    },
+    {
+      "prompt": "Quando siamo arrivati, il treno ___ già partito.",
+      "options": [
+        "era",
+        "è",
+        "aveva"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Partire\" goes with \"essere\": era partito."
+    },
+    {
+      "prompt": "Non ___ mai visto il mare prima di allora. (I)",
+      "options": [
+        "avessi",
+        "ero",
+        "avevo"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Vedere\" goes with \"avere\": avevo visto."
+    },
+    {
+      "prompt": "Anna era già ___. (uscire)",
+      "options": [
+        "uscire",
+        "uscito",
+        "uscita"
+      ],
+      "correct_index": 2,
+      "explanation": "With \"essere\" the ending agrees: uscita."
+    },
+    {
+      "prompt": "I bambini si ___ addormentati.",
+      "options": [
+        "erano",
+        "era",
+        "avevano"
+      ],
+      "correct_index": 0,
+      "explanation": "Reflexive verbs go with \"essere\": si erano addormentati."
+    },
+    {
+      "prompt": "Ha detto che ___ perso le chiavi. (he)",
+      "options": [
+        "era",
+        "avesse",
+        "aveva"
+      ],
+      "correct_index": 2,
+      "explanation": "He had lost them before: aveva perso."
+    },
+    {
+      "prompt": "Ero stanca perché ___ lavorato molto. (I)",
+      "options": [
+        "ero",
+        "avevo",
+        "sono"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Lavorare\" goes with \"avere\": avevo lavorato."
+    },
+    {
+      "prompt": "Non avevamo ancora ___. (finire)",
+      "options": [
+        "finito",
+        "finiti",
+        "finire"
+      ],
+      "correct_index": 0,
+      "explanation": "With \"avere\" the participle keeps its -o."
+    },
+    {
+      "prompt": "Le ragazze erano ___ a casa. (tornare)",
+      "options": [
+        "tornate",
+        "tornato",
+        "tornati"
+      ],
+      "correct_index": 0,
+      "explanation": "Several women: tornate."
+    },
+    {
+      "prompt": "Tu ___ già letto quel libro?",
+      "options": [
+        "eri",
+        "avevi",
+        "aveva"
+      ],
+      "correct_index": 1,
+      "explanation": "Tu avevi letto."
+    },
+    {
+      "prompt": "Mi ha chiesto se ___ già stato a Roma. (I, a man)",
+      "options": [
+        "avrei",
+        "avevo",
+        "ero"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Being\" somewhere goes with \"essere\": ero stato."
+    },
+    {
+      "prompt": "Quando la polizia è arrivata, il ladro era già ___. (scappare)",
+      "options": [
+        "scappato",
+        "scappata",
+        "scappando"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Il ladro\" is masculine: scappato."
+    },
+    {
+      "prompt": "Avevamo ___ un tavolo, ma il ristorante era chiuso. (prenotare)",
+      "options": [
+        "prenotuto",
+        "prenotata",
+        "prenotato"
+      ],
+      "correct_index": 2,
+      "explanation": "Verbs in -are take -ato: prenotato."
+    },
+    {
+      "prompt": "Marco era triste perché ___ perso il lavoro.",
+      "options": [
+        "aveva",
+        "era",
+        "avesse"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Perdere\" goes with \"avere\": aveva perso."
+    },
+    {
+      "prompt": "Voi ___ usciti prima della fine.",
+      "options": [
+        "avevate",
+        "eravate",
+        "erano"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Uscire\" goes with \"essere\": eravate usciti."
+    },
+    {
+      "prompt": "Loro non ci ___ detto niente.",
+      "options": [
+        "erano",
+        "avessero",
+        "avevano"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Dire\" goes with \"avere\": avevano detto."
+    },
+    {
+      "prompt": "Prima di sposarsi ___ vissuti in Francia. (they had)",
+      "options": [
+        "sarebbero",
+        "avevano",
+        "erano"
+      ],
+      "correct_index": 2,
+      "explanation": "The ending in -i shows it is \"essere\": erano vissuti."
+    },
+    {
+      "prompt": "Non sapevo che tu ti ___ trasferito.",
+      "options": [
+        "avevi",
+        "hai",
+        "eri"
+      ],
+      "correct_index": 2,
+      "explanation": "Reflexive verbs go with \"essere\": ti eri trasferito."
+    },
+    {
+      "prompt": "Era la prima volta che ___ un elefante. (vedere, I)",
+      "options": [
+        "vedo",
+        "vedevo",
+        "ho visto"
+      ],
+      "correct_index": 1,
+      "explanation": "\"The first time that\", told in the past, takes the imperfect here: vedevo."
+    },
+    {
+      "prompt": "Abbiamo mangiato la torta che la nonna ___. (fare, had made)",
+      "options": [
+        "fa",
+        "aveva fatto",
+        "farà"
+      ],
+      "correct_index": 1,
+      "explanation": "She made it before you ate it: aveva fatto."
+    },
+    {
+      "prompt": "Quando mi hai chiamato, mi ___ appena svegliato.",
+      "options": [
+        "avevo",
+        "sono",
+        "ero"
+      ],
+      "correct_index": 2,
+      "explanation": "Reflexive verbs go with \"essere\": mi ero svegliato."
+    }
+  ]
+}

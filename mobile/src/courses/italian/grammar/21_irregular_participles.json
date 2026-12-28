@@ -1,0 +1,324 @@
+{
+  "id": "irregular_participles",
+  "title": "Fatto, detto, visto",
+  "subtitle": "Irregular participles",
+  "level": "a2",
+  "sections": [
+    {
+      "heading": "The ones you need most",
+      "body": "",
+      "examples": [
+        {
+          "target": "fare – fatto",
+          "known": "to do – done"
+        },
+        {
+          "target": "dire – detto",
+          "known": "to say – said"
+        },
+        {
+          "target": "vedere – visto",
+          "known": "to see – seen"
+        },
+        {
+          "target": "scrivere – scritto",
+          "known": "to write – written"
+        },
+        {
+          "target": "leggere – letto",
+          "known": "to read – read"
+        }
+      ]
+    },
+    {
+      "heading": "In -so",
+      "body": "",
+      "examples": [
+        {
+          "target": "prendere – preso",
+          "known": "to take – taken"
+        },
+        {
+          "target": "chiudere – chiuso",
+          "known": "to close – closed"
+        },
+        {
+          "target": "decidere – deciso",
+          "known": "to decide – decided"
+        },
+        {
+          "target": "perdere – perso",
+          "known": "to lose – lost"
+        },
+        {
+          "target": "spendere – speso",
+          "known": "to spend – spent"
+        }
+      ]
+    },
+    {
+      "heading": "In -sto and -rto",
+      "body": "",
+      "examples": [
+        {
+          "target": "rimanere – rimasto",
+          "known": "to stay – stayed"
+        },
+        {
+          "target": "chiedere – chiesto",
+          "known": "to ask – asked"
+        },
+        {
+          "target": "rispondere – risposto",
+          "known": "to answer – answered"
+        },
+        {
+          "target": "aprire – aperto",
+          "known": "to open – opened"
+        },
+        {
+          "target": "offrire – offerto",
+          "known": "to offer – offered"
+        }
+      ]
+    },
+    {
+      "heading": "More",
+      "body": "",
+      "examples": [
+        {
+          "target": "mettere – messo",
+          "known": "to put – put"
+        },
+        {
+          "target": "bere – bevuto",
+          "known": "to drink – drunk"
+        },
+        {
+          "target": "venire – venuto",
+          "known": "to come – come"
+        },
+        {
+          "target": "rompere – rotto",
+          "known": "to break – broken"
+        },
+        {
+          "target": "scegliere – scelto",
+          "known": "to choose – chosen"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "Che cosa hai ___? (fare)",
+      "options": [
+        "fato",
+        "faciuto",
+        "fatto"
+      ],
+      "correct_index": 2,
+      "explanation": "Fare: fatto."
+    },
+    {
+      "prompt": "Ho ___ la verità. (dire)",
+      "options": [
+        "dito",
+        "dicuto",
+        "detto"
+      ],
+      "correct_index": 2,
+      "explanation": "Dire: detto."
+    },
+    {
+      "prompt": "Hai ___ quel film? (vedere)",
+      "options": [
+        "vesto",
+        "visto",
+        "visso"
+      ],
+      "correct_index": 1,
+      "explanation": "Vedere: visto. \"Veduto\" also exists, but is less common."
+    },
+    {
+      "prompt": "Ho ___ una lettera. (scrivere)",
+      "options": [
+        "scrito",
+        "scrivuto",
+        "scritto"
+      ],
+      "correct_index": 2,
+      "explanation": "Scrivere: scritto."
+    },
+    {
+      "prompt": "Abbiamo ___ il giornale. (leggere)",
+      "options": [
+        "leggiuto",
+        "leto",
+        "letto"
+      ],
+      "correct_index": 2,
+      "explanation": "Leggere: letto."
+    },
+    {
+      "prompt": "Ho ___ il treno delle otto. (prendere)",
+      "options": [
+        "prenduto",
+        "presto",
+        "preso"
+      ],
+      "correct_index": 2,
+      "explanation": "Prendere: preso."
+    },
+    {
+      "prompt": "Chi ha ___ la porta? (chiudere)",
+      "options": [
+        "chiusto",
+        "chiuduto",
+        "chiuso"
+      ],
+      "correct_index": 2,
+      "explanation": "Chiudere: chiuso."
+    },
+    {
+      "prompt": "Chi ha ___ la finestra? (aprire)",
+      "options": [
+        "aperto",
+        "apruto",
+        "aprito"
+      ],
+      "correct_index": 0,
+      "explanation": "Aprire: aperto."
+    },
+    {
+      "prompt": "Dove hai ___ le chiavi? (mettere)",
+      "options": [
+        "misso",
+        "messo",
+        "mettuto"
+      ],
+      "correct_index": 1,
+      "explanation": "Mettere: messo."
+    },
+    {
+      "prompt": "Ho ___ il portafoglio. (perdere)",
+      "options": [
+        "perto",
+        "perso",
+        "perdito"
+      ],
+      "correct_index": 1,
+      "explanation": "Perdere: perso. \"Perduto\" also exists."
+    },
+    {
+      "prompt": "Hai ___ il caffè? (bere)",
+      "options": [
+        "bevito",
+        "beruto",
+        "bevuto"
+      ],
+      "correct_index": 2,
+      "explanation": "Bere: bevuto."
+    },
+    {
+      "prompt": "Marco è ___ ieri. (venire)",
+      "options": [
+        "vento",
+        "venito",
+        "venuto"
+      ],
+      "correct_index": 2,
+      "explanation": "Venire: venuto."
+    },
+    {
+      "prompt": "Sono ___ a casa. (rimanere, a man speaking)",
+      "options": [
+        "rimaso",
+        "rimanuto",
+        "rimasto"
+      ],
+      "correct_index": 2,
+      "explanation": "Rimanere: rimasto."
+    },
+    {
+      "prompt": "Ho ___ un'informazione. (chiedere)",
+      "options": [
+        "chieduto",
+        "chieso",
+        "chiesto"
+      ],
+      "correct_index": 2,
+      "explanation": "Chiedere: chiesto."
+    },
+    {
+      "prompt": "Non hanno ___ alla mia email. (rispondere)",
+      "options": [
+        "risponduto",
+        "risposto",
+        "risposo"
+      ],
+      "correct_index": 1,
+      "explanation": "Rispondere: risposto."
+    },
+    {
+      "prompt": "Quanto hai ___? (spendere)",
+      "options": [
+        "spenduto",
+        "speso",
+        "spesto"
+      ],
+      "correct_index": 1,
+      "explanation": "Spendere: speso."
+    },
+    {
+      "prompt": "Il bambino ha ___ il bicchiere. (rompere)",
+      "options": [
+        "rompito",
+        "rotto",
+        "romputo"
+      ],
+      "correct_index": 1,
+      "explanation": "Rompere: rotto."
+    },
+    {
+      "prompt": "Che cosa avete ___? (decidere)",
+      "options": [
+        "deciso",
+        "decisto",
+        "deciduto"
+      ],
+      "correct_index": 0,
+      "explanation": "Decidere: deciso."
+    },
+    {
+      "prompt": "Ho ___ il vestito rosso. (scegliere)",
+      "options": [
+        "scegliuto",
+        "sceglito",
+        "scelto"
+      ],
+      "correct_index": 2,
+      "explanation": "Scegliere: scelto."
+    },
+    {
+      "prompt": "Paolo ci ha ___ la cena. (offrire)",
+      "options": [
+        "offrito",
+        "offerto",
+        "offruto"
+      ],
+      "correct_index": 1,
+      "explanation": "Offrire: offerto."
+    },
+    {
+      "prompt": "La squadra ha ___ la partita. (vincere)",
+      "options": [
+        "vinto",
+        "vincuto",
+        "vinciuto"
+      ],
+      "correct_index": 0,
+      "explanation": "Vincere: vinto."
+    }
+  ]
+}

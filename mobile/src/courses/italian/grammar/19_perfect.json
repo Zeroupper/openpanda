@@ -1,0 +1,276 @@
+{
+  "id": "perfect",
+  "title": "Ho mangiato",
+  "subtitle": "The past: what you did",
+  "level": "a2",
+  "sections": [
+    {
+      "heading": "Avere and -to",
+      "body": "Take the present of \"avere\" and the participle: -are becomes -ato, -ere -uto, -ire -ito. It means both \"I ate\" and \"I have eaten\".",
+      "examples": [
+        {
+          "target": "Ho mangiato una mela.",
+          "known": "I ate an apple."
+        },
+        {
+          "target": "Hai venduto la macchina?",
+          "known": "Did you sell the car?"
+        },
+        {
+          "target": "Abbiamo dormito bene.",
+          "known": "We slept well."
+        }
+      ]
+    },
+    {
+      "heading": "The participle stays the same",
+      "body": "With \"avere\" it always ends in -o, whoever did it.",
+      "examples": [
+        {
+          "target": "Anna ha comprato due libri.",
+          "known": "Anna bought two books."
+        }
+      ]
+    },
+    {
+      "heading": "Not",
+      "body": "\"Non\" goes in front of \"avere\".",
+      "examples": [
+        {
+          "target": "Non ho capito.",
+          "known": "I didn't understand."
+        }
+      ]
+    },
+    {
+      "heading": "Already, yet, never",
+      "body": "These go in the middle.",
+      "examples": [
+        {
+          "target": "Ho già mangiato.",
+          "known": "I've already eaten."
+        },
+        {
+          "target": "Non ho ancora finito.",
+          "known": "I haven't finished yet."
+        },
+        {
+          "target": "Non ho mai visto il mare.",
+          "known": "I've never seen the sea."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "Ieri ___ mangiato una pizza. (I)",
+      "options": [
+        "hai",
+        "ho",
+        "ha"
+      ],
+      "correct_index": 1,
+      "explanation": "Io ho mangiato."
+    },
+    {
+      "prompt": "Ho ___ una mela. (mangiare)",
+      "options": [
+        "mangiata",
+        "mangiato",
+        "mangiuto"
+      ],
+      "correct_index": 1,
+      "explanation": "Verbs in -are take -ato: mangiato."
+    },
+    {
+      "prompt": "Hai ___ la casa? (vendere)",
+      "options": [
+        "venduto",
+        "vendito",
+        "vendato"
+      ],
+      "correct_index": 0,
+      "explanation": "Verbs in -ere take -uto: venduto."
+    },
+    {
+      "prompt": "Abbiamo ___ bene. (dormire)",
+      "options": [
+        "dormuto",
+        "dormito",
+        "dormato"
+      ],
+      "correct_index": 1,
+      "explanation": "Verbs in -ire take -ito: dormito."
+    },
+    {
+      "prompt": "Anna ha ___ due borse. (comprare)",
+      "options": [
+        "comprate",
+        "comprata",
+        "comprato"
+      ],
+      "correct_index": 2,
+      "explanation": "With \"avere\" the participle keeps its -o."
+    },
+    {
+      "prompt": "Voi ___ lavorato ieri?",
+      "options": [
+        "siete",
+        "abbiamo",
+        "avete"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Lavorare\" goes with \"avere\": avete lavorato."
+    },
+    {
+      "prompt": "Marco e Luca ___ giocato a calcio.",
+      "options": [
+        "sono",
+        "ha",
+        "hanno"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Giocare\" goes with \"avere\": hanno giocato."
+    },
+    {
+      "prompt": "___ ho capito.",
+      "options": [
+        "Non",
+        "No",
+        "Niente"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Non\" goes in front of \"avere\"."
+    },
+    {
+      "prompt": "Ho ___ finito. (already)",
+      "options": [
+        "mai",
+        "ancora",
+        "già"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Already\" is \"già\"."
+    },
+    {
+      "prompt": "Non ho ___ finito. (not yet)",
+      "options": [
+        "ancora",
+        "mai",
+        "già"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Not yet\" is \"non ... ancora\"."
+    },
+    {
+      "prompt": "Non ho ___ mangiato sushi. (never)",
+      "options": [
+        "già",
+        "niente",
+        "mai"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Never\" is \"non ... mai\"."
+    },
+    {
+      "prompt": "Sara ___ telefonato a sua madre.",
+      "options": [
+        "è",
+        "ha",
+        "hai"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Telefonare\" goes with \"avere\": ha telefonato."
+    },
+    {
+      "prompt": "Ho ___ le chiavi sul tavolo. (lasciare)",
+      "options": [
+        "lasciato",
+        "lasciuto",
+        "lasciate"
+      ],
+      "correct_index": 0,
+      "explanation": "With \"avere\" the participle keeps its -o."
+    },
+    {
+      "prompt": "Hai ___ la porta? (sentire)",
+      "options": [
+        "sentito",
+        "sentuto",
+        "sentita"
+      ],
+      "correct_index": 0,
+      "explanation": "Verbs in -ire take -ito, and the -o stays: sentito."
+    },
+    {
+      "prompt": "Noi ___ parlato con il medico.",
+      "options": [
+        "avete",
+        "siamo",
+        "abbiamo"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Parlare\" goes with \"avere\": abbiamo parlato."
+    },
+    {
+      "prompt": "I ragazzi hanno ___ la televisione. (guardare)",
+      "options": [
+        "guardata",
+        "guardato",
+        "guardati"
+      ],
+      "correct_index": 1,
+      "explanation": "With \"avere\" the participle keeps its -o."
+    },
+    {
+      "prompt": "Hai ___ i compiti? (finire)",
+      "options": [
+        "finuto",
+        "finito",
+        "finiti"
+      ],
+      "correct_index": 1,
+      "explanation": "Verbs in -ire take -ito, and the -o stays: finito."
+    },
+    {
+      "prompt": "Ho ___ di chiamarti. (dimenticare)",
+      "options": [
+        "dimenticato",
+        "dimentico",
+        "dimenticuto"
+      ],
+      "correct_index": 0,
+      "explanation": "Verbs in -are take -ato: dimenticato."
+    },
+    {
+      "prompt": "Che cosa ___ comprato? (you, one friend)",
+      "options": [
+        "hai",
+        "ha",
+        "sei"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Comprare\" goes with \"avere\": hai comprato."
+    },
+    {
+      "prompt": "Marta non ha ___ la domanda. (capire)",
+      "options": [
+        "capuito",
+        "capito",
+        "capita"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Capire\" has no -isc- here: capito."
+    },
+    {
+      "prompt": "Ieri sera ___ guardato un film. (we)",
+      "options": [
+        "siamo",
+        "abbiamo",
+        "hanno"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Guardare\" goes with \"avere\": abbiamo guardato."
+    }
+  ]
+}

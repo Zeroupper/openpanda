@@ -1,0 +1,262 @@
+{
+  "id": "was_had",
+  "title": "War, hatte, konnte",
+  "subtitle": "The short past",
+  "level": "a2",
+  "sections": [
+    {
+      "heading": "To be and to have",
+      "body": "For \"sein\", \"haben\" and the modal verbs Germans use the short past, also in conversation.\nich war, du warst, er war, wir waren, ihr wart, sie waren\nich hatte, du hattest, er hatte, wir hatten, ihr hattet, sie hatten",
+      "examples": [
+        {
+          "target": "Ich war gestern krank.",
+          "known": "I was ill yesterday."
+        },
+        {
+          "target": "Wir hatten keine Zeit.",
+          "known": "We had no time."
+        }
+      ]
+    },
+    {
+      "heading": "Modal verbs",
+      "body": "They lose the umlaut and get -te: konnte, musste, durfte, wollte, sollte.",
+      "examples": [
+        {
+          "target": "Ich konnte nicht schlafen.",
+          "known": "I couldn't sleep."
+        },
+        {
+          "target": "Er musste arbeiten.",
+          "known": "He had to work."
+        },
+        {
+          "target": "Wir wollten dich anrufen.",
+          "known": "We wanted to call you."
+        }
+      ]
+    },
+    {
+      "heading": "There was",
+      "body": "",
+      "examples": [
+        {
+          "target": "Es gab keinen Kaffee mehr.",
+          "known": "There was no more coffee."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "Ich ___ gestern zu Hause. (sein)",
+      "options": [
+        "war",
+        "warte",
+        "ware"
+      ],
+      "correct_index": 0,
+      "explanation": "Ich war, without an ending."
+    },
+    {
+      "prompt": "Wo ___ du heute Morgen? (sein)",
+      "options": [
+        "warst",
+        "war",
+        "wart"
+      ],
+      "correct_index": 0,
+      "explanation": "Du warst."
+    },
+    {
+      "prompt": "Wir ___ im Urlaub. (sein)",
+      "options": [
+        "wart",
+        "waren",
+        "war"
+      ],
+      "correct_index": 1,
+      "explanation": "Wir waren."
+    },
+    {
+      "prompt": "Das Wetter ___ sehr schön. (sein)",
+      "options": [
+        "wart",
+        "waren",
+        "war"
+      ],
+      "correct_index": 2,
+      "explanation": "One thing: es war."
+    },
+    {
+      "prompt": "Ich ___ keinen Hunger. (haben)",
+      "options": [
+        "hat",
+        "habte",
+        "hatte"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Haben\" becomes \"hatte\"."
+    },
+    {
+      "prompt": "___ ihr viel Arbeit? (haben)",
+      "options": [
+        "Hattet",
+        "Hattest",
+        "Hatten"
+      ],
+      "correct_index": 0,
+      "explanation": "Ihr hattet."
+    },
+    {
+      "prompt": "Als Kind ___ Lisa einen Hund. (haben)",
+      "options": [
+        "hatten",
+        "hatte",
+        "habte"
+      ],
+      "correct_index": 1,
+      "explanation": "Sie (she) hatte."
+    },
+    {
+      "prompt": "Ich ___ gestern nicht kommen. (können)",
+      "options": [
+        "konnte",
+        "kannte",
+        "könnte"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Können\" loses its umlaut: ich konnte."
+    },
+    {
+      "prompt": "Paul ___ gestern arbeiten. (müssen)",
+      "options": [
+        "müsste",
+        "muss",
+        "musste"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Müssen\" loses its umlaut: er musste."
+    },
+    {
+      "prompt": "Wir ___ ins Kino gehen, aber es war zu. (wollen)",
+      "options": [
+        "willten",
+        "woltet",
+        "wollten"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Wollen\" becomes \"wollten\"."
+    },
+    {
+      "prompt": "Als Kind ___ ich nie fernsehen. (dürfen)",
+      "options": [
+        "durfte",
+        "darfte",
+        "dürfte"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Dürfen\" loses its umlaut: ich durfte."
+    },
+    {
+      "prompt": "Gestern ___ die Kinder früh ins Bett gehen. (müssen)",
+      "options": [
+        "müssten",
+        "mussten",
+        "musste"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Müssen\" loses its umlaut: sie mussten."
+    },
+    {
+      "prompt": "Gestern ___ es ein Problem. (geben)",
+      "options": [
+        "gab",
+        "gib",
+        "gebte"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Es gibt\" becomes \"es gab\"."
+    },
+    {
+      "prompt": "Ihr ___ sehr nett zu mir. (sein)",
+      "options": [
+        "waren",
+        "warst",
+        "wart"
+      ],
+      "correct_index": 2,
+      "explanation": "Ihr wart."
+    },
+    {
+      "prompt": "___ du mich gestern anrufen? (wollen)",
+      "options": [
+        "Wollten",
+        "Willst",
+        "Wolltest"
+      ],
+      "correct_index": 2,
+      "explanation": "Du wolltest."
+    },
+    {
+      "prompt": "Ich ___ müde und bin früh ins Bett gegangen.",
+      "options": [
+        "hatte",
+        "war",
+        "hat"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Tired\" is an adjective, so it is \"sein\": ich war müde."
+    },
+    {
+      "prompt": "Er ___ gestern Geburtstag.",
+      "options": [
+        "hatte",
+        "war",
+        "habte"
+      ],
+      "correct_index": 0,
+      "explanation": "You \"have\" your birthday: er hatte Geburtstag."
+    },
+    {
+      "prompt": "Meine Großeltern ___ einen Bauernhof. (haben)",
+      "options": [
+        "hatte",
+        "habten",
+        "hatten"
+      ],
+      "correct_index": 2,
+      "explanation": "They: sie hatten."
+    },
+    {
+      "prompt": "Du ___ mir gestern helfen! (sollen)",
+      "options": [
+        "solltet",
+        "sollst",
+        "solltest"
+      ],
+      "correct_index": 2,
+      "explanation": "Du solltest."
+    },
+    {
+      "prompt": "Früher ___ hier ein Kino. (sein)",
+      "options": [
+        "waren",
+        "gab",
+        "war"
+      ],
+      "correct_index": 2,
+      "explanation": "One cinema: es war."
+    },
+    {
+      "prompt": "Früher ___ Oma gut singen. (können)",
+      "options": [
+        "konntet",
+        "kannte",
+        "konnte"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Können\" loses its umlaut: sie konnte."
+    }
+  ]
+}

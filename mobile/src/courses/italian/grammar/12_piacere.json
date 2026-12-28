@@ -1,0 +1,268 @@
+{
+  "id": "piacere",
+  "title": "Mi piace",
+  "subtitle": "Saying what you like",
+  "level": "a1",
+  "sections": [
+    {
+      "heading": "Things please you",
+      "body": "Italian says \"coffee pleases me\". One thing or a verb takes \"piace\", several things take \"piacciono\".",
+      "examples": [
+        {
+          "target": "Mi piace il caffè.",
+          "known": "I like coffee."
+        },
+        {
+          "target": "Mi piacciono i gatti.",
+          "known": "I like cats."
+        }
+      ]
+    },
+    {
+      "heading": "Who likes it",
+      "body": "mi (me), ti (you), gli (him), le (her, or the polite \"you\"), ci (us), vi (you, several people), gli (them)",
+      "examples": [
+        {
+          "target": "Ti piace la musica?",
+          "known": "Do you like the music?"
+        },
+        {
+          "target": "Ci piace il mare.",
+          "known": "We like the sea."
+        }
+      ]
+    },
+    {
+      "heading": "With a verb",
+      "body": "Then it is always \"piace\".",
+      "examples": [
+        {
+          "target": "Mi piace cucinare.",
+          "known": "I like cooking."
+        }
+      ]
+    },
+    {
+      "heading": "With a name",
+      "body": "Put \"a\" in front of the name.",
+      "examples": [
+        {
+          "target": "A Marco piace il calcio.",
+          "known": "Marco likes football."
+        }
+      ]
+    },
+    {
+      "heading": "No",
+      "body": "\"Non\" goes in front of everything.",
+      "examples": [
+        {
+          "target": "Non mi piace il pesce.",
+          "known": "I don't like fish."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "Mi ___ il cioccolato.",
+      "options": [
+        "piacciono",
+        "piace",
+        "piaccio"
+      ],
+      "correct_index": 1,
+      "explanation": "One thing: piace."
+    },
+    {
+      "prompt": "Mi ___ i cani.",
+      "options": [
+        "piacciono",
+        "piace",
+        "piaccio"
+      ],
+      "correct_index": 0,
+      "explanation": "Several things: piacciono."
+    },
+    {
+      "prompt": "Mi ___ leggere.",
+      "options": [
+        "piaccio",
+        "piacciono",
+        "piace"
+      ],
+      "correct_index": 2,
+      "explanation": "With a verb it is always \"piace\"."
+    },
+    {
+      "prompt": "___ piace la pizza? (you, one friend)",
+      "options": [
+        "Ti",
+        "Tu",
+        "Te"
+      ],
+      "correct_index": 0,
+      "explanation": "\"To you\" is \"ti\"."
+    },
+    {
+      "prompt": "___ piace il mare. (we)",
+      "options": [
+        "Ci",
+        "Noi",
+        "Vi"
+      ],
+      "correct_index": 0,
+      "explanation": "\"To us\" is \"ci\"."
+    },
+    {
+      "prompt": "___ Anna piace ballare.",
+      "options": [
+        "A",
+        "Per",
+        "Di"
+      ],
+      "correct_index": 0,
+      "explanation": "A name takes \"a\": a Anna piace."
+    },
+    {
+      "prompt": "Non ___ piace il pesce. (I)",
+      "options": [
+        "mi",
+        "me",
+        "io"
+      ],
+      "correct_index": 0,
+      "explanation": "\"To me\" is \"mi\": non mi piace."
+    },
+    {
+      "prompt": "Sara è vegetariana. Non ___ piace la carne.",
+      "options": [
+        "lei",
+        "le",
+        "gli"
+      ],
+      "correct_index": 1,
+      "explanation": "\"To her\" is \"le\"."
+    },
+    {
+      "prompt": "Marco è sportivo. ___ piace il calcio.",
+      "options": [
+        "Lui",
+        "Le",
+        "Gli"
+      ],
+      "correct_index": 2,
+      "explanation": "\"To him\" is \"gli\"."
+    },
+    {
+      "prompt": "Ti ___ queste scarpe?",
+      "options": [
+        "piaci",
+        "piacciono",
+        "piace"
+      ],
+      "correct_index": 1,
+      "explanation": "Several things: piacciono."
+    },
+    {
+      "prompt": "A Luca ___ i film italiani.",
+      "options": [
+        "piace",
+        "piaccio",
+        "piacciono"
+      ],
+      "correct_index": 2,
+      "explanation": "The films are several: piacciono."
+    },
+    {
+      "prompt": "Mi piace molto ___ in montagna.",
+      "options": [
+        "camminando",
+        "cammino",
+        "camminare"
+      ],
+      "correct_index": 2,
+      "explanation": "After \"piace\" the verb stays in the infinitive."
+    },
+    {
+      "prompt": "Ragazzi, ___ piace il gelato?",
+      "options": [
+        "ti",
+        "vi",
+        "ci"
+      ],
+      "correct_index": 1,
+      "explanation": "To several people it is \"vi\"."
+    },
+    {
+      "prompt": "___ mi piace il freddo.",
+      "options": [
+        "No",
+        "Non",
+        "Niente"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Non\" goes in front of everything: non mi piace."
+    },
+    {
+      "prompt": "Ci ___ le lingue.",
+      "options": [
+        "piaciamo",
+        "piace",
+        "piacciono"
+      ],
+      "correct_index": 2,
+      "explanation": "Languages are several: piacciono."
+    },
+    {
+      "prompt": "Mi ___ questa canzone.",
+      "options": [
+        "piacciono",
+        "piacere",
+        "piace"
+      ],
+      "correct_index": 2,
+      "explanation": "One song: piace."
+    },
+    {
+      "prompt": "Signora, ___ piace il vino?",
+      "options": [
+        "Ti",
+        "Le",
+        "Gli"
+      ],
+      "correct_index": 1,
+      "explanation": "The polite \"to you\" is \"Le\"."
+    },
+    {
+      "prompt": "Ai bambini ___ giocare.",
+      "options": [
+        "piacciono",
+        "piacere",
+        "piace"
+      ],
+      "correct_index": 2,
+      "explanation": "With a verb it is always \"piace\"."
+    },
+    {
+      "prompt": "A ___ piace il tè, non il caffè. (me, with stress)",
+      "options": [
+        "mi",
+        "io",
+        "me"
+      ],
+      "correct_index": 2,
+      "explanation": "After \"a\" it is \"me\": a me piace."
+    },
+    {
+      "prompt": "Mi piace ___ caffè.",
+      "options": [
+        "del",
+        "un",
+        "il"
+      ],
+      "correct_index": 2,
+      "explanation": "Liking something in general takes the article \"the\": il caffè."
+    }
+  ]
+}

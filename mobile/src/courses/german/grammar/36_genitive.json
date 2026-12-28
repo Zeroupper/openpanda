@@ -1,0 +1,286 @@
+{
+  "id": "genitive",
+  "title": "Das Auto meines Vaters",
+  "subtitle": "Of, whose",
+  "level": "b1",
+  "sections": [
+    {
+      "heading": "Of the",
+      "body": "\"Des\" and \"eines\" for der and das, and the noun gets -s or -es. \"Der\" and \"einer\" for die, and \"der\" for the plural. The noun stays the same.",
+      "examples": [
+        {
+          "target": "das Ende des Films",
+          "known": "the end of the film"
+        },
+        {
+          "target": "das Auto meines Vaters",
+          "known": "my father's car"
+        },
+        {
+          "target": "die Farbe der Tür",
+          "known": "the color of the door"
+        },
+        {
+          "target": "die Namen der Kinder",
+          "known": "the names of the children"
+        }
+      ]
+    },
+    {
+      "heading": "Names",
+      "body": "Just -s, without an apostrophe.",
+      "examples": [
+        {
+          "target": "Annas Bruder",
+          "known": "Anna's brother"
+        }
+      ]
+    },
+    {
+      "heading": "In conversation",
+      "body": "People often say \"von\" and the dative.",
+      "examples": [
+        {
+          "target": "das Auto von meinem Vater",
+          "known": "my father's car"
+        }
+      ]
+    },
+    {
+      "heading": "Small words with the genitive",
+      "body": "wegen (because of), während (during), trotz (in spite of), statt (instead of), innerhalb (within)",
+      "examples": [
+        {
+          "target": "wegen des Wetters",
+          "known": "because of the weather"
+        },
+        {
+          "target": "während der Woche",
+          "known": "during the week"
+        }
+      ]
+    },
+    {
+      "heading": "Adjectives",
+      "body": "After \"des\", \"der\" and \"eines\" they end in -en.",
+      "examples": [
+        {
+          "target": "am Anfang des neuen Jahres",
+          "known": "at the beginning of the new year"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "Das Ende ___ Films war traurig.",
+      "options": [
+        "des",
+        "der",
+        "dem"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Der Film\" gives \"des Films\"."
+    },
+    {
+      "prompt": "Die Farbe ___ Tür gefällt mir.",
+      "options": [
+        "des",
+        "der",
+        "die"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Die Tür\" gives \"der Tür\"."
+    },
+    {
+      "prompt": "Das ist das Auto ___ Vaters. (my)",
+      "options": [
+        "meinem",
+        "meines",
+        "mein"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Der Vater\" gives \"meines Vaters\"."
+    },
+    {
+      "prompt": "Der Name ___ Kindes ist Ben.",
+      "options": [
+        "das",
+        "des",
+        "der"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Das Kind\" gives \"des Kindes\"."
+    },
+    {
+      "prompt": "Wir sind am Ende des ___. (Jahr)",
+      "options": [
+        "Jahr",
+        "Jahres",
+        "Jahren"
+      ],
+      "correct_index": 1,
+      "explanation": "With \"des\" the noun gets -es: des Jahres."
+    },
+    {
+      "prompt": "Das ist ___ Bruder. (Anna)",
+      "options": [
+        "Annas",
+        "der Anna",
+        "Anna's"
+      ],
+      "correct_index": 0,
+      "explanation": "After a name just -s, without an apostrophe."
+    },
+    {
+      "prompt": "Wegen ___ Wetters bleiben wir hier.",
+      "options": [
+        "der",
+        "dem",
+        "des"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Das Wetter\" gives \"wegen des Wetters\"."
+    },
+    {
+      "prompt": "Während ___ Woche habe ich keine Zeit.",
+      "options": [
+        "die",
+        "der",
+        "des"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Die Woche\" gives \"während der Woche\"."
+    },
+    {
+      "prompt": "Die Eltern ___ Kinder warten draußen.",
+      "options": [
+        "der",
+        "des",
+        "den"
+      ],
+      "correct_index": 0,
+      "explanation": "The plural gives \"der Kinder\"."
+    },
+    {
+      "prompt": "Trotz ___ Regens gehen wir raus.",
+      "options": [
+        "der",
+        "des",
+        "dem"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Der Regen\" gives \"trotz des Regens\"."
+    },
+    {
+      "prompt": "Das ist die Wohnung ___ Schwester. (my)",
+      "options": [
+        "meines",
+        "meine",
+        "meiner"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Die Schwester\" gives \"meiner Schwester\"."
+    },
+    {
+      "prompt": "Statt ___ Autos kaufe ich ein Fahrrad. (a)",
+      "options": [
+        "eines",
+        "einer",
+        "einem"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Das Auto\" gives \"statt eines Autos\"."
+    },
+    {
+      "prompt": "Er ist ein Freund von ___ Bruder. (my)",
+      "options": [
+        "meines",
+        "meinen",
+        "meinem"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Von\" takes the dative: von meinem Bruder."
+    },
+    {
+      "prompt": "Der Anfang des ___ Jahres war kalt. (neu)",
+      "options": [
+        "neuer",
+        "neuen",
+        "neues"
+      ],
+      "correct_index": 1,
+      "explanation": "After \"des\" the adjective ends in -en."
+    },
+    {
+      "prompt": "Das Dach des ___ ist rot. (Haus)",
+      "options": [
+        "Hauses",
+        "Häuser",
+        "Haus"
+      ],
+      "correct_index": 0,
+      "explanation": "With \"des\" the noun gets -es: des Hauses."
+    },
+    {
+      "prompt": "___ einer Stunde war alles fertig. (within)",
+      "options": [
+        "Trotz",
+        "Wegen",
+        "Innerhalb"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Within\" is \"innerhalb\"."
+    },
+    {
+      "prompt": "Die Meinung ___ Leute ist mir egal.",
+      "options": [
+        "den",
+        "des",
+        "der"
+      ],
+      "correct_index": 2,
+      "explanation": "The plural gives \"der Leute\"."
+    },
+    {
+      "prompt": "Die Stimme der ___ Frau ist schön. (jung)",
+      "options": [
+        "jungen",
+        "junge",
+        "junger"
+      ],
+      "correct_index": 0,
+      "explanation": "After \"der\" in the genitive the adjective ends in -en."
+    },
+    {
+      "prompt": "___ Mutter kommt aus Polen. (Paul)",
+      "options": [
+        "Paul",
+        "Des Paul",
+        "Pauls"
+      ],
+      "correct_index": 2,
+      "explanation": "After a name just -s, without an apostrophe."
+    },
+    {
+      "prompt": "Die Fenster ___ Hauses sind neu. (our)",
+      "options": [
+        "unseres",
+        "unserem",
+        "unser"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Das Haus\" gives \"unseres Hauses\"."
+    },
+    {
+      "prompt": "___ des Essens sprechen wir nicht. (during)",
+      "options": [
+        "Wegen",
+        "Während",
+        "Statt"
+      ],
+      "correct_index": 1,
+      "explanation": "\"During\" is \"während\"."
+    }
+  ]
+}

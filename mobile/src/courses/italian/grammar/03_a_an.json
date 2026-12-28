@@ -1,0 +1,284 @@
+{
+  "id": "a_an",
+  "title": "Un, uno, una, un'",
+  "subtitle": "\"A\" and \"some\"",
+  "level": "a1",
+  "sections": [
+    {
+      "heading": "\"A\" follows the same rules as \"the\"",
+      "body": "Masculine nouns take \"un\", feminine ones \"una\". Where \"the\" is \"lo\", \"a\" is \"uno\".",
+      "examples": [
+        {
+          "target": "un cane",
+          "known": "a dog"
+        },
+        {
+          "target": "un amico",
+          "known": "a friend (a man)"
+        },
+        {
+          "target": "una sedia",
+          "known": "a chair"
+        },
+        {
+          "target": "uno studente",
+          "known": "a student"
+        }
+      ]
+    },
+    {
+      "heading": "Un'",
+      "body": "Only a feminine noun with a vowel gets the apostrophe.",
+      "examples": [
+        {
+          "target": "un'amica",
+          "known": "a friend (a woman)"
+        },
+        {
+          "target": "un'idea",
+          "known": "an idea"
+        }
+      ]
+    },
+    {
+      "heading": "Some",
+      "body": "\"Dei\", \"degli\" and \"delle\" mean \"some\". For things you don't count it is \"del\", \"dello\", \"della\" or \"dell'\".",
+      "examples": [
+        {
+          "target": "dei libri",
+          "known": "some books"
+        },
+        {
+          "target": "delle mele",
+          "known": "some apples"
+        },
+        {
+          "target": "del pane",
+          "known": "some bread"
+        }
+      ]
+    },
+    {
+      "heading": "Jobs",
+      "body": "You can leave out \"a\" in front of a job.",
+      "examples": [
+        {
+          "target": "Maria è insegnante.",
+          "known": "Maria is a teacher."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "Ho ___ cane.",
+      "options": [
+        "uno",
+        "un",
+        "una"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Cane\" is masculine: un cane."
+    },
+    {
+      "prompt": "Compro ___ camicia.",
+      "options": [
+        "un",
+        "un'",
+        "una"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Camicia\" is feminine: una camicia."
+    },
+    {
+      "prompt": "È ___ studente.",
+      "options": [
+        "una",
+        "uno",
+        "un"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Lo studente\", so \"uno studente\"."
+    },
+    {
+      "prompt": "Ho ___ idea!",
+      "options": [
+        "un'",
+        "uno",
+        "un"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Idea\" is feminine and starts with a vowel: un'idea."
+    },
+    {
+      "prompt": "Marco è ___ amico di Luca.",
+      "options": [
+        "uno",
+        "un'",
+        "un"
+      ],
+      "correct_index": 2,
+      "explanation": "Masculine nouns never get the apostrophe: un amico."
+    },
+    {
+      "prompt": "Anna è ___ amica di Sara.",
+      "options": [
+        "uno",
+        "un'",
+        "un"
+      ],
+      "correct_index": 1,
+      "explanation": "Feminine and a vowel: un'amica."
+    },
+    {
+      "prompt": "Cerco ___ zaino nuovo.",
+      "options": [
+        "un",
+        "uno",
+        "una"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Lo zaino\", so \"uno zaino\"."
+    },
+    {
+      "prompt": "Prendo ___ caffè.",
+      "options": [
+        "uno",
+        "una",
+        "un"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Caffè\" is masculine: un caffè."
+    },
+    {
+      "prompt": "C'è ___ sedia libera?",
+      "options": [
+        "un",
+        "uno",
+        "una"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Sedia\" is feminine: una sedia."
+    },
+    {
+      "prompt": "Mangio ___ arancia.",
+      "options": [
+        "un",
+        "uno",
+        "un'"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Arancia\" is feminine and starts with a vowel: un'arancia."
+    },
+    {
+      "prompt": "È ___ albero alto.",
+      "options": [
+        "uno",
+        "un",
+        "un'"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Albero\" is masculine, so there is no apostrophe: un albero."
+    },
+    {
+      "prompt": "Compro ___ libri.",
+      "options": [
+        "delle",
+        "dei",
+        "degli"
+      ],
+      "correct_index": 1,
+      "explanation": "\"I libri\", so \"dei libri\"."
+    },
+    {
+      "prompt": "Vuoi ___ mele?",
+      "options": [
+        "degli",
+        "delle",
+        "dei"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Le mele\", so \"delle mele\"."
+    },
+    {
+      "prompt": "Vorrei ___ pane.",
+      "options": [
+        "del",
+        "della",
+        "dello"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Il pane\", so \"del pane\"."
+    },
+    {
+      "prompt": "Vorrei ___ acqua.",
+      "options": [
+        "dello",
+        "dell'",
+        "del"
+      ],
+      "correct_index": 1,
+      "explanation": "\"L'acqua\", so \"dell'acqua\"."
+    },
+    {
+      "prompt": "Ho ___ amici a Roma.",
+      "options": [
+        "degli",
+        "delle",
+        "dei"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Gli amici\", so \"degli amici\"."
+    },
+    {
+      "prompt": "È ___ specchio antico.",
+      "options": [
+        "uno",
+        "una",
+        "un"
+      ],
+      "correct_index": 0,
+      "explanation": "Sp- is s and another consonant: uno specchio."
+    },
+    {
+      "prompt": "Abito in ___ città piccola.",
+      "options": [
+        "una",
+        "un",
+        "uno"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Città\" is feminine: una città."
+    },
+    {
+      "prompt": "Ho ___ problema.",
+      "options": [
+        "un",
+        "uno",
+        "una"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Problema\" is masculine: un problema."
+    },
+    {
+      "prompt": "Compro ___ birra.",
+      "options": [
+        "dello",
+        "del",
+        "della"
+      ],
+      "correct_index": 2,
+      "explanation": "\"La birra\", so \"della birra\"."
+    },
+    {
+      "prompt": "Aspetto ___ ora.",
+      "options": [
+        "un'",
+        "uno",
+        "un"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Ora\" is feminine and starts with a vowel: un'ora."
+    }
+  ]
+}

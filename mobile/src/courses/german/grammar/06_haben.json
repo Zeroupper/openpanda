@@ -1,0 +1,276 @@
+{
+  "id": "haben",
+  "title": "Habe, hast, hat",
+  "subtitle": "To have",
+  "level": "a1",
+  "sections": [
+    {
+      "heading": "The forms",
+      "body": "ich habe, du hast, er/sie/es hat, wir haben, ihr habt, sie/Sie haben",
+      "examples": [
+        {
+          "target": "Ich habe zwei Kinder.",
+          "known": "I have two children."
+        },
+        {
+          "target": "Hast du Zeit?",
+          "known": "Do you have time?"
+        }
+      ]
+    },
+    {
+      "heading": "Hunger and thirst",
+      "body": "You \"have\" hunger, thirst and fear. But you \"are\" tired.",
+      "examples": [
+        {
+          "target": "Wir haben Hunger.",
+          "known": "We're hungry."
+        },
+        {
+          "target": "Hast du Durst?",
+          "known": "Are you thirsty?"
+        },
+        {
+          "target": "Ich bin müde.",
+          "known": "I'm tired."
+        }
+      ]
+    },
+    {
+      "heading": "Age is with \"sein\"",
+      "body": "",
+      "examples": [
+        {
+          "target": "Ich bin dreißig Jahre alt.",
+          "known": "I'm thirty years old."
+        }
+      ]
+    },
+    {
+      "heading": "I like doing it",
+      "body": "\"Gern\" after a verb means that you like doing it. \"Gern haben\" is to like somebody.",
+      "examples": [
+        {
+          "target": "Ich koche gern.",
+          "known": "I like cooking."
+        },
+        {
+          "target": "Ich habe dich gern.",
+          "known": "I like you."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "Ich ___ einen Bruder.",
+      "options": [
+        "hat",
+        "habe",
+        "hast"
+      ],
+      "correct_index": 1,
+      "explanation": "Ich habe."
+    },
+    {
+      "prompt": "Du ___ schöne Augen.",
+      "options": [
+        "hast",
+        "habst",
+        "hat"
+      ],
+      "correct_index": 0,
+      "explanation": "Du hast, without the b."
+    },
+    {
+      "prompt": "Sie (she) ___ ein neues Fahrrad.",
+      "options": [
+        "habt",
+        "haben",
+        "hat"
+      ],
+      "correct_index": 2,
+      "explanation": "Sie (she) hat, without the b."
+    },
+    {
+      "prompt": "Wir ___ keine Zeit.",
+      "options": [
+        "haben",
+        "hat",
+        "habt"
+      ],
+      "correct_index": 0,
+      "explanation": "Wir haben."
+    },
+    {
+      "prompt": "Ihr ___ ein schönes Haus.",
+      "options": [
+        "hat",
+        "habt",
+        "haben"
+      ],
+      "correct_index": 1,
+      "explanation": "Ihr habt."
+    },
+    {
+      "prompt": "Meine Nachbarn ___ drei Katzen.",
+      "options": [
+        "habt",
+        "haben",
+        "hat"
+      ],
+      "correct_index": 1,
+      "explanation": "They: sie haben."
+    },
+    {
+      "prompt": "___ Sie eine Frage, Herr Klein?",
+      "options": [
+        "Habt",
+        "Hat",
+        "Haben"
+      ],
+      "correct_index": 2,
+      "explanation": "The polite \"Sie\" takes the form of \"they\": haben."
+    },
+    {
+      "prompt": "Ich ___ Hunger.",
+      "options": [
+        "habe",
+        "mache",
+        "bin"
+      ],
+      "correct_index": 0,
+      "explanation": "You \"have\" hunger: ich habe Hunger."
+    },
+    {
+      "prompt": "Ich ___ müde.",
+      "options": [
+        "bin",
+        "hat",
+        "habe"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Tired\" is an adjective, so it is \"to be\": ich bin müde."
+    },
+    {
+      "prompt": "Lukas ___ zehn Jahre alt.",
+      "options": [
+        "hat",
+        "ist",
+        "macht"
+      ],
+      "correct_index": 1,
+      "explanation": "Age is with \"sein\": er ist zehn Jahre alt."
+    },
+    {
+      "prompt": "___ du Durst?",
+      "options": [
+        "Bist",
+        "Hat",
+        "Hast"
+      ],
+      "correct_index": 2,
+      "explanation": "You \"have\" thirst: hast du Durst?"
+    },
+    {
+      "prompt": "Das Kind ___ Angst.",
+      "options": [
+        "hat",
+        "ist",
+        "haben"
+      ],
+      "correct_index": 0,
+      "explanation": "You \"have\" fear: das Kind hat Angst."
+    },
+    {
+      "prompt": "Das Zimmer ___ zwei Fenster.",
+      "options": [
+        "hat",
+        "ist",
+        "haben"
+      ],
+      "correct_index": 0,
+      "explanation": "One room: es hat."
+    },
+    {
+      "prompt": "Ich lese ___. (I like it)",
+      "options": [
+        "gern",
+        "gut",
+        "viel"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Gern\" after the verb means you like doing it."
+    },
+    {
+      "prompt": "Oma ___ heute Geburtstag.",
+      "options": [
+        "habt",
+        "hat",
+        "ist"
+      ],
+      "correct_index": 1,
+      "explanation": "You \"have\" your birthday: sie hat Geburtstag."
+    },
+    {
+      "prompt": "Mein Vater ___ sechzig.",
+      "options": [
+        "ist",
+        "hat",
+        "haben"
+      ],
+      "correct_index": 0,
+      "explanation": "Age is with \"sein\": er ist sechzig."
+    },
+    {
+      "prompt": "Paul und ich ___ einen Hund.",
+      "options": [
+        "haben",
+        "habe",
+        "habt"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Paul and I\" is \"we\": wir haben."
+    },
+    {
+      "prompt": "___ ihr Geld?",
+      "options": [
+        "Haben",
+        "Hat",
+        "Habt"
+      ],
+      "correct_index": 2,
+      "explanation": "Ihr habt."
+    },
+    {
+      "prompt": "Wir ___ krank.",
+      "options": [
+        "sind",
+        "haben",
+        "hat"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Ill\" is an adjective, so it is \"to be\": wir sind krank."
+    },
+    {
+      "prompt": "Tom ___ recht.",
+      "options": [
+        "ist",
+        "hat",
+        "habt"
+      ],
+      "correct_index": 1,
+      "explanation": "\"To be right\" is \"recht haben\": er hat recht."
+    },
+    {
+      "prompt": "Spielst du ___ Fußball? (do you like it)",
+      "options": [
+        "gut",
+        "gern",
+        "sehr"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Gern\" after the verb means you like doing it."
+    }
+  ]
+}

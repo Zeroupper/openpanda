@@ -1,0 +1,267 @@
+{
+  "id": "essere",
+  "title": "Sono, sei, è",
+  "subtitle": "Who you are: the verb \"essere\"",
+  "level": "a1",
+  "sections": [
+    {
+      "heading": "The persons",
+      "body": "Io (I), tu (you, one person), lui (he), lei (she), noi (we), voi (you, several people), loro (they). \"Lei\" is also the polite \"you\" for one person.",
+      "examples": []
+    },
+    {
+      "heading": "The forms of \"essere\"",
+      "body": "io sono, tu sei, lui/lei è, noi siamo, voi siete, loro sono",
+      "examples": [
+        {
+          "target": "Sono di Londra.",
+          "known": "I'm from London."
+        },
+        {
+          "target": "Tu sei gentile.",
+          "known": "You are kind."
+        },
+        {
+          "target": "Siamo amici.",
+          "known": "We are friends."
+        }
+      ]
+    },
+    {
+      "heading": "Leave out the person",
+      "body": "The verb already shows who it is, so \"io\" and \"tu\" are only for stress.",
+      "examples": [
+        {
+          "target": "Sono stanco.",
+          "known": "I'm tired."
+        },
+        {
+          "target": "È italiana.",
+          "known": "She's Italian."
+        }
+      ]
+    },
+    {
+      "heading": "Mind the accent",
+      "body": "\"È\" with an accent means \"is\". \"E\" without one means \"and\".",
+      "examples": [
+        {
+          "target": "Marco è alto e magro.",
+          "known": "Marco is tall and thin."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "Io ___ inglese.",
+      "options": [
+        "sei",
+        "sono",
+        "è"
+      ],
+      "correct_index": 1,
+      "explanation": "Io sono."
+    },
+    {
+      "prompt": "Tu ___ molto gentile.",
+      "options": [
+        "è",
+        "siete",
+        "sei"
+      ],
+      "correct_index": 2,
+      "explanation": "Tu sei."
+    },
+    {
+      "prompt": "Lucia ___ una dottoressa.",
+      "options": [
+        "è",
+        "sei",
+        "sono"
+      ],
+      "correct_index": 0,
+      "explanation": "Lucia is \"she\": lei è."
+    },
+    {
+      "prompt": "Noi ___ di Roma.",
+      "options": [
+        "sono",
+        "siamo",
+        "siete"
+      ],
+      "correct_index": 1,
+      "explanation": "Noi siamo."
+    },
+    {
+      "prompt": "Voi ___ studenti?",
+      "options": [
+        "siamo",
+        "siete",
+        "sono"
+      ],
+      "correct_index": 1,
+      "explanation": "Voi siete."
+    },
+    {
+      "prompt": "Marco e Anna ___ a casa.",
+      "options": [
+        "siamo",
+        "sono",
+        "è"
+      ],
+      "correct_index": 1,
+      "explanation": "Two people are \"they\": loro sono."
+    },
+    {
+      "prompt": "Il caffè ___ caldo.",
+      "options": [
+        "sono",
+        "è",
+        "e"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Is\" has an accent: è."
+    },
+    {
+      "prompt": "Paolo ___ Lucia sono sposati.",
+      "options": [
+        "e",
+        "o",
+        "è"
+      ],
+      "correct_index": 0,
+      "explanation": "\"And\" has no accent: Paolo e Lucia."
+    },
+    {
+      "prompt": "Di dove ___? (you, one friend)",
+      "options": [
+        "siete",
+        "è",
+        "sei"
+      ],
+      "correct_index": 2,
+      "explanation": "To a friend it is \"tu\": sei."
+    },
+    {
+      "prompt": "Io e Luca ___ amici.",
+      "options": [
+        "siete",
+        "siamo",
+        "sono"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Luca and I\" is \"we\": siamo."
+    },
+    {
+      "prompt": "Tu e Sara ___ sorelle?",
+      "options": [
+        "siamo",
+        "sono",
+        "siete"
+      ],
+      "correct_index": 2,
+      "explanation": "\"You and Sara\" is \"you\" for several: siete."
+    },
+    {
+      "prompt": "Signora, Lei ___ italiana?",
+      "options": [
+        "è",
+        "siete",
+        "sei"
+      ],
+      "correct_index": 0,
+      "explanation": "The polite \"Lei\" takes the form of \"she\": Lei è."
+    },
+    {
+      "prompt": "Le chiavi ___ sul tavolo.",
+      "options": [
+        "siete",
+        "sono",
+        "è"
+      ],
+      "correct_index": 1,
+      "explanation": "The keys are \"they\": sono."
+    },
+    {
+      "prompt": "Oggi ___ lunedì.",
+      "options": [
+        "sono",
+        "sei",
+        "è"
+      ],
+      "correct_index": 2,
+      "explanation": "It is Monday: è lunedì."
+    },
+    {
+      "prompt": "___ stanca, vado a letto. (I)",
+      "options": [
+        "Sono",
+        "È",
+        "Sei"
+      ],
+      "correct_index": 0,
+      "explanation": "\"I am\" is \"sono\". The person can be left out."
+    },
+    {
+      "prompt": "I bambini ___ felici.",
+      "options": [
+        "sono",
+        "siamo",
+        "è"
+      ],
+      "correct_index": 0,
+      "explanation": "The children are \"they\": sono."
+    },
+    {
+      "prompt": "La casa ___ grande.",
+      "options": [
+        "sei",
+        "è",
+        "sono"
+      ],
+      "correct_index": 1,
+      "explanation": "One thing: è."
+    },
+    {
+      "prompt": "___ le tre.",
+      "options": [
+        "È",
+        "Sono",
+        "Siamo"
+      ],
+      "correct_index": 1,
+      "explanation": "From two o'clock on the time is plural: sono le tre."
+    },
+    {
+      "prompt": "___ l'una.",
+      "options": [
+        "Sono",
+        "Sei",
+        "È"
+      ],
+      "correct_index": 2,
+      "explanation": "One o'clock is the only singular one: è l'una."
+    },
+    {
+      "prompt": "Ragazzi, ___ pronti? (you)",
+      "options": [
+        "sei",
+        "siete",
+        "sono"
+      ],
+      "correct_index": 1,
+      "explanation": "To several people it is \"voi\": siete."
+    },
+    {
+      "prompt": "Dove ___ il bagno?",
+      "options": [
+        "è",
+        "sei",
+        "sono"
+      ],
+      "correct_index": 0,
+      "explanation": "One thing: dov'è, or dove è, il bagno."
+    }
+  ]
+}

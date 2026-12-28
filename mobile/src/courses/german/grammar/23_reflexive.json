@@ -1,0 +1,272 @@
+{
+  "id": "reflexive",
+  "title": "Ich freue mich",
+  "subtitle": "Verbs with \"myself\"",
+  "level": "a2",
+  "sections": [
+    {
+      "heading": "The little word",
+      "body": "ich ... mich, du ... dich, er/sie/es ... sich, wir ... uns, ihr ... euch, sie/Sie ... sich",
+      "examples": [
+        {
+          "target": "Ich freue mich.",
+          "known": "I'm glad."
+        },
+        {
+          "target": "Er rasiert sich.",
+          "known": "He's shaving."
+        }
+      ]
+    },
+    {
+      "heading": "Often English has none",
+      "body": "sich beeilen (hurry), sich erinnern (remember), sich fühlen (feel), sich treffen (meet), sich setzen (sit down), sich ausruhen (rest), sich anziehen (get dressed)",
+      "examples": [
+        {
+          "target": "Wir treffen uns um acht.",
+          "known": "We're meeting at eight."
+        },
+        {
+          "target": "Beeil dich!",
+          "known": "Hurry up!"
+        }
+      ]
+    },
+    {
+      "heading": "With a part of the body",
+      "body": "If there is another object, \"mich\" becomes \"mir\" and \"dich\" becomes \"dir\".",
+      "examples": [
+        {
+          "target": "Ich wasche mich.",
+          "known": "I'm washing."
+        },
+        {
+          "target": "Ich wasche mir die Hände.",
+          "known": "I'm washing my hands."
+        }
+      ]
+    },
+    {
+      "heading": "In the past it is \"haben\"",
+      "body": "",
+      "examples": [
+        {
+          "target": "Ich habe mich gefreut.",
+          "known": "I was glad."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "Ich freue ___ auf den Urlaub.",
+      "options": [
+        "mir",
+        "sich",
+        "mich"
+      ],
+      "correct_index": 2,
+      "explanation": "Ich freue mich."
+    },
+    {
+      "prompt": "Beeilst du ___?",
+      "options": [
+        "sich",
+        "dir",
+        "dich"
+      ],
+      "correct_index": 2,
+      "explanation": "Du beeilst dich."
+    },
+    {
+      "prompt": "Paul beeilt ___ jeden Morgen.",
+      "options": [
+        "ihm",
+        "ihn",
+        "sich"
+      ],
+      "correct_index": 2,
+      "explanation": "Er beeilt sich."
+    },
+    {
+      "prompt": "Wir treffen ___ vor dem Kino.",
+      "options": [
+        "sich",
+        "uns",
+        "unser"
+      ],
+      "correct_index": 1,
+      "explanation": "Wir treffen uns."
+    },
+    {
+      "prompt": "Wo trefft ihr ___?",
+      "options": [
+        "sich",
+        "ihr",
+        "euch"
+      ],
+      "correct_index": 2,
+      "explanation": "Ihr trefft euch."
+    },
+    {
+      "prompt": "Die Kinder freuen ___ auf Weihnachten.",
+      "options": [
+        "sich",
+        "sie",
+        "ihnen"
+      ],
+      "correct_index": 0,
+      "explanation": "They: sie freuen sich."
+    },
+    {
+      "prompt": "Setzen Sie ___ bitte!",
+      "options": [
+        "Sie",
+        "sich",
+        "Ihnen"
+      ],
+      "correct_index": 1,
+      "explanation": "The polite \"Sie\" takes \"sich\"."
+    },
+    {
+      "prompt": "Ich wasche ___ die Hände.",
+      "options": [
+        "mir",
+        "sich",
+        "mich"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Die Hände\" is the object, so it is \"mir\"."
+    },
+    {
+      "prompt": "Ich wasche ___.",
+      "options": [
+        "mir",
+        "mein",
+        "mich"
+      ],
+      "correct_index": 2,
+      "explanation": "There is no other object, so it is \"mich\"."
+    },
+    {
+      "prompt": "Putz ___ die Zähne!",
+      "options": [
+        "dich",
+        "dir",
+        "sich"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Die Zähne\" is the object, so it is \"dir\"."
+    },
+    {
+      "prompt": "Lisa fühlt ___ heute nicht gut.",
+      "options": [
+        "ihr",
+        "sich",
+        "sie"
+      ],
+      "correct_index": 1,
+      "explanation": "Sie (she) fühlt sich."
+    },
+    {
+      "prompt": "Ich ___ mich sehr gefreut.",
+      "options": [
+        "war",
+        "bin",
+        "habe"
+      ],
+      "correct_index": 2,
+      "explanation": "In the past these verbs take \"haben\"."
+    },
+    {
+      "prompt": "Erinnerst du ___ an Frau Weber?",
+      "options": [
+        "sich",
+        "dich",
+        "dir"
+      ],
+      "correct_index": 1,
+      "explanation": "Du erinnerst dich."
+    },
+    {
+      "prompt": "Am Sonntag ruhen wir ___ aus.",
+      "options": [
+        "wir",
+        "sich",
+        "uns"
+      ],
+      "correct_index": 2,
+      "explanation": "Wir ruhen uns aus."
+    },
+    {
+      "prompt": "Ich muss ___ beeilen.",
+      "options": [
+        "mir",
+        "mich",
+        "sich"
+      ],
+      "correct_index": 1,
+      "explanation": "It still agrees with \"ich\": ich muss mich beeilen."
+    },
+    {
+      "prompt": "Habt ihr ___ schon entschuldigt?",
+      "options": [
+        "ihr",
+        "sich",
+        "euch"
+      ],
+      "correct_index": 2,
+      "explanation": "Ihr entschuldigt euch."
+    },
+    {
+      "prompt": "Interessierst du ___ für Musik?",
+      "options": [
+        "dich",
+        "sich",
+        "dir"
+      ],
+      "correct_index": 0,
+      "explanation": "Du interessierst dich."
+    },
+    {
+      "prompt": "Kämmst du ___ die Haare?",
+      "options": [
+        "dich",
+        "dir",
+        "sich"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Die Haare\" is the object, so it is \"dir\"."
+    },
+    {
+      "prompt": "Warum ärgerst du ___?",
+      "options": [
+        "dich",
+        "dir",
+        "sich"
+      ],
+      "correct_index": 0,
+      "explanation": "Du ärgerst dich."
+    },
+    {
+      "prompt": "Meine Eltern haben ___ in Paris kennengelernt. (each other)",
+      "options": [
+        "sich",
+        "ihnen",
+        "sie"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Each other\" is also \"sich\"."
+    },
+    {
+      "prompt": "Ich ziehe ___ die Jacke an.",
+      "options": [
+        "mich",
+        "sich",
+        "mir"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Die Jacke\" is the object, so it is \"mir\"."
+    }
+  ]
+}

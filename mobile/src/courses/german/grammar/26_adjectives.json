@@ -1,0 +1,284 @@
+{
+  "id": "adjectives",
+  "title": "Ein roter Rock",
+  "subtitle": "Endings before a noun",
+  "level": "a2",
+  "sections": [
+    {
+      "heading": "After the noun there is no ending",
+      "body": "",
+      "examples": [
+        {
+          "target": "Der Rock ist rot.",
+          "known": "The skirt is red."
+        }
+      ]
+    },
+    {
+      "heading": "After \"der, die, das\"",
+      "body": "The ending is -e for one thing, and -en in the plural.",
+      "examples": [
+        {
+          "target": "der rote Rock, die rote Jacke, das rote Hemd",
+          "known": "the red skirt, jacket, shirt"
+        },
+        {
+          "target": "die roten Schuhe",
+          "known": "the red shoes"
+        }
+      ]
+    },
+    {
+      "heading": "After \"ein\" and \"mein\"",
+      "body": "\"Ein\" does not tell the gender, so the adjective does: -er, -e, -es.",
+      "examples": [
+        {
+          "target": "ein roter Rock",
+          "known": "a red skirt"
+        },
+        {
+          "target": "eine rote Jacke",
+          "known": "a red jacket"
+        },
+        {
+          "target": "ein rotes Hemd",
+          "known": "a red shirt"
+        },
+        {
+          "target": "meine roten Schuhe",
+          "known": "my red shoes"
+        }
+      ]
+    },
+    {
+      "heading": "As the object",
+      "body": "Only the one with \"der\" changes: -en.",
+      "examples": [
+        {
+          "target": "Ich kaufe den roten Rock.",
+          "known": "I'm buying the red skirt."
+        },
+        {
+          "target": "Ich kaufe einen roten Rock.",
+          "known": "I'm buying a red skirt."
+        },
+        {
+          "target": "Ich kaufe ein rotes Hemd.",
+          "known": "I'm buying a red shirt."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "Das ist ein ___ Hund. (groß)",
+      "options": [
+        "großes",
+        "großer",
+        "große"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Ein\" and der Hund: ein großer Hund."
+    },
+    {
+      "prompt": "Das ist eine ___ Stadt. (schön)",
+      "options": [
+        "schöner",
+        "schönes",
+        "schöne"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Eine\" and die Stadt: eine schöne Stadt."
+    },
+    {
+      "prompt": "Das ist ein ___ Buch. (gut)",
+      "options": [
+        "gute",
+        "guter",
+        "gutes"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Ein\" and das Buch: ein gutes Buch."
+    },
+    {
+      "prompt": "Der ___ Mann ist mein Opa. (alt)",
+      "options": [
+        "altes",
+        "alter",
+        "alte"
+      ],
+      "correct_index": 2,
+      "explanation": "After \"der\" it is -e: der alte Mann."
+    },
+    {
+      "prompt": "Das ___ Auto gehört mir. (blau)",
+      "options": [
+        "blaue",
+        "blaues",
+        "blauer"
+      ],
+      "correct_index": 0,
+      "explanation": "After \"das\" it is -e: das blaue Auto."
+    },
+    {
+      "prompt": "Die ___ Kinder spielen draußen. (klein)",
+      "options": [
+        "kleinen",
+        "kleine",
+        "kleiner"
+      ],
+      "correct_index": 0,
+      "explanation": "After \"die\" in the plural it is -en: die kleinen Kinder."
+    },
+    {
+      "prompt": "Der Kaffee ist ___. (heiß)",
+      "options": [
+        "heiße",
+        "heißes",
+        "heiß"
+      ],
+      "correct_index": 2,
+      "explanation": "After the noun there is no ending."
+    },
+    {
+      "prompt": "Ich kaufe einen ___ Mantel. (neu)",
+      "options": [
+        "neuen",
+        "neuer",
+        "neue"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Der Mantel\" is the object: einen neuen Mantel."
+    },
+    {
+      "prompt": "Ich kaufe ein ___ Hemd. (weiß)",
+      "options": [
+        "weißen",
+        "weiße",
+        "weißes"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Das Hemd\" stays the same as an object: ein weißes Hemd."
+    },
+    {
+      "prompt": "Siehst du den ___ Vogel? (gelb)",
+      "options": [
+        "gelbe",
+        "gelber",
+        "gelben"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Der Vogel\" is the object: den gelben Vogel."
+    },
+    {
+      "prompt": "Sie trägt eine ___ Jacke. (rot)",
+      "options": [
+        "rote",
+        "roter",
+        "roten"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Die Jacke\" stays the same as an object: eine rote Jacke."
+    },
+    {
+      "prompt": "Mein ___ Bruder heißt Tim. (klein)",
+      "options": [
+        "kleiner",
+        "kleines",
+        "kleine"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Mein\" works like \"ein\". Der Bruder: mein kleiner Bruder."
+    },
+    {
+      "prompt": "Meine ___ Schuhe sind kaputt. (alt)",
+      "options": [
+        "alten",
+        "alter",
+        "alte"
+      ],
+      "correct_index": 0,
+      "explanation": "After \"meine\" in the plural it is -en: meine alten Schuhe."
+    },
+    {
+      "prompt": "Das ist ein ___ Problem. (klein)",
+      "options": [
+        "kleines",
+        "kleiner",
+        "kleine"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Ein\" and das Problem: ein kleines Problem."
+    },
+    {
+      "prompt": "Wir haben einen ___ Lehrer. (nett)",
+      "options": [
+        "netter",
+        "nette",
+        "netten"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Der Lehrer\" is the object: einen netten Lehrer."
+    },
+    {
+      "prompt": "Die ___ Lampe ist schön. (neu)",
+      "options": [
+        "neuer",
+        "neuen",
+        "neue"
+      ],
+      "correct_index": 2,
+      "explanation": "After \"die\" for one thing it is -e: die neue Lampe."
+    },
+    {
+      "prompt": "Hast du ein ___ Fahrrad? (neu)",
+      "options": [
+        "neuen",
+        "neuer",
+        "neues"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Das Fahrrad\" stays the same as an object: ein neues Fahrrad."
+    },
+    {
+      "prompt": "Der Film war sehr ___. (lang)",
+      "options": [
+        "lang",
+        "langer",
+        "langen"
+      ],
+      "correct_index": 0,
+      "explanation": "After the noun there is no ending."
+    },
+    {
+      "prompt": "Ich mag das ___ Kleid. (grün)",
+      "options": [
+        "grüne",
+        "grünen",
+        "grünes"
+      ],
+      "correct_index": 0,
+      "explanation": "After \"das\" it is -e: das grüne Kleid."
+    },
+    {
+      "prompt": "Er ist ein ___ Freund. (gut)",
+      "options": [
+        "guter",
+        "guten",
+        "gute"
+      ],
+      "correct_index": 0,
+      "explanation": "After \"sein\" there is no object. Der Freund: ein guter Freund."
+    },
+    {
+      "prompt": "Ich esse den ___ Apfel. (rot)",
+      "options": [
+        "roten",
+        "rote",
+        "roter"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Der Apfel\" is the object: den roten Apfel."
+    }
+  ]
+}

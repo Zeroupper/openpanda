@@ -1,0 +1,276 @@
+{
+  "id": "perfect_sein",
+  "title": "Ich bin gegangen",
+  "subtitle": "The past with \"sein\"",
+  "level": "a2",
+  "sections": [
+    {
+      "heading": "Going from one place to another",
+      "body": "Verbs that take you somewhere use \"sein\" instead of \"haben\".",
+      "examples": [
+        {
+          "target": "Ich bin nach Hause gegangen.",
+          "known": "I went home."
+        },
+        {
+          "target": "Wir sind nach Rom geflogen.",
+          "known": "We flew to Rome."
+        },
+        {
+          "target": "Der Zug ist angekommen.",
+          "known": "The train has arrived."
+        }
+      ]
+    },
+    {
+      "heading": "Changing",
+      "body": "So do verbs where somebody or something changes.",
+      "examples": [
+        {
+          "target": "Er ist um sechs aufgestanden.",
+          "known": "He got up at six."
+        },
+        {
+          "target": "Das Baby ist eingeschlafen.",
+          "known": "The baby has fallen asleep."
+        }
+      ]
+    },
+    {
+      "heading": "Three without movement",
+      "body": "bleiben, sein, passieren",
+      "examples": [
+        {
+          "target": "Wir sind zu Hause geblieben.",
+          "known": "We stayed at home."
+        },
+        {
+          "target": "Was ist passiert?",
+          "known": "What happened?"
+        }
+      ]
+    },
+    {
+      "heading": "With an object it is \"haben\"",
+      "body": "",
+      "examples": [
+        {
+          "target": "Ich habe das Auto gefahren.",
+          "known": "I drove the car."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "Ich ___ nach Hause gegangen.",
+      "options": [
+        "bin",
+        "werde",
+        "habe"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Gehen\" takes you somewhere, so it is \"sein\"."
+    },
+    {
+      "prompt": "Wir ___ nach Berlin gefahren.",
+      "options": [
+        "haben",
+        "sind",
+        "seid"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Fahren\" to a place takes \"sein\"."
+    },
+    {
+      "prompt": "Paul ___ gestern viel gearbeitet.",
+      "options": [
+        "wird",
+        "ist",
+        "hat"
+      ],
+      "correct_index": 2,
+      "explanation": "No movement and no change: \"haben\"."
+    },
+    {
+      "prompt": "Der Zug ___ um neun angekommen.",
+      "options": [
+        "ist",
+        "haben",
+        "hat"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Ankommen\" takes you somewhere, so it is \"sein\"."
+    },
+    {
+      "prompt": "Wann ___ du heute aufgestanden?",
+      "options": [
+        "wirst",
+        "hast",
+        "bist"
+      ],
+      "correct_index": 2,
+      "explanation": "Getting up is a change, so it is \"sein\"."
+    },
+    {
+      "prompt": "Lisa ___ einen Film gesehen.",
+      "options": [
+        "ist",
+        "wird",
+        "hat"
+      ],
+      "correct_index": 2,
+      "explanation": "No movement and no change: \"haben\"."
+    },
+    {
+      "prompt": "Das Baby ___ endlich eingeschlafen.",
+      "options": [
+        "haben",
+        "hat",
+        "ist"
+      ],
+      "correct_index": 2,
+      "explanation": "Falling asleep is a change, so it is \"sein\"."
+    },
+    {
+      "prompt": "Ich ___ gut geschlafen.",
+      "options": [
+        "habe",
+        "werde",
+        "bin"
+      ],
+      "correct_index": 0,
+      "explanation": "Sleeping itself is no change: \"haben\"."
+    },
+    {
+      "prompt": "Wir ___ zu Hause geblieben.",
+      "options": [
+        "werden",
+        "haben",
+        "sind"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Bleiben\" is an exception and takes \"sein\"."
+    },
+    {
+      "prompt": "Was ___ passiert?",
+      "options": [
+        "haben",
+        "ist",
+        "hat"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Passieren\" is an exception and takes \"sein\"."
+    },
+    {
+      "prompt": "Oma ist nach Spanien ___. (fliegen)",
+      "options": [
+        "geflohen",
+        "geflogen",
+        "gefliegt"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Fliegen\" becomes \"geflogen\"."
+    },
+    {
+      "prompt": "Ich bin zur Arbeit ___. (laufen)",
+      "options": [
+        "geliefen",
+        "gelauft",
+        "gelaufen"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Laufen\" keeps its vowel: gelaufen."
+    },
+    {
+      "prompt": "Er ist nicht zur Party ___. (kommen)",
+      "options": [
+        "gekommt",
+        "gekamen",
+        "gekommen"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Kommen\" becomes \"gekommen\"."
+    },
+    {
+      "prompt": "Wo bist du gestern ___? (sein)",
+      "options": [
+        "gewar",
+        "gesein",
+        "gewesen"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Sein\" becomes \"gewesen\"."
+    },
+    {
+      "prompt": "Ihr ___ zu spät gekommen.",
+      "options": [
+        "habt",
+        "seid",
+        "sind"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Kommen\" takes you somewhere, so it is \"sein\": ihr seid."
+    },
+    {
+      "prompt": "Mein Opa ___ 1950 in Köln geboren.",
+      "options": [
+        "sind",
+        "hat",
+        "ist"
+      ],
+      "correct_index": 2,
+      "explanation": "\"To be born\" is \"geboren sein\": er ist geboren."
+    },
+    {
+      "prompt": "Der Hund ___ aus dem Haus gelaufen.",
+      "options": [
+        "hat",
+        "ist",
+        "sind"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Laufen\" takes you somewhere, so it is \"sein\"."
+    },
+    {
+      "prompt": "Ich ___ das Fenster geschlossen.",
+      "options": [
+        "bin",
+        "werde",
+        "habe"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Das Fenster\" is an object: \"haben\"."
+    },
+    {
+      "prompt": "Die Katze ist vom Dach ___. (fallen)",
+      "options": [
+        "gefallt",
+        "gefielen",
+        "gefallen"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Fallen\" keeps its vowel: gefallen."
+    },
+    {
+      "prompt": "Du ___ groß geworden!",
+      "options": [
+        "wirst",
+        "hast",
+        "bist"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Werden\" is a change, so it is \"sein\"."
+    },
+    {
+      "prompt": "Wir sind in die Stadt ___. (gehen)",
+      "options": [
+        "gegeht",
+        "gegangen",
+        "gegingen"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Gehen\" becomes \"gegangen\"."
+    }
+  ]
+}

@@ -1,0 +1,266 @@
+{
+  "id": "a_an",
+  "title": "Ein, eine",
+  "subtitle": "\"A\", and \"not a\"",
+  "level": "a1",
+  "sections": [
+    {
+      "heading": "Two forms",
+      "body": "\"A\" is \"ein\" for der and das, and \"eine\" for die.",
+      "examples": [
+        {
+          "target": "ein Mann",
+          "known": "a man"
+        },
+        {
+          "target": "ein Kind",
+          "known": "a child"
+        },
+        {
+          "target": "eine Frau",
+          "known": "a woman"
+        }
+      ]
+    },
+    {
+      "heading": "Several things",
+      "body": "There is no \"a\" in the plural, and no word for \"some\".",
+      "examples": [
+        {
+          "target": "Hier sind Äpfel.",
+          "known": "Here are (some) apples."
+        }
+      ]
+    },
+    {
+      "heading": "Kein",
+      "body": "\"Not a\" and \"no\" are \"kein\" and \"keine\". In the plural it is always \"keine\".",
+      "examples": [
+        {
+          "target": "Das ist kein Problem.",
+          "known": "That's not a problem."
+        },
+        {
+          "target": "Das sind keine Tomaten.",
+          "known": "Those aren't tomatoes."
+        }
+      ]
+    },
+    {
+      "heading": "Jobs and nationalities",
+      "body": "You leave out \"a\".",
+      "examples": [
+        {
+          "target": "Ich bin Lehrer.",
+          "known": "I'm a teacher."
+        },
+        {
+          "target": "Sie ist Ärztin.",
+          "known": "She's a doctor."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "Das ist ___ Tisch.",
+      "options": [
+        "einer",
+        "ein",
+        "eine"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Der Tisch\", so \"ein Tisch\"."
+    },
+    {
+      "prompt": "Das ist ___ Lampe.",
+      "options": [
+        "einer",
+        "ein",
+        "eine"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Die Lampe\", so \"eine Lampe\"."
+    },
+    {
+      "prompt": "Das ist ___ Buch.",
+      "options": [
+        "eine",
+        "eines",
+        "ein"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Das Buch\", so \"ein Buch\"."
+    },
+    {
+      "prompt": "Hier ist ___ Apotheke.",
+      "options": [
+        "einer",
+        "eine",
+        "ein"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Die Apotheke\", so \"eine Apotheke\"."
+    },
+    {
+      "prompt": "___ Kind spielt im Park.",
+      "options": [
+        "Ein",
+        "Einer",
+        "Eine"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Das Kind\", so \"ein Kind\"."
+    },
+    {
+      "prompt": "___ Frau wartet vor der Tür.",
+      "options": [
+        "Ein",
+        "Eine",
+        "Einer"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Die Frau\", so \"eine Frau\"."
+    },
+    {
+      "prompt": "Das ist kein Hund, das ist ___ Katze.",
+      "options": [
+        "eine",
+        "ein",
+        "einer"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Die Katze\", so \"eine Katze\"."
+    },
+    {
+      "prompt": "Das ist ___ Problem. (not a)",
+      "options": [
+        "keine",
+        "nicht",
+        "kein"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Das Problem\", so \"kein Problem\"."
+    },
+    {
+      "prompt": "Das ist ___ gute Idee. (not a)",
+      "options": [
+        "nicht",
+        "kein",
+        "keine"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Die Idee\", so \"keine gute Idee\"."
+    },
+    {
+      "prompt": "Das sind ___ Äpfel, das sind Birnen. (not)",
+      "options": [
+        "kein",
+        "keine",
+        "nein"
+      ],
+      "correct_index": 1,
+      "explanation": "In the plural it is always \"keine\"."
+    },
+    {
+      "prompt": "Hier ist ___ Bahnhof. (no)",
+      "options": [
+        "nicht",
+        "keine",
+        "kein"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Der Bahnhof\", so \"kein Bahnhof\"."
+    },
+    {
+      "prompt": "Ist das ein Restaurant? – Nein, das ist ___ Hotel.",
+      "options": [
+        "einer",
+        "eine",
+        "ein"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Das Hotel\", so \"ein Hotel\"."
+    },
+    {
+      "prompt": "Dort ist ___ Bank.",
+      "options": [
+        "einer",
+        "eine",
+        "ein"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Die Bank\", so \"eine Bank\"."
+    },
+    {
+      "prompt": "Das ist ___ Schlüssel.",
+      "options": [
+        "einer",
+        "eine",
+        "ein"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Der Schlüssel\", so \"ein Schlüssel\"."
+    },
+    {
+      "prompt": "Berlin ist ___ Stadt.",
+      "options": [
+        "ein",
+        "eine",
+        "einer"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Die Stadt\", so \"eine Stadt\"."
+    },
+    {
+      "prompt": "Deutschland ist ___ Land.",
+      "options": [
+        "eine",
+        "einer",
+        "ein"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Das Land\", so \"ein Land\"."
+    },
+    {
+      "prompt": "Hier sind ___ Stühle. (no)",
+      "options": [
+        "keine",
+        "kein",
+        "nicht"
+      ],
+      "correct_index": 0,
+      "explanation": "In the plural it is always \"keine\"."
+    },
+    {
+      "prompt": "___ Vogel sitzt im Baum.",
+      "options": [
+        "Einer",
+        "Eine",
+        "Ein"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Der Vogel\", so \"ein Vogel\"."
+    },
+    {
+      "prompt": "Lisa ist Ärztin. Sie ist ___ Lehrerin. (not a)",
+      "options": [
+        "kein",
+        "nein",
+        "keine"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Die Lehrerin\", so \"keine Lehrerin\"."
+    },
+    {
+      "prompt": "Das ist ___ Mädchen.",
+      "options": [
+        "eine",
+        "einer",
+        "ein"
+      ],
+      "correct_index": 2,
+      "explanation": "Nouns in -chen are neuter: das Mädchen, so \"ein Mädchen\"."
+    }
+  ]
+}

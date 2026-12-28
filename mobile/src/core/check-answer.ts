@@ -36,8 +36,12 @@ export function checkAnswer(
   const answer = bare(typed, language);
   const accepted = simplified.map((s) => bare(s, language));
   if (accepted.includes(answer)) return typed === answer ? "correct" : "almost";
-  if (accepted.some((a, i) => language.answers.alsoRight?.(answer, a, solutions[i]))) {
-    return "correct";
+  const alsoRight = simplified.filter((_, i) =>
+    language.answers.alsoRight?.(answer, accepted[i], solutions[i]),
+  );
+  if (alsoRight.length) {
+    const article = typed.slice(0, typed.length - answer.length);
+    return alsoRight.some((s) => s.startsWith(article)) ? "correct" : "almost";
   }
 
   const folded = fold(answer);

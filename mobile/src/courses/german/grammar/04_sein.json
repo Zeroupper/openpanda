@@ -1,0 +1,261 @@
+{
+  "id": "sein",
+  "title": "Bin, bist, ist",
+  "subtitle": "Who you are: the verb \"sein\"",
+  "level": "a1",
+  "sections": [
+    {
+      "heading": "The persons",
+      "body": "ich (I), du (you, a friend), er (he), sie (she), es (it), wir (we), ihr (you, several friends), sie (they). \"Sie\" with a capital letter is the polite \"you\", for one person or several.",
+      "examples": []
+    },
+    {
+      "heading": "The forms of \"sein\"",
+      "body": "ich bin, du bist, er/sie/es ist, wir sind, ihr seid, sie/Sie sind",
+      "examples": [
+        {
+          "target": "Ich bin müde.",
+          "known": "I'm tired."
+        },
+        {
+          "target": "Du bist nett.",
+          "known": "You are nice."
+        },
+        {
+          "target": "Wir sind Freunde.",
+          "known": "We are friends."
+        },
+        {
+          "target": "Sind Sie Frau Weber?",
+          "known": "Are you Mrs. Weber?"
+        }
+      ]
+    },
+    {
+      "heading": "It has a gender",
+      "body": "German says \"er\" for a thing that is \"der\", and \"sie\" for one that is \"die\".",
+      "examples": [
+        {
+          "target": "Der Tisch ist neu. Er ist schön.",
+          "known": "The table is new. It's beautiful."
+        },
+        {
+          "target": "Die Suppe ist gut. Sie ist heiß.",
+          "known": "The soup is good. It's hot."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "Ich ___ aus England.",
+      "options": [
+        "bist",
+        "bin",
+        "ist"
+      ],
+      "correct_index": 1,
+      "explanation": "Ich bin."
+    },
+    {
+      "prompt": "Du ___ sehr freundlich.",
+      "options": [
+        "bin",
+        "bist",
+        "ist"
+      ],
+      "correct_index": 1,
+      "explanation": "Du bist."
+    },
+    {
+      "prompt": "Lena ___ Ärztin.",
+      "options": [
+        "bist",
+        "sind",
+        "ist"
+      ],
+      "correct_index": 2,
+      "explanation": "Lena is \"she\": sie ist."
+    },
+    {
+      "prompt": "Wir ___ zu Hause.",
+      "options": [
+        "sind",
+        "seid",
+        "ist"
+      ],
+      "correct_index": 0,
+      "explanation": "Wir sind."
+    },
+    {
+      "prompt": "Ihr ___ früh hier.",
+      "options": [
+        "seid",
+        "sind",
+        "bist"
+      ],
+      "correct_index": 0,
+      "explanation": "Ihr seid."
+    },
+    {
+      "prompt": "Max und Lena ___ verheiratet.",
+      "options": [
+        "seid",
+        "sind",
+        "ist"
+      ],
+      "correct_index": 1,
+      "explanation": "Two people are \"they\": sie sind."
+    },
+    {
+      "prompt": "Herr Koch, ___ Sie müde?",
+      "options": [
+        "ist",
+        "seid",
+        "sind"
+      ],
+      "correct_index": 2,
+      "explanation": "The polite \"Sie\" takes the form of \"they\": Sie sind."
+    },
+    {
+      "prompt": "Der Kaffee ___ kalt.",
+      "options": [
+        "ist",
+        "sind",
+        "bist"
+      ],
+      "correct_index": 0,
+      "explanation": "One thing: ist."
+    },
+    {
+      "prompt": "Die Schuhe ___ neu.",
+      "options": [
+        "ist",
+        "seid",
+        "sind"
+      ],
+      "correct_index": 2,
+      "explanation": "The shoes are \"they\": sind."
+    },
+    {
+      "prompt": "Kinder, wo ___ ihr?",
+      "options": [
+        "sind",
+        "seid",
+        "bist"
+      ],
+      "correct_index": 1,
+      "explanation": "Ihr seid."
+    },
+    {
+      "prompt": "Mein Bruder und ich ___ Studenten.",
+      "options": [
+        "sind",
+        "seid",
+        "bin"
+      ],
+      "correct_index": 0,
+      "explanation": "\"My brother and I\" is \"we\": wir sind."
+    },
+    {
+      "prompt": "Du und Paul ___ gute Freunde.",
+      "options": [
+        "bist",
+        "sind",
+        "seid"
+      ],
+      "correct_index": 2,
+      "explanation": "\"You and Paul\" is \"you\" for several: ihr seid."
+    },
+    {
+      "prompt": "Der Film ist gut. ___ ist lustig.",
+      "options": [
+        "Es",
+        "Er",
+        "Sie"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Der Film\" is masculine, so \"it\" is \"er\"."
+    },
+    {
+      "prompt": "Die Lampe ist schön. ___ ist neu.",
+      "options": [
+        "Sie",
+        "Es",
+        "Er"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Die Lampe\" is feminine, so \"it\" is \"sie\"."
+    },
+    {
+      "prompt": "Das Auto ist alt. ___ ist kaputt.",
+      "options": [
+        "Sie",
+        "Er",
+        "Es"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Das Auto\" is neuter, so \"it\" is \"es\"."
+    },
+    {
+      "prompt": "Wo ___ die Kinder?",
+      "options": [
+        "sind",
+        "seid",
+        "ist"
+      ],
+      "correct_index": 0,
+      "explanation": "The children are \"they\": sind."
+    },
+    {
+      "prompt": "Heute ___ Montag.",
+      "options": [
+        "ist",
+        "sind",
+        "bist"
+      ],
+      "correct_index": 0,
+      "explanation": "It is Monday: heute ist Montag."
+    },
+    {
+      "prompt": "___ du krank?",
+      "options": [
+        "Bin",
+        "Bist",
+        "Ist"
+      ],
+      "correct_index": 1,
+      "explanation": "Du bist, and in a question the verb comes first."
+    },
+    {
+      "prompt": "Wie spät ___ es?",
+      "options": [
+        "sind",
+        "bist",
+        "ist"
+      ],
+      "correct_index": 2,
+      "explanation": "\"What time is it?\" is \"Wie spät ist es?\"."
+    },
+    {
+      "prompt": "Der Tisch ist zu groß. ___ ist auch teuer.",
+      "options": [
+        "Es",
+        "Sie",
+        "Er"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Der Tisch\" is masculine, so \"it\" is \"er\"."
+    },
+    {
+      "prompt": "Meine Eltern ___ im Urlaub.",
+      "options": [
+        "seid",
+        "ist",
+        "sind"
+      ],
+      "correct_index": 2,
+      "explanation": "Parents are \"they\": sind."
+    }
+  ]
+}

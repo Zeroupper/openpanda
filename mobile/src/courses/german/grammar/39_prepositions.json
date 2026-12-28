@@ -1,0 +1,272 @@
+{
+  "id": "prepositions",
+  "title": "Warten auf, denken an",
+  "subtitle": "Verbs with a small word",
+  "level": "b1",
+  "sections": [
+    {
+      "heading": "Learn them together",
+      "body": "With the accusative:\nwarten auf (wait for), sich freuen auf (look forward to), sich freuen über (be glad about), denken an (think of), sich erinnern an (remember), sich interessieren für (be interested in), sich kümmern um (take care of), sprechen über (talk about)\nWith the dative:\nAngst haben vor (be afraid of), träumen von (dream of), teilnehmen an (take part in), sich treffen mit (meet)",
+      "examples": [
+        {
+          "target": "Ich warte auf den Bus.",
+          "known": "I'm waiting for the bus."
+        },
+        {
+          "target": "Sie hat Angst vor dem Hund.",
+          "known": "She's afraid of the dog."
+        }
+      ]
+    },
+    {
+      "heading": "For things: da- and wo-",
+      "body": "For a thing, not a person, use \"darauf\", \"daran\", \"davon\". Before a vowel there is an r.",
+      "examples": [
+        {
+          "target": "Ich warte darauf.",
+          "known": "I'm waiting for it."
+        },
+        {
+          "target": "Worauf wartest du?",
+          "known": "What are you waiting for?"
+        }
+      ]
+    },
+    {
+      "heading": "For people",
+      "body": "",
+      "examples": [
+        {
+          "target": "Ich warte auf ihn.",
+          "known": "I'm waiting for him."
+        },
+        {
+          "target": "Auf wen wartest du?",
+          "known": "Who are you waiting for?"
+        }
+      ]
+    },
+    {
+      "heading": "Before a whole sentence",
+      "body": "",
+      "examples": [
+        {
+          "target": "Ich freue mich darauf, dich zu sehen.",
+          "known": "I'm looking forward to seeing you."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "Ich warte ___ den Bus.",
+      "options": [
+        "an",
+        "auf",
+        "für"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Warten\" goes with \"auf\"."
+    },
+    {
+      "prompt": "Er interessiert sich ___ Musik.",
+      "options": [
+        "an",
+        "in",
+        "für"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Sich interessieren\" goes with \"für\"."
+    },
+    {
+      "prompt": "Denkst du oft ___ deine Heimat?",
+      "options": [
+        "auf",
+        "von",
+        "an"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Denken\" goes with \"an\"."
+    },
+    {
+      "prompt": "Ich freue mich ___ den Urlaub im Sommer. (look forward to)",
+      "options": [
+        "auf",
+        "über",
+        "für"
+      ],
+      "correct_index": 0,
+      "explanation": "Something still to come takes \"sich freuen auf\"."
+    },
+    {
+      "prompt": "Danke, ich habe mich sehr ___ das Geschenk gefreut! (I have it now)",
+      "options": [
+        "für",
+        "über",
+        "an"
+      ],
+      "correct_index": 1,
+      "explanation": "Something you already have takes \"sich freuen über\"."
+    },
+    {
+      "prompt": "Sie hat Angst ___ Spinnen.",
+      "options": [
+        "von",
+        "für",
+        "vor"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Angst haben\" goes with \"vor\"."
+    },
+    {
+      "prompt": "Er kümmert sich ___ seine Mutter.",
+      "options": [
+        "um",
+        "für",
+        "an"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Sich kümmern\" goes with \"um\"."
+    },
+    {
+      "prompt": "Ich träume ___ einem Haus am Meer.",
+      "options": [
+        "an",
+        "von",
+        "über"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Träumen\" goes with \"von\"."
+    },
+    {
+      "prompt": "___ wartest du? – Auf den Zug.",
+      "options": [
+        "Wovon",
+        "Worauf",
+        "Wofür"
+      ],
+      "correct_index": 1,
+      "explanation": "You ask for a thing: wo + r + auf."
+    },
+    {
+      "prompt": "___ wartest du? – Auf Lisa.",
+      "options": [
+        "Auf wen",
+        "Worauf",
+        "Auf wem"
+      ],
+      "correct_index": 0,
+      "explanation": "You ask for a person, in the accusative: auf wen."
+    },
+    {
+      "prompt": "Der Urlaub? Ich freue mich schon ___!",
+      "options": [
+        "dafür",
+        "darauf",
+        "daran"
+      ],
+      "correct_index": 1,
+      "explanation": "For a thing it is \"darauf\"."
+    },
+    {
+      "prompt": "Das ist Tim. Ich habe viel ___ gehört.",
+      "options": [
+        "von ihn",
+        "von ihm",
+        "davon"
+      ],
+      "correct_index": 1,
+      "explanation": "For a person: von and the dative, ihm."
+    },
+    {
+      "prompt": "Erinnerst du dich ___ unseren Lehrer?",
+      "options": [
+        "über",
+        "an",
+        "auf"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Sich erinnern\" goes with \"an\"."
+    },
+    {
+      "prompt": "Hast du Angst vor ___ Hund?",
+      "options": [
+        "dem",
+        "den",
+        "der"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Angst haben vor\" takes the dative: vor dem Hund."
+    },
+    {
+      "prompt": "Warte bitte auf ___! (me)",
+      "options": [
+        "ich",
+        "mir",
+        "mich"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Warten auf\" takes the accusative: auf mich."
+    },
+    {
+      "prompt": "Ich nehme ___ einem Kurs teil.",
+      "options": [
+        "an",
+        "auf",
+        "in"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Teilnehmen\" goes with \"an\"."
+    },
+    {
+      "prompt": "___ interessierst du dich? – Für Sport.",
+      "options": [
+        "Worauf",
+        "Woran",
+        "Wofür"
+      ],
+      "correct_index": 2,
+      "explanation": "You ask for a thing: wo + für."
+    },
+    {
+      "prompt": "Wir haben ___ das Problem gesprochen. (about)",
+      "options": [
+        "an",
+        "über",
+        "auf"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Talk about\" is \"sprechen über\"."
+    },
+    {
+      "prompt": "___ denkst du? – An die Prüfung.",
+      "options": [
+        "Wovon",
+        "Woran",
+        "Worauf"
+      ],
+      "correct_index": 1,
+      "explanation": "You ask for a thing: wo + r + an."
+    },
+    {
+      "prompt": "Ich freue mich ___, dich bald zu sehen.",
+      "options": [
+        "dafür",
+        "auf",
+        "darauf"
+      ],
+      "correct_index": 2,
+      "explanation": "Before a whole sentence it is \"darauf\"."
+    },
+    {
+      "prompt": "Das hängt ___ Wetter ab.",
+      "options": [
+        "vom",
+        "am",
+        "beim"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Abhängen\" goes with \"von\": vom Wetter."
+    }
+  ]
+}

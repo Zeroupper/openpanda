@@ -1,0 +1,268 @@
+{
+  "id": "word_order",
+  "title": "Heute gehe ich",
+  "subtitle": "The verb comes second",
+  "level": "a1",
+  "sections": [
+    {
+      "heading": "Second place",
+      "body": "In a statement the verb is always the second part. The first part can be the person, or something else.\nIf something else comes first, the person moves behind the verb.",
+      "examples": [
+        {
+          "target": "Ich gehe heute ins Kino.",
+          "known": "I'm going to the cinema today."
+        },
+        {
+          "target": "Heute gehe ich ins Kino.",
+          "known": "Today I'm going to the cinema."
+        }
+      ]
+    },
+    {
+      "heading": "A part can have several words",
+      "body": "",
+      "examples": [
+        {
+          "target": "Am Montag arbeite ich nicht.",
+          "known": "On Monday I'm not working."
+        },
+        {
+          "target": "Mein kleiner Bruder schläft.",
+          "known": "My little brother is asleep."
+        }
+      ]
+    },
+    {
+      "heading": "These do not count",
+      "body": "und, aber, oder, denn",
+      "examples": [
+        {
+          "target": "Ich bin müde, aber ich arbeite.",
+          "known": "I'm tired but I'm working."
+        }
+      ]
+    },
+    {
+      "heading": "Time before place",
+      "body": "",
+      "examples": [
+        {
+          "target": "Wir fahren morgen nach Berlin.",
+          "known": "We're going to Berlin tomorrow."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "Heute ___ in die Schule.",
+      "options": [
+        "ich gehe",
+        "gehen ich",
+        "gehe ich"
+      ],
+      "correct_index": 2,
+      "explanation": "The verb is second, so the person comes after it."
+    },
+    {
+      "prompt": "Am Abend ___ fern.",
+      "options": [
+        "sieht wir",
+        "sehen wir",
+        "wir sehen"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Am Abend\" is the first part, the verb the second."
+    },
+    {
+      "prompt": "Morgen ___ nach Hamburg.",
+      "options": [
+        "fahrt er",
+        "er fährt",
+        "fährt er"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Morgen\" is the first part, the verb the second."
+    },
+    {
+      "prompt": "Ich bin müde, aber ___ nicht.",
+      "options": [
+        "ich schläft",
+        "schlafe ich",
+        "ich schlafe"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Aber\" does not count, so the order stays normal."
+    },
+    {
+      "prompt": "Um acht Uhr ___ der Film.",
+      "options": [
+        "beginnt",
+        "beginnen",
+        "zu beginnen"
+      ],
+      "correct_index": 0,
+      "explanation": "One film: beginnt. It is the second part."
+    },
+    {
+      "prompt": "Mein kleiner Bruder ___ Fußball.",
+      "options": [
+        "spielst",
+        "spielen",
+        "spielt"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Mein kleiner Bruder\" is one part: er spielt."
+    },
+    {
+      "prompt": "Dann ___ einen Kaffee.",
+      "options": [
+        "trinkt wir",
+        "wir trinken",
+        "trinken wir"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Dann\" is the first part, the verb the second."
+    },
+    {
+      "prompt": "Paul kocht, und ___ den Salat.",
+      "options": [
+        "macht Lisa",
+        "Lisa machen",
+        "Lisa macht"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Und\" does not count, so the order stays normal."
+    },
+    {
+      "prompt": "Ich fahre ___.",
+      "options": [
+        "morgen nach Köln",
+        "Köln nach morgen",
+        "nach morgen Köln"
+      ],
+      "correct_index": 0,
+      "explanation": "Time comes before place."
+    },
+    {
+      "prompt": "Wir gehen ___.",
+      "options": [
+        "heute ins Kino",
+        "Kino ins heute",
+        "ins heute Kino"
+      ],
+      "correct_index": 0,
+      "explanation": "Time comes before place."
+    },
+    {
+      "prompt": "Jetzt ___ ich nach Hause.",
+      "options": [
+        "geht",
+        "gehen",
+        "gehe"
+      ],
+      "correct_index": 2,
+      "explanation": "Ich gehe. \"Jetzt\" is first, the verb second."
+    },
+    {
+      "prompt": "Im Sommer ___ viele Leute ans Meer.",
+      "options": [
+        "fahren",
+        "fahrt",
+        "fährt"
+      ],
+      "correct_index": 0,
+      "explanation": "Many people are \"they\": fahren."
+    },
+    {
+      "prompt": "Manchmal ___ zu Fuß.",
+      "options": [
+        "geht sie",
+        "sie geht",
+        "sie gehen"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Manchmal\" is the first part, the verb the second."
+    },
+    {
+      "prompt": "Leider ___ keine Zeit.",
+      "options": [
+        "habe ich",
+        "hat ich",
+        "ich habe"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Leider\" is the first part, the verb the second."
+    },
+    {
+      "prompt": "Zum Frühstück ___ Brot.",
+      "options": [
+        "esst wir",
+        "wir essen",
+        "essen wir"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Zum Frühstück\" is one part, the verb comes next."
+    },
+    {
+      "prompt": "Er kommt nicht, denn ___ krank.",
+      "options": [
+        "ist er",
+        "er sein",
+        "er ist"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Denn\" does not count, so the order stays normal."
+    },
+    {
+      "prompt": "Vielleicht ___ es morgen.",
+      "options": [
+        "regnet",
+        "zu regnen",
+        "regnen"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Vielleicht\" is first, the verb second: es regnet."
+    },
+    {
+      "prompt": "In Berlin ___ meine Tante.",
+      "options": [
+        "wohnt",
+        "wohnst",
+        "wohnen"
+      ],
+      "correct_index": 0,
+      "explanation": "It is the aunt who lives there: sie wohnt."
+    },
+    {
+      "prompt": "Den Mann ___ nicht.",
+      "options": [
+        "kennt ich",
+        "kenne ich",
+        "ich kenne"
+      ],
+      "correct_index": 1,
+      "explanation": "Even the object can come first. The verb stays second."
+    },
+    {
+      "prompt": "Trinkst du Tee, oder ___ Kaffee?",
+      "options": [
+        "möchtest du",
+        "möchten du",
+        "du möchtest"
+      ],
+      "correct_index": 0,
+      "explanation": "It is a question, so the verb comes first after \"oder\"."
+    },
+    {
+      "prompt": "Nach der Arbeit ___ ich ein.",
+      "options": [
+        "kaufen",
+        "kauft",
+        "kaufe"
+      ],
+      "correct_index": 2,
+      "explanation": "Ich kaufe ein. The verb is second."
+    }
+  ]
+}

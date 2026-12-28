@@ -1,0 +1,266 @@
+{
+  "id": "avere",
+  "title": "Ho, hai, ha",
+  "subtitle": "To have, and to be hungry",
+  "level": "a1",
+  "sections": [
+    {
+      "heading": "The forms",
+      "body": "io ho, tu hai, lui/lei ha, noi abbiamo, voi avete, loro hanno. You never hear the h.",
+      "examples": [
+        {
+          "target": "Ho due figli.",
+          "known": "I have two children."
+        },
+        {
+          "target": "Hai tempo?",
+          "known": "Do you have time?"
+        }
+      ]
+    },
+    {
+      "heading": "Age, hunger, thirst",
+      "body": "Italian \"has\" years, hunger, thirst, cold, heat, fear and sleep.",
+      "examples": [
+        {
+          "target": "Ho vent'anni.",
+          "known": "I'm twenty."
+        },
+        {
+          "target": "Abbiamo fame.",
+          "known": "We're hungry."
+        },
+        {
+          "target": "Hai freddo?",
+          "known": "Are you cold?"
+        }
+      ]
+    },
+    {
+      "heading": "To need, to feel like",
+      "body": "\"Avere bisogno di\" is to need, \"avere voglia di\" is to feel like.",
+      "examples": [
+        {
+          "target": "Ho bisogno di aiuto.",
+          "known": "I need help."
+        },
+        {
+          "target": "Ho voglia di un gelato.",
+          "known": "I feel like an ice cream."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "Io ___ una macchina rossa.",
+      "options": [
+        "ho",
+        "ha",
+        "hai"
+      ],
+      "correct_index": 0,
+      "explanation": "Io ho."
+    },
+    {
+      "prompt": "Tu ___ un fratello?",
+      "options": [
+        "hai",
+        "ho",
+        "ha"
+      ],
+      "correct_index": 0,
+      "explanation": "Tu hai."
+    },
+    {
+      "prompt": "Carla ___ gli occhi verdi.",
+      "options": [
+        "hanno",
+        "hai",
+        "ha"
+      ],
+      "correct_index": 2,
+      "explanation": "Lei ha."
+    },
+    {
+      "prompt": "Noi ___ una casa piccola.",
+      "options": [
+        "avete",
+        "hanno",
+        "abbiamo"
+      ],
+      "correct_index": 2,
+      "explanation": "Noi abbiamo."
+    },
+    {
+      "prompt": "Voi ___ i biglietti?",
+      "options": [
+        "abbiamo",
+        "hanno",
+        "avete"
+      ],
+      "correct_index": 2,
+      "explanation": "Voi avete."
+    },
+    {
+      "prompt": "I miei genitori ___ un cane.",
+      "options": [
+        "ha",
+        "hanno",
+        "avete"
+      ],
+      "correct_index": 1,
+      "explanation": "Loro hanno."
+    },
+    {
+      "prompt": "Mia figlia ___ sei anni.",
+      "options": [
+        "è",
+        "ha",
+        "hanno"
+      ],
+      "correct_index": 1,
+      "explanation": "Italian \"has\" years: ha sei anni."
+    },
+    {
+      "prompt": "Io ___ fame.",
+      "options": [
+        "sono",
+        "sto",
+        "ho"
+      ],
+      "correct_index": 2,
+      "explanation": "Hunger is something you have: ho fame."
+    },
+    {
+      "prompt": "___ sete? (you, one friend)",
+      "options": [
+        "Hai",
+        "Sei",
+        "Ha"
+      ],
+      "correct_index": 0,
+      "explanation": "Thirst is something you have: hai sete."
+    },
+    {
+      "prompt": "Quanti anni ___? (you, one friend)",
+      "options": [
+        "sei",
+        "hai",
+        "ha"
+      ],
+      "correct_index": 1,
+      "explanation": "Italian \"has\" years: quanti anni hai?"
+    },
+    {
+      "prompt": "Il bambino ___ paura del cane.",
+      "options": [
+        "ha",
+        "sta",
+        "è"
+      ],
+      "correct_index": 0,
+      "explanation": "Fear is something you have: ha paura."
+    },
+    {
+      "prompt": "Noi ___ stanchi.",
+      "options": [
+        "abbiamo",
+        "avete",
+        "siamo"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Tired\" is an adjective, so it is \"to be\": siamo stanchi."
+    },
+    {
+      "prompt": "Loro ___ freddo.",
+      "options": [
+        "hanno",
+        "sono",
+        "stanno"
+      ],
+      "correct_index": 0,
+      "explanation": "People \"have\" cold: hanno freddo."
+    },
+    {
+      "prompt": "Ho bisogno ___ una penna.",
+      "options": [
+        "per",
+        "di",
+        "a"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Avere bisogno\" goes with \"di\"."
+    },
+    {
+      "prompt": "Ho voglia ___ dormire.",
+      "options": [
+        "a",
+        "di",
+        "per"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Avere voglia\" goes with \"di\"."
+    },
+    {
+      "prompt": "Marco ___ trent'anni.",
+      "options": [
+        "hanno",
+        "ha",
+        "è"
+      ],
+      "correct_index": 1,
+      "explanation": "Italian \"has\" years: ha trent'anni."
+    },
+    {
+      "prompt": "Io ___ sonno, vado a letto.",
+      "options": [
+        "sono",
+        "faccio",
+        "ho"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Sonno\" is something you have: ho sonno."
+    },
+    {
+      "prompt": "Voi ___ ragione.",
+      "options": [
+        "siete",
+        "state",
+        "avete"
+      ],
+      "correct_index": 2,
+      "explanation": "\"To be right\" is \"avere ragione\": avete ragione."
+    },
+    {
+      "prompt": "Giulia ___ alta.",
+      "options": [
+        "ha",
+        "è",
+        "hai"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Tall\" is an adjective, so it is \"to be\": è alta."
+    },
+    {
+      "prompt": "Tu e Marco ___ fretta?",
+      "options": [
+        "abbiamo",
+        "avete",
+        "siete"
+      ],
+      "correct_index": 1,
+      "explanation": "\"To be in a hurry\" is \"avere fretta\": avete fretta."
+    },
+    {
+      "prompt": "Gli studenti ___ molti libri.",
+      "options": [
+        "ha",
+        "sono",
+        "hanno"
+      ],
+      "correct_index": 2,
+      "explanation": "They have: hanno."
+    }
+  ]
+}

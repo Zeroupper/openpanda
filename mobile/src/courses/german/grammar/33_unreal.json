@@ -1,0 +1,278 @@
+{
+  "id": "unreal",
+  "title": "Wenn ich reich wäre",
+  "subtitle": "If things were different",
+  "level": "b1",
+  "sections": [
+    {
+      "heading": "Both parts take the \"would\" form",
+      "body": "",
+      "examples": [
+        {
+          "target": "Wenn ich Zeit hätte, würde ich kommen.",
+          "known": "If I had time, I would come."
+        },
+        {
+          "target": "Wenn ich reich wäre, würde ich reisen.",
+          "known": "If I were rich, I would travel."
+        }
+      ]
+    },
+    {
+      "heading": "Leave out \"wenn\"",
+      "body": "Then the verb comes first.",
+      "examples": [
+        {
+          "target": "Hätte ich Zeit, würde ich kommen.",
+          "known": "If I had time, I would come."
+        }
+      ]
+    },
+    {
+      "heading": "Wishes",
+      "body": "With \"doch\" or \"nur\".",
+      "examples": [
+        {
+          "target": "Wenn ich doch mehr Zeit hätte!",
+          "known": "If only I had more time!"
+        }
+      ]
+    },
+    {
+      "heading": "In the past",
+      "body": "\"Hätte\" or \"wäre\" and the second form of the verb. English \"would have\" is not translated word by word.",
+      "examples": [
+        {
+          "target": "Wenn ich das gewusst hätte, wäre ich gekommen.",
+          "known": "If I had known, I would have come."
+        },
+        {
+          "target": "Ich hätte dir geholfen.",
+          "known": "I would have helped you."
+        }
+      ]
+    },
+    {
+      "heading": "Real things stay normal",
+      "body": "",
+      "examples": [
+        {
+          "target": "Wenn ich Zeit habe, komme ich.",
+          "known": "If I have time, I'll come."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "Wenn ich Zeit ___, würde ich kommen. (but I have none)",
+      "options": [
+        "hätte",
+        "habe",
+        "hatte"
+      ],
+      "correct_index": 0,
+      "explanation": "It is not so: \"hätte\", with ä."
+    },
+    {
+      "prompt": "Wenn ich reich ___, würde ich reisen.",
+      "options": [
+        "wäre",
+        "bin",
+        "wären"
+      ],
+      "correct_index": 0,
+      "explanation": "It is not so: \"wäre\"."
+    },
+    {
+      "prompt": "Wenn es nicht regnen würde, ___ spazieren gehen.",
+      "options": [
+        "würden wir",
+        "werden wir",
+        "wir würden"
+      ],
+      "correct_index": 0,
+      "explanation": "After the comma the verb comes first."
+    },
+    {
+      "prompt": "Wenn ich Zeit habe, ___ ich dich morgen.",
+      "options": [
+        "besuchte",
+        "besucht",
+        "besuche"
+      ],
+      "correct_index": 2,
+      "explanation": "It is possible, so everything stays normal."
+    },
+    {
+      "prompt": "___ ich mehr Geld, würde ich ein Haus kaufen. (but I have not)",
+      "options": [
+        "Hätte",
+        "Habe",
+        "Wenn"
+      ],
+      "correct_index": 0,
+      "explanation": "Without \"wenn\" the verb comes first: hätte ich."
+    },
+    {
+      "prompt": "Wenn ich du ___, würde ich warten.",
+      "options": [
+        "bin",
+        "wäre",
+        "würde"
+      ],
+      "correct_index": 1,
+      "explanation": "\"If I were you\" is \"wenn ich du wäre\"."
+    },
+    {
+      "prompt": "Wenn ich das ___ hätte, wäre ich gekommen.",
+      "options": [
+        "wissen",
+        "wusste",
+        "gewusst"
+      ],
+      "correct_index": 2,
+      "explanation": "In the past it is \"hätte\" and the second form: gewusst."
+    },
+    {
+      "prompt": "Ich ___ dir geholfen, aber du hast nichts gesagt.",
+      "options": [
+        "würde",
+        "hätte",
+        "wäre"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Would have\" is \"hätte\" and the second form."
+    },
+    {
+      "prompt": "Wenn du gefragt hättest, ___ ich mitgekommen.",
+      "options": [
+        "wäre",
+        "hätte",
+        "würde"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Mitkommen\" takes \"sein\" in the past: wäre."
+    },
+    {
+      "prompt": "Wenn ich doch fliegen ___!",
+      "options": [
+        "kann",
+        "konnte",
+        "könnte"
+      ],
+      "correct_index": 2,
+      "explanation": "It is a wish: \"könnte\", with ö."
+    },
+    {
+      "prompt": "Was würdest du machen, wenn du im Lotto ___?",
+      "options": [
+        "gewinnen wirst",
+        "gewonnen hast",
+        "gewinnen würdest"
+      ],
+      "correct_index": 2,
+      "explanation": "It is not so, and both parts take the \"would\" form."
+    },
+    {
+      "prompt": "Wenn ich nicht krank wäre, ___ ich arbeiten.",
+      "options": [
+        "würde",
+        "hätte",
+        "würden"
+      ],
+      "correct_index": 0,
+      "explanation": "With another verb \"would\" is \"würde\"."
+    },
+    {
+      "prompt": "Wenn das Wetter besser wäre, ___ wir draußen sitzen.",
+      "options": [
+        "kannten",
+        "könnten",
+        "konnten"
+      ],
+      "correct_index": 1,
+      "explanation": "\"We could\" is \"könnten\", with ö."
+    },
+    {
+      "prompt": "Wenn Paul hier wäre, ___ er eine Lösung.",
+      "options": [
+        "hätte",
+        "habe",
+        "hatte"
+      ],
+      "correct_index": 0,
+      "explanation": "\"He would have\" is \"hätte\", with ä."
+    },
+    {
+      "prompt": "Wir wären pünktlich ___, wenn der Bus gefahren wäre.",
+      "options": [
+        "gekommen",
+        "kommen",
+        "kamen"
+      ],
+      "correct_index": 0,
+      "explanation": "In the past it is \"wäre\" and the second form: gekommen."
+    },
+    {
+      "prompt": "Wenn ich Zeit ___ hätte, hätte ich gekocht.",
+      "options": [
+        "hatte",
+        "gehabt",
+        "haben"
+      ],
+      "correct_index": 1,
+      "explanation": "In the past it is \"hätte\" and the second form: gehabt."
+    },
+    {
+      "prompt": "Wenn ihr mehr üben würdet, ___ ihr besser.",
+      "options": [
+        "seid",
+        "wart",
+        "wärt"
+      ],
+      "correct_index": 2,
+      "explanation": "\"You would be\" is \"wärt\"."
+    },
+    {
+      "prompt": "Wenn du Hilfe ___, ruf mich an! (it may happen)",
+      "options": [
+        "brauchen",
+        "brauchst",
+        "gebraucht"
+      ],
+      "correct_index": 1,
+      "explanation": "It is possible, so everything stays normal."
+    },
+    {
+      "prompt": "___ du doch hier! (I wish)",
+      "options": [
+        "Wärst",
+        "Warst",
+        "Bist"
+      ],
+      "correct_index": 0,
+      "explanation": "It is a wish: \"wärst\", with ä."
+    },
+    {
+      "prompt": "Ohne dich ___ ich das nie geschafft.",
+      "options": [
+        "hätte",
+        "würde",
+        "wäre"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Would have\" is \"hätte\" and the second form."
+    },
+    {
+      "prompt": "Er ___ fast eingeschlafen. (but he did not)",
+      "options": [
+        "würde",
+        "wäre",
+        "hätte"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Einschlafen\" takes \"sein\" in the past: wäre."
+    }
+  ]
+}

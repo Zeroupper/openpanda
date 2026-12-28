@@ -1,0 +1,266 @@
+{
+  "id": "present_are",
+  "title": "Parlo, parli, parla",
+  "subtitle": "Verbs in -are",
+  "level": "a1",
+  "sections": [
+    {
+      "heading": "One ending per person",
+      "body": "Take off -are and add: -o, -i, -a, -iamo, -ate, -ano.",
+      "examples": [
+        {
+          "target": "io parlo, tu parli, lui/lei parla",
+          "known": "I speak, you speak, he/she speaks"
+        },
+        {
+          "target": "noi parliamo, voi parlate, loro parlano",
+          "known": "we speak, you speak, they speak"
+        }
+      ]
+    },
+    {
+      "heading": "Also \"am speaking\"",
+      "body": "\"Parlo\" means both \"I speak\" and \"I'm speaking\".",
+      "examples": [
+        {
+          "target": "Lavoro in banca.",
+          "known": "I work at a bank."
+        },
+        {
+          "target": "Aspetto l'autobus.",
+          "known": "I'm waiting for the bus."
+        }
+      ]
+    },
+    {
+      "heading": "Small spelling changes",
+      "body": "Verbs in -care and -gare get an h before -i, to keep the hard sound. Verbs in -iare have only one i.",
+      "examples": [
+        {
+          "target": "tu giochi, noi giochiamo",
+          "known": "you play, we play"
+        },
+        {
+          "target": "tu paghi",
+          "known": "you pay"
+        },
+        {
+          "target": "tu mangi",
+          "known": "you eat"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "Io ___ italiano. (parlare)",
+      "options": [
+        "parli",
+        "parla",
+        "parlo"
+      ],
+      "correct_index": 2,
+      "explanation": "Io takes -o: parlo."
+    },
+    {
+      "prompt": "Tu ___ bene. (cantare)",
+      "options": [
+        "canti",
+        "canta",
+        "canto"
+      ],
+      "correct_index": 0,
+      "explanation": "Tu takes -i: canti."
+    },
+    {
+      "prompt": "Maria ___ in un ufficio. (lavorare)",
+      "options": [
+        "lavora",
+        "lavori",
+        "lavoro"
+      ],
+      "correct_index": 0,
+      "explanation": "Lei takes -a: lavora."
+    },
+    {
+      "prompt": "Noi ___ a Milano. (abitare)",
+      "options": [
+        "abitano",
+        "abitiamo",
+        "abitate"
+      ],
+      "correct_index": 1,
+      "explanation": "Noi takes -iamo: abitiamo."
+    },
+    {
+      "prompt": "Voi ___ la televisione? (guardare)",
+      "options": [
+        "guardiamo",
+        "guardano",
+        "guardate"
+      ],
+      "correct_index": 2,
+      "explanation": "Voi takes -ate: guardate."
+    },
+    {
+      "prompt": "I ragazzi ___ la musica. (ascoltare)",
+      "options": [
+        "ascoltate",
+        "ascolta",
+        "ascoltano"
+      ],
+      "correct_index": 2,
+      "explanation": "Loro takes -ano: ascoltano."
+    },
+    {
+      "prompt": "Tu ___ a tennis? (giocare)",
+      "options": [
+        "gioca",
+        "giochi",
+        "gioci"
+      ],
+      "correct_index": 1,
+      "explanation": "The h keeps the hard sound: giochi."
+    },
+    {
+      "prompt": "Tu ___ il conto? (pagare)",
+      "options": [
+        "pagi",
+        "paghi",
+        "paga"
+      ],
+      "correct_index": 1,
+      "explanation": "The h keeps the hard sound: paghi."
+    },
+    {
+      "prompt": "Tu ___ la carne? (mangiare)",
+      "options": [
+        "mangii",
+        "mangi",
+        "mangia"
+      ],
+      "correct_index": 1,
+      "explanation": "There is only one i: mangi."
+    },
+    {
+      "prompt": "Io ___ il treno. (aspettare)",
+      "options": [
+        "aspetti",
+        "aspetta",
+        "aspetto"
+      ],
+      "correct_index": 2,
+      "explanation": "Io takes -o: aspetto."
+    },
+    {
+      "prompt": "Loro ___ molto. (viaggiare)",
+      "options": [
+        "viaggiamo",
+        "viaggia",
+        "viaggiano"
+      ],
+      "correct_index": 2,
+      "explanation": "Loro takes -ano: viaggiano."
+    },
+    {
+      "prompt": "Mia madre ___ la cena. (preparare)",
+      "options": [
+        "prepara",
+        "prepari",
+        "preparano"
+      ],
+      "correct_index": 0,
+      "explanation": "\"My mother\" is \"she\": prepara."
+    },
+    {
+      "prompt": "Quando ___ a casa? (tornare, you, one friend)",
+      "options": [
+        "torni",
+        "torna",
+        "tornate"
+      ],
+      "correct_index": 0,
+      "explanation": "Tu takes -i: torni."
+    },
+    {
+      "prompt": "Noi ___ una pizza. (mangiare)",
+      "options": [
+        "mangiamo",
+        "mangiate",
+        "mangiano"
+      ],
+      "correct_index": 0,
+      "explanation": "Noi takes -iamo, with one i: mangiamo."
+    },
+    {
+      "prompt": "Signore, Lei ___ inglese? (parlare)",
+      "options": [
+        "parli",
+        "parla",
+        "parlate"
+      ],
+      "correct_index": 1,
+      "explanation": "The polite \"Lei\" takes the form of \"she\": parla."
+    },
+    {
+      "prompt": "Io e Paolo ___ insieme. (studiare)",
+      "options": [
+        "studiate",
+        "studiano",
+        "studiamo"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Paolo and I\" is \"we\": studiamo."
+    },
+    {
+      "prompt": "Marco ___ sua sorella. (chiamare)",
+      "options": [
+        "chiamano",
+        "chiama",
+        "chiamo"
+      ],
+      "correct_index": 1,
+      "explanation": "Lui takes -a: chiama."
+    },
+    {
+      "prompt": "Voi ___ il pane? (comprare)",
+      "options": [
+        "comprate",
+        "comprano",
+        "compriamo"
+      ],
+      "correct_index": 0,
+      "explanation": "Voi takes -ate: comprate."
+    },
+    {
+      "prompt": "La lezione ___ alle nove. (cominciare)",
+      "options": [
+        "cominciano",
+        "cominci",
+        "comincia"
+      ],
+      "correct_index": 2,
+      "explanation": "One lesson: comincia."
+    },
+    {
+      "prompt": "Che cosa ___? (cercare, you, one friend)",
+      "options": [
+        "cerchi",
+        "cerca",
+        "cerci"
+      ],
+      "correct_index": 0,
+      "explanation": "The h keeps the hard sound: cerchi."
+    },
+    {
+      "prompt": "Noi ___ le chiavi. (cercare)",
+      "options": [
+        "cercate",
+        "cerchiamo",
+        "cerciamo"
+      ],
+      "correct_index": 1,
+      "explanation": "The h is also needed before -iamo: cerchiamo."
+    }
+  ]
+}

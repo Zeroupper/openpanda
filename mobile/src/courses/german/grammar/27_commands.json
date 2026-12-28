@@ -1,0 +1,286 @@
+{
+  "id": "commands",
+  "title": "Komm! Kommen Sie!",
+  "subtitle": "Telling people what to do",
+  "level": "a2",
+  "sections": [
+    {
+      "heading": "To a friend",
+      "body": "Take the \"du\" form without \"du\" and without -st.\nA changed vowel stays (nimm, iss, gib, lies), but not the one with an umlaut: fahr, schlaf, lauf.",
+      "examples": [
+        {
+          "target": "Komm!",
+          "known": "Come!"
+        },
+        {
+          "target": "Nimm den Bus!",
+          "known": "Take the bus!"
+        },
+        {
+          "target": "Ruf mich an!",
+          "known": "Call me!"
+        }
+      ]
+    },
+    {
+      "heading": "To several friends",
+      "body": "The same as the \"ihr\" form.",
+      "examples": [
+        {
+          "target": "Kommt!",
+          "known": "Come!"
+        },
+        {
+          "target": "Seid leise!",
+          "known": "Be quiet!"
+        }
+      ]
+    },
+    {
+      "heading": "Polite",
+      "body": "The verb and \"Sie\".",
+      "examples": [
+        {
+          "target": "Kommen Sie bitte!",
+          "known": "Please come!"
+        },
+        {
+          "target": "Nehmen Sie Platz!",
+          "known": "Take a seat!"
+        }
+      ]
+    },
+    {
+      "heading": "To be",
+      "body": "sei! seid! seien Sie!",
+      "examples": [
+        {
+          "target": "Sei vorsichtig!",
+          "known": "Be careful!"
+        }
+      ]
+    },
+    {
+      "heading": "Let's",
+      "body": "",
+      "examples": [
+        {
+          "target": "Gehen wir!",
+          "known": "Let's go!"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "___ bitte her, Paul! (kommen)",
+      "options": [
+        "Kommen",
+        "Kommst",
+        "Komm"
+      ],
+      "correct_index": 2,
+      "explanation": "To a friend: \"du kommst\" without -st."
+    },
+    {
+      "prompt": "___ Sie bitte Platz! (nehmen)",
+      "options": [
+        "Nehmt",
+        "Nehmen",
+        "Nimm"
+      ],
+      "correct_index": 1,
+      "explanation": "Polite: the verb in -en and \"Sie\"."
+    },
+    {
+      "prompt": "Tim, ___ dein Brot! (essen)",
+      "options": [
+        "iss",
+        "isst",
+        "ess"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Du isst\" gives \"iss\", with the changed vowel."
+    },
+    {
+      "prompt": "___ nicht so schnell, Papa! (fahren)",
+      "options": [
+        "Fähr",
+        "Fahr",
+        "Fährst"
+      ],
+      "correct_index": 1,
+      "explanation": "The umlaut goes away: fahr!"
+    },
+    {
+      "prompt": "Kinder, ___ bitte leise! (sein)",
+      "options": [
+        "seid",
+        "sind",
+        "sei"
+      ],
+      "correct_index": 0,
+      "explanation": "To several friends it is \"seid\"."
+    },
+    {
+      "prompt": "Lisa, ___ vorsichtig! (sein)",
+      "options": [
+        "sei",
+        "bist",
+        "seid"
+      ],
+      "correct_index": 0,
+      "explanation": "To a friend it is \"sei\"."
+    },
+    {
+      "prompt": "___ mir bitte das Salz, Mama! (geben)",
+      "options": [
+        "Gibst",
+        "Gib",
+        "Geb"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Du gibst\" gives \"gib\", with the changed vowel."
+    },
+    {
+      "prompt": "Max und Lena, ___ eure Zimmer auf! (räumen)",
+      "options": [
+        "räumt",
+        "räumen",
+        "räum"
+      ],
+      "correct_index": 0,
+      "explanation": "To several friends it is the \"ihr\" form: räumt."
+    },
+    {
+      "prompt": "Herr Koch, ___ Sie hier! (warten)",
+      "options": [
+        "warten",
+        "wartet",
+        "warte"
+      ],
+      "correct_index": 0,
+      "explanation": "Polite: the verb in -en and \"Sie\"."
+    },
+    {
+      "prompt": "Ruf mich morgen ___! (phone me)",
+      "options": [
+        "auf",
+        "ein",
+        "an"
+      ],
+      "correct_index": 2,
+      "explanation": "The first part of \"anrufen\" goes to the end."
+    },
+    {
+      "prompt": "___ den Text, Anna! (lesen)",
+      "options": [
+        "Liest",
+        "Les",
+        "Lies"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Du liest\" gives \"lies\", with the changed vowel."
+    },
+    {
+      "prompt": "___ dich, wir sind spät! (beeilen, to a friend)",
+      "options": [
+        "Beeil",
+        "Beeilst",
+        "Beeilen"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Du beeilst dich\" without -st: beeil dich!"
+    },
+    {
+      "prompt": "___ keine Angst, Tim! (haben)",
+      "options": [
+        "Haben",
+        "Hab",
+        "Hast"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Haben\" gives \"hab\": hab keine Angst!"
+    },
+    {
+      "prompt": "___ wir ins Kino! (gehen)",
+      "options": [
+        "Geh",
+        "Geht",
+        "Gehen"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Let's go\" is \"gehen wir\"."
+    },
+    {
+      "prompt": "Kinder, ___ eure Hausaufgaben! (machen)",
+      "options": [
+        "machen",
+        "mach",
+        "macht"
+      ],
+      "correct_index": 2,
+      "explanation": "To several friends it is the \"ihr\" form: macht."
+    },
+    {
+      "prompt": "___ mir, Paul! (helfen)",
+      "options": [
+        "Hilf",
+        "Hilfst",
+        "Helf"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Du hilfst\" gives \"hilf\", with the changed vowel."
+    },
+    {
+      "prompt": "___ gut, mein Schatz! (schlafen)",
+      "options": [
+        "Schläf",
+        "Schlaf",
+        "Schläfst"
+      ],
+      "correct_index": 1,
+      "explanation": "The umlaut goes away: schlaf!"
+    },
+    {
+      "prompt": "Frau Weber, ___ Sie bitte leise! (sein)",
+      "options": [
+        "seid",
+        "seien",
+        "sind"
+      ],
+      "correct_index": 1,
+      "explanation": "The polite command of \"sein\" is \"seien Sie\"."
+    },
+    {
+      "prompt": "___ nicht, Mama! (weinen)",
+      "options": [
+        "Weinen",
+        "Weinst",
+        "Wein"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Du weinst\" without -st: wein nicht!"
+    },
+    {
+      "prompt": "___ Sie bitte das Formular aus! (füllen)",
+      "options": [
+        "Füll",
+        "Füllt",
+        "Füllen"
+      ],
+      "correct_index": 2,
+      "explanation": "Polite: the verb in -en and \"Sie\"."
+    },
+    {
+      "prompt": "Tim, ___ deine Jacke mit! (nehmen)",
+      "options": [
+        "nimmst",
+        "nehm",
+        "nimm"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Du nimmst\" gives \"nimm\", with the changed vowel."
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 import { differences } from "../src/core/task";
 import { checkAnswer } from "../src/core/check-answer";
-import { danish, english, hungarian } from "../src/languages";
+import { danish, english, german, hungarian } from "../src/languages";
 
 const hu = (input: string, ...solutions: string[]) => checkAnswer(input, solutions, hungarian);
 const en = (input: string, ...solutions: string[]) => checkAnswer(input, solutions, english);
@@ -48,6 +48,16 @@ test("Danish: the article may be left out, but not be wrong", () => {
   expect(da("et hund", "en hund")).toBe("almost");
   expect(da("at spise", "at spise")).toBe("correct");
   expect(da("aeble", "et æble")).toBe("correct");
+});
+
+test("German: without ß and umlauts on the keyboard", () => {
+  const de = (input: string, ...solutions: string[]) => checkAnswer(input, solutions, german);
+  expect(de("die strasse", "die Straße")).toBe("correct");
+  expect(de("schoen", "schön")).toBe("correct");
+  expect(de("schon", "schön")).toBe("almost");
+  expect(de("die Tuer", "die Tür")).toBe("correct");
+  expect(de("das Tuer", "die Tür")).toBe("almost");
+  expect(de("neu", "neu")).toBe("correct");
 });
 
 test("one slip is almost right, unless it makes another word", () => {

@@ -1,0 +1,278 @@
+{
+  "id": "reflexive",
+  "title": "Mi alzo",
+  "subtitle": "Verbs with \"myself\"",
+  "level": "a2",
+  "sections": [
+    {
+      "heading": "The extra word",
+      "body": "mi, ti, si, ci, vi, si. It says that you do it to yourself, and it goes in front of the verb.",
+      "examples": [
+        {
+          "target": "Mi alzo alle sette.",
+          "known": "I get up at seven."
+        },
+        {
+          "target": "Come ti chiami?",
+          "known": "What's your name?"
+        },
+        {
+          "target": "Marco si lava.",
+          "known": "Marco washes himself."
+        }
+      ]
+    },
+    {
+      "heading": "Everyday verbs",
+      "body": "alzarsi (get up), svegliarsi (wake up), vestirsi (get dressed), sedersi (sit down), chiamarsi (be called), sentirsi (feel), addormentarsi (fall asleep)",
+      "examples": [
+        {
+          "target": "I bambini si addormentano presto.",
+          "known": "The children fall asleep early."
+        }
+      ]
+    },
+    {
+      "heading": "After another verb",
+      "body": "It hangs on to the infinitive, which loses its -e, or goes in front of both.",
+      "examples": [
+        {
+          "target": "Devo alzarmi. / Mi devo alzare.",
+          "known": "I have to get up."
+        }
+      ]
+    },
+    {
+      "heading": "\"The\" hands, not \"my\" hands",
+      "body": "",
+      "examples": [
+        {
+          "target": "Mi lavo le mani.",
+          "known": "I wash my hands."
+        }
+      ]
+    },
+    {
+      "heading": "Each other",
+      "body": "",
+      "examples": [
+        {
+          "target": "Ci vediamo domani.",
+          "known": "We'll see each other tomorrow."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "Io ___ alzo alle sei. (alzarsi)",
+      "options": [
+        "ti",
+        "si",
+        "mi"
+      ],
+      "correct_index": 2,
+      "explanation": "Io goes with \"mi\"."
+    },
+    {
+      "prompt": "Tu ___ svegli presto? (svegliarsi)",
+      "options": [
+        "mi",
+        "ti",
+        "si"
+      ],
+      "correct_index": 1,
+      "explanation": "Tu goes with \"ti\"."
+    },
+    {
+      "prompt": "Mia sorella ___ chiama Elena. (chiamarsi)",
+      "options": [
+        "la",
+        "ti",
+        "si"
+      ],
+      "correct_index": 2,
+      "explanation": "She goes with \"si\"."
+    },
+    {
+      "prompt": "Noi ___ vestiamo. (vestirsi)",
+      "options": [
+        "si",
+        "ci",
+        "vi"
+      ],
+      "correct_index": 1,
+      "explanation": "Noi goes with \"ci\"."
+    },
+    {
+      "prompt": "Voi ___ annoiate? (annoiarsi)",
+      "options": [
+        "vi",
+        "si",
+        "ci"
+      ],
+      "correct_index": 0,
+      "explanation": "Voi goes with \"vi\"."
+    },
+    {
+      "prompt": "I bambini ___ lavano. (lavarsi)",
+      "options": [
+        "ci",
+        "li",
+        "si"
+      ],
+      "correct_index": 2,
+      "explanation": "They go with \"si\"."
+    },
+    {
+      "prompt": "Devo ___ presto. (alzarsi)",
+      "options": [
+        "alzomi",
+        "alzarmi",
+        "alzarsi"
+      ],
+      "correct_index": 1,
+      "explanation": "After \"devo\", \"mi\" hangs on to the infinitive: alzarmi."
+    },
+    {
+      "prompt": "Mi lavo ___ mani.",
+      "options": [
+        "mie",
+        "le",
+        "i"
+      ],
+      "correct_index": 1,
+      "explanation": "With \"mi lavo\" the hands take only the article: le mani."
+    },
+    {
+      "prompt": "Come ___ chiama tuo padre? (chiamarsi)",
+      "options": [
+        "mi",
+        "ti",
+        "si"
+      ],
+      "correct_index": 2,
+      "explanation": "He goes with \"si\"."
+    },
+    {
+      "prompt": "Lui ___ sente male. (sentirsi)",
+      "options": [
+        "si",
+        "lo",
+        "ti"
+      ],
+      "correct_index": 0,
+      "explanation": "He goes with \"si\"."
+    },
+    {
+      "prompt": "Io mi ___ alle undici. (addormentarsi)",
+      "options": [
+        "addormenta",
+        "addormento",
+        "addormenti"
+      ],
+      "correct_index": 1,
+      "explanation": "Io takes -o: mi addormento."
+    },
+    {
+      "prompt": "Noi ci ___ alle nove. (vedersi)",
+      "options": [
+        "vedete",
+        "vedono",
+        "vediamo"
+      ],
+      "correct_index": 2,
+      "explanation": "Noi takes -iamo: ci vediamo."
+    },
+    {
+      "prompt": "Paolo si ___ la giacca. (mettersi)",
+      "options": [
+        "mette",
+        "metti",
+        "metta"
+      ],
+      "correct_index": 0,
+      "explanation": "He takes -e: si mette."
+    },
+    {
+      "prompt": "Vuoi ___? (sedersi)",
+      "options": [
+        "sedersi",
+        "siediti",
+        "sederti"
+      ],
+      "correct_index": 2,
+      "explanation": "You, one friend: \"ti\" hangs on to the infinitive."
+    },
+    {
+      "prompt": "___ alzo sempre tardi. (I)",
+      "options": [
+        "Io",
+        "Mi",
+        "Me"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Myself\" in front of the verb is \"mi\"."
+    },
+    {
+      "prompt": "La domenica Anna non ___ trucca. (truccarsi)",
+      "options": [
+        "ti",
+        "se",
+        "si"
+      ],
+      "correct_index": 2,
+      "explanation": "She goes with \"si\", also after \"non\"."
+    },
+    {
+      "prompt": "Marco e Giulia ___ sposano in maggio. (sposarsi)",
+      "options": [
+        "si",
+        "ci",
+        "vi"
+      ],
+      "correct_index": 0,
+      "explanation": "They go with \"si\"."
+    },
+    {
+      "prompt": "Ragazzi, come ___ sentite? (sentirsi)",
+      "options": [
+        "ci",
+        "vi",
+        "ti"
+      ],
+      "correct_index": 1,
+      "explanation": "Voi goes with \"vi\"."
+    },
+    {
+      "prompt": "Non ___ preoccupo. (preoccuparsi)",
+      "options": [
+        "ti",
+        "si",
+        "mi"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Preoccupo\" is \"I\", so \"mi\"."
+    },
+    {
+      "prompt": "Io e mia moglie ___ svegliamo alle sette. (svegliarsi)",
+      "options": [
+        "ci",
+        "vi",
+        "si"
+      ],
+      "correct_index": 0,
+      "explanation": "\"My wife and I\" is \"we\": ci."
+    },
+    {
+      "prompt": "Mi metto ___ cappotto.",
+      "options": [
+        "il",
+        "lo",
+        "mio"
+      ],
+      "correct_index": 0,
+      "explanation": "Clothes take only the article: il cappotto."
+    }
+  ]
+}

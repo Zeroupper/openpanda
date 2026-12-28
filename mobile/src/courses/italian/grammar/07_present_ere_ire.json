@@ -1,0 +1,262 @@
+{
+  "id": "present_ere_ire",
+  "title": "Leggo, dormo",
+  "subtitle": "Verbs in -ere and -ire",
+  "level": "a1",
+  "sections": [
+    {
+      "heading": "Almost the same endings",
+      "body": "Verbs in -ere: -o, -i, -e, -iamo, -ete, -ono. Verbs in -ire: the same, but \"voi\" gets -ite.",
+      "examples": [
+        {
+          "target": "leggo, leggi, legge, leggiamo, leggete, leggono",
+          "known": "I read, you read ..."
+        },
+        {
+          "target": "dormo, dormi, dorme, dormiamo, dormite, dormono",
+          "known": "I sleep, you sleep ..."
+        }
+      ]
+    },
+    {
+      "heading": "Verbs like \"finire\"",
+      "body": "Many verbs in -ire put -isc- before the ending, but not with \"noi\" and \"voi\": finire, capire, preferire, pulire.",
+      "examples": [
+        {
+          "target": "capisco, capisci, capisce, capiamo, capite, capiscono",
+          "known": "I understand, you understand ..."
+        },
+        {
+          "target": "Non capisco.",
+          "known": "I don't understand."
+        }
+      ]
+    },
+    {
+      "heading": "In a sentence",
+      "body": "",
+      "examples": [
+        {
+          "target": "Prendo un caffè.",
+          "known": "I'm having a coffee."
+        },
+        {
+          "target": "Il treno parte alle otto.",
+          "known": "The train leaves at eight."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "Io ___ un libro. (leggere)",
+      "options": [
+        "leggi",
+        "leggo",
+        "legge"
+      ],
+      "correct_index": 1,
+      "explanation": "Io takes -o: leggo."
+    },
+    {
+      "prompt": "Luca ___ una lettera. (scrivere)",
+      "options": [
+        "scriva",
+        "scrivi",
+        "scrive"
+      ],
+      "correct_index": 2,
+      "explanation": "He, with a verb in -ere, takes -e: scrive."
+    },
+    {
+      "prompt": "Noi ___ il treno. (prendere)",
+      "options": [
+        "prendono",
+        "prendete",
+        "prendiamo"
+      ],
+      "correct_index": 2,
+      "explanation": "Noi takes -iamo: prendiamo."
+    },
+    {
+      "prompt": "Voi ___ molta acqua? (prendere)",
+      "options": [
+        "prendate",
+        "prendite",
+        "prendete"
+      ],
+      "correct_index": 2,
+      "explanation": "Voi, with a verb in -ere, takes -ete: prendete."
+    },
+    {
+      "prompt": "Voi ___ bene? (dormire)",
+      "options": [
+        "dormite",
+        "dormate",
+        "dormete"
+      ],
+      "correct_index": 0,
+      "explanation": "Voi, with a verb in -ire, takes -ite: dormite."
+    },
+    {
+      "prompt": "I bambini ___ molto. (dormire)",
+      "options": [
+        "dorme",
+        "dormano",
+        "dormono"
+      ],
+      "correct_index": 2,
+      "explanation": "Loro takes -ono: dormono."
+    },
+    {
+      "prompt": "Il treno ___ alle sette. (partire)",
+      "options": [
+        "parte",
+        "partisce",
+        "parta"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Partire\" has no -isc-: parte."
+    },
+    {
+      "prompt": "Io non ___. (capire)",
+      "options": [
+        "capisco",
+        "capio",
+        "capo"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Capire\" takes -isc-: capisco."
+    },
+    {
+      "prompt": "Tu ___ il tedesco? (capire)",
+      "options": [
+        "capisci",
+        "capi",
+        "capisce"
+      ],
+      "correct_index": 0,
+      "explanation": "Tu, with -isc-: capisci."
+    },
+    {
+      "prompt": "Noi ___ tutto. (capire)",
+      "options": [
+        "capisciamo",
+        "capiamo",
+        "capite"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Noi\" has no -isc-: capiamo."
+    },
+    {
+      "prompt": "La lezione ___ alle dieci. (finire)",
+      "options": [
+        "finisci",
+        "finisce",
+        "fine"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Finire\" takes -isc-: finisce."
+    },
+    {
+      "prompt": "Loro ___ il tè. (preferire)",
+      "options": [
+        "preferono",
+        "preferiscono",
+        "preferisce"
+      ],
+      "correct_index": 1,
+      "explanation": "Loro, with -isc-: preferiscono."
+    },
+    {
+      "prompt": "Io ___ la cucina. (pulire)",
+      "options": [
+        "pulo",
+        "pulisco",
+        "pulisce"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Pulire\" takes -isc-: pulisco."
+    },
+    {
+      "prompt": "Tu ___ a Roma? (vivere)",
+      "options": [
+        "vive",
+        "vivi",
+        "viva"
+      ],
+      "correct_index": 1,
+      "explanation": "Tu takes -i: vivi."
+    },
+    {
+      "prompt": "Anna ___ la porta. (aprire)",
+      "options": [
+        "aprisce",
+        "apre",
+        "apra"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Aprire\" has no -isc-: apre."
+    },
+    {
+      "prompt": "Noi ___ la finestra. (chiudere)",
+      "options": [
+        "chiudete",
+        "chiudono",
+        "chiudiamo"
+      ],
+      "correct_index": 2,
+      "explanation": "Noi takes -iamo: chiudiamo."
+    },
+    {
+      "prompt": "I negozi ___ alle nove. (aprire)",
+      "options": [
+        "apriscono",
+        "aprano",
+        "aprono"
+      ],
+      "correct_index": 2,
+      "explanation": "Loro takes -ono, and there is no -isc-: aprono."
+    },
+    {
+      "prompt": "Voi ___ il lavoro alle cinque? (finire)",
+      "options": [
+        "finiscite",
+        "finite",
+        "finete"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Voi\" has no -isc-: finite."
+    },
+    {
+      "prompt": "Marta ___ la macchina. (vendere)",
+      "options": [
+        "venda",
+        "vendono",
+        "vende"
+      ],
+      "correct_index": 2,
+      "explanation": "She, with a verb in -ere, takes -e: vende."
+    },
+    {
+      "prompt": "Tu ___ il giornale? (leggere)",
+      "options": [
+        "legge",
+        "legghi",
+        "leggi"
+      ],
+      "correct_index": 2,
+      "explanation": "Tu takes -i: leggi."
+    },
+    {
+      "prompt": "Loro ___ una pizza. (prendere)",
+      "options": [
+        "prendano",
+        "prendono",
+        "prende"
+      ],
+      "correct_index": 1,
+      "explanation": "Loro takes -ono: prendono."
+    }
+  ]
+}

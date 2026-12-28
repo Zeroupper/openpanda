@@ -1,0 +1,286 @@
+{
+  "id": "places",
+  "title": "A Roma, in Italia, dal medico",
+  "subtitle": "In, at and to",
+  "level": "a1",
+  "sections": [
+    {
+      "heading": "Cities and countries",
+      "body": "The same word means \"in\" and \"to\". Cities take \"a\", countries take \"in\".",
+      "examples": [
+        {
+          "target": "Vivo a Roma.",
+          "known": "I live in Rome."
+        },
+        {
+          "target": "Vado in Italia.",
+          "known": "I'm going to Italy."
+        }
+      ]
+    },
+    {
+      "heading": "Fixed phrases",
+      "body": "a casa, a scuola, a letto, a teatro\nin ufficio, in banca, in centro, in montagna, in vacanza, in cucina",
+      "examples": [
+        {
+          "target": "Sono a casa.",
+          "known": "I'm at home."
+        },
+        {
+          "target": "Lavoro in banca.",
+          "known": "I work at a bank."
+        }
+      ]
+    },
+    {
+      "heading": "Going to a person",
+      "body": "\"Da\" with a person or a job means \"to\" or \"at\" their place.",
+      "examples": [
+        {
+          "target": "Vado dal medico.",
+          "known": "I'm going to the doctor's."
+        },
+        {
+          "target": "Mangiamo da Lucia.",
+          "known": "We eat at Lucia's."
+        }
+      ]
+    },
+    {
+      "heading": "Where from",
+      "body": "\"Essere di\" tells where you are from, \"venire da\" where you come from.",
+      "examples": [
+        {
+          "target": "Sono di Londra.",
+          "known": "I'm from London."
+        },
+        {
+          "target": "Vengo da Londra.",
+          "known": "I come from London."
+        }
+      ]
+    },
+    {
+      "heading": "Going by",
+      "body": "",
+      "examples": [
+        {
+          "target": "in treno, in macchina, a piedi",
+          "known": "by train, by car, on foot"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "Abito ___ Milano.",
+      "options": [
+        "in",
+        "da",
+        "a"
+      ],
+      "correct_index": 2,
+      "explanation": "Cities take \"a\": a Milano."
+    },
+    {
+      "prompt": "Vivo ___ Italia.",
+      "options": [
+        "di",
+        "in",
+        "a"
+      ],
+      "correct_index": 1,
+      "explanation": "Countries take \"in\": in Italia."
+    },
+    {
+      "prompt": "Domani vado ___ Parigi.",
+      "options": [
+        "a",
+        "in",
+        "di"
+      ],
+      "correct_index": 0,
+      "explanation": "\"To\" a city is also \"a\": a Parigi."
+    },
+    {
+      "prompt": "Andiamo ___ Francia.",
+      "options": [
+        "a",
+        "in",
+        "di"
+      ],
+      "correct_index": 1,
+      "explanation": "\"To\" a country is also \"in\": in Francia."
+    },
+    {
+      "prompt": "Sono ___ casa.",
+      "options": [
+        "a",
+        "di",
+        "da"
+      ],
+      "correct_index": 0,
+      "explanation": "\"At home\" is \"a casa\"."
+    },
+    {
+      "prompt": "I bambini vanno ___ scuola.",
+      "options": [
+        "da",
+        "a",
+        "di"
+      ],
+      "correct_index": 1,
+      "explanation": "\"To school\" is \"a scuola\"."
+    },
+    {
+      "prompt": "Lavoro ___ ufficio.",
+      "options": [
+        "in",
+        "da",
+        "a"
+      ],
+      "correct_index": 0,
+      "explanation": "\"At the office\" is \"in ufficio\"."
+    },
+    {
+      "prompt": "Vado ___ Marco stasera. (to his place)",
+      "options": [
+        "da",
+        "in",
+        "a"
+      ],
+      "correct_index": 0,
+      "explanation": "To a person's place is \"da\"."
+    },
+    {
+      "prompt": "Devo andare ___ medico.",
+      "options": [
+        "nel",
+        "dal",
+        "al"
+      ],
+      "correct_index": 1,
+      "explanation": "To a person's place is \"da\", and da + il is \"dal\"."
+    },
+    {
+      "prompt": "Sono ___ Londra. (I'm from)",
+      "options": [
+        "da",
+        "a",
+        "di"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Essere\" takes \"di\": sono di Londra."
+    },
+    {
+      "prompt": "Vengo ___ Spagna. (from)",
+      "options": [
+        "in",
+        "di",
+        "dalla"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Venire\" takes \"da\", and countries keep their article: dalla Spagna."
+    },
+    {
+      "prompt": "Vado al lavoro ___ treno.",
+      "options": [
+        "a",
+        "in",
+        "con"
+      ],
+      "correct_index": 1,
+      "explanation": "\"By train\" is \"in treno\"."
+    },
+    {
+      "prompt": "Vengo a scuola ___ piedi.",
+      "options": [
+        "in",
+        "con",
+        "a"
+      ],
+      "correct_index": 2,
+      "explanation": "\"On foot\" is \"a piedi\"."
+    },
+    {
+      "prompt": "Mia madre è ___ cucina.",
+      "options": [
+        "da",
+        "a",
+        "in"
+      ],
+      "correct_index": 2,
+      "explanation": "\"In the kitchen\" is \"in cucina\"."
+    },
+    {
+      "prompt": "D'estate andiamo ___ montagna.",
+      "options": [
+        "a",
+        "in",
+        "di"
+      ],
+      "correct_index": 1,
+      "explanation": "\"To the mountains\" is \"in montagna\"."
+    },
+    {
+      "prompt": "È tardi, vado ___ letto.",
+      "options": [
+        "da",
+        "a",
+        "in"
+      ],
+      "correct_index": 1,
+      "explanation": "\"To bed\" is \"a letto\"."
+    },
+    {
+      "prompt": "Ceniamo ___ Lucia. (at her place)",
+      "options": [
+        "in",
+        "da",
+        "a"
+      ],
+      "correct_index": 1,
+      "explanation": "At a person's place is \"da\"."
+    },
+    {
+      "prompt": "Mio fratello studia ___ Bologna.",
+      "options": [
+        "in",
+        "di",
+        "a"
+      ],
+      "correct_index": 2,
+      "explanation": "Cities take \"a\": a Bologna."
+    },
+    {
+      "prompt": "Andiamo ___ macchina o in autobus?",
+      "options": [
+        "con",
+        "in",
+        "a"
+      ],
+      "correct_index": 1,
+      "explanation": "\"By car\" is \"in macchina\"."
+    },
+    {
+      "prompt": "Siamo ___ vacanza.",
+      "options": [
+        "a",
+        "in",
+        "da"
+      ],
+      "correct_index": 1,
+      "explanation": "\"On vacation\" is \"in vacanza\"."
+    },
+    {
+      "prompt": "Di ___ sei? – Sono di Torino.",
+      "options": [
+        "qui",
+        "chi",
+        "dove"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Where are you from?\" is \"di dove sei?\"."
+    }
+  ]
+}

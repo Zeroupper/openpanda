@@ -1,0 +1,285 @@
+{
+  "id": "dative",
+  "title": "Mit dem Bus, bei der Oma",
+  "subtitle": "After mit, bei, von, zu",
+  "level": "a2",
+  "sections": [
+    {
+      "heading": "The words change again",
+      "body": "After certain small words comes the dative: der and das become \"dem\", die becomes \"der\", and the plural \"den\".",
+      "examples": [
+        {
+          "target": "mit dem Bus",
+          "known": "by bus"
+        },
+        {
+          "target": "mit dem Auto",
+          "known": "by car"
+        },
+        {
+          "target": "mit der Bahn",
+          "known": "by train"
+        },
+        {
+          "target": "mit den Kindern",
+          "known": "with the children"
+        }
+      ]
+    },
+    {
+      "heading": "Which words",
+      "body": "aus, bei, mit, nach, seit, von, zu, gegenüber",
+      "examples": [
+        {
+          "target": "Ich komme aus der Schule.",
+          "known": "I'm coming from school."
+        },
+        {
+          "target": "Seit einem Jahr lerne ich Deutsch.",
+          "known": "I've been learning German for a year."
+        }
+      ]
+    },
+    {
+      "heading": "A and my",
+      "body": "\"Einem, meinem\" for der and das, \"einer, meiner\" for die.",
+      "examples": [
+        {
+          "target": "bei meinem Bruder",
+          "known": "at my brother's"
+        },
+        {
+          "target": "mit meiner Schwester",
+          "known": "with my sister"
+        }
+      ]
+    },
+    {
+      "heading": "Joined words",
+      "body": "bei + dem = beim, von + dem = vom, zu + dem = zum, zu + der = zur",
+      "examples": [
+        {
+          "target": "Ich bin beim Arzt.",
+          "known": "I'm at the doctor's."
+        }
+      ]
+    },
+    {
+      "heading": "An extra -n",
+      "body": "In the plural the noun also gets -n, if it doesn't have one: mit den Kindern. Not after -s: mit den Autos.",
+      "examples": []
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "Ich fahre mit ___ Bus.",
+      "options": [
+        "den",
+        "der",
+        "dem"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Mit\" takes the dative. Der Bus: mit dem Bus."
+    },
+    {
+      "prompt": "Sie kommt aus ___ Schule.",
+      "options": [
+        "die",
+        "der",
+        "dem"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Aus\" takes the dative. Die Schule: aus der Schule."
+    },
+    {
+      "prompt": "Er spielt mit ___ Kind.",
+      "options": [
+        "dem",
+        "das",
+        "der"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Mit\" takes the dative. Das Kind: mit dem Kind."
+    },
+    {
+      "prompt": "Ich wohne bei ___ Eltern. (my)",
+      "options": [
+        "meinem",
+        "meine",
+        "meinen"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Bei\" takes the dative. The plural: bei meinen Eltern."
+    },
+    {
+      "prompt": "Wir sprechen mit ___ Lehrerin.",
+      "options": [
+        "der",
+        "dem",
+        "die"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Mit\" takes the dative. Die Lehrerin: mit der Lehrerin."
+    },
+    {
+      "prompt": "Ich bin gerade ___ Arzt.",
+      "options": [
+        "bei der",
+        "beim",
+        "zur"
+      ],
+      "correct_index": 1,
+      "explanation": "Bei + dem is \"beim\"."
+    },
+    {
+      "prompt": "Kommst du mit ___ Hund? (your)",
+      "options": [
+        "dein",
+        "deinen",
+        "deinem"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Mit\" takes the dative. Der Hund: mit deinem Hund."
+    },
+    {
+      "prompt": "Seit ___ Woche ist Paul krank.",
+      "options": [
+        "einem",
+        "eine",
+        "einer"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Seit\" takes the dative. Die Woche: seit einer Woche."
+    },
+    {
+      "prompt": "Seit ___ Jahr lerne ich Deutsch.",
+      "options": [
+        "einem",
+        "einer",
+        "ein"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Seit\" takes the dative. Das Jahr: seit einem Jahr."
+    },
+    {
+      "prompt": "Das ist ein Brief von ___ Freundin. (my)",
+      "options": [
+        "meiner",
+        "meine",
+        "meinem"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Von\" takes the dative. Die Freundin: von meiner Freundin."
+    },
+    {
+      "prompt": "Ich gehe ___ Bäckerei.",
+      "options": [
+        "zum",
+        "zur",
+        "zu"
+      ],
+      "correct_index": 1,
+      "explanation": "Zu + der is \"zur\". Die Bäckerei: zur Bäckerei."
+    },
+    {
+      "prompt": "Wie komme ich ___ Flughafen?",
+      "options": [
+        "zur",
+        "zu",
+        "zum"
+      ],
+      "correct_index": 2,
+      "explanation": "Zu + dem is \"zum\". Der Flughafen: zum Flughafen."
+    },
+    {
+      "prompt": "Oma spielt mit den ___. (Kinder)",
+      "options": [
+        "Kinder",
+        "Kinders",
+        "Kindern"
+      ],
+      "correct_index": 2,
+      "explanation": "In the dative plural the noun gets an extra -n: Kindern."
+    },
+    {
+      "prompt": "Nach ___ Essen trinken wir Kaffee.",
+      "options": [
+        "der",
+        "das",
+        "dem"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Nach\" takes the dative. Das Essen: nach dem Essen."
+    },
+    {
+      "prompt": "Er fährt mit ___ Fahrrad zur Arbeit. (his)",
+      "options": [
+        "sein",
+        "seinem",
+        "seinen"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Mit\" takes the dative. Das Fahrrad: mit seinem Fahrrad."
+    },
+    {
+      "prompt": "Lisa wohnt noch bei ___ Mutter. (her)",
+      "options": [
+        "ihrer",
+        "ihrem",
+        "ihre"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Bei\" takes the dative. Die Mutter: bei ihrer Mutter."
+    },
+    {
+      "prompt": "Ich habe das ___ Internet. (from)",
+      "options": [
+        "aus dem",
+        "aus das",
+        "aus der"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Aus\" takes the dative. Das Internet: aus dem Internet."
+    },
+    {
+      "prompt": "Das Geschenk ist von ___ Großeltern.",
+      "options": [
+        "den",
+        "der",
+        "die"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Von\" takes the dative. The plural: von den Großeltern."
+    },
+    {
+      "prompt": "Nach ___ Arbeit gehe ich schwimmen.",
+      "options": [
+        "dem",
+        "der",
+        "die"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Nach\" takes the dative. Die Arbeit: nach der Arbeit."
+    },
+    {
+      "prompt": "Ich komme gerade ___ Zahnarzt.",
+      "options": [
+        "aus",
+        "von der",
+        "vom"
+      ],
+      "correct_index": 2,
+      "explanation": "Von + dem is \"vom\". Der Zahnarzt: vom Zahnarzt."
+    },
+    {
+      "prompt": "Er fährt für ___ Freund nach Rom. (a)",
+      "options": [
+        "ein",
+        "einen",
+        "einem"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Für\" does not take the dative, but the accusative: für einen Freund."
+    }
+  ]
+}

@@ -1,0 +1,278 @@
+{
+  "id": "connectors",
+  "title": "Però, quindi, invece",
+  "subtitle": "Joining your thoughts",
+  "level": "b1",
+  "sections": [
+    {
+      "heading": "But",
+      "body": "ma, però (but), tuttavia (however), invece (instead, on the other hand)",
+      "examples": [
+        {
+          "target": "È caro, però è buono.",
+          "known": "It's expensive, but it's good."
+        },
+        {
+          "target": "Io lavoro, lui invece dorme.",
+          "known": "I'm working; he, on the other hand, is sleeping."
+        }
+      ]
+    },
+    {
+      "heading": "So",
+      "body": "quindi, perciò, così (so), per questo (that's why)",
+      "examples": [
+        {
+          "target": "Piove, quindi resto a casa.",
+          "known": "It's raining, so I'm staying at home."
+        }
+      ]
+    },
+    {
+      "heading": "Because",
+      "body": "perché in the middle, siccome or dato che at the start",
+      "examples": [
+        {
+          "target": "Siccome piove, resto a casa.",
+          "known": "Since it's raining, I'm staying at home."
+        }
+      ]
+    },
+    {
+      "heading": "In spite of",
+      "body": "\"Nonostante\" with a noun, \"anche se\" with a verb",
+      "examples": [
+        {
+          "target": "Nonostante la pioggia, usciamo.",
+          "known": "In spite of the rain, we're going out."
+        }
+      ]
+    },
+    {
+      "heading": "Adding and ordering",
+      "body": "inoltre (besides), prima (first), poi (then), infine (finally)",
+      "examples": [
+        {
+          "target": "non solo ... ma anche",
+          "known": "not only ... but also"
+        },
+        {
+          "target": "o ... o, né ... né",
+          "known": "either ... or, neither ... nor"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "È caro, ___ è molto buono. (but)",
+      "options": [
+        "quindi",
+        "ma",
+        "perché"
+      ],
+      "correct_index": 1,
+      "explanation": "The two halves contrast: ma."
+    },
+    {
+      "prompt": "Piove, ___ prendo l'ombrello.",
+      "options": [
+        "però",
+        "quindi",
+        "anche se"
+      ],
+      "correct_index": 1,
+      "explanation": "The second half is the result: quindi."
+    },
+    {
+      "prompt": "Resto a casa ___ sono malato.",
+      "options": [
+        "quindi",
+        "però",
+        "perché"
+      ],
+      "correct_index": 2,
+      "explanation": "The second half is the reason: perché."
+    },
+    {
+      "prompt": "___ sono malato, resto a casa.",
+      "options": [
+        "Siccome",
+        "Però",
+        "Quindi"
+      ],
+      "correct_index": 0,
+      "explanation": "A reason at the start: siccome."
+    },
+    {
+      "prompt": "___ la pioggia, usciamo.",
+      "options": [
+        "Anche se",
+        "Siccome",
+        "Nonostante"
+      ],
+      "correct_index": 2,
+      "explanation": "In front of a noun: nonostante."
+    },
+    {
+      "prompt": "___ piove, usciamo lo stesso.",
+      "options": [
+        "Perciò",
+        "Durante",
+        "Anche se"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Even though\", with a verb: anche se."
+    },
+    {
+      "prompt": "Marco è alto, suo fratello ___ è basso.",
+      "options": [
+        "invece",
+        "quindi",
+        "siccome"
+      ],
+      "correct_index": 0,
+      "explanation": "\"On the other hand\" is \"invece\"."
+    },
+    {
+      "prompt": "Parla non solo inglese ma ___ francese.",
+      "options": [
+        "neanche",
+        "anche",
+        "invece"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Not only ... but also\" is \"non solo ... ma anche\"."
+    },
+    {
+      "prompt": "Non mi piace né il tè ___ il caffè.",
+      "options": [
+        "né",
+        "e",
+        "ma"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Neither ... nor\" is \"né ... né\"."
+    },
+    {
+      "prompt": "___ mangiamo, poi andiamo al cinema. (first)",
+      "options": [
+        "Inoltre",
+        "Prima",
+        "Infine"
+      ],
+      "correct_index": 1,
+      "explanation": "\"First ... then\" is \"prima ... poi\"."
+    },
+    {
+      "prompt": "Ho perso il treno, ___ sono in ritardo. (that's why)",
+      "options": [
+        "tuttavia",
+        "per questo",
+        "anche se"
+      ],
+      "correct_index": 1,
+      "explanation": "\"That's why\" is \"per questo\"."
+    },
+    {
+      "prompt": "O vieni con noi ___ resti a casa.",
+      "options": [
+        "né",
+        "o",
+        "e"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Either ... or\" is \"o ... o\"."
+    },
+    {
+      "prompt": "L'albergo è bello. ___, costa poco. (besides)",
+      "options": [
+        "Inoltre",
+        "Tuttavia",
+        "Invece"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Besides\" adds something: inoltre."
+    },
+    {
+      "prompt": "Ha studiato molto, ___ non ha superato l'esame.",
+      "options": [
+        "tuttavia",
+        "perciò",
+        "siccome"
+      ],
+      "correct_index": 0,
+      "explanation": "A contrast: tuttavia."
+    },
+    {
+      "prompt": "___ di prendere la macchina, vado a piedi.",
+      "options": [
+        "Inoltre",
+        "Nonostante",
+        "Invece"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Instead of\" is \"invece di\"."
+    },
+    {
+      "prompt": "Non ho studiato, ___ ho paura dell'esame.",
+      "options": [
+        "però",
+        "benché",
+        "perciò"
+      ],
+      "correct_index": 2,
+      "explanation": "The second half is the result: perciò."
+    },
+    {
+      "prompt": "Il film è lungo, ___ non è noioso.",
+      "options": [
+        "però",
+        "perché",
+        "quindi"
+      ],
+      "correct_index": 0,
+      "explanation": "The two halves contrast: però."
+    },
+    {
+      "prompt": "___ al tuo aiuto, ho trovato lavoro.",
+      "options": [
+        "Nonostante",
+        "A causa",
+        "Grazie"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Thanks to\" is \"grazie a\"."
+    },
+    {
+      "prompt": "Il volo è in ritardo a ___ della neve.",
+      "options": [
+        "colpa",
+        "grazie",
+        "causa"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Because of\" something bad is \"a causa di\"."
+    },
+    {
+      "prompt": "Prima abbiamo cenato, poi abbiamo parlato e ___ siamo andati a dormire. (finally)",
+      "options": [
+        "inoltre",
+        "infine",
+        "invece"
+      ],
+      "correct_index": 1,
+      "explanation": "The last step: infine."
+    },
+    {
+      "prompt": "Dato ___ è tardi, prendiamo un taxi.",
+      "options": [
+        "se",
+        "di",
+        "che"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Given that\" is \"dato che\"."
+    }
+  ]
+}

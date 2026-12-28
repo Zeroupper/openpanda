@@ -1,0 +1,274 @@
+{
+  "id": "possessives",
+  "title": "Il mio, la tua",
+  "subtitle": "My, your, his",
+  "level": "a1",
+  "sections": [
+    {
+      "heading": "With \"the\" in front",
+      "body": "\"My\" is \"il mio\", with the article, and it agrees with the thing, not with the owner.",
+      "examples": [
+        {
+          "target": "il mio libro, la mia casa",
+          "known": "my book, my house"
+        },
+        {
+          "target": "i miei libri, le mie case",
+          "known": "my books, my houses"
+        }
+      ]
+    },
+    {
+      "heading": "The others",
+      "body": "il tuo (your), il suo (his, her, or the polite \"your\"), il nostro (our), il vostro (your, several people), il loro (their). \"Loro\" never changes. Plural masculine: i tuoi, i suoi.",
+      "examples": [
+        {
+          "target": "la nostra macchina",
+          "known": "our car"
+        },
+        {
+          "target": "i tuoi amici",
+          "known": "your friends"
+        },
+        {
+          "target": "la loro casa",
+          "known": "their house"
+        }
+      ]
+    },
+    {
+      "heading": "His or her?",
+      "body": "\"Suo\" does not tell. It looks at the thing.",
+      "examples": [
+        {
+          "target": "Marco e la sua borsa",
+          "known": "Marco and his bag"
+        },
+        {
+          "target": "Anna e il suo cane",
+          "known": "Anna and her dog"
+        }
+      ]
+    },
+    {
+      "heading": "One relative: no article",
+      "body": "",
+      "examples": [
+        {
+          "target": "mia madre, tuo fratello",
+          "known": "my mother, your brother"
+        },
+        {
+          "target": "i miei fratelli",
+          "known": "my brothers"
+        },
+        {
+          "target": "il loro padre",
+          "known": "their father"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "Dov'è ___ libro? (my)",
+      "options": [
+        "la mia",
+        "mio",
+        "il mio"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Libro\" is masculine and needs the article: il mio libro."
+    },
+    {
+      "prompt": "___ casa è piccola. (my)",
+      "options": [
+        "Il mio",
+        "La mia",
+        "Mia"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Casa\" is feminine and needs the article: la mia casa."
+    },
+    {
+      "prompt": "___ madre è insegnante. (my)",
+      "options": [
+        "Il mio",
+        "Mia",
+        "La mia"
+      ],
+      "correct_index": 1,
+      "explanation": "One relative takes no article: mia madre."
+    },
+    {
+      "prompt": "Come si chiama ___ fratello? (your)",
+      "options": [
+        "tua",
+        "il tuo",
+        "tuo"
+      ],
+      "correct_index": 2,
+      "explanation": "One relative takes no article: tuo fratello."
+    },
+    {
+      "prompt": "___ amici sono simpatici. (your, one friend)",
+      "options": [
+        "I tuoi",
+        "I tui",
+        "Le tue"
+      ],
+      "correct_index": 0,
+      "explanation": "Masculine plural: i tuoi amici."
+    },
+    {
+      "prompt": "___ fratelli vivono a Roma. (my)",
+      "options": [
+        "I miei",
+        "Miei",
+        "I mii"
+      ],
+      "correct_index": 0,
+      "explanation": "Several relatives take the article: i miei fratelli."
+    },
+    {
+      "prompt": "Anna cerca ___ cane. (her)",
+      "options": [
+        "la sua",
+        "il suo",
+        "il loro"
+      ],
+      "correct_index": 1,
+      "explanation": "It agrees with \"cane\", not with Anna: il suo cane."
+    },
+    {
+      "prompt": "Marco cerca ___ borsa. (his)",
+      "options": [
+        "la sua",
+        "la loro",
+        "il suo"
+      ],
+      "correct_index": 0,
+      "explanation": "It agrees with \"borsa\", not with Marco: la sua borsa."
+    },
+    {
+      "prompt": "___ macchina è vecchia. (our)",
+      "options": [
+        "La nostra",
+        "Nostra",
+        "Il nostro"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Macchina\" is feminine: la nostra macchina."
+    },
+    {
+      "prompt": "Ragazzi, dov'è ___ insegnante? (your)",
+      "options": [
+        "vostro",
+        "il vostro",
+        "il tuo"
+      ],
+      "correct_index": 1,
+      "explanation": "To several people: il vostro insegnante."
+    },
+    {
+      "prompt": "Marco e Sara vendono ___ casa. (their)",
+      "options": [
+        "la sua",
+        "la loro",
+        "loro"
+      ],
+      "correct_index": 1,
+      "explanation": "Two owners: la loro casa."
+    },
+    {
+      "prompt": "___ scarpe sono nuove. (my)",
+      "options": [
+        "Le mie",
+        "Le mia",
+        "I miei"
+      ],
+      "correct_index": 0,
+      "explanation": "Feminine plural: le mie scarpe."
+    },
+    {
+      "prompt": "___ padre lavora molto. (their)",
+      "options": [
+        "Il loro",
+        "Loro",
+        "Il suo"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Loro\" always keeps the article: il loro padre."
+    },
+    {
+      "prompt": "Dove sono ___ chiavi? (your, one friend)",
+      "options": [
+        "tue",
+        "i tuoi",
+        "le tue"
+      ],
+      "correct_index": 2,
+      "explanation": "Feminine plural: le tue chiavi."
+    },
+    {
+      "prompt": "___ sorella studia medicina. (his)",
+      "options": [
+        "Suo",
+        "La sua",
+        "Sua"
+      ],
+      "correct_index": 2,
+      "explanation": "One relative takes no article: sua sorella."
+    },
+    {
+      "prompt": "___ nonni abitano in campagna. (our)",
+      "options": [
+        "I nostri",
+        "Nostri",
+        "I nostro"
+      ],
+      "correct_index": 0,
+      "explanation": "Several relatives take the article: i nostri nonni."
+    },
+    {
+      "prompt": "Signora, è questa ___ borsa? (your, polite)",
+      "options": [
+        "la vostra",
+        "la Sua",
+        "la tua"
+      ],
+      "correct_index": 1,
+      "explanation": "The polite \"your\" is \"Suo, Sua\": la Sua borsa."
+    },
+    {
+      "prompt": "___ zio è medico. (my)",
+      "options": [
+        "Mio",
+        "Mia",
+        "Il mio"
+      ],
+      "correct_index": 0,
+      "explanation": "One relative takes no article: mio zio."
+    },
+    {
+      "prompt": "Leggo ___ lettere. (her)",
+      "options": [
+        "la sua",
+        "le sue",
+        "i suoi"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Lettere\" is feminine plural: le sue lettere."
+    },
+    {
+      "prompt": "Questo è ___ ufficio. (my)",
+      "options": [
+        "il mio",
+        "la mia",
+        "mio"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Ufficio\" is masculine and needs the article: il mio ufficio."
+    }
+  ]
+}

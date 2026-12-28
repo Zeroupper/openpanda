@@ -1,0 +1,596 @@
+## genders | Il, la, lo, l' | Every noun has a gender
+# Two genders
+English has one "the". Italian nouns are masculine or feminine, and "the" changes with them. Most nouns in -o are masculine, most in -a feminine. Learn the article together with the word.
+- il libro = the book
+- la casa = the house
+- il ragazzo = the boy
+- la ragazza = the girl
+# Lo and l'
+Before a vowel both become "l'". Masculine nouns that start with z, or with s and another consonant, take "lo".
+- l'amico = the friend (a man)
+- l'acqua = the water
+- lo studente = the student
+- lo zucchero = the sugar
+# Nouns in -e
+They can be either, so learn them one by one. Nouns in -zione and -sione are feminine, and so are those in -tà.
+- il ristorante = the restaurant
+- la notte = the night
+- la stazione = the station
+- la città = the city
+# The exceptions you meet first
+"Il problema" and "il cinema" end in -a but are masculine. "La mano", "la foto" and "l'auto" end in -o but are feminine.
+- il problema = the problem
+- la mano = the hand
+? ___ libro è sul tavolo. | Il | La | Lo | "Libro" ends in -o and is masculine: il libro.
+? ___ casa è grande. | La | Il | Lo | "Casa" ends in -a and is feminine: la casa.
+? ___ studente legge. | Lo | Il | La | S and another consonant takes "lo": lo studente.
+? ___ acqua è fredda. | L' | La | Lo | Before a vowel "la" becomes "l'": l'acqua.
+? ___ zucchero è bianco. | Lo | Il | L' | Masculine nouns with z take "lo": lo zucchero.
+? ___ amico di Marco è simpatico. | L' | Il | Lo | Before a vowel "the" is "l'": l'amico.
+? ___ stazione è vicina. | La | Lo | Il | Nouns in -zione are feminine: la stazione.
+? ___ città è bella. | La | Il | Lo | Nouns in -tà are feminine: la città.
+? ___ problema è serio. | Il | La | Lo | "Problema" ends in -a but is masculine: il problema.
+? ___ mano destra | la | il | lo | "Mano" ends in -o but is feminine: la mano.
+? ___ zio di Anna è italiano. | Lo | Il | L' | "Zio" starts with z: lo zio.
+? ___ ristorante è chiuso. | Il | La | Lo | "Ristorante" is masculine: il ristorante.
+? ___ notte è lunga. | La | Il | Lo | "Notte" is feminine, as "lunga" also shows: la notte.
+? ___ foto è bella. | La | Il | Lo | "Foto" is short for "fotografia", so it is feminine: la foto.
+? ___ specchio è rotto. | Lo | Il | L' | Sp- is s and another consonant: lo specchio.
+? ___ isola è piccola. | L' | La | Lo | Before a vowel "la" becomes "l'": l'isola.
+? ___ sole è caldo. | Il | Lo | L' | S and a vowel is nothing special: il sole.
+? ___ cinema è in centro. | Il | La | Lo | "Cinema" ends in -a but is masculine: il cinema.
+? ___ zuppa è calda. | La | Lo | Il | "Zuppa" is feminine. "Lo" is only for masculine nouns: la zuppa.
+? ___ albero è alto. | L' | Il | Lo | "Albero" starts with a vowel: l'albero.
+? ___ scuola è vicina. | La | Lo | Il | "Scuola" is feminine, so the sc- changes nothing: la scuola.
+
+## plurals | I libri, le case | More than one
+# The noun changes its last vowel
+There is no -s. Nouns in -o and -e get -i, nouns in -a get -e.
+- il libro – i libri = the book – the books
+- la casa – le case = the house – the houses
+- la notte – le notti = the night – the nights
+# "The" for several things
+"Il" becomes "i". "Lo" and the masculine "l'" become "gli". "La" and the feminine "l'" become "le".
+- i ragazzi = the boys
+- gli studenti = the students
+- gli amici = the friends
+- le ragazze = the girls
+- le isole = the islands
+# Some never change
+Words with an accent at the end, foreign words and short forms stay the same. Only the article shows how many there are.
+- la città – le città = the city – the cities
+- il film – i film = the film – the films
+- la foto – le foto = the photo – the photos
+# Three you need early
+- l'uomo – gli uomini = the man – the men
+- l'uovo – le uova = the egg – the eggs
+- la mano – le mani = the hand – the hands
+? The plural of "libro" is ___. | libri | libre | libros | Nouns in -o get -i: libri.
+? The plural of "casa" is ___. | case | casi | casas | Nouns in -a get -e: case.
+? The plural of "notte" is ___. | notti | notte | notta | Nouns in -e get -i: notti.
+? ___ ragazzi giocano a calcio. | I | Gli | Le | "Il ragazzo" becomes "i ragazzi".
+? ___ studenti sono in classe. | Gli | I | Le | "Lo studente" becomes "gli studenti".
+? ___ amici di Paolo sono simpatici. | Gli | I | Le | Masculine and a vowel: gli amici.
+? ___ ragazze parlano. | Le | I | Gli | "La ragazza" becomes "le ragazze".
+? ___ isole sono belle. | Le | Gli | I | Feminine plural is always "le": le isole.
+? Mi piacciono i ___. | film | filmi | films | Foreign words do not change: i film.
+? Roma e Milano sono due ___. | città | citte | cittài | A word with an accent at the end does not change: due città.
+? The plural of "uomo" is ___. | uomini | uomi | uome | "Uomo" is irregular: gli uomini.
+? Compro sei ___. | uova | uovi | uove | "Uovo" becomes "uova" in the plural.
+? Ho le ___ fredde. | mani | mane | mano | "La mano" becomes "le mani".
+? The plural of "chiave" is ___. | chiavi | chiave | chiava | Nouns in -e get -i: chiavi.
+? ___ zaini sono pesanti. | Gli | I | Le | "Lo zaino" becomes "gli zaini".
+? ___ libri sono nuovi. | I | Gli | Le | "Il libro" becomes "i libri".
+? ___ uova sono fresche. | Le | Gli | I | "Uovo" is masculine, but its plural is feminine: le uova.
+? Due ___, per favore. | caffè | caffi | caffes | The accent at the end means no change: due caffè.
+? The plural of "mela" is ___. | mele | meli | mela | Nouns in -a get -e: mele.
+? ___ foto sono belle. | Le | I | Gli | "Foto" is feminine and does not change: le foto.
+? Ho tre ___. | fratelli | fratelle | fratello | "Fratello" ends in -o: tre fratelli.
+
+## a_an | Un, uno, una, un' | "A" and "some"
+# "A" follows the same rules as "the"
+Masculine nouns take "un", feminine ones "una". Where "the" is "lo", "a" is "uno".
+- un cane = a dog
+- un amico = a friend (a man)
+- una sedia = a chair
+- uno studente = a student
+# Un'
+Only a feminine noun with a vowel gets the apostrophe.
+- un'amica = a friend (a woman)
+- un'idea = an idea
+# Some
+"Dei", "degli" and "delle" mean "some". For things you don't count it is "del", "dello", "della" or "dell'".
+- dei libri = some books
+- delle mele = some apples
+- del pane = some bread
+# Jobs
+You can leave out "a" in front of a job.
+- Maria è insegnante. = Maria is a teacher.
+? Ho ___ cane. | un | una | uno | "Cane" is masculine: un cane.
+? Compro ___ camicia. | una | un | un' | "Camicia" is feminine: una camicia.
+? È ___ studente. | uno | un | una | "Lo studente", so "uno studente".
+? Ho ___ idea! | un' | un | uno | "Idea" is feminine and starts with a vowel: un'idea.
+? Marco è ___ amico di Luca. | un | un' | uno | Masculine nouns never get the apostrophe: un amico.
+? Anna è ___ amica di Sara. | un' | un | uno | Feminine and a vowel: un'amica.
+? Cerco ___ zaino nuovo. | uno | un | una | "Lo zaino", so "uno zaino".
+? Prendo ___ caffè. | un | uno | una | "Caffè" is masculine: un caffè.
+? C'è ___ sedia libera? | una | un | uno | "Sedia" is feminine: una sedia.
+? Mangio ___ arancia. | un' | un | uno | "Arancia" is feminine and starts with a vowel: un'arancia.
+? È ___ albero alto. | un | un' | uno | "Albero" is masculine, so there is no apostrophe: un albero.
+? Compro ___ libri. | dei | delle | degli | "I libri", so "dei libri".
+? Vuoi ___ mele? | delle | dei | degli | "Le mele", so "delle mele".
+? Vorrei ___ pane. | del | della | dello | "Il pane", so "del pane".
+? Vorrei ___ acqua. | dell' | del | dello | "L'acqua", so "dell'acqua".
+? Ho ___ amici a Roma. | degli | dei | delle | "Gli amici", so "degli amici".
+? È ___ specchio antico. | uno | un | una | Sp- is s and another consonant: uno specchio.
+? Abito in ___ città piccola. | una | un | uno | "Città" is feminine: una città.
+? Ho ___ problema. | un | una | uno | "Problema" is masculine: un problema.
+? Compro ___ birra. | della | del | dello | "La birra", so "della birra".
+? Aspetto ___ ora. | un' | un | uno | "Ora" is feminine and starts with a vowel: un'ora.
+
+## essere | Sono, sei, è | Who you are: the verb "essere"
+# The persons
+Io (I), tu (you, one person), lui (he), lei (she), noi (we), voi (you, several people), loro (they). "Lei" is also the polite "you" for one person.
+# The forms of "essere"
+io sono, tu sei, lui/lei è, noi siamo, voi siete, loro sono
+- Sono di Londra. = I'm from London.
+- Tu sei gentile. = You are kind.
+- Siamo amici. = We are friends.
+# Leave out the person
+The verb already shows who it is, so "io" and "tu" are only for stress.
+- Sono stanco. = I'm tired.
+- È italiana. = She's Italian.
+# Mind the accent
+"È" with an accent means "is". "E" without one means "and".
+- Marco è alto e magro. = Marco is tall and thin.
+? Io ___ inglese. | sono | sei | è | Io sono.
+? Tu ___ molto gentile. | sei | è | siete | Tu sei.
+? Lucia ___ una dottoressa. | è | sei | sono | Lucia is "she": lei è.
+? Noi ___ di Roma. | siamo | siete | sono | Noi siamo.
+? Voi ___ studenti? | siete | siamo | sono | Voi siete.
+? Marco e Anna ___ a casa. | sono | è | siamo | Two people are "they": loro sono.
+? Il caffè ___ caldo. | è | sono | e | "Is" has an accent: è.
+? Paolo ___ Lucia sono sposati. | e | è | o | "And" has no accent: Paolo e Lucia.
+? Di dove ___? (you, one friend) | sei | siete | è | To a friend it is "tu": sei.
+? Io e Luca ___ amici. | siamo | siete | sono | "Luca and I" is "we": siamo.
+? Tu e Sara ___ sorelle? | siete | siamo | sono | "You and Sara" is "you" for several: siete.
+? Signora, Lei ___ italiana? | è | sei | siete | The polite "Lei" takes the form of "she": Lei è.
+? Le chiavi ___ sul tavolo. | sono | è | siete | The keys are "they": sono.
+? Oggi ___ lunedì. | è | sono | sei | It is Monday: è lunedì.
+? ___ stanca, vado a letto. (I) | Sono | È | Sei | "I am" is "sono". The person can be left out.
+? I bambini ___ felici. | sono | siamo | è | The children are "they": sono.
+? La casa ___ grande. | è | sono | sei | One thing: è.
+? ___ le tre. | Sono | È | Siamo | From two o'clock on the time is plural: sono le tre.
+? ___ l'una. | È | Sono | Sei | One o'clock is the only singular one: è l'una.
+? Ragazzi, ___ pronti? (you) | siete | sei | sono | To several people it is "voi": siete.
+? Dove ___ il bagno? | è | sono | sei | One thing: dov'è, or dove è, il bagno.
+
+## present_are | Parlo, parli, parla | Verbs in -are
+# One ending per person
+Take off -are and add: -o, -i, -a, -iamo, -ate, -ano.
+- io parlo, tu parli, lui/lei parla = I speak, you speak, he/she speaks
+- noi parliamo, voi parlate, loro parlano = we speak, you speak, they speak
+# Also "am speaking"
+"Parlo" means both "I speak" and "I'm speaking".
+- Lavoro in banca. = I work at a bank.
+- Aspetto l'autobus. = I'm waiting for the bus.
+# Small spelling changes
+Verbs in -care and -gare get an h before -i, to keep the hard sound. Verbs in -iare have only one i.
+- tu giochi, noi giochiamo = you play, we play
+- tu paghi = you pay
+- tu mangi = you eat
+? Io ___ italiano. (parlare) | parlo | parla | parli | Io takes -o: parlo.
+? Tu ___ bene. (cantare) | canti | canta | canto | Tu takes -i: canti.
+? Maria ___ in un ufficio. (lavorare) | lavora | lavori | lavoro | Lei takes -a: lavora.
+? Noi ___ a Milano. (abitare) | abitiamo | abitate | abitano | Noi takes -iamo: abitiamo.
+? Voi ___ la televisione? (guardare) | guardate | guardiamo | guardano | Voi takes -ate: guardate.
+? I ragazzi ___ la musica. (ascoltare) | ascoltano | ascolta | ascoltate | Loro takes -ano: ascoltano.
+? Tu ___ a tennis? (giocare) | giochi | gioci | gioca | The h keeps the hard sound: giochi.
+? Tu ___ il conto? (pagare) | paghi | pagi | paga | The h keeps the hard sound: paghi.
+? Tu ___ la carne? (mangiare) | mangi | mangii | mangia | There is only one i: mangi.
+? Io ___ il treno. (aspettare) | aspetto | aspetta | aspetti | Io takes -o: aspetto.
+? Loro ___ molto. (viaggiare) | viaggiano | viaggia | viaggiamo | Loro takes -ano: viaggiano.
+? Mia madre ___ la cena. (preparare) | prepara | prepari | preparano | "My mother" is "she": prepara.
+? Quando ___ a casa? (tornare, you, one friend) | torni | torna | tornate | Tu takes -i: torni.
+? Noi ___ una pizza. (mangiare) | mangiamo | mangiano | mangiate | Noi takes -iamo, with one i: mangiamo.
+? Signore, Lei ___ inglese? (parlare) | parla | parli | parlate | The polite "Lei" takes the form of "she": parla.
+? Io e Paolo ___ insieme. (studiare) | studiamo | studiano | studiate | "Paolo and I" is "we": studiamo.
+? Marco ___ sua sorella. (chiamare) | chiama | chiamo | chiamano | Lui takes -a: chiama.
+? Voi ___ il pane? (comprare) | comprate | compriamo | comprano | Voi takes -ate: comprate.
+? La lezione ___ alle nove. (cominciare) | comincia | cominci | cominciano | One lesson: comincia.
+? Che cosa ___? (cercare, you, one friend) | cerchi | cerci | cerca | The h keeps the hard sound: cerchi.
+? Noi ___ le chiavi. (cercare) | cerchiamo | cerciamo | cercate | The h is also needed before -iamo: cerchiamo.
+
+## avere | Ho, hai, ha | To have, and to be hungry
+# The forms
+io ho, tu hai, lui/lei ha, noi abbiamo, voi avete, loro hanno. You never hear the h.
+- Ho due figli. = I have two children.
+- Hai tempo? = Do you have time?
+# Age, hunger, thirst
+Italian "has" years, hunger, thirst, cold, heat, fear and sleep.
+- Ho vent'anni. = I'm twenty.
+- Abbiamo fame. = We're hungry.
+- Hai freddo? = Are you cold?
+# To need, to feel like
+"Avere bisogno di" is to need, "avere voglia di" is to feel like.
+- Ho bisogno di aiuto. = I need help.
+- Ho voglia di un gelato. = I feel like an ice cream.
+? Io ___ una macchina rossa. | ho | ha | hai | Io ho.
+? Tu ___ un fratello? | hai | ha | ho | Tu hai.
+? Carla ___ gli occhi verdi. | ha | hai | hanno | Lei ha.
+? Noi ___ una casa piccola. | abbiamo | avete | hanno | Noi abbiamo.
+? Voi ___ i biglietti? | avete | abbiamo | hanno | Voi avete.
+? I miei genitori ___ un cane. | hanno | ha | avete | Loro hanno.
+? Mia figlia ___ sei anni. | ha | è | hanno | Italian "has" years: ha sei anni.
+? Io ___ fame. | ho | sono | sto | Hunger is something you have: ho fame.
+? ___ sete? (you, one friend) | Hai | Sei | Ha | Thirst is something you have: hai sete.
+? Quanti anni ___? (you, one friend) | hai | sei | ha | Italian "has" years: quanti anni hai?
+? Il bambino ___ paura del cane. | ha | è | sta | Fear is something you have: ha paura.
+? Noi ___ stanchi. | siamo | abbiamo | avete | "Tired" is an adjective, so it is "to be": siamo stanchi.
+? Loro ___ freddo. | hanno | sono | stanno | People "have" cold: hanno freddo.
+? Ho bisogno ___ una penna. | di | a | per | "Avere bisogno" goes with "di".
+? Ho voglia ___ dormire. | di | a | per | "Avere voglia" goes with "di".
+? Marco ___ trent'anni. | ha | è | hanno | Italian "has" years: ha trent'anni.
+? Io ___ sonno, vado a letto. | ho | sono | faccio | "Sonno" is something you have: ho sonno.
+? Voi ___ ragione. | avete | siete | state | "To be right" is "avere ragione": avete ragione.
+? Giulia ___ alta. | è | ha | hai | "Tall" is an adjective, so it is "to be": è alta.
+? Tu e Marco ___ fretta? | avete | siete | abbiamo | "To be in a hurry" is "avere fretta": avete fretta.
+? Gli studenti ___ molti libri. | hanno | ha | sono | They have: hanno.
+
+## present_ere_ire | Leggo, dormo | Verbs in -ere and -ire
+# Almost the same endings
+Verbs in -ere: -o, -i, -e, -iamo, -ete, -ono. Verbs in -ire: the same, but "voi" gets -ite.
+- leggo, leggi, legge, leggiamo, leggete, leggono = I read, you read ...
+- dormo, dormi, dorme, dormiamo, dormite, dormono = I sleep, you sleep ...
+# Verbs like "finire"
+Many verbs in -ire put -isc- before the ending, but not with "noi" and "voi": finire, capire, preferire, pulire.
+- capisco, capisci, capisce, capiamo, capite, capiscono = I understand, you understand ...
+- Non capisco. = I don't understand.
+# In a sentence
+- Prendo un caffè. = I'm having a coffee.
+- Il treno parte alle otto. = The train leaves at eight.
+? Io ___ un libro. (leggere) | leggo | legge | leggi | Io takes -o: leggo.
+? Luca ___ una lettera. (scrivere) | scrive | scriva | scrivi | He, with a verb in -ere, takes -e: scrive.
+? Noi ___ il treno. (prendere) | prendiamo | prendete | prendono | Noi takes -iamo: prendiamo.
+? Voi ___ molta acqua? (prendere) | prendete | prendite | prendate | Voi, with a verb in -ere, takes -ete: prendete.
+? Voi ___ bene? (dormire) | dormite | dormete | dormate | Voi, with a verb in -ire, takes -ite: dormite.
+? I bambini ___ molto. (dormire) | dormono | dormano | dorme | Loro takes -ono: dormono.
+? Il treno ___ alle sette. (partire) | parte | parta | partisce | "Partire" has no -isc-: parte.
+? Io non ___. (capire) | capisco | capo | capio | "Capire" takes -isc-: capisco.
+? Tu ___ il tedesco? (capire) | capisci | capi | capisce | Tu, with -isc-: capisci.
+? Noi ___ tutto. (capire) | capiamo | capisciamo | capite | "Noi" has no -isc-: capiamo.
+? La lezione ___ alle dieci. (finire) | finisce | fine | finisci | "Finire" takes -isc-: finisce.
+? Loro ___ il tè. (preferire) | preferiscono | preferono | preferisce | Loro, with -isc-: preferiscono.
+? Io ___ la cucina. (pulire) | pulisco | pulo | pulisce | "Pulire" takes -isc-: pulisco.
+? Tu ___ a Roma? (vivere) | vivi | vive | viva | Tu takes -i: vivi.
+? Anna ___ la porta. (aprire) | apre | apra | aprisce | "Aprire" has no -isc-: apre.
+? Noi ___ la finestra. (chiudere) | chiudiamo | chiudete | chiudono | Noi takes -iamo: chiudiamo.
+? I negozi ___ alle nove. (aprire) | aprono | aprano | apriscono | Loro takes -ono, and there is no -isc-: aprono.
+? Voi ___ il lavoro alle cinque? (finire) | finite | finiscite | finete | "Voi" has no -isc-: finite.
+? Marta ___ la macchina. (vendere) | vende | venda | vendono | She, with a verb in -ere, takes -e: vende.
+? Tu ___ il giornale? (leggere) | leggi | legge | legghi | Tu takes -i: leggi.
+? Loro ___ una pizza. (prendere) | prendono | prendano | prende | Loro takes -ono: prendono.
+
+## negation | Non, mai, niente | Saying no
+# Just put "non" before the verb
+There is no "don't" or "doesn't".
+- Non parlo francese. = I don't speak French.
+- Marco non è a casa. = Marco isn't at home.
+# Two negatives are right
+"Mai" (never), "niente" (nothing), "nessuno" (nobody) and "più" (any more) come after the verb, and "non" stays in front of it.
+- Non bevo mai caffè. = I never drink coffee.
+- Non vedo niente. = I see nothing.
+- Non c'è nessuno. = There is nobody.
+- Non lavoro più qui. = I don't work here any more.
+# At the start
+If "nessuno" or "niente" comes before the verb, there is no "non".
+- Nessuno parla. = Nobody is speaking.
+# Neither
+"Anch'io" agrees with a yes, "neanch'io" with a no.
+- Non ho fame. – Neanch'io. = I'm not hungry. – Me neither.
+? Io ___ parlo tedesco. | non | no | niente | Before a verb, "not" is "non".
+? ___, grazie. | No | Non | Mai | The answer "no" is "no".
+? Paolo ___ è a casa. | non | no | mai | Before a verb, "not" is "non".
+? Non bevo ___ vino. (never) | mai | niente | nessuno | "Never" is "mai", together with "non".
+? Non mangio ___. (nothing) | niente | mai | nessuno | "Nothing" is "niente", together with "non".
+? Non conosco ___ qui. (nobody) | nessuno | niente | mai | "Nobody" is "nessuno", together with "non".
+? ___ risponde al telefono. (nobody) | Nessuno | Non nessuno | Non | At the start "nessuno" needs no "non".
+? Non fumo ___. (not any more) | più | ancora | niente | "Not any more" is "non ... più".
+? ___ vado mai al cinema. | Non | No | Niente | "Mai" after the verb needs "non" in front of it.
+? Non ho fame. – ___ io. (me neither) | Neanche | Anche | Non | After a no it is "neanche io" or "neanch'io".
+? Sono stanco. – ___ io. (me too) | Anche | Neanche | Più | After a yes it is "anche io" or "anch'io".
+? Luisa ___ mangia carne. | non | no | nessuno | Before a verb, "not" is "non".
+? Oggi non c'è ___ da mangiare. (nothing) | niente | nessuno | mai | A thing, not a person: niente.
+? In ufficio non c'è ___. (nobody) | nessuno | niente | mai | A person, not a thing: nessuno.
+? Non sono ___ pronto. (not yet) | ancora | più | mai | "Not yet" is "non ... ancora".
+? Non abbiamo ___ latte. (no more, it is finished) | più | ancora | nessuno | "No more" is "non ... più".
+? Marco e Lucia ___ hanno figli. | non | no | niente | Before a verb, "not" is "non".
+? Ti piace? – ___, non mi piace. | No | Non | Niente | The answer on its own is "no".
+? Non ho ___ idea. (no idea at all) | nessuna | niente | mai | Before a noun it agrees like "un", "una": nessuna idea.
+? Non mangio né carne ___ pesce. (neither ... nor) | né | e | non | "Neither ... nor" is "né ... né".
+
+## questions | Dove, chi, quando? | Asking questions
+# Yes or no
+The words stay in the same order. Only your voice goes up.
+- Parli inglese? = Do you speak English?
+- Marco è a casa? = Is Marco at home?
+# Question words
+chi (who), che cosa or che or cosa (what), dove (where), quando (when), come (how), perché (why), quale (which), quanto (how much)
+- Dove abiti? = Where do you live?
+- Che cosa fai? = What are you doing?
+- Come stai? = How are you?
+# Quanto changes
+Before a noun it agrees: quanto, quanta, quanti, quante.
+- Quanto costa? = How much is it?
+- Quanti anni hai? = How old are you?
+- Quante sorelle hai? = How many sisters do you have?
+# Short before "è"
+"Dove" and "come" lose their e, "cosa" its a.
+- Dov'è la stazione? = Where is the station?
+- Com'è il film? = What is the film like?
+# Small words go first
+- Di dove sei? = Where are you from?
+- Con chi parli? = Who are you talking to?
+? ___ abiti? – A Napoli. | Dove | Quando | Chi | The answer is a place: dove.
+? ___ è quella donna? – È mia zia. | Chi | Che cosa | Dove | The answer is a person: chi.
+? ___ parte il treno? – Alle nove. | Quando | Dove | Chi | The answer is a time: quando.
+? ___ ti chiami? – Mi chiamo Eva. | Come | Chi | Che cosa | Italian asks "how do you call yourself": come ti chiami?
+? ___ non mangi? – Perché non ho fame. | Perché | Quando | Come | The answer is a reason: perché.
+? ___ costa questa borsa? | Quanto | Quanta | Quanti | With a verb "quanto" does not change: quanto costa?
+? ___ figli hai? | Quanti | Quante | Quanto | "Figli" is masculine plural: quanti figli?
+? ___ mele compri? | Quante | Quanti | Quanta | "Mele" is feminine plural: quante mele?
+? ___ acqua bevi? | Quanta | Quanto | Quante | "Acqua" is feminine and singular: quanta acqua?
+? ___ stai? – Bene, grazie. | Come | Dove | Quale | "How are you?" is "come stai?".
+? ___ dove sei? – Di Firenze. | Di | Da | A | "Where are you from?" is "di dove sei?".
+? Con ___ parli? – Con Marco. | chi | che | dove | The answer is a person: con chi?
+? ___ bevi? – Un tè. | Che cosa | Chi | Quando | The answer is a thing: che cosa.
+? ___ il bagno, per favore? | Dov'è | Dove | Dov'e | "Where is" is "dov'è", with an accent.
+? A che ___ comincia il film? | ora | tempo | volta | "At what time?" is "a che ora?".
+? Che ___ sono? – Sono le due. | ore | tempi | orologi | "What time is it?" is "che ore sono?".
+? ___ è il tuo numero di telefono? | Qual | Quali | Quanti | One number: qual è. It has no apostrophe.
+? ___ libri preferisci? | Quali | Quale | Qual | Several books: quali libri?
+? Quanti ___ hai? – Ho trent'anni. | anni | ore | volte | Age is counted in years: quanti anni hai?
+? Per ___ è questo regalo? – Per la mamma. | chi | quale | dove | The answer is a person: per chi?
+? ___ il film? – Molto bello. | Com'è | Dov'è | Chi è | "What is it like?" is "com'è?".
+
+## possessives | Il mio, la tua | My, your, his
+# With "the" in front
+"My" is "il mio", with the article, and it agrees with the thing, not with the owner.
+- il mio libro, la mia casa = my book, my house
+- i miei libri, le mie case = my books, my houses
+# The others
+il tuo (your), il suo (his, her, or the polite "your"), il nostro (our), il vostro (your, several people), il loro (their). "Loro" never changes. Plural masculine: i tuoi, i suoi.
+- la nostra macchina = our car
+- i tuoi amici = your friends
+- la loro casa = their house
+# His or her?
+"Suo" does not tell. It looks at the thing.
+- Marco e la sua borsa = Marco and his bag
+- Anna e il suo cane = Anna and her dog
+# One relative: no article
+- mia madre, tuo fratello = my mother, your brother
+- i miei fratelli = my brothers
+- il loro padre = their father
+? Dov'è ___ libro? (my) | il mio | la mia | mio | "Libro" is masculine and needs the article: il mio libro.
+? ___ casa è piccola. (my) | La mia | Il mio | Mia | "Casa" is feminine and needs the article: la mia casa.
+? ___ madre è insegnante. (my) | Mia | La mia | Il mio | One relative takes no article: mia madre.
+? Come si chiama ___ fratello? (your) | tuo | il tuo | tua | One relative takes no article: tuo fratello.
+? ___ amici sono simpatici. (your, one friend) | I tuoi | I tui | Le tue | Masculine plural: i tuoi amici.
+? ___ fratelli vivono a Roma. (my) | I miei | Miei | I mii | Several relatives take the article: i miei fratelli.
+? Anna cerca ___ cane. (her) | il suo | la sua | il loro | It agrees with "cane", not with Anna: il suo cane.
+? Marco cerca ___ borsa. (his) | la sua | il suo | la loro | It agrees with "borsa", not with Marco: la sua borsa.
+? ___ macchina è vecchia. (our) | La nostra | Il nostro | Nostra | "Macchina" is feminine: la nostra macchina.
+? Ragazzi, dov'è ___ insegnante? (your) | il vostro | il tuo | vostro | To several people: il vostro insegnante.
+? Marco e Sara vendono ___ casa. (their) | la loro | la sua | loro | Two owners: la loro casa.
+? ___ scarpe sono nuove. (my) | Le mie | I miei | Le mia | Feminine plural: le mie scarpe.
+? ___ padre lavora molto. (their) | Il loro | Loro | Il suo | "Loro" always keeps the article: il loro padre.
+? Dove sono ___ chiavi? (your, one friend) | le tue | i tuoi | tue | Feminine plural: le tue chiavi.
+? ___ sorella studia medicina. (his) | Sua | La sua | Suo | One relative takes no article: sua sorella.
+? ___ nonni abitano in campagna. (our) | I nostri | Nostri | I nostro | Several relatives take the article: i nostri nonni.
+? Signora, è questa ___ borsa? (your, polite) | la Sua | la tua | la vostra | The polite "your" is "Suo, Sua": la Sua borsa.
+? ___ zio è medico. (my) | Mio | Il mio | Mia | One relative takes no article: mio zio.
+? Leggo ___ lettere. (her) | le sue | i suoi | la sua | "Lettere" is feminine plural: le sue lettere.
+? Questo è ___ ufficio. (my) | il mio | la mia | mio | "Ufficio" is masculine and needs the article: il mio ufficio.
+
+## adjectives | Rosso, rossa, rossi | Words that describe
+# They agree
+An adjective in -o has four forms, like the noun it describes.
+- un gatto nero, una borsa nera = a black cat, a black bag
+- due gatti neri, due borse nere = two black cats, two black bags
+# Adjectives in -e
+They have only two: -e for one, -i for several.
+- un uomo gentile, una donna gentile = a kind man, a kind woman
+- persone gentili = kind people
+# After the noun
+Most come after it. Colors and nationalities always do.
+- una macchina rossa = a red car
+- un ristorante italiano = an Italian restaurant
+# Before the noun
+Short common ones often come first: bello, buono, grande, piccolo, nuovo, vecchio.
+- un piccolo problema = a small problem
+- un buon vino = a good wine
+# Some never change
+Blu, rosa and viola stay the same.
+- due borse blu = two blue bags
+? una borsa ___ (black) | nera | nero | neri | "Borsa" is feminine: nera.
+? un gatto ___ (black) | nero | nera | nere | "Gatto" is masculine: nero.
+? due macchine ___ (red) | rosse | rossa | rossi | Feminine plural: rosse.
+? due libri ___ (new) | nuovi | nuove | nuovo | Masculine plural: nuovi.
+? una donna ___ (kind) | gentile | gentila | gentili | Adjectives in -e are the same for both: gentile.
+? persone ___ (kind) | gentili | gentile | gentilie | Several people: gentili.
+? La casa è ___. (small) | piccola | piccolo | piccole | "Casa" is feminine: piccola.
+? I bambini sono ___. (tired) | stanchi | stanci | stanche | Masculine plural with h to keep the hard sound: stanchi.
+? Le mie amiche sono ___. (Italian) | italiane | italiani | italiana | Feminine plural: italiane.
+? due borse ___ (blue) | blu | blue | bli | "Blu" never changes.
+? Marta è ___. (tall) | alta | alto | alte | Marta is a woman: alta.
+? Gli esercizi sono ___. (easy) | facili | facile | facila | Plural of an adjective in -e: facili.
+? How do you say "a red car"? Una ___. | macchina rossa | rossa macchina | macchina rosso | Colors come after the noun and agree.
+? È un ___ vino. (good) | buon | buono | buona | Before the noun "buono" is short, like "un": un buon vino.
+? L'acqua è ___. (cold) | fredda | freddo | fredde | "Acqua" is feminine: fredda.
+? un ristorante ___ (Chinese) | cinese | cineso | cinesi | "Cinese" ends in -e: one restaurant, cinese.
+? Le strade sono ___. (long) | lunghe | lunge | lunghi | Feminine plural with h to keep the hard sound: lunghe.
+? Il film è ___. (interesting) | interessante | interessanto | interessanti | "Interessante" ends in -e: one film, interessante.
+? Mario e Lucia sono ___. (married) | sposati | sposate | sposato | A man and a woman together are masculine plural: sposati.
+? una lezione ___ (difficult) | difficile | difficila | difficili | "Difficile" ends in -e: one lesson, difficile.
+? un ___ giorno (beautiful) | bel | bello | bella | Before the noun "bello" is short, like "il": un bel giorno.
+
+## piacere | Mi piace | Saying what you like
+# Things please you
+Italian says "coffee pleases me". One thing or a verb takes "piace", several things take "piacciono".
+- Mi piace il caffè. = I like coffee.
+- Mi piacciono i gatti. = I like cats.
+# Who likes it
+mi (me), ti (you), gli (him), le (her, or the polite "you"), ci (us), vi (you, several people), gli (them)
+- Ti piace la musica? = Do you like the music?
+- Ci piace il mare. = We like the sea.
+# With a verb
+Then it is always "piace".
+- Mi piace cucinare. = I like cooking.
+# With a name
+Put "a" in front of the name.
+- A Marco piace il calcio. = Marco likes football.
+# No
+"Non" goes in front of everything.
+- Non mi piace il pesce. = I don't like fish.
+? Mi ___ il cioccolato. | piace | piacciono | piaccio | One thing: piace.
+? Mi ___ i cani. | piacciono | piace | piaccio | Several things: piacciono.
+? Mi ___ leggere. | piace | piacciono | piaccio | With a verb it is always "piace".
+? ___ piace la pizza? (you, one friend) | Ti | Tu | Te | "To you" is "ti".
+? ___ piace il mare. (we) | Ci | Noi | Vi | "To us" is "ci".
+? ___ Anna piace ballare. | A | Per | Di | A name takes "a": a Anna piace.
+? Non ___ piace il pesce. (I) | mi | io | me | "To me" is "mi": non mi piace.
+? Sara è vegetariana. Non ___ piace la carne. | le | gli | lei | "To her" is "le".
+? Marco è sportivo. ___ piace il calcio. | Gli | Le | Lui | "To him" is "gli".
+? Ti ___ queste scarpe? | piacciono | piace | piaci | Several things: piacciono.
+? A Luca ___ i film italiani. | piacciono | piace | piaccio | The films are several: piacciono.
+? Mi piace molto ___ in montagna. | camminare | cammino | camminando | After "piace" the verb stays in the infinitive.
+? Ragazzi, ___ piace il gelato? | vi | ti | ci | To several people it is "vi".
+? ___ mi piace il freddo. | Non | No | Niente | "Non" goes in front of everything: non mi piace.
+? Ci ___ le lingue. | piacciono | piace | piaciamo | Languages are several: piacciono.
+? Mi ___ questa canzone. | piace | piacciono | piacere | One song: piace.
+? Signora, ___ piace il vino? | Le | Ti | Gli | The polite "to you" is "Le".
+? Ai bambini ___ giocare. | piace | piacciono | piacere | With a verb it is always "piace".
+? A ___ piace il tè, non il caffè. (me, with stress) | me | mi | io | After "a" it is "me": a me piace.
+? Mi piace ___ caffè. | il | un | del | Liking something in general takes the article "the": il caffè.
+
+## there_is | C'è, ci sono | There is, and where it is
+# One or several
+"C'è" is "there is", "ci sono" is "there are".
+- C'è un bar qui vicino. = There's a café nearby.
+- Ci sono due letti. = There are two beds.
+# Asking and denying
+- C'è una farmacia? = Is there a pharmacy?
+- Non c'è tempo. = There is no time.
+# Something you already know
+For a thing you know, say where it is with "è" and "sono".
+- Il libro è sul tavolo. = The book is on the table.
+- Le chiavi sono nella borsa. = The keys are in the bag.
+# Where
+qui (here), lì (there), sopra (above), sotto (under), dietro (behind), davanti a (in front of), accanto a (next to), tra (between)
+- Il gatto è sotto la sedia. = The cat is under the chair.
+- La banca è accanto al cinema. = The bank is next to the cinema.
+? ___ un cane in giardino. | C'è | Ci sono | È | One dog: c'è.
+? ___ molte persone in piazza. | Ci sono | C'è | Sono | Several people: ci sono.
+? Non ___ latte in frigo. | c'è | ci sono | sono | Milk is not counted, so it is singular: non c'è latte.
+? ___ una banca qui vicino? | C'è | Ci sono | È | One bank: c'è una banca?
+? Il gatto ___ sotto il letto. | è | c'è un | sono | You say where the cat is: è.
+? Le scarpe ___ dietro la porta. | sono | ci sono delle | è | You say where the shoes are: sono.
+? In questa stanza ___ due finestre. | ci sono | c'è | è | Two windows: ci sono.
+? Quanti studenti ___ in classe? | ci sono | c'è | è | Several students: ci sono.
+? Il cane è ___ la sedia. (under) | sotto | sopra | dietro | "Under" is "sotto".
+? La farmacia è accanto ___ stazione. | alla | la | della | "Next to" is "accanto a", and a + la is "alla".
+? Il parco è ___ la scuola e la chiesa. (between) | tra | sotto | sopra | "Between" is "tra" or "fra".
+? L'autobus è davanti ___ scuola. | alla | della | nella | "In front of" is "davanti a", and a + la is "alla".
+? Nel mio quartiere ___ un supermercato. | c'è | ci sono | sono | One supermarket: c'è.
+? ___ problemi? | Ci sono | C'è | È | Several problems: ci sono.
+? Non ___ più biglietti. | ci sono | c'è | è | Several tickets: non ci sono.
+? Oggi ___ il sole. | c'è | ci sono | sono | "The sun is shining" is "c'è il sole".
+? Dove ___ i miei occhiali? | sono | ci sono | è | You ask where they are, and glasses are plural: sono.
+? Il giardino è ___ la casa. (behind) | dietro | tra | sopra | "Behind" is "dietro".
+? In città ___ tre musei. | ci sono | c'è | è | Three museums: ci sono.
+? ___ qualcuno in casa? | C'è | Ci sono | Sono | "Qualcuno" is singular: c'è qualcuno?
+
+## irregular | Vado, faccio, vengo | Going, doing, coming
+# To go and to do
+andare: vado, vai, va, andiamo, andate, vanno
+fare: faccio, fai, fa, facciamo, fate, fanno
+- Vado al lavoro. = I'm going to work.
+- Che cosa fai? = What are you doing?
+# To stay and to give
+stare: sto, stai, sta, stiamo, state, stanno
+dare: do, dai, dà, diamo, date, danno
+- Come stai? – Sto bene. = How are you? – I'm well.
+# To come and to go out
+venire: vengo, vieni, viene, veniamo, venite, vengono
+uscire: esco, esci, esce, usciamo, uscite, escono
+- Vieni con noi? = Are you coming with us?
+- Esco alle otto. = I go out at eight.
+# To say and to drink
+dire: dico, dici, dice, diciamo, dite, dicono
+bere: bevo, bevi, beve, beviamo, bevete, bevono
+# Fare in many phrases
+- fare colazione, fare la doccia = to have breakfast, to have a shower
+- Fa freddo. = It's cold.
+? Io ___ a scuola. (andare) | vado | ando | va | Andare: io vado.
+? Noi ___ al cinema. (andare) | andiamo | vadiamo | andate | Andare: noi andiamo.
+? Loro ___ in vacanza. (andare) | vanno | andano | vano | Andare: loro vanno.
+? Che lavoro ___? (fare, you, one friend) | fai | fa | faci | Fare: tu fai.
+? Io ___ colazione alle sette. (fare) | faccio | faco | fazzo | Fare: io faccio.
+? Oggi ___ caldo. | fa | fanno | fai | The weather "makes" hot and cold: fa caldo.
+? Come ___? – Bene, grazie. (stare, you, one friend) | stai | sei | sta | How somebody is: stare. Tu stai.
+? I nonni ___ bene. (stare) | stanno | stano | sono | Stare: loro stanno.
+? Marco ___ con noi. (venire) | viene | vene | vieni | Venire: lui viene.
+? Io ___ domani. (venire) | vengo | veno | vieno | Venire: io vengo.
+? Loro ___ alle otto. (uscire) | escono | uscono | esce | Uscire: loro escono.
+? Noi ___ stasera. (uscire) | usciamo | esciamo | uscite | Uscire: noi usciamo.
+? Io ___ la verità. (dire) | dico | dicio | dice | Dire: io dico.
+? Tu ___ il caffè? (bere) | bevi | beri | beve | Bere: tu bevi.
+? Noi ___ acqua. (bere) | beviamo | beriamo | bevete | Bere: noi beviamo.
+? Anna mi ___ un libro. (dare) | dà | da | dai | "Gives" has an accent: dà.
+? Voi ___ sport? (fare) | fate | fare | facete | Fare: voi fate.
+? Voi ___ a casa? (andare) | andate | vate | vadete | Andare: voi andate.
+? Loro ___ la spesa il sabato. (fare) | fanno | fano | faccono | Fare: loro fanno.
+? Che cosa ___ tua madre? (dire) | dice | dici | dicia | Dire: lei dice.
+? Con chi ___? (uscire, you, one friend) | esci | usci | esce | Uscire: tu esci.
+
+## places | A Roma, in Italia, dal medico | In, at and to
+# Cities and countries
+The same word means "in" and "to". Cities take "a", countries take "in".
+- Vivo a Roma. = I live in Rome.
+- Vado in Italia. = I'm going to Italy.
+# Fixed phrases
+a casa, a scuola, a letto, a teatro
+in ufficio, in banca, in centro, in montagna, in vacanza, in cucina
+- Sono a casa. = I'm at home.
+- Lavoro in banca. = I work at a bank.
+# Going to a person
+"Da" with a person or a job means "to" or "at" their place.
+- Vado dal medico. = I'm going to the doctor's.
+- Mangiamo da Lucia. = We eat at Lucia's.
+# Where from
+"Essere di" tells where you are from, "venire da" where you come from.
+- Sono di Londra. = I'm from London.
+- Vengo da Londra. = I come from London.
+# Going by
+- in treno, in macchina, a piedi = by train, by car, on foot
+? Abito ___ Milano. | a | in | da | Cities take "a": a Milano.
+? Vivo ___ Italia. | in | a | di | Countries take "in": in Italia.
+? Domani vado ___ Parigi. | a | in | di | "To" a city is also "a": a Parigi.
+? Andiamo ___ Francia. | in | a | di | "To" a country is also "in": in Francia.
+? Sono ___ casa. | a | di | da | "At home" is "a casa".
+? I bambini vanno ___ scuola. | a | da | di | "To school" is "a scuola".
+? Lavoro ___ ufficio. | in | a | da | "At the office" is "in ufficio".
+? Vado ___ Marco stasera. (to his place) | da | a | in | To a person's place is "da".
+? Devo andare ___ medico. | dal | al | nel | To a person's place is "da", and da + il is "dal".
+? Sono ___ Londra. (I'm from) | di | da | a | "Essere" takes "di": sono di Londra.
+? Vengo ___ Spagna. (from) | dalla | di | in | "Venire" takes "da", and countries keep their article: dalla Spagna.
+? Vado al lavoro ___ treno. | in | a | con | "By train" is "in treno".
+? Vengo a scuola ___ piedi. | a | in | con | "On foot" is "a piedi".
+? Mia madre è ___ cucina. | in | a | da | "In the kitchen" is "in cucina".
+? D'estate andiamo ___ montagna. | in | a | di | "To the mountains" is "in montagna".
+? È tardi, vado ___ letto. | a | in | da | "To bed" is "a letto".
+? Ceniamo ___ Lucia. (at her place) | da | a | in | At a person's place is "da".
+? Mio fratello studia ___ Bologna. | a | in | di | Cities take "a": a Bologna.
+? Andiamo ___ macchina o in autobus? | in | a | con | "By car" is "in macchina".
+? Siamo ___ vacanza. | in | a | da | "On vacation" is "in vacanza".
+? Di ___ sei? – Sono di Torino. | dove | qui | chi | "Where are you from?" is "di dove sei?".

@@ -1,0 +1,282 @@
+{
+  "id": "direct_object",
+  "title": "Lo, la, li, le",
+  "subtitle": "Him, her, it, them",
+  "level": "a2",
+  "sections": [
+    {
+      "heading": "The forms",
+      "body": "mi (me), ti (you), lo (him, it), la (her, it), ci (us), vi (you, several people), li (them), le (them, feminine). The polite \"you\" is \"La\".",
+      "examples": [
+        {
+          "target": "Lo vedo.",
+          "known": "I see him. / I see it."
+        },
+        {
+          "target": "La conosco.",
+          "known": "I know her."
+        }
+      ]
+    },
+    {
+      "heading": "In front of the verb",
+      "body": "",
+      "examples": [
+        {
+          "target": "Compri il pane? – Sì, lo compro.",
+          "known": "Are you buying the bread? – Yes, I'm buying it."
+        },
+        {
+          "target": "Non li capisco.",
+          "known": "I don't understand them."
+        }
+      ]
+    },
+    {
+      "heading": "L'",
+      "body": "Before a vowel or an h, \"lo\" and \"la\" become \"l'\".",
+      "examples": [
+        {
+          "target": "L'ho visto.",
+          "known": "I saw him."
+        }
+      ]
+    },
+    {
+      "heading": "After an infinitive",
+      "body": "It hangs on, and the -e goes.",
+      "examples": [
+        {
+          "target": "Voglio vederlo. / Lo voglio vedere.",
+          "known": "I want to see it."
+        }
+      ]
+    },
+    {
+      "heading": "In the past the ending agrees",
+      "body": "",
+      "examples": [
+        {
+          "target": "Le chiavi? Le ho perse.",
+          "known": "The keys? I lost them."
+        },
+        {
+          "target": "Anna? L'ho vista ieri.",
+          "known": "Anna? I saw her yesterday."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "Compri il latte? – Sì, ___ compro.",
+      "options": [
+        "li",
+        "lo",
+        "la"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Il latte\" is masculine: lo."
+    },
+    {
+      "prompt": "Vedi la ragazza? – Sì, ___ vedo.",
+      "options": [
+        "la",
+        "le",
+        "lo"
+      ],
+      "correct_index": 0,
+      "explanation": "\"La ragazza\" is feminine: la."
+    },
+    {
+      "prompt": "Mangi le mele? – Sì, ___ mangio.",
+      "options": [
+        "li",
+        "le",
+        "la"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Le mele\" is feminine plural: le."
+    },
+    {
+      "prompt": "Leggi i libri? – Sì, ___ leggo.",
+      "options": [
+        "li",
+        "gli",
+        "le"
+      ],
+      "correct_index": 0,
+      "explanation": "\"I libri\" is masculine plural: li."
+    },
+    {
+      "prompt": "Marco? Non ___ conosco.",
+      "options": [
+        "gli",
+        "la",
+        "lo"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Him\" is \"lo\"."
+    },
+    {
+      "prompt": "Mi ami? – Sì, ___ amo.",
+      "options": [
+        "mi",
+        "te",
+        "ti"
+      ],
+      "correct_index": 2,
+      "explanation": "\"You\" is \"ti\": ti amo."
+    },
+    {
+      "prompt": "Ragazzi, ___ aspetto qui.",
+      "options": [
+        "ti",
+        "ci",
+        "vi"
+      ],
+      "correct_index": 2,
+      "explanation": "Several people: vi."
+    },
+    {
+      "prompt": "Noi siamo qui. ___ vedi?",
+      "options": [
+        "Vi",
+        "Noi",
+        "Ci"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Us\" is \"ci\"."
+    },
+    {
+      "prompt": "Voglio ___ questo film. (vedere)",
+      "options": [
+        "vedere",
+        "vederlo",
+        "vedo"
+      ],
+      "correct_index": 0,
+      "explanation": "The film is already named, so no \"lo\" is needed: vedere questo film."
+    },
+    {
+      "prompt": "Questo film è bello. Voglio ___.",
+      "options": [
+        "vederla",
+        "vedere lo",
+        "vederlo"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Il film\" is \"lo\", and it hangs on: vederlo."
+    },
+    {
+      "prompt": "La pizza? ___ mangio domani.",
+      "options": [
+        "La",
+        "Lo",
+        "Le"
+      ],
+      "correct_index": 0,
+      "explanation": "\"La pizza\" is feminine: la."
+    },
+    {
+      "prompt": "Hai visto Paolo? – Sì, ___ visto ieri.",
+      "options": [
+        "la ho",
+        "lo",
+        "l'ho"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Lo ho\" becomes \"l'ho\"."
+    },
+    {
+      "prompt": "Hai chiuso la porta? – Sì, l'ho ___.",
+      "options": [
+        "chiusa",
+        "chiuso",
+        "chiuse"
+      ],
+      "correct_index": 0,
+      "explanation": "With \"la\" the ending agrees: l'ho chiusa."
+    },
+    {
+      "prompt": "Le chiavi? Le ho ___. (perdere)",
+      "options": [
+        "persi",
+        "perse",
+        "perso"
+      ],
+      "correct_index": 1,
+      "explanation": "With \"le\" the ending agrees: perse."
+    },
+    {
+      "prompt": "I biglietti? Li ho ___. (comprare)",
+      "options": [
+        "comprato",
+        "comprati",
+        "comprate"
+      ],
+      "correct_index": 1,
+      "explanation": "With \"li\" the ending agrees: comprati."
+    },
+    {
+      "prompt": "Signora, ___ chiamo domani.",
+      "options": [
+        "La",
+        "Lo",
+        "Ti"
+      ],
+      "correct_index": 0,
+      "explanation": "The polite \"you\" is \"La\", also for a man."
+    },
+    {
+      "prompt": "Chi prepara la cena? – ___ preparo io.",
+      "options": [
+        "Lo",
+        "La",
+        "Li"
+      ],
+      "correct_index": 1,
+      "explanation": "\"La cena\" is feminine: la."
+    },
+    {
+      "prompt": "Non ___ capisco. (you, one friend)",
+      "options": [
+        "ti",
+        "tu",
+        "te"
+      ],
+      "correct_index": 0,
+      "explanation": "\"You\" in front of the verb is \"ti\"."
+    },
+    {
+      "prompt": "Conosci i miei fratelli? – No, non ___ conosco.",
+      "options": [
+        "le",
+        "gli",
+        "li"
+      ],
+      "correct_index": 2,
+      "explanation": "\"I fratelli\" is masculine plural: li."
+    },
+    {
+      "prompt": "Dove sono gli occhiali? – Non ___ trovo.",
+      "options": [
+        "lo",
+        "gli",
+        "li"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Them\" is \"li\". \"Gli\" means \"to him\" or \"to them\"."
+    },
+    {
+      "prompt": "Il conto? ___ pago io.",
+      "options": [
+        "Lo",
+        "Li",
+        "La"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Il conto\" is masculine: lo."
+    }
+  ]
+}

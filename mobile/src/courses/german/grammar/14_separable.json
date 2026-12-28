@@ -1,0 +1,264 @@
+{
+  "id": "separable",
+  "title": "Ich stehe auf",
+  "subtitle": "Verbs in two parts",
+  "level": "a1",
+  "sections": [
+    {
+      "heading": "The first part goes to the end",
+      "body": "Many verbs have a small word in front: aufstehen, anrufen, einkaufen. In a sentence it moves to the very end.",
+      "examples": [
+        {
+          "target": "Ich stehe um sieben auf.",
+          "known": "I get up at seven."
+        },
+        {
+          "target": "Sie ruft ihre Mutter an.",
+          "known": "She calls her mother."
+        }
+      ]
+    },
+    {
+      "heading": "Questions",
+      "body": "",
+      "examples": [
+        {
+          "target": "Wann kommt der Zug an?",
+          "known": "When does the train arrive?"
+        }
+      ]
+    },
+    {
+      "heading": "After a modal verb it stays in one piece",
+      "body": "",
+      "examples": [
+        {
+          "target": "Ich muss früh aufstehen.",
+          "known": "I have to get up early."
+        }
+      ]
+    },
+    {
+      "heading": "How to tell",
+      "body": "an-, auf-, aus-, ein-, mit-, zurück-, fern-, ab- and vor- move. be-, ver-, er-, ge-, ent- and zer- never do.",
+      "examples": [
+        {
+          "target": "Ich besuche Oma.",
+          "known": "I'm visiting grandma."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "Ich stehe um sechs Uhr ___. (get up)",
+      "options": [
+        "an",
+        "auf",
+        "ein"
+      ],
+      "correct_index": 1,
+      "explanation": "\"To get up\" is \"aufstehen\": ich stehe auf."
+    },
+    {
+      "prompt": "Paul ruft seinen Vater ___. (phones)",
+      "options": [
+        "aus",
+        "auf",
+        "an"
+      ],
+      "correct_index": 2,
+      "explanation": "\"To call\" is \"anrufen\": er ruft an."
+    },
+    {
+      "prompt": "Wir kaufen im Supermarkt ___.",
+      "options": [
+        "ein",
+        "aus",
+        "an"
+      ],
+      "correct_index": 0,
+      "explanation": "\"To go shopping\" is \"einkaufen\": wir kaufen ein."
+    },
+    {
+      "prompt": "Der Zug kommt um neun ___.",
+      "options": [
+        "ein",
+        "an",
+        "auf"
+      ],
+      "correct_index": 1,
+      "explanation": "\"To arrive\" is \"ankommen\": er kommt an."
+    },
+    {
+      "prompt": "Abends sehen wir ___. (watch TV)",
+      "options": [
+        "zurück",
+        "ein",
+        "fern"
+      ],
+      "correct_index": 2,
+      "explanation": "\"To watch TV\" is \"fernsehen\": wir sehen fern."
+    },
+    {
+      "prompt": "Kommst du ins Kino ___? (along)",
+      "options": [
+        "ein",
+        "auf",
+        "mit"
+      ],
+      "correct_index": 2,
+      "explanation": "\"To come along\" is \"mitkommen\": kommst du mit?"
+    },
+    {
+      "prompt": "Wann ___ du auf?",
+      "options": [
+        "steht",
+        "aufstehst",
+        "stehst"
+      ],
+      "correct_index": 2,
+      "explanation": "The verb splits up: du stehst auf."
+    },
+    {
+      "prompt": "Ich muss heute ___. (to go shopping)",
+      "options": [
+        "kaufe ein",
+        "kaufen ein",
+        "einkaufen"
+      ],
+      "correct_index": 2,
+      "explanation": "After a modal verb it stays in one piece."
+    },
+    {
+      "prompt": "Der Film ___ um acht an.",
+      "options": [
+        "fängt",
+        "fangt",
+        "anfängt"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Anfangen\" splits up and changes its vowel: er fängt an."
+    },
+    {
+      "prompt": "Kannst du mich morgen ___? (call)",
+      "options": [
+        "anrufen",
+        "rufen an",
+        "rufst an"
+      ],
+      "correct_index": 0,
+      "explanation": "After a modal verb it stays in one piece."
+    },
+    {
+      "prompt": "Lisa lädt ihre Freunde ___. (invites)",
+      "options": [
+        "an",
+        "ein",
+        "auf"
+      ],
+      "correct_index": 1,
+      "explanation": "\"To invite\" is \"einladen\": sie lädt ein."
+    },
+    {
+      "prompt": "Ich ___ meine Tante. (visit)",
+      "options": [
+        "suche be",
+        "besuche",
+        "besuchen"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Be-\" never moves: ich besuche."
+    },
+    {
+      "prompt": "Wann kommst du nach Hause ___? (back)",
+      "options": [
+        "an",
+        "mit",
+        "zurück"
+      ],
+      "correct_index": 2,
+      "explanation": "\"To come back\" is \"zurückkommen\": du kommst zurück."
+    },
+    {
+      "prompt": "Ich ___ das Wort nicht.",
+      "options": [
+        "stehe ver",
+        "aufstehe",
+        "verstehe"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Ver-\" never moves: ich verstehe."
+    },
+    {
+      "prompt": "Das Kind macht die Tür ___. (opens)",
+      "options": [
+        "ein",
+        "ab",
+        "auf"
+      ],
+      "correct_index": 2,
+      "explanation": "\"To open\" is \"aufmachen\": es macht die Tür auf."
+    },
+    {
+      "prompt": "Tom ___ um zwölf ein. (falls asleep)",
+      "options": [
+        "schlaft",
+        "schläft",
+        "einschläft"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Einschlafen\" splits up and changes its vowel: er schläft ein."
+    },
+    {
+      "prompt": "Mach bitte das Licht ___! (off)",
+      "options": [
+        "auf",
+        "ein",
+        "aus"
+      ],
+      "correct_index": 2,
+      "explanation": "\"To turn off\" is \"ausmachen\": mach das Licht aus."
+    },
+    {
+      "prompt": "Wir möchten heute ___. (go out)",
+      "options": [
+        "ausgehen",
+        "gehen aus",
+        "gehen wir aus"
+      ],
+      "correct_index": 0,
+      "explanation": "After \"möchten\" it stays in one piece."
+    },
+    {
+      "prompt": "Am Samstag räume ich mein Zimmer ___. (tidy up)",
+      "options": [
+        "auf",
+        "ein",
+        "an"
+      ],
+      "correct_index": 0,
+      "explanation": "\"To tidy up\" is \"aufräumen\": ich räume auf."
+    },
+    {
+      "prompt": "Das Hotel ___ schön aus. (looks)",
+      "options": [
+        "seht",
+        "sieht",
+        "aussieht"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Aussehen\" splits up and changes its vowel: es sieht aus."
+    },
+    {
+      "prompt": "Der Bus fährt gleich ___. (leaves)",
+      "options": [
+        "ab",
+        "mit",
+        "ein"
+      ],
+      "correct_index": 0,
+      "explanation": "\"To leave\" is \"abfahren\": er fährt ab."
+    }
+  ]
+}

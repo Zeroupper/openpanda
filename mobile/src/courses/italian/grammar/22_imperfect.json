@@ -1,0 +1,266 @@
+{
+  "id": "imperfect",
+  "title": "Parlavo, leggevo",
+  "subtitle": "The past: it used to be so",
+  "level": "a2",
+  "sections": [
+    {
+      "heading": "The endings",
+      "body": "Take off -re and add: -vo, -vi, -va, -vamo, -vate, -vano.",
+      "examples": [
+        {
+          "target": "parlavo, parlavi, parlava, parlavamo, parlavate, parlavano",
+          "known": "I used to speak ..."
+        },
+        {
+          "target": "leggevo, dormivo",
+          "known": "I used to read, I used to sleep"
+        }
+      ]
+    },
+    {
+      "heading": "Essere, fare, dire, bere",
+      "body": "essere: ero, eri, era, eravamo, eravate, erano",
+      "examples": [
+        {
+          "target": "facevo, dicevo, bevevo",
+          "known": "I did, I said, I drank"
+        }
+      ]
+    },
+    {
+      "heading": "When to use it",
+      "body": "For habits, and for how things were.",
+      "examples": [
+        {
+          "target": "Da bambino giocavo a calcio.",
+          "known": "As a child I used to play football."
+        },
+        {
+          "target": "Era una bella giornata.",
+          "known": "It was a beautiful day."
+        },
+        {
+          "target": "Avevo dieci anni.",
+          "known": "I was ten."
+        },
+        {
+          "target": "Pioveva.",
+          "known": "It was raining."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "Da bambino io ___ molto. (leggere)",
+      "options": [
+        "leggevo",
+        "leggavo",
+        "leggeva"
+      ],
+      "correct_index": 0,
+      "explanation": "Leggere: leggevo."
+    },
+    {
+      "prompt": "Noi ___ a Napoli. (abitare)",
+      "options": [
+        "abitavate",
+        "abitavamo",
+        "abitevamo"
+      ],
+      "correct_index": 1,
+      "explanation": "Abitare: abitavamo."
+    },
+    {
+      "prompt": "Mia nonna ___ benissimo. (cucinare)",
+      "options": [
+        "cucinava",
+        "cucinavano",
+        "cucineva"
+      ],
+      "correct_index": 0,
+      "explanation": "Cucinare: cucinava."
+    },
+    {
+      "prompt": "Quando ___ piccolo, avevo un cane. (essere, I)",
+      "options": [
+        "stavo",
+        "ero",
+        "era"
+      ],
+      "correct_index": 1,
+      "explanation": "Essere: io ero."
+    },
+    {
+      "prompt": "Da bambino tu ___ timido. (essere)",
+      "options": [
+        "eri",
+        "era",
+        "esevi"
+      ],
+      "correct_index": 0,
+      "explanation": "Essere: tu eri."
+    },
+    {
+      "prompt": "Che tempo ___? (fare)",
+      "options": [
+        "faceva",
+        "fava",
+        "facieva"
+      ],
+      "correct_index": 0,
+      "explanation": "Fare: faceva."
+    },
+    {
+      "prompt": "I miei nonni ___ una fattoria. (avere)",
+      "options": [
+        "avevano",
+        "avavano",
+        "aveva"
+      ],
+      "correct_index": 0,
+      "explanation": "Avere: loro avevano."
+    },
+    {
+      "prompt": "Ieri ___ molto freddo. (fare)",
+      "options": [
+        "facevano",
+        "era",
+        "faceva"
+      ],
+      "correct_index": 2,
+      "explanation": "The weather is \"fare\": faceva freddo."
+    },
+    {
+      "prompt": "Tu ___ il francese a scuola? (studiare)",
+      "options": [
+        "studievi",
+        "studiavi",
+        "studiava"
+      ],
+      "correct_index": 1,
+      "explanation": "Studiare: tu studiavi."
+    },
+    {
+      "prompt": "Loro ___ sempre tardi. (dormire)",
+      "options": [
+        "dormivano",
+        "dormevano",
+        "dormiva"
+      ],
+      "correct_index": 0,
+      "explanation": "Dormire: loro dormivano."
+    },
+    {
+      "prompt": "Voi ___ amici? (essere)",
+      "options": [
+        "eravate",
+        "eravamo",
+        "esevate"
+      ],
+      "correct_index": 0,
+      "explanation": "Essere: voi eravate."
+    },
+    {
+      "prompt": "Io non ___ niente. (capire)",
+      "options": [
+        "capivo",
+        "capiscevo",
+        "capevo"
+      ],
+      "correct_index": 0,
+      "explanation": "Capire: capivo, with no -isc-."
+    },
+    {
+      "prompt": "Mio padre ___ il caffè senza zucchero. (bere)",
+      "options": [
+        "beva",
+        "beveva",
+        "bereva"
+      ],
+      "correct_index": 1,
+      "explanation": "Bere: beveva."
+    },
+    {
+      "prompt": "Che cosa ___ il professore? (dire)",
+      "options": [
+        "diva",
+        "direva",
+        "diceva"
+      ],
+      "correct_index": 2,
+      "explanation": "Dire: diceva."
+    },
+    {
+      "prompt": "Ogni estate noi ___ al mare. (andare)",
+      "options": [
+        "andavano",
+        "andevamo",
+        "andavamo"
+      ],
+      "correct_index": 2,
+      "explanation": "Andare: andavamo."
+    },
+    {
+      "prompt": "Nel 2010 io ___ vent'anni. (avere)",
+      "options": [
+        "ero",
+        "aveva",
+        "avevo"
+      ],
+      "correct_index": 2,
+      "explanation": "Italian \"has\" years: avevo vent'anni."
+    },
+    {
+      "prompt": "La casa ___ grande e vecchia. (essere)",
+      "options": [
+        "aveva",
+        "era",
+        "ero"
+      ],
+      "correct_index": 1,
+      "explanation": "Essere: la casa era."
+    },
+    {
+      "prompt": "Quando ero giovane ___ a tennis. (giocare)",
+      "options": [
+        "giocavo",
+        "giochavo",
+        "giocevo"
+      ],
+      "correct_index": 0,
+      "explanation": "Giocare: giocavo."
+    },
+    {
+      "prompt": "I bambini ___ in giardino ogni giorno. (giocare)",
+      "options": [
+        "giocevano",
+        "giocavano",
+        "giocava"
+      ],
+      "correct_index": 1,
+      "explanation": "Loro takes -vano: giocavano."
+    },
+    {
+      "prompt": "___ le otto di sera. (essere)",
+      "options": [
+        "Era",
+        "Eravano",
+        "Erano"
+      ],
+      "correct_index": 2,
+      "explanation": "The time is plural: erano le otto."
+    },
+    {
+      "prompt": "Da piccola Anna ___ la musica. (amare)",
+      "options": [
+        "ameva",
+        "amavo",
+        "amava"
+      ],
+      "correct_index": 2,
+      "explanation": "Amare: lei amava."
+    }
+  ]
+}

@@ -1,0 +1,272 @@
+{
+  "id": "perfect_essere",
+  "title": "Sono andato",
+  "subtitle": "The past with \"essere\"",
+  "level": "a2",
+  "sections": [
+    {
+      "heading": "Going, coming, staying, becoming",
+      "body": "Some verbs take \"essere\" in the past: andare, venire, arrivare, partire, tornare, uscire, entrare, restare, nascere, morire, diventare, essere, stare.",
+      "examples": [
+        {
+          "target": "Sono andato a Roma.",
+          "known": "I went to Rome. (a man speaking)"
+        },
+        {
+          "target": "È arrivato il treno.",
+          "known": "The train has arrived."
+        }
+      ]
+    },
+    {
+      "heading": "Now the ending agrees",
+      "body": "With \"essere\" the participle changes like an adjective.",
+      "examples": [
+        {
+          "target": "Marco è andato, Anna è andata",
+          "known": "Marco went, Anna went"
+        },
+        {
+          "target": "I ragazzi sono partiti, le ragazze sono partite",
+          "known": "the boys left, the girls left"
+        }
+      ]
+    },
+    {
+      "heading": "All reflexive verbs",
+      "body": "",
+      "examples": [
+        {
+          "target": "Mi sono alzato presto.",
+          "known": "I got up early. (a man)"
+        },
+        {
+          "target": "Maria si è svegliata.",
+          "known": "Maria woke up."
+        }
+      ]
+    },
+    {
+      "heading": "To be",
+      "body": "\"Essere\" and \"stare\" share a participle: stato.",
+      "examples": [
+        {
+          "target": "Sono stata a Milano.",
+          "known": "I've been to Milan. (a woman)"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "Marco ___ andato a casa.",
+      "options": [
+        "è",
+        "ha",
+        "sono"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Andare\" takes \"essere\": è andato."
+    },
+    {
+      "prompt": "Anna è ___ a Roma. (andare)",
+      "options": [
+        "andato",
+        "andate",
+        "andata"
+      ],
+      "correct_index": 2,
+      "explanation": "Anna is a woman: andata."
+    },
+    {
+      "prompt": "I ragazzi sono ___. (partire)",
+      "options": [
+        "partiti",
+        "partite",
+        "partito"
+      ],
+      "correct_index": 0,
+      "explanation": "Several boys: partiti."
+    },
+    {
+      "prompt": "Le mie amiche sono ___. (arrivare)",
+      "options": [
+        "arrivate",
+        "arrivata",
+        "arrivati"
+      ],
+      "correct_index": 0,
+      "explanation": "Several women: arrivate."
+    },
+    {
+      "prompt": "Noi ___ tornati tardi.",
+      "options": [
+        "siete",
+        "siamo",
+        "abbiamo"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Tornare\" takes \"essere\": siamo tornati."
+    },
+    {
+      "prompt": "Il treno è ___. (arrivare)",
+      "options": [
+        "arrivato",
+        "arrivata",
+        "arrivare"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Treno\" is masculine: arrivato."
+    },
+    {
+      "prompt": "Mia figlia ___ nata nel 2015.",
+      "options": [
+        "ha",
+        "sono",
+        "è"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Nascere\" takes \"essere\": è nata."
+    },
+    {
+      "prompt": "Maria si ___ svegliata tardi.",
+      "options": [
+        "ha",
+        "sei",
+        "è"
+      ],
+      "correct_index": 2,
+      "explanation": "Reflexive verbs take \"essere\": si è svegliata."
+    },
+    {
+      "prompt": "Paolo si è ___ alle sei. (alzarsi)",
+      "options": [
+        "alzata",
+        "alzato",
+        "alzati"
+      ],
+      "correct_index": 1,
+      "explanation": "Paolo is a man: alzato."
+    },
+    {
+      "prompt": "Voi ___ usciti ieri sera?",
+      "options": [
+        "avete",
+        "siete",
+        "siamo"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Uscire\" takes \"essere\": siete usciti."
+    },
+    {
+      "prompt": "Marta, dove sei ___? (stare)",
+      "options": [
+        "state",
+        "stato",
+        "stata"
+      ],
+      "correct_index": 2,
+      "explanation": "Marta is a woman: stata."
+    },
+    {
+      "prompt": "Ieri ___ mangiato al ristorante. (we)",
+      "options": [
+        "abbiamo",
+        "siamo",
+        "sono"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Mangiare\" takes \"avere\": abbiamo mangiato."
+    },
+    {
+      "prompt": "Luca ___ lavorato fino alle otto.",
+      "options": [
+        "è",
+        "ha",
+        "sono"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Lavorare\" takes \"avere\": ha lavorato."
+    },
+    {
+      "prompt": "Mio nonno è ___ l'anno scorso. (morire)",
+      "options": [
+        "morta",
+        "morito",
+        "morto"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Morire\" is irregular: è morto."
+    },
+    {
+      "prompt": "La lettera è ___ ieri. (arrivare)",
+      "options": [
+        "arrivata",
+        "arrivato",
+        "arrivate"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Lettera\" is feminine: arrivata."
+    },
+    {
+      "prompt": "I bambini si sono ___. (addormentarsi)",
+      "options": [
+        "addormentati",
+        "addormentato",
+        "addormentate"
+      ],
+      "correct_index": 0,
+      "explanation": "\"I bambini\" is masculine plural: addormentati."
+    },
+    {
+      "prompt": "Giulia e Sara ___ venute alla festa.",
+      "options": [
+        "siete",
+        "hanno",
+        "sono"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Venire\" takes \"essere\": sono venute."
+    },
+    {
+      "prompt": "Anna ___ comprato un vestito.",
+      "options": [
+        "ha",
+        "è",
+        "sono"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Comprare\" takes \"avere\": ha comprato."
+    },
+    {
+      "prompt": "Marco e Anna sono ___ insieme. (uscire)",
+      "options": [
+        "uscite",
+        "uscito",
+        "usciti"
+      ],
+      "correct_index": 2,
+      "explanation": "A man and a woman together are masculine plural: usciti."
+    },
+    {
+      "prompt": "Il concerto ___ stato bellissimo.",
+      "options": [
+        "è",
+        "ha",
+        "sono"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Essere\" takes \"essere\": è stato."
+    },
+    {
+      "prompt": "Elena è ___ medico. (diventare)",
+      "options": [
+        "diventati",
+        "diventato",
+        "diventata"
+      ],
+      "correct_index": 2,
+      "explanation": "Elena is a woman: diventata."
+    }
+  ]
+}

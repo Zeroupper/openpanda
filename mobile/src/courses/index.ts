@@ -1,4 +1,4 @@
-import { danish, english, hungarian, spanish } from "../languages";
+import { danish, english, german, hungarian, italian, spanish } from "../languages";
 import type { Course } from "./types";
 
 export type * from "./types";
@@ -26,6 +26,20 @@ export const courses: Course[] = [
     known: english,
     target: spanish,
     content: () => require("./spanish").default,
+  },
+  {
+    id: "italian",
+    title: "Italian, from English",
+    known: english,
+    target: italian,
+    content: () => require("./italian").default,
+  },
+  {
+    id: "german",
+    title: "German, from English",
+    known: english,
+    target: german,
+    content: () => require("./german").default,
   },
 ];
 

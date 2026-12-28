@@ -1,0 +1,582 @@
+## genders | Der, die, das | Every noun has a gender
+# Three words for "the"
+German nouns are masculine (der), feminine (die) or neuter (das). Learn the article together with the word. All nouns are written with a capital letter.
+- der Tisch = the table
+- die Lampe = the lamp
+- das Buch = the book
+# People
+Men are "der", women "die". But it is "das Mädchen".
+- der Mann = the man
+- die Frau = the woman
+- das Kind = the child
+- das Mädchen = the girl
+# Endings that help
+Nouns in -ung, -heit, -keit, -schaft, -ion and -in are feminine, and so are most in -e. Nouns in -chen are neuter. Days, months and seasons are masculine.
+- die Wohnung = the apartment
+- die Lehrerin = the teacher (a woman)
+- das Brötchen = the bread roll
+- der Montag = Monday
+# Long words
+The last part decides.
+- die Karte, das Spiel, das Kartenspiel = the card, the game, the card game
+? ___ Tisch ist neu. | Der | Die | Das | "Tisch" is masculine: der Tisch.
+? ___ Lampe ist kaputt. | Die | Der | Das | Most nouns in -e are feminine: die Lampe.
+? ___ Buch ist gut. | Das | Der | Die | "Buch" is neuter: das Buch.
+? ___ Kind schläft. | Das | Der | Die | "Kind" is neuter: das Kind.
+? ___ Mädchen ist sechs Jahre alt. | Das | Die | Der | Nouns in -chen are neuter: das Mädchen.
+? ___ Mann liest. | Der | Die | Das | Men are "der": der Mann.
+? ___ Wohnung ist klein. | Die | Der | Das | Nouns in -ung are feminine: die Wohnung.
+? ___ Montag ist mein freier Tag. | Der | Die | Das | Days are masculine: der Montag.
+? ___ Lehrerin ist nett. | Die | Der | Das | Nouns in -in are women: die Lehrerin.
+? ___ Brötchen ist frisch. | Das | Die | Der | Nouns in -chen are neuter: das Brötchen.
+? ___ Schule ist groß. | Die | Der | Das | Most nouns in -e are feminine: die Schule.
+? ___ Sommer ist warm. | Der | Die | Das | Seasons are masculine: der Sommer.
+? ___ Haus ist alt. | Das | Der | Die | "Haus" is neuter: das Haus.
+? ___ Hund ist braun. | Der | Die | Das | "Hund" is masculine: der Hund.
+? ___ Auto ist rot. | Das | Der | Die | "Auto" is neuter: das Auto.
+? ___ Zeitung ist von heute. | Die | Das | Der | Nouns in -ung are feminine: die Zeitung.
+? ___ Haustür ist offen. | Die | Das | Der | The last part decides: die Tür, so die Haustür.
+? ___ Krankenhaus ist neu. | Das | Der | Die | The last part decides: das Haus, so das Krankenhaus.
+? ___ Kaffee ist heiß. | Der | Die | Das | "Kaffee" is masculine: der Kaffee.
+? ___ Information ist wichtig. | Die | Das | Der | Nouns in -ion are feminine: die Information.
+? ___ Wasser ist kalt. | Das | Der | Die | "Wasser" is neuter: das Wasser.
+
+## plurals | Die Tische, die Kinder | More than one
+# "The" is always "die"
+In the plural there is only one article for all three genders.
+- der Tag – die Tage = the day – the days
+- die Frau – die Frauen = the woman – the women
+- das Kind – die Kinder = the child – the children
+# The endings
+There are five, so learn the plural with the word: -e, -(e)n, -er, -s, or nothing at all. The vowel often changes too: a – ä, o – ö, u – ü.
+- der Stuhl – die Stühle = the chair – the chairs
+- das Haus – die Häuser = the house – the houses
+- das Auto – die Autos = the car – the cars
+- der Lehrer – die Lehrer = the teacher – the teachers
+# What helps
+Nouns in -e add -n. Nouns in -in add -nen. Masculine and neuter nouns in -er, -el, -en and -chen add no ending.
+- die Blume – die Blumen = the flower – the flowers
+- die Freundin – die Freundinnen = the friend – the friends (women)
+- das Mädchen – die Mädchen = the girl – the girls
+? The plural of "die Blume" is die ___. | Blumen | Blumes | Blümer | Nouns in -e add -n: die Blumen.
+? The plural of "das Kind" is die ___. | Kinder | Kinds | Kinden | "Kind" adds -er: die Kinder.
+? The plural of "das Haus" is die ___. | Häuser | Hause | Hauses | "Haus" adds -er and gets an umlaut: die Häuser.
+? The plural of "das Auto" is die ___. | Autos | Autoen | Auto | Words with another vowel than -e at the end mostly add -s: die Autos.
+? ___ Kinder spielen im Garten. | Die | Der | Das | In the plural "the" is always "die".
+? The plural of "der Tag" is die ___. | Tage | Tags | Täger | "Tag" adds -e: die Tage.
+? The plural of "die Frau" is die ___. | Frauen | Fraus | Fräue | "Frau" adds -en: die Frauen.
+? The plural of "der Lehrer" is die ___. | Lehrer | Lehrers | Lehreren | Masculine nouns in -er add nothing: die Lehrer.
+? The plural of "die Freundin" is die ___. | Freundinnen | Freundins | Freundinen | Nouns in -in add -nen: die Freundinnen.
+? The plural of "das Mädchen" is die ___. | Mädchen | Mädchens | Mädchene | Nouns in -chen add nothing: die Mädchen.
+? The plural of "der Stuhl" is die ___. | Stühle | Stuhls | Stuhlen | "Stuhl" adds -e and gets an umlaut: die Stühle.
+? Wir haben zwei ___. | Hunde | Hunds | Hunden | "Hund" adds -e: zwei Hunde.
+? Ich kaufe fünf ___. | Äpfel | Apfels | Apfeln | "Apfel" only gets an umlaut: fünf Äpfel.
+? Anna liest viele ___. | Bücher | Buchs | Buchen | "Buch" adds -er and gets an umlaut: viele Bücher.
+? Das Zimmer hat zwei ___. | Fenster | Fensters | Fenstern | Neuter nouns in -er add nothing: zwei Fenster.
+? Sie hat drei ___. | Brüder | Bruders | Brudern | "Bruder" only gets an umlaut: drei Brüder.
+? Im Park sind viele ___. | Bäume | Baums | Baumen | "Baum" adds -e and gets an umlaut: viele Bäume.
+? Wir brauchen vier ___. | Tassen | Tasses | Tässe | Nouns in -e add -n: vier Tassen.
+? Das Hotel hat fünfzig ___. | Zimmer | Zimmers | Zimmern | Neuter nouns in -er add nothing: fünfzig Zimmer.
+? Ich mache viele ___. | Fotos | Foten | Fotoe | "Foto" adds -s: viele Fotos.
+? ___ Bücher sind teuer. | Die | Das | Der | One book is "das Buch", but the plural is always "die".
+
+## a_an | Ein, eine | "A", and "not a"
+# Two forms
+"A" is "ein" for der and das, and "eine" for die.
+- ein Mann = a man
+- ein Kind = a child
+- eine Frau = a woman
+# Several things
+There is no "a" in the plural, and no word for "some".
+- Hier sind Äpfel. = Here are (some) apples.
+# Kein
+"Not a" and "no" are "kein" and "keine". In the plural it is always "keine".
+- Das ist kein Problem. = That's not a problem.
+- Das sind keine Tomaten. = Those aren't tomatoes.
+# Jobs and nationalities
+You leave out "a".
+- Ich bin Lehrer. = I'm a teacher.
+- Sie ist Ärztin. = She's a doctor.
+? Das ist ___ Tisch. | ein | eine | einer | "Der Tisch", so "ein Tisch".
+? Das ist ___ Lampe. | eine | ein | einer | "Die Lampe", so "eine Lampe".
+? Das ist ___ Buch. | ein | eine | eines | "Das Buch", so "ein Buch".
+? Hier ist ___ Apotheke. | eine | ein | einer | "Die Apotheke", so "eine Apotheke".
+? ___ Kind spielt im Park. | Ein | Eine | Einer | "Das Kind", so "ein Kind".
+? ___ Frau wartet vor der Tür. | Eine | Ein | Einer | "Die Frau", so "eine Frau".
+? Das ist kein Hund, das ist ___ Katze. | eine | ein | einer | "Die Katze", so "eine Katze".
+? Das ist ___ Problem. (not a) | kein | keine | nicht | "Das Problem", so "kein Problem".
+? Das ist ___ gute Idee. (not a) | keine | kein | nicht | "Die Idee", so "keine gute Idee".
+? Das sind ___ Äpfel, das sind Birnen. (not) | keine | kein | nein | In the plural it is always "keine".
+? Hier ist ___ Bahnhof. (no) | kein | keine | nicht | "Der Bahnhof", so "kein Bahnhof".
+? Ist das ein Restaurant? – Nein, das ist ___ Hotel. | ein | eine | einer | "Das Hotel", so "ein Hotel".
+? Dort ist ___ Bank. | eine | ein | einer | "Die Bank", so "eine Bank".
+? Das ist ___ Schlüssel. | ein | eine | einer | "Der Schlüssel", so "ein Schlüssel".
+? Berlin ist ___ Stadt. | eine | ein | einer | "Die Stadt", so "eine Stadt".
+? Deutschland ist ___ Land. | ein | eine | einer | "Das Land", so "ein Land".
+? Hier sind ___ Stühle. (no) | keine | kein | nicht | In the plural it is always "keine".
+? ___ Vogel sitzt im Baum. | Ein | Eine | Einer | "Der Vogel", so "ein Vogel".
+? Lisa ist Ärztin. Sie ist ___ Lehrerin. (not a) | keine | kein | nein | "Die Lehrerin", so "keine Lehrerin".
+? Das ist ___ Mädchen. | ein | eine | einer | Nouns in -chen are neuter: das Mädchen, so "ein Mädchen".
+
+## sein | Bin, bist, ist | Who you are: the verb "sein"
+# The persons
+ich (I), du (you, a friend), er (he), sie (she), es (it), wir (we), ihr (you, several friends), sie (they). "Sie" with a capital letter is the polite "you", for one person or several.
+# The forms of "sein"
+ich bin, du bist, er/sie/es ist, wir sind, ihr seid, sie/Sie sind
+- Ich bin müde. = I'm tired.
+- Du bist nett. = You are nice.
+- Wir sind Freunde. = We are friends.
+- Sind Sie Frau Weber? = Are you Mrs. Weber?
+# It has a gender
+German says "er" for a thing that is "der", and "sie" for one that is "die".
+- Der Tisch ist neu. Er ist schön. = The table is new. It's beautiful.
+- Die Suppe ist gut. Sie ist heiß. = The soup is good. It's hot.
+? Ich ___ aus England. | bin | bist | ist | Ich bin.
+? Du ___ sehr freundlich. | bist | ist | bin | Du bist.
+? Lena ___ Ärztin. | ist | sind | bist | Lena is "she": sie ist.
+? Wir ___ zu Hause. | sind | seid | ist | Wir sind.
+? Ihr ___ früh hier. | seid | sind | bist | Ihr seid.
+? Max und Lena ___ verheiratet. | sind | ist | seid | Two people are "they": sie sind.
+? Herr Koch, ___ Sie müde? | sind | ist | seid | The polite "Sie" takes the form of "they": Sie sind.
+? Der Kaffee ___ kalt. | ist | sind | bist | One thing: ist.
+? Die Schuhe ___ neu. | sind | ist | seid | The shoes are "they": sind.
+? Kinder, wo ___ ihr? | seid | sind | bist | Ihr seid.
+? Mein Bruder und ich ___ Studenten. | sind | seid | bin | "My brother and I" is "we": wir sind.
+? Du und Paul ___ gute Freunde. | seid | sind | bist | "You and Paul" is "you" for several: ihr seid.
+? Der Film ist gut. ___ ist lustig. | Er | Es | Sie | "Der Film" is masculine, so "it" is "er".
+? Die Lampe ist schön. ___ ist neu. | Sie | Er | Es | "Die Lampe" is feminine, so "it" is "sie".
+? Das Auto ist alt. ___ ist kaputt. | Es | Er | Sie | "Das Auto" is neuter, so "it" is "es".
+? Wo ___ die Kinder? | sind | ist | seid | The children are "they": sind.
+? Heute ___ Montag. | ist | sind | bist | It is Monday: heute ist Montag.
+? ___ du krank? | Bist | Ist | Bin | Du bist, and in a question the verb comes first.
+? Wie spät ___ es? | ist | sind | bist | "What time is it?" is "Wie spät ist es?".
+? Der Tisch ist zu groß. ___ ist auch teuer. | Er | Es | Sie | "Der Tisch" is masculine, so "it" is "er".
+? Meine Eltern ___ im Urlaub. | sind | ist | seid | Parents are "they": sind.
+
+## present | Ich mache, du machst | Verbs in the present
+# The endings
+Take off -en and add: ich -e, du -st, er/sie/es -t, wir -en, ihr -t, sie/Sie -en.
+- ich mache, du machst, er macht = I do, you do, he does
+- wir machen, ihr macht, sie machen = we do, you do, they do
+# Also "am doing"
+"Ich lerne" means both "I learn" and "I'm learning".
+- Ich arbeite heute. = I'm working today.
+- Wohnst du hier? = Do you live here?
+# An extra e
+Stems in -t and -d get an e before -st and -t.
+- du arbeitest, er arbeitet = you work, he works
+- er findet = he finds
+# After s, ß and z
+"Du" adds only -t.
+- du heißt, du tanzt = your name is, you dance
+? Ich ___ Deutsch. (lernen) | lerne | lernt | lernst | Ich takes -e: lerne.
+? Du ___ gut. (kochen) | kochst | kocht | koche | Du takes -st: kochst.
+? Anna ___ in Berlin. (wohnen) | wohnt | wohnst | wohnen | Sie (she) takes -t: wohnt.
+? Wir ___ Tennis. (spielen) | spielen | spielt | spiele | Wir takes -en: spielen.
+? Ihr ___ viel. (lachen) | lacht | lachen | lachst | Ihr takes -t: lacht.
+? Meine Eltern ___ ein Haus. (kaufen) | kaufen | kauft | kaufst | They take -en: kaufen.
+? Wo ___ Sie, Frau Braun? (wohnen) | wohnen | wohnt | wohnst | The polite "Sie" takes -en: wohnen.
+? Er ___ in einer Bank. (arbeiten) | arbeitet | arbeit | arbeiten | Stems in -t get an extra e: arbeitet.
+? Du ___ zu viel. (arbeiten) | arbeitest | arbeitst | arbeitet | Stems in -t get an extra e: arbeitest.
+? Wie ___ du? (heißen) | heißt | heißst | heiße | After ß "du" adds only -t: heißt.
+? Du ___ sehr schön. (tanzen) | tanzt | tanzst | tanzen | After z "du" adds only -t: tanzt.
+? Ich ___ einen Kaffee. (trinken) | trinke | trinkt | trinken | Ich takes -e: trinke.
+? Das Kind ___ mit dem Ball. (spielen) | spielt | spielst | spielen | Es takes -t: spielt.
+? Was ___ das? (kosten) | kostet | kostt | kosten | Stems in -t get an extra e: kostet.
+? Paul und Mia ___ Musik. (hören) | hören | hört | hörst | They take -en: hören.
+? Ich ___ aus Spanien. (kommen) | komme | kommt | kommst | Ich takes -e: komme.
+? Ihr ___ zu laut! (singen) | singt | singen | singst | Ihr takes -t: singt.
+? Wir ___ heute ins Kino. (gehen) | gehen | geht | gehe | Wir takes -en: gehen.
+? ___ du den Film gut? (finden) | Findest | Findst | Findet | Stems in -d get an extra e: findest.
+? Es ___ heute. (regnen) | regnet | regnt | regnen | "Regnen" gets an extra e before -t: regnet.
+? Mein Bruder ___ Medizin. (studieren) | studiert | studierst | studieren | Er takes -t: studiert.
+
+## haben | Habe, hast, hat | To have
+# The forms
+ich habe, du hast, er/sie/es hat, wir haben, ihr habt, sie/Sie haben
+- Ich habe zwei Kinder. = I have two children.
+- Hast du Zeit? = Do you have time?
+# Hunger and thirst
+You "have" hunger, thirst and fear. But you "are" tired.
+- Wir haben Hunger. = We're hungry.
+- Hast du Durst? = Are you thirsty?
+- Ich bin müde. = I'm tired.
+# Age is with "sein"
+- Ich bin dreißig Jahre alt. = I'm thirty years old.
+# I like doing it
+"Gern" after a verb means that you like doing it. "Gern haben" is to like somebody.
+- Ich koche gern. = I like cooking.
+- Ich habe dich gern. = I like you.
+? Ich ___ einen Bruder. | habe | hat | hast | Ich habe.
+? Du ___ schöne Augen. | hast | hat | habst | Du hast, without the b.
+? Sie (she) ___ ein neues Fahrrad. | hat | habt | haben | Sie (she) hat, without the b.
+? Wir ___ keine Zeit. | haben | habt | hat | Wir haben.
+? Ihr ___ ein schönes Haus. | habt | hat | haben | Ihr habt.
+? Meine Nachbarn ___ drei Katzen. | haben | habt | hat | They: sie haben.
+? ___ Sie eine Frage, Herr Klein? | Haben | Hat | Habt | The polite "Sie" takes the form of "they": haben.
+? Ich ___ Hunger. | habe | bin | mache | You "have" hunger: ich habe Hunger.
+? Ich ___ müde. | bin | habe | hat | "Tired" is an adjective, so it is "to be": ich bin müde.
+? Lukas ___ zehn Jahre alt. | ist | hat | macht | Age is with "sein": er ist zehn Jahre alt.
+? ___ du Durst? | Hast | Bist | Hat | You "have" thirst: hast du Durst?
+? Das Kind ___ Angst. | hat | ist | haben | You "have" fear: das Kind hat Angst.
+? Das Zimmer ___ zwei Fenster. | hat | haben | ist | One room: es hat.
+? Ich lese ___. (I like it) | gern | gut | viel | "Gern" after the verb means you like doing it.
+? Oma ___ heute Geburtstag. | hat | ist | habt | You "have" your birthday: sie hat Geburtstag.
+? Mein Vater ___ sechzig. | ist | hat | haben | Age is with "sein": er ist sechzig.
+? Paul und ich ___ einen Hund. | haben | habt | habe | "Paul and I" is "we": wir haben.
+? ___ ihr Geld? | Habt | Hat | Haben | Ihr habt.
+? Wir ___ krank. | sind | haben | hat | "Ill" is an adjective, so it is "to be": wir sind krank.
+? Tom ___ recht. | hat | ist | habt | "To be right" is "recht haben": er hat recht.
+? Spielst du ___ Fußball? (do you like it) | gern | sehr | gut | "Gern" after the verb means you like doing it.
+
+## stem_change | Er spricht, sie fährt | Verbs that change their vowel
+# Only "du" and "er/sie/es"
+Some common verbs change the vowel with "du" and "er/sie/es". The other persons stay regular.
+# e becomes i or ie
+- ich spreche, du sprichst, er spricht = I speak, you speak, he speaks
+- ich esse, du isst, er isst = I eat, you eat, he eats
+- ich lese, du liest, er liest = I read, you read, he reads
+- ich sehe, du siehst, er sieht = I see, you see, he sees
+Also: geben – gibt, helfen – hilft, treffen – trifft, vergessen – vergisst. "Nehmen" changes more: du nimmst, er nimmt.
+# a becomes ä
+- ich fahre, du fährst, er fährt = I go, you go, he goes
+- ich schlafe, du schläfst, er schläft = I sleep, you sleep, he sleeps
+Also: tragen – trägt, waschen – wäscht, laufen – läuft.
+# To know
+- ich weiß, du weißt, er weiß, wir wissen = I know, you know, he knows, we know
+? Er ___ Deutsch und Englisch. (sprechen) | spricht | sprecht | sprechen | "Sprechen" changes e to i: er spricht.
+? Du ___ zu schnell. (sprechen) | sprichst | sprechst | spricht | "Sprechen" changes e to i: du sprichst.
+? Ich ___ nur Englisch. (sprechen) | spreche | spriche | spricht | The vowel changes only with "du" and "er/sie/es": ich spreche.
+? Lisa ___ einen Apfel. (essen) | isst | esst | essen | "Essen" changes e to i: sie isst.
+? Was ___ du? (lesen) | liest | lest | lese | "Lesen" changes e to ie: du liest.
+? Ihr ___ viele Bücher. (lesen) | lest | liest | lesen | "Ihr" never changes the vowel: ihr lest.
+? Opa ___ schlecht. (sehen) | sieht | seht | sehen | "Sehen" changes e to ie: er sieht.
+? Der Bus ___ um acht. (fahren) | fährt | fahrt | fahren | "Fahren" changes a to ä: er fährt.
+? Wir ___ nach Hamburg. (fahren) | fahren | fähren | fährt | "Wir" never changes the vowel: wir fahren.
+? Das Baby ___. (schlafen) | schläft | schlaft | schlafen | "Schlafen" changes a to ä: es schläft.
+? Er ___ seiner Mutter. (helfen) | hilft | helft | helfen | "Helfen" changes e to i: er hilft.
+? Sie (she) ___ den Bus. (nehmen) | nimmt | nehmt | nimt | "Nehmen" is irregular: sie nimmt, with two m.
+? ___ du ein Taxi? (nehmen) | Nimmst | Nehmst | Nimmt | "Nehmen" is irregular: du nimmst.
+? Der Lehrer ___ dem Kind ein Buch. (geben) | gibt | gebt | geben | "Geben" changes e to i: er gibt.
+? Anna ___ ein rotes Kleid. (tragen) | trägt | tragt | tragen | "Tragen" changes a to ä: sie trägt.
+? Du ___ immer deinen Schlüssel. (vergessen) | vergisst | vergesst | vergesse | "Vergessen" changes e to i: du vergisst.
+? Ich ___ es nicht. (wissen) | weiß | wisse | weißt | "Wissen" has no ending with "ich": ich weiß.
+? Er ___ die Antwort. (wissen) | weiß | weißt | wisst | "Wissen" has no ending with "er": er weiß.
+? Wir ___ das nicht. (wissen) | wissen | weißen | weiß | In the plural "wissen" keeps its vowel: wir wissen.
+? Der Hund ___ im Park. (laufen) | läuft | lauft | laufen | "Laufen" changes au to äu: er läuft.
+? Papa ___ das Auto. (waschen) | wäscht | wascht | waschen | "Waschen" changes a to ä: er wäscht.
+
+## accusative | Den Mann, einen Kaffee | The object
+# Only "der" changes
+The person or thing that something is done to is in the accusative. "Der" becomes "den", "ein" becomes "einen". "Die" and "das" stay the same.
+- Ich sehe den Mann. = I see the man.
+- Ich trinke einen Kaffee. = I'm drinking a coffee.
+- Ich kaufe die Lampe und das Buch. = I'm buying the lamp and the book.
+# The others follow
+"Kein", "mein" and "dein" do what "ein" does.
+- Ich habe keinen Hunger. = I'm not hungry.
+- Suchst du deinen Schlüssel? = Are you looking for your key?
+# Not after "sein"
+- Das ist der Mann. = That is the man.
+# There is
+"Es gibt" always takes the accusative.
+- Hier gibt es einen Park. = There is a park here.
+# For and without
+So do "für" and "ohne".
+- Das ist für den Hund. = That's for the dog.
+? Ich sehe ___ Hund. | den | der | dem | "Der Hund" is the object here: den Hund.
+? ___ Hund schläft. | Der | Den | Dem | The dog is the one who sleeps, not the object: der Hund.
+? Ich trinke ___ Kaffee. | einen | ein | eine | "Der Kaffee" is the object: einen Kaffee.
+? Wir kaufen ___ Auto. | ein | einen | eine | "Das Auto" stays the same: ein Auto.
+? Lisa liest ___ Zeitung. | die | der | den | "Die Zeitung" stays the same: die Zeitung.
+? Hast du ___ Bruder? | einen | ein | eine | "Der Bruder" is the object: einen Bruder.
+? Ich habe ___ Schwester. | eine | einen | ein | "Die Schwester" stays the same: eine Schwester.
+? Das ist ___ Schrank. | ein | einen | eine | After "sein" there is no object: ein Schrank.
+? Ich brauche ___ Tisch. | einen | ein | eine | "Der Tisch" is the object: einen Tisch.
+? Wir haben ___ Hunger. (no) | keinen | kein | keine | "Der Hunger" is the object: keinen Hunger.
+? Ich habe ___ Zeit. (no) | keine | keinen | kein | "Die Zeit" stays the same: keine Zeit.
+? Er sucht ___ Schlüssel. (his, just one) | seinen | sein | seine | One key, "der Schlüssel", is the object: seinen Schlüssel.
+? Hier gibt es ___ Supermarkt. | einen | ein | eine | "Es gibt" takes the accusative: einen Supermarkt.
+? Gibt es hier ___ Apotheke? | eine | einen | ein | "Die Apotheke" stays the same: eine Apotheke.
+? Das Geschenk ist für ___ Vater. (my) | meinen | mein | meine | "Für" takes the accusative: für meinen Vater.
+? Ich gehe nicht ohne ___ Hund. | den | der | dem | "Ohne" takes the accusative: ohne den Hund.
+? Kennst du ___ Mann? | den | der | dem | "Der Mann" is the object: den Mann.
+? Ich möchte ___ Apfel. | einen | ein | eine | "Der Apfel" is the object: einen Apfel.
+? Sie isst ___ Brötchen. | ein | einen | eine | "Das Brötchen" stays the same: ein Brötchen.
+? Ich finde ___ Film gut. | den | der | dem | "Der Film" is the object: den Film.
+? ___ Film ist lang. | Der | Den | Dem | The film is what the sentence is about, not the object: der Film.
+
+## negation | Nicht, kein, nie | Saying no
+# Nicht
+There is no "don't" or "doesn't". "Nicht" makes the sentence negative.
+- Ich arbeite nicht. = I'm not working.
+- Das ist nicht teuer. = That isn't expensive.
+# Where it goes
+After the verb and the object, but before an adjective, a place, or the part you deny.
+- Ich kenne den Mann nicht. = I don't know the man.
+- Wir wohnen nicht in Berlin. = We don't live in Berlin.
+# Kein
+Before a noun with "a" or without an article, use "kein".
+- Ich habe kein Auto. = I don't have a car.
+- Sie trinkt keinen Kaffee. = She doesn't drink coffee.
+# Other words
+nichts (nothing), niemand (nobody), nie (never), nicht mehr (no longer), noch nicht (not yet). One negative word is enough.
+- Ich sehe nichts. = I don't see anything.
+- Er ist noch nicht da. = He isn't here yet.
+# Doch
+Say "doch" when somebody says "not" and you mean yes.
+- Kommst du nicht? – Doch! = Aren't you coming? – Yes, I am!
+? Ich verstehe das ___. | nicht | kein | nein | A verb is made negative with "nicht".
+? Wir haben ___ Kinder. | keine | nicht | nein | Before a noun without an article it is "kein". Plural: keine.
+? Das Essen ist ___ gut. | nicht | kein | nein | Before an adjective it is "nicht".
+? Kommst du aus Wien? – ___, aus Graz. | Nein | Nicht | Kein | The answer "no" is "nein".
+? Ich trinke ___ Bier. | kein | nicht | nein | Before a noun without an article it is "kein": kein Bier.
+? Er wohnt ___ in Köln. | nicht | kein | nein | Before a place it is "nicht".
+? Hast du ein Auto? – Nein, ich habe ___ Auto. | kein | nicht | keine | "Ein Auto" becomes "kein Auto".
+? Ich sehe ___. Es ist zu dunkel. (nothing) | nichts | nicht | niemand | "Nothing" is "nichts".
+? ___ ist zu Hause. (nobody) | Niemand | Nichts | Nie | A person: niemand.
+? Sie trinkt ___ Alkohol. (never) | nie | niemand | nichts | "Never" is "nie".
+? Opa arbeitet ___. (no longer) | nicht mehr | noch nicht | nichts | He used to and has stopped: nicht mehr.
+? Das Baby ist sechs Monate alt. Es kann ___ sprechen. (not yet) | noch nicht | nicht mehr | nie | It will learn it: noch nicht.
+? Hast du keinen Hunger? – ___, ich habe großen Hunger! | Doch | Ja | Nein | "Yes" to a question with "not" or "no" is "doch".
+? Hast du Hunger? – ___, sehr. | Ja | Doch | Nein | There is no "not" in the question, so it is "ja".
+? Kennst du Frau Müller? – Nein, ich kenne sie ___. | nicht | kein | nein | A verb is made negative with "nicht".
+? Das ist ___ mein Hund. | nicht | kein | keinen | Before "mein" it is "nicht".
+? Ich habe ___ Zeit. | keine | nicht | kein | Before a noun without an article it is "kein". Die Zeit: keine Zeit.
+? Isst du kein Fleisch? – ___, aber nicht oft. | Doch | Ja | Nein | "Yes" to a question with "no" is "doch".
+? Ich kaufe das Buch ___. | nicht | kein | nein | "Das Buch" keeps its article, so it is "nicht", at the end.
+? Er hat ___ Hund. | keinen | nicht | kein | "Einen Hund" becomes "keinen Hund".
+? Ich weiß es leider ___. | nicht | nichts | kein | A verb is made negative with "nicht".
+
+## questions | Wo, wer, wann? | Asking questions
+# Yes or no
+The verb comes first. There is no "do".
+- Sprichst du Englisch? = Do you speak English?
+- Ist Paul zu Hause? = Is Paul at home?
+# Question words
+wer (who), was (what), wo (where), wann (when), wie (how), warum (why), welcher (which). The verb comes right after.
+- Was machst du? = What are you doing?
+- Wann kommt der Bus? = When does the bus come?
+# Three words for "where"
+"Wo" is where something is, "wohin" where to, "woher" where from.
+- Wo wohnst du? = Where do you live?
+- Wohin gehst du? = Where are you going?
+- Woher kommst du? = Where do you come from?
+# How much, how many
+- Wie viel kostet das? = How much is that?
+- Wie viele Kinder haben Sie? = How many children do you have?
+- Wie alt bist du? = How old are you?
+? ___ wohnst du? – In Bonn. | Wo | Wohin | Woher | You ask where somebody is: wo.
+? ___ kommst du? – Aus Polen. | Woher | Wo | Wohin | You ask where from: woher.
+? ___ fährst du? – Nach Italien. | Wohin | Wo | Woher | You ask where to: wohin.
+? ___ ist das? – Das ist mein Bruder. | Wer | Was | Wo | The answer is a person: wer.
+? ___ trinkst du? – Einen Tee. | Was | Wer | Wie | The answer is a thing: was.
+? ___ heißen Sie? – Ich heiße Meier. | Wie | Was | Wer | German asks "how are you called": wie heißen Sie?
+? ___ beginnt der Film? – Um acht. | Wann | Wo | Wie | The answer is a time: wann.
+? ___ lernst du Deutsch? – Weil ich in Berlin arbeite. | Warum | Wann | Wo | The answer is a reason: warum.
+? Wie ___ Geschwister hast du? | viele | alt | lange | Things you can count take "wie viele".
+? Wie ___ kostet das Brot? | viel | viele | lang | A price is "wie viel".
+? Wie ___ ist dein Sohn? – Sechs. | alt | viel | spät | "How old" is "wie alt".
+? Wie ___ ist es? – Halb neun. | spät | lange | alt | "What time is it?" is "Wie spät ist es?".
+? ___ du Kaffee? – Ja, gern. | Möchtest | Was | Wie | A yes or no question starts with the verb.
+? Was ___ am Wochenende? | machst du | du machst | tust machen | The verb comes right after the question word: was machst du?
+? ___ Paul Deutsch? (speak) | Spricht | Tut | Macht | There is no "do" in German. The verb itself comes first.
+? Wie ___ es Ihnen? – Gut, danke. | geht | gehst | macht | "How are you?" is "Wie geht es Ihnen?".
+? ___ Buch liest du? | Welches | Welcher | Welche | "Das Buch", so "welches Buch".
+? ___ Film möchtest du sehen? | Welchen | Welcher | Welches | "Der Film" is the object: welchen Film.
+? ___ Tag ist heute? | Welcher | Welches | Welche | "Der Tag", so "welcher Tag".
+? ___ lange bleibst du? – Zwei Tage. | Wie | Was | Wann | "How long" is "wie lange".
+? Um wie viel ___ kommst du? – Um sieben. | Uhr | Zeit | Stunde | "At what time?" is "Um wie viel Uhr?".
+
+## possessives | Mein, dein, sein | My, your, his
+# The words
+mein (my), dein (your, one friend), sein (his, its), ihr (her), unser (our), euer (your, several friends), ihr (their), Ihr (your, polite)
+- Das ist mein Bruder. = That's my brother.
+- Ist das Ihr Auto? = Is that your car?
+# They end like "ein"
+For "die" and for the plural add -e. "Euer" loses an e: eure.
+- mein Vater, meine Mutter, mein Kind = my father, my mother, my child
+- meine Eltern = my parents
+- eure Wohnung = your apartment
+# His or her
+It depends on the owner first, the ending on the thing.
+- Paul und seine Schwester = Paul and his sister
+- Anna und ihr Bruder = Anna and her brother
+# As the object
+As with "einen": der becomes -en.
+- Ich suche meinen Schlüssel. = I'm looking for my key.
+? Das ist ___ Vater. (my) | mein | meine | meinen | "Der Vater", so "mein Vater".
+? ___ Mutter ist Lehrerin. (my) | Meine | Mein | Meinen | "Die Mutter", so "meine Mutter".
+? Wo ist ___ Fahrrad? (your, one friend) | dein | deine | deinen | "Das Fahrrad", so "dein Fahrrad".
+? Paul und ___ Frau (his) | seine | ihre | sein | The owner is Paul, and it is "die Frau": seine Frau.
+? Anna und ___ Mann (her) | ihr | sein | ihre | The owner is Anna, and it is "der Mann": ihr Mann.
+? Lisa sucht ___ Tasche. (her) | ihre | seine | ihr | The owner is Lisa, and it is "die Tasche": ihre Tasche.
+? ___ Eltern wohnen in München. (our) | Unsere | Unser | Unseren | The plural takes -e: unsere Eltern.
+? ___ Hund ist sehr alt. (our) | Unser | Unsere | Unseren | "Der Hund", so "unser Hund".
+? Kinder, wo sind ___ Schuhe? (your) | eure | euer | euren | The plural takes -e, and "euer" loses an e: eure Schuhe.
+? Frau Weber, ist das ___ Schlüssel? (your, polite) | Ihr | Ihre | dein | The polite "your" is "Ihr". Der Schlüssel: Ihr Schlüssel.
+? Herr Koch, wie ist ___ Adresse? (your, polite) | Ihre | Ihr | deine | The polite "your" is "Ihr". Die Adresse: Ihre Adresse.
+? Die Kinder spielen mit ___ Freunden. (their) | ihren | seinen | euren | The owners are the children: ihr, here with -en.
+? Ich suche ___ Schlüssel. Ich habe nur einen. (my) | meinen | mein | meine | One key, "der Schlüssel", is the object: meinen Schlüssel.
+? Max liebt ___ Hund. (his) | seinen | sein | ihren | "Der Hund" is the object: seinen Hund.
+? Das ist ___ Haus. (their) | ihr | sein | ihre | "Their" is "ihr", and it is "das Haus": ihr Haus.
+? Ist das ___ Auto, Max und Lena? (your) | euer | eure | dein | To several friends it is "euer". Das Auto: euer Auto.
+? ___ Schwester heißt Julia. (his) | Seine | Ihre | Sein | "His" is "sein", and it is "die Schwester": seine Schwester.
+? Das Kind sucht ___ Ball. (its) | seinen | sein | ihren | "Das Kind" takes "sein". Der Ball is the object: seinen Ball.
+? Wie heißt ___ Bruder? (your, one friend) | dein | deine | deinen | "Der Bruder" is not the object here: dein Bruder.
+? Ich besuche ___ Oma. (my) | meine | meinen | mein | "Die Oma" stays the same as an object: meine Oma.
+? Wir verkaufen ___ Wohnung. (our) | unsere | unser | unseren | "Die Wohnung", so "unsere Wohnung".
+
+## word_order | Heute gehe ich | The verb comes second
+# Second place
+In a statement the verb is always the second part. The first part can be the person, or something else.
+- Ich gehe heute ins Kino. = I'm going to the cinema today.
+- Heute gehe ich ins Kino. = Today I'm going to the cinema.
+If something else comes first, the person moves behind the verb.
+# A part can have several words
+- Am Montag arbeite ich nicht. = On Monday I'm not working.
+- Mein kleiner Bruder schläft. = My little brother is asleep.
+# These do not count
+und, aber, oder, denn
+- Ich bin müde, aber ich arbeite. = I'm tired but I'm working.
+# Time before place
+- Wir fahren morgen nach Berlin. = We're going to Berlin tomorrow.
+? Heute ___ in die Schule. | gehe ich | ich gehe | gehen ich | The verb is second, so the person comes after it.
+? Am Abend ___ fern. | sehen wir | wir sehen | sieht wir | "Am Abend" is the first part, the verb the second.
+? Morgen ___ nach Hamburg. | fährt er | er fährt | fahrt er | "Morgen" is the first part, the verb the second.
+? Ich bin müde, aber ___ nicht. | ich schlafe | schlafe ich | ich schläft | "Aber" does not count, so the order stays normal.
+? Um acht Uhr ___ der Film. | beginnt | beginnen | zu beginnen | One film: beginnt. It is the second part.
+? Mein kleiner Bruder ___ Fußball. | spielt | spielst | spielen | "Mein kleiner Bruder" is one part: er spielt.
+? Dann ___ einen Kaffee. | trinken wir | wir trinken | trinkt wir | "Dann" is the first part, the verb the second.
+? Paul kocht, und ___ den Salat. | Lisa macht | macht Lisa | Lisa machen | "Und" does not count, so the order stays normal.
+? Ich fahre ___. | morgen nach Köln | nach morgen Köln | Köln nach morgen | Time comes before place.
+? Wir gehen ___. | heute ins Kino | ins heute Kino | Kino ins heute | Time comes before place.
+? Jetzt ___ ich nach Hause. | gehe | geht | gehen | Ich gehe. "Jetzt" is first, the verb second.
+? Im Sommer ___ viele Leute ans Meer. | fahren | fährt | fahrt | Many people are "they": fahren.
+? Manchmal ___ zu Fuß. | geht sie | sie geht | sie gehen | "Manchmal" is the first part, the verb the second.
+? Leider ___ keine Zeit. | habe ich | ich habe | hat ich | "Leider" is the first part, the verb the second.
+? Zum Frühstück ___ Brot. | essen wir | wir essen | esst wir | "Zum Frühstück" is one part, the verb comes next.
+? Er kommt nicht, denn ___ krank. | er ist | ist er | er sein | "Denn" does not count, so the order stays normal.
+? Vielleicht ___ es morgen. | regnet | regnen | zu regnen | "Vielleicht" is first, the verb second: es regnet.
+? In Berlin ___ meine Tante. | wohnt | wohnen | wohnst | It is the aunt who lives there: sie wohnt.
+? Den Mann ___ nicht. | kenne ich | ich kenne | kennt ich | Even the object can come first. The verb stays second.
+? Trinkst du Tee, oder ___ Kaffee? | möchtest du | du möchtest | möchten du | It is a question, so the verb comes first after "oder".
+? Nach der Arbeit ___ ich ein. | kaufe | kauft | kaufen | Ich kaufe ein. The verb is second.
+
+## modals | Kann, muss, möchte | Can, must, would like
+# The other verb goes to the end
+It stays in the basic form, without "to".
+- Ich kann gut schwimmen. = I can swim well.
+- Wir müssen heute arbeiten. = We have to work today.
+# The forms
+können: ich kann, du kannst, er kann, wir können, ihr könnt, sie können
+müssen: ich muss, du musst, er muss, wir müssen, ihr müsst, sie müssen
+wollen: ich will, du willst, er will, wir wollen, ihr wollt, sie wollen
+dürfen: ich darf, du darfst, er darf, wir dürfen, ihr dürft, sie dürfen
+"Ich" and "er" are the same, without an ending.
+# Would like
+ich möchte, du möchtest, er möchte, wir möchten, ihr möchtet, sie möchten
+- Ich möchte einen Tee. = I'd like a tea.
+# Mind the meaning
+"Ich will" is "I want", not "I will". "Nicht müssen" is "don't have to", "nicht dürfen" is "must not".
+- Du musst nicht kommen. = You don't have to come.
+- Du darfst hier nicht rauchen. = You must not smoke here.
+? Ich ___ gut kochen. (can) | kann | könne | kannt | Ich kann, without an ending.
+? Er ___ heute arbeiten. (has to) | muss | musst | müsst | Er muss, without an ending.
+? ___ du mir helfen? (can) | Kannst | Kann | Könnst | Du kannst.
+? Wir ___ nach Hause gehen. (have to) | müssen | mussen | muss | Wir müssen.
+? Sie (she) ___ Ärztin werden. (wants to) | will | wollt | willt | Sie will, without an ending.
+? Ich ___ einen Kaffee, bitte. (would like) | möchte | möchtet | möchten | Ich möchte.
+? Hier ___ man nicht rauchen. (is allowed) | darf | dürft | darft | Man darf, without an ending.
+? Kannst du bitte die Tür ___? | schließen | schließt | geschlossen | After a modal verb the other verb stays in the basic form.
+? Ich muss morgen früh ___. | aufstehen | aufstehe | zu aufstehen | The basic form at the end, without "to".
+? Ihr ___ laut singen. (can) | könnt | kannt | können | Ihr könnt.
+? ___ ihr etwas trinken? (would like) | Möchtet | Möchten | Möchtest | Ihr möchtet.
+? Die Kinder ___ ein Eis essen. (want to) | wollen | willen | wollt | They: sie wollen.
+? Morgen ist Sonntag. Ich ___ nicht arbeiten. (don't have to) | muss | darf | will | "Don't have to" is "nicht müssen".
+? Bei Rot ___ du nicht gehen! (must not) | darfst | musst | willst | "Must not" is "nicht dürfen".
+? Er ___ Klavier spielen. (can) | kann | kannt | könnt | Er kann, without an ending.
+? Ich will heute ___. | nichts machen | machen nichts | nichts zu machen | The verb goes to the end, without "to".
+? Du ___ mehr schlafen. (are supposed to) | sollst | soll | sollt | Du sollst.
+? Lisa ___ kein Fleisch. (likes) | mag | mögt | magt | "Mögen" is to like: sie mag.
+? ___ Sie Deutsch sprechen? (can) | Können | Kann | Könnt | The polite "Sie" takes the form of "they": können.
+? Wir ___ ins Kino gehen. (want to) | wollen | willen | werden | "Want to" is "wollen": wir wollen.
+? ___ ich hier sitzen? (may) | Darf | Dürfe | Dürft | Ich darf, without an ending.
+
+## separable | Ich stehe auf | Verbs in two parts
+# The first part goes to the end
+Many verbs have a small word in front: aufstehen, anrufen, einkaufen. In a sentence it moves to the very end.
+- Ich stehe um sieben auf. = I get up at seven.
+- Sie ruft ihre Mutter an. = She calls her mother.
+# Questions
+- Wann kommt der Zug an? = When does the train arrive?
+# After a modal verb it stays in one piece
+- Ich muss früh aufstehen. = I have to get up early.
+# How to tell
+an-, auf-, aus-, ein-, mit-, zurück-, fern-, ab- and vor- move. be-, ver-, er-, ge-, ent- and zer- never do.
+- Ich besuche Oma. = I'm visiting grandma.
+? Ich stehe um sechs Uhr ___. (get up) | auf | an | ein | "To get up" is "aufstehen": ich stehe auf.
+? Paul ruft seinen Vater ___. (phones) | an | auf | aus | "To call" is "anrufen": er ruft an.
+? Wir kaufen im Supermarkt ___. | ein | aus | an | "To go shopping" is "einkaufen": wir kaufen ein.
+? Der Zug kommt um neun ___. | an | auf | ein | "To arrive" is "ankommen": er kommt an.
+? Abends sehen wir ___. (watch TV) | fern | zurück | ein | "To watch TV" is "fernsehen": wir sehen fern.
+? Kommst du ins Kino ___? (along) | mit | ein | auf | "To come along" is "mitkommen": kommst du mit?
+? Wann ___ du auf? | stehst | aufstehst | steht | The verb splits up: du stehst auf.
+? Ich muss heute ___. (to go shopping) | einkaufen | kaufen ein | kaufe ein | After a modal verb it stays in one piece.
+? Der Film ___ um acht an. | fängt | anfängt | fangt | "Anfangen" splits up and changes its vowel: er fängt an.
+? Kannst du mich morgen ___? (call) | anrufen | rufen an | rufst an | After a modal verb it stays in one piece.
+? Lisa lädt ihre Freunde ___. (invites) | ein | an | auf | "To invite" is "einladen": sie lädt ein.
+? Ich ___ meine Tante. (visit) | besuche | suche be | besuchen | "Be-" never moves: ich besuche.
+? Wann kommst du nach Hause ___? (back) | zurück | mit | an | "To come back" is "zurückkommen": du kommst zurück.
+? Ich ___ das Wort nicht. | verstehe | stehe ver | aufstehe | "Ver-" never moves: ich verstehe.
+? Das Kind macht die Tür ___. (opens) | auf | ein | ab | "To open" is "aufmachen": es macht die Tür auf.
+? Tom ___ um zwölf ein. (falls asleep) | schläft | einschläft | schlaft | "Einschlafen" splits up and changes its vowel: er schläft ein.
+? Mach bitte das Licht ___! (off) | aus | ein | auf | "To turn off" is "ausmachen": mach das Licht aus.
+? Wir möchten heute ___. (go out) | ausgehen | gehen aus | gehen wir aus | After "möchten" it stays in one piece.
+? Am Samstag räume ich mein Zimmer ___. (tidy up) | auf | ein | an | "To tidy up" is "aufräumen": ich räume auf.
+? Das Hotel ___ schön aus. (looks) | sieht | aussieht | seht | "Aussehen" splits up and changes its vowel: es sieht aus.
+? Der Bus fährt gleich ___. (leaves) | ab | ein | mit | "To leave" is "abfahren": er fährt ab.
+
+## places_times | In, nach, zu; um, am, im | Where and when
+# Where to
+Cities and most countries take "nach". People and most buildings take "zu": zum (der, das), zur (die).
+- Ich fahre nach Berlin. = I'm going to Berlin.
+- Sie geht zum Arzt. = She's going to the doctor's.
+# Where
+"In" for cities, countries and rooms: im (der, das), in der (die). "Bei" for a person or a company.
+- Ich wohne in Österreich. = I live in Austria.
+- Sie ist im Büro. = She's at the office.
+- Ich bin bei Paul. = I'm at Paul's.
+# At home, home
+- Ich bin zu Hause. = I'm at home.
+- Ich gehe nach Hause. = I'm going home.
+# From
+"Aus" for the place you come from.
+- Ich komme aus England. = I'm from England.
+# When
+"Um" for the clock, "am" for days and parts of the day, "im" for months and seasons.
+- um acht Uhr = at eight o'clock
+- am Montag, am Abend = on Monday, in the evening
+- im Mai, im Winter = in May, in winter
+But "at night" is "in der Nacht".
+? Ich fahre ___ Berlin. (to) | nach | zu | in | To a city it is "nach".
+? Wir fliegen ___ Spanien. | nach | zu | bei | To a country it is "nach".
+? Ich wohne ___ Hamburg. | in | nach | zu | You live "in" a city.
+? Woher kommst du? – Ich komme ___ England. | aus | in | nach | The place you are from takes "aus".
+? Anna geht ___ Arzt. | zum | nach | im | To a person it is "zu". Der Arzt: zum Arzt.
+? Ich bin ___ Hause. | zu | nach | bei | "At home" is "zu Hause".
+? Ich gehe jetzt ___ Hause. | nach | zu | in | Going home is "nach Hause".
+? Der Film beginnt ___ acht Uhr. | um | am | im | The clock takes "um".
+? ___ Montag habe ich frei. | Am | Um | Im | Days take "am".
+? ___ Sommer ist es warm. | Im | Am | Um | Seasons take "im".
+? Ich habe ___ Mai Geburtstag. | im | am | um | Months take "im".
+? ___ Abend lese ich. | Am | Im | Um | Parts of the day take "am".
+? Heute esse ich ___ Paul. (at his place) | bei | zu | in | At a person's place it is "bei".
+? Mama ist ___ Büro. | im | zum | ins | Inside a place: in + dem is "im".
+? Die Kinder sind ___ der Schule. | in | zu | nach | Inside a place it is "in".
+? Wie komme ich ___ Bahnhof? | zum | nach | im | To a building it is "zu". Der Bahnhof: zum Bahnhof.
+? Ich muss ___ Post. | zur | zum | nach | To a building it is "zu". Die Post: zur Post.
+? ___ der Nacht schlafen wir. | In | An | Um | The night is the exception: in der Nacht.
+? Ich fahre ___ dem Bus. | mit | nach | bei | You go "with" the bus: mit dem Bus.
+? Ich arbeite von neun ___ fünf Uhr. | bis | zu | nach | "From nine to five" is "von neun bis fünf".
+? ___ Wochenende besuchen wir Oma. | Am | Im | Um | It is "am Wochenende".

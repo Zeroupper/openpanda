@@ -1,0 +1,278 @@
+{
+  "id": "future",
+  "title": "Parlerò, sarà",
+  "subtitle": "What will happen",
+  "level": "b1",
+  "sections": [
+    {
+      "heading": "The endings",
+      "body": "-ò, -ai, -à, -emo, -ete, -anno. Verbs in -are change their a to e: parlare – parlerò.",
+      "examples": [
+        {
+          "target": "parlerò, parlerai, parlerà, parleremo, parlerete, parleranno",
+          "known": "I will speak ..."
+        },
+        {
+          "target": "prenderò, dormirò",
+          "known": "I will take, I will sleep"
+        }
+      ]
+    },
+    {
+      "heading": "Short stems",
+      "body": "essere – sarò, avere – avrò, andare – andrò, fare – farò, potere – potrò, dovere – dovrò, sapere – saprò, vedere – vedrò, venire – verrò, volere – vorrò, rimanere – rimarrò",
+      "examples": [
+        {
+          "target": "Domani farà caldo.",
+          "known": "It will be hot tomorrow."
+        },
+        {
+          "target": "Verrò anch'io.",
+          "known": "I'll come too."
+        }
+      ]
+    },
+    {
+      "heading": "Often the present is enough",
+      "body": "",
+      "examples": [
+        {
+          "target": "Domani vado a Roma.",
+          "known": "I'm going to Rome tomorrow."
+        }
+      ]
+    },
+    {
+      "heading": "If and when",
+      "body": "Both halves go into the future.",
+      "examples": [
+        {
+          "target": "Quando arriverò, ti chiamerò.",
+          "known": "When I arrive, I'll call you."
+        }
+      ]
+    },
+    {
+      "heading": "Guessing",
+      "body": "",
+      "examples": [
+        {
+          "target": "Chi è? – Sarà Marco.",
+          "known": "Who is it? – It must be Marco."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "Domani ___ con il direttore. (parlare, I)",
+      "options": [
+        "parlerò",
+        "parlerà",
+        "parlarò"
+      ],
+      "correct_index": 0,
+      "explanation": "The a becomes e: parlerò."
+    },
+    {
+      "prompt": "L'anno prossimo ___ in Giappone. (andare, we)",
+      "options": [
+        "andremo",
+        "andiremo",
+        "anderemo"
+      ],
+      "correct_index": 0,
+      "explanation": "Short stem: andremo."
+    },
+    {
+      "prompt": "Domani ___ il sole. (esserci)",
+      "options": [
+        "ci esserà",
+        "ci sarà",
+        "c'era"
+      ],
+      "correct_index": 1,
+      "explanation": "Essere: sarà. There will be: ci sarà."
+    },
+    {
+      "prompt": "Tra dieci anni ___ una casa grande. (avere, I)",
+      "options": [
+        "avrai",
+        "averò",
+        "avrò"
+      ],
+      "correct_index": 2,
+      "explanation": "Short stem: avrò."
+    },
+    {
+      "prompt": "Che cosa ___ dopo la scuola? (fare, you, one friend)",
+      "options": [
+        "farrai",
+        "farà",
+        "farai"
+      ],
+      "correct_index": 2,
+      "explanation": "Short stem: farai."
+    },
+    {
+      "prompt": "Marco ___ la settimana prossima. (venire)",
+      "options": [
+        "verrà",
+        "verrai",
+        "venirà"
+      ],
+      "correct_index": 0,
+      "explanation": "Short stem: verrà."
+    },
+    {
+      "prompt": "Loro ___ il treno delle nove. (prendere)",
+      "options": [
+        "prenderano",
+        "prenderanno",
+        "prendranno"
+      ],
+      "correct_index": 1,
+      "explanation": "Loro takes -anno: prenderanno."
+    },
+    {
+      "prompt": "Quando ___ a casa, ti chiamerò. (arrivare, I)",
+      "options": [
+        "arrivarò",
+        "arrivavo",
+        "arriverò"
+      ],
+      "correct_index": 2,
+      "explanation": "The a becomes e: arriverò."
+    },
+    {
+      "prompt": "Se farà bello, ___ al mare. (andare, we)",
+      "options": [
+        "andati",
+        "andavamo",
+        "andremo"
+      ],
+      "correct_index": 2,
+      "explanation": "Both halves go into the future: andremo."
+    },
+    {
+      "prompt": "Chi bussa? – ___ la vicina. (it must be)",
+      "options": [
+        "Sia",
+        "Sarà",
+        "Era"
+      ],
+      "correct_index": 1,
+      "explanation": "A guess takes the future: sarà."
+    },
+    {
+      "prompt": "Voi ___ contenti del regalo. (essere, future)",
+      "options": [
+        "sarete",
+        "esserete",
+        "sareste"
+      ],
+      "correct_index": 0,
+      "explanation": "Essere: voi sarete."
+    },
+    {
+      "prompt": "Tu ___ studiare di più. (dovere)",
+      "options": [
+        "dovrai",
+        "doverai",
+        "dovrà"
+      ],
+      "correct_index": 0,
+      "explanation": "Short stem: dovrai."
+    },
+    {
+      "prompt": "Non ___ mai questa giornata. (dimenticare, I)",
+      "options": [
+        "dimenticherò",
+        "dimenticerò",
+        "dimenticarò"
+      ],
+      "correct_index": 0,
+      "explanation": "The h keeps the hard sound: dimenticherò."
+    },
+    {
+      "prompt": "Chi ___ il conto? (pagare)",
+      "options": [
+        "pagerà",
+        "pagherà",
+        "pagarà"
+      ],
+      "correct_index": 1,
+      "explanation": "The h keeps the hard sound: pagherà."
+    },
+    {
+      "prompt": "Il film ___ alle otto. (cominciare)",
+      "options": [
+        "comincerà",
+        "cominciarà",
+        "comincierà"
+      ],
+      "correct_index": 0,
+      "explanation": "Verbs in -ciare lose the i: comincerà."
+    },
+    {
+      "prompt": "Stasera noi ___ un film. (vedere)",
+      "options": [
+        "vediremo",
+        "vederemo",
+        "vedremo"
+      ],
+      "correct_index": 2,
+      "explanation": "Short stem: vedremo."
+    },
+    {
+      "prompt": "Un giorno tu ___ la verità. (sapere)",
+      "options": [
+        "saprà",
+        "saprai",
+        "saperai"
+      ],
+      "correct_index": 1,
+      "explanation": "Short stem: saprai."
+    },
+    {
+      "prompt": "I miei amici ___ a casa. (rimanere)",
+      "options": [
+        "rimaneranno",
+        "rimarranno",
+        "rimanranno"
+      ],
+      "correct_index": 1,
+      "explanation": "Short stem: rimarranno."
+    },
+    {
+      "prompt": "Stanotte io ___ bene. (dormire)",
+      "options": [
+        "dormerò",
+        "dormirò",
+        "dormirà"
+      ],
+      "correct_index": 1,
+      "explanation": "Verbs in -ire keep their i: dormirò."
+    },
+    {
+      "prompt": "Dov'è Anna? – Non lo so, ___ in ufficio. (it is probably so)",
+      "options": [
+        "sarà",
+        "era",
+        "fosse"
+      ],
+      "correct_index": 0,
+      "explanation": "A guess takes the future: sarà."
+    },
+    {
+      "prompt": "Mia sorella ___ un bambino in maggio. (avere)",
+      "options": [
+        "avrò",
+        "averà",
+        "avrà"
+      ],
+      "correct_index": 2,
+      "explanation": "Short stem: avrà."
+    }
+  ]
+}

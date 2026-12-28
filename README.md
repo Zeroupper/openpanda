@@ -42,6 +42,8 @@ Flashcards and grammar also work offline.
 | Hungarian | English (A1–B1, grammar to C1) | Ready |
 | English | Danish (A1–B1, grammar to C1) | Ready, not yet reviewed by a native speaker |
 | English | Spanish (A1–B1) | Ready, not yet reviewed by a native speaker |
+| English | Italian (A1–B1) | Ready, not yet reviewed by a native speaker |
+| English | German (A1–B1) | Ready, not yet reviewed by a native speaker |
 
 **Want another language? Add it.** It is content, not code:
 
@@ -137,12 +139,14 @@ pip install mobi beautifulsoup4 wordfreq
 python tool/build_vocab.py --mobi "path/to/Hungarian-English Wiktionary dictionary.mobi"
 ```
 
-The Danish and Spanish courses are written by hand in `tool/da/` and `tool/es/`. Genders and word forms come
-from the [Danish Wiktionary extract](https://kaikki.org/dictionary/Danish/).
+The other courses are written by hand in `tool/da/`, `tool/es/`, `tool/it/` and
+`tool/de/`. Genders and word forms come from the [Wiktionary
+extract](https://kaikki.org/dictionary/) of each language.
 
 ```bash
 uv run --with wordfreq tool/da/build_vocab.py kaikki.org-dictionary-Danish.jsonl
-python tool/build_lessons.py da danish
+uv run --with wordfreq tool/build_words.py de german kaikki.org-dictionary-German.jsonl
+python tool/build_lessons.py de german
 ```
 
 ## License

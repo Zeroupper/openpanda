@@ -1,0 +1,272 @@
+{
+  "id": "weil_dass",
+  "title": "Weil ich müde bin",
+  "subtitle": "The verb at the end",
+  "level": "a2",
+  "sections": [
+    {
+      "heading": "After these words the verb goes last",
+      "body": "weil (because), dass (that), wenn (if, when), ob (whether), bevor (before), obwohl (although)",
+      "examples": [
+        {
+          "target": "Ich bleibe zu Hause, weil ich krank bin.",
+          "known": "I'm staying at home because I'm ill."
+        },
+        {
+          "target": "Ich glaube, dass er recht hat.",
+          "known": "I think that he's right."
+        },
+        {
+          "target": "Ich weiß nicht, ob sie kommt.",
+          "known": "I don't know whether she's coming."
+        }
+      ]
+    },
+    {
+      "heading": "Verbs in two parts join up again",
+      "body": "",
+      "examples": [
+        {
+          "target": "Sag mir, wenn der Zug ankommt.",
+          "known": "Tell me when the train arrives."
+        }
+      ]
+    },
+    {
+      "heading": "With two verbs",
+      "body": "The one that changes is the very last.",
+      "examples": [
+        {
+          "target": "Ich schlafe, weil ich morgen arbeiten muss.",
+          "known": "I'm sleeping because I have to work tomorrow."
+        },
+        {
+          "target": "Schön, dass du gekommen bist!",
+          "known": "Nice that you've come!"
+        }
+      ]
+    },
+    {
+      "heading": "If that part comes first",
+      "body": "The main verb follows right after the comma.",
+      "examples": [
+        {
+          "target": "Wenn es regnet, bleiben wir hier.",
+          "known": "If it rains, we'll stay here."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "Ich komme nicht, weil ich ___.",
+      "options": [
+        "krank ist",
+        "krank bin",
+        "bin krank"
+      ],
+      "correct_index": 1,
+      "explanation": "After \"weil\" the verb goes to the end: ich bin."
+    },
+    {
+      "prompt": "Ich glaube, dass Paul ___.",
+      "options": [
+        "recht hat",
+        "hat recht",
+        "recht haben"
+      ],
+      "correct_index": 0,
+      "explanation": "After \"dass\" the verb goes to the end: er hat."
+    },
+    {
+      "prompt": "Wenn es regnet, ___ zu Hause.",
+      "options": [
+        "bleibt wir",
+        "bleiben wir",
+        "wir bleiben"
+      ],
+      "correct_index": 1,
+      "explanation": "The main verb follows right after the comma."
+    },
+    {
+      "prompt": "Ich weiß nicht, ___ sie kommt. (whether)",
+      "options": [
+        "wenn",
+        "ob",
+        "weil"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Whether\" is \"ob\"."
+    },
+    {
+      "prompt": "Er lernt Deutsch, ___ er in Wien arbeitet. (because)",
+      "options": [
+        "weil",
+        "dass",
+        "ob"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Because\" with the verb at the end is \"weil\"."
+    },
+    {
+      "prompt": "Ich hoffe, ___ du bald gesund wirst. (that)",
+      "options": [
+        "das",
+        "dass",
+        "weil"
+      ],
+      "correct_index": 1,
+      "explanation": "\"That\" between two parts is \"dass\", with ss."
+    },
+    {
+      "prompt": "Sie bleibt im Bett, weil sie nicht ___.",
+      "options": [
+        "aufstehen will",
+        "will aufstehen",
+        "aufstehen wollen"
+      ],
+      "correct_index": 0,
+      "explanation": "With two verbs the one that changes is last: sie will."
+    },
+    {
+      "prompt": "Schön, dass du ___.",
+      "options": [
+        "bist gekommen",
+        "gekommen bist",
+        "gekommen hast"
+      ],
+      "correct_index": 1,
+      "explanation": "With two verbs the one that changes is last: du bist."
+    },
+    {
+      "prompt": "Ruf mich an, wenn der Zug ___.",
+      "options": [
+        "ankommt",
+        "kommt an",
+        "ankommst"
+      ],
+      "correct_index": 0,
+      "explanation": "At the end the two parts join up: ankommt."
+    },
+    {
+      "prompt": "Wir gehen spazieren, ___ es regnet. (although)",
+      "options": [
+        "obwohl",
+        "ob",
+        "weil"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Although\" is \"obwohl\"."
+    },
+    {
+      "prompt": "Wasch dir die Hände, ___ du isst. (before)",
+      "options": [
+        "dass",
+        "bevor",
+        "obwohl"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Before\" with a verb is \"bevor\"."
+    },
+    {
+      "prompt": "___ ich Zeit habe, koche ich gern. (when)",
+      "options": [
+        "Dass",
+        "Wenn",
+        "Ob"
+      ],
+      "correct_index": 1,
+      "explanation": "\"When\" for things that happen again and again is \"wenn\"."
+    },
+    {
+      "prompt": "Ich bin müde, weil ich schlecht ___.",
+      "options": [
+        "geschlafen habe",
+        "habe geschlafen",
+        "geschlafen bin"
+      ],
+      "correct_index": 0,
+      "explanation": "With two verbs the one that changes is last: ich habe."
+    },
+    {
+      "prompt": "Weißt du, ob die Apotheke noch ___?",
+      "options": [
+        "offen sind",
+        "offen ist",
+        "ist offen"
+      ],
+      "correct_index": 1,
+      "explanation": "After \"ob\" the verb goes to the end."
+    },
+    {
+      "prompt": "Ich glaube, er ___ in Bonn.",
+      "options": [
+        "dass wohnt",
+        "wohnen",
+        "wohnt"
+      ],
+      "correct_index": 2,
+      "explanation": "Without \"dass\" the order stays normal: er wohnt."
+    },
+    {
+      "prompt": "Weil ich kein Auto habe, ___ mit dem Bus.",
+      "options": [
+        "ich fahre",
+        "fahre ich",
+        "fährt ich"
+      ],
+      "correct_index": 1,
+      "explanation": "The main verb follows right after the comma."
+    },
+    {
+      "prompt": "Es ist schade, dass ihr nicht ___.",
+      "options": [
+        "könnt kommen",
+        "kommen könnt",
+        "kommen können"
+      ],
+      "correct_index": 1,
+      "explanation": "With two verbs the one that changes is last: ihr könnt."
+    },
+    {
+      "prompt": "Er sagt, ___ er keine Zeit hat. (that)",
+      "options": [
+        "das",
+        "dass",
+        "ob"
+      ],
+      "correct_index": 1,
+      "explanation": "\"That\" between two parts is \"dass\", with ss."
+    },
+    {
+      "prompt": "Wenn du Hunger hast, ___ ein Brot.",
+      "options": [
+        "isst",
+        "essen",
+        "iss"
+      ],
+      "correct_index": 2,
+      "explanation": "It is a command to a friend: iss!"
+    },
+    {
+      "prompt": "Ich freue mich, weil morgen meine Schwester ___.",
+      "options": [
+        "zu kommen",
+        "kommt",
+        "kommen"
+      ],
+      "correct_index": 1,
+      "explanation": "After \"weil\" the verb goes to the end: sie kommt."
+    },
+    {
+      "prompt": "Frag Mama, ob sie mir ___.",
+      "options": [
+        "helfen können",
+        "kann helfen",
+        "helfen kann"
+      ],
+      "correct_index": 2,
+      "explanation": "With two verbs the one that changes is last: sie kann."
+    }
+  ]
+}

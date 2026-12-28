@@ -1,0 +1,284 @@
+{
+  "id": "questions",
+  "title": "Wo, wer, wann?",
+  "subtitle": "Asking questions",
+  "level": "a1",
+  "sections": [
+    {
+      "heading": "Yes or no",
+      "body": "The verb comes first. There is no \"do\".",
+      "examples": [
+        {
+          "target": "Sprichst du Englisch?",
+          "known": "Do you speak English?"
+        },
+        {
+          "target": "Ist Paul zu Hause?",
+          "known": "Is Paul at home?"
+        }
+      ]
+    },
+    {
+      "heading": "Question words",
+      "body": "wer (who), was (what), wo (where), wann (when), wie (how), warum (why), welcher (which). The verb comes right after.",
+      "examples": [
+        {
+          "target": "Was machst du?",
+          "known": "What are you doing?"
+        },
+        {
+          "target": "Wann kommt der Bus?",
+          "known": "When does the bus come?"
+        }
+      ]
+    },
+    {
+      "heading": "Three words for \"where\"",
+      "body": "\"Wo\" is where something is, \"wohin\" where to, \"woher\" where from.",
+      "examples": [
+        {
+          "target": "Wo wohnst du?",
+          "known": "Where do you live?"
+        },
+        {
+          "target": "Wohin gehst du?",
+          "known": "Where are you going?"
+        },
+        {
+          "target": "Woher kommst du?",
+          "known": "Where do you come from?"
+        }
+      ]
+    },
+    {
+      "heading": "How much, how many",
+      "body": "",
+      "examples": [
+        {
+          "target": "Wie viel kostet das?",
+          "known": "How much is that?"
+        },
+        {
+          "target": "Wie viele Kinder haben Sie?",
+          "known": "How many children do you have?"
+        },
+        {
+          "target": "Wie alt bist du?",
+          "known": "How old are you?"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "___ wohnst du? – In Bonn.",
+      "options": [
+        "Woher",
+        "Wohin",
+        "Wo"
+      ],
+      "correct_index": 2,
+      "explanation": "You ask where somebody is: wo."
+    },
+    {
+      "prompt": "___ kommst du? – Aus Polen.",
+      "options": [
+        "Wohin",
+        "Wo",
+        "Woher"
+      ],
+      "correct_index": 2,
+      "explanation": "You ask where from: woher."
+    },
+    {
+      "prompt": "___ fährst du? – Nach Italien.",
+      "options": [
+        "Wohin",
+        "Woher",
+        "Wo"
+      ],
+      "correct_index": 0,
+      "explanation": "You ask where to: wohin."
+    },
+    {
+      "prompt": "___ ist das? – Das ist mein Bruder.",
+      "options": [
+        "Wo",
+        "Wer",
+        "Was"
+      ],
+      "correct_index": 1,
+      "explanation": "The answer is a person: wer."
+    },
+    {
+      "prompt": "___ trinkst du? – Einen Tee.",
+      "options": [
+        "Wer",
+        "Wie",
+        "Was"
+      ],
+      "correct_index": 2,
+      "explanation": "The answer is a thing: was."
+    },
+    {
+      "prompt": "___ heißen Sie? – Ich heiße Meier.",
+      "options": [
+        "Was",
+        "Wie",
+        "Wer"
+      ],
+      "correct_index": 1,
+      "explanation": "German asks \"how are you called\": wie heißen Sie?"
+    },
+    {
+      "prompt": "___ beginnt der Film? – Um acht.",
+      "options": [
+        "Wie",
+        "Wo",
+        "Wann"
+      ],
+      "correct_index": 2,
+      "explanation": "The answer is a time: wann."
+    },
+    {
+      "prompt": "___ lernst du Deutsch? – Weil ich in Berlin arbeite.",
+      "options": [
+        "Warum",
+        "Wo",
+        "Wann"
+      ],
+      "correct_index": 0,
+      "explanation": "The answer is a reason: warum."
+    },
+    {
+      "prompt": "Wie ___ Geschwister hast du?",
+      "options": [
+        "lange",
+        "alt",
+        "viele"
+      ],
+      "correct_index": 2,
+      "explanation": "Things you can count take \"wie viele\"."
+    },
+    {
+      "prompt": "Wie ___ kostet das Brot?",
+      "options": [
+        "lang",
+        "viele",
+        "viel"
+      ],
+      "correct_index": 2,
+      "explanation": "A price is \"wie viel\"."
+    },
+    {
+      "prompt": "Wie ___ ist dein Sohn? – Sechs.",
+      "options": [
+        "alt",
+        "spät",
+        "viel"
+      ],
+      "correct_index": 0,
+      "explanation": "\"How old\" is \"wie alt\"."
+    },
+    {
+      "prompt": "Wie ___ ist es? – Halb neun.",
+      "options": [
+        "spät",
+        "alt",
+        "lange"
+      ],
+      "correct_index": 0,
+      "explanation": "\"What time is it?\" is \"Wie spät ist es?\"."
+    },
+    {
+      "prompt": "___ du Kaffee? – Ja, gern.",
+      "options": [
+        "Was",
+        "Möchtest",
+        "Wie"
+      ],
+      "correct_index": 1,
+      "explanation": "A yes or no question starts with the verb."
+    },
+    {
+      "prompt": "Was ___ am Wochenende?",
+      "options": [
+        "machst du",
+        "du machst",
+        "tust machen"
+      ],
+      "correct_index": 0,
+      "explanation": "The verb comes right after the question word: was machst du?"
+    },
+    {
+      "prompt": "___ Paul Deutsch? (speak)",
+      "options": [
+        "Macht",
+        "Spricht",
+        "Tut"
+      ],
+      "correct_index": 1,
+      "explanation": "There is no \"do\" in German. The verb itself comes first."
+    },
+    {
+      "prompt": "Wie ___ es Ihnen? – Gut, danke.",
+      "options": [
+        "macht",
+        "gehst",
+        "geht"
+      ],
+      "correct_index": 2,
+      "explanation": "\"How are you?\" is \"Wie geht es Ihnen?\"."
+    },
+    {
+      "prompt": "___ Buch liest du?",
+      "options": [
+        "Welcher",
+        "Welches",
+        "Welche"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Das Buch\", so \"welches Buch\"."
+    },
+    {
+      "prompt": "___ Film möchtest du sehen?",
+      "options": [
+        "Welches",
+        "Welcher",
+        "Welchen"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Der Film\" is the object: welchen Film."
+    },
+    {
+      "prompt": "___ Tag ist heute?",
+      "options": [
+        "Welches",
+        "Welche",
+        "Welcher"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Der Tag\", so \"welcher Tag\"."
+    },
+    {
+      "prompt": "___ lange bleibst du? – Zwei Tage.",
+      "options": [
+        "Was",
+        "Wie",
+        "Wann"
+      ],
+      "correct_index": 1,
+      "explanation": "\"How long\" is \"wie lange\"."
+    },
+    {
+      "prompt": "Um wie viel ___ kommst du? – Um sieben.",
+      "options": [
+        "Stunde",
+        "Zeit",
+        "Uhr"
+      ],
+      "correct_index": 2,
+      "explanation": "\"At what time?\" is \"Um wie viel Uhr?\"."
+    }
+  ]
+}

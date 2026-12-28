@@ -1,0 +1,553 @@
+## perfect_haben | Ich habe gekocht | The past with "haben"
+# How Germans tell what happened
+In conversation the past is "haben" and a second form of the verb, which goes to the end.
+- Ich habe gestern gekocht. = I cooked yesterday.
+- Was hast du gemacht? = What did you do?
+# Regular verbs: ge- and -t
+machen – gemacht, kaufen – gekauft, spielen – gespielt. Stems in -t and -d get an extra e.
+- Wir haben viel gearbeitet. = We worked a lot.
+# In two parts
+"Ge" goes in the middle.
+- Ich habe Brot eingekauft. = I bought bread.
+- Er hat die Tür aufgemacht. = He opened the door.
+# Without ge-
+Verbs in -ieren, and verbs with be-, ver-, er-, ent-, ge- or zer-.
+- Sie hat in Wien studiert. = She studied in Vienna.
+- Ich habe Oma besucht. = I visited grandma.
+? Ich habe gestern Pizza ___. (machen) | gemacht | gemachen | macht | Regular verbs get ge- and -t: gemacht.
+? Wir ___ gestern Tennis gespielt. | haben | sind | werden | "Spielen" takes "haben": wir haben gespielt.
+? Paul hat ein Auto ___. (kaufen) | gekauft | gekaufen | kaufte | Regular verbs get ge- and -t: gekauft.
+? Was ___ du am Wochenende gemacht? | hast | bist | hat | "Machen" takes "haben": du hast gemacht.
+? Lisa hat in München ___. (studieren) | studiert | gestudiert | studieren | Verbs in -ieren get no ge-: studiert.
+? Ich habe meine Oma ___. (besuchen) | besucht | gebesucht | begesucht | Verbs with be- get no ge-: besucht.
+? Er hat den ganzen Tag ___. (arbeiten) | gearbeitet | gearbeit | arbeitet | Stems in -t get an extra e: gearbeitet.
+? Hast du heute schon ___? (einkaufen) | eingekauft | geeinkauft | einkauft | In a verb with two parts "ge" goes in the middle: eingekauft.
+? Mama hat das Fenster ___. (aufmachen) | aufgemacht | geaufmacht | aufmacht | In a verb with two parts "ge" goes in the middle: aufgemacht.
+? Der Lehrer hat die Regel ___. (erklären) | erklärt | geerklärt | ergeklärt | Verbs with er- get no ge-: erklärt.
+? Ihr habt sehr laut ___. (lachen) | gelacht | gelachen | lacht | Regular verbs get ge- and -t: gelacht.
+? Gestern hat es den ganzen Tag ___. (regnen) | geregnet | geregnt | regnet | "Regnen" needs the extra e: geregnet.
+? Ich ___ das nicht gewusst. | habe | bin | hat | "Wissen" takes "haben": ich habe gewusst.
+? Wie viel hat das ___? (kosten) | gekostet | gekost | kosten | Stems in -t get an extra e: gekostet.
+? Hast du das Handy ___? (reparieren) | repariert | gerepariert | reparieren | Verbs in -ieren get no ge-: repariert.
+? Wir haben unser Haus ___. (verkaufen) | verkauft | geverkauft | vergekauft | Verbs with ver- get no ge-: verkauft.
+? Die Kinder haben im Garten ___. (spielen) | gespielt | gespielen | spielt | Regular verbs get ge- and -t: gespielt.
+? Ich habe ___. | viel gelernt | gelernt viel | viel lernen | The second form of the verb goes to the end.
+? Hast du die Musik ___? (hören) | gehört | gehören | hört | Regular verbs get ge- and -t: gehört.
+? Anna hat auf den Bus ___. (warten) | gewartet | gewart | warten | Stems in -t get an extra e: gewartet.
+? Er hat die Rechnung ___. (bezahlen) | bezahlt | gebezahlt | begezahlt | Verbs with be- get no ge-: bezahlt.
+
+## perfect_strong | Gegessen, getrunken | Second forms in -en
+# ge- and -en
+Many common verbs end in -en, and often the vowel changes. Learn them with the verb.
+- Ich habe Fisch gegessen. = I ate fish.
+- Sie hat Tee getrunken. = She drank tea.
+# With the same vowel
+geben – gegeben, lesen – gelesen, sehen – gesehen, schlafen – geschlafen, waschen – gewaschen
+# With another vowel
+nehmen – genommen, sprechen – gesprochen, helfen – geholfen, finden – gefunden, trinken – getrunken, schreiben – geschrieben, schließen – geschlossen
+- Ich habe den Schlüssel gefunden. = I've found the key.
+# A few mix both
+bringen – gebracht, denken – gedacht, kennen – gekannt, wissen – gewusst
+- Was hast du gedacht? = What did you think?
+# Without ge-
+verstehen – verstanden, vergessen – vergessen, bekommen – bekommen, beginnen – begonnen
+- Ich habe das Wort vergessen. = I've forgotten the word.
+? Ich habe einen Apfel ___. (essen) | gegessen | geesst | geessen | "Essen" is irregular: gegessen.
+? Wir haben Wein ___. (trinken) | getrunken | getrinkt | getranken | "Trinken" becomes "getrunken".
+? Hast du den Film ___? (sehen) | gesehen | geseht | gesahen | "Sehen" keeps its vowel: gesehen.
+? Lisa hat ein Buch ___. (lesen) | gelesen | gelest | gelasen | "Lesen" keeps its vowel: gelesen.
+? Ich habe dir eine E-Mail ___. (schreiben) | geschrieben | geschreibt | geschreiben | "Schreiben" changes ei to ie: geschrieben.
+? Er hat seine Brille ___. (finden) | gefunden | gefindet | gefanden | "Finden" becomes "gefunden".
+? Mama hat mir ___. (helfen) | geholfen | gehelft | gehilfen | "Helfen" becomes "geholfen".
+? Habt ihr den Bus ___? (nehmen) | genommen | genehmt | genimmt | "Nehmen" becomes "genommen".
+? Mit wem hast du ___? (sprechen) | gesprochen | gesprecht | gesprachen | "Sprechen" becomes "gesprochen".
+? Ich habe gut ___. (schlafen) | geschlafen | geschlaft | geschliefen | "Schlafen" keeps its vowel: geschlafen.
+? Oma hat einen Kuchen ___. (bringen) | gebracht | gebringt | gebrungen | "Bringen" becomes "gebracht".
+? Ich habe an dich ___. (denken) | gedacht | gedenkt | gedanken | "Denken" becomes "gedacht".
+? Wir haben die Frage nicht ___. (verstehen) | verstanden | versteht | geverstanden | "Verstehen" becomes "verstanden", without ge-.
+? Hast du meinen Geburtstag ___? (vergessen) | vergessen | vergesst | gevergessen | "Vergessen" stays the same, without ge-.
+? Paul hat ein Fahrrad ___. (bekommen) | bekommen | gebekommen | bekommt | "Bekommen" stays the same, without ge-.
+? Wer hat das ___? (wissen) | gewusst | gewisst | gewissen | "Wissen" becomes "gewusst".
+? Der Film hat schon ___. (beginnen) | begonnen | beginnt | gebeginnt | "Beginnen" becomes "begonnen", without ge-.
+? Er hat die Tür ___. (schließen) | geschlossen | geschließt | geschließen | "Schließen" becomes "geschlossen".
+? Sie hat mir die Hand ___. (geben) | gegeben | gegebt | gegaben | "Geben" keeps its vowel: gegeben.
+? Hast du die Hose ___? (waschen) | gewaschen | gewascht | gewuschen | "Waschen" keeps its vowel: gewaschen.
+? Ich habe die Familie gut ___. (kennen) | gekannt | gekennt | gekannen | "Kennen" becomes "gekannt".
+
+## perfect_sein | Ich bin gegangen | The past with "sein"
+# Going from one place to another
+Verbs that take you somewhere use "sein" instead of "haben".
+- Ich bin nach Hause gegangen. = I went home.
+- Wir sind nach Rom geflogen. = We flew to Rome.
+- Der Zug ist angekommen. = The train has arrived.
+# Changing
+So do verbs where somebody or something changes.
+- Er ist um sechs aufgestanden. = He got up at six.
+- Das Baby ist eingeschlafen. = The baby has fallen asleep.
+# Three without movement
+bleiben, sein, passieren
+- Wir sind zu Hause geblieben. = We stayed at home.
+- Was ist passiert? = What happened?
+# With an object it is "haben"
+- Ich habe das Auto gefahren. = I drove the car.
+? Ich ___ nach Hause gegangen. | bin | habe | werde | "Gehen" takes you somewhere, so it is "sein".
+? Wir ___ nach Berlin gefahren. | sind | haben | seid | "Fahren" to a place takes "sein".
+? Paul ___ gestern viel gearbeitet. | hat | ist | wird | No movement and no change: "haben".
+? Der Zug ___ um neun angekommen. | ist | hat | haben | "Ankommen" takes you somewhere, so it is "sein".
+? Wann ___ du heute aufgestanden? | bist | hast | wirst | Getting up is a change, so it is "sein".
+? Lisa ___ einen Film gesehen. | hat | ist | wird | No movement and no change: "haben".
+? Das Baby ___ endlich eingeschlafen. | ist | hat | haben | Falling asleep is a change, so it is "sein".
+? Ich ___ gut geschlafen. | habe | bin | werde | Sleeping itself is no change: "haben".
+? Wir ___ zu Hause geblieben. | sind | haben | werden | "Bleiben" is an exception and takes "sein".
+? Was ___ passiert? | ist | hat | haben | "Passieren" is an exception and takes "sein".
+? Oma ist nach Spanien ___. (fliegen) | geflogen | gefliegt | geflohen | "Fliegen" becomes "geflogen".
+? Ich bin zur Arbeit ___. (laufen) | gelaufen | gelauft | geliefen | "Laufen" keeps its vowel: gelaufen.
+? Er ist nicht zur Party ___. (kommen) | gekommen | gekommt | gekamen | "Kommen" becomes "gekommen".
+? Wo bist du gestern ___? (sein) | gewesen | gesein | gewar | "Sein" becomes "gewesen".
+? Ihr ___ zu spät gekommen. | seid | habt | sind | "Kommen" takes you somewhere, so it is "sein": ihr seid.
+? Mein Opa ___ 1950 in Köln geboren. | ist | hat | sind | "To be born" is "geboren sein": er ist geboren.
+? Der Hund ___ aus dem Haus gelaufen. | ist | hat | sind | "Laufen" takes you somewhere, so it is "sein".
+? Ich ___ das Fenster geschlossen. | habe | bin | werde | "Das Fenster" is an object: "haben".
+? Die Katze ist vom Dach ___. (fallen) | gefallen | gefallt | gefielen | "Fallen" keeps its vowel: gefallen.
+? Du ___ groß geworden! | bist | hast | wirst | "Werden" is a change, so it is "sein".
+? Wir sind in die Stadt ___. (gehen) | gegangen | gegeht | gegingen | "Gehen" becomes "gegangen".
+
+## was_had | War, hatte, konnte | The short past
+# To be and to have
+For "sein", "haben" and the modal verbs Germans use the short past, also in conversation.
+ich war, du warst, er war, wir waren, ihr wart, sie waren
+ich hatte, du hattest, er hatte, wir hatten, ihr hattet, sie hatten
+- Ich war gestern krank. = I was ill yesterday.
+- Wir hatten keine Zeit. = We had no time.
+# Modal verbs
+They lose the umlaut and get -te: konnte, musste, durfte, wollte, sollte.
+- Ich konnte nicht schlafen. = I couldn't sleep.
+- Er musste arbeiten. = He had to work.
+- Wir wollten dich anrufen. = We wanted to call you.
+# There was
+- Es gab keinen Kaffee mehr. = There was no more coffee.
+? Ich ___ gestern zu Hause. (sein) | war | warte | ware | Ich war, without an ending.
+? Wo ___ du heute Morgen? (sein) | warst | war | wart | Du warst.
+? Wir ___ im Urlaub. (sein) | waren | wart | war | Wir waren.
+? Das Wetter ___ sehr schön. (sein) | war | waren | wart | One thing: es war.
+? Ich ___ keinen Hunger. (haben) | hatte | habte | hat | "Haben" becomes "hatte".
+? ___ ihr viel Arbeit? (haben) | Hattet | Hatten | Hattest | Ihr hattet.
+? Als Kind ___ Lisa einen Hund. (haben) | hatte | habte | hatten | Sie (she) hatte.
+? Ich ___ gestern nicht kommen. (können) | konnte | könnte | kannte | "Können" loses its umlaut: ich konnte.
+? Paul ___ gestern arbeiten. (müssen) | musste | müsste | muss | "Müssen" loses its umlaut: er musste.
+? Wir ___ ins Kino gehen, aber es war zu. (wollen) | wollten | willten | woltet | "Wollen" becomes "wollten".
+? Als Kind ___ ich nie fernsehen. (dürfen) | durfte | dürfte | darfte | "Dürfen" loses its umlaut: ich durfte.
+? Gestern ___ die Kinder früh ins Bett gehen. (müssen) | mussten | müssten | musste | "Müssen" loses its umlaut: sie mussten.
+? Gestern ___ es ein Problem. (geben) | gab | gebte | gib | "Es gibt" becomes "es gab".
+? Ihr ___ sehr nett zu mir. (sein) | wart | waren | warst | Ihr wart.
+? ___ du mich gestern anrufen? (wollen) | Wolltest | Willst | Wollten | Du wolltest.
+? Ich ___ müde und bin früh ins Bett gegangen. | war | hatte | hat | "Tired" is an adjective, so it is "sein": ich war müde.
+? Er ___ gestern Geburtstag. | hatte | war | habte | You "have" your birthday: er hatte Geburtstag.
+? Meine Großeltern ___ einen Bauernhof. (haben) | hatten | hatte | habten | They: sie hatten.
+? Du ___ mir gestern helfen! (sollen) | solltest | sollst | solltet | Du solltest.
+? Früher ___ hier ein Kino. (sein) | war | gab | waren | One cinema: es war.
+? Früher ___ Oma gut singen. (können) | konnte | konntet | kannte | "Können" loses its umlaut: sie konnte.
+
+## dative | Mit dem Bus, bei der Oma | After mit, bei, von, zu
+# The words change again
+After certain small words comes the dative: der and das become "dem", die becomes "der", and the plural "den".
+- mit dem Bus = by bus
+- mit dem Auto = by car
+- mit der Bahn = by train
+- mit den Kindern = with the children
+# Which words
+aus, bei, mit, nach, seit, von, zu, gegenüber
+- Ich komme aus der Schule. = I'm coming from school.
+- Seit einem Jahr lerne ich Deutsch. = I've been learning German for a year.
+# A and my
+"Einem, meinem" for der and das, "einer, meiner" for die.
+- bei meinem Bruder = at my brother's
+- mit meiner Schwester = with my sister
+# Joined words
+bei + dem = beim, von + dem = vom, zu + dem = zum, zu + der = zur
+- Ich bin beim Arzt. = I'm at the doctor's.
+# An extra -n
+In the plural the noun also gets -n, if it doesn't have one: mit den Kindern. Not after -s: mit den Autos.
+? Ich fahre mit ___ Bus. | dem | den | der | "Mit" takes the dative. Der Bus: mit dem Bus.
+? Sie kommt aus ___ Schule. | der | die | dem | "Aus" takes the dative. Die Schule: aus der Schule.
+? Er spielt mit ___ Kind. | dem | das | der | "Mit" takes the dative. Das Kind: mit dem Kind.
+? Ich wohne bei ___ Eltern. (my) | meinen | meine | meinem | "Bei" takes the dative. The plural: bei meinen Eltern.
+? Wir sprechen mit ___ Lehrerin. | der | die | dem | "Mit" takes the dative. Die Lehrerin: mit der Lehrerin.
+? Ich bin gerade ___ Arzt. | beim | bei der | zur | Bei + dem is "beim".
+? Kommst du mit ___ Hund? (your) | deinem | deinen | dein | "Mit" takes the dative. Der Hund: mit deinem Hund.
+? Seit ___ Woche ist Paul krank. | einer | eine | einem | "Seit" takes the dative. Die Woche: seit einer Woche.
+? Seit ___ Jahr lerne ich Deutsch. | einem | ein | einer | "Seit" takes the dative. Das Jahr: seit einem Jahr.
+? Das ist ein Brief von ___ Freundin. (my) | meiner | meine | meinem | "Von" takes the dative. Die Freundin: von meiner Freundin.
+? Ich gehe ___ Bäckerei. | zur | zum | zu | Zu + der is "zur". Die Bäckerei: zur Bäckerei.
+? Wie komme ich ___ Flughafen? | zum | zur | zu | Zu + dem is "zum". Der Flughafen: zum Flughafen.
+? Oma spielt mit den ___. (Kinder) | Kindern | Kinder | Kinders | In the dative plural the noun gets an extra -n: Kindern.
+? Nach ___ Essen trinken wir Kaffee. | dem | das | der | "Nach" takes the dative. Das Essen: nach dem Essen.
+? Er fährt mit ___ Fahrrad zur Arbeit. (his) | seinem | seinen | sein | "Mit" takes the dative. Das Fahrrad: mit seinem Fahrrad.
+? Lisa wohnt noch bei ___ Mutter. (her) | ihrer | ihre | ihrem | "Bei" takes the dative. Die Mutter: bei ihrer Mutter.
+? Ich habe das ___ Internet. (from) | aus dem | aus das | aus der | "Aus" takes the dative. Das Internet: aus dem Internet.
+? Das Geschenk ist von ___ Großeltern. | den | die | der | "Von" takes the dative. The plural: von den Großeltern.
+? Nach ___ Arbeit gehe ich schwimmen. | der | die | dem | "Nach" takes the dative. Die Arbeit: nach der Arbeit.
+? Ich komme gerade ___ Zahnarzt. | vom | von der | aus | Von + dem is "vom". Der Zahnarzt: vom Zahnarzt.
+? Er fährt für ___ Freund nach Rom. (a) | einen | einem | ein | "Für" does not take the dative, but the accusative: für einen Freund.
+
+## pronouns | Mich, mir, dich, dir | Me and to me
+# As the object
+ich – mich, du – dich, er – ihn, sie – sie, es – es, wir – uns, ihr – euch, sie/Sie – sie/Sie
+- Ich liebe dich. = I love you.
+- Kennst du ihn? = Do you know him?
+Also after "für" and "ohne": für mich.
+# To somebody
+ich – mir, du – dir, er/es – ihm, sie – ihr, wir – uns, ihr – euch, sie – ihnen, Sie – Ihnen
+- Ich gebe dir das Buch. = I'm giving you the book.
+- Kommst du mit mir? = Are you coming with me?
+# Verbs with the dative
+helfen, danken, gehören, gefallen, antworten, schmecken, passen, glauben
+- Kannst du mir helfen? = Can you help me?
+- Das gehört ihm. = That belongs to him.
+- Die Stadt gefällt uns. = We like the city.
+# How somebody feels
+- Mir ist kalt. = I'm cold.
+- Wie geht es Ihnen? = How are you?
+? Ich liebe ___. (you) | dich | dir | du | "Lieben" takes the accusative: dich.
+? Kannst du ___ helfen? (me) | mir | mich | ich | "Helfen" takes the dative: mir.
+? Das ist Paul. Kennst du ___? | ihn | ihm | er | "Kennen" takes the accusative: ihn.
+? Das Geschenk ist für ___. (me) | mich | mir | ich | "Für" takes the accusative: für mich.
+? Kommst du mit ___? (us) | uns | wir | unser | "With us" is "mit uns".
+? Lisa hat Geburtstag. Ich schenke ___ ein Buch. | ihr | sie | ihm | You give something to somebody in the dative: ihr.
+? Papa sucht seine Brille. Kannst du ___ helfen? | ihm | ihn | er | "Helfen" takes the dative: ihm.
+? Wie geht es ___, Frau Klein? | Ihnen | Sie | Ihr | The polite form in the dative is "Ihnen".
+? Die Jacke gefällt ___ sehr. (me) | mir | mich | ich | "Gefallen" takes the dative: mir.
+? Wo ist mein Handy? Ich finde ___ nicht. | es | ihn | ihm | "Das Handy" is neuter: es.
+? Wo ist der Schlüssel? Hast du ___? | ihn | es | er | "Der Schlüssel" is masculine and the object: ihn.
+? Kinder, ich rufe ___ später an. | euch | ihr | euer | "Anrufen" takes the accusative: euch.
+? Die Bücher gehören ___. (them) | ihnen | sie | ihn | "Gehören" takes the dative: ihnen.
+? ___ ist kalt. (I) | Mir | Mich | Ich bin | German says "to me it is cold": mir ist kalt.
+? Schmeckt ___ die Suppe? (you, a friend) | dir | dich | du | "Schmecken" takes the dative: dir.
+? Wir danken ___ für die Einladung. (you, several friends) | euch | ihr | eure | "You" as an object, for several friends, is "euch".
+? Ohne ___ gehe ich nicht. (him) | ihn | ihm | er | "Ohne" takes the accusative: ohne ihn.
+? Ich habe mit ___ gesprochen. (her) | ihr | sie | ihn | "Mit" takes the dative: mit ihr.
+? Der Lehrer antwortet ___. (him) | ihm | ihn | er | "Antworten" takes the dative: ihm.
+? Herr Braun, darf ich ___ etwas fragen? | Sie | Ihnen | Ihr | "Fragen" takes the accusative: Sie.
+? Glaubst du ___ nicht? (me) | mir | mich | ich | "Glauben" a person takes the dative: mir.
+
+## two_way | Im Park, in den Park | Where, and where to
+# Nine words that can do both
+in, an, auf, unter, über, vor, hinter, neben, zwischen
+# Where? Dative
+Something is in a place.
+- Ich bin im Park. = I'm in the park.
+- Das Buch liegt auf dem Tisch. = The book is on the table.
+# Where to? Accusative
+Something moves to a place.
+- Ich gehe in den Park. = I'm going to the park.
+- Ich lege das Buch auf den Tisch. = I'm putting the book on the table.
+# Joined words
+in + dem = im, in + das = ins, an + dem = am, an + das = ans
+- Wir gehen ins Kino. = We're going to the cinema.
+- Wir sind am Meer. = We're at the seaside.
+# Pairs of verbs
+stehen – stellen, liegen – legen, sitzen – setzen, hängen – hängen. The first is where, the second where to.
+- Die Flasche steht im Kühlschrank. = The bottle is in the fridge.
+- Ich stelle die Flasche in den Kühlschrank. = I'm putting the bottle in the fridge.
+? Das Buch liegt auf ___ Tisch. | dem | den | der | Where? Dative. Der Tisch: auf dem Tisch.
+? Ich lege das Buch auf ___ Tisch. | den | dem | der | Where to? Accusative. Der Tisch: auf den Tisch.
+? Wir gehen heute ___ Kino. | ins | im | in der | Where to? In + das is "ins".
+? Wir sind gerade ___ Kino. | im | ins | in den | Where? In + dem is "im".
+? Die Katze schläft unter ___ Bett. | dem | das | den | Where? Dative. Das Bett: unter dem Bett.
+? Die Katze läuft unter ___ Bett. (to there) | das | den | der | Where to? Accusative. Das Bett: unter das Bett.
+? Das Bild hängt an ___ Wand. | der | die | dem | Where? Dative. Die Wand: an der Wand.
+? Ich hänge das Bild an ___ Wand. | die | der | den | Where to? Accusative. Die Wand: an die Wand.
+? Der Hund liegt vor ___ Tür. | der | die | dem | Where? Dative. Die Tür: vor der Tür.
+? Im Sommer fahren wir ___ Meer. (to) | ans | am | an der | Where to? An + das is "ans".
+? Wir haben zwei Wochen ___ Meer gewohnt. | am | ans | an das | Where? An + dem is "am".
+? Stell die Milch bitte in ___ Kühlschrank! | den | dem | das | Where to? Accusative. Der Kühlschrank: in den Kühlschrank.
+? Die Milch steht in ___ Kühlschrank. | dem | den | der | Where? Dative. Der Kühlschrank: in dem Kühlschrank.
+? Ich ___ die Lampe neben das Sofa. | stelle | stehe | liege | You move it there: stellen.
+? Die Lampe ___ neben dem Sofa. | steht | stellt | legt | It is there already: stehen.
+? Die Zeitung ___ auf dem Stuhl. | liegt | legt | setzt | It is there already: liegen.
+? Der Park ist hinter ___ Kirche. | der | die | dem | Where? Dative. Die Kirche: hinter der Kirche.
+? Kinder, geht bitte in ___ Garten! | den | dem | der | Where to? Accusative. Der Garten: in den Garten.
+? Zwischen ___ Bank und dem Hotel ist ein Café. | der | die | dem | Where? Dative. Die Bank: zwischen der Bank.
+? Oma sitzt auf ___ Sofa. | dem | das | den | Where? Dative. Das Sofa: auf dem Sofa.
+? Setz dich auf ___ Stuhl! | den | dem | das | Where to? Accusative. Der Stuhl: auf den Stuhl.
+
+## reflexive | Ich freue mich | Verbs with "myself"
+# The little word
+ich ... mich, du ... dich, er/sie/es ... sich, wir ... uns, ihr ... euch, sie/Sie ... sich
+- Ich freue mich. = I'm glad.
+- Er rasiert sich. = He's shaving.
+# Often English has none
+sich beeilen (hurry), sich erinnern (remember), sich fühlen (feel), sich treffen (meet), sich setzen (sit down), sich ausruhen (rest), sich anziehen (get dressed)
+- Wir treffen uns um acht. = We're meeting at eight.
+- Beeil dich! = Hurry up!
+# With a part of the body
+If there is another object, "mich" becomes "mir" and "dich" becomes "dir".
+- Ich wasche mich. = I'm washing.
+- Ich wasche mir die Hände. = I'm washing my hands.
+# In the past it is "haben"
+- Ich habe mich gefreut. = I was glad.
+? Ich freue ___ auf den Urlaub. | mich | mir | sich | Ich freue mich.
+? Beeilst du ___? | dich | dir | sich | Du beeilst dich.
+? Paul beeilt ___ jeden Morgen. | sich | ihn | ihm | Er beeilt sich.
+? Wir treffen ___ vor dem Kino. | uns | sich | unser | Wir treffen uns.
+? Wo trefft ihr ___? | euch | sich | ihr | Ihr trefft euch.
+? Die Kinder freuen ___ auf Weihnachten. | sich | sie | ihnen | They: sie freuen sich.
+? Setzen Sie ___ bitte! | sich | Sie | Ihnen | The polite "Sie" takes "sich".
+? Ich wasche ___ die Hände. | mir | mich | sich | "Die Hände" is the object, so it is "mir".
+? Ich wasche ___. | mich | mir | mein | There is no other object, so it is "mich".
+? Putz ___ die Zähne! | dir | dich | sich | "Die Zähne" is the object, so it is "dir".
+? Lisa fühlt ___ heute nicht gut. | sich | sie | ihr | Sie (she) fühlt sich.
+? Ich ___ mich sehr gefreut. | habe | bin | war | In the past these verbs take "haben".
+? Erinnerst du ___ an Frau Weber? | dich | dir | sich | Du erinnerst dich.
+? Am Sonntag ruhen wir ___ aus. | uns | sich | wir | Wir ruhen uns aus.
+? Ich muss ___ beeilen. | mich | sich | mir | It still agrees with "ich": ich muss mich beeilen.
+? Habt ihr ___ schon entschuldigt? | euch | sich | ihr | Ihr entschuldigt euch.
+? Interessierst du ___ für Musik? | dich | dir | sich | Du interessierst dich.
+? Kämmst du ___ die Haare? | dir | dich | sich | "Die Haare" is the object, so it is "dir".
+? Warum ärgerst du ___? | dich | dir | sich | Du ärgerst dich.
+? Meine Eltern haben ___ in Paris kennengelernt. (each other) | sich | sie | ihnen | "Each other" is also "sich".
+? Ich ziehe ___ die Jacke an. | mir | mich | sich | "Die Jacke" is the object, so it is "mir".
+
+## weil_dass | Weil ich müde bin | The verb at the end
+# After these words the verb goes last
+weil (because), dass (that), wenn (if, when), ob (whether), bevor (before), obwohl (although)
+- Ich bleibe zu Hause, weil ich krank bin. = I'm staying at home because I'm ill.
+- Ich glaube, dass er recht hat. = I think that he's right.
+- Ich weiß nicht, ob sie kommt. = I don't know whether she's coming.
+# Verbs in two parts join up again
+- Sag mir, wenn der Zug ankommt. = Tell me when the train arrives.
+# With two verbs
+The one that changes is the very last.
+- Ich schlafe, weil ich morgen arbeiten muss. = I'm sleeping because I have to work tomorrow.
+- Schön, dass du gekommen bist! = Nice that you've come!
+# If that part comes first
+The main verb follows right after the comma.
+- Wenn es regnet, bleiben wir hier. = If it rains, we'll stay here.
+? Ich komme nicht, weil ich ___. | krank bin | bin krank | krank ist | After "weil" the verb goes to the end: ich bin.
+? Ich glaube, dass Paul ___. | recht hat | hat recht | recht haben | After "dass" the verb goes to the end: er hat.
+? Wenn es regnet, ___ zu Hause. | bleiben wir | wir bleiben | bleibt wir | The main verb follows right after the comma.
+? Ich weiß nicht, ___ sie kommt. (whether) | ob | wenn | weil | "Whether" is "ob".
+? Er lernt Deutsch, ___ er in Wien arbeitet. (because) | weil | dass | ob | "Because" with the verb at the end is "weil".
+? Ich hoffe, ___ du bald gesund wirst. (that) | dass | weil | das | "That" between two parts is "dass", with ss.
+? Sie bleibt im Bett, weil sie nicht ___. | aufstehen will | will aufstehen | aufstehen wollen | With two verbs the one that changes is last: sie will.
+? Schön, dass du ___. | gekommen bist | bist gekommen | gekommen hast | With two verbs the one that changes is last: du bist.
+? Ruf mich an, wenn der Zug ___. | ankommt | kommt an | ankommst | At the end the two parts join up: ankommt.
+? Wir gehen spazieren, ___ es regnet. (although) | obwohl | weil | ob | "Although" is "obwohl".
+? Wasch dir die Hände, ___ du isst. (before) | bevor | obwohl | dass | "Before" with a verb is "bevor".
+? ___ ich Zeit habe, koche ich gern. (when) | Wenn | Ob | Dass | "When" for things that happen again and again is "wenn".
+? Ich bin müde, weil ich schlecht ___. | geschlafen habe | habe geschlafen | geschlafen bin | With two verbs the one that changes is last: ich habe.
+? Weißt du, ob die Apotheke noch ___? | offen ist | ist offen | offen sind | After "ob" the verb goes to the end.
+? Ich glaube, er ___ in Bonn. | wohnt | dass wohnt | wohnen | Without "dass" the order stays normal: er wohnt.
+? Weil ich kein Auto habe, ___ mit dem Bus. | fahre ich | ich fahre | fährt ich | The main verb follows right after the comma.
+? Es ist schade, dass ihr nicht ___. | kommen könnt | könnt kommen | kommen können | With two verbs the one that changes is last: ihr könnt.
+? Er sagt, ___ er keine Zeit hat. (that) | dass | das | ob | "That" between two parts is "dass", with ss.
+? Wenn du Hunger hast, ___ ein Brot. | iss | isst | essen | It is a command to a friend: iss!
+? Ich freue mich, weil morgen meine Schwester ___. | kommt | kommen | zu kommen | After "weil" the verb goes to the end: sie kommt.
+? Frag Mama, ob sie mir ___. | helfen kann | kann helfen | helfen können | With two verbs the one that changes is last: sie kann.
+
+## comparison | Größer, am größten | Bigger, biggest
+# Just add -er
+Also to long words. Many short ones get an umlaut: alt, groß, kalt, warm, jung, kurz, lang.
+- Mein Auto ist schneller. = My car is faster.
+- Paul ist älter. = Paul is older.
+- Das Buch ist interessanter. = The book is more interesting.
+# Than and as
+"Than" is "als". "As ... as" is "so ... wie".
+- Lisa ist größer als ich. = Lisa is taller than me.
+- Er ist so alt wie du. = He's as old as you.
+# The most
+"Am" and -sten. After -t, -d, -s, -ß and -z it is -esten, but "groß" becomes "am größten".
+- Der Zug ist am schnellsten. = The train is the fastest.
+- Im Juli ist es am heißesten. = It's hottest in July.
+# Irregular
+gut – besser – am besten
+viel – mehr – am meisten
+gern – lieber – am liebsten
+hoch – höher – am höchsten
+- Ich trinke lieber Tee. = I prefer to drink tea.
+? Mein Bruder ist ___ als ich. (alt) | älter | alter | mehr alt | "Alt" gets an umlaut and -er: älter.
+? Das Auto ist ___ als das Fahrrad. (schnell) | schneller | mehr schnell | am schnellsten | Add -er: schneller.
+? Lisa ist größer ___ Paul. | als | wie | dann | "Than" is "als".
+? Er ist so alt ___ ich. | wie | als | denn | "As ... as" is "so ... wie".
+? Der Kaffee hier ist ___ als dort. (gut) | besser | guter | güter | "Gut" is irregular: besser.
+? Im Winter ist es ___ als im Herbst. (kalt) | kälter | kalter | mehr kalt | "Kalt" gets an umlaut and -er: kälter.
+? Von allen Kindern läuft Max ___. (schnell) | am schnellsten | am schneller | schnellsten | "Fastest" is "am schnellsten".
+? Ich arbeite ___ als du. (viel) | mehr | vieler | am meisten | "Viel" is irregular: mehr.
+? Ich trinke ___ Tee als Kaffee. (gern) | lieber | gerner | besser gern | "Gern" is irregular: lieber.
+? Was isst du ___? (most like) | am liebsten | am gernsten | am lieber | "Gern" becomes "am liebsten".
+? Der Berg ist ___ als der Turm. (hoch) | höher | hocher | höcher | "Hoch" loses its c: höher.
+? Das rote Kleid ist teuer, aber das blaue ist noch ___. | teurer | mehr teuer | am teuer | "Teuer" loses an e: teurer.
+? Dieser Film ist ___ als der andere. (interessant) | interessanter | mehr interessant | interessantest | Long words also get -er: interessanter.
+? Im Sommer sind die Tage ___. (lang, the most) | am längsten | am langsten | am länger | "Lang" gets an umlaut: am längsten.
+? Paul ist nicht so groß ___ sein Vater. | wie | als | dass | "Not as ... as" is "nicht so ... wie".
+? Meine Schwester ist ___ als ich. (jung) | jünger | junger | mehr jung | "Jung" gets an umlaut and -er: jünger.
+? Wer singt ___? (gut, the most) | am besten | am gutesten | am besser | "Gut" is irregular: am besten.
+? Die Suppe schmeckt ___ als gestern. (gut) | besser | mehr gut | gutter | "Gut" is irregular: besser.
+? Dieses Hotel ist ___ als das andere. (billig) | billiger | mehr billig | billigst | Add -er: billiger.
+? Heute ist es so warm ___ gestern. | wie | als | dann | "As ... as" is "so ... wie".
+? In Berlin wohnen ___ Leute als in Bonn. | mehr | vielere | meisten | "Viel" is irregular: mehr Leute.
+
+## adjectives | Ein roter Rock | Endings before a noun
+# After the noun there is no ending
+- Der Rock ist rot. = The skirt is red.
+# After "der, die, das"
+The ending is -e for one thing, and -en in the plural.
+- der rote Rock, die rote Jacke, das rote Hemd = the red skirt, jacket, shirt
+- die roten Schuhe = the red shoes
+# After "ein" and "mein"
+"Ein" does not tell the gender, so the adjective does: -er, -e, -es.
+- ein roter Rock = a red skirt
+- eine rote Jacke = a red jacket
+- ein rotes Hemd = a red shirt
+- meine roten Schuhe = my red shoes
+# As the object
+Only the one with "der" changes: -en.
+- Ich kaufe den roten Rock. = I'm buying the red skirt.
+- Ich kaufe einen roten Rock. = I'm buying a red skirt.
+- Ich kaufe ein rotes Hemd. = I'm buying a red shirt.
+? Das ist ein ___ Hund. (groß) | großer | große | großes | "Ein" and der Hund: ein großer Hund.
+? Das ist eine ___ Stadt. (schön) | schöne | schöner | schönes | "Eine" and die Stadt: eine schöne Stadt.
+? Das ist ein ___ Buch. (gut) | gutes | guter | gute | "Ein" and das Buch: ein gutes Buch.
+? Der ___ Mann ist mein Opa. (alt) | alte | alter | altes | After "der" it is -e: der alte Mann.
+? Das ___ Auto gehört mir. (blau) | blaue | blaues | blauer | After "das" it is -e: das blaue Auto.
+? Die ___ Kinder spielen draußen. (klein) | kleinen | kleine | kleiner | After "die" in the plural it is -en: die kleinen Kinder.
+? Der Kaffee ist ___. (heiß) | heiß | heißes | heiße | After the noun there is no ending.
+? Ich kaufe einen ___ Mantel. (neu) | neuen | neuer | neue | "Der Mantel" is the object: einen neuen Mantel.
+? Ich kaufe ein ___ Hemd. (weiß) | weißes | weißen | weiße | "Das Hemd" stays the same as an object: ein weißes Hemd.
+? Siehst du den ___ Vogel? (gelb) | gelben | gelbe | gelber | "Der Vogel" is the object: den gelben Vogel.
+? Sie trägt eine ___ Jacke. (rot) | rote | roten | roter | "Die Jacke" stays the same as an object: eine rote Jacke.
+? Mein ___ Bruder heißt Tim. (klein) | kleiner | kleine | kleines | "Mein" works like "ein". Der Bruder: mein kleiner Bruder.
+? Meine ___ Schuhe sind kaputt. (alt) | alten | alte | alter | After "meine" in the plural it is -en: meine alten Schuhe.
+? Das ist ein ___ Problem. (klein) | kleines | kleiner | kleine | "Ein" and das Problem: ein kleines Problem.
+? Wir haben einen ___ Lehrer. (nett) | netten | netter | nette | "Der Lehrer" is the object: einen netten Lehrer.
+? Die ___ Lampe ist schön. (neu) | neue | neuen | neuer | After "die" for one thing it is -e: die neue Lampe.
+? Hast du ein ___ Fahrrad? (neu) | neues | neuen | neuer | "Das Fahrrad" stays the same as an object: ein neues Fahrrad.
+? Der Film war sehr ___. (lang) | lang | langer | langen | After the noun there is no ending.
+? Ich mag das ___ Kleid. (grün) | grüne | grünes | grünen | After "das" it is -e: das grüne Kleid.
+? Er ist ein ___ Freund. (gut) | guter | guten | gute | After "sein" there is no object. Der Freund: ein guter Freund.
+? Ich esse den ___ Apfel. (rot) | roten | rote | roter | "Der Apfel" is the object: den roten Apfel.
+
+## commands | Komm! Kommen Sie! | Telling people what to do
+# To a friend
+Take the "du" form without "du" and without -st.
+- Komm! = Come!
+- Nimm den Bus! = Take the bus!
+- Ruf mich an! = Call me!
+A changed vowel stays (nimm, iss, gib, lies), but not the one with an umlaut: fahr, schlaf, lauf.
+# To several friends
+The same as the "ihr" form.
+- Kommt! = Come!
+- Seid leise! = Be quiet!
+# Polite
+The verb and "Sie".
+- Kommen Sie bitte! = Please come!
+- Nehmen Sie Platz! = Take a seat!
+# To be
+sei! seid! seien Sie!
+- Sei vorsichtig! = Be careful!
+# Let's
+- Gehen wir! = Let's go!
+? ___ bitte her, Paul! (kommen) | Komm | Kommst | Kommen | To a friend: "du kommst" without -st.
+? ___ Sie bitte Platz! (nehmen) | Nehmen | Nimm | Nehmt | Polite: the verb in -en and "Sie".
+? Tim, ___ dein Brot! (essen) | iss | ess | isst | "Du isst" gives "iss", with the changed vowel.
+? ___ nicht so schnell, Papa! (fahren) | Fahr | Fähr | Fährst | The umlaut goes away: fahr!
+? Kinder, ___ bitte leise! (sein) | seid | sei | sind | To several friends it is "seid".
+? Lisa, ___ vorsichtig! (sein) | sei | bist | seid | To a friend it is "sei".
+? ___ mir bitte das Salz, Mama! (geben) | Gib | Geb | Gibst | "Du gibst" gives "gib", with the changed vowel.
+? Max und Lena, ___ eure Zimmer auf! (räumen) | räumt | räum | räumen | To several friends it is the "ihr" form: räumt.
+? Herr Koch, ___ Sie hier! (warten) | warten | wartet | warte | Polite: the verb in -en and "Sie".
+? Ruf mich morgen ___! (phone me) | an | auf | ein | The first part of "anrufen" goes to the end.
+? ___ den Text, Anna! (lesen) | Lies | Les | Liest | "Du liest" gives "lies", with the changed vowel.
+? ___ dich, wir sind spät! (beeilen, to a friend) | Beeil | Beeilst | Beeilen | "Du beeilst dich" without -st: beeil dich!
+? ___ keine Angst, Tim! (haben) | Hab | Hast | Haben | "Haben" gives "hab": hab keine Angst!
+? ___ wir ins Kino! (gehen) | Gehen | Geht | Geh | "Let's go" is "gehen wir".
+? Kinder, ___ eure Hausaufgaben! (machen) | macht | mach | machen | To several friends it is the "ihr" form: macht.
+? ___ mir, Paul! (helfen) | Hilf | Helf | Hilfst | "Du hilfst" gives "hilf", with the changed vowel.
+? ___ gut, mein Schatz! (schlafen) | Schlaf | Schläf | Schläfst | The umlaut goes away: schlaf!
+? Frau Weber, ___ Sie bitte leise! (sein) | seien | sind | seid | The polite command of "sein" is "seien Sie".
+? ___ nicht, Mama! (weinen) | Wein | Weinst | Weinen | "Du weinst" without -st: wein nicht!
+? ___ Sie bitte das Formular aus! (füllen) | Füllen | Füll | Füllt | Polite: the verb in -en and "Sie".
+? Tim, ___ deine Jacke mit! (nehmen) | nimm | nehm | nimmst | "Du nimmst" gives "nimm", with the changed vowel.
+
+## connectors | Deshalb, trotzdem, denn | Joining sentences
+# The order stays normal
+und (and), aber (but), oder (or), denn (because)
+- Ich bleibe hier, denn ich bin müde. = I'm staying here because I'm tired.
+# The verb comes right after
+deshalb (that's why), trotzdem (still, anyway), dann (then), danach (after that), sonst (otherwise), außerdem (besides). They fill the first place.
+- Ich bin krank, deshalb bleibe ich hier. = I'm ill, that's why I'm staying here.
+- Es regnet, trotzdem gehen wir raus. = It's raining, but we're going out anyway.
+# Because, two ways
+"Denn" keeps the normal order, "weil" sends the verb to the end.
+- ..., denn ich habe Hunger. = ..., because I'm hungry.
+- ..., weil ich Hunger habe. = ..., because I'm hungry.
+# But
+After "not" it is "sondern" when you put it right.
+- Das ist nicht Paul, sondern Tim. = That isn't Paul but Tim.
+? Ich bin müde, deshalb ___ ins Bett. | gehe ich | ich gehe | ich ins gehe | After "deshalb" the verb comes right away.
+? Er ist krank, ___ geht er zur Arbeit. (still) | trotzdem | deshalb | denn | "Still, anyway" is "trotzdem".
+? Ich habe Hunger, ___ koche ich etwas. (that's why) | deshalb | trotzdem | weil | "That's why" is "deshalb".
+? Wir gehen nicht raus, denn ___. | es regnet | regnet es | es regnen | After "denn" the order stays normal.
+? Ich lerne Deutsch, ___ ich wohne in Berlin. | denn | weil | deshalb | The verb is not at the end, so it is "denn".
+? Ich lerne Deutsch, ___ ich in Berlin wohne. | weil | denn | deshalb | The verb is at the end, so it is "weil".
+? Das ist nicht mein Hund, ___ der Hund von Lisa. | sondern | denn | oder | After "nicht" you put it right with "sondern".
+? Das Zimmer ist klein, ___ schön. | aber | sondern | denn | There is no "not" to put right: "aber".
+? Beeil dich, ___ kommen wir zu spät! (otherwise) | sonst | deshalb | und | "Otherwise" is "sonst".
+? Zuerst esse ich, dann ___ ich. | arbeite | arbeitet | arbeiten | After "dann" the verb comes right away: ich arbeite.
+? Es ist spät, trotzdem ___ noch. | arbeitet Paul | Paul arbeitet | Paul arbeiten | After "trotzdem" the verb comes right away.
+? Möchtest du Tee ___ Kaffee? | oder | aber | denn | A choice is "oder".
+? Das Hotel ist teuer. ___ ist es laut. (besides) | Außerdem | Trotzdem | Sonst | "Besides" is "außerdem".
+? Das ist kein Kaffee, ___ Tee. | sondern | deshalb | denn | After "kein" you put it right with "sondern".
+? Lisa kocht, und ___ den Tisch. | Paul deckt | deckt Paul | Paul decken | After "und" the order stays normal.
+? Er hat kein Geld, ___ er arbeitet viel. (but) | aber | sondern | denn | The second part does not put the first one right: "aber".
+? Wir essen, danach ___ spazieren. | gehen wir | wir gehen | geht wir | After "danach" the verb comes right away.
+? Der Bus kommt nicht, deshalb ___ ein Taxi. | nehmen wir | wir nehmen | nimmt wir | After "deshalb" the verb comes right away.
+? Ich mag den Film nicht, ___ er ist langweilig. | denn | weil | trotzdem | The verb is not at the end, so it is "denn".
+? Sie ist reich, ___ ist sie nicht glücklich. (still) | trotzdem | deshalb | aber | The verb comes right after, so it is "trotzdem".
+? Nimm einen Schirm mit, sonst ___ nass. | wirst du | du wirst | werden du | After "sonst" the verb comes right away.
+
+## time | Vor einem Jahr, seit, bis | Talking about time
+# Ago
+"Vor" and the dative comes before the time.
+- vor einem Jahr = a year ago
+- vor zwei Tagen = two days ago
+# For and since
+"Seit" when it is still going on, with the verb in the present.
+- Ich wohne seit drei Jahren hier. = I've lived here for three years.
+If it is over, there is no small word, or "lang" comes after.
+- Ich habe drei Jahre in Köln gewohnt. = I lived in Cologne for three years.
+# In, from, until
+- in einer Woche = in a week
+- ab Montag = from Monday on
+- bis Freitag = until Friday
+- von Mai bis Juli = from May to July
+# Every, last, next
+No small word, and the accusative.
+- jeden Tag = every day
+- letzten Montag = last Monday
+- nächste Woche = next week
+# The clock
+"Halb" looks forward: halb acht is 7:30.
+- Viertel nach drei = quarter past three
+- halb acht = half past seven
+? Ich bin ___ zwei Jahren nach Wien gezogen. (ago) | vor | seit | für | "Ago" is "vor", and it comes first.
+? Ich wohne ___ zwei Jahren in Wien. (still) | seit | vor | für | It is still going on: "seit".
+? In ___ Woche habe ich Urlaub. | einer | eine | einem | "In" takes the dative. Die Woche: in einer Woche.
+? Vor ___ Monat war ich krank. | einem | einen | ein | "Vor" takes the dative. Der Monat: vor einem Monat.
+? Der Laden ist von Montag ___ Samstag offen. | bis | nach | zu | "From ... to" is "von ... bis".
+? ___ Montag arbeite ich in Köln. (from ... on) | Ab | Seit | Bis | "From ... on" is "ab".
+? Ich warte schon ___ einer Stunde. | seit | vor | in | You are still waiting: "seit".
+? ___ Tag gehe ich spazieren. (every) | Jeden | Jeder | Jedem | A time without a small word takes the accusative. Der Tag: jeden Tag.
+? ___ Woche fahre ich nach Hamburg. (next) | Nächste | Nächster | Nächsten | Die Woche: nächste Woche.
+? ___ Freitag war ich im Kino. (last) | Letzten | Letzter | Letztem | A time without a small word takes the accusative. Der Freitag: letzten Freitag.
+? 7:30 is "halb ___". | acht | sieben | neun | "Halb" looks forward: halfway to eight.
+? 3:15 is "Viertel ___ drei". | nach | vor | über | Quarter past is "Viertel nach".
+? 5:45 is "Viertel ___ sechs". | vor | nach | bis | Quarter to is "Viertel vor".
+? Ich ___ seit fünf Jahren Deutsch. (it goes on) | lerne | habe gelernt | lernte | With "seit" the verb is in the present.
+? Der Kurs dauert ___ Juni. (until) | bis | seit | vor | "Until" is "bis".
+? Der Zug fährt in zehn ___. | Minuten | Minute | Minutes | Several minutes: zehn Minuten.
+? Vor drei ___ hat es geschneit. | Tagen | Tage | Tag | In the dative plural the noun gets -n: vor drei Tagen.
+? ___ dem Essen wasche ich mir die Hände. (before) | Vor | Nach | Seit | "Before" with a noun is "vor".
+? ___ dem Essen putze ich mir die Zähne. (after) | Nach | Vor | Bis | "After" with a noun is "nach".
+? Seit ___ bist du hier? | wann | wo | wer | "Since when, how long" is "seit wann".
+? ___ des Films ist Opa eingeschlafen. (during) | Während | Seit | Vor | "During" is "während".

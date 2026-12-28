@@ -1,0 +1,276 @@
+{
+  "id": "possessives",
+  "title": "Mein, dein, sein",
+  "subtitle": "My, your, his",
+  "level": "a1",
+  "sections": [
+    {
+      "heading": "The words",
+      "body": "mein (my), dein (your, one friend), sein (his, its), ihr (her), unser (our), euer (your, several friends), ihr (their), Ihr (your, polite)",
+      "examples": [
+        {
+          "target": "Das ist mein Bruder.",
+          "known": "That's my brother."
+        },
+        {
+          "target": "Ist das Ihr Auto?",
+          "known": "Is that your car?"
+        }
+      ]
+    },
+    {
+      "heading": "They end like \"ein\"",
+      "body": "For \"die\" and for the plural add -e. \"Euer\" loses an e: eure.",
+      "examples": [
+        {
+          "target": "mein Vater, meine Mutter, mein Kind",
+          "known": "my father, my mother, my child"
+        },
+        {
+          "target": "meine Eltern",
+          "known": "my parents"
+        },
+        {
+          "target": "eure Wohnung",
+          "known": "your apartment"
+        }
+      ]
+    },
+    {
+      "heading": "His or her",
+      "body": "It depends on the owner first, the ending on the thing.",
+      "examples": [
+        {
+          "target": "Paul und seine Schwester",
+          "known": "Paul and his sister"
+        },
+        {
+          "target": "Anna und ihr Bruder",
+          "known": "Anna and her brother"
+        }
+      ]
+    },
+    {
+      "heading": "As the object",
+      "body": "As with \"einen\": der becomes -en.",
+      "examples": [
+        {
+          "target": "Ich suche meinen Schlüssel.",
+          "known": "I'm looking for my key."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "Das ist ___ Vater. (my)",
+      "options": [
+        "meine",
+        "mein",
+        "meinen"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Der Vater\", so \"mein Vater\"."
+    },
+    {
+      "prompt": "___ Mutter ist Lehrerin. (my)",
+      "options": [
+        "Meinen",
+        "Mein",
+        "Meine"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Die Mutter\", so \"meine Mutter\"."
+    },
+    {
+      "prompt": "Wo ist ___ Fahrrad? (your, one friend)",
+      "options": [
+        "dein",
+        "deinen",
+        "deine"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Das Fahrrad\", so \"dein Fahrrad\"."
+    },
+    {
+      "prompt": "Paul und ___ Frau (his)",
+      "options": [
+        "ihre",
+        "seine",
+        "sein"
+      ],
+      "correct_index": 1,
+      "explanation": "The owner is Paul, and it is \"die Frau\": seine Frau."
+    },
+    {
+      "prompt": "Anna und ___ Mann (her)",
+      "options": [
+        "ihre",
+        "sein",
+        "ihr"
+      ],
+      "correct_index": 2,
+      "explanation": "The owner is Anna, and it is \"der Mann\": ihr Mann."
+    },
+    {
+      "prompt": "Lisa sucht ___ Tasche. (her)",
+      "options": [
+        "seine",
+        "ihr",
+        "ihre"
+      ],
+      "correct_index": 2,
+      "explanation": "The owner is Lisa, and it is \"die Tasche\": ihre Tasche."
+    },
+    {
+      "prompt": "___ Eltern wohnen in München. (our)",
+      "options": [
+        "Unser",
+        "Unseren",
+        "Unsere"
+      ],
+      "correct_index": 2,
+      "explanation": "The plural takes -e: unsere Eltern."
+    },
+    {
+      "prompt": "___ Hund ist sehr alt. (our)",
+      "options": [
+        "Unsere",
+        "Unser",
+        "Unseren"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Der Hund\", so \"unser Hund\"."
+    },
+    {
+      "prompt": "Kinder, wo sind ___ Schuhe? (your)",
+      "options": [
+        "euren",
+        "eure",
+        "euer"
+      ],
+      "correct_index": 1,
+      "explanation": "The plural takes -e, and \"euer\" loses an e: eure Schuhe."
+    },
+    {
+      "prompt": "Frau Weber, ist das ___ Schlüssel? (your, polite)",
+      "options": [
+        "Ihre",
+        "dein",
+        "Ihr"
+      ],
+      "correct_index": 2,
+      "explanation": "The polite \"your\" is \"Ihr\". Der Schlüssel: Ihr Schlüssel."
+    },
+    {
+      "prompt": "Herr Koch, wie ist ___ Adresse? (your, polite)",
+      "options": [
+        "deine",
+        "Ihr",
+        "Ihre"
+      ],
+      "correct_index": 2,
+      "explanation": "The polite \"your\" is \"Ihr\". Die Adresse: Ihre Adresse."
+    },
+    {
+      "prompt": "Die Kinder spielen mit ___ Freunden. (their)",
+      "options": [
+        "euren",
+        "ihren",
+        "seinen"
+      ],
+      "correct_index": 1,
+      "explanation": "The owners are the children: ihr, here with -en."
+    },
+    {
+      "prompt": "Ich suche ___ Schlüssel. Ich habe nur einen. (my)",
+      "options": [
+        "meinen",
+        "meine",
+        "mein"
+      ],
+      "correct_index": 0,
+      "explanation": "One key, \"der Schlüssel\", is the object: meinen Schlüssel."
+    },
+    {
+      "prompt": "Max liebt ___ Hund. (his)",
+      "options": [
+        "ihren",
+        "sein",
+        "seinen"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Der Hund\" is the object: seinen Hund."
+    },
+    {
+      "prompt": "Das ist ___ Haus. (their)",
+      "options": [
+        "sein",
+        "ihr",
+        "ihre"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Their\" is \"ihr\", and it is \"das Haus\": ihr Haus."
+    },
+    {
+      "prompt": "Ist das ___ Auto, Max und Lena? (your)",
+      "options": [
+        "eure",
+        "euer",
+        "dein"
+      ],
+      "correct_index": 1,
+      "explanation": "To several friends it is \"euer\". Das Auto: euer Auto."
+    },
+    {
+      "prompt": "___ Schwester heißt Julia. (his)",
+      "options": [
+        "Sein",
+        "Ihre",
+        "Seine"
+      ],
+      "correct_index": 2,
+      "explanation": "\"His\" is \"sein\", and it is \"die Schwester\": seine Schwester."
+    },
+    {
+      "prompt": "Das Kind sucht ___ Ball. (its)",
+      "options": [
+        "sein",
+        "seinen",
+        "ihren"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Das Kind\" takes \"sein\". Der Ball is the object: seinen Ball."
+    },
+    {
+      "prompt": "Wie heißt ___ Bruder? (your, one friend)",
+      "options": [
+        "deinen",
+        "deine",
+        "dein"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Der Bruder\" is not the object here: dein Bruder."
+    },
+    {
+      "prompt": "Ich besuche ___ Oma. (my)",
+      "options": [
+        "meinen",
+        "mein",
+        "meine"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Die Oma\" stays the same as an object: meine Oma."
+    },
+    {
+      "prompt": "Wir verkaufen ___ Wohnung. (our)",
+      "options": [
+        "unser",
+        "unseren",
+        "unsere"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Die Wohnung\", so \"unsere Wohnung\"."
+    }
+  ]
+}

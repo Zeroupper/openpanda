@@ -1,0 +1,278 @@
+{
+  "id": "pairs",
+  "title": "Je mehr, desto besser",
+  "subtitle": "Words that come in twos",
+  "level": "b1",
+  "sections": [
+    {
+      "heading": "Both, neither, either",
+      "body": "sowohl ... als auch (both ... and), weder ... noch (neither ... nor), entweder ... oder (either ... or)",
+      "examples": [
+        {
+          "target": "Sie spricht sowohl Deutsch als auch Polnisch.",
+          "known": "She speaks both German and Polish."
+        },
+        {
+          "target": "Er isst weder Fleisch noch Fisch.",
+          "known": "He eats neither meat nor fish."
+        },
+        {
+          "target": "Wir fahren entweder ans Meer oder in die Berge.",
+          "known": "We're going either to the sea or to the mountains."
+        }
+      ]
+    },
+    {
+      "heading": "Not only, but also",
+      "body": "",
+      "examples": [
+        {
+          "target": "Er ist nicht nur klug, sondern auch nett.",
+          "known": "He's not only clever but also nice."
+        }
+      ]
+    },
+    {
+      "heading": "It's true that, but",
+      "body": "",
+      "examples": [
+        {
+          "target": "Das ist zwar teuer, aber gut.",
+          "known": "It's expensive, but it's good."
+        }
+      ]
+    },
+    {
+      "heading": "The more, the better",
+      "body": "After \"je\" the verb goes to the end, after \"desto\" comes the comparative and then the verb.",
+      "examples": [
+        {
+          "target": "Je mehr ich lerne, desto besser spreche ich.",
+          "known": "The more I learn, the better I speak."
+        }
+      ]
+    },
+    {
+      "heading": "On the one hand",
+      "body": "",
+      "examples": [
+        {
+          "target": "Einerseits ist es nah, andererseits ist es laut.",
+          "known": "On the one hand it's close, on the other hand it's noisy."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "Sie spricht sowohl Deutsch ___ auch Polnisch.",
+      "options": [
+        "als",
+        "oder",
+        "und"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Both ... and\" is \"sowohl ... als auch\"."
+    },
+    {
+      "prompt": "Er isst ___ Fleisch noch Fisch.",
+      "options": [
+        "nicht",
+        "entweder",
+        "weder"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Neither ... nor\" is \"weder ... noch\"."
+    },
+    {
+      "prompt": "Entweder kommst du mit, ___ du bleibst hier.",
+      "options": [
+        "noch",
+        "oder",
+        "und"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Either ... or\" is \"entweder ... oder\"."
+    },
+    {
+      "prompt": "Er ist nicht nur klug, ___ auch nett.",
+      "options": [
+        "aber",
+        "und",
+        "sondern"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Not only ... but also\" is \"nicht nur ... sondern auch\"."
+    },
+    {
+      "prompt": "Das Hotel ist zwar teuer, ___ sehr gut.",
+      "options": [
+        "als",
+        "sondern",
+        "aber"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Zwar\" goes with \"aber\"."
+    },
+    {
+      "prompt": "Je mehr ich lerne, ___ besser spreche ich.",
+      "options": [
+        "so",
+        "als",
+        "desto"
+      ],
+      "correct_index": 2,
+      "explanation": "\"The more ... the better\" is \"je ... desto\"."
+    },
+    {
+      "prompt": "Je älter er wird, desto ruhiger ___.",
+      "options": [
+        "er sein",
+        "ist er",
+        "er ist"
+      ],
+      "correct_index": 1,
+      "explanation": "After \"desto\" and the comparative comes the verb."
+    },
+    {
+      "prompt": "___ schneller du läufst, desto früher bist du da.",
+      "options": [
+        "Desto",
+        "Wie",
+        "Je"
+      ],
+      "correct_index": 2,
+      "explanation": "The first part starts with \"je\"."
+    },
+    {
+      "prompt": "Ich habe weder Zeit ___ Geld.",
+      "options": [
+        "und",
+        "noch",
+        "oder"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Neither ... nor\" is \"weder ... noch\"."
+    },
+    {
+      "prompt": "Wir essen ___ Pizza oder Nudeln.",
+      "options": [
+        "weder",
+        "entweder",
+        "sowohl"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Either ... or\" is \"entweder ... oder\"."
+    },
+    {
+      "prompt": "Einerseits will ich reisen, ___ habe ich kein Geld.",
+      "options": [
+        "andererseits",
+        "sondern",
+        "entweder"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Einerseits\" goes with \"andererseits\"."
+    },
+    {
+      "prompt": "Sie ist ___ meine Chefin als auch meine Freundin.",
+      "options": [
+        "weder",
+        "nicht nur",
+        "sowohl"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Both ... and\" is \"sowohl ... als auch\"."
+    },
+    {
+      "prompt": "Je mehr man ___, desto mehr weiß man.",
+      "options": [
+        "liest",
+        "lesen",
+        "gelesen"
+      ],
+      "correct_index": 0,
+      "explanation": "After \"je\" the verb goes to the end: man liest."
+    },
+    {
+      "prompt": "Je länger ich warte, desto ___ werde ich. (nervös)",
+      "options": [
+        "nervös",
+        "nervöser",
+        "am nervösesten"
+      ],
+      "correct_index": 1,
+      "explanation": "After \"desto\" comes the comparative."
+    },
+    {
+      "prompt": "Er ist ___ nicht reich, aber glücklich.",
+      "options": [
+        "zwar",
+        "entweder",
+        "weder"
+      ],
+      "correct_index": 0,
+      "explanation": "\"It's true that ... but\" is \"zwar ... aber\"."
+    },
+    {
+      "prompt": "Ich trinke weder Bier noch ___.",
+      "options": [
+        "keinen Wein",
+        "nicht Wein",
+        "Wein"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Weder ... noch\" is already negative."
+    },
+    {
+      "prompt": "Lisa kann nicht nur singen, sondern ___ tanzen.",
+      "options": [
+        "auch",
+        "aber",
+        "noch"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Not only ... but also\" is \"nicht nur ... sondern auch\"."
+    },
+    {
+      "prompt": "Je kälter es ist, desto mehr Tee ___ ich.",
+      "options": [
+        "trinkt",
+        "trinken",
+        "trinke"
+      ],
+      "correct_index": 2,
+      "explanation": "After \"desto mehr Tee\" comes the verb: ich trinke."
+    },
+    {
+      "prompt": "___ Paul noch Tim war da.",
+      "options": [
+        "Sowohl",
+        "Weder",
+        "Entweder"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Neither ... nor\" is \"weder ... noch\"."
+    },
+    {
+      "prompt": "Je ___ das Hotel, desto besser der Service. (teuer)",
+      "options": [
+        "am teuersten",
+        "teurer",
+        "teuer"
+      ],
+      "correct_index": 1,
+      "explanation": "After \"je\" comes the comparative."
+    },
+    {
+      "prompt": "Das Essen war nicht nur kalt, sondern ___ teuer.",
+      "options": [
+        "auch",
+        "aber",
+        "nur"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Not only ... but also\" is \"nicht nur ... sondern auch\"."
+    }
+  ]
+}

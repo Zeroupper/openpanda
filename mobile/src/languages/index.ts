@@ -1,5 +1,7 @@
 export { danish } from "./danish";
 export { english } from "./english";
+export { german } from "./german";
 export { hungarian } from "./hungarian";
+export { italian } from "./italian";
 export { spanish } from "./spanish";
 export type { Language } from "./types";

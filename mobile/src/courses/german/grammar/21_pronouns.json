@@ -1,0 +1,280 @@
+{
+  "id": "pronouns",
+  "title": "Mich, mir, dich, dir",
+  "subtitle": "Me and to me",
+  "level": "a2",
+  "sections": [
+    {
+      "heading": "As the object",
+      "body": "ich – mich, du – dich, er – ihn, sie – sie, es – es, wir – uns, ihr – euch, sie/Sie – sie/Sie\nAlso after \"für\" and \"ohne\": für mich.",
+      "examples": [
+        {
+          "target": "Ich liebe dich.",
+          "known": "I love you."
+        },
+        {
+          "target": "Kennst du ihn?",
+          "known": "Do you know him?"
+        }
+      ]
+    },
+    {
+      "heading": "To somebody",
+      "body": "ich – mir, du – dir, er/es – ihm, sie – ihr, wir – uns, ihr – euch, sie – ihnen, Sie – Ihnen",
+      "examples": [
+        {
+          "target": "Ich gebe dir das Buch.",
+          "known": "I'm giving you the book."
+        },
+        {
+          "target": "Kommst du mit mir?",
+          "known": "Are you coming with me?"
+        }
+      ]
+    },
+    {
+      "heading": "Verbs with the dative",
+      "body": "helfen, danken, gehören, gefallen, antworten, schmecken, passen, glauben",
+      "examples": [
+        {
+          "target": "Kannst du mir helfen?",
+          "known": "Can you help me?"
+        },
+        {
+          "target": "Das gehört ihm.",
+          "known": "That belongs to him."
+        },
+        {
+          "target": "Die Stadt gefällt uns.",
+          "known": "We like the city."
+        }
+      ]
+    },
+    {
+      "heading": "How somebody feels",
+      "body": "",
+      "examples": [
+        {
+          "target": "Mir ist kalt.",
+          "known": "I'm cold."
+        },
+        {
+          "target": "Wie geht es Ihnen?",
+          "known": "How are you?"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "Ich liebe ___. (you)",
+      "options": [
+        "dir",
+        "du",
+        "dich"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Lieben\" takes the accusative: dich."
+    },
+    {
+      "prompt": "Kannst du ___ helfen? (me)",
+      "options": [
+        "mich",
+        "mir",
+        "ich"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Helfen\" takes the dative: mir."
+    },
+    {
+      "prompt": "Das ist Paul. Kennst du ___?",
+      "options": [
+        "ihn",
+        "ihm",
+        "er"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Kennen\" takes the accusative: ihn."
+    },
+    {
+      "prompt": "Das Geschenk ist für ___. (me)",
+      "options": [
+        "mir",
+        "mich",
+        "ich"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Für\" takes the accusative: für mich."
+    },
+    {
+      "prompt": "Kommst du mit ___? (us)",
+      "options": [
+        "uns",
+        "wir",
+        "unser"
+      ],
+      "correct_index": 0,
+      "explanation": "\"With us\" is \"mit uns\"."
+    },
+    {
+      "prompt": "Lisa hat Geburtstag. Ich schenke ___ ein Buch.",
+      "options": [
+        "ihm",
+        "sie",
+        "ihr"
+      ],
+      "correct_index": 2,
+      "explanation": "You give something to somebody in the dative: ihr."
+    },
+    {
+      "prompt": "Papa sucht seine Brille. Kannst du ___ helfen?",
+      "options": [
+        "er",
+        "ihn",
+        "ihm"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Helfen\" takes the dative: ihm."
+    },
+    {
+      "prompt": "Wie geht es ___, Frau Klein?",
+      "options": [
+        "Ihr",
+        "Sie",
+        "Ihnen"
+      ],
+      "correct_index": 2,
+      "explanation": "The polite form in the dative is \"Ihnen\"."
+    },
+    {
+      "prompt": "Die Jacke gefällt ___ sehr. (me)",
+      "options": [
+        "mir",
+        "ich",
+        "mich"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Gefallen\" takes the dative: mir."
+    },
+    {
+      "prompt": "Wo ist mein Handy? Ich finde ___ nicht.",
+      "options": [
+        "es",
+        "ihn",
+        "ihm"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Das Handy\" is neuter: es."
+    },
+    {
+      "prompt": "Wo ist der Schlüssel? Hast du ___?",
+      "options": [
+        "es",
+        "ihn",
+        "er"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Der Schlüssel\" is masculine and the object: ihn."
+    },
+    {
+      "prompt": "Kinder, ich rufe ___ später an.",
+      "options": [
+        "ihr",
+        "euer",
+        "euch"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Anrufen\" takes the accusative: euch."
+    },
+    {
+      "prompt": "Die Bücher gehören ___. (them)",
+      "options": [
+        "ihnen",
+        "ihn",
+        "sie"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Gehören\" takes the dative: ihnen."
+    },
+    {
+      "prompt": "___ ist kalt. (I)",
+      "options": [
+        "Mir",
+        "Ich bin",
+        "Mich"
+      ],
+      "correct_index": 0,
+      "explanation": "German says \"to me it is cold\": mir ist kalt."
+    },
+    {
+      "prompt": "Schmeckt ___ die Suppe? (you, a friend)",
+      "options": [
+        "du",
+        "dir",
+        "dich"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Schmecken\" takes the dative: dir."
+    },
+    {
+      "prompt": "Wir danken ___ für die Einladung. (you, several friends)",
+      "options": [
+        "ihr",
+        "eure",
+        "euch"
+      ],
+      "correct_index": 2,
+      "explanation": "\"You\" as an object, for several friends, is \"euch\"."
+    },
+    {
+      "prompt": "Ohne ___ gehe ich nicht. (him)",
+      "options": [
+        "ihn",
+        "ihm",
+        "er"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Ohne\" takes the accusative: ohne ihn."
+    },
+    {
+      "prompt": "Ich habe mit ___ gesprochen. (her)",
+      "options": [
+        "ihn",
+        "sie",
+        "ihr"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Mit\" takes the dative: mit ihr."
+    },
+    {
+      "prompt": "Der Lehrer antwortet ___. (him)",
+      "options": [
+        "ihm",
+        "er",
+        "ihn"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Antworten\" takes the dative: ihm."
+    },
+    {
+      "prompt": "Herr Braun, darf ich ___ etwas fragen?",
+      "options": [
+        "Ihr",
+        "Ihnen",
+        "Sie"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Fragen\" takes the accusative: Sie."
+    },
+    {
+      "prompt": "Glaubst du ___ nicht? (me)",
+      "options": [
+        "mich",
+        "mir",
+        "ich"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Glauben\" a person takes the dative: mir."
+    }
+  ]
+}

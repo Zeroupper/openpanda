@@ -1,0 +1,294 @@
+{
+  "id": "prepositions",
+  "title": "Al, nel, sul, della",
+  "subtitle": "Small words that melt together",
+  "level": "a2",
+  "sections": [
+    {
+      "heading": "With \"the\" they become one word",
+      "body": "a, da, di, in and su join the article.",
+      "examples": [
+        {
+          "target": "a + il → al, a + la → alla",
+          "known": "to the"
+        },
+        {
+          "target": "da + il → dal, di + il → del",
+          "known": "from the, of the"
+        },
+        {
+          "target": "in + il → nel, su + il → sul",
+          "known": "in the, on the"
+        }
+      ]
+    },
+    {
+      "heading": "The whole row",
+      "body": "The second half is the article: al, allo, alla, all', ai, agli, alle. The others work the same: nel, nello, nella, nell', nei, negli, nelle.",
+      "examples": [
+        {
+          "target": "sul tavolo",
+          "known": "on the table"
+        },
+        {
+          "target": "nella borsa",
+          "known": "in the bag"
+        },
+        {
+          "target": "dello studente",
+          "known": "of the student"
+        }
+      ]
+    },
+    {
+      "heading": "Con, per, tra",
+      "body": "These stay separate.",
+      "examples": [
+        {
+          "target": "con il treno",
+          "known": "with the train"
+        },
+        {
+          "target": "per la mamma",
+          "known": "for Mum"
+        }
+      ]
+    },
+    {
+      "heading": "Whose?",
+      "body": "There is no 's. Say \"of\".",
+      "examples": [
+        {
+          "target": "la macchina di Marco",
+          "known": "Marco's car"
+        },
+        {
+          "target": "la porta della casa",
+          "known": "the door of the house"
+        }
+      ]
+    },
+    {
+      "heading": "The time",
+      "body": "",
+      "examples": [
+        {
+          "target": "alle otto, dalle nove alle cinque",
+          "known": "at eight, from nine to five"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "Vado ___ supermercato. (a)",
+      "options": [
+        "allo",
+        "alla",
+        "al"
+      ],
+      "correct_index": 2,
+      "explanation": "A + il is \"al\": al supermercato."
+    },
+    {
+      "prompt": "Andiamo ___ stazione. (a)",
+      "options": [
+        "al",
+        "alla",
+        "all'"
+      ],
+      "correct_index": 1,
+      "explanation": "A + la is \"alla\": alla stazione."
+    },
+    {
+      "prompt": "Il libro è ___ tavolo. (su)",
+      "options": [
+        "sul",
+        "sullo",
+        "sulla"
+      ],
+      "correct_index": 0,
+      "explanation": "Su + il is \"sul\": sul tavolo."
+    },
+    {
+      "prompt": "Le chiavi sono ___ borsa. (in)",
+      "options": [
+        "nel",
+        "in la",
+        "nella"
+      ],
+      "correct_index": 2,
+      "explanation": "In + la is \"nella\": nella borsa."
+    },
+    {
+      "prompt": "Il latte è ___ frigorifero. (in)",
+      "options": [
+        "in il",
+        "nel",
+        "nella"
+      ],
+      "correct_index": 1,
+      "explanation": "In + il is \"nel\": nel frigorifero."
+    },
+    {
+      "prompt": "la porta ___ casa (di)",
+      "options": [
+        "del",
+        "della",
+        "di la"
+      ],
+      "correct_index": 1,
+      "explanation": "Di + la is \"della\": la porta della casa."
+    },
+    {
+      "prompt": "il nome ___ studente (di)",
+      "options": [
+        "del",
+        "della",
+        "dello"
+      ],
+      "correct_index": 2,
+      "explanation": "Di + lo is \"dello\": il nome dello studente."
+    },
+    {
+      "prompt": "Il film comincia ___ nove. (a)",
+      "options": [
+        "alla",
+        "alle",
+        "ai"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Le nove\", so \"alle nove\"."
+    },
+    {
+      "prompt": "Lavoro ___ nove alle cinque. (da)",
+      "options": [
+        "dalla",
+        "dalle",
+        "dai"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Le nove\", so \"dalle nove\"."
+    },
+    {
+      "prompt": "Vado ___ dentista. (da, a man)",
+      "options": [
+        "dallo",
+        "dal",
+        "dalla"
+      ],
+      "correct_index": 1,
+      "explanation": "Da + il is \"dal\": dal dentista."
+    },
+    {
+      "prompt": "la macchina ___ Marco",
+      "options": [
+        "di",
+        "del",
+        "da"
+      ],
+      "correct_index": 0,
+      "explanation": "A name has no article: di Marco."
+    },
+    {
+      "prompt": "Parlo ___ amici di Anna. (a)",
+      "options": [
+        "ai",
+        "agli",
+        "alle"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Gli amici\", so \"agli amici\"."
+    },
+    {
+      "prompt": "I fiori sono ___ giardino. (in)",
+      "options": [
+        "nella",
+        "nel",
+        "nello"
+      ],
+      "correct_index": 1,
+      "explanation": "In + il is \"nel\": nel giardino."
+    },
+    {
+      "prompt": "Il gatto dorme ___ sedia. (su)",
+      "options": [
+        "sul",
+        "sullo",
+        "sulla"
+      ],
+      "correct_index": 2,
+      "explanation": "Su + la is \"sulla\": sulla sedia."
+    },
+    {
+      "prompt": "Sono ___ ospedale. (in)",
+      "options": [
+        "nello",
+        "nel",
+        "nell'"
+      ],
+      "correct_index": 2,
+      "explanation": "\"L'ospedale\", so \"nell'ospedale\"."
+    },
+    {
+      "prompt": "Questo regalo è ___ la mamma.",
+      "options": [
+        "da",
+        "per",
+        "di"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Per\" stays separate: per la mamma."
+    },
+    {
+      "prompt": "i giocattoli ___ bambini (di)",
+      "options": [
+        "dei",
+        "degli",
+        "delle"
+      ],
+      "correct_index": 0,
+      "explanation": "\"I bambini\", so \"dei bambini\"."
+    },
+    {
+      "prompt": "Torno ___ ufficio alle sei. (da)",
+      "options": [
+        "dallo",
+        "dal",
+        "dall'"
+      ],
+      "correct_index": 2,
+      "explanation": "\"L'ufficio\", so \"dall'ufficio\"."
+    },
+    {
+      "prompt": "Ci vediamo ___ una. (a)",
+      "options": [
+        "alle",
+        "alla",
+        "all'"
+      ],
+      "correct_index": 2,
+      "explanation": "\"L'una\", so \"all'una\"."
+    },
+    {
+      "prompt": "Ho messo i libri ___ zaino. (in)",
+      "options": [
+        "nella",
+        "nel",
+        "nello"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Lo zaino\", so \"nello zaino\"."
+    },
+    {
+      "prompt": "la casa ___ miei nonni (di)",
+      "options": [
+        "di",
+        "degli",
+        "dei"
+      ],
+      "correct_index": 2,
+      "explanation": "\"I miei nonni\", so \"dei miei nonni\"."
+    }
+  ]
+}

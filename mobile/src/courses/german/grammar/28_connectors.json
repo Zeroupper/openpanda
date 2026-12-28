@@ -1,0 +1,268 @@
+{
+  "id": "connectors",
+  "title": "Deshalb, trotzdem, denn",
+  "subtitle": "Joining sentences",
+  "level": "a2",
+  "sections": [
+    {
+      "heading": "The order stays normal",
+      "body": "und (and), aber (but), oder (or), denn (because)",
+      "examples": [
+        {
+          "target": "Ich bleibe hier, denn ich bin müde.",
+          "known": "I'm staying here because I'm tired."
+        }
+      ]
+    },
+    {
+      "heading": "The verb comes right after",
+      "body": "deshalb (that's why), trotzdem (still, anyway), dann (then), danach (after that), sonst (otherwise), außerdem (besides). They fill the first place.",
+      "examples": [
+        {
+          "target": "Ich bin krank, deshalb bleibe ich hier.",
+          "known": "I'm ill, that's why I'm staying here."
+        },
+        {
+          "target": "Es regnet, trotzdem gehen wir raus.",
+          "known": "It's raining, but we're going out anyway."
+        }
+      ]
+    },
+    {
+      "heading": "Because, two ways",
+      "body": "\"Denn\" keeps the normal order, \"weil\" sends the verb to the end.",
+      "examples": [
+        {
+          "target": "..., denn ich habe Hunger.",
+          "known": "..., because I'm hungry."
+        },
+        {
+          "target": "..., weil ich Hunger habe.",
+          "known": "..., because I'm hungry."
+        }
+      ]
+    },
+    {
+      "heading": "But",
+      "body": "After \"not\" it is \"sondern\" when you put it right.",
+      "examples": [
+        {
+          "target": "Das ist nicht Paul, sondern Tim.",
+          "known": "That isn't Paul but Tim."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "Ich bin müde, deshalb ___ ins Bett.",
+      "options": [
+        "gehe ich",
+        "ich ins gehe",
+        "ich gehe"
+      ],
+      "correct_index": 0,
+      "explanation": "After \"deshalb\" the verb comes right away."
+    },
+    {
+      "prompt": "Er ist krank, ___ geht er zur Arbeit. (still)",
+      "options": [
+        "deshalb",
+        "trotzdem",
+        "denn"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Still, anyway\" is \"trotzdem\"."
+    },
+    {
+      "prompt": "Ich habe Hunger, ___ koche ich etwas. (that's why)",
+      "options": [
+        "deshalb",
+        "weil",
+        "trotzdem"
+      ],
+      "correct_index": 0,
+      "explanation": "\"That's why\" is \"deshalb\"."
+    },
+    {
+      "prompt": "Wir gehen nicht raus, denn ___.",
+      "options": [
+        "regnet es",
+        "es regnet",
+        "es regnen"
+      ],
+      "correct_index": 1,
+      "explanation": "After \"denn\" the order stays normal."
+    },
+    {
+      "prompt": "Ich lerne Deutsch, ___ ich wohne in Berlin.",
+      "options": [
+        "weil",
+        "denn",
+        "deshalb"
+      ],
+      "correct_index": 1,
+      "explanation": "The verb is not at the end, so it is \"denn\"."
+    },
+    {
+      "prompt": "Ich lerne Deutsch, ___ ich in Berlin wohne.",
+      "options": [
+        "denn",
+        "deshalb",
+        "weil"
+      ],
+      "correct_index": 2,
+      "explanation": "The verb is at the end, so it is \"weil\"."
+    },
+    {
+      "prompt": "Das ist nicht mein Hund, ___ der Hund von Lisa.",
+      "options": [
+        "sondern",
+        "denn",
+        "oder"
+      ],
+      "correct_index": 0,
+      "explanation": "After \"nicht\" you put it right with \"sondern\"."
+    },
+    {
+      "prompt": "Das Zimmer ist klein, ___ schön.",
+      "options": [
+        "denn",
+        "sondern",
+        "aber"
+      ],
+      "correct_index": 2,
+      "explanation": "There is no \"not\" to put right: \"aber\"."
+    },
+    {
+      "prompt": "Beeil dich, ___ kommen wir zu spät! (otherwise)",
+      "options": [
+        "sonst",
+        "und",
+        "deshalb"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Otherwise\" is \"sonst\"."
+    },
+    {
+      "prompt": "Zuerst esse ich, dann ___ ich.",
+      "options": [
+        "arbeiten",
+        "arbeite",
+        "arbeitet"
+      ],
+      "correct_index": 1,
+      "explanation": "After \"dann\" the verb comes right away: ich arbeite."
+    },
+    {
+      "prompt": "Es ist spät, trotzdem ___ noch.",
+      "options": [
+        "Paul arbeitet",
+        "Paul arbeiten",
+        "arbeitet Paul"
+      ],
+      "correct_index": 2,
+      "explanation": "After \"trotzdem\" the verb comes right away."
+    },
+    {
+      "prompt": "Möchtest du Tee ___ Kaffee?",
+      "options": [
+        "oder",
+        "aber",
+        "denn"
+      ],
+      "correct_index": 0,
+      "explanation": "A choice is \"oder\"."
+    },
+    {
+      "prompt": "Das Hotel ist teuer. ___ ist es laut. (besides)",
+      "options": [
+        "Sonst",
+        "Trotzdem",
+        "Außerdem"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Besides\" is \"außerdem\"."
+    },
+    {
+      "prompt": "Das ist kein Kaffee, ___ Tee.",
+      "options": [
+        "sondern",
+        "deshalb",
+        "denn"
+      ],
+      "correct_index": 0,
+      "explanation": "After \"kein\" you put it right with \"sondern\"."
+    },
+    {
+      "prompt": "Lisa kocht, und ___ den Tisch.",
+      "options": [
+        "Paul deckt",
+        "Paul decken",
+        "deckt Paul"
+      ],
+      "correct_index": 0,
+      "explanation": "After \"und\" the order stays normal."
+    },
+    {
+      "prompt": "Er hat kein Geld, ___ er arbeitet viel. (but)",
+      "options": [
+        "denn",
+        "aber",
+        "sondern"
+      ],
+      "correct_index": 1,
+      "explanation": "The second part does not put the first one right: \"aber\"."
+    },
+    {
+      "prompt": "Wir essen, danach ___ spazieren.",
+      "options": [
+        "geht wir",
+        "gehen wir",
+        "wir gehen"
+      ],
+      "correct_index": 1,
+      "explanation": "After \"danach\" the verb comes right away."
+    },
+    {
+      "prompt": "Der Bus kommt nicht, deshalb ___ ein Taxi.",
+      "options": [
+        "nimmt wir",
+        "wir nehmen",
+        "nehmen wir"
+      ],
+      "correct_index": 2,
+      "explanation": "After \"deshalb\" the verb comes right away."
+    },
+    {
+      "prompt": "Ich mag den Film nicht, ___ er ist langweilig.",
+      "options": [
+        "weil",
+        "denn",
+        "trotzdem"
+      ],
+      "correct_index": 1,
+      "explanation": "The verb is not at the end, so it is \"denn\"."
+    },
+    {
+      "prompt": "Sie ist reich, ___ ist sie nicht glücklich. (still)",
+      "options": [
+        "aber",
+        "deshalb",
+        "trotzdem"
+      ],
+      "correct_index": 2,
+      "explanation": "The verb comes right after, so it is \"trotzdem\"."
+    },
+    {
+      "prompt": "Nimm einen Schirm mit, sonst ___ nass.",
+      "options": [
+        "werden du",
+        "du wirst",
+        "wirst du"
+      ],
+      "correct_index": 2,
+      "explanation": "After \"sonst\" the verb comes right away."
+    }
+  ]
+}

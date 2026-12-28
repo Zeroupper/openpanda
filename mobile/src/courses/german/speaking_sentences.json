@@ -1,0 +1,722 @@
+[
+ {
+  "level": "a1",
+  "text": "Ich heiße Anna."
+ },
+ {
+  "level": "a1",
+  "text": "Wie heißt du?"
+ },
+ {
+  "level": "a1",
+  "text": "Ich komme aus England."
+ },
+ {
+  "level": "a1",
+  "text": "Ich wohne in Berlin."
+ },
+ {
+  "level": "a1",
+  "text": "Wo wohnst du?"
+ },
+ {
+  "level": "a1",
+  "text": "Ich bin dreißig Jahre alt."
+ },
+ {
+  "level": "a1",
+  "text": "Das ist meine Schwester."
+ },
+ {
+  "level": "a1",
+  "text": "Er arbeitet im Krankenhaus."
+ },
+ {
+  "level": "a1",
+  "text": "Wir haben zwei Kinder."
+ },
+ {
+  "level": "a1",
+  "text": "Ich möchte einen Kaffee, bitte."
+ },
+ {
+  "level": "a1",
+  "text": "Was kostet das?"
+ },
+ {
+  "level": "a1",
+  "text": "Kannst du mir helfen?"
+ },
+ {
+  "level": "a1",
+  "text": "Ich verstehe das nicht."
+ },
+ {
+  "level": "a1",
+  "text": "Sprechen Sie Englisch?"
+ },
+ {
+  "level": "a1",
+  "text": "Ich spreche ein bisschen Deutsch."
+ },
+ {
+  "level": "a1",
+  "text": "Wo ist die Toilette?"
+ },
+ {
+  "level": "a1",
+  "text": "Es ist acht Uhr."
+ },
+ {
+  "level": "a1",
+  "text": "Heute ist Montag."
+ },
+ {
+  "level": "a1",
+  "text": "Heute regnet es viel."
+ },
+ {
+  "level": "a1",
+  "text": "Das Wetter ist schön."
+ },
+ {
+  "level": "a1",
+  "text": "Ich bin sehr müde."
+ },
+ {
+  "level": "a1",
+  "text": "Hast du Hunger?"
+ },
+ {
+  "level": "a1",
+  "text": "Wir frühstücken um sieben Uhr."
+ },
+ {
+  "level": "a1",
+  "text": "Sie trinkt morgens Tee."
+ },
+ {
+  "level": "a1",
+  "text": "Ich fahre mit dem Fahrrad zur Arbeit."
+ },
+ {
+  "level": "a1",
+  "text": "Der Bus kommt in fünf Minuten."
+ },
+ {
+  "level": "a1",
+  "text": "Ich esse gern Fisch."
+ },
+ {
+  "level": "a1",
+  "text": "Mein Auto ist rot."
+ },
+ {
+  "level": "a1",
+  "text": "Das Haus ist sehr groß."
+ },
+ {
+  "level": "a1",
+  "text": "Die Kinder spielen im Garten."
+ },
+ {
+  "level": "a1",
+  "text": "Die Katze liegt auf dem Sofa."
+ },
+ {
+  "level": "a1",
+  "text": "Das Buch ist auf dem Tisch."
+ },
+ {
+  "level": "a1",
+  "text": "Meine Mutter ist Lehrerin."
+ },
+ {
+  "level": "a1",
+  "text": "Ich habe einen kleinen Hund."
+ },
+ {
+  "level": "a1",
+  "text": "Wir sehen uns morgen."
+ },
+ {
+  "level": "a1",
+  "text": "Vielen Dank für das Essen."
+ },
+ {
+  "level": "a1",
+  "text": "Können Sie das bitte wiederholen?"
+ },
+ {
+  "level": "a1",
+  "text": "Die Rechnung, bitte."
+ },
+ {
+  "level": "a1",
+  "text": "Ich kaufe Brot und Milch."
+ },
+ {
+  "level": "a1",
+  "text": "Sie liest ein Buch."
+ },
+ {
+  "level": "a1",
+  "text": "Heute Abend gehen wir ins Kino."
+ },
+ {
+  "level": "a1",
+  "text": "Wann kommst du nach Hause?"
+ },
+ {
+  "level": "a1",
+  "text": "Ich stehe um sechs Uhr auf."
+ },
+ {
+  "level": "a1",
+  "text": "Er schläft noch."
+ },
+ {
+  "level": "a1",
+  "text": "Die Tür ist offen."
+ },
+ {
+  "level": "a1",
+  "text": "Im Winter ist es kalt."
+ },
+ {
+  "level": "a1",
+  "text": "Ich mag Schokolade sehr."
+ },
+ {
+  "level": "a1",
+  "text": "Mein Bruder ist größer als ich."
+ },
+ {
+  "level": "a1",
+  "text": "Wo ist mein Handy?"
+ },
+ {
+  "level": "a1",
+  "text": "Ich muss jetzt gehen."
+ },
+ {
+  "level": "a1",
+  "text": "Hast du einen Stift?"
+ },
+ {
+  "level": "a1",
+  "text": "Sie hat lange Haare."
+ },
+ {
+  "level": "a1",
+  "text": "Wir wohnen in der Nähe vom Bahnhof."
+ },
+ {
+  "level": "a1",
+  "text": "Ich möchte eine Fahrkarte kaufen."
+ },
+ {
+  "level": "a1",
+  "text": "Hörst du gern Musik?"
+ },
+ {
+  "level": "a1",
+  "text": "Heute habe ich Geburtstag."
+ },
+ {
+  "level": "a1",
+  "text": "Schönes Wochenende!"
+ },
+ {
+  "level": "a1",
+  "text": "Mir geht es sehr gut, danke."
+ },
+ {
+  "level": "a1",
+  "text": "Freut mich, ich bin dein Nachbar."
+ },
+ {
+  "level": "a1",
+  "text": "Die Apotheke ist auf der rechten Seite."
+ },
+ {
+  "level": "a2",
+  "text": "Ich habe drei Jahre hier gewohnt."
+ },
+ {
+  "level": "a2",
+  "text": "Am Wochenende sind wir ans Meer gefahren."
+ },
+ {
+  "level": "a2",
+  "text": "Gestern hat sie eine neue Jacke gekauft."
+ },
+ {
+  "level": "a2",
+  "text": "Ich freue mich sehr auf den Urlaub."
+ },
+ {
+  "level": "a2",
+  "text": "Kannst du bitte langsamer sprechen?"
+ },
+ {
+  "level": "a2",
+  "text": "Der Zug hat zehn Minuten Verspätung."
+ },
+ {
+  "level": "a2",
+  "text": "Ich bleibe heute Abend lieber zu Hause."
+ },
+ {
+  "level": "a2",
+  "text": "Als Kind habe ich auf dem Land gelebt."
+ },
+ {
+  "level": "a2",
+  "text": "Wenn es regnet, nehme ich den Bus."
+ },
+ {
+  "level": "a2",
+  "text": "Er hat gerade zu Mittag gegessen."
+ },
+ {
+  "level": "a2",
+  "text": "Am Donnerstag habe ich einen Termin beim Zahnarzt."
+ },
+ {
+  "level": "a2",
+  "text": "Wir müssen noch Geschenke kaufen."
+ },
+ {
+  "level": "a2",
+  "text": "Sie ruft jeden Sonntag ihre Mutter an."
+ },
+ {
+  "level": "a2",
+  "text": "Das blaue Hemd ist zu groß."
+ },
+ {
+  "level": "a2",
+  "text": "Ich kann meine Schlüssel nicht finden."
+ },
+ {
+  "level": "a2",
+  "text": "Hast du mein Portemonnaie gesehen?"
+ },
+ {
+  "level": "a2",
+  "text": "Wir haben uns vor fünf Jahren kennengelernt."
+ },
+ {
+  "level": "a2",
+  "text": "Das ist das beste Restaurant der Stadt."
+ },
+ {
+  "level": "a2",
+  "text": "Das Essen hier schmeckt sehr gut."
+ },
+ {
+  "level": "a2",
+  "text": "Ich glaube, dass er krank ist."
+ },
+ {
+  "level": "a2",
+  "text": "Biegen Sie an der Ampel links ab."
+ },
+ {
+  "level": "a2",
+  "text": "An der Ecke gibt es einen Supermarkt."
+ },
+ {
+  "level": "a2",
+  "text": "Mein Rücken tut weh."
+ },
+ {
+  "level": "a2",
+  "text": "Nehmen Sie das Medikament zweimal am Tag."
+ },
+ {
+  "level": "a2",
+  "text": "Freitags arbeitet sie nicht."
+ },
+ {
+  "level": "a2",
+  "text": "Treffen wir uns vor dem Kino?"
+ },
+ {
+  "level": "a2",
+  "text": "Ich habe es eilig, weil ich spät dran bin."
+ },
+ {
+  "level": "a2",
+  "text": "Wir haben die Nachbarn zum Essen eingeladen."
+ },
+ {
+  "level": "a2",
+  "text": "Er ist so groß wie sein Vater."
+ },
+ {
+  "level": "a2",
+  "text": "Möchtest du Milch in den Kaffee?"
+ },
+ {
+  "level": "a2",
+  "text": "Ich lerne Deutsch, weil meine Freundin aus Wien kommt."
+ },
+ {
+  "level": "a2",
+  "text": "Kann ich das eine Nummer größer anprobieren?"
+ },
+ {
+  "level": "a2",
+  "text": "Es ist schwer, eine billige Wohnung zu finden."
+ },
+ {
+  "level": "a2",
+  "text": "Normalerweise gehe ich zu Fuß zur Arbeit."
+ },
+ {
+  "level": "a2",
+  "text": "Mach bitte das Licht aus, wenn du gehst."
+ },
+ {
+  "level": "a2",
+  "text": "Sie hat zum Geburtstag eine Gitarre bekommen."
+ },
+ {
+  "level": "a2",
+  "text": "Die Sonne scheint, aber es ist sehr windig."
+ },
+ {
+  "level": "a2",
+  "text": "Ich war noch nie in Österreich."
+ },
+ {
+  "level": "a2",
+  "text": "Kannst du mir dein Ladegerät leihen?"
+ },
+ {
+  "level": "a2",
+  "text": "Wir essen immer zusammen zu Abend."
+ },
+ {
+  "level": "a2",
+  "text": "Sie ist zu spät zur Besprechung gekommen."
+ },
+ {
+  "level": "a2",
+  "text": "Ich erinnere mich nicht an seinen Namen."
+ },
+ {
+  "level": "a2",
+  "text": "Ich brauche mehr Zeit."
+ },
+ {
+  "level": "a2",
+  "text": "Den Kindern war im Auto langweilig."
+ },
+ {
+  "level": "a2",
+  "text": "Unsere Wohnung ist im dritten Stock."
+ },
+ {
+  "level": "a2",
+  "text": "Kannst du mir ein gutes Buch empfehlen?"
+ },
+ {
+  "level": "a2",
+  "text": "Ich habe einen Tisch für vier Personen reserviert."
+ },
+ {
+  "level": "a2",
+  "text": "Sein Deutsch ist viel besser geworden."
+ },
+ {
+  "level": "a2",
+  "text": "Wir haben einen langen Spaziergang am Strand gemacht."
+ },
+ {
+  "level": "a2",
+  "text": "Ich schreibe dir morgen eine Nachricht."
+ },
+ {
+  "level": "a2",
+  "text": "Er hat seinen Regenschirm im Zug vergessen."
+ },
+ {
+  "level": "a2",
+  "text": "Was hast du gestern Abend gemacht?"
+ },
+ {
+  "level": "a2",
+  "text": "Ich nehme nur ein belegtes Brötchen."
+ },
+ {
+  "level": "a2",
+  "text": "Ich sitze gern am Fenster."
+ },
+ {
+  "level": "a2",
+  "text": "Ich warte auf eine wichtige E-Mail."
+ },
+ {
+  "level": "a2",
+  "text": "Sie spricht vier Sprachen."
+ },
+ {
+  "level": "a2",
+  "text": "Wir putzen die Wohnung vor der Party."
+ },
+ {
+  "level": "a2",
+  "text": "Ich hoffe, wir sehen uns bald."
+ },
+ {
+  "level": "a2",
+  "text": "Ich habe gerade gekocht, als du angerufen hast."
+ },
+ {
+  "level": "a2",
+  "text": "Wo hast du so gut tanzen gelernt?"
+ },
+ {
+  "level": "b1",
+  "text": "Wenn ich mehr Zeit hätte, würde ich Klavier spielen lernen."
+ },
+ {
+  "level": "b1",
+  "text": "Ich bin deiner Meinung, aber so einfach ist es nicht."
+ },
+ {
+  "level": "b1",
+  "text": "Sie hat gesagt, dass sie nicht zur Besprechung kommen kann."
+ },
+ {
+  "level": "b1",
+  "text": "Der Mann, der über uns wohnt, spielt jede Nacht Schlagzeug."
+ },
+ {
+  "level": "b1",
+  "text": "Obwohl es regnete, sind wir im Wald spazieren gegangen."
+ },
+ {
+  "level": "b1",
+  "text": "Ich suche eine neue Stelle, weil ich mich weiterentwickeln möchte."
+ },
+ {
+  "level": "b1",
+  "text": "Es ist wichtig, dass wir die Umwelt schützen."
+ },
+ {
+  "level": "b1",
+  "text": "Wegen des schlechten Wetters mussten wir die Reise absagen."
+ },
+ {
+  "level": "b1",
+  "text": "Je mehr ich übe, desto besser spreche ich."
+ },
+ {
+  "level": "b1",
+  "text": "Ich kann gut verstehen, warum du enttäuscht bist."
+ },
+ {
+  "level": "b1",
+  "text": "Das Haus wurde vor mehr als hundert Jahren gebaut."
+ },
+ {
+  "level": "b1",
+  "text": "Er hat mich gefragt, ob ich Zeit habe, ihm zu helfen."
+ },
+ {
+  "level": "b1",
+  "text": "Meiner Meinung nach verbringen wir zu viel Zeit am Handy."
+ },
+ {
+  "level": "b1",
+  "text": "Es kommt darauf an, wie viel es kostet."
+ },
+ {
+  "level": "b1",
+  "text": "Ich habe mich an die Hitze gewöhnt."
+ },
+ {
+  "level": "b1",
+  "text": "Du hast recht, aber ich glaube, du übertreibst ein bisschen."
+ },
+ {
+  "level": "b1",
+  "text": "Kannst du mir erklären, wie das funktioniert?"
+ },
+ {
+  "level": "b1",
+  "text": "Wir müssen eine Lösung finden, die allen gefällt."
+ },
+ {
+  "level": "b1",
+  "text": "Ich wünschte, ich könnte noch länger bleiben."
+ },
+ {
+  "level": "b1",
+  "text": "Sie sind seit fünfundzwanzig Jahren verheiratet."
+ },
+ {
+  "level": "b1",
+  "text": "Mein Fahrrad wurde gestohlen, während ich im Laden war."
+ },
+ {
+  "level": "b1",
+  "text": "Ich hoffe, du bist nicht böse auf mich."
+ },
+ {
+  "level": "b1",
+  "text": "Das ist mir erst letzte Woche aufgefallen."
+ },
+ {
+  "level": "b1",
+  "text": "Heute bin ich mit dem Kochen dran."
+ },
+ {
+  "level": "b1",
+  "text": "Die Regierung hat ein neues Gesetz vorgeschlagen."
+ },
+ {
+  "level": "b1",
+  "text": "Viele junge Leute ziehen zum Studieren in die Stadt."
+ },
+ {
+  "level": "b1",
+  "text": "Ich bin in einem kleinen Dorf am Meer aufgewachsen."
+ },
+ {
+  "level": "b1",
+  "text": "Sie überlegt, ob sie den Beruf wechseln soll."
+ },
+ {
+  "level": "b1",
+  "text": "Das hat Vorteile und Nachteile."
+ },
+ {
+  "level": "b1",
+  "text": "Sie haben mir noch nicht geantwortet."
+ },
+ {
+  "level": "b1",
+  "text": "Was würdest du an meiner Stelle machen?"
+ },
+ {
+  "level": "b1",
+  "text": "Der Film, den wir gestern gesehen haben, hat mich sehr beeindruckt."
+ },
+ {
+  "level": "b1",
+  "text": "Er hat sich für das entschuldigt, was er gesagt hatte."
+ },
+ {
+  "level": "b1",
+  "text": "Das Leben in den großen Städten wird immer teurer."
+ },
+ {
+  "level": "b1",
+  "text": "Ich vertraue dir, und das habe ich immer getan."
+ },
+ {
+  "level": "b1",
+  "text": "Die Besprechung wurde auf Mittwoch um zehn verschoben."
+ },
+ {
+  "level": "b1",
+  "text": "Es hat mich überrascht, wie freundlich alle waren."
+ },
+ {
+  "level": "b1",
+  "text": "Man braucht Zeit, um eine Sprache zu lernen."
+ },
+ {
+  "level": "b1",
+  "text": "Wir kommen pünktlich an, wenn wir uns beeilen."
+ },
+ {
+  "level": "b1",
+  "text": "Ich hatte gar nicht gemerkt, dass er gegangen war."
+ },
+ {
+  "level": "b1",
+  "text": "Er hat weder ein Auto noch einen Führerschein."
+ },
+ {
+  "level": "b1",
+  "text": "Kinder lernen schneller, wenn sie Spaß haben."
+ },
+ {
+  "level": "b1",
+  "text": "Ich möchte mich über den Lärm der Nachbarn beschweren."
+ },
+ {
+  "level": "b1",
+  "text": "Es gibt einen großen Unterschied zwischen Lesen und Sprechen."
+ },
+ {
+  "level": "b1",
+  "text": "Er hat versprochen, das Geld vor Weihnachten zurückzugeben."
+ },
+ {
+  "level": "b1",
+  "text": "Ich bin es nicht gewohnt, so früh aufzustehen."
+ },
+ {
+  "level": "b1",
+  "text": "Außerdem fehlt uns noch eine Person im Team."
+ },
+ {
+  "level": "b1",
+  "text": "Mach dir keine Sorgen, alles wird gut."
+ },
+ {
+  "level": "b1",
+  "text": "Das war die beste Entscheidung meines Lebens."
+ },
+ {
+  "level": "b1",
+  "text": "Sie hat Medizin studiert, arbeitet aber als Lehrerin."
+ },
+ {
+  "level": "b1",
+  "text": "Trotzdem haben wir uns entschieden, das Haus zu kaufen."
+ },
+ {
+  "level": "b1",
+  "text": "Ich vermisse meine Familie, vor allem an Weihnachten."
+ },
+ {
+  "level": "b1",
+  "text": "Können wir über etwas anderes reden?"
+ },
+ {
+  "level": "b1",
+  "text": "Man sagt, dass sich die Ausstellung wirklich lohnt."
+ },
+ {
+  "level": "b1",
+  "text": "Ruf mich an, sobald du am Flughafen bist."
+ },
+ {
+  "level": "b1",
+  "text": "Ich will, dass du mir die Wahrheit sagst."
+ },
+ {
+  "level": "b1",
+  "text": "Wir haben bis spät in die Nacht geredet."
+ },
+ {
+  "level": "b1",
+  "text": "Im Großen und Ganzen war es ein gutes Jahr."
+ },
+ {
+  "level": "b1",
+  "text": "Ich suche jemanden, der Computer reparieren kann."
+ },
+ {
+  "level": "b1",
+  "text": "Ich habe vergessen, die Karten zu kaufen."
+ }
+]

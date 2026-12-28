@@ -1,0 +1,278 @@
+{
+  "id": "ne_ci",
+  "title": "Ne, ci",
+  "subtitle": "Two very short words",
+  "level": "a2",
+  "sections": [
+    {
+      "heading": "Ci: there",
+      "body": "It replaces a place with \"a\" or \"in\".",
+      "examples": [
+        {
+          "target": "Vai a Roma? – Sì, ci vado domani.",
+          "known": "Are you going to Rome? – Yes, I'm going there tomorrow."
+        }
+      ]
+    },
+    {
+      "heading": "Ci: about it, on it",
+      "body": "Also after verbs with \"a\": pensare a, credere a.",
+      "examples": [
+        {
+          "target": "Ci penso io.",
+          "known": "I'll take care of it."
+        }
+      ]
+    },
+    {
+      "heading": "Ne: of them",
+      "body": "With a number or an amount, \"ne\" says of what.",
+      "examples": [
+        {
+          "target": "Quanti figli hai? – Ne ho due.",
+          "known": "How many children do you have? – I have two."
+        },
+        {
+          "target": "Vuoi del vino? – Ne prendo un po'.",
+          "known": "Do you want some wine? – I'll have a little."
+        }
+      ]
+    },
+    {
+      "heading": "Ne: about it",
+      "body": "After verbs with \"di\": parlare di, avere bisogno di.",
+      "examples": [
+        {
+          "target": "Ne parliamo domani.",
+          "known": "We'll talk about it tomorrow."
+        }
+      ]
+    },
+    {
+      "heading": "It takes, you need",
+      "body": "\"Ci vuole\" for one thing, \"ci vogliono\" for several.",
+      "examples": [
+        {
+          "target": "Ci vuole un'ora.",
+          "known": "It takes an hour."
+        },
+        {
+          "target": "Ci vogliono due ore.",
+          "known": "It takes two hours."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "Vai al mercato? – Sì, ___ vado subito.",
+      "options": [
+        "ne",
+        "ci",
+        "lo"
+      ],
+      "correct_index": 1,
+      "explanation": "A place with \"a\": ci."
+    },
+    {
+      "prompt": "Quanti gatti hai? – ___ ho tre.",
+      "options": [
+        "Li",
+        "Ci",
+        "Ne"
+      ],
+      "correct_index": 2,
+      "explanation": "With a number: ne ho tre."
+    },
+    {
+      "prompt": "Sei mai stato a Venezia? – No, non ___ sono mai stato.",
+      "options": [
+        "la",
+        "ci",
+        "ne"
+      ],
+      "correct_index": 1,
+      "explanation": "A place with \"a\": ci."
+    },
+    {
+      "prompt": "Quante mele compri? – ___ compro sei.",
+      "options": [
+        "Le",
+        "Ci",
+        "Ne"
+      ],
+      "correct_index": 2,
+      "explanation": "With a number: ne compro sei."
+    },
+    {
+      "prompt": "Hai bisogno di soldi? – No, non ___ ho bisogno.",
+      "options": [
+        "ci",
+        "ne",
+        "li"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Avere bisogno di\": ne."
+    },
+    {
+      "prompt": "Parlate di politica? – Sì, ___ parliamo spesso.",
+      "options": [
+        "ne",
+        "ci",
+        "la"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Parlare di\": ne."
+    },
+    {
+      "prompt": "Pensi al tuo futuro? – Sì, ___ penso spesso.",
+      "options": [
+        "ci",
+        "ne",
+        "lo"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Pensare a\": ci."
+    },
+    {
+      "prompt": "___ vuole un'ora per arrivare.",
+      "options": [
+        "Ne",
+        "Si",
+        "Ci"
+      ],
+      "correct_index": 2,
+      "explanation": "\"It takes\" is \"ci vuole\"."
+    },
+    {
+      "prompt": "Ci ___ tre ore in treno.",
+      "options": [
+        "vogliono",
+        "volere",
+        "vuole"
+      ],
+      "correct_index": 0,
+      "explanation": "Three hours is plural: ci vogliono."
+    },
+    {
+      "prompt": "Quanto pane vuoi? – ___ voglio un chilo.",
+      "options": [
+        "Lo",
+        "Ci",
+        "Ne"
+      ],
+      "correct_index": 2,
+      "explanation": "With an amount: ne voglio un chilo."
+    },
+    {
+      "prompt": "Vieni alla festa? – Sì, ___ vengo volentieri.",
+      "options": [
+        "ci",
+        "ne",
+        "la"
+      ],
+      "correct_index": 0,
+      "explanation": "A place with \"a\": ci."
+    },
+    {
+      "prompt": "Mangi la torta? – Sì, ___ mangio tutta.",
+      "options": [
+        "ne",
+        "la",
+        "ci"
+      ],
+      "correct_index": 1,
+      "explanation": "All of it, not a part: la mangio tutta."
+    },
+    {
+      "prompt": "Mangi la torta? – Sì, ___ mangio una fetta.",
+      "options": [
+        "ne",
+        "ci",
+        "la"
+      ],
+      "correct_index": 0,
+      "explanation": "A slice of it: ne."
+    },
+    {
+      "prompt": "Credi ai fantasmi? – No, non ___ credo.",
+      "options": [
+        "ne",
+        "ci",
+        "li"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Credere a\": ci."
+    },
+    {
+      "prompt": "Quanti fratelli hai? – Non ___ ho.",
+      "options": [
+        "ne",
+        "gli",
+        "ci"
+      ],
+      "correct_index": 0,
+      "explanation": "\"None of them\": non ne ho."
+    },
+    {
+      "prompt": "Per fare la torta ci ___ quattro uova.",
+      "options": [
+        "vuole",
+        "vogliono",
+        "vogliamo"
+      ],
+      "correct_index": 1,
+      "explanation": "Four eggs are plural: ci vogliono."
+    },
+    {
+      "prompt": "Hai voglia di uscire? – No, non ___ ho voglia.",
+      "options": [
+        "ne",
+        "ci",
+        "la"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Avere voglia di\": ne."
+    },
+    {
+      "prompt": "Chi compra il pane? – ___ penso io.",
+      "options": [
+        "Lo",
+        "Ne",
+        "Ci"
+      ],
+      "correct_index": 2,
+      "explanation": "\"I'll take care of it\" is \"ci penso io\"."
+    },
+    {
+      "prompt": "Abiti a Milano? – Sì, ___ abito da dieci anni.",
+      "options": [
+        "ci",
+        "ne",
+        "la"
+      ],
+      "correct_index": 0,
+      "explanation": "A place with \"a\": ci."
+    },
+    {
+      "prompt": "Quanti anni hai? – ___ ho trenta.",
+      "options": [
+        "Ne",
+        "Li",
+        "Ci"
+      ],
+      "correct_index": 0,
+      "explanation": "With a number: ne ho trenta."
+    },
+    {
+      "prompt": "Che cosa ___ pensi? (about it)",
+      "options": [
+        "ne",
+        "lo",
+        "ci"
+      ],
+      "correct_index": 0,
+      "explanation": "\"What do you think of it?\" is \"che cosa ne pensi?\"."
+    }
+  ]
+}

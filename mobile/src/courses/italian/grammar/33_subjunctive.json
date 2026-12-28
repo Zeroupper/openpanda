@@ -1,0 +1,282 @@
+{
+  "id": "subjunctive",
+  "title": "Voglio che tu venga",
+  "subtitle": "Wanting somebody to do something",
+  "level": "b1",
+  "sections": [
+    {
+      "heading": "A new mood",
+      "body": "After wanting, hoping and preferring that somebody else does something, the verb takes the subjunctive.",
+      "examples": [
+        {
+          "target": "Voglio che tu venga.",
+          "known": "I want you to come."
+        },
+        {
+          "target": "Spero che sia vero.",
+          "known": "I hope it's true."
+        }
+      ]
+    },
+    {
+      "heading": "How to make it",
+      "body": "Verbs in -are: -i, -i, -i, -iamo, -iate, -ino. The others: -a, -a, -a, -iamo, -iate, -ano.",
+      "examples": [
+        {
+          "target": "che io parli, che tu parli, che lui parli",
+          "known": "that I speak ..."
+        },
+        {
+          "target": "che io legga, che lui dorma, che loro finiscano",
+          "known": "that I read, that he sleeps, that they finish"
+        }
+      ]
+    },
+    {
+      "heading": "The irregular ones",
+      "body": "essere – sia, avere – abbia, andare – vada, fare – faccia, venire – venga, potere – possa, volere – voglia, sapere – sappia, stare – stia, dare – dia, dire – dica, uscire – esca",
+      "examples": [
+        {
+          "target": "Spero che tu stia bene.",
+          "known": "I hope you're well."
+        }
+      ]
+    },
+    {
+      "heading": "Same person: infinitive",
+      "body": "",
+      "examples": [
+        {
+          "target": "Voglio venire.",
+          "known": "I want to come."
+        },
+        {
+          "target": "Spero di vincere.",
+          "known": "I hope to win."
+        }
+      ]
+    },
+    {
+      "heading": "In the past",
+      "body": "\"Abbia\" or \"sia\" and the participle.",
+      "examples": [
+        {
+          "target": "Spero che sia arrivato.",
+          "known": "I hope he has arrived."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "Voglio che tu ___ con me. (venire)",
+      "options": [
+        "verrai",
+        "venga",
+        "vieni"
+      ],
+      "correct_index": 1,
+      "explanation": "After \"voglio che\" comes the subjunctive: venga."
+    },
+    {
+      "prompt": "Spero che lui ___ bene. (stare)",
+      "options": [
+        "sta",
+        "stava",
+        "stia"
+      ],
+      "correct_index": 2,
+      "explanation": "After \"spero che\": stia."
+    },
+    {
+      "prompt": "Voglio che voi ___ silenzio. (fare)",
+      "options": [
+        "facciate",
+        "fareste",
+        "fate"
+      ],
+      "correct_index": 0,
+      "explanation": "After \"voglio che\": facciate."
+    },
+    {
+      "prompt": "Spero che domani non ___. (piovere)",
+      "options": [
+        "pioveva",
+        "piove",
+        "piova"
+      ],
+      "correct_index": 2,
+      "explanation": "After \"spero che\": piova."
+    },
+    {
+      "prompt": "Preferisco che tu ___ a casa. (restare)",
+      "options": [
+        "resti",
+        "resta",
+        "restare"
+      ],
+      "correct_index": 0,
+      "explanation": "Verbs in -are take -i: resti."
+    },
+    {
+      "prompt": "Spero di ___ l'esame. (superare, I)",
+      "options": [
+        "supero",
+        "superi",
+        "superare"
+      ],
+      "correct_index": 2,
+      "explanation": "The same person hopes and passes, so the infinitive: superare."
+    },
+    {
+      "prompt": "Voglio ___ medico. (diventare, I)",
+      "options": [
+        "diventare",
+        "che divento",
+        "diventi"
+      ],
+      "correct_index": 0,
+      "explanation": "The same person wants and becomes, so the infinitive: diventare."
+    },
+    {
+      "prompt": "Mia madre vuole che io ___ la verità. (dire)",
+      "options": [
+        "dirò",
+        "dico",
+        "dica"
+      ],
+      "correct_index": 2,
+      "explanation": "After \"vuole che\": dica."
+    },
+    {
+      "prompt": "Spero che Marco ___ venire. (potere)",
+      "options": [
+        "può",
+        "poteva",
+        "possa"
+      ],
+      "correct_index": 2,
+      "explanation": "After \"spero che\": possa."
+    },
+    {
+      "prompt": "Speriamo che ___ ancora posto. (esserci)",
+      "options": [
+        "c'è",
+        "ci sia",
+        "c'era"
+      ],
+      "correct_index": 1,
+      "explanation": "After \"speriamo che\": ci sia."
+    },
+    {
+      "prompt": "Vuoi che io ___ la finestra? (aprire)",
+      "options": [
+        "apra",
+        "apro",
+        "aprirei"
+      ],
+      "correct_index": 0,
+      "explanation": "Verbs in -ire take -a: apra."
+    },
+    {
+      "prompt": "Desidero che voi ___ felici. (essere)",
+      "options": [
+        "siate",
+        "siete",
+        "sarete"
+      ],
+      "correct_index": 0,
+      "explanation": "After \"desidero che\": siate."
+    },
+    {
+      "prompt": "Spero che tu ___ tempo. (avere)",
+      "options": [
+        "avevi",
+        "hai",
+        "abbia"
+      ],
+      "correct_index": 2,
+      "explanation": "After \"spero che\": abbia."
+    },
+    {
+      "prompt": "Preferiscono che noi ___ domani. (partire)",
+      "options": [
+        "partiremo",
+        "partiamo",
+        "partivamo"
+      ],
+      "correct_index": 1,
+      "explanation": "With \"noi\" it looks like the present: partiamo."
+    },
+    {
+      "prompt": "Il medico vuole che lei ___ di più. (dormire)",
+      "options": [
+        "dormi",
+        "dorma",
+        "dorme"
+      ],
+      "correct_index": 1,
+      "explanation": "Verbs in -ire take -a: dorma."
+    },
+    {
+      "prompt": "Voglio che i bambini ___ presto. (finire)",
+      "options": [
+        "finiranno",
+        "finiscono",
+        "finiscano"
+      ],
+      "correct_index": 2,
+      "explanation": "After \"voglio che\": finiscano."
+    },
+    {
+      "prompt": "Spero che Anna ___ già arrivata. (essere)",
+      "options": [
+        "era",
+        "è",
+        "sia"
+      ],
+      "correct_index": 2,
+      "explanation": "Something finished takes \"sia\" and the participle: sia arrivata."
+    },
+    {
+      "prompt": "Spero che tu ___ dormito bene. (avere)",
+      "options": [
+        "abbia",
+        "hai",
+        "avevi"
+      ],
+      "correct_index": 0,
+      "explanation": "Something finished takes \"abbia\" and the participle: abbia dormito."
+    },
+    {
+      "prompt": "Vuole che io ___ subito. (andare)",
+      "options": [
+        "vado",
+        "vada",
+        "andare"
+      ],
+      "correct_index": 1,
+      "explanation": "After \"vuole che\": vada."
+    },
+    {
+      "prompt": "Aspetto che lui mi ___. (chiamare)",
+      "options": [
+        "chiami",
+        "chiamerà",
+        "chiama"
+      ],
+      "correct_index": 0,
+      "explanation": "After \"aspetto che\", verbs in -are take -i: chiami."
+    },
+    {
+      "prompt": "Vogliamo che loro ___ tutto. (sapere)",
+      "options": [
+        "sanno",
+        "sapranno",
+        "sappiano"
+      ],
+      "correct_index": 2,
+      "explanation": "After \"vogliamo che\": sappiano."
+    }
+  ]
+}

@@ -1,0 +1,277 @@
+{
+  "id": "irregular",
+  "title": "Vado, faccio, vengo",
+  "subtitle": "Going, doing, coming",
+  "level": "a1",
+  "sections": [
+    {
+      "heading": "To go and to do",
+      "body": "andare: vado, vai, va, andiamo, andate, vanno\nfare: faccio, fai, fa, facciamo, fate, fanno",
+      "examples": [
+        {
+          "target": "Vado al lavoro.",
+          "known": "I'm going to work."
+        },
+        {
+          "target": "Che cosa fai?",
+          "known": "What are you doing?"
+        }
+      ]
+    },
+    {
+      "heading": "To stay and to give",
+      "body": "stare: sto, stai, sta, stiamo, state, stanno\ndare: do, dai, dà, diamo, date, danno",
+      "examples": [
+        {
+          "target": "Come stai? – Sto bene.",
+          "known": "How are you? – I'm well."
+        }
+      ]
+    },
+    {
+      "heading": "To come and to go out",
+      "body": "venire: vengo, vieni, viene, veniamo, venite, vengono\nuscire: esco, esci, esce, usciamo, uscite, escono",
+      "examples": [
+        {
+          "target": "Vieni con noi?",
+          "known": "Are you coming with us?"
+        },
+        {
+          "target": "Esco alle otto.",
+          "known": "I go out at eight."
+        }
+      ]
+    },
+    {
+      "heading": "To say and to drink",
+      "body": "dire: dico, dici, dice, diciamo, dite, dicono\nbere: bevo, bevi, beve, beviamo, bevete, bevono",
+      "examples": []
+    },
+    {
+      "heading": "Fare in many phrases",
+      "body": "",
+      "examples": [
+        {
+          "target": "fare colazione, fare la doccia",
+          "known": "to have breakfast, to have a shower"
+        },
+        {
+          "target": "Fa freddo.",
+          "known": "It's cold."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "Io ___ a scuola. (andare)",
+      "options": [
+        "ando",
+        "vado",
+        "va"
+      ],
+      "correct_index": 1,
+      "explanation": "Andare: io vado."
+    },
+    {
+      "prompt": "Noi ___ al cinema. (andare)",
+      "options": [
+        "andiamo",
+        "vadiamo",
+        "andate"
+      ],
+      "correct_index": 0,
+      "explanation": "Andare: noi andiamo."
+    },
+    {
+      "prompt": "Loro ___ in vacanza. (andare)",
+      "options": [
+        "andano",
+        "vanno",
+        "vano"
+      ],
+      "correct_index": 1,
+      "explanation": "Andare: loro vanno."
+    },
+    {
+      "prompt": "Che lavoro ___? (fare, you, one friend)",
+      "options": [
+        "faci",
+        "fa",
+        "fai"
+      ],
+      "correct_index": 2,
+      "explanation": "Fare: tu fai."
+    },
+    {
+      "prompt": "Io ___ colazione alle sette. (fare)",
+      "options": [
+        "faccio",
+        "faco",
+        "fazzo"
+      ],
+      "correct_index": 0,
+      "explanation": "Fare: io faccio."
+    },
+    {
+      "prompt": "Oggi ___ caldo.",
+      "options": [
+        "fanno",
+        "fa",
+        "fai"
+      ],
+      "correct_index": 1,
+      "explanation": "The weather \"makes\" hot and cold: fa caldo."
+    },
+    {
+      "prompt": "Come ___? – Bene, grazie. (stare, you, one friend)",
+      "options": [
+        "stai",
+        "sei",
+        "sta"
+      ],
+      "correct_index": 0,
+      "explanation": "How somebody is: stare. Tu stai."
+    },
+    {
+      "prompt": "I nonni ___ bene. (stare)",
+      "options": [
+        "stanno",
+        "sono",
+        "stano"
+      ],
+      "correct_index": 0,
+      "explanation": "Stare: loro stanno."
+    },
+    {
+      "prompt": "Marco ___ con noi. (venire)",
+      "options": [
+        "viene",
+        "vieni",
+        "vene"
+      ],
+      "correct_index": 0,
+      "explanation": "Venire: lui viene."
+    },
+    {
+      "prompt": "Io ___ domani. (venire)",
+      "options": [
+        "vieno",
+        "vengo",
+        "veno"
+      ],
+      "correct_index": 1,
+      "explanation": "Venire: io vengo."
+    },
+    {
+      "prompt": "Loro ___ alle otto. (uscire)",
+      "options": [
+        "esce",
+        "escono",
+        "uscono"
+      ],
+      "correct_index": 1,
+      "explanation": "Uscire: loro escono."
+    },
+    {
+      "prompt": "Noi ___ stasera. (uscire)",
+      "options": [
+        "esciamo",
+        "usciamo",
+        "uscite"
+      ],
+      "correct_index": 1,
+      "explanation": "Uscire: noi usciamo."
+    },
+    {
+      "prompt": "Io ___ la verità. (dire)",
+      "options": [
+        "dicio",
+        "dico",
+        "dice"
+      ],
+      "correct_index": 1,
+      "explanation": "Dire: io dico."
+    },
+    {
+      "prompt": "Tu ___ il caffè? (bere)",
+      "options": [
+        "beri",
+        "beve",
+        "bevi"
+      ],
+      "correct_index": 2,
+      "explanation": "Bere: tu bevi."
+    },
+    {
+      "prompt": "Noi ___ acqua. (bere)",
+      "options": [
+        "beriamo",
+        "bevete",
+        "beviamo"
+      ],
+      "correct_index": 2,
+      "explanation": "Bere: noi beviamo."
+    },
+    {
+      "prompt": "Anna mi ___ un libro. (dare)",
+      "options": [
+        "da",
+        "dai",
+        "dà"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Gives\" has an accent: dà."
+    },
+    {
+      "prompt": "Voi ___ sport? (fare)",
+      "options": [
+        "facete",
+        "fare",
+        "fate"
+      ],
+      "correct_index": 2,
+      "explanation": "Fare: voi fate."
+    },
+    {
+      "prompt": "Voi ___ a casa? (andare)",
+      "options": [
+        "vadete",
+        "vate",
+        "andate"
+      ],
+      "correct_index": 2,
+      "explanation": "Andare: voi andate."
+    },
+    {
+      "prompt": "Loro ___ la spesa il sabato. (fare)",
+      "options": [
+        "faccono",
+        "fanno",
+        "fano"
+      ],
+      "correct_index": 1,
+      "explanation": "Fare: loro fanno."
+    },
+    {
+      "prompt": "Che cosa ___ tua madre? (dire)",
+      "options": [
+        "dicia",
+        "dice",
+        "dici"
+      ],
+      "correct_index": 1,
+      "explanation": "Dire: lei dice."
+    },
+    {
+      "prompt": "Con chi ___? (uscire, you, one friend)",
+      "options": [
+        "esce",
+        "usci",
+        "esci"
+      ],
+      "correct_index": 2,
+      "explanation": "Uscire: tu esci."
+    }
+  ]
+}

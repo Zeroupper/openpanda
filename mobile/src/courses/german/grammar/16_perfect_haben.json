@@ -1,0 +1,272 @@
+{
+  "id": "perfect_haben",
+  "title": "Ich habe gekocht",
+  "subtitle": "The past with \"haben\"",
+  "level": "a2",
+  "sections": [
+    {
+      "heading": "How Germans tell what happened",
+      "body": "In conversation the past is \"haben\" and a second form of the verb, which goes to the end.",
+      "examples": [
+        {
+          "target": "Ich habe gestern gekocht.",
+          "known": "I cooked yesterday."
+        },
+        {
+          "target": "Was hast du gemacht?",
+          "known": "What did you do?"
+        }
+      ]
+    },
+    {
+      "heading": "Regular verbs: ge- and -t",
+      "body": "machen – gemacht, kaufen – gekauft, spielen – gespielt. Stems in -t and -d get an extra e.",
+      "examples": [
+        {
+          "target": "Wir haben viel gearbeitet.",
+          "known": "We worked a lot."
+        }
+      ]
+    },
+    {
+      "heading": "In two parts",
+      "body": "\"Ge\" goes in the middle.",
+      "examples": [
+        {
+          "target": "Ich habe Brot eingekauft.",
+          "known": "I bought bread."
+        },
+        {
+          "target": "Er hat die Tür aufgemacht.",
+          "known": "He opened the door."
+        }
+      ]
+    },
+    {
+      "heading": "Without ge-",
+      "body": "Verbs in -ieren, and verbs with be-, ver-, er-, ent-, ge- or zer-.",
+      "examples": [
+        {
+          "target": "Sie hat in Wien studiert.",
+          "known": "She studied in Vienna."
+        },
+        {
+          "target": "Ich habe Oma besucht.",
+          "known": "I visited grandma."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "Ich habe gestern Pizza ___. (machen)",
+      "options": [
+        "gemacht",
+        "gemachen",
+        "macht"
+      ],
+      "correct_index": 0,
+      "explanation": "Regular verbs get ge- and -t: gemacht."
+    },
+    {
+      "prompt": "Wir ___ gestern Tennis gespielt.",
+      "options": [
+        "sind",
+        "werden",
+        "haben"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Spielen\" takes \"haben\": wir haben gespielt."
+    },
+    {
+      "prompt": "Paul hat ein Auto ___. (kaufen)",
+      "options": [
+        "gekaufen",
+        "kaufte",
+        "gekauft"
+      ],
+      "correct_index": 2,
+      "explanation": "Regular verbs get ge- and -t: gekauft."
+    },
+    {
+      "prompt": "Was ___ du am Wochenende gemacht?",
+      "options": [
+        "bist",
+        "hat",
+        "hast"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Machen\" takes \"haben\": du hast gemacht."
+    },
+    {
+      "prompt": "Lisa hat in München ___. (studieren)",
+      "options": [
+        "studieren",
+        "gestudiert",
+        "studiert"
+      ],
+      "correct_index": 2,
+      "explanation": "Verbs in -ieren get no ge-: studiert."
+    },
+    {
+      "prompt": "Ich habe meine Oma ___. (besuchen)",
+      "options": [
+        "besucht",
+        "gebesucht",
+        "begesucht"
+      ],
+      "correct_index": 0,
+      "explanation": "Verbs with be- get no ge-: besucht."
+    },
+    {
+      "prompt": "Er hat den ganzen Tag ___. (arbeiten)",
+      "options": [
+        "gearbeit",
+        "gearbeitet",
+        "arbeitet"
+      ],
+      "correct_index": 1,
+      "explanation": "Stems in -t get an extra e: gearbeitet."
+    },
+    {
+      "prompt": "Hast du heute schon ___? (einkaufen)",
+      "options": [
+        "geeinkauft",
+        "eingekauft",
+        "einkauft"
+      ],
+      "correct_index": 1,
+      "explanation": "In a verb with two parts \"ge\" goes in the middle: eingekauft."
+    },
+    {
+      "prompt": "Mama hat das Fenster ___. (aufmachen)",
+      "options": [
+        "aufmacht",
+        "geaufmacht",
+        "aufgemacht"
+      ],
+      "correct_index": 2,
+      "explanation": "In a verb with two parts \"ge\" goes in the middle: aufgemacht."
+    },
+    {
+      "prompt": "Der Lehrer hat die Regel ___. (erklären)",
+      "options": [
+        "geerklärt",
+        "ergeklärt",
+        "erklärt"
+      ],
+      "correct_index": 2,
+      "explanation": "Verbs with er- get no ge-: erklärt."
+    },
+    {
+      "prompt": "Ihr habt sehr laut ___. (lachen)",
+      "options": [
+        "lacht",
+        "gelachen",
+        "gelacht"
+      ],
+      "correct_index": 2,
+      "explanation": "Regular verbs get ge- and -t: gelacht."
+    },
+    {
+      "prompt": "Gestern hat es den ganzen Tag ___. (regnen)",
+      "options": [
+        "geregnet",
+        "regnet",
+        "geregnt"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Regnen\" needs the extra e: geregnet."
+    },
+    {
+      "prompt": "Ich ___ das nicht gewusst.",
+      "options": [
+        "habe",
+        "bin",
+        "hat"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Wissen\" takes \"haben\": ich habe gewusst."
+    },
+    {
+      "prompt": "Wie viel hat das ___? (kosten)",
+      "options": [
+        "kosten",
+        "gekost",
+        "gekostet"
+      ],
+      "correct_index": 2,
+      "explanation": "Stems in -t get an extra e: gekostet."
+    },
+    {
+      "prompt": "Hast du das Handy ___? (reparieren)",
+      "options": [
+        "gerepariert",
+        "repariert",
+        "reparieren"
+      ],
+      "correct_index": 1,
+      "explanation": "Verbs in -ieren get no ge-: repariert."
+    },
+    {
+      "prompt": "Wir haben unser Haus ___. (verkaufen)",
+      "options": [
+        "geverkauft",
+        "vergekauft",
+        "verkauft"
+      ],
+      "correct_index": 2,
+      "explanation": "Verbs with ver- get no ge-: verkauft."
+    },
+    {
+      "prompt": "Die Kinder haben im Garten ___. (spielen)",
+      "options": [
+        "gespielen",
+        "spielt",
+        "gespielt"
+      ],
+      "correct_index": 2,
+      "explanation": "Regular verbs get ge- and -t: gespielt."
+    },
+    {
+      "prompt": "Ich habe ___.",
+      "options": [
+        "gelernt viel",
+        "viel lernen",
+        "viel gelernt"
+      ],
+      "correct_index": 2,
+      "explanation": "The second form of the verb goes to the end."
+    },
+    {
+      "prompt": "Hast du die Musik ___? (hören)",
+      "options": [
+        "gehört",
+        "hört",
+        "gehören"
+      ],
+      "correct_index": 0,
+      "explanation": "Regular verbs get ge- and -t: gehört."
+    },
+    {
+      "prompt": "Anna hat auf den Bus ___. (warten)",
+      "options": [
+        "gewartet",
+        "gewart",
+        "warten"
+      ],
+      "correct_index": 0,
+      "explanation": "Stems in -t get an extra e: gewartet."
+    },
+    {
+      "prompt": "Er hat die Rechnung ___. (bezahlen)",
+      "options": [
+        "gebezahlt",
+        "bezahlt",
+        "begezahlt"
+      ],
+      "correct_index": 1,
+      "explanation": "Verbs with be- get no ge-: bezahlt."
+    }
+  ]
+}

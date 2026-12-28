@@ -1,0 +1,276 @@
+{
+  "id": "comparison",
+  "title": "Größer, am größten",
+  "subtitle": "Bigger, biggest",
+  "level": "a2",
+  "sections": [
+    {
+      "heading": "Just add -er",
+      "body": "Also to long words. Many short ones get an umlaut: alt, groß, kalt, warm, jung, kurz, lang.",
+      "examples": [
+        {
+          "target": "Mein Auto ist schneller.",
+          "known": "My car is faster."
+        },
+        {
+          "target": "Paul ist älter.",
+          "known": "Paul is older."
+        },
+        {
+          "target": "Das Buch ist interessanter.",
+          "known": "The book is more interesting."
+        }
+      ]
+    },
+    {
+      "heading": "Than and as",
+      "body": "\"Than\" is \"als\". \"As ... as\" is \"so ... wie\".",
+      "examples": [
+        {
+          "target": "Lisa ist größer als ich.",
+          "known": "Lisa is taller than me."
+        },
+        {
+          "target": "Er ist so alt wie du.",
+          "known": "He's as old as you."
+        }
+      ]
+    },
+    {
+      "heading": "The most",
+      "body": "\"Am\" and -sten. After -t, -d, -s, -ß and -z it is -esten, but \"groß\" becomes \"am größten\".",
+      "examples": [
+        {
+          "target": "Der Zug ist am schnellsten.",
+          "known": "The train is the fastest."
+        },
+        {
+          "target": "Im Juli ist es am heißesten.",
+          "known": "It's hottest in July."
+        }
+      ]
+    },
+    {
+      "heading": "Irregular",
+      "body": "gut – besser – am besten\nviel – mehr – am meisten\ngern – lieber – am liebsten\nhoch – höher – am höchsten",
+      "examples": [
+        {
+          "target": "Ich trinke lieber Tee.",
+          "known": "I prefer to drink tea."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "Mein Bruder ist ___ als ich. (alt)",
+      "options": [
+        "mehr alt",
+        "alter",
+        "älter"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Alt\" gets an umlaut and -er: älter."
+    },
+    {
+      "prompt": "Das Auto ist ___ als das Fahrrad. (schnell)",
+      "options": [
+        "schneller",
+        "am schnellsten",
+        "mehr schnell"
+      ],
+      "correct_index": 0,
+      "explanation": "Add -er: schneller."
+    },
+    {
+      "prompt": "Lisa ist größer ___ Paul.",
+      "options": [
+        "wie",
+        "als",
+        "dann"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Than\" is \"als\"."
+    },
+    {
+      "prompt": "Er ist so alt ___ ich.",
+      "options": [
+        "denn",
+        "als",
+        "wie"
+      ],
+      "correct_index": 2,
+      "explanation": "\"As ... as\" is \"so ... wie\"."
+    },
+    {
+      "prompt": "Der Kaffee hier ist ___ als dort. (gut)",
+      "options": [
+        "güter",
+        "besser",
+        "guter"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Gut\" is irregular: besser."
+    },
+    {
+      "prompt": "Im Winter ist es ___ als im Herbst. (kalt)",
+      "options": [
+        "kälter",
+        "kalter",
+        "mehr kalt"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Kalt\" gets an umlaut and -er: kälter."
+    },
+    {
+      "prompt": "Von allen Kindern läuft Max ___. (schnell)",
+      "options": [
+        "am schneller",
+        "am schnellsten",
+        "schnellsten"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Fastest\" is \"am schnellsten\"."
+    },
+    {
+      "prompt": "Ich arbeite ___ als du. (viel)",
+      "options": [
+        "am meisten",
+        "mehr",
+        "vieler"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Viel\" is irregular: mehr."
+    },
+    {
+      "prompt": "Ich trinke ___ Tee als Kaffee. (gern)",
+      "options": [
+        "gerner",
+        "lieber",
+        "besser gern"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Gern\" is irregular: lieber."
+    },
+    {
+      "prompt": "Was isst du ___? (most like)",
+      "options": [
+        "am lieber",
+        "am gernsten",
+        "am liebsten"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Gern\" becomes \"am liebsten\"."
+    },
+    {
+      "prompt": "Der Berg ist ___ als der Turm. (hoch)",
+      "options": [
+        "höcher",
+        "höher",
+        "hocher"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Hoch\" loses its c: höher."
+    },
+    {
+      "prompt": "Das rote Kleid ist teuer, aber das blaue ist noch ___.",
+      "options": [
+        "am teuer",
+        "teurer",
+        "mehr teuer"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Teuer\" loses an e: teurer."
+    },
+    {
+      "prompt": "Dieser Film ist ___ als der andere. (interessant)",
+      "options": [
+        "interessantest",
+        "mehr interessant",
+        "interessanter"
+      ],
+      "correct_index": 2,
+      "explanation": "Long words also get -er: interessanter."
+    },
+    {
+      "prompt": "Im Sommer sind die Tage ___. (lang, the most)",
+      "options": [
+        "am langsten",
+        "am länger",
+        "am längsten"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Lang\" gets an umlaut: am längsten."
+    },
+    {
+      "prompt": "Paul ist nicht so groß ___ sein Vater.",
+      "options": [
+        "als",
+        "wie",
+        "dass"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Not as ... as\" is \"nicht so ... wie\"."
+    },
+    {
+      "prompt": "Meine Schwester ist ___ als ich. (jung)",
+      "options": [
+        "junger",
+        "jünger",
+        "mehr jung"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Jung\" gets an umlaut and -er: jünger."
+    },
+    {
+      "prompt": "Wer singt ___? (gut, the most)",
+      "options": [
+        "am gutesten",
+        "am besten",
+        "am besser"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Gut\" is irregular: am besten."
+    },
+    {
+      "prompt": "Die Suppe schmeckt ___ als gestern. (gut)",
+      "options": [
+        "gutter",
+        "besser",
+        "mehr gut"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Gut\" is irregular: besser."
+    },
+    {
+      "prompt": "Dieses Hotel ist ___ als das andere. (billig)",
+      "options": [
+        "billigst",
+        "billiger",
+        "mehr billig"
+      ],
+      "correct_index": 1,
+      "explanation": "Add -er: billiger."
+    },
+    {
+      "prompt": "Heute ist es so warm ___ gestern.",
+      "options": [
+        "dann",
+        "wie",
+        "als"
+      ],
+      "correct_index": 1,
+      "explanation": "\"As ... as\" is \"so ... wie\"."
+    },
+    {
+      "prompt": "In Berlin wohnen ___ Leute als in Bonn.",
+      "options": [
+        "vielere",
+        "mehr",
+        "meisten"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Viel\" is irregular: mehr Leute."
+    }
+  ]
+}

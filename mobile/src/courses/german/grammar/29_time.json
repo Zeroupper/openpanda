@@ -1,0 +1,302 @@
+{
+  "id": "time",
+  "title": "Vor einem Jahr, seit, bis",
+  "subtitle": "Talking about time",
+  "level": "a2",
+  "sections": [
+    {
+      "heading": "Ago",
+      "body": "\"Vor\" and the dative comes before the time.",
+      "examples": [
+        {
+          "target": "vor einem Jahr",
+          "known": "a year ago"
+        },
+        {
+          "target": "vor zwei Tagen",
+          "known": "two days ago"
+        }
+      ]
+    },
+    {
+      "heading": "For and since",
+      "body": "\"Seit\" when it is still going on, with the verb in the present.\nIf it is over, there is no small word, or \"lang\" comes after.",
+      "examples": [
+        {
+          "target": "Ich wohne seit drei Jahren hier.",
+          "known": "I've lived here for three years."
+        },
+        {
+          "target": "Ich habe drei Jahre in Köln gewohnt.",
+          "known": "I lived in Cologne for three years."
+        }
+      ]
+    },
+    {
+      "heading": "In, from, until",
+      "body": "",
+      "examples": [
+        {
+          "target": "in einer Woche",
+          "known": "in a week"
+        },
+        {
+          "target": "ab Montag",
+          "known": "from Monday on"
+        },
+        {
+          "target": "bis Freitag",
+          "known": "until Friday"
+        },
+        {
+          "target": "von Mai bis Juli",
+          "known": "from May to July"
+        }
+      ]
+    },
+    {
+      "heading": "Every, last, next",
+      "body": "No small word, and the accusative.",
+      "examples": [
+        {
+          "target": "jeden Tag",
+          "known": "every day"
+        },
+        {
+          "target": "letzten Montag",
+          "known": "last Monday"
+        },
+        {
+          "target": "nächste Woche",
+          "known": "next week"
+        }
+      ]
+    },
+    {
+      "heading": "The clock",
+      "body": "\"Halb\" looks forward: halb acht is 7:30.",
+      "examples": [
+        {
+          "target": "Viertel nach drei",
+          "known": "quarter past three"
+        },
+        {
+          "target": "halb acht",
+          "known": "half past seven"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "Ich bin ___ zwei Jahren nach Wien gezogen. (ago)",
+      "options": [
+        "vor",
+        "für",
+        "seit"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Ago\" is \"vor\", and it comes first."
+    },
+    {
+      "prompt": "Ich wohne ___ zwei Jahren in Wien. (still)",
+      "options": [
+        "für",
+        "seit",
+        "vor"
+      ],
+      "correct_index": 1,
+      "explanation": "It is still going on: \"seit\"."
+    },
+    {
+      "prompt": "In ___ Woche habe ich Urlaub.",
+      "options": [
+        "einem",
+        "eine",
+        "einer"
+      ],
+      "correct_index": 2,
+      "explanation": "\"In\" takes the dative. Die Woche: in einer Woche."
+    },
+    {
+      "prompt": "Vor ___ Monat war ich krank.",
+      "options": [
+        "einen",
+        "einem",
+        "ein"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Vor\" takes the dative. Der Monat: vor einem Monat."
+    },
+    {
+      "prompt": "Der Laden ist von Montag ___ Samstag offen.",
+      "options": [
+        "bis",
+        "zu",
+        "nach"
+      ],
+      "correct_index": 0,
+      "explanation": "\"From ... to\" is \"von ... bis\"."
+    },
+    {
+      "prompt": "___ Montag arbeite ich in Köln. (from ... on)",
+      "options": [
+        "Bis",
+        "Seit",
+        "Ab"
+      ],
+      "correct_index": 2,
+      "explanation": "\"From ... on\" is \"ab\"."
+    },
+    {
+      "prompt": "Ich warte schon ___ einer Stunde.",
+      "options": [
+        "seit",
+        "in",
+        "vor"
+      ],
+      "correct_index": 0,
+      "explanation": "You are still waiting: \"seit\"."
+    },
+    {
+      "prompt": "___ Tag gehe ich spazieren. (every)",
+      "options": [
+        "Jeder",
+        "Jeden",
+        "Jedem"
+      ],
+      "correct_index": 1,
+      "explanation": "A time without a small word takes the accusative. Der Tag: jeden Tag."
+    },
+    {
+      "prompt": "___ Woche fahre ich nach Hamburg. (next)",
+      "options": [
+        "Nächster",
+        "Nächsten",
+        "Nächste"
+      ],
+      "correct_index": 2,
+      "explanation": "Die Woche: nächste Woche."
+    },
+    {
+      "prompt": "___ Freitag war ich im Kino. (last)",
+      "options": [
+        "Letztem",
+        "Letzter",
+        "Letzten"
+      ],
+      "correct_index": 2,
+      "explanation": "A time without a small word takes the accusative. Der Freitag: letzten Freitag."
+    },
+    {
+      "prompt": "7:30 is \"halb ___\".",
+      "options": [
+        "acht",
+        "neun",
+        "sieben"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Halb\" looks forward: halfway to eight."
+    },
+    {
+      "prompt": "3:15 is \"Viertel ___ drei\".",
+      "options": [
+        "über",
+        "nach",
+        "vor"
+      ],
+      "correct_index": 1,
+      "explanation": "Quarter past is \"Viertel nach\"."
+    },
+    {
+      "prompt": "5:45 is \"Viertel ___ sechs\".",
+      "options": [
+        "bis",
+        "nach",
+        "vor"
+      ],
+      "correct_index": 2,
+      "explanation": "Quarter to is \"Viertel vor\"."
+    },
+    {
+      "prompt": "Ich ___ seit fünf Jahren Deutsch. (it goes on)",
+      "options": [
+        "lernte",
+        "lerne",
+        "habe gelernt"
+      ],
+      "correct_index": 1,
+      "explanation": "With \"seit\" the verb is in the present."
+    },
+    {
+      "prompt": "Der Kurs dauert ___ Juni. (until)",
+      "options": [
+        "vor",
+        "bis",
+        "seit"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Until\" is \"bis\"."
+    },
+    {
+      "prompt": "Der Zug fährt in zehn ___.",
+      "options": [
+        "Minute",
+        "Minutes",
+        "Minuten"
+      ],
+      "correct_index": 2,
+      "explanation": "Several minutes: zehn Minuten."
+    },
+    {
+      "prompt": "Vor drei ___ hat es geschneit.",
+      "options": [
+        "Tage",
+        "Tag",
+        "Tagen"
+      ],
+      "correct_index": 2,
+      "explanation": "In the dative plural the noun gets -n: vor drei Tagen."
+    },
+    {
+      "prompt": "___ dem Essen wasche ich mir die Hände. (before)",
+      "options": [
+        "Nach",
+        "Vor",
+        "Seit"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Before\" with a noun is \"vor\"."
+    },
+    {
+      "prompt": "___ dem Essen putze ich mir die Zähne. (after)",
+      "options": [
+        "Nach",
+        "Vor",
+        "Bis"
+      ],
+      "correct_index": 0,
+      "explanation": "\"After\" with a noun is \"nach\"."
+    },
+    {
+      "prompt": "Seit ___ bist du hier?",
+      "options": [
+        "wer",
+        "wo",
+        "wann"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Since when, how long\" is \"seit wann\"."
+    },
+    {
+      "prompt": "___ des Films ist Opa eingeschlafen. (during)",
+      "options": [
+        "Seit",
+        "Vor",
+        "Während"
+      ],
+      "correct_index": 2,
+      "explanation": "\"During\" is \"während\"."
+    }
+  ]
+}

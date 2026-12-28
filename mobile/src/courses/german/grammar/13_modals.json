@@ -1,0 +1,263 @@
+{
+  "id": "modals",
+  "title": "Kann, muss, möchte",
+  "subtitle": "Can, must, would like",
+  "level": "a1",
+  "sections": [
+    {
+      "heading": "The other verb goes to the end",
+      "body": "It stays in the basic form, without \"to\".",
+      "examples": [
+        {
+          "target": "Ich kann gut schwimmen.",
+          "known": "I can swim well."
+        },
+        {
+          "target": "Wir müssen heute arbeiten.",
+          "known": "We have to work today."
+        }
+      ]
+    },
+    {
+      "heading": "The forms",
+      "body": "können: ich kann, du kannst, er kann, wir können, ihr könnt, sie können\nmüssen: ich muss, du musst, er muss, wir müssen, ihr müsst, sie müssen\nwollen: ich will, du willst, er will, wir wollen, ihr wollt, sie wollen\ndürfen: ich darf, du darfst, er darf, wir dürfen, ihr dürft, sie dürfen\n\"Ich\" and \"er\" are the same, without an ending.",
+      "examples": []
+    },
+    {
+      "heading": "Would like",
+      "body": "ich möchte, du möchtest, er möchte, wir möchten, ihr möchtet, sie möchten",
+      "examples": [
+        {
+          "target": "Ich möchte einen Tee.",
+          "known": "I'd like a tea."
+        }
+      ]
+    },
+    {
+      "heading": "Mind the meaning",
+      "body": "\"Ich will\" is \"I want\", not \"I will\". \"Nicht müssen\" is \"don't have to\", \"nicht dürfen\" is \"must not\".",
+      "examples": [
+        {
+          "target": "Du musst nicht kommen.",
+          "known": "You don't have to come."
+        },
+        {
+          "target": "Du darfst hier nicht rauchen.",
+          "known": "You must not smoke here."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "Ich ___ gut kochen. (can)",
+      "options": [
+        "kannt",
+        "kann",
+        "könne"
+      ],
+      "correct_index": 1,
+      "explanation": "Ich kann, without an ending."
+    },
+    {
+      "prompt": "Er ___ heute arbeiten. (has to)",
+      "options": [
+        "muss",
+        "musst",
+        "müsst"
+      ],
+      "correct_index": 0,
+      "explanation": "Er muss, without an ending."
+    },
+    {
+      "prompt": "___ du mir helfen? (can)",
+      "options": [
+        "Kannst",
+        "Kann",
+        "Könnst"
+      ],
+      "correct_index": 0,
+      "explanation": "Du kannst."
+    },
+    {
+      "prompt": "Wir ___ nach Hause gehen. (have to)",
+      "options": [
+        "müssen",
+        "mussen",
+        "muss"
+      ],
+      "correct_index": 0,
+      "explanation": "Wir müssen."
+    },
+    {
+      "prompt": "Sie (she) ___ Ärztin werden. (wants to)",
+      "options": [
+        "wollt",
+        "will",
+        "willt"
+      ],
+      "correct_index": 1,
+      "explanation": "Sie will, without an ending."
+    },
+    {
+      "prompt": "Ich ___ einen Kaffee, bitte. (would like)",
+      "options": [
+        "möchten",
+        "möchte",
+        "möchtet"
+      ],
+      "correct_index": 1,
+      "explanation": "Ich möchte."
+    },
+    {
+      "prompt": "Hier ___ man nicht rauchen. (is allowed)",
+      "options": [
+        "darft",
+        "darf",
+        "dürft"
+      ],
+      "correct_index": 1,
+      "explanation": "Man darf, without an ending."
+    },
+    {
+      "prompt": "Kannst du bitte die Tür ___?",
+      "options": [
+        "schließen",
+        "geschlossen",
+        "schließt"
+      ],
+      "correct_index": 0,
+      "explanation": "After a modal verb the other verb stays in the basic form."
+    },
+    {
+      "prompt": "Ich muss morgen früh ___.",
+      "options": [
+        "aufstehen",
+        "aufstehe",
+        "zu aufstehen"
+      ],
+      "correct_index": 0,
+      "explanation": "The basic form at the end, without \"to\"."
+    },
+    {
+      "prompt": "Ihr ___ laut singen. (can)",
+      "options": [
+        "können",
+        "könnt",
+        "kannt"
+      ],
+      "correct_index": 1,
+      "explanation": "Ihr könnt."
+    },
+    {
+      "prompt": "___ ihr etwas trinken? (would like)",
+      "options": [
+        "Möchten",
+        "Möchtest",
+        "Möchtet"
+      ],
+      "correct_index": 2,
+      "explanation": "Ihr möchtet."
+    },
+    {
+      "prompt": "Die Kinder ___ ein Eis essen. (want to)",
+      "options": [
+        "wollen",
+        "willen",
+        "wollt"
+      ],
+      "correct_index": 0,
+      "explanation": "They: sie wollen."
+    },
+    {
+      "prompt": "Morgen ist Sonntag. Ich ___ nicht arbeiten. (don't have to)",
+      "options": [
+        "darf",
+        "will",
+        "muss"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Don't have to\" is \"nicht müssen\"."
+    },
+    {
+      "prompt": "Bei Rot ___ du nicht gehen! (must not)",
+      "options": [
+        "darfst",
+        "willst",
+        "musst"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Must not\" is \"nicht dürfen\"."
+    },
+    {
+      "prompt": "Er ___ Klavier spielen. (can)",
+      "options": [
+        "kannt",
+        "kann",
+        "könnt"
+      ],
+      "correct_index": 1,
+      "explanation": "Er kann, without an ending."
+    },
+    {
+      "prompt": "Ich will heute ___.",
+      "options": [
+        "nichts zu machen",
+        "machen nichts",
+        "nichts machen"
+      ],
+      "correct_index": 2,
+      "explanation": "The verb goes to the end, without \"to\"."
+    },
+    {
+      "prompt": "Du ___ mehr schlafen. (are supposed to)",
+      "options": [
+        "sollst",
+        "sollt",
+        "soll"
+      ],
+      "correct_index": 0,
+      "explanation": "Du sollst."
+    },
+    {
+      "prompt": "Lisa ___ kein Fleisch. (likes)",
+      "options": [
+        "mag",
+        "magt",
+        "mögt"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Mögen\" is to like: sie mag."
+    },
+    {
+      "prompt": "___ Sie Deutsch sprechen? (can)",
+      "options": [
+        "Kann",
+        "Könnt",
+        "Können"
+      ],
+      "correct_index": 2,
+      "explanation": "The polite \"Sie\" takes the form of \"they\": können."
+    },
+    {
+      "prompt": "Wir ___ ins Kino gehen. (want to)",
+      "options": [
+        "wollen",
+        "willen",
+        "werden"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Want to\" is \"wollen\": wir wollen."
+    },
+    {
+      "prompt": "___ ich hier sitzen? (may)",
+      "options": [
+        "Dürfe",
+        "Dürft",
+        "Darf"
+      ],
+      "correct_index": 2,
+      "explanation": "Ich darf, without an ending."
+    }
+  ]
+}

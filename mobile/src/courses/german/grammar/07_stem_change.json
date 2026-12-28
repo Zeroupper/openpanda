@@ -1,0 +1,271 @@
+{
+  "id": "stem_change",
+  "title": "Er spricht, sie fährt",
+  "subtitle": "Verbs that change their vowel",
+  "level": "a1",
+  "sections": [
+    {
+      "heading": "Only \"du\" and \"er/sie/es\"",
+      "body": "Some common verbs change the vowel with \"du\" and \"er/sie/es\". The other persons stay regular.",
+      "examples": []
+    },
+    {
+      "heading": "e becomes i or ie",
+      "body": "Also: geben – gibt, helfen – hilft, treffen – trifft, vergessen – vergisst. \"Nehmen\" changes more: du nimmst, er nimmt.",
+      "examples": [
+        {
+          "target": "ich spreche, du sprichst, er spricht",
+          "known": "I speak, you speak, he speaks"
+        },
+        {
+          "target": "ich esse, du isst, er isst",
+          "known": "I eat, you eat, he eats"
+        },
+        {
+          "target": "ich lese, du liest, er liest",
+          "known": "I read, you read, he reads"
+        },
+        {
+          "target": "ich sehe, du siehst, er sieht",
+          "known": "I see, you see, he sees"
+        }
+      ]
+    },
+    {
+      "heading": "a becomes ä",
+      "body": "Also: tragen – trägt, waschen – wäscht, laufen – läuft.",
+      "examples": [
+        {
+          "target": "ich fahre, du fährst, er fährt",
+          "known": "I go, you go, he goes"
+        },
+        {
+          "target": "ich schlafe, du schläfst, er schläft",
+          "known": "I sleep, you sleep, he sleeps"
+        }
+      ]
+    },
+    {
+      "heading": "To know",
+      "body": "",
+      "examples": [
+        {
+          "target": "ich weiß, du weißt, er weiß, wir wissen",
+          "known": "I know, you know, he knows, we know"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "Er ___ Deutsch und Englisch. (sprechen)",
+      "options": [
+        "spricht",
+        "sprecht",
+        "sprechen"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Sprechen\" changes e to i: er spricht."
+    },
+    {
+      "prompt": "Du ___ zu schnell. (sprechen)",
+      "options": [
+        "spricht",
+        "sprechst",
+        "sprichst"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Sprechen\" changes e to i: du sprichst."
+    },
+    {
+      "prompt": "Ich ___ nur Englisch. (sprechen)",
+      "options": [
+        "spreche",
+        "spricht",
+        "spriche"
+      ],
+      "correct_index": 0,
+      "explanation": "The vowel changes only with \"du\" and \"er/sie/es\": ich spreche."
+    },
+    {
+      "prompt": "Lisa ___ einen Apfel. (essen)",
+      "options": [
+        "isst",
+        "esst",
+        "essen"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Essen\" changes e to i: sie isst."
+    },
+    {
+      "prompt": "Was ___ du? (lesen)",
+      "options": [
+        "lese",
+        "liest",
+        "lest"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Lesen\" changes e to ie: du liest."
+    },
+    {
+      "prompt": "Ihr ___ viele Bücher. (lesen)",
+      "options": [
+        "lesen",
+        "liest",
+        "lest"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Ihr\" never changes the vowel: ihr lest."
+    },
+    {
+      "prompt": "Opa ___ schlecht. (sehen)",
+      "options": [
+        "sieht",
+        "seht",
+        "sehen"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Sehen\" changes e to ie: er sieht."
+    },
+    {
+      "prompt": "Der Bus ___ um acht. (fahren)",
+      "options": [
+        "fährt",
+        "fahren",
+        "fahrt"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Fahren\" changes a to ä: er fährt."
+    },
+    {
+      "prompt": "Wir ___ nach Hamburg. (fahren)",
+      "options": [
+        "fährt",
+        "fahren",
+        "fähren"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Wir\" never changes the vowel: wir fahren."
+    },
+    {
+      "prompt": "Das Baby ___. (schlafen)",
+      "options": [
+        "schlafen",
+        "schläft",
+        "schlaft"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Schlafen\" changes a to ä: es schläft."
+    },
+    {
+      "prompt": "Er ___ seiner Mutter. (helfen)",
+      "options": [
+        "helft",
+        "helfen",
+        "hilft"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Helfen\" changes e to i: er hilft."
+    },
+    {
+      "prompt": "Sie (she) ___ den Bus. (nehmen)",
+      "options": [
+        "nimmt",
+        "nehmt",
+        "nimt"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Nehmen\" is irregular: sie nimmt, with two m."
+    },
+    {
+      "prompt": "___ du ein Taxi? (nehmen)",
+      "options": [
+        "Nehmst",
+        "Nimmst",
+        "Nimmt"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Nehmen\" is irregular: du nimmst."
+    },
+    {
+      "prompt": "Der Lehrer ___ dem Kind ein Buch. (geben)",
+      "options": [
+        "geben",
+        "gebt",
+        "gibt"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Geben\" changes e to i: er gibt."
+    },
+    {
+      "prompt": "Anna ___ ein rotes Kleid. (tragen)",
+      "options": [
+        "trägt",
+        "tragt",
+        "tragen"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Tragen\" changes a to ä: sie trägt."
+    },
+    {
+      "prompt": "Du ___ immer deinen Schlüssel. (vergessen)",
+      "options": [
+        "vergesse",
+        "vergesst",
+        "vergisst"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Vergessen\" changes e to i: du vergisst."
+    },
+    {
+      "prompt": "Ich ___ es nicht. (wissen)",
+      "options": [
+        "weißt",
+        "weiß",
+        "wisse"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Wissen\" has no ending with \"ich\": ich weiß."
+    },
+    {
+      "prompt": "Er ___ die Antwort. (wissen)",
+      "options": [
+        "weißt",
+        "weiß",
+        "wisst"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Wissen\" has no ending with \"er\": er weiß."
+    },
+    {
+      "prompt": "Wir ___ das nicht. (wissen)",
+      "options": [
+        "weißen",
+        "wissen",
+        "weiß"
+      ],
+      "correct_index": 1,
+      "explanation": "In the plural \"wissen\" keeps its vowel: wir wissen."
+    },
+    {
+      "prompt": "Der Hund ___ im Park. (laufen)",
+      "options": [
+        "läuft",
+        "laufen",
+        "lauft"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Laufen\" changes au to äu: er läuft."
+    },
+    {
+      "prompt": "Papa ___ das Auto. (waschen)",
+      "options": [
+        "wäscht",
+        "wascht",
+        "waschen"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Waschen\" changes a to ä: er wäscht."
+    }
+  ]
+}

@@ -1,0 +1,292 @@
+{
+  "id": "comparison",
+  "title": "Più alto di",
+  "subtitle": "Comparing things",
+  "level": "a2",
+  "sections": [
+    {
+      "heading": "More and less",
+      "body": "\"Più\" is more, \"meno\" is less. \"Than\" is \"di\", and it melts with the article.",
+      "examples": [
+        {
+          "target": "Marco è più alto di Luca.",
+          "known": "Marco is taller than Luca."
+        },
+        {
+          "target": "Il treno è più veloce dell'autobus.",
+          "known": "The train is faster than the bus."
+        }
+      ]
+    },
+    {
+      "heading": "When \"than\" is \"che\"",
+      "body": "Between two adjectives, two verbs or two things of the same person, or before a preposition.",
+      "examples": [
+        {
+          "target": "È più simpatico che bello.",
+          "known": "He's more nice than handsome."
+        },
+        {
+          "target": "Preferisco leggere che scrivere.",
+          "known": "I prefer reading to writing."
+        }
+      ]
+    },
+    {
+      "heading": "As ... as",
+      "body": "",
+      "examples": [
+        {
+          "target": "È alto come me.",
+          "known": "He's as tall as me."
+        }
+      ]
+    },
+    {
+      "heading": "The most",
+      "body": "Put the article in front.",
+      "examples": [
+        {
+          "target": "È la città più bella d'Italia.",
+          "known": "It's the most beautiful city in Italy."
+        }
+      ]
+    },
+    {
+      "heading": "Good, bad, well",
+      "body": "",
+      "examples": [
+        {
+          "target": "migliore, peggiore",
+          "known": "better, worse (with a noun)"
+        },
+        {
+          "target": "meglio, peggio",
+          "known": "better, worse (with a verb)"
+        }
+      ]
+    },
+    {
+      "heading": "Very, very",
+      "body": "",
+      "examples": [
+        {
+          "target": "bellissimo, buonissima",
+          "known": "very beautiful, very good"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "Anna è più alta ___ Sara.",
+      "options": [
+        "come",
+        "che",
+        "di"
+      ],
+      "correct_index": 2,
+      "explanation": "Before a name \"than\" is \"di\"."
+    },
+    {
+      "prompt": "Il treno è più veloce ___ autobus.",
+      "options": [
+        "che",
+        "dell'",
+        "del"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Than\" is \"di\", and di + l' is \"dell'\"."
+    },
+    {
+      "prompt": "Roma è ___ grande di Firenze. (more)",
+      "options": [
+        "molto",
+        "più",
+        "meno"
+      ],
+      "correct_index": 1,
+      "explanation": "\"More\" is \"più\"."
+    },
+    {
+      "prompt": "Oggi fa ___ freddo di ieri. (less)",
+      "options": [
+        "poco",
+        "più",
+        "meno"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Less\" is \"meno\"."
+    },
+    {
+      "prompt": "Luca è alto ___ suo padre. (as)",
+      "options": [
+        "di",
+        "come",
+        "che"
+      ],
+      "correct_index": 1,
+      "explanation": "\"As ... as\" is \"come\"."
+    },
+    {
+      "prompt": "Lei è più simpatica ___ bella.",
+      "options": [
+        "che",
+        "di",
+        "come"
+      ],
+      "correct_index": 0,
+      "explanation": "Between two adjectives \"than\" is \"che\"."
+    },
+    {
+      "prompt": "Mi piace più leggere ___ scrivere.",
+      "options": [
+        "come",
+        "che",
+        "di"
+      ],
+      "correct_index": 1,
+      "explanation": "Between two verbs \"than\" is \"che\"."
+    },
+    {
+      "prompt": "È ___ ristorante più caro della città.",
+      "options": [
+        "lo",
+        "il",
+        "un"
+      ],
+      "correct_index": 1,
+      "explanation": "\"The most\" takes the article: il più caro."
+    },
+    {
+      "prompt": "Questo vino è ___ di quello. (buono, comparative)",
+      "options": [
+        "più bene",
+        "migliore",
+        "migliori"
+      ],
+      "correct_index": 1,
+      "explanation": "After \"to be\", for a thing: migliore."
+    },
+    {
+      "prompt": "Oggi sto ___. (bene, comparative)",
+      "options": [
+        "migliore",
+        "più bene",
+        "meglio"
+      ],
+      "correct_index": 2,
+      "explanation": "With a verb: meglio."
+    },
+    {
+      "prompt": "Il mio computer è più vecchio ___ tuo.",
+      "options": [
+        "del",
+        "che",
+        "di"
+      ],
+      "correct_index": 0,
+      "explanation": "Di + il is \"del\": del tuo."
+    },
+    {
+      "prompt": "È il giorno più bello ___ mia vita.",
+      "options": [
+        "che",
+        "della",
+        "nella"
+      ],
+      "correct_index": 1,
+      "explanation": "After \"the most\", \"in\" or \"of\" is \"di\": della mia vita."
+    },
+    {
+      "prompt": "Questa pizza è ___! (very good)",
+      "options": [
+        "buonissimo",
+        "buonissima",
+        "più buona di"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Pizza\" is feminine: buonissima."
+    },
+    {
+      "prompt": "Marco cucina ___ di me. (better)",
+      "options": [
+        "migliore",
+        "più buono",
+        "meglio"
+      ],
+      "correct_index": 2,
+      "explanation": "With a verb: meglio."
+    },
+    {
+      "prompt": "A Napoli fa più caldo ___ a Milano.",
+      "options": [
+        "di",
+        "che",
+        "come"
+      ],
+      "correct_index": 1,
+      "explanation": "Before a preposition \"than\" is \"che\"."
+    },
+    {
+      "prompt": "Lei è la mia ___ amica. (best)",
+      "options": [
+        "più bene",
+        "meglio",
+        "migliore"
+      ],
+      "correct_index": 2,
+      "explanation": "With a noun: la mia migliore amica."
+    },
+    {
+      "prompt": "Il libro è ___ interessante del film. (more)",
+      "options": [
+        "più",
+        "tanto",
+        "molto"
+      ],
+      "correct_index": 0,
+      "explanation": "\"More\" is \"più\"."
+    },
+    {
+      "prompt": "Mio fratello è più giovane di ___. (me)",
+      "options": [
+        "io",
+        "me",
+        "mi"
+      ],
+      "correct_index": 1,
+      "explanation": "After \"di\" it is \"me\"."
+    },
+    {
+      "prompt": "Questo è il film ___ della settimana. (cattivo, comparative)",
+      "options": [
+        "più male",
+        "peggiore",
+        "peggio"
+      ],
+      "correct_index": 1,
+      "explanation": "With a noun: peggiore."
+    },
+    {
+      "prompt": "Ho più libri ___ dischi.",
+      "options": [
+        "che",
+        "dei",
+        "di"
+      ],
+      "correct_index": 0,
+      "explanation": "Between two things you have \"than\" is \"che\"."
+    },
+    {
+      "prompt": "È ___ esercizio più difficile del libro.",
+      "options": [
+        "l'",
+        "un",
+        "il"
+      ],
+      "correct_index": 0,
+      "explanation": "\"The most\" takes the article: l'esercizio più difficile."
+    }
+  ]
+}

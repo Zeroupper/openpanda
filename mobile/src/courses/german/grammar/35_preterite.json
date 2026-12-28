@@ -1,0 +1,269 @@
+{
+  "id": "preterite",
+  "title": "Es war einmal",
+  "subtitle": "The written past",
+  "level": "b1",
+  "sections": [
+    {
+      "heading": "Where you meet it",
+      "body": "In stories, news and books. In conversation people use \"ich habe gemacht\", except for \"war\", \"hatte\", \"es gab\" and the modal verbs.",
+      "examples": []
+    },
+    {
+      "heading": "Regular verbs: -te",
+      "body": "ich machte, du machtest, er machte, wir machten, ihr machtet, sie machten",
+      "examples": [
+        {
+          "target": "Sie lebte in einem kleinen Dorf.",
+          "known": "She lived in a small village."
+        },
+        {
+          "target": "Er wartete lange.",
+          "known": "He waited for a long time."
+        }
+      ]
+    },
+    {
+      "heading": "Irregular verbs: another vowel",
+      "body": "\"Ich\" and \"er\" have no ending: ich ging, du gingst, er ging, wir gingen.\ngehen – ging, kommen – kam, sehen – sah, geben – gab, nehmen – nahm, sprechen – sprach, finden – fand, schreiben – schrieb, bleiben – blieb, fahren – fuhr, schlafen – schlief, stehen – stand",
+      "examples": [
+        {
+          "target": "Er ging nach Hause.",
+          "known": "He went home."
+        }
+      ]
+    },
+    {
+      "heading": "A few mix both",
+      "body": "bringen – brachte, denken – dachte, kennen – kannte, wissen – wusste",
+      "examples": [
+        {
+          "target": "Niemand wusste es.",
+          "known": "Nobody knew it."
+        }
+      ]
+    },
+    {
+      "heading": "To become",
+      "body": "",
+      "examples": [
+        {
+          "target": "Es wurde dunkel.",
+          "known": "It got dark."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "Die alte Frau ___ in einem Dorf. (leben)",
+      "options": [
+        "lebte",
+        "liebte",
+        "lebtete"
+      ],
+      "correct_index": 0,
+      "explanation": "Regular verbs get -te: sie lebte."
+    },
+    {
+      "prompt": "Er ___ nach Hause. (gehen)",
+      "options": [
+        "gehte",
+        "gang",
+        "ging"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Gehen\" becomes \"ging\", without an ending."
+    },
+    {
+      "prompt": "Die Kinder ___ im Garten. (spielen)",
+      "options": [
+        "spielte",
+        "spielten",
+        "gespielt"
+      ],
+      "correct_index": 1,
+      "explanation": "They: sie spielten."
+    },
+    {
+      "prompt": "Plötzlich ___ ein Mann ins Zimmer. (kommen)",
+      "options": [
+        "kamte",
+        "kommte",
+        "kam"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Kommen\" becomes \"kam\"."
+    },
+    {
+      "prompt": "Sie (she) ___ ein Licht im Wald. (sehen)",
+      "options": [
+        "sah",
+        "sahte",
+        "sehte"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Sehen\" becomes \"sah\"."
+    },
+    {
+      "prompt": "Wir ___ zwei Stunden. (warten)",
+      "options": [
+        "warteten",
+        "warteteten",
+        "wartten"
+      ],
+      "correct_index": 0,
+      "explanation": "Stems in -t get an extra e: warteten."
+    },
+    {
+      "prompt": "Niemand ___ die Antwort. (wissen, past)",
+      "options": [
+        "wüsste",
+        "wisste",
+        "wusste"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Wissen\" becomes \"wusste\"."
+    },
+    {
+      "prompt": "Er ___ den Brief und ging. (nehmen)",
+      "options": [
+        "nahmte",
+        "nahm",
+        "nehmte"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Nehmen\" becomes \"nahm\"."
+    },
+    {
+      "prompt": "Es ___ dunkel. (werden, past)",
+      "options": [
+        "würde",
+        "wurde",
+        "werdete"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Werden\" becomes \"wurde\"."
+    },
+    {
+      "prompt": "Der König ___ einen Brief. (schreiben)",
+      "options": [
+        "schriebte",
+        "schreibte",
+        "schrieb"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Schreiben\" becomes \"schrieb\"."
+    },
+    {
+      "prompt": "Sie (they) ___ drei Tage in der Stadt. (bleiben)",
+      "options": [
+        "bliebten",
+        "bleibten",
+        "blieben"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Bleiben\" becomes \"blieb\": sie blieben."
+    },
+    {
+      "prompt": "Das Mädchen ___ den Schlüssel. (finden)",
+      "options": [
+        "fand",
+        "findete",
+        "fandte"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Finden\" becomes \"fand\"."
+    },
+    {
+      "prompt": "Ich ___ an meine Heimat. (denken)",
+      "options": [
+        "dacht",
+        "denkte",
+        "dachte"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Denken\" becomes \"dachte\"."
+    },
+    {
+      "prompt": "Der Zug ___ nach Berlin. (fahren)",
+      "options": [
+        "fuhrte",
+        "fuhr",
+        "fahrte"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Fahren\" becomes \"fuhr\"."
+    },
+    {
+      "prompt": "Alle ___ schon. (schlafen)",
+      "options": [
+        "schlaften",
+        "schlief",
+        "schliefen"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Schlafen\" becomes \"schlief\": sie schliefen."
+    },
+    {
+      "prompt": "Er ___ ihr Blumen. (bringen)",
+      "options": [
+        "bringte",
+        "brachte",
+        "brach"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Bringen\" becomes \"brachte\"."
+    },
+    {
+      "prompt": "Der Präsident ___ mit den Bürgern. (sprechen)",
+      "options": [
+        "sprechte",
+        "sprach",
+        "sprachte"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Sprechen\" becomes \"sprach\"."
+    },
+    {
+      "prompt": "Es ___ einmal ein König. (the start of a story)",
+      "options": [
+        "wurde",
+        "war",
+        "gab"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Once upon a time there was\" is \"es war einmal\"."
+    },
+    {
+      "prompt": "Der Hund ___ vor der Tür. (stehen)",
+      "options": [
+        "stand",
+        "standte",
+        "stehte"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Stehen\" becomes \"stand\"."
+    },
+    {
+      "prompt": "Sie (she) ___ die Tür und ging. (öffnen)",
+      "options": [
+        "offen",
+        "öffnte",
+        "öffnete"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Öffnen\" needs the extra e: öffnete."
+    },
+    {
+      "prompt": "Der alte Mann ___ dem Kind einen Apfel. (geben)",
+      "options": [
+        "gabte",
+        "gab",
+        "gebte"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Geben\" becomes \"gab\"."
+    }
+  ]
+}

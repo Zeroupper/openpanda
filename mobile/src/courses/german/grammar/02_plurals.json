@@ -1,0 +1,278 @@
+{
+  "id": "plurals",
+  "title": "Die Tische, die Kinder",
+  "subtitle": "More than one",
+  "level": "a1",
+  "sections": [
+    {
+      "heading": "\"The\" is always \"die\"",
+      "body": "In the plural there is only one article for all three genders.",
+      "examples": [
+        {
+          "target": "der Tag – die Tage",
+          "known": "the day – the days"
+        },
+        {
+          "target": "die Frau – die Frauen",
+          "known": "the woman – the women"
+        },
+        {
+          "target": "das Kind – die Kinder",
+          "known": "the child – the children"
+        }
+      ]
+    },
+    {
+      "heading": "The endings",
+      "body": "There are five, so learn the plural with the word: -e, -(e)n, -er, -s, or nothing at all. The vowel often changes too: a – ä, o – ö, u – ü.",
+      "examples": [
+        {
+          "target": "der Stuhl – die Stühle",
+          "known": "the chair – the chairs"
+        },
+        {
+          "target": "das Haus – die Häuser",
+          "known": "the house – the houses"
+        },
+        {
+          "target": "das Auto – die Autos",
+          "known": "the car – the cars"
+        },
+        {
+          "target": "der Lehrer – die Lehrer",
+          "known": "the teacher – the teachers"
+        }
+      ]
+    },
+    {
+      "heading": "What helps",
+      "body": "Nouns in -e add -n. Nouns in -in add -nen. Masculine and neuter nouns in -er, -el, -en and -chen add no ending.",
+      "examples": [
+        {
+          "target": "die Blume – die Blumen",
+          "known": "the flower – the flowers"
+        },
+        {
+          "target": "die Freundin – die Freundinnen",
+          "known": "the friend – the friends (women)"
+        },
+        {
+          "target": "das Mädchen – die Mädchen",
+          "known": "the girl – the girls"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "The plural of \"die Blume\" is die ___.",
+      "options": [
+        "Blümer",
+        "Blumes",
+        "Blumen"
+      ],
+      "correct_index": 2,
+      "explanation": "Nouns in -e add -n: die Blumen."
+    },
+    {
+      "prompt": "The plural of \"das Kind\" is die ___.",
+      "options": [
+        "Kinds",
+        "Kinder",
+        "Kinden"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Kind\" adds -er: die Kinder."
+    },
+    {
+      "prompt": "The plural of \"das Haus\" is die ___.",
+      "options": [
+        "Hause",
+        "Hauses",
+        "Häuser"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Haus\" adds -er and gets an umlaut: die Häuser."
+    },
+    {
+      "prompt": "The plural of \"das Auto\" is die ___.",
+      "options": [
+        "Auto",
+        "Autos",
+        "Autoen"
+      ],
+      "correct_index": 1,
+      "explanation": "Words with another vowel than -e at the end mostly add -s: die Autos."
+    },
+    {
+      "prompt": "___ Kinder spielen im Garten.",
+      "options": [
+        "Der",
+        "Das",
+        "Die"
+      ],
+      "correct_index": 2,
+      "explanation": "In the plural \"the\" is always \"die\"."
+    },
+    {
+      "prompt": "The plural of \"der Tag\" is die ___.",
+      "options": [
+        "Tags",
+        "Tage",
+        "Täger"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Tag\" adds -e: die Tage."
+    },
+    {
+      "prompt": "The plural of \"die Frau\" is die ___.",
+      "options": [
+        "Frauen",
+        "Fraus",
+        "Fräue"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Frau\" adds -en: die Frauen."
+    },
+    {
+      "prompt": "The plural of \"der Lehrer\" is die ___.",
+      "options": [
+        "Lehrer",
+        "Lehrers",
+        "Lehreren"
+      ],
+      "correct_index": 0,
+      "explanation": "Masculine nouns in -er add nothing: die Lehrer."
+    },
+    {
+      "prompt": "The plural of \"die Freundin\" is die ___.",
+      "options": [
+        "Freundins",
+        "Freundinnen",
+        "Freundinen"
+      ],
+      "correct_index": 1,
+      "explanation": "Nouns in -in add -nen: die Freundinnen."
+    },
+    {
+      "prompt": "The plural of \"das Mädchen\" is die ___.",
+      "options": [
+        "Mädchen",
+        "Mädchens",
+        "Mädchene"
+      ],
+      "correct_index": 0,
+      "explanation": "Nouns in -chen add nothing: die Mädchen."
+    },
+    {
+      "prompt": "The plural of \"der Stuhl\" is die ___.",
+      "options": [
+        "Stuhls",
+        "Stuhlen",
+        "Stühle"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Stuhl\" adds -e and gets an umlaut: die Stühle."
+    },
+    {
+      "prompt": "Wir haben zwei ___.",
+      "options": [
+        "Hunds",
+        "Hunden",
+        "Hunde"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Hund\" adds -e: zwei Hunde."
+    },
+    {
+      "prompt": "Ich kaufe fünf ___.",
+      "options": [
+        "Apfels",
+        "Apfeln",
+        "Äpfel"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Apfel\" only gets an umlaut: fünf Äpfel."
+    },
+    {
+      "prompt": "Anna liest viele ___.",
+      "options": [
+        "Buchen",
+        "Bücher",
+        "Buchs"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Buch\" adds -er and gets an umlaut: viele Bücher."
+    },
+    {
+      "prompt": "Das Zimmer hat zwei ___.",
+      "options": [
+        "Fensters",
+        "Fenstern",
+        "Fenster"
+      ],
+      "correct_index": 2,
+      "explanation": "Neuter nouns in -er add nothing: zwei Fenster."
+    },
+    {
+      "prompt": "Sie hat drei ___.",
+      "options": [
+        "Brudern",
+        "Brüder",
+        "Bruders"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Bruder\" only gets an umlaut: drei Brüder."
+    },
+    {
+      "prompt": "Im Park sind viele ___.",
+      "options": [
+        "Bäume",
+        "Baums",
+        "Baumen"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Baum\" adds -e and gets an umlaut: viele Bäume."
+    },
+    {
+      "prompt": "Wir brauchen vier ___.",
+      "options": [
+        "Tassen",
+        "Tasses",
+        "Tässe"
+      ],
+      "correct_index": 0,
+      "explanation": "Nouns in -e add -n: vier Tassen."
+    },
+    {
+      "prompt": "Das Hotel hat fünfzig ___.",
+      "options": [
+        "Zimmern",
+        "Zimmer",
+        "Zimmers"
+      ],
+      "correct_index": 1,
+      "explanation": "Neuter nouns in -er add nothing: fünfzig Zimmer."
+    },
+    {
+      "prompt": "Ich mache viele ___.",
+      "options": [
+        "Foten",
+        "Fotos",
+        "Fotoe"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Foto\" adds -s: viele Fotos."
+    },
+    {
+      "prompt": "___ Bücher sind teuer.",
+      "options": [
+        "Die",
+        "Der",
+        "Das"
+      ],
+      "correct_index": 0,
+      "explanation": "One book is \"das Buch\", but the plural is always \"die\"."
+    }
+  ]
+}

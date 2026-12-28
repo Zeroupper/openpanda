@@ -1,0 +1,298 @@
+{
+  "id": "questions",
+  "title": "Dove, chi, quando?",
+  "subtitle": "Asking questions",
+  "level": "a1",
+  "sections": [
+    {
+      "heading": "Yes or no",
+      "body": "The words stay in the same order. Only your voice goes up.",
+      "examples": [
+        {
+          "target": "Parli inglese?",
+          "known": "Do you speak English?"
+        },
+        {
+          "target": "Marco è a casa?",
+          "known": "Is Marco at home?"
+        }
+      ]
+    },
+    {
+      "heading": "Question words",
+      "body": "chi (who), che cosa or che or cosa (what), dove (where), quando (when), come (how), perché (why), quale (which), quanto (how much)",
+      "examples": [
+        {
+          "target": "Dove abiti?",
+          "known": "Where do you live?"
+        },
+        {
+          "target": "Che cosa fai?",
+          "known": "What are you doing?"
+        },
+        {
+          "target": "Come stai?",
+          "known": "How are you?"
+        }
+      ]
+    },
+    {
+      "heading": "Quanto changes",
+      "body": "Before a noun it agrees: quanto, quanta, quanti, quante.",
+      "examples": [
+        {
+          "target": "Quanto costa?",
+          "known": "How much is it?"
+        },
+        {
+          "target": "Quanti anni hai?",
+          "known": "How old are you?"
+        },
+        {
+          "target": "Quante sorelle hai?",
+          "known": "How many sisters do you have?"
+        }
+      ]
+    },
+    {
+      "heading": "Short before \"è\"",
+      "body": "\"Dove\" and \"come\" lose their e, \"cosa\" its a.",
+      "examples": [
+        {
+          "target": "Dov'è la stazione?",
+          "known": "Where is the station?"
+        },
+        {
+          "target": "Com'è il film?",
+          "known": "What is the film like?"
+        }
+      ]
+    },
+    {
+      "heading": "Small words go first",
+      "body": "",
+      "examples": [
+        {
+          "target": "Di dove sei?",
+          "known": "Where are you from?"
+        },
+        {
+          "target": "Con chi parli?",
+          "known": "Who are you talking to?"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "___ abiti? – A Napoli.",
+      "options": [
+        "Chi",
+        "Dove",
+        "Quando"
+      ],
+      "correct_index": 1,
+      "explanation": "The answer is a place: dove."
+    },
+    {
+      "prompt": "___ è quella donna? – È mia zia.",
+      "options": [
+        "Chi",
+        "Dove",
+        "Che cosa"
+      ],
+      "correct_index": 0,
+      "explanation": "The answer is a person: chi."
+    },
+    {
+      "prompt": "___ parte il treno? – Alle nove.",
+      "options": [
+        "Quando",
+        "Chi",
+        "Dove"
+      ],
+      "correct_index": 0,
+      "explanation": "The answer is a time: quando."
+    },
+    {
+      "prompt": "___ ti chiami? – Mi chiamo Eva.",
+      "options": [
+        "Che cosa",
+        "Chi",
+        "Come"
+      ],
+      "correct_index": 2,
+      "explanation": "Italian asks \"how do you call yourself\": come ti chiami?"
+    },
+    {
+      "prompt": "___ non mangi? – Perché non ho fame.",
+      "options": [
+        "Perché",
+        "Quando",
+        "Come"
+      ],
+      "correct_index": 0,
+      "explanation": "The answer is a reason: perché."
+    },
+    {
+      "prompt": "___ costa questa borsa?",
+      "options": [
+        "Quanto",
+        "Quanta",
+        "Quanti"
+      ],
+      "correct_index": 0,
+      "explanation": "With a verb \"quanto\" does not change: quanto costa?"
+    },
+    {
+      "prompt": "___ figli hai?",
+      "options": [
+        "Quanti",
+        "Quanto",
+        "Quante"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Figli\" is masculine plural: quanti figli?"
+    },
+    {
+      "prompt": "___ mele compri?",
+      "options": [
+        "Quante",
+        "Quanti",
+        "Quanta"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Mele\" is feminine plural: quante mele?"
+    },
+    {
+      "prompt": "___ acqua bevi?",
+      "options": [
+        "Quante",
+        "Quanta",
+        "Quanto"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Acqua\" is feminine and singular: quanta acqua?"
+    },
+    {
+      "prompt": "___ stai? – Bene, grazie.",
+      "options": [
+        "Quale",
+        "Dove",
+        "Come"
+      ],
+      "correct_index": 2,
+      "explanation": "\"How are you?\" is \"come stai?\"."
+    },
+    {
+      "prompt": "___ dove sei? – Di Firenze.",
+      "options": [
+        "A",
+        "Da",
+        "Di"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Where are you from?\" is \"di dove sei?\"."
+    },
+    {
+      "prompt": "Con ___ parli? – Con Marco.",
+      "options": [
+        "dove",
+        "chi",
+        "che"
+      ],
+      "correct_index": 1,
+      "explanation": "The answer is a person: con chi?"
+    },
+    {
+      "prompt": "___ bevi? – Un tè.",
+      "options": [
+        "Che cosa",
+        "Chi",
+        "Quando"
+      ],
+      "correct_index": 0,
+      "explanation": "The answer is a thing: che cosa."
+    },
+    {
+      "prompt": "___ il bagno, per favore?",
+      "options": [
+        "Dov'è",
+        "Dove",
+        "Dov'e"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Where is\" is \"dov'è\", with an accent."
+    },
+    {
+      "prompt": "A che ___ comincia il film?",
+      "options": [
+        "ora",
+        "volta",
+        "tempo"
+      ],
+      "correct_index": 0,
+      "explanation": "\"At what time?\" is \"a che ora?\"."
+    },
+    {
+      "prompt": "Che ___ sono? – Sono le due.",
+      "options": [
+        "tempi",
+        "ore",
+        "orologi"
+      ],
+      "correct_index": 1,
+      "explanation": "\"What time is it?\" is \"che ore sono?\"."
+    },
+    {
+      "prompt": "___ è il tuo numero di telefono?",
+      "options": [
+        "Quali",
+        "Quanti",
+        "Qual"
+      ],
+      "correct_index": 2,
+      "explanation": "One number: qual è. It has no apostrophe."
+    },
+    {
+      "prompt": "___ libri preferisci?",
+      "options": [
+        "Qual",
+        "Quali",
+        "Quale"
+      ],
+      "correct_index": 1,
+      "explanation": "Several books: quali libri?"
+    },
+    {
+      "prompt": "Quanti ___ hai? – Ho trent'anni.",
+      "options": [
+        "volte",
+        "anni",
+        "ore"
+      ],
+      "correct_index": 1,
+      "explanation": "Age is counted in years: quanti anni hai?"
+    },
+    {
+      "prompt": "Per ___ è questo regalo? – Per la mamma.",
+      "options": [
+        "dove",
+        "quale",
+        "chi"
+      ],
+      "correct_index": 2,
+      "explanation": "The answer is a person: per chi?"
+    },
+    {
+      "prompt": "___ il film? – Molto bello.",
+      "options": [
+        "Dov'è",
+        "Chi è",
+        "Com'è"
+      ],
+      "correct_index": 2,
+      "explanation": "\"What is it like?\" is \"com'è?\"."
+    }
+  ]
+}

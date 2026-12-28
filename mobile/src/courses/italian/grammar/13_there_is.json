@@ -1,0 +1,266 @@
+{
+  "id": "there_is",
+  "title": "C'è, ci sono",
+  "subtitle": "There is, and where it is",
+  "level": "a1",
+  "sections": [
+    {
+      "heading": "One or several",
+      "body": "\"C'è\" is \"there is\", \"ci sono\" is \"there are\".",
+      "examples": [
+        {
+          "target": "C'è un bar qui vicino.",
+          "known": "There's a café nearby."
+        },
+        {
+          "target": "Ci sono due letti.",
+          "known": "There are two beds."
+        }
+      ]
+    },
+    {
+      "heading": "Asking and denying",
+      "body": "",
+      "examples": [
+        {
+          "target": "C'è una farmacia?",
+          "known": "Is there a pharmacy?"
+        },
+        {
+          "target": "Non c'è tempo.",
+          "known": "There is no time."
+        }
+      ]
+    },
+    {
+      "heading": "Something you already know",
+      "body": "For a thing you know, say where it is with \"è\" and \"sono\".",
+      "examples": [
+        {
+          "target": "Il libro è sul tavolo.",
+          "known": "The book is on the table."
+        },
+        {
+          "target": "Le chiavi sono nella borsa.",
+          "known": "The keys are in the bag."
+        }
+      ]
+    },
+    {
+      "heading": "Where",
+      "body": "qui (here), lì (there), sopra (above), sotto (under), dietro (behind), davanti a (in front of), accanto a (next to), tra (between)",
+      "examples": [
+        {
+          "target": "Il gatto è sotto la sedia.",
+          "known": "The cat is under the chair."
+        },
+        {
+          "target": "La banca è accanto al cinema.",
+          "known": "The bank is next to the cinema."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "___ un cane in giardino.",
+      "options": [
+        "C'è",
+        "Ci sono",
+        "È"
+      ],
+      "correct_index": 0,
+      "explanation": "One dog: c'è."
+    },
+    {
+      "prompt": "___ molte persone in piazza.",
+      "options": [
+        "Ci sono",
+        "Sono",
+        "C'è"
+      ],
+      "correct_index": 0,
+      "explanation": "Several people: ci sono."
+    },
+    {
+      "prompt": "Non ___ latte in frigo.",
+      "options": [
+        "ci sono",
+        "c'è",
+        "sono"
+      ],
+      "correct_index": 1,
+      "explanation": "Milk is not counted, so it is singular: non c'è latte."
+    },
+    {
+      "prompt": "___ una banca qui vicino?",
+      "options": [
+        "C'è",
+        "Ci sono",
+        "È"
+      ],
+      "correct_index": 0,
+      "explanation": "One bank: c'è una banca?"
+    },
+    {
+      "prompt": "Il gatto ___ sotto il letto.",
+      "options": [
+        "c'è un",
+        "è",
+        "sono"
+      ],
+      "correct_index": 1,
+      "explanation": "You say where the cat is: è."
+    },
+    {
+      "prompt": "Le scarpe ___ dietro la porta.",
+      "options": [
+        "ci sono delle",
+        "sono",
+        "è"
+      ],
+      "correct_index": 1,
+      "explanation": "You say where the shoes are: sono."
+    },
+    {
+      "prompt": "In questa stanza ___ due finestre.",
+      "options": [
+        "ci sono",
+        "c'è",
+        "è"
+      ],
+      "correct_index": 0,
+      "explanation": "Two windows: ci sono."
+    },
+    {
+      "prompt": "Quanti studenti ___ in classe?",
+      "options": [
+        "c'è",
+        "ci sono",
+        "è"
+      ],
+      "correct_index": 1,
+      "explanation": "Several students: ci sono."
+    },
+    {
+      "prompt": "Il cane è ___ la sedia. (under)",
+      "options": [
+        "sotto",
+        "sopra",
+        "dietro"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Under\" is \"sotto\"."
+    },
+    {
+      "prompt": "La farmacia è accanto ___ stazione.",
+      "options": [
+        "alla",
+        "della",
+        "la"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Next to\" is \"accanto a\", and a + la is \"alla\"."
+    },
+    {
+      "prompt": "Il parco è ___ la scuola e la chiesa. (between)",
+      "options": [
+        "sotto",
+        "tra",
+        "sopra"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Between\" is \"tra\" or \"fra\"."
+    },
+    {
+      "prompt": "L'autobus è davanti ___ scuola.",
+      "options": [
+        "alla",
+        "della",
+        "nella"
+      ],
+      "correct_index": 0,
+      "explanation": "\"In front of\" is \"davanti a\", and a + la is \"alla\"."
+    },
+    {
+      "prompt": "Nel mio quartiere ___ un supermercato.",
+      "options": [
+        "sono",
+        "c'è",
+        "ci sono"
+      ],
+      "correct_index": 1,
+      "explanation": "One supermarket: c'è."
+    },
+    {
+      "prompt": "___ problemi?",
+      "options": [
+        "Ci sono",
+        "C'è",
+        "È"
+      ],
+      "correct_index": 0,
+      "explanation": "Several problems: ci sono."
+    },
+    {
+      "prompt": "Non ___ più biglietti.",
+      "options": [
+        "c'è",
+        "è",
+        "ci sono"
+      ],
+      "correct_index": 2,
+      "explanation": "Several tickets: non ci sono."
+    },
+    {
+      "prompt": "Oggi ___ il sole.",
+      "options": [
+        "ci sono",
+        "sono",
+        "c'è"
+      ],
+      "correct_index": 2,
+      "explanation": "\"The sun is shining\" is \"c'è il sole\"."
+    },
+    {
+      "prompt": "Dove ___ i miei occhiali?",
+      "options": [
+        "sono",
+        "è",
+        "ci sono"
+      ],
+      "correct_index": 0,
+      "explanation": "You ask where they are, and glasses are plural: sono."
+    },
+    {
+      "prompt": "Il giardino è ___ la casa. (behind)",
+      "options": [
+        "tra",
+        "sopra",
+        "dietro"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Behind\" is \"dietro\"."
+    },
+    {
+      "prompt": "In città ___ tre musei.",
+      "options": [
+        "ci sono",
+        "è",
+        "c'è"
+      ],
+      "correct_index": 0,
+      "explanation": "Three museums: ci sono."
+    },
+    {
+      "prompt": "___ qualcuno in casa?",
+      "options": [
+        "C'è",
+        "Ci sono",
+        "Sono"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Qualcuno\" is singular: c'è qualcuno?"
+    }
+  ]
+}

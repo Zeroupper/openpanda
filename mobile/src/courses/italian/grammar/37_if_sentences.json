@@ -1,0 +1,273 @@
+{
+  "id": "if_sentences",
+  "title": "Se avessi tempo",
+  "subtitle": "If and would",
+  "level": "b1",
+  "sections": [
+    {
+      "heading": "It may well happen",
+      "body": "The present or the future in both halves.",
+      "examples": [
+        {
+          "target": "Se piove, resto a casa.",
+          "known": "If it rains, I'll stay at home."
+        }
+      ]
+    },
+    {
+      "heading": "It is only a dream",
+      "body": "\"Se\" with the imperfect subjunctive, and the conditional in the other half.",
+      "examples": [
+        {
+          "target": "Se avessi tempo, viaggerei.",
+          "known": "If I had time, I would travel."
+        },
+        {
+          "target": "Se fossi ricco, comprerei una barca.",
+          "known": "If I were rich, I'd buy a boat."
+        }
+      ]
+    },
+    {
+      "heading": "How to make it",
+      "body": "-ssi, -ssi, -sse, -ssimo, -ste, -ssero.",
+      "examples": [
+        {
+          "target": "parlassi, leggessi, dormissi",
+          "known": "I spoke, I read, I slept"
+        },
+        {
+          "target": "fossi, facessi, dicessi, stessi, dessi",
+          "known": "I were, did, said, stayed, gave"
+        }
+      ]
+    },
+    {
+      "heading": "Never \"would\" after \"se\"",
+      "body": "\"Se avrei\" is wrong, even though some Italians say it.",
+      "examples": []
+    },
+    {
+      "heading": "Too late",
+      "body": "",
+      "examples": [
+        {
+          "target": "Se avessi saputo, sarei venuto.",
+          "known": "If I had known, I would have come."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "Se ___ tempo, verrei. (avere, I)",
+      "options": [
+        "avrei",
+        "avessi",
+        "avrò"
+      ],
+      "correct_index": 1,
+      "explanation": "A dream: se avessi."
+    },
+    {
+      "prompt": "Se avessi soldi, ___ una casa. (comprare, I)",
+      "options": [
+        "compro",
+        "comprerei",
+        "comprassi"
+      ],
+      "correct_index": 1,
+      "explanation": "The other half takes the conditional: comprerei."
+    },
+    {
+      "prompt": "Se domani ___, restiamo a casa. (piovere)",
+      "options": [
+        "pioverebbe",
+        "piova",
+        "piove"
+      ],
+      "correct_index": 2,
+      "explanation": "It may well happen: se piove."
+    },
+    {
+      "prompt": "Se io ___ in te, non lo farei. (essere)",
+      "options": [
+        "sarei",
+        "fossi",
+        "sono"
+      ],
+      "correct_index": 1,
+      "explanation": "\"If I were you\" is \"se fossi in te\"."
+    },
+    {
+      "prompt": "Se lui ___ di più, avrebbe voti migliori. (studiare)",
+      "options": [
+        "studiasse",
+        "studia",
+        "studierebbe"
+      ],
+      "correct_index": 0,
+      "explanation": "A dream: se studiasse."
+    },
+    {
+      "prompt": "Che cosa faresti se ___ alla lotteria? (vincere, you)",
+      "options": [
+        "vincerai",
+        "vincessi",
+        "vinceresti"
+      ],
+      "correct_index": 1,
+      "explanation": "A dream: se vincessi."
+    },
+    {
+      "prompt": "Se loro ___ qui, sarebbe più bello. (essere)",
+      "options": [
+        "fossero",
+        "sarebbero",
+        "sono"
+      ],
+      "correct_index": 0,
+      "explanation": "A dream: se fossero."
+    },
+    {
+      "prompt": "Se noi ___ più vicino, ci vedremmo spesso. (abitare)",
+      "options": [
+        "abitassimo",
+        "abitiamo",
+        "abiteremmo"
+      ],
+      "correct_index": 0,
+      "explanation": "A dream: se abitassimo."
+    },
+    {
+      "prompt": "Se hai fame, ___ qualcosa. (mangiare, one friend)",
+      "options": [
+        "mangeresti",
+        "mangia",
+        "mangiassi"
+      ],
+      "correct_index": 1,
+      "explanation": "It may well be so, then comes a command: mangia."
+    },
+    {
+      "prompt": "Se avessi saputo, ti ___ aiutato. (I)",
+      "options": [
+        "avessi",
+        "avrei",
+        "ero"
+      ],
+      "correct_index": 1,
+      "explanation": "The other half takes \"avrei\": ti avrei aiutato."
+    },
+    {
+      "prompt": "Se ___ studiato, avresti superato l'esame. (you)",
+      "options": [
+        "avrai",
+        "avessi",
+        "avresti"
+      ],
+      "correct_index": 1,
+      "explanation": "Too late: se avessi studiato."
+    },
+    {
+      "prompt": "Se ___ partiti prima, non avremmo perso il treno. (we)",
+      "options": [
+        "avessimo",
+        "saremmo",
+        "fossimo"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Partire\" goes with \"essere\": se fossimo partiti."
+    },
+    {
+      "prompt": "Se potessi, ___ tutto il giorno. (dormire, I)",
+      "options": [
+        "dormivi",
+        "dormissi",
+        "dormirei"
+      ],
+      "correct_index": 2,
+      "explanation": "The other half takes the conditional: dormirei."
+    },
+    {
+      "prompt": "Se tu mi ___ la verità, non mi arrabbierei. (dire)",
+      "options": [
+        "dirai",
+        "dicessi",
+        "diresti"
+      ],
+      "correct_index": 1,
+      "explanation": "A dream: se dicessi."
+    },
+    {
+      "prompt": "Se ___ bel tempo, andremmo al mare. (fare)",
+      "options": [
+        "farà",
+        "farebbe",
+        "facesse"
+      ],
+      "correct_index": 2,
+      "explanation": "A dream: se facesse."
+    },
+    {
+      "prompt": "Se il treno è in ritardo, ti ___. (chiamare, I)",
+      "options": [
+        "chiamassi",
+        "chiamavo",
+        "chiamo"
+      ],
+      "correct_index": 2,
+      "explanation": "It may well happen: ti chiamo."
+    },
+    {
+      "prompt": "Se voi ___ ascoltare, capireste. (volere)",
+      "options": [
+        "vorreste",
+        "voleste",
+        "volete"
+      ],
+      "correct_index": 1,
+      "explanation": "A dream: se voleste."
+    },
+    {
+      "prompt": "Se Anna non fosse stanca, ___ con noi. (uscire)",
+      "options": [
+        "uscirebbe",
+        "uscisse",
+        "esca"
+      ],
+      "correct_index": 0,
+      "explanation": "The other half takes the conditional: uscirebbe."
+    },
+    {
+      "prompt": "Se non ___ stato malato, sarei venuto. (I)",
+      "options": [
+        "avessi",
+        "sarei",
+        "fossi"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Essere\" goes with \"essere\": se non fossi stato."
+    },
+    {
+      "prompt": "Vieni con noi se ___! (volere, you, one friend)",
+      "options": [
+        "vuoi",
+        "vorresti",
+        "volessi"
+      ],
+      "correct_index": 0,
+      "explanation": "It may well be so: se vuoi."
+    },
+    {
+      "prompt": "Se tutti ___ di meno, il mondo sarebbe più pulito. (consumare)",
+      "options": [
+        "consumassero",
+        "consumano",
+        "consumerebbero"
+      ],
+      "correct_index": 0,
+      "explanation": "A dream: se consumassero."
+    }
+  ]
+}

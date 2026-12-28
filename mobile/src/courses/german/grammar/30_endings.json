@@ -1,0 +1,292 @@
+{
+  "id": "endings",
+  "title": "Mit dem alten Freund",
+  "subtitle": "Adjectives after the dative, and alone",
+  "level": "b1",
+  "sections": [
+    {
+      "heading": "In the dative it is always -en",
+      "body": "After \"dem\", \"der\", \"den\", \"einem\", \"einer\", \"meinem\" the adjective ends in -en.",
+      "examples": [
+        {
+          "target": "mit dem alten Auto",
+          "known": "with the old car"
+        },
+        {
+          "target": "in einer kleinen Stadt",
+          "known": "in a small town"
+        },
+        {
+          "target": "mit meinen besten Freunden",
+          "known": "with my best friends"
+        }
+      ]
+    },
+    {
+      "heading": "Without an article",
+      "body": "The adjective takes over the ending of \"der, die, das\".",
+      "examples": [
+        {
+          "target": "der Kaffee – starker Kaffee",
+          "known": "strong coffee"
+        },
+        {
+          "target": "die Milch – frische Milch",
+          "known": "fresh milk"
+        },
+        {
+          "target": "das Wasser – kaltes Wasser",
+          "known": "cold water"
+        },
+        {
+          "target": "die Leute – nette Leute",
+          "known": "nice people"
+        },
+        {
+          "target": "mit dem Käse – mit frischem Käse",
+          "known": "with fresh cheese"
+        },
+        {
+          "target": "mit der Milch – mit warmer Milch",
+          "known": "with warm milk"
+        }
+      ]
+    },
+    {
+      "heading": "As the object",
+      "body": "",
+      "examples": [
+        {
+          "target": "Ich trinke gern starken Kaffee.",
+          "known": "I like strong coffee."
+        }
+      ]
+    },
+    {
+      "heading": "After numbers, viele and einige",
+      "body": "They count as no article: -e.",
+      "examples": [
+        {
+          "target": "viele kleine Kinder",
+          "known": "many small children"
+        },
+        {
+          "target": "zwei neue Hemden",
+          "known": "two new shirts"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "Ich fahre mit dem ___ Auto. (alt)",
+      "options": [
+        "alten",
+        "alte",
+        "altem"
+      ],
+      "correct_index": 0,
+      "explanation": "After \"dem\" it is always -en."
+    },
+    {
+      "prompt": "Wir wohnen in einer ___ Stadt. (klein)",
+      "options": [
+        "kleine",
+        "kleinen",
+        "kleiner"
+      ],
+      "correct_index": 1,
+      "explanation": "After \"einer\" in the dative it is always -en."
+    },
+    {
+      "prompt": "Sie kommt mit ihrem ___ Bruder. (jung)",
+      "options": [
+        "jungen",
+        "jungem",
+        "junger"
+      ],
+      "correct_index": 0,
+      "explanation": "After \"ihrem\" it is always -en."
+    },
+    {
+      "prompt": "Ich trinke gern ___ Kaffee. (stark)",
+      "options": [
+        "starkes",
+        "starker",
+        "starken"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Den Kaffee\" without the article: starken Kaffee."
+    },
+    {
+      "prompt": "___ Wasser, bitte! (kalt)",
+      "options": [
+        "Kalter",
+        "Kalte",
+        "Kaltes"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Das Wasser\" without the article: kaltes Wasser."
+    },
+    {
+      "prompt": "___ Milch schmeckt gut. (frisch)",
+      "options": [
+        "Frische",
+        "Frischer",
+        "Frisches"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Die Milch\" without the article: frische Milch."
+    },
+    {
+      "prompt": "Hier wohnen viele ___ Leute. (nett)",
+      "options": [
+        "netten",
+        "nette",
+        "netter"
+      ],
+      "correct_index": 1,
+      "explanation": "After \"viele\" it is -e: nette Leute."
+    },
+    {
+      "prompt": "Ich habe zwei ___ Hemden gekauft. (neu)",
+      "options": [
+        "neuen",
+        "neues",
+        "neue"
+      ],
+      "correct_index": 2,
+      "explanation": "After a number it is -e: zwei neue Hemden."
+    },
+    {
+      "prompt": "Brot mit ___ Käse (frisch)",
+      "options": [
+        "frischem",
+        "frischer",
+        "frischen"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Mit dem Käse\" without the article: mit frischem Käse."
+    },
+    {
+      "prompt": "Tee mit ___ Milch (warm)",
+      "options": [
+        "warmem",
+        "warmer",
+        "warmen"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Mit der Milch\" without the article: mit warmer Milch."
+    },
+    {
+      "prompt": "Er hilft der ___ Frau. (alt)",
+      "options": [
+        "alte",
+        "alten",
+        "alter"
+      ],
+      "correct_index": 1,
+      "explanation": "After \"der\" in the dative it is always -en."
+    },
+    {
+      "prompt": "Ich gehe mit meinen ___ Freunden ins Kino. (gut)",
+      "options": [
+        "gute",
+        "gutem",
+        "guten"
+      ],
+      "correct_index": 2,
+      "explanation": "After \"meinen\" in the dative it is always -en."
+    },
+    {
+      "prompt": "___ Wein ist teuer. (gut)",
+      "options": [
+        "Guter",
+        "Gute",
+        "Gutes"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Der Wein\" without the article: guter Wein."
+    },
+    {
+      "prompt": "Hinter dem ___ Haus ist ein Garten. (weiß)",
+      "options": [
+        "weißen",
+        "weiße",
+        "weißem"
+      ],
+      "correct_index": 0,
+      "explanation": "After \"dem\" it is always -en."
+    },
+    {
+      "prompt": "Sie hat ___ Haare. (lang)",
+      "options": [
+        "lange",
+        "langer",
+        "langen"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Die Haare\" without the article: lange Haare."
+    },
+    {
+      "prompt": "Seit dem ___ Jahr lerne ich Deutsch. (letzt-)",
+      "options": [
+        "letzte",
+        "letzten",
+        "letztem"
+      ],
+      "correct_index": 1,
+      "explanation": "After \"dem\" it is always -en."
+    },
+    {
+      "prompt": "Alle ___ Zimmer haben ein Bad. (groß)",
+      "options": [
+        "große",
+        "großen",
+        "großer"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Alle\" works like \"die\" in the plural: -en."
+    },
+    {
+      "prompt": "Einige ___ Fragen habe ich noch. (klein)",
+      "options": [
+        "kleiner",
+        "kleine",
+        "kleinen"
+      ],
+      "correct_index": 1,
+      "explanation": "After \"einige\" it is -e: kleine Fragen."
+    },
+    {
+      "prompt": "Wir hatten ___ Wetter. (schön)",
+      "options": [
+        "schönen",
+        "schönes",
+        "schöner"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Das Wetter\" without the article: schönes Wetter."
+    },
+    {
+      "prompt": "In diesem ___ Restaurant war ich noch nie. (italienisch)",
+      "options": [
+        "italienische",
+        "italienischen",
+        "italienischem"
+      ],
+      "correct_index": 1,
+      "explanation": "After \"diesem\" it is always -en."
+    },
+    {
+      "prompt": "Mit ___ Grüßen, Anna (freundlich)",
+      "options": [
+        "freundlicher",
+        "freundlichen",
+        "freundliche"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Mit den Grüßen\" without the article: mit freundlichen Grüßen."
+    }
+  ]
+}

@@ -1,0 +1,272 @@
+{
+  "id": "would",
+  "title": "Ich würde, hätte, wäre",
+  "subtitle": "Would, could, should",
+  "level": "b1",
+  "sections": [
+    {
+      "heading": "Würde and the basic form",
+      "body": "ich würde, du würdest, er würde, wir würden, ihr würdet, sie würden",
+      "examples": [
+        {
+          "target": "Ich würde gern nach Japan reisen.",
+          "known": "I'd like to travel to Japan."
+        }
+      ]
+    },
+    {
+      "heading": "Be, have and modal verbs have their own",
+      "body": "wäre, hätte, könnte, müsste, dürfte, sollte",
+      "examples": [
+        {
+          "target": "Das wäre schön.",
+          "known": "That would be nice."
+        },
+        {
+          "target": "Ich hätte gern einen Kaffee.",
+          "known": "I'd like a coffee."
+        },
+        {
+          "target": "Du solltest mehr schlafen.",
+          "known": "You should sleep more."
+        }
+      ]
+    },
+    {
+      "heading": "Polite questions",
+      "body": "",
+      "examples": [
+        {
+          "target": "Könnten Sie mir helfen?",
+          "known": "Could you help me?"
+        },
+        {
+          "target": "Würdest du bitte das Fenster schließen?",
+          "known": "Would you please close the window?"
+        }
+      ]
+    },
+    {
+      "heading": "In your place",
+      "body": "",
+      "examples": [
+        {
+          "target": "An deiner Stelle würde ich warten.",
+          "known": "If I were you, I'd wait."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "Ich ___ gern nach Japan reisen. (would)",
+      "options": [
+        "wurde",
+        "würde",
+        "werde"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Would\" is \"würde\", with ü and e."
+    },
+    {
+      "prompt": "Das ___ schön! (would be)",
+      "options": [
+        "wäre",
+        "war",
+        "hätte"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Would be\" is \"wäre\"."
+    },
+    {
+      "prompt": "Ich ___ gern einen Kaffee, bitte. (would have)",
+      "options": [
+        "hätte",
+        "würde",
+        "hatte"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Would have\" is \"hätte\", with ä."
+    },
+    {
+      "prompt": "___ Sie mir bitte helfen? (could)",
+      "options": [
+        "Könnten",
+        "Kannten",
+        "Konnten"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Could\" as a polite question is \"könnten\", with ö."
+    },
+    {
+      "prompt": "Du ___ mehr schlafen. (should)",
+      "options": [
+        "solltest",
+        "sollten",
+        "sollte"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Should\" as advice is \"solltest\"."
+    },
+    {
+      "prompt": "An deiner Stelle ___ ich zum Arzt gehen.",
+      "options": [
+        "wurde",
+        "wäre",
+        "würde"
+      ],
+      "correct_index": 2,
+      "explanation": "\"If I were you, I would\": würde."
+    },
+    {
+      "prompt": "___ du mir bitte das Salz geben? (would)",
+      "options": [
+        "Wurdest",
+        "Würdest",
+        "Wirst"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Would you\" is \"würdest du\"."
+    },
+    {
+      "prompt": "Wir ___ gern mehr Zeit. (would have)",
+      "options": [
+        "haben",
+        "hätten",
+        "hatten"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Would have\" is \"hätten\", with ä."
+    },
+    {
+      "prompt": "Was ___ ihr an meiner Stelle machen?",
+      "options": [
+        "würden",
+        "wäret",
+        "würdet"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Would you\", for several friends, is \"würdet ihr\"."
+    },
+    {
+      "prompt": "Ich würde das nicht ___.",
+      "options": [
+        "zu kaufen",
+        "kaufen",
+        "gekauft"
+      ],
+      "correct_index": 1,
+      "explanation": "After \"würde\" the verb stays in the basic form."
+    },
+    {
+      "prompt": "Es ___ besser, wenn du bleibst. (would be)",
+      "options": [
+        "hätte",
+        "war",
+        "wäre"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Would be\" is \"wäre\"."
+    },
+    {
+      "prompt": "Du ___ wirklich weniger arbeiten. (should)",
+      "options": [
+        "solltet",
+        "solltest",
+        "würdest"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Should\" as advice is \"solltest\"."
+    },
+    {
+      "prompt": "___ ich Sie kurz stören? (might, may)",
+      "options": [
+        "Dürfte",
+        "Dürften",
+        "Durfte"
+      ],
+      "correct_index": 0,
+      "explanation": "\"May I\", very politely, is \"dürfte ich\"."
+    },
+    {
+      "prompt": "Meine Eltern ___ nie so weit fliegen. (would)",
+      "options": [
+        "wurden",
+        "würden",
+        "würdet"
+      ],
+      "correct_index": 1,
+      "explanation": "They: sie würden."
+    },
+    {
+      "prompt": "Wir ___ heute Abend ins Kino gehen. Was meinst du? (could)",
+      "options": [
+        "konnten",
+        "kannten",
+        "könnten"
+      ],
+      "correct_index": 2,
+      "explanation": "A suggestion is \"könnten\", with ö."
+    },
+    {
+      "prompt": "___ Sie vielleicht eine Minute Zeit? (would have)",
+      "options": [
+        "Würden",
+        "Hätten",
+        "Hatten"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Would you have\" is \"hätten Sie\"."
+    },
+    {
+      "prompt": "Ein Glas Wasser ___ jetzt gut. (would be)",
+      "options": [
+        "wäre",
+        "war",
+        "wären"
+      ],
+      "correct_index": 0,
+      "explanation": "One glass: es wäre."
+    },
+    {
+      "prompt": "Ich ___ lieber zu Hause bleiben. (would)",
+      "options": [
+        "wäre",
+        "hätte",
+        "würde"
+      ],
+      "correct_index": 2,
+      "explanation": "With another verb \"would\" is \"würde\"."
+    },
+    {
+      "prompt": "Eigentlich ___ ich jetzt lernen, aber ich habe keine Lust. (would have to)",
+      "options": [
+        "musste",
+        "müsse",
+        "müsste"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Would have to\" is \"müsste\", with ü."
+    },
+    {
+      "prompt": "Er ___ gern Arzt. (would be)",
+      "options": [
+        "hätte",
+        "war",
+        "wäre"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Would be\" is \"wäre\"."
+    },
+    {
+      "prompt": "Lisa ___ nie so etwas sagen. (would)",
+      "options": [
+        "würde",
+        "wäre",
+        "würdet"
+      ],
+      "correct_index": 0,
+      "explanation": "With another verb \"would\" is \"würde\"."
+    }
+  ]
+}

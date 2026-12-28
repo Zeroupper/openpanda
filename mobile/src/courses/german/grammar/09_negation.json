@@ -1,0 +1,286 @@
+{
+  "id": "negation",
+  "title": "Nicht, kein, nie",
+  "subtitle": "Saying no",
+  "level": "a1",
+  "sections": [
+    {
+      "heading": "Nicht",
+      "body": "There is no \"don't\" or \"doesn't\". \"Nicht\" makes the sentence negative.",
+      "examples": [
+        {
+          "target": "Ich arbeite nicht.",
+          "known": "I'm not working."
+        },
+        {
+          "target": "Das ist nicht teuer.",
+          "known": "That isn't expensive."
+        }
+      ]
+    },
+    {
+      "heading": "Where it goes",
+      "body": "After the verb and the object, but before an adjective, a place, or the part you deny.",
+      "examples": [
+        {
+          "target": "Ich kenne den Mann nicht.",
+          "known": "I don't know the man."
+        },
+        {
+          "target": "Wir wohnen nicht in Berlin.",
+          "known": "We don't live in Berlin."
+        }
+      ]
+    },
+    {
+      "heading": "Kein",
+      "body": "Before a noun with \"a\" or without an article, use \"kein\".",
+      "examples": [
+        {
+          "target": "Ich habe kein Auto.",
+          "known": "I don't have a car."
+        },
+        {
+          "target": "Sie trinkt keinen Kaffee.",
+          "known": "She doesn't drink coffee."
+        }
+      ]
+    },
+    {
+      "heading": "Other words",
+      "body": "nichts (nothing), niemand (nobody), nie (never), nicht mehr (no longer), noch nicht (not yet). One negative word is enough.",
+      "examples": [
+        {
+          "target": "Ich sehe nichts.",
+          "known": "I don't see anything."
+        },
+        {
+          "target": "Er ist noch nicht da.",
+          "known": "He isn't here yet."
+        }
+      ]
+    },
+    {
+      "heading": "Doch",
+      "body": "Say \"doch\" when somebody says \"not\" and you mean yes.",
+      "examples": [
+        {
+          "target": "Kommst du nicht? – Doch!",
+          "known": "Aren't you coming? – Yes, I am!"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "Ich verstehe das ___.",
+      "options": [
+        "kein",
+        "nicht",
+        "nein"
+      ],
+      "correct_index": 1,
+      "explanation": "A verb is made negative with \"nicht\"."
+    },
+    {
+      "prompt": "Wir haben ___ Kinder.",
+      "options": [
+        "nicht",
+        "nein",
+        "keine"
+      ],
+      "correct_index": 2,
+      "explanation": "Before a noun without an article it is \"kein\". Plural: keine."
+    },
+    {
+      "prompt": "Das Essen ist ___ gut.",
+      "options": [
+        "kein",
+        "nicht",
+        "nein"
+      ],
+      "correct_index": 1,
+      "explanation": "Before an adjective it is \"nicht\"."
+    },
+    {
+      "prompt": "Kommst du aus Wien? – ___, aus Graz.",
+      "options": [
+        "Nicht",
+        "Kein",
+        "Nein"
+      ],
+      "correct_index": 2,
+      "explanation": "The answer \"no\" is \"nein\"."
+    },
+    {
+      "prompt": "Ich trinke ___ Bier.",
+      "options": [
+        "nicht",
+        "nein",
+        "kein"
+      ],
+      "correct_index": 2,
+      "explanation": "Before a noun without an article it is \"kein\": kein Bier."
+    },
+    {
+      "prompt": "Er wohnt ___ in Köln.",
+      "options": [
+        "nein",
+        "kein",
+        "nicht"
+      ],
+      "correct_index": 2,
+      "explanation": "Before a place it is \"nicht\"."
+    },
+    {
+      "prompt": "Hast du ein Auto? – Nein, ich habe ___ Auto.",
+      "options": [
+        "keine",
+        "nicht",
+        "kein"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Ein Auto\" becomes \"kein Auto\"."
+    },
+    {
+      "prompt": "Ich sehe ___. Es ist zu dunkel. (nothing)",
+      "options": [
+        "niemand",
+        "nicht",
+        "nichts"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Nothing\" is \"nichts\"."
+    },
+    {
+      "prompt": "___ ist zu Hause. (nobody)",
+      "options": [
+        "Nie",
+        "Niemand",
+        "Nichts"
+      ],
+      "correct_index": 1,
+      "explanation": "A person: niemand."
+    },
+    {
+      "prompt": "Sie trinkt ___ Alkohol. (never)",
+      "options": [
+        "nie",
+        "niemand",
+        "nichts"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Never\" is \"nie\"."
+    },
+    {
+      "prompt": "Opa arbeitet ___. (no longer)",
+      "options": [
+        "nichts",
+        "noch nicht",
+        "nicht mehr"
+      ],
+      "correct_index": 2,
+      "explanation": "He used to and has stopped: nicht mehr."
+    },
+    {
+      "prompt": "Das Baby ist sechs Monate alt. Es kann ___ sprechen. (not yet)",
+      "options": [
+        "nicht mehr",
+        "nie",
+        "noch nicht"
+      ],
+      "correct_index": 2,
+      "explanation": "It will learn it: noch nicht."
+    },
+    {
+      "prompt": "Hast du keinen Hunger? – ___, ich habe großen Hunger!",
+      "options": [
+        "Nein",
+        "Ja",
+        "Doch"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Yes\" to a question with \"not\" or \"no\" is \"doch\"."
+    },
+    {
+      "prompt": "Hast du Hunger? – ___, sehr.",
+      "options": [
+        "Nein",
+        "Doch",
+        "Ja"
+      ],
+      "correct_index": 2,
+      "explanation": "There is no \"not\" in the question, so it is \"ja\"."
+    },
+    {
+      "prompt": "Kennst du Frau Müller? – Nein, ich kenne sie ___.",
+      "options": [
+        "nein",
+        "nicht",
+        "kein"
+      ],
+      "correct_index": 1,
+      "explanation": "A verb is made negative with \"nicht\"."
+    },
+    {
+      "prompt": "Das ist ___ mein Hund.",
+      "options": [
+        "nicht",
+        "kein",
+        "keinen"
+      ],
+      "correct_index": 0,
+      "explanation": "Before \"mein\" it is \"nicht\"."
+    },
+    {
+      "prompt": "Ich habe ___ Zeit.",
+      "options": [
+        "nicht",
+        "keine",
+        "kein"
+      ],
+      "correct_index": 1,
+      "explanation": "Before a noun without an article it is \"kein\". Die Zeit: keine Zeit."
+    },
+    {
+      "prompt": "Isst du kein Fleisch? – ___, aber nicht oft.",
+      "options": [
+        "Nein",
+        "Doch",
+        "Ja"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Yes\" to a question with \"no\" is \"doch\"."
+    },
+    {
+      "prompt": "Ich kaufe das Buch ___.",
+      "options": [
+        "nein",
+        "nicht",
+        "kein"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Das Buch\" keeps its article, so it is \"nicht\", at the end."
+    },
+    {
+      "prompt": "Er hat ___ Hund.",
+      "options": [
+        "kein",
+        "keinen",
+        "nicht"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Einen Hund\" becomes \"keinen Hund\"."
+    },
+    {
+      "prompt": "Ich weiß es leider ___.",
+      "options": [
+        "kein",
+        "nichts",
+        "nicht"
+      ],
+      "correct_index": 2,
+      "explanation": "A verb is made negative with \"nicht\"."
+    }
+  ]
+}

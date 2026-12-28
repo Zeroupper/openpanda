@@ -1,0 +1,292 @@
+{
+  "id": "since",
+  "title": "Da due anni",
+  "subtitle": "For how long, how long ago",
+  "level": "b1",
+  "sections": [
+    {
+      "heading": "It is still going on",
+      "body": "Italian uses the present and \"da\".",
+      "examples": [
+        {
+          "target": "Abito qui da due anni.",
+          "known": "I've lived here for two years."
+        },
+        {
+          "target": "Studio italiano da gennaio.",
+          "known": "I've been studying Italian since January."
+        }
+      ]
+    },
+    {
+      "heading": "It is over",
+      "body": "The perfect and \"per\".",
+      "examples": [
+        {
+          "target": "Ho abitato a Roma per due anni.",
+          "known": "I lived in Rome for two years."
+        }
+      ]
+    },
+    {
+      "heading": "How long ago",
+      "body": "\"Fa\" comes after the time.",
+      "examples": [
+        {
+          "target": "Sono arrivato due giorni fa.",
+          "known": "I arrived two days ago."
+        }
+      ]
+    },
+    {
+      "heading": "In how long",
+      "body": "\"Tra\" or \"fra\" is \"in\" from now on, \"in\" is how long it takes.",
+      "examples": [
+        {
+          "target": "Parto tra una settimana.",
+          "known": "I'm leaving in a week."
+        },
+        {
+          "target": "Ho letto il libro in un giorno.",
+          "known": "I read the book in one day."
+        }
+      ]
+    },
+    {
+      "heading": "It has been",
+      "body": "",
+      "examples": [
+        {
+          "target": "È un anno che non lo vedo.",
+          "known": "I haven't seen him for a year."
+        }
+      ]
+    },
+    {
+      "heading": "Just done, still, again",
+      "body": "",
+      "examples": [
+        {
+          "target": "Ho appena mangiato.",
+          "known": "I've just eaten."
+        },
+        {
+          "target": "Piove ancora.",
+          "known": "It's still raining."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "Studio italiano ___ due anni. (and I still do)",
+      "options": [
+        "da",
+        "per",
+        "fa"
+      ],
+      "correct_index": 0,
+      "explanation": "It is still going on: da due anni."
+    },
+    {
+      "prompt": "___ qui dal 2015. (abitare, I, and I still do)",
+      "options": [
+        "Abito",
+        "Ho abitato",
+        "Abiterò"
+      ],
+      "correct_index": 0,
+      "explanation": "It is still going on, so the present: abito."
+    },
+    {
+      "prompt": "Ho vissuto a Londra ___ tre anni. (it is over)",
+      "options": [
+        "per",
+        "da",
+        "fa"
+      ],
+      "correct_index": 0,
+      "explanation": "It is over: per tre anni."
+    },
+    {
+      "prompt": "Sono arrivato un'ora ___.",
+      "options": [
+        "da",
+        "per",
+        "fa"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Ago\" is \"fa\", after the time."
+    },
+    {
+      "prompt": "Il treno parte ___ dieci minuti. (from now)",
+      "options": [
+        "fa",
+        "tra",
+        "da"
+      ],
+      "correct_index": 1,
+      "explanation": "\"In\", counted from now, is \"tra\" or \"fra\"."
+    },
+    {
+      "prompt": "Ho finito il lavoro ___ due ore. (it took me)",
+      "options": [
+        "fa",
+        "in",
+        "tra"
+      ],
+      "correct_index": 1,
+      "explanation": "How long it took: in due ore."
+    },
+    {
+      "prompt": "Ci conosciamo ___ molto tempo.",
+      "options": [
+        "fa",
+        "da",
+        "tra"
+      ],
+      "correct_index": 1,
+      "explanation": "It is still going on: da molto tempo."
+    },
+    {
+      "prompt": "Lavoro in banca ___ marzo. (since)",
+      "options": [
+        "per",
+        "tra",
+        "da"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Since\" is also \"da\"."
+    },
+    {
+      "prompt": "___ quanto tempo studi italiano? (since when)",
+      "options": [
+        "Da",
+        "Fa",
+        "Per"
+      ],
+      "correct_index": 0,
+      "explanation": "\"How long have you been\" is \"da quanto tempo\"."
+    },
+    {
+      "prompt": "È un mese ___ non fumo.",
+      "options": [
+        "da",
+        "che",
+        "fa"
+      ],
+      "correct_index": 1,
+      "explanation": "\"It has been a month that\": è un mese che."
+    },
+    {
+      "prompt": "Ho ___ mangiato, non ho fame. (just)",
+      "options": [
+        "mai",
+        "ancora",
+        "appena"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Just\" is \"appena\"."
+    },
+    {
+      "prompt": "Sono le undici e Marco dorme ___! (still)",
+      "options": [
+        "ancora",
+        "già",
+        "appena"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Still\" is \"ancora\"."
+    },
+    {
+      "prompt": "Aspetto l'autobus ___ mezz'ora. (and it is not here)",
+      "options": [
+        "fa",
+        "da",
+        "in"
+      ],
+      "correct_index": 1,
+      "explanation": "It is still going on: da mezz'ora."
+    },
+    {
+      "prompt": "Due anni ___ siamo andati in Sicilia.",
+      "options": [
+        "per",
+        "fa",
+        "da"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Ago\" is \"fa\", after the time."
+    },
+    {
+      "prompt": "Mia nonna è morta dieci anni ___.",
+      "options": [
+        "fa",
+        "da",
+        "tra"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Ago\" is \"fa\", after the time."
+    },
+    {
+      "prompt": "Lavoro qui ___ 2010. (since)",
+      "options": [
+        "dal",
+        "dalla",
+        "in"
+      ],
+      "correct_index": 0,
+      "explanation": "Da + il is \"dal\", and years take the article."
+    },
+    {
+      "prompt": "Marco è a letto ___ ieri. (since)",
+      "options": [
+        "fa",
+        "per",
+        "da"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Since\" is \"da\"."
+    },
+    {
+      "prompt": "Non ci vediamo ___ anni.",
+      "options": [
+        "fa",
+        "da",
+        "tra"
+      ],
+      "correct_index": 1,
+      "explanation": "It is still so: da anni."
+    },
+    {
+      "prompt": "Torno ___ un attimo! (from now)",
+      "options": [
+        "tra",
+        "fa",
+        "da"
+      ],
+      "correct_index": 0,
+      "explanation": "\"In a moment\" is \"tra un attimo\"."
+    },
+    {
+      "prompt": "___ Marco da dieci anni. (conoscere, I)",
+      "options": [
+        "Conosco",
+        "Conoscerò",
+        "Ho conosciuto"
+      ],
+      "correct_index": 0,
+      "explanation": "It is still going on, so the present: conosco."
+    },
+    {
+      "prompt": "Ieri ho studiato ___ tre ore.",
+      "options": [
+        "da",
+        "fa",
+        "per"
+      ],
+      "correct_index": 2,
+      "explanation": "It is over: per tre ore."
+    }
+  ]
+}

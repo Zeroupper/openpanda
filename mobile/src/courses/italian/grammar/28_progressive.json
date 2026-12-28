@@ -1,0 +1,264 @@
+{
+  "id": "progressive",
+  "title": "Sto mangiando",
+  "subtitle": "Doing it right now",
+  "level": "a2",
+  "sections": [
+    {
+      "heading": "Stare and -ndo",
+      "body": "sto, stai, sta, stiamo, state, stanno and the gerund: -are becomes -ando, -ere and -ire become -endo.",
+      "examples": [
+        {
+          "target": "Sto mangiando.",
+          "known": "I'm eating."
+        },
+        {
+          "target": "Stanno dormendo.",
+          "known": "They're sleeping."
+        }
+      ]
+    },
+    {
+      "heading": "Three irregular ones",
+      "body": "",
+      "examples": [
+        {
+          "target": "facendo, dicendo, bevendo",
+          "known": "doing, saying, drinking"
+        }
+      ]
+    },
+    {
+      "heading": "Only for right now",
+      "body": "For plans and habits Italian uses the simple present.",
+      "examples": [
+        {
+          "target": "Domani parto.",
+          "known": "I'm leaving tomorrow."
+        }
+      ]
+    },
+    {
+      "heading": "In the past",
+      "body": "",
+      "examples": [
+        {
+          "target": "Stavo cucinando quando hai chiamato.",
+          "known": "I was cooking when you called."
+        }
+      ]
+    },
+    {
+      "heading": "About to",
+      "body": "\"Stare per\" and the infinitive.",
+      "examples": [
+        {
+          "target": "Il treno sta per partire.",
+          "known": "The train is about to leave."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "Io sto ___. (mangiare)",
+      "options": [
+        "mangiendo",
+        "mangiare",
+        "mangiando"
+      ],
+      "correct_index": 2,
+      "explanation": "Verbs in -are take -ando: mangiando."
+    },
+    {
+      "prompt": "Che cosa stai ___? (leggere)",
+      "options": [
+        "leggere",
+        "leggendo",
+        "leggando"
+      ],
+      "correct_index": 1,
+      "explanation": "Verbs in -ere take -endo: leggendo."
+    },
+    {
+      "prompt": "I bambini stanno ___. (dormire)",
+      "options": [
+        "dormendo",
+        "dormindo",
+        "dormando"
+      ],
+      "correct_index": 0,
+      "explanation": "Verbs in -ire take -endo: dormendo."
+    },
+    {
+      "prompt": "Che cosa stai ___? (fare)",
+      "options": [
+        "facendo",
+        "farendo",
+        "fando"
+      ],
+      "correct_index": 0,
+      "explanation": "Fare: facendo."
+    },
+    {
+      "prompt": "Marco ___ parlando al telefono.",
+      "options": [
+        "è",
+        "sta",
+        "ha"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Is doing\" uses \"stare\": sta parlando."
+    },
+    {
+      "prompt": "Noi ___ guardando un film.",
+      "options": [
+        "state",
+        "stiamo",
+        "siamo"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Are doing\" uses \"stare\": stiamo guardando."
+    },
+    {
+      "prompt": "Domani ___ per Londra. (partire, I)",
+      "options": [
+        "sto partendo",
+        "partendo",
+        "parto"
+      ],
+      "correct_index": 2,
+      "explanation": "A plan takes the simple present: parto."
+    },
+    {
+      "prompt": "Il treno sta ___ partire.",
+      "options": [
+        "a",
+        "per",
+        "di"
+      ],
+      "correct_index": 1,
+      "explanation": "\"To be about to\" is \"stare per\"."
+    },
+    {
+      "prompt": "___ cucinando quando sei arrivato. (I)",
+      "options": [
+        "Ero",
+        "Stavo",
+        "Sto"
+      ],
+      "correct_index": 1,
+      "explanation": "In the past \"stare\" goes into the imperfect: stavo."
+    },
+    {
+      "prompt": "Loro stanno ___ un caffè. (bere)",
+      "options": [
+        "berendo",
+        "bevando",
+        "bevendo"
+      ],
+      "correct_index": 2,
+      "explanation": "Bere: bevendo."
+    },
+    {
+      "prompt": "Che cosa sta ___ la professoressa? (dire)",
+      "options": [
+        "direndo",
+        "dicendo",
+        "dicando"
+      ],
+      "correct_index": 1,
+      "explanation": "Dire: dicendo."
+    },
+    {
+      "prompt": "Fuori sta ___. (piovere)",
+      "options": [
+        "piovere",
+        "piovendo",
+        "piovando"
+      ],
+      "correct_index": 1,
+      "explanation": "Verbs in -ere take -endo: piovendo."
+    },
+    {
+      "prompt": "Voi ___ studiando?",
+      "options": [
+        "state",
+        "stanno",
+        "siete"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Are doing\" uses \"stare\": state studiando."
+    },
+    {
+      "prompt": "Tu ___ scrivendo un'email?",
+      "options": [
+        "sta",
+        "stai",
+        "sei"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Are doing\" uses \"stare\": stai scrivendo."
+    },
+    {
+      "prompt": "Sto per ___. (uscire)",
+      "options": [
+        "uscire",
+        "uscendo",
+        "uscito"
+      ],
+      "correct_index": 0,
+      "explanation": "After \"stare per\" comes the infinitive."
+    },
+    {
+      "prompt": "Di solito ___ alle sette. (alzarsi, I)",
+      "options": [
+        "mi sto alzando",
+        "mi alzo",
+        "alzando"
+      ],
+      "correct_index": 1,
+      "explanation": "A habit takes the simple present: mi alzo."
+    },
+    {
+      "prompt": "Sto ___ la porta. (aprire)",
+      "options": [
+        "aprire",
+        "aprendo",
+        "aprindo"
+      ],
+      "correct_index": 1,
+      "explanation": "Verbs in -ire take -endo: aprendo."
+    },
+    {
+      "prompt": "Anna si sta ___. (vestire)",
+      "options": [
+        "vestendo",
+        "vestindo",
+        "vestita"
+      ],
+      "correct_index": 0,
+      "explanation": "Verbs in -ire take -endo: vestendo."
+    },
+    {
+      "prompt": "I ragazzi ___ giocando in giardino.",
+      "options": [
+        "hanno",
+        "stanno",
+        "sono"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Are doing\" uses \"stare\": stanno giocando."
+    },
+    {
+      "prompt": "Ieri alle nove ___ lavorando. (we)",
+      "options": [
+        "siamo",
+        "stavamo",
+        "stiamo"
+      ],
+      "correct_index": 1,
+      "explanation": "In the past \"stare\" goes into the imperfect: stavamo."
+    }
+  ]
+}

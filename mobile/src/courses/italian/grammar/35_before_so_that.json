@@ -1,0 +1,276 @@
+{
+  "id": "before_so_that",
+  "title": "Prima che, affinché",
+  "subtitle": "Little words that want the subjunctive",
+  "level": "b1",
+  "sections": [
+    {
+      "heading": "Always with the subjunctive",
+      "body": "prima che (before), perché or affinché (so that), senza che (without), a meno che non (unless), purché (provided that), benché or sebbene (although), nel caso che (in case)",
+      "examples": [
+        {
+          "target": "Partiamo prima che piova.",
+          "known": "Let's leave before it rains."
+        },
+        {
+          "target": "Benché sia tardi, resto.",
+          "known": "Although it's late, I'm staying."
+        },
+        {
+          "target": "Vengo, purché ci sia posto.",
+          "known": "I'll come, provided there's room."
+        }
+      ]
+    },
+    {
+      "heading": "Perché has two meanings",
+      "body": "\"Because\" goes with the normal form, \"so that\" with the subjunctive.",
+      "examples": [
+        {
+          "target": "Lo dico perché è vero.",
+          "known": "I say it because it's true."
+        },
+        {
+          "target": "Lo dico perché tu lo sappia.",
+          "known": "I say it so that you know."
+        }
+      ]
+    },
+    {
+      "heading": "Without the subjunctive",
+      "body": "dopo che (after), quando (when), mentre (while), appena (as soon as), anche se (even though)",
+      "examples": [
+        {
+          "target": "Anche se è tardi, resto.",
+          "known": "Even though it's late, I'm staying."
+        }
+      ]
+    },
+    {
+      "heading": "Same person: infinitive",
+      "body": "",
+      "examples": [
+        {
+          "target": "Prima di uscire, chiudi la porta.",
+          "known": "Before going out, close the door."
+        },
+        {
+          "target": "È uscito senza salutare.",
+          "known": "He left without saying goodbye."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "Torniamo a casa prima che ___ buio. (essere)",
+      "options": [
+        "è",
+        "sia",
+        "sarà"
+      ],
+      "correct_index": 1,
+      "explanation": "After \"prima che\": sia."
+    },
+    {
+      "prompt": "Prima ___ mangiare, lavati le mani.",
+      "options": [
+        "che",
+        "di",
+        "a"
+      ],
+      "correct_index": 1,
+      "explanation": "The same person eats and washes: prima di mangiare."
+    },
+    {
+      "prompt": "Benché ___ malato, va al lavoro. (essere)",
+      "options": [
+        "era",
+        "sia",
+        "è"
+      ],
+      "correct_index": 1,
+      "explanation": "After \"benché\": sia."
+    },
+    {
+      "prompt": "Anche se ___ malato, va al lavoro. (essere)",
+      "options": [
+        "essere",
+        "è",
+        "sia"
+      ],
+      "correct_index": 1,
+      "explanation": "After \"anche se\" nothing changes: è."
+    },
+    {
+      "prompt": "Ti presto il libro, purché tu me lo ___. (restituire)",
+      "options": [
+        "restituisca",
+        "restituirai",
+        "restituisci"
+      ],
+      "correct_index": 0,
+      "explanation": "After \"purché\": restituisca."
+    },
+    {
+      "prompt": "È uscito senza ___ niente. (dire)",
+      "options": [
+        "dicendo",
+        "dire",
+        "dica"
+      ],
+      "correct_index": 1,
+      "explanation": "The same person: senza and the infinitive."
+    },
+    {
+      "prompt": "È uscito senza che io lo ___. (vedere)",
+      "options": [
+        "vedessi",
+        "vedevo",
+        "vedo"
+      ],
+      "correct_index": 0,
+      "explanation": "After \"senza che\", in the past: vedessi."
+    },
+    {
+      "prompt": "Parlo piano affinché tutti ___. (capire)",
+      "options": [
+        "capiscano",
+        "capiranno",
+        "capiscono"
+      ],
+      "correct_index": 0,
+      "explanation": "After \"affinché\": capiscano."
+    },
+    {
+      "prompt": "Non vengo a meno che tu non mi ___. (invitare)",
+      "options": [
+        "inviti",
+        "invita",
+        "inviterai"
+      ],
+      "correct_index": 0,
+      "explanation": "After \"a meno che non\": inviti."
+    },
+    {
+      "prompt": "Resto a casa perché ___ stanco. (essere, I)",
+      "options": [
+        "sia",
+        "sono",
+        "fossi"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Because\" goes with the normal form: sono."
+    },
+    {
+      "prompt": "Te lo spiego perché tu ___. (capire, so that you understand)",
+      "options": [
+        "capirai",
+        "capisci",
+        "capisca"
+      ],
+      "correct_index": 2,
+      "explanation": "\"So that\" goes with the subjunctive: capisca."
+    },
+    {
+      "prompt": "Appena ___, ti chiamo. (arrivare, I)",
+      "options": [
+        "arrivi",
+        "arrivassi",
+        "arrivo"
+      ],
+      "correct_index": 2,
+      "explanation": "After \"appena\" nothing changes: arrivo."
+    },
+    {
+      "prompt": "Mentre lei ___, io leggo. (dormire)",
+      "options": [
+        "dorme",
+        "dorma",
+        "dormire"
+      ],
+      "correct_index": 0,
+      "explanation": "After \"mentre\" nothing changes: dorme."
+    },
+    {
+      "prompt": "Sebbene ___ freddo, usciamo. (fare)",
+      "options": [
+        "fa",
+        "farà",
+        "faccia"
+      ],
+      "correct_index": 2,
+      "explanation": "After \"sebbene\": faccia."
+    },
+    {
+      "prompt": "Prendi l'ombrello nel caso che ___. (piovere)",
+      "options": [
+        "piovere",
+        "piova",
+        "piove"
+      ],
+      "correct_index": 1,
+      "explanation": "After \"nel caso che\": piova."
+    },
+    {
+      "prompt": "Quando ___ Marco, mangiamo. (arrivare)",
+      "options": [
+        "arrivi",
+        "arriva",
+        "arrivare"
+      ],
+      "correct_index": 1,
+      "explanation": "After \"quando\" nothing changes: arriva."
+    },
+    {
+      "prompt": "___ sia caro, lo compro. (although)",
+      "options": [
+        "Benché",
+        "Anche se",
+        "Perché"
+      ],
+      "correct_index": 0,
+      "explanation": "The subjunctive \"sia\" shows it is \"benché\"."
+    },
+    {
+      "prompt": "___ è caro, lo compro. (even though)",
+      "options": [
+        "Purché",
+        "Anche se",
+        "Benché"
+      ],
+      "correct_index": 1,
+      "explanation": "The normal form \"è\" shows it is \"anche se\"."
+    },
+    {
+      "prompt": "Devo finire prima che i bambini ___. (tornare)",
+      "options": [
+        "torneranno",
+        "tornino",
+        "tornano"
+      ],
+      "correct_index": 1,
+      "explanation": "After \"prima che\": tornino."
+    },
+    {
+      "prompt": "Puoi uscire ___ tu finisca i compiti. (provided that)",
+      "options": [
+        "benché",
+        "perché",
+        "purché"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Provided that\" is \"purché\"."
+    },
+    {
+      "prompt": "Dopo che ___ mangiato, siamo usciti. (avere, we)",
+      "options": [
+        "avessimo",
+        "abbiamo avuto",
+        "avevamo"
+      ],
+      "correct_index": 2,
+      "explanation": "After \"dopo che\" there is no subjunctive: avevamo mangiato."
+    }
+  ]
+}

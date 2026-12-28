@@ -1,0 +1,278 @@
+{
+  "id": "indirect_object",
+  "title": "Mi, gli, le",
+  "subtitle": "To me, to him, to her",
+  "level": "a2",
+  "sections": [
+    {
+      "heading": "The forms",
+      "body": "mi (to me), ti (to you), gli (to him), le (to her, or the polite \"to you\"), ci (to us), vi (to you, several people), gli (to them)",
+      "examples": [
+        {
+          "target": "Gli scrivo.",
+          "known": "I'm writing to him."
+        },
+        {
+          "target": "Le telefono.",
+          "known": "I'm calling her."
+        }
+      ]
+    },
+    {
+      "heading": "Only two are different",
+      "body": "\"To him\" is \"gli\", not \"lo\". \"To her\" is \"le\", not \"la\".",
+      "examples": [
+        {
+          "target": "Lo vedo e gli parlo.",
+          "known": "I see him and talk to him."
+        },
+        {
+          "target": "La vedo e le parlo.",
+          "known": "I see her and talk to her."
+        }
+      ]
+    },
+    {
+      "heading": "Verbs that love it",
+      "body": "dare (give), dire (say), scrivere (write), telefonare (phone), chiedere (ask), rispondere (answer), spiegare (explain)",
+      "examples": [
+        {
+          "target": "Ti do il mio numero.",
+          "known": "I'll give you my number."
+        }
+      ]
+    },
+    {
+      "heading": "After an infinitive it hangs on",
+      "body": "",
+      "examples": [
+        {
+          "target": "Voglio dirti una cosa.",
+          "known": "I want to tell you something."
+        }
+      ]
+    },
+    {
+      "heading": "In the past nothing agrees",
+      "body": "",
+      "examples": [
+        {
+          "target": "Le ho scritto.",
+          "known": "I wrote to her."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "Telefoni a Marco? – Sì, ___ telefono.",
+      "options": [
+        "gli",
+        "lo",
+        "le"
+      ],
+      "correct_index": 0,
+      "explanation": "\"To him\" is \"gli\"."
+    },
+    {
+      "prompt": "Scrivi ad Anna? – Sì, ___ scrivo.",
+      "options": [
+        "la",
+        "le",
+        "gli"
+      ],
+      "correct_index": 1,
+      "explanation": "\"To her\" is \"le\"."
+    },
+    {
+      "prompt": "___ dai il tuo numero? (me)",
+      "options": [
+        "Mi",
+        "Io",
+        "Ci"
+      ],
+      "correct_index": 0,
+      "explanation": "\"To me\" is \"mi\"."
+    },
+    {
+      "prompt": "___ do il mio indirizzo. (you, one friend)",
+      "options": [
+        "Te",
+        "Ti",
+        "Tu"
+      ],
+      "correct_index": 1,
+      "explanation": "\"To you\" is \"ti\"."
+    },
+    {
+      "prompt": "Il professore ___ spiega la grammatica. (us)",
+      "options": [
+        "noi",
+        "ci",
+        "vi"
+      ],
+      "correct_index": 1,
+      "explanation": "\"To us\" is \"ci\"."
+    },
+    {
+      "prompt": "Scrivi ai tuoi genitori? – Sì, ___ scrivo spesso.",
+      "options": [
+        "gli",
+        "li",
+        "le"
+      ],
+      "correct_index": 0,
+      "explanation": "\"To them\" is \"gli\"."
+    },
+    {
+      "prompt": "Che cosa hai detto a Sara? – ___ ho detto la verità.",
+      "options": [
+        "Le",
+        "La",
+        "L'"
+      ],
+      "correct_index": 0,
+      "explanation": "\"To her\" is \"le\", and it is never shortened."
+    },
+    {
+      "prompt": "Voglio ___ una cosa. (dire, to you)",
+      "options": [
+        "ti dire",
+        "dirti",
+        "direti"
+      ],
+      "correct_index": 1,
+      "explanation": "It hangs on to the infinitive: dirti."
+    },
+    {
+      "prompt": "Marco è malato. ___ porto una zuppa.",
+      "options": [
+        "Lo",
+        "Gli",
+        "Le"
+      ],
+      "correct_index": 1,
+      "explanation": "\"To him\" is \"gli\"."
+    },
+    {
+      "prompt": "Signora, ___ posso fare una domanda?",
+      "options": [
+        "La",
+        "Le",
+        "Ti"
+      ],
+      "correct_index": 1,
+      "explanation": "The polite \"to you\" is \"Le\"."
+    },
+    {
+      "prompt": "Conosco Luca, ___ vedo ogni giorno.",
+      "options": [
+        "gli",
+        "lo",
+        "le"
+      ],
+      "correct_index": 1,
+      "explanation": "You see somebody, not \"to\" somebody: lo."
+    },
+    {
+      "prompt": "Ragazzi, ___ racconto una storia.",
+      "options": [
+        "ci",
+        "ti",
+        "vi"
+      ],
+      "correct_index": 2,
+      "explanation": "Several people: vi."
+    },
+    {
+      "prompt": "Anna mi ha chiamato, ma non ___ ho risposto.",
+      "options": [
+        "la",
+        "le",
+        "l'"
+      ],
+      "correct_index": 1,
+      "explanation": "You answer \"to\" her: le."
+    },
+    {
+      "prompt": "Mia madre ama il giardino: ___ piacciono i fiori.",
+      "options": [
+        "la",
+        "gli",
+        "le"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Piacere\" pleases \"to\" her: le."
+    },
+    {
+      "prompt": "Puoi ___ il sale? (dare, to me)",
+      "options": [
+        "darmi",
+        "daremi",
+        "mi dare"
+      ],
+      "correct_index": 0,
+      "explanation": "It hangs on to the infinitive: darmi."
+    },
+    {
+      "prompt": "Gli ho ___ un libro. (regalare, to him)",
+      "options": [
+        "regalato",
+        "regalata",
+        "regalati"
+      ],
+      "correct_index": 0,
+      "explanation": "With \"gli\" nothing agrees: regalato."
+    },
+    {
+      "prompt": "È il compleanno di Lucia. ___ compro un regalo.",
+      "options": [
+        "Gli",
+        "Le",
+        "La"
+      ],
+      "correct_index": 1,
+      "explanation": "\"For her\" is \"le\"."
+    },
+    {
+      "prompt": "Paolo ___ ha chiesto aiuto. (me)",
+      "options": [
+        "me",
+        "mi",
+        "io"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Me\" in front of the verb is \"mi\"."
+    },
+    {
+      "prompt": "Ho visto Maria e ___ ho dato il libro.",
+      "options": [
+        "le",
+        "l'ho",
+        "la"
+      ],
+      "correct_index": 0,
+      "explanation": "\"To her\" is \"le\"."
+    },
+    {
+      "prompt": "I miei amici sono qui. ___ offro un caffè.",
+      "options": [
+        "Le",
+        "Li",
+        "Gli"
+      ],
+      "correct_index": 2,
+      "explanation": "\"To them\" is \"gli\"."
+    },
+    {
+      "prompt": "Aspetto Carla. ___ aspetto da un'ora.",
+      "options": [
+        "La",
+        "Gli",
+        "Le"
+      ],
+      "correct_index": 0,
+      "explanation": "You wait for somebody without \"to\": la."
+    }
+  ]
+}

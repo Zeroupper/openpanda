@@ -1,0 +1,276 @@
+{
+  "id": "know",
+  "title": "Sapere o conoscere",
+  "subtitle": "Two words for \"know\"",
+  "level": "b1",
+  "sections": [
+    {
+      "heading": "Sapere: facts and skills",
+      "body": "",
+      "examples": [
+        {
+          "target": "So dove abita.",
+          "known": "I know where he lives."
+        },
+        {
+          "target": "Sai cucinare?",
+          "known": "Can you cook?"
+        }
+      ]
+    },
+    {
+      "heading": "Conoscere: people and places",
+      "body": "",
+      "examples": [
+        {
+          "target": "Conosco Maria.",
+          "known": "I know Maria."
+        },
+        {
+          "target": "Conosci Venezia?",
+          "known": "Do you know Venice?"
+        }
+      ]
+    },
+    {
+      "heading": "In the past",
+      "body": "In the perfect they mean something new: \"ho saputo\" is found out, \"ho conosciuto\" is met for the first time. The imperfect keeps the old meaning.",
+      "examples": [
+        {
+          "target": "L'ho saputo ieri.",
+          "known": "I found out yesterday."
+        },
+        {
+          "target": "Ho conosciuto mia moglie a Roma.",
+          "known": "I met my wife in Rome."
+        },
+        {
+          "target": "Non lo sapevo.",
+          "known": "I didn't know."
+        }
+      ]
+    },
+    {
+      "heading": "Can: sapere or potere?",
+      "body": "\"Sapere\" is a skill, \"potere\" a possibility.",
+      "examples": [
+        {
+          "target": "So nuotare, ma oggi non posso.",
+          "known": "I can swim, but today I can't."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "___ dove abita Paolo? (you, one friend)",
+      "options": [
+        "Conosci",
+        "Sai",
+        "Puoi"
+      ],
+      "correct_index": 1,
+      "explanation": "A fact takes \"sapere\": sai."
+    },
+    {
+      "prompt": "___ mia sorella? (you, one friend)",
+      "options": [
+        "Conosci",
+        "Puoi",
+        "Sai"
+      ],
+      "correct_index": 0,
+      "explanation": "A person takes \"conoscere\": conosci."
+    },
+    {
+      "prompt": "Non ___ Milano molto bene. (I)",
+      "options": [
+        "conosco",
+        "posso",
+        "so"
+      ],
+      "correct_index": 0,
+      "explanation": "A place takes \"conoscere\": conosco."
+    },
+    {
+      "prompt": "Non ___ che ore sono. (I)",
+      "options": [
+        "conosco",
+        "so",
+        "posso"
+      ],
+      "correct_index": 1,
+      "explanation": "A fact takes \"sapere\": so."
+    },
+    {
+      "prompt": "Mio figlio ___ già leggere.",
+      "options": [
+        "conosce",
+        "conosci",
+        "sa"
+      ],
+      "correct_index": 2,
+      "explanation": "A skill takes \"sapere\": sa leggere."
+    },
+    {
+      "prompt": "Oggi non ___ nuotare: ho il raffreddore. (I)",
+      "options": [
+        "conosco",
+        "posso",
+        "so"
+      ],
+      "correct_index": 1,
+      "explanation": "It is not possible today: posso."
+    },
+    {
+      "prompt": "Ho ___ mia moglie all'università. (met)",
+      "options": [
+        "saputo",
+        "conosciuto",
+        "potuto"
+      ],
+      "correct_index": 1,
+      "explanation": "Meeting somebody for the first time is \"ho conosciuto\"."
+    },
+    {
+      "prompt": "Ieri ho ___ che Marco si sposa. (found out)",
+      "options": [
+        "saputo",
+        "conosciuto",
+        "potuto"
+      ],
+      "correct_index": 0,
+      "explanation": "Finding something out is \"ho saputo\"."
+    },
+    {
+      "prompt": "Scusa, non lo ___. (I didn't know)",
+      "options": [
+        "potevo",
+        "conoscevo",
+        "sapevo"
+      ],
+      "correct_index": 2,
+      "explanation": "Knowing a fact in the past: sapevo."
+    },
+    {
+      "prompt": "___ un buon ristorante qui vicino? (you, one friend)",
+      "options": [
+        "Conosci",
+        "Sappiamo",
+        "Puoi"
+      ],
+      "correct_index": 0,
+      "explanation": "Places take \"conoscere\": conosci."
+    },
+    {
+      "prompt": "Loro ___ parlare tre lingue.",
+      "options": [
+        "sapono",
+        "sanno",
+        "conoscono"
+      ],
+      "correct_index": 1,
+      "explanation": "A skill takes \"sapere\", and the form is \"sanno\"."
+    },
+    {
+      "prompt": "Noi non ___ i nostri vicini.",
+      "options": [
+        "sappiamo",
+        "sapiamo",
+        "conosciamo"
+      ],
+      "correct_index": 2,
+      "explanation": "People take \"conoscere\": conosciamo."
+    },
+    {
+      "prompt": "Voi ___ quando parte il treno?",
+      "options": [
+        "sapete",
+        "sappiate",
+        "conoscete"
+      ],
+      "correct_index": 0,
+      "explanation": "A fact takes \"sapere\": sapete."
+    },
+    {
+      "prompt": "Mi ___ dire dov'è la stazione? (polite)",
+      "options": [
+        "sa",
+        "conosce",
+        "conosca"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Can you tell me\" is \"mi sa dire\" or \"mi può dire\"."
+    },
+    {
+      "prompt": "Non ___ se vengono. (I)",
+      "options": [
+        "conoscere",
+        "so",
+        "conosco"
+      ],
+      "correct_index": 1,
+      "explanation": "In front of \"se\" it is \"sapere\": so."
+    },
+    {
+      "prompt": "Prima di venire qui non ___ nessuno. (I)",
+      "options": [
+        "conoscevo",
+        "sapeva",
+        "sapevo"
+      ],
+      "correct_index": 0,
+      "explanation": "People take \"conoscere\": conoscevo."
+    },
+    {
+      "prompt": "___ questa canzone? (you, one friend: have you heard it before?)",
+      "options": [
+        "Puoi",
+        "Conosci",
+        "Sappi"
+      ],
+      "correct_index": 1,
+      "explanation": "You are familiar with it: conosci."
+    },
+    {
+      "prompt": "Mia nonna ___ fare la pasta in casa.",
+      "options": [
+        "sai",
+        "sa",
+        "conosce"
+      ],
+      "correct_index": 1,
+      "explanation": "A skill takes \"sapere\": sa fare."
+    },
+    {
+      "prompt": "Come l'hai ___? – Me l'ha detto Anna. (found out)",
+      "options": [
+        "sapevi",
+        "conosciuto",
+        "saputo"
+      ],
+      "correct_index": 2,
+      "explanation": "Finding something out: saputo."
+    },
+    {
+      "prompt": "Vorrei ___ i tuoi genitori. (meet)",
+      "options": [
+        "conoscere",
+        "potere",
+        "sapere"
+      ],
+      "correct_index": 0,
+      "explanation": "Meeting people is \"conoscere\"."
+    },
+    {
+      "prompt": "Fammi ___ a che ora arrivi.",
+      "options": [
+        "sapere",
+        "sapendo",
+        "potere"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Let me know\" is \"fammi sapere\"."
+    }
+  ]
+}

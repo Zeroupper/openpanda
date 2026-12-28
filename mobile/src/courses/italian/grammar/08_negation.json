@@ -1,0 +1,266 @@
+{
+  "id": "negation",
+  "title": "Non, mai, niente",
+  "subtitle": "Saying no",
+  "level": "a1",
+  "sections": [
+    {
+      "heading": "Just put \"non\" before the verb",
+      "body": "There is no \"don't\" or \"doesn't\".",
+      "examples": [
+        {
+          "target": "Non parlo francese.",
+          "known": "I don't speak French."
+        },
+        {
+          "target": "Marco non è a casa.",
+          "known": "Marco isn't at home."
+        }
+      ]
+    },
+    {
+      "heading": "Two negatives are right",
+      "body": "\"Mai\" (never), \"niente\" (nothing), \"nessuno\" (nobody) and \"più\" (any more) come after the verb, and \"non\" stays in front of it.",
+      "examples": [
+        {
+          "target": "Non bevo mai caffè.",
+          "known": "I never drink coffee."
+        },
+        {
+          "target": "Non vedo niente.",
+          "known": "I see nothing."
+        },
+        {
+          "target": "Non c'è nessuno.",
+          "known": "There is nobody."
+        },
+        {
+          "target": "Non lavoro più qui.",
+          "known": "I don't work here any more."
+        }
+      ]
+    },
+    {
+      "heading": "At the start",
+      "body": "If \"nessuno\" or \"niente\" comes before the verb, there is no \"non\".",
+      "examples": [
+        {
+          "target": "Nessuno parla.",
+          "known": "Nobody is speaking."
+        }
+      ]
+    },
+    {
+      "heading": "Neither",
+      "body": "\"Anch'io\" agrees with a yes, \"neanch'io\" with a no.",
+      "examples": [
+        {
+          "target": "Non ho fame. – Neanch'io.",
+          "known": "I'm not hungry. – Me neither."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "Io ___ parlo tedesco.",
+      "options": [
+        "niente",
+        "non",
+        "no"
+      ],
+      "correct_index": 1,
+      "explanation": "Before a verb, \"not\" is \"non\"."
+    },
+    {
+      "prompt": "___, grazie.",
+      "options": [
+        "Non",
+        "Mai",
+        "No"
+      ],
+      "correct_index": 2,
+      "explanation": "The answer \"no\" is \"no\"."
+    },
+    {
+      "prompt": "Paolo ___ è a casa.",
+      "options": [
+        "non",
+        "no",
+        "mai"
+      ],
+      "correct_index": 0,
+      "explanation": "Before a verb, \"not\" is \"non\"."
+    },
+    {
+      "prompt": "Non bevo ___ vino. (never)",
+      "options": [
+        "mai",
+        "niente",
+        "nessuno"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Never\" is \"mai\", together with \"non\"."
+    },
+    {
+      "prompt": "Non mangio ___. (nothing)",
+      "options": [
+        "nessuno",
+        "niente",
+        "mai"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Nothing\" is \"niente\", together with \"non\"."
+    },
+    {
+      "prompt": "Non conosco ___ qui. (nobody)",
+      "options": [
+        "nessuno",
+        "mai",
+        "niente"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Nobody\" is \"nessuno\", together with \"non\"."
+    },
+    {
+      "prompt": "___ risponde al telefono. (nobody)",
+      "options": [
+        "Nessuno",
+        "Non nessuno",
+        "Non"
+      ],
+      "correct_index": 0,
+      "explanation": "At the start \"nessuno\" needs no \"non\"."
+    },
+    {
+      "prompt": "Non fumo ___. (not any more)",
+      "options": [
+        "ancora",
+        "niente",
+        "più"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Not any more\" is \"non ... più\"."
+    },
+    {
+      "prompt": "___ vado mai al cinema.",
+      "options": [
+        "Niente",
+        "No",
+        "Non"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Mai\" after the verb needs \"non\" in front of it."
+    },
+    {
+      "prompt": "Non ho fame. – ___ io. (me neither)",
+      "options": [
+        "Non",
+        "Neanche",
+        "Anche"
+      ],
+      "correct_index": 1,
+      "explanation": "After a no it is \"neanche io\" or \"neanch'io\"."
+    },
+    {
+      "prompt": "Sono stanco. – ___ io. (me too)",
+      "options": [
+        "Neanche",
+        "Anche",
+        "Più"
+      ],
+      "correct_index": 1,
+      "explanation": "After a yes it is \"anche io\" or \"anch'io\"."
+    },
+    {
+      "prompt": "Luisa ___ mangia carne.",
+      "options": [
+        "nessuno",
+        "non",
+        "no"
+      ],
+      "correct_index": 1,
+      "explanation": "Before a verb, \"not\" is \"non\"."
+    },
+    {
+      "prompt": "Oggi non c'è ___ da mangiare. (nothing)",
+      "options": [
+        "mai",
+        "nessuno",
+        "niente"
+      ],
+      "correct_index": 2,
+      "explanation": "A thing, not a person: niente."
+    },
+    {
+      "prompt": "In ufficio non c'è ___. (nobody)",
+      "options": [
+        "nessuno",
+        "niente",
+        "mai"
+      ],
+      "correct_index": 0,
+      "explanation": "A person, not a thing: nessuno."
+    },
+    {
+      "prompt": "Non sono ___ pronto. (not yet)",
+      "options": [
+        "ancora",
+        "mai",
+        "più"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Not yet\" is \"non ... ancora\"."
+    },
+    {
+      "prompt": "Non abbiamo ___ latte. (no more, it is finished)",
+      "options": [
+        "ancora",
+        "più",
+        "nessuno"
+      ],
+      "correct_index": 1,
+      "explanation": "\"No more\" is \"non ... più\"."
+    },
+    {
+      "prompt": "Marco e Lucia ___ hanno figli.",
+      "options": [
+        "niente",
+        "non",
+        "no"
+      ],
+      "correct_index": 1,
+      "explanation": "Before a verb, \"not\" is \"non\"."
+    },
+    {
+      "prompt": "Ti piace? – ___, non mi piace.",
+      "options": [
+        "Non",
+        "No",
+        "Niente"
+      ],
+      "correct_index": 1,
+      "explanation": "The answer on its own is \"no\"."
+    },
+    {
+      "prompt": "Non ho ___ idea. (no idea at all)",
+      "options": [
+        "nessuna",
+        "niente",
+        "mai"
+      ],
+      "correct_index": 0,
+      "explanation": "Before a noun it agrees like \"un\", \"una\": nessuna idea."
+    },
+    {
+      "prompt": "Non mangio né carne ___ pesce. (neither ... nor)",
+      "options": [
+        "e",
+        "non",
+        "né"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Neither ... nor\" is \"né ... né\"."
+    }
+  ]
+}

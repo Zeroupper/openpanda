@@ -1,0 +1,294 @@
+{
+  "id": "double_pronouns",
+  "title": "Me lo dai?",
+  "subtitle": "It to me",
+  "level": "b1",
+  "sections": [
+    {
+      "heading": "The order",
+      "body": "First the person, then the thing. \"Mi\" becomes \"me\", \"ti\" becomes \"te\", \"ci\" becomes \"ce\", \"vi\" becomes \"ve\".",
+      "examples": [
+        {
+          "target": "Me lo dai?",
+          "known": "Will you give it to me?"
+        },
+        {
+          "target": "Te la compro.",
+          "known": "I'll buy it for you."
+        },
+        {
+          "target": "Ce li ha mostrati.",
+          "known": "He showed them to us."
+        }
+      ]
+    },
+    {
+      "heading": "Glielo",
+      "body": "\"Gli\" and \"le\" both become \"glie\" and melt with the next word.",
+      "examples": [
+        {
+          "target": "Glielo dico.",
+          "known": "I'll tell him. / I'll tell her."
+        },
+        {
+          "target": "Gliele do.",
+          "known": "I'll give them to him."
+        }
+      ]
+    },
+    {
+      "heading": "With ne",
+      "body": "",
+      "examples": [
+        {
+          "target": "Me ne dai due?",
+          "known": "Will you give me two of them?"
+        },
+        {
+          "target": "Gliene parlo.",
+          "known": "I'll talk to him about it."
+        }
+      ]
+    },
+    {
+      "heading": "Hanging on to the end",
+      "body": "",
+      "examples": [
+        {
+          "target": "Puoi dirmelo?",
+          "known": "Can you tell me?"
+        },
+        {
+          "target": "Dammelo!",
+          "known": "Give it to me!"
+        }
+      ]
+    },
+    {
+      "heading": "Reflexive too",
+      "body": "",
+      "examples": [
+        {
+          "target": "Me ne vado.",
+          "known": "I'm leaving."
+        },
+        {
+          "target": "Se le lava.",
+          "known": "He washes them."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "Mi dai il libro? – Sì, ___ do.",
+      "options": [
+        "lo ti",
+        "ti lo",
+        "te lo"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Ti\" becomes \"te\", and the person comes first: te lo do."
+    },
+    {
+      "prompt": "Ci mostri le foto? – Sì, ___ mostro.",
+      "options": [
+        "le vi",
+        "vi le",
+        "ve le"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Vi\" becomes \"ve\": ve le mostro."
+    },
+    {
+      "prompt": "Dai la chiave a Marco? – Sì, ___ do.",
+      "options": [
+        "gli la",
+        "la gli",
+        "gliela"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Gli\" and \"la\" melt together: gliela."
+    },
+    {
+      "prompt": "Dici la verità ad Anna? – Sì, ___ dico.",
+      "options": [
+        "le la",
+        "la le",
+        "gliela"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Le\" also becomes \"glie\": gliela."
+    },
+    {
+      "prompt": "Chi ti ha dato questo anello? – ___ ha dato mia madre.",
+      "options": [
+        "Mi l'",
+        "Me l'",
+        "Te l'"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Mi lo\" becomes \"me lo\", before \"ha\": me l'ha dato."
+    },
+    {
+      "prompt": "Mi presti la macchina? – No, non ___ presto.",
+      "options": [
+        "ti la",
+        "te la",
+        "me la"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Ti\" becomes \"te\": te la presto."
+    },
+    {
+      "prompt": "Vuoi delle mele? ___ do tre.",
+      "options": [
+        "Te ne",
+        "Ne ti",
+        "Ti ne"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Ti\" becomes \"te\": te ne do tre."
+    },
+    {
+      "prompt": "Puoi ___? (dire it to me)",
+      "options": [
+        "dirmilo",
+        "dirlomi",
+        "dirmelo"
+      ],
+      "correct_index": 2,
+      "explanation": "It hangs on, person first: dirmelo."
+    },
+    {
+      "prompt": "Ho comprato i biglietti. ___ porto domani. (to you, several people)",
+      "options": [
+        "Li ve",
+        "Vi li",
+        "Ve li"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Vi\" becomes \"ve\": ve li porto."
+    },
+    {
+      "prompt": "È tardi, ___ vado. (andarsene, I)",
+      "options": [
+        "ne me",
+        "me ne",
+        "mi ne"
+      ],
+      "correct_index": 1,
+      "explanation": "\"I'm leaving\" is \"me ne vado\"."
+    },
+    {
+      "prompt": "Hai scritto a Paolo della festa? – Sì, ___ ho parlato. (to him about it)",
+      "options": [
+        "ne gli",
+        "gli ne",
+        "gliene"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Gli\" and \"ne\" melt together: gliene."
+    },
+    {
+      "prompt": "Quel vestito è bello: ___! (comprare it for yourself)",
+      "options": [
+        "compratelo",
+        "comprati lo",
+        "compralote"
+      ],
+      "correct_index": 0,
+      "explanation": "It hangs on, person first: compratelo."
+    },
+    {
+      "prompt": "Il conto? ___ porto subito, signora.",
+      "options": [
+        "Le lo",
+        "Glielo",
+        "La lo"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Le\" also becomes \"glie\": glielo."
+    },
+    {
+      "prompt": "I bambini vogliono il gelato. ___ compri? (for them)",
+      "options": [
+        "Lo gli",
+        "Gli lo",
+        "Glielo"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Gli\" and \"lo\" melt together: glielo."
+    },
+    {
+      "prompt": "Non trovo la penna. ___ dai tu? (to me)",
+      "options": [
+        "La me",
+        "Mi la",
+        "Me la"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Mi\" becomes \"me\": me la dai."
+    },
+    {
+      "prompt": "Le mani? Marco ___ lava adesso. (his own)",
+      "options": [
+        "si le",
+        "gliele",
+        "se le"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Si\" becomes \"se\": se le lava."
+    },
+    {
+      "prompt": "Chi vi ha detto questo? – ___ ha detto Luca.",
+      "options": [
+        "Ve l'",
+        "Ce l'",
+        "Ci l'"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Ci\" becomes \"ce\": ce l'ha detto."
+    },
+    {
+      "prompt": "La storia? ___ racconto domani. (to you, one friend)",
+      "options": [
+        "Ti la",
+        "Te la",
+        "La te"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Ti\" becomes \"te\": te la racconto."
+    },
+    {
+      "prompt": "Hai dato le chiavi a Sara? – Sì, gliele ho ___.",
+      "options": [
+        "dato",
+        "dati",
+        "date"
+      ],
+      "correct_index": 2,
+      "explanation": "With \"le\" the ending agrees: gliele ho date."
+    },
+    {
+      "prompt": "Non dire niente a Marco. – No, non ___ dico. (it to him)",
+      "options": [
+        "glielo",
+        "lo gli",
+        "gli lo"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Gli\" and \"lo\" melt together: glielo."
+    },
+    {
+      "prompt": "Questo libro è di Anna. Devo ___. (restituire it to her)",
+      "options": [
+        "restituirglielo",
+        "restituirlogli",
+        "restituirlelo"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Le\" also becomes \"glie\" and hangs on: restituirglielo."
+    }
+  ]
+}

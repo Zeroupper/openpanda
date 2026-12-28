@@ -1,0 +1,277 @@
+{
+  "id": "werden",
+  "title": "Ich werde, es wird",
+  "subtitle": "Future, and becoming",
+  "level": "b1",
+  "sections": [
+    {
+      "heading": "The future",
+      "body": "\"Werden\" and the basic form at the end.\nich werde, du wirst, er wird, wir werden, ihr werdet, sie werden",
+      "examples": [
+        {
+          "target": "Es wird morgen regnen.",
+          "known": "It will rain tomorrow."
+        },
+        {
+          "target": "Ich werde dich nie vergessen.",
+          "known": "I'll never forget you."
+        }
+      ]
+    },
+    {
+      "heading": "Often the present is enough",
+      "body": "If the time is clear, people use the present.",
+      "examples": [
+        {
+          "target": "Ich komme morgen.",
+          "known": "I'll come tomorrow."
+        }
+      ]
+    },
+    {
+      "heading": "Probably",
+      "body": "\"Werden\" with \"wohl\" is a guess.",
+      "examples": [
+        {
+          "target": "Er wird wohl krank sein.",
+          "known": "He's probably ill."
+        }
+      ]
+    },
+    {
+      "heading": "On its own: to become, to get",
+      "body": "",
+      "examples": [
+        {
+          "target": "Ich werde müde.",
+          "known": "I'm getting tired."
+        },
+        {
+          "target": "Sie will Ärztin werden.",
+          "known": "She wants to become a doctor."
+        },
+        {
+          "target": "Er ist dreißig geworden.",
+          "known": "He turned thirty."
+        }
+      ]
+    },
+    {
+      "heading": "Not to be mixed up",
+      "body": "\"Ich will\" is \"I want\", not \"I will\". \"Bekommen\" is to receive, not to become.",
+      "examples": []
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "Es ___ morgen regnen. (will)",
+      "options": [
+        "will",
+        "wird",
+        "werdet"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Will\" is \"werden\": es wird."
+    },
+    {
+      "prompt": "Ich ___ dich nie vergessen. (will)",
+      "options": [
+        "werde",
+        "will werden",
+        "wird"
+      ],
+      "correct_index": 0,
+      "explanation": "Ich werde."
+    },
+    {
+      "prompt": "Du ___ das schaffen. (will)",
+      "options": [
+        "werdest",
+        "wirst",
+        "willst"
+      ],
+      "correct_index": 1,
+      "explanation": "Du wirst."
+    },
+    {
+      "prompt": "Wir werden dich bald ___.",
+      "options": [
+        "besucht",
+        "zu besuchen",
+        "besuchen"
+      ],
+      "correct_index": 2,
+      "explanation": "The other verb stays in the basic form."
+    },
+    {
+      "prompt": "Lisa möchte Ärztin ___.",
+      "options": [
+        "geworden",
+        "werden",
+        "bekommen"
+      ],
+      "correct_index": 1,
+      "explanation": "\"To become\" is \"werden\". \"Bekommen\" is to receive."
+    },
+    {
+      "prompt": "Ich habe zum Geburtstag ein Buch ___.",
+      "options": [
+        "bekommen",
+        "geworden",
+        "werden"
+      ],
+      "correct_index": 0,
+      "explanation": "\"To receive\" is \"bekommen\"."
+    },
+    {
+      "prompt": "Er ___ gestern dreißig geworden.",
+      "options": [
+        "ist",
+        "wird",
+        "hat"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Werden\" is a change, so it is \"sein\"."
+    },
+    {
+      "prompt": "Ihr ___ euch dort wohlfühlen. (will)",
+      "options": [
+        "werden",
+        "wirst",
+        "werdet"
+      ],
+      "correct_index": 2,
+      "explanation": "Ihr werdet."
+    },
+    {
+      "prompt": "Im Herbst ___ es kälter.",
+      "options": [
+        "ist geworden",
+        "wird",
+        "werdet"
+      ],
+      "correct_index": 1,
+      "explanation": "\"To get\" is \"werden\": es wird kälter."
+    },
+    {
+      "prompt": "Paul ist nicht da. Er wird wohl krank ___.",
+      "options": [
+        "sein",
+        "ist",
+        "werden sein"
+      ],
+      "correct_index": 0,
+      "explanation": "A guess: \"wird wohl\" and the basic form."
+    },
+    {
+      "prompt": "Meine Eltern ___ uns helfen. (will)",
+      "options": [
+        "werden",
+        "wollen werden",
+        "wird"
+      ],
+      "correct_index": 0,
+      "explanation": "They: sie werden."
+    },
+    {
+      "prompt": "Ich ___ langsam müde.",
+      "options": [
+        "werde",
+        "will",
+        "bekomme"
+      ],
+      "correct_index": 0,
+      "explanation": "\"To get\" with an adjective is \"werden\"."
+    },
+    {
+      "prompt": "Morgen ___ ich nach Köln. (fahren)",
+      "options": [
+        "gefahren",
+        "fahre",
+        "fahren"
+      ],
+      "correct_index": 1,
+      "explanation": "With \"morgen\" the present is enough: ich fahre."
+    },
+    {
+      "prompt": "Was ___ du später werden? (want to)",
+      "options": [
+        "willst",
+        "wollst",
+        "wirst"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Want to\" is \"wollen\": du willst."
+    },
+    {
+      "prompt": "Das ___ sicher teuer. (will be)",
+      "options": [
+        "werdet",
+        "wird",
+        "will"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Es wird teuer\" already means that it will be expensive."
+    },
+    {
+      "prompt": "Sie (they) werden nächstes Jahr ___.",
+      "options": [
+        "heirateten",
+        "heiraten",
+        "zu heiraten"
+      ],
+      "correct_index": 1,
+      "explanation": "The other verb stays in the basic form."
+    },
+    {
+      "prompt": "Hoffentlich ___ du bald gesund!",
+      "options": [
+        "werdest",
+        "bekommst",
+        "wirst"
+      ],
+      "correct_index": 2,
+      "explanation": "\"To get\" with an adjective is \"werden\": du wirst."
+    },
+    {
+      "prompt": "Ich verspreche dir: Ich ___ das nicht wieder tun. (will)",
+      "options": [
+        "würde",
+        "werde",
+        "wurde"
+      ],
+      "correct_index": 1,
+      "explanation": "A promise: ich werde."
+    },
+    {
+      "prompt": "In zwei Wochen ___ wir Urlaub. (haben)",
+      "options": [
+        "hatten",
+        "gehabt",
+        "haben"
+      ],
+      "correct_index": 2,
+      "explanation": "With \"in zwei Wochen\" the present is enough."
+    },
+    {
+      "prompt": "Es ist dunkel ___.",
+      "options": [
+        "worden",
+        "bekommen",
+        "geworden"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Has got dark\" is \"ist dunkel geworden\", with ge-."
+    },
+    {
+      "prompt": "___ ihr morgen kommen? (will)",
+      "options": [
+        "Werdet",
+        "Werden",
+        "Wirst"
+      ],
+      "correct_index": 0,
+      "explanation": "Ihr werdet."
+    }
+  ]
+}
