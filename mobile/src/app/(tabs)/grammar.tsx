@@ -9,12 +9,12 @@ import { findWeakSpots } from "../../core/weak-spots";
 import { tr } from "../../languages/tr";
 import { useApp } from "../../state/app";
 import { Button } from "../../ui/button";
-import { Card, Fill, Row } from "../../ui/card";
+import { Fill, Row } from "../../ui/card";
 import { Icon } from "../../ui/icon";
 import { Pressable } from "../../ui/pressable";
 import { Group, ListRow } from "../../ui/list";
 import { ProgressBar } from "../../ui/progress";
-import { Screen } from "../../ui/screen";
+import { Bottom, Screen } from "../../ui/screen";
 import { Text } from "../../ui/text";
 import { useTheme } from "../../ui/theme";
 
@@ -29,7 +29,7 @@ const levelName = (level: GrammarLevel) =>
     c1: tr("Proficient"),
   })[level];
 
-/** The next topic on top, then all of them, with only its level unfolded. */
+/** All topics, with only the level of the next one unfolded. */
 export default function Grammar() {
   const { verdicts, accent } = useTheme();
   const { grammar, finishedLessons, answers, level: own } = useApp();
@@ -46,18 +46,6 @@ export default function Grammar() {
           toLearn(grammarRoundSize),
         )}
       </Text>
-      {next && (
-        <Card style={{ gap: 12 }}>
-          <View>
-            <Text variant="small">
-              {tr("Next for you")} · {next.level.toUpperCase()}
-            </Text>
-            <Text variant="heading">{next.title}</Text>
-            <Text>{next.subtitle}</Text>
-          </View>
-          <Button label={tr("Start")} onPress={() => open(next.id)} />
-        </Card>
-      )}
       {grammarLevels.map((level) => {
         const lessons = grammar.filter((l) => l.level === level);
         if (lessons.length === 0) return null;
@@ -124,6 +112,14 @@ export default function Grammar() {
           </View>
         );
       })}
+      {next && (
+        <Bottom>
+          <Text variant="small" center>
+            {tr("Next for you")} · {next.level.toUpperCase()}
+          </Text>
+          <Button label={tr("Start: {0}", next.title)} onPress={() => open(next.id)} />
+        </Bottom>
+      )}
     </Screen>
   );
 }
