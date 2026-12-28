@@ -8,7 +8,7 @@ export type * from "./types";
 export const courses: Course[] = [
   {
     id: "english",
-    title: "Angol, magyarul",
+    title: "English, from Hungarian",
     known: hungarian,
     target: english,
     content: () => require("./english").default,
