@@ -1,4 +1,4 @@
-import { fonts } from "./text";
+import { Text } from "./text";
 import { useTheme } from "./theme";
 
 export function useHeaderStyle() {
@@ -6,7 +6,12 @@ export function useHeaderStyle() {
   return {
     headerStyle: { backgroundColor: theme.surface },
     headerTintColor: theme.onSurface,
-    headerTitleStyle: { fontSize: 24, fontFamily: fonts[900] },
+    /** At one size, so that it always fits. */
+    headerTitle: ({ children }: { children: string }) => (
+      <Text weight={900} numberOfLines={1} style={{ fontSize: 24, lineHeight: 32 }}>
+        {children}
+      </Text>
+    ),
     headerShadowVisible: false,
     headerBackButtonDisplayMode: "minimal",
   } as const;

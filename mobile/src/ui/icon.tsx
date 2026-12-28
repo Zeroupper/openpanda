@@ -1,9 +1,10 @@
 import MaterialIcons from "@expo/vector-icons/MaterialIcons";
 import type { ComponentProps } from "react";
-import { Pressable, View } from "react-native";
+import { View } from "react-native";
 import { speak } from "../device/speech";
 import { tr } from "../languages/tr";
 import type { Hue } from "./palettes";
+import { Pressable } from "./pressable";
 import { useTheme } from "./theme";
 
 export type IconName = ComponentProps<typeof MaterialIcons>["name"];

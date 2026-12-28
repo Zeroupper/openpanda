@@ -4,7 +4,7 @@ import { Animated, View } from "react-native";
 import { MicButton } from "../components/mic-button";
 import { leaveTask } from "../components/task-end";
 import { useSpeech } from "../components/use-speech";
-import { showWord, Words } from "../components/words";
+import { Words } from "../components/words";
 import { topics } from "../core/answers";
 import { levels } from "../core/level";
 import {
@@ -24,6 +24,7 @@ import { cannotListen } from "../device/microphone";
 import { tr } from "../languages/tr";
 import { logAnswer, useApp } from "../state/app";
 import { finishExercise } from "../state/exercise";
+import { showWord } from "../state/shown-word";
 import { Button } from "../ui/button";
 import { Card, Fill, Row } from "../ui/card";
 import { Icon, IconButton } from "../ui/icon";

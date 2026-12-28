@@ -403,10 +403,11 @@ function Say({ task: { sentence }, result, onAnswer, onNext }: TaskProps<SayTask
   return (
     <>
       <Words variant="large">{tr("Say it out loud:")}</Words>
-      <Text size={26} weight={800}>
+      <Text isSecret size={26} weight={800}>
         {sentence.split(/\s+/).map((word, i) => (
           <Text
             key={i}
+            isSecret
             size={26}
             weight={800}
             color={matched[i] ? verdicts.correct.text : undefined}
@@ -415,7 +416,11 @@ function Say({ task: { sentence }, result, onAnswer, onNext }: TaskProps<SayTask
           </Text>
         ))}
       </Text>
-      {heard !== "" && <Text>{`${tr("I heard:")} “${heard}”`}</Text>}
+      {heard !== "" && (
+        <Text>
+          {tr("I heard:")} “{heard}”
+        </Text>
+      )}
       {result ? (
         <Verdict result={result} onNext={onNext}>
           <Solution sentence={sentence} />

@@ -1,6 +1,5 @@
 import { router, Stack, useFocusEffect } from "expo-router";
 import { useCallback, useState } from "react";
-import { Pressable } from "react-native";
 import { AddKey } from "../components/add-key";
 import { Words } from "../components/words";
 import { examResult, minimumPercent, passAveragePercent, passedLevels } from "../core/exam";
@@ -13,6 +12,7 @@ import { Button } from "../ui/button";
 import { Card, Divider, Fill, Row } from "../ui/card";
 import { Chips, levelOptions } from "../ui/choice";
 import { Icon } from "../ui/icon";
+import { Pressable } from "../ui/pressable";
 import { Bottom, Screen } from "../ui/screen";
 import { Text } from "../ui/text";
 import { useTheme } from "../ui/theme";

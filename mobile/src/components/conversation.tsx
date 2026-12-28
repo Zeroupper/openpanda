@@ -7,6 +7,7 @@ import type { Place } from "../core/translate";
 import { keepAwake } from "../device/keep-awake";
 import { speak, stopSpeaking } from "../device/speech";
 import { tr } from "../languages/tr";
+import { showWord } from "../state/shown-word";
 import { Button } from "../ui/button";
 import { Card, Fill, Row } from "../ui/card";
 import { ErrorBox } from "../ui/feedback";
@@ -18,7 +19,7 @@ import { useTheme } from "../ui/theme";
 import { MicButton } from "./mic-button";
 import { useRequest } from "./use-request";
 import { useSpeech } from "./use-speech";
-import { showWord, Words } from "./words";
+import { Words } from "./words";
 
 /** After this many silences in a row the learner turns the microphone on. */
 const maxSilences = 3;

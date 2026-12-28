@@ -21,6 +21,7 @@ import { logAnswer, restoreProgress, switchCourse, useApp } from "../src/state/a
 import { cardChoice, sessionCards, writeCards } from "../src/state/cards";
 import { allChecks, saveLevelCheck, saveWeekly } from "../src/state/checks";
 import { goals, saveGoals } from "../src/state/goals";
+import { useShown } from "../src/state/shown-word";
 import { currentWeek, writeReview } from "../src/state/week";
 import { finishLesson, writeLesson } from "../src/state/today";
 
@@ -332,17 +333,35 @@ describe.each(courses.map((c) => c.id))("%s", (id) => {
     await act(async () => fireEvent.press(screen.getAllByLabelText(tr("Back")).at(-1)!));
   });
 
-  test("only the instructions of a task can be held", async () => {
-    const translation = () => screen.queryByText(tr("Open in Google Translate"));
-    const hold = (text: string) =>
-      act(async () => fireEvent(screen.getAllByText(text)[0], "longPress"));
+  test("holding any text of the app translates all of it", async () => {
+    const asked = jest.spyOn(globalThis, "fetch").mockImplementation(async () => Response.json(["…"]));
+    const last = () => decodeURIComponent(String(asked.mock.lastCall![0]).split("&q=")[1]);
+    const hold = async (text: string) => {
+      await act(async () => fireEvent(screen.getAllByText(text)[0], "longPress"));
+      expect(screen.getByText(tr("Open in Google Translate"))).toBeTruthy();
+      await act(async () => fireEvent.press(screen.getAllByLabelText(tr("Back")).at(-1)!));
+    };
+    await open("/profile");
+    // On a row, with what is below it.
+    await hold(tr("Your goals"));
+    expect(last()).toBe(
+      `${tr("Your goals")} – ${tr("Why you learn and how much time you have")}`,
+    );
     await open("/practice");
     await hold(tr("Speaking"));
-    expect(translation()).toBeNull();
-    await open("/speaking");
-    await hold(tr("Say it out loud:").split(" ")[0] + " ");
-    expect(translation()).toBeTruthy();
-    await act(async () => fireEvent.press(screen.getAllByLabelText(tr("Back")).at(-1)!));
+    expect(last()).toContain(tr("Speaking"));
+    await open("/api-key");
+    await hold(
+      tr("The AI tutor runs on your own OpenRouter account. You only pay for what you use."),
+    );
+    asked.mockRestore();
+  });
+
+  test("the words of an exercise cannot be held before the answer", async () => {
+    // The app says it too.
+    await render(<SentenceBuilder tiles={[tr("Home")]} picked={[]} onChange={() => {}} />);
+    await act(async () => fireEvent(screen.getByText(tr("Home")), "longPress"));
+    expect(useShown.getState().shown).toBeUndefined();
   });
 
   test("the button of a task stays below the part that scrolls", async () => {

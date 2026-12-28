@@ -1,7 +1,7 @@
 import * as Haptics from "expo-haptics";
 import { router, Stack } from "expo-router";
 import { memo, useEffect, useState } from "react";
-import { Pressable, useWindowDimensions, View } from "react-native";
+import { useWindowDimensions, View } from "react-native";
 import { Mascot } from "../components/mascot";
 import { PandaPicture } from "../components/panda-picture";
 import { plainLook, slots, surpriseLook, wardrobe, type Look, type Slot } from "../core/look";
@@ -10,6 +10,7 @@ import { myLook, setLook, useApp } from "../state/app";
 import { syncFriends } from "../state/friends";
 import { Button } from "../ui/button";
 import { Chips } from "../ui/choice";
+import { Pressable } from "../ui/pressable";
 import { Bottom, Screen } from "../ui/screen";
 import { useTheme } from "../ui/theme";
 

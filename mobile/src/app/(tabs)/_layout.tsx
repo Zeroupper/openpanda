@@ -1,7 +1,6 @@
 import { router } from "expo-router";
 import { Tabs } from "expo-router/js-tabs";
 import { useState } from "react";
-import { Pressable } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { CourseSheet } from "../../components/course-sheet";
 import { Flags } from "../../components/flags";
@@ -10,16 +9,22 @@ import { toast } from "../../device/dialogs";
 import { tr } from "../../languages/tr";
 import { useApp } from "../../state/app";
 import { useFriends, waiting } from "../../state/friends";
+import { showText } from "../../state/shown-word";
 import { Row } from "../../ui/card";
 import { Icon, type IconName } from "../../ui/icon";
+import { Pressable } from "../../ui/pressable";
 import { fonts, Text } from "../../ui/text";
 import { useTheme } from "../../ui/theme";
 
-const tab = (title: string, icon: IconName) => ({
-  title,
-  tabBarIcon: ({ color }: { color: unknown }) => (
-    <Icon name={icon} size={28} color={color as string} />
-  ),
+const tab = (title: string, icon: IconName, news = 0) => ({
+  options: {
+    title,
+    tabBarIcon: ({ color }: { color: unknown }) => (
+      <Icon name={icon} size={28} color={color as string} />
+    ),
+    tabBarBadge: news || undefined,
+  },
+  listeners: { tabLongPress: () => showText(title) },
 });
 
 export default function TabsLayout() {
@@ -36,13 +41,10 @@ export default function TabsLayout() {
         tabBarAllowFontScaling: false,
       }}
     >
-      <Tabs.Screen name="index" options={tab(tr("Home"), "home")} />
-      <Tabs.Screen name="practice" options={tab(tr("Practice"), "forum")} />
-      <Tabs.Screen name="grammar" options={tab(tr("Grammar"), skillIcons.grammar)} />
-      <Tabs.Screen
-        name="friends"
-        options={{ ...tab(tr("Friends"), "group"), tabBarBadge: news || undefined }}
-      />
+      <Tabs.Screen name="index" {...tab(tr("Home"), "home")} />
+      <Tabs.Screen name="practice" {...tab(tr("Practice"), "forum")} />
+      <Tabs.Screen name="grammar" {...tab(tr("Grammar"), skillIcons.grammar)} />
+      <Tabs.Screen name="friends" {...tab(tr("Friends"), "group", news)} />
     </Tabs>
   );
 }

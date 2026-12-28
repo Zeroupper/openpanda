@@ -1,6 +1,5 @@
 import { router, Stack } from "expo-router";
 import { useState } from "react";
-import { Pressable } from "react-native";
 import { confirm } from "../components/confirm";
 import { CourseSheet } from "../components/course-sheet";
 import { PickerSheet } from "../components/picker-sheet";
@@ -18,6 +17,7 @@ import {
 import { sessionSize } from "../state/cards";
 import { Row } from "../ui/card";
 import { Group, ListRow } from "../ui/list";
+import { Pressable } from "../ui/pressable";
 import { Screen } from "../ui/screen";
 import { Text } from "../ui/text";
 import { useTheme } from "../ui/theme";
@@ -61,8 +61,7 @@ export default function Profile() {
           icon="vpn-key"
           hue="purple"
           title={tr("OpenRouter key")}
-          about={hasKey ? undefined : tr("Needed for writing, reading and exams")}
-          value={hasKey ? tr("Saved") : tr("Add")}
+          about={hasKey ? tr("Saved") : tr("Needed for writing, reading and exams")}
           onPress={() => router.push("/api-key")}
         />
       </Group>
@@ -91,7 +90,7 @@ function CourseSetting() {
         icon="translate"
         hue="blue"
         title={tr("Language")}
-        value={`${tr(target.name)} ${target.flag}`}
+        about={tr("{0} {1}", tr(target.name), target.flag)}
         onPress={() => setOpen(true)}
       />
       {open && <CourseSheet onClose={() => setOpen(false)} />}
@@ -106,7 +105,7 @@ function VoiceSetting() {
       icon="record-voice-over"
       hue="purple"
       title={tr("Voice")}
-      value={voiceName(voice)}
+      about={voiceName(voice)}
       onPress={() => router.push("/voice")}
     />
   );
@@ -124,7 +123,7 @@ function SessionSetting() {
         icon="style"
         hue="orange"
         title={title}
-        value={String(size)}
+        about={String(size)}
         onPress={() => setOpen(true)}
       />
       {open && (

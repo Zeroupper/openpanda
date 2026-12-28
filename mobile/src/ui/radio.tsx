@@ -1,6 +1,6 @@
-import { Pressable } from "react-native";
 import { Fill, Row } from "./card";
 import { Icon } from "./icon";
+import { Pressable } from "./pressable";
 import { Text } from "./text";
 import { useTheme } from "./theme";
 
@@ -22,8 +22,8 @@ export function Radio({ label, about, selected, onPress }: Props) {
           color={selected ? accent : undefined}
         />
         <Fill>
-          <Text>{label}</Text>
-          {about && <Text variant="small">{about}</Text>}
+          <Text isSecret>{label}</Text>
+          {about && <Text isSecret variant="small">{about}</Text>}
         </Fill>
       </Row>
     </Pressable>

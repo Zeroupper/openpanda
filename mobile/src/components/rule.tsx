@@ -1,9 +1,9 @@
 import { useEffect } from "react";
-import { Pressable } from "react-native";
 import type { GrammarSection } from "../courses";
 import { prepare, speak } from "../device/speech";
 import { Card, Fill, Row } from "../ui/card";
 import { Icon } from "../ui/icon";
+import { Pressable } from "../ui/pressable";
 import { Text } from "../ui/text";
 import { Words } from "./words";
 

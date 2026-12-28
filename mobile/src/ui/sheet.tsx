@@ -1,7 +1,8 @@
 import type { ReactNode } from "react";
-import { Modal, Pressable, ScrollView, View } from "react-native";
+import { Modal, ScrollView, View } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { tr } from "../languages/tr";
+import { Pressable } from "./pressable";
 import { useTheme } from "./theme";
 
 /** Slides up over the screen; a tap beside it closes it. */

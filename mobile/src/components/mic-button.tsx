@@ -1,6 +1,6 @@
-import { Pressable } from "react-native";
 import { tr } from "../languages/tr";
 import { Icon } from "../ui/icon";
+import { Pressable } from "../ui/pressable";
 import { raised, useTheme } from "../ui/theme";
 
 type Props = { listening: boolean; disabled?: boolean; onPress: () => void };

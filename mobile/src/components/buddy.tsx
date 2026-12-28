@@ -1,12 +1,13 @@
 import * as Haptics from "expo-haptics";
 import { useIsFocused } from "expo-router";
 import { useEffect, useState } from "react";
-import { Pressable, View } from "react-native";
+import { View } from "react-native";
 import { dayOf } from "../core/days";
 import { daysAway, moodOf, type Mood } from "../core/mascot";
 import type { Stats } from "../core/stats";
 import { tr } from "../languages/tr";
 import { useApp } from "../state/app";
+import { Pressable } from "../ui/pressable";
 import { useTheme } from "../ui/theme";
 import { Mascot } from "./mascot";
 import { Words } from "./words";

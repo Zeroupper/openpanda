@@ -1,5 +1,6 @@
-import { Pressable, View } from "react-native";
+import { View } from "react-native";
 import { Icon } from "../ui/icon";
+import { Pressable } from "../ui/pressable";
 import { Text } from "../ui/text";
 import { raised, useTheme } from "../ui/theme";
 import { Words } from "./words";
@@ -24,7 +25,7 @@ export function ChoiceQuestion(props: Props) {
   const Question = isSecret && !answered ? Text : Words;
   return (
     <View style={{ gap: 10 }}>
-      <Question variant="heading" style={{ marginBottom: 6 }}>
+      <Question isSecret variant="heading" style={{ marginBottom: 6 }}>
         {question}
       </Question>
       {options.map((option, i) => {
@@ -52,7 +53,7 @@ export function ChoiceQuestion(props: Props) {
             ]}
           >
             {isSecret && !answered ? (
-              <Text variant="label" style={{ flex: 1 }}>
+              <Text isSecret variant="label" style={{ flex: 1 }}>
                 {option}
               </Text>
             ) : (

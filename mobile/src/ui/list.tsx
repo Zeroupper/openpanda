@@ -1,9 +1,10 @@
 import type { ReactNode } from "react";
-import { Pressable, View, type ViewStyle } from "react-native";
+import { View, type ViewStyle } from "react-native";
 import { Fill, Row } from "./card";
 import { Icon, IconBadge, type IconName } from "./icon";
 import type { Hue } from "./palettes";
-import { Text, useBigText } from "./text";
+import { Pressable } from "./pressable";
+import { Text } from "./text";
 import { useTheme } from "./theme";
 
 /** Rows that belong together. */
@@ -26,12 +27,12 @@ export function Group({ title, children }: { title?: string; children: ReactNode
 
 type Props = {
   title: string;
+  /** What it is for, or what it is set to. */
   about?: string;
   /** Before the title. */
   start?: ReactNode;
   icon?: IconName;
   hue?: Hue;
-  value?: string;
   /** Instead of the arrow. */
   end?: ReactNode;
   /** For one of a list to pick from. */
@@ -40,14 +41,8 @@ type Props = {
 };
 
 export function ListRow(props: Props) {
-  const { title, about, start, icon, hue = "grey", value, end, selected, onPress } = props;
+  const { title, about, start, icon, hue = "grey", end, selected, onPress } = props;
   const { card, field, accent, onSurfaceVariant } = useTheme();
-  const big = useBigText();
-  const setTo = value && (
-    <Text variant="small" color={onSurfaceVariant} style={{ flexShrink: 1 }}>
-      {value}
-    </Text>
-  );
   const look: ViewStyle = {
     minHeight: 60,
     justifyContent: "center",
@@ -66,9 +61,7 @@ export function ListRow(props: Props) {
             {about}
           </Text>
         )}
-        {big && setTo}
       </Fill>
-      {!big && setTo}
       {selected === undefined ? (
         (end ?? <Icon name="chevron-right" />)
       ) : selected ? (

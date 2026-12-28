@@ -1,9 +1,10 @@
 import { router } from "expo-router";
-import { Pressable, View } from "react-native";
+import { View } from "react-native";
 import type { MistakeArea, Quote } from "../core/record";
 import { tr } from "../languages/tr";
 import { Card, Divider, Row } from "../ui/card";
 import { Icon, IconBadge } from "../ui/icon";
+import { Pressable } from "../ui/pressable";
 import { Text } from "../ui/text";
 import { useTheme } from "../ui/theme";
 import { isAnsweredInKnown, Line } from "./answer-card";

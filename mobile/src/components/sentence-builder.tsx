@@ -3,11 +3,12 @@ import { Animated, PanResponder, View, type ViewInstance } from "react-native";
 import { placeAt } from "../core/place-at";
 import { differences, sentenceTiles } from "../core/task";
 import { speak } from "../device/speech";
+import { showWord } from "../state/shown-word";
 import { Row } from "../ui/card";
 import { SpeakButton } from "../ui/icon";
 import { Text } from "../ui/text";
 import { raised, useTheme } from "../ui/theme";
-import { showWord, Words } from "./words";
+import { Words } from "./words";
 
 type Props = {
   tiles: string[];
@@ -236,6 +237,7 @@ function Tile({ ref, text, mark, locked, onTap, onDrop, onDrag }: TileProps) {
       }}
     >
       <Text
+        isSecret
         size={20}
         weight={800}
         color={red?.text}

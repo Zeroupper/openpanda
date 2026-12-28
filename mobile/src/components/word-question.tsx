@@ -73,7 +73,7 @@ export function WordQuestion({ prompt, onSubmit, isTyped = false, feedback }: Pr
         {tr("What is this in {0}?", language)}
       </Words>
       <Row gap={4} style={{ justifyContent: "center" }}>
-        <Question variant="word" center style={{ flexShrink: 1 }}>
+        <Question isSecret variant="word" center style={{ flexShrink: 1 }}>
           {prompt.question}
         </Question>
         {/* Only the language being learnt is spoken. */}

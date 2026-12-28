@@ -1,6 +1,7 @@
 import type { ComponentProps } from "react";
 import { Text as NativeText, TextInput, type TextProps } from "react-native";
 import { useApp } from "../state/app";
+import { useHold } from "./pressable";
 import { useTheme } from "./theme";
 
 /** Each weight is a font of its own. */
@@ -31,18 +32,24 @@ type Props = TextProps & {
   weight?: keyof typeof fonts;
   color?: string;
   center?: boolean;
+  /** Part of an exercise, where a translation would help too much. */
+  isSecret?: boolean;
 };
 
-/** Text at the size chosen in Settings, which replaces the phone's own. */
-export function Text({ variant = "body", size, weight, color, center, style, ...props }: Props) {
+/** Text at the size chosen in Settings, which replaces the phone's own. Holding
+ * what the app itself says translates it. */
+export function Text(props: Props) {
+  const { variant = "body", size, weight, color, center, isSecret, style, ...rest } = props;
   const { onSurface } = useTheme();
   const scale = useApp((s) => s.textScale);
   const font = variants[variant];
   const fontSize = (size ?? font.fontSize) * scale;
+  const hold = useHold(isSecret ? undefined : rest.children);
   return (
     <NativeText
       allowFontScaling={false}
-      {...props}
+      onLongPress={hold}
+      {...rest}
       style={[
         {
           fontFamily: fonts[weight ?? font.weight],

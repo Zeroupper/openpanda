@@ -138,8 +138,8 @@ function PartIntro({ part, number, plays, onPlay }: IntroProps) {
           </Card>
         ) : (
           <Card style={{ gap: 8 }}>
-            {part.passage_title !== "" && <Text variant="title">{part.passage_title}</Text>}
-            <Text variant="large">{part.passage}</Text>
+            {part.passage_title !== "" && <Text isSecret variant="title">{part.passage_title}</Text>}
+            <Text isSecret variant="large">{part.passage}</Text>
           </Card>
         ))}
     </View>
@@ -158,7 +158,7 @@ function Question({ question, number, isSpoken, answer, onAnswer }: QuestionProp
   const language = tr(useApp((s) => s.course).target.name);
   return (
     <Card>
-      <Text variant="label" style={{ marginBottom: 8 }}>
+      <Text isSecret variant="label" style={{ marginBottom: 8 }}>
         {number}. {question.prompt}
       </Text>
       {question.options.map((option) => (
