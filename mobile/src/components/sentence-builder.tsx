@@ -1,5 +1,6 @@
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useRef, useState, type Ref } from "react";
 import { Animated, PanResponder, View, type ViewInstance } from "react-native";
+import { placeAt } from "../core/place-at";
 import { differences, sentenceTiles } from "../core/task";
 import { speak } from "../device/speech";
 import { Row } from "../ui/card";
@@ -19,13 +20,30 @@ type Props = {
 };
 
 /** Word tiles to make a sentence from. Tap one to add or remove it, or hold it to
- * translate it. An added one is said, and can be dragged where it belongs. */
+ * translate it. An added one is said, and can be dragged to another place, also
+ * among the words that are left. */
 export function SentenceBuilder({ tiles, picked, onChange, answer }: Props) {
   const theme = useTheme();
+  const whole = useRef<ViewInstance>(null);
   const sentence = useRef<ViewInstance>(null);
-  const placed = useRef(new Map<number, ViewInstance>());
+  const rest = useRef<ViewInstance>(null);
+  const views = useRef(new Map<number, ViewInstance>());
+  /** All the tiles, in the order they have when they are not picked. */
+  const [order, setOrder] = useState(() => [...tiles.keys()]);
+  const unpicked = order.filter((tile) => !picked.includes(tile));
+  /** The line where a dragged tile would go. Animated, as a render would end the
+   * drag. */
+  const [caret] = useState(() => ({
+    left: new Animated.Value(0),
+    top: new Animated.Value(0),
+    height: new Animated.Value(0),
+  }));
 
   const without = (tile: number) => picked.filter((p) => p !== tile);
+  const keep = (tile: number) => (view: ViewInstance | null) => {
+    if (view) views.current.set(tile, view);
+    else views.current.delete(tile);
+  };
 
   const built = picked.map((i) => tiles[i]);
   const extra = answer && differences(built, answer).extra;
@@ -39,25 +57,45 @@ export function SentenceBuilder({ tiles, picked, onChange, answer }: Props) {
   built.forEach(take);
   const missed = new Set([...tiles.keys()].filter((i) => !picked.includes(i) && take(tiles[i])));
 
-  function drop(tile: number, x: number, y: number) {
-    const isUnder = (view: ViewInstance | null | undefined) => {
-      const r = view?.getBoundingClientRect();
-      return !!r && x >= r.left && x <= r.right && y >= r.top && y <= r.bottom;
-    };
-    const rest = without(tile);
-    if (!isUnder(sentence.current)) return onChange?.(rest);
-    const onto = picked.findIndex((p) => p !== tile && isUnder(placed.current.get(p)));
-    // Taking the index of the tile it lands on puts it after that one when
-    // moving forward, and before it otherwise.
-    rest.splice(onto < 0 ? rest.length : onto, 0, tile);
-    onChange?.(rest);
+  /** Where a tile dragged to a point belongs. */
+  function target(tile: number, { x, y }: Point) {
+    const inSentence = y <= sentence.current!.getBoundingClientRect().bottom;
+    const others = inSentence ? without(tile) : unpicked;
+    const boxes = others.map((other) => views.current.get(other)!.getBoundingClientRect());
+    return { inSentence, others, boxes, place: placeAt(boxes, x, y) };
+  }
+
+  function showCaret(tile: number, point: Point | null) {
+    if (!point) return caret.height.setValue(0);
+    const { inSentence, boxes, place } = target(tile, point);
+    const previous = boxes.at(place - 1);
+    const from = whole.current!.getBoundingClientRect();
+    const area = (inSentence ? sentence : rest).current!.getBoundingClientRect();
+    // Beside the word before it, unless the finger is already on the next row.
+    const isAfter = place > 0 && previous && (point.y <= previous.bottom || !boxes[place]);
+    const box = isAfter ? previous : boxes[place];
+    const left = isAfter ? previous.right + 2 : box ? box.left - 6 : area.left + 10;
+    caret.left.setValue(left - from.left);
+    caret.top.setValue((box?.top ?? area.top + 10) - from.top);
+    caret.height.setValue(box ? box.bottom - box.top : 48);
+  }
+
+  function drop(tile: number, point: Point) {
+    const { inSentence, others, place } = target(tile, point);
+    if (inSentence) return onChange?.([...others.slice(0, place), tile, ...others.slice(place)]);
+    const next = order.filter((other) => other !== tile);
+    next.splice(place < others.length ? next.indexOf(others[place]) : next.length, 0, tile);
+    setOrder(next);
+    onChange?.(without(tile));
   }
 
   return (
-    <View style={{ gap: 16 }}>
+    <View ref={whole} style={{ gap: 16 }}>
       <View
         ref={sentence}
         style={{
+          // A tile dragged out of it stays above the others.
+          zIndex: 1,
           minHeight: 120,
           padding: 8,
           borderWidth: 2,
@@ -70,69 +108,78 @@ export function SentenceBuilder({ tiles, picked, onChange, answer }: Props) {
         }}
       >
         {picked.map((tile, place) => (
-          <View
+          <Tile
             key={tile}
-            ref={(view) => {
-              if (view) placed.current.set(tile, view);
-              else placed.current.delete(tile);
+            ref={keep(tile)}
+            text={tiles[tile]}
+            mark={extra?.has(place) ? "extra" : undefined}
+            locked={!onChange}
+            onTap={() => onChange?.(without(tile))}
+            onDrag={(point) => showCaret(tile, point)}
+            onDrop={onChange && ((point) => drop(tile, point))}
+          />
+        ))}
+      </View>
+      <View ref={rest} style={{ flexDirection: "row", flexWrap: "wrap", gap: 8 }}>
+        {unpicked.map((tile) => (
+          <Tile
+            key={tile}
+            ref={keep(tile)}
+            text={tiles[tile]}
+            mark={missed.has(tile) ? "missed" : undefined}
+            locked={!onChange}
+            onTap={() => {
+              if (!onChange) return;
+              speak(tiles[tile]);
+              onChange([...picked, tile]);
             }}
-          >
-            <Tile
-              text={tiles[tile]}
-              mark={extra?.has(place) ? "extra" : undefined}
-              locked={!onChange}
-              onTap={() => onChange?.(without(tile))}
-              onDrop={onChange && ((x, y) => drop(tile, x, y))}
-            />
-          </View>
+          />
         ))}
       </View>
-      <View style={{ flexDirection: "row", flexWrap: "wrap", justifyContent: "center", gap: 8 }}>
-        {tiles.map((text, tile) => (
-          // A used tile keeps its place, so that the others do not jump.
-          <View
-            key={tile}
-            style={{ opacity: picked.includes(tile) ? 0 : 1 }}
-            pointerEvents={picked.includes(tile) ? "none" : "auto"}
-          >
-            <Tile
-              text={text}
-              mark={missed.has(tile) ? "missed" : undefined}
-              locked={!onChange}
-              onTap={() => {
-                if (!onChange) return;
-                speak(text);
-                onChange([...picked, tile]);
-              }}
-            />
-          </View>
-        ))}
-      </View>
+      <Animated.View
+        pointerEvents="none"
+        style={{
+          position: "absolute",
+          zIndex: 2,
+          width: 4,
+          borderRadius: 2,
+          backgroundColor: theme.primary,
+          ...caret,
+        }}
+      />
     </View>
   );
 }
+
+type Point = { x: number; y: number };
 
 const tapDistance = 8;
 const holdMs = 500;
 
 type TileProps = {
+  ref: Ref<ViewInstance>;
   text: string;
   /** `missed` should have been used, `extra` should not be where it is. */
   mark?: "missed" | "extra";
   locked: boolean;
   onTap: () => void;
   /** Without it the tile can't be dragged, and a swipe on it scrolls. */
-  onDrop?: (x: number, y: number) => void;
+  onDrop?: (point: Point) => void;
+  /** Where it is while it is dragged, and null once it is let go. */
+  onDrag?: (point: Point | null) => void;
 };
 
-function Tile({ text, mark, locked, onTap, onDrop }: TileProps) {
+function Tile({ ref, text, mark, locked, onTap, onDrop, onDrag }: TileProps) {
   const theme = useTheme();
   const [offset] = useState(() => new Animated.ValueXY());
+  const [lift] = useState(() => new Animated.Value(0));
   const hold = useRef<ReturnType<typeof setTimeout>>(undefined);
   const held = useRef(false);
   const letGo = () => {
     clearTimeout(hold.current);
     offset.setValue({ x: 0, y: 0 });
+    lift.setValue(0);
+    onDrag?.(null);
   };
   useEffect(() => () => clearTimeout(hold.current), []);
   const pan = PanResponder.create({
@@ -141,27 +188,32 @@ function Tile({ text, mark, locked, onTap, onDrop }: TileProps) {
     onShouldBlockNativeResponder: () => !!onDrop,
     onPanResponderGrant: () => {
       held.current = false;
+      if (onDrop) lift.setValue(1);
       hold.current = setTimeout(() => {
         held.current = true;
         letGo();
         showWord({ tokens: [text], index: 0 });
       }, holdMs);
     },
-    onPanResponderMove: (_, { dx, dy }) => {
-      if (Math.hypot(dx, dy) >= tapDistance) clearTimeout(hold.current);
-      if (onDrop && !held.current) offset.setValue({ x: dx, y: dy });
+    onPanResponderMove: (_, { dx, dy, moveX, moveY }) => {
+      const isDrag = Math.hypot(dx, dy) >= tapDistance;
+      if (isDrag) clearTimeout(hold.current);
+      if (!onDrop || held.current) return;
+      offset.setValue({ x: dx, y: dy });
+      onDrag?.(isDrag ? { x: moveX, y: moveY } : null);
     },
     onPanResponderRelease: (_, { dx, dy, moveX, moveY }) => {
       letGo();
       if (locked || held.current) return;
       if (Math.hypot(dx, dy) < tapDistance) onTap();
-      else onDrop?.(moveX, moveY);
+      else onDrop?.({ x: moveX, y: moveY });
     },
     onPanResponderTerminate: letGo,
   });
   const red = mark === "missed" ? theme.verdicts.wrong : undefined;
   return (
     <Animated.View
+      ref={ref}
       {...pan.panHandlers}
       accessible
       accessibilityRole="button"
@@ -170,7 +222,9 @@ function Tile({ text, mark, locked, onTap, onDrop }: TileProps) {
       onAccessibilityAction={onTap}
       style={{
         ...raised({ edge: red ? theme.hues.coral : theme.line }),
-        opacity: mark === "extra" ? 0.5 : 1,
+        zIndex: lift,
+        opacity:
+          mark === "extra" ? 0.5 : lift.interpolate({ inputRange: [0, 1], outputRange: [1, 0.7] }),
         minHeight: 48,
         justifyContent: "center",
         paddingHorizontal: 14,

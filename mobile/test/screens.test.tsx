@@ -9,6 +9,7 @@ import { answerTalk, markTalk } from "../src/ai/talk";
 import { SentenceBuilder } from "../src/components/sentence-builder";
 import { TaskRunner } from "../src/components/task-runner";
 import { promptFor } from "../src/core/prompt";
+import { placeAt } from "../src/core/place-at";
 import { grammarRoundSize, sentenceTiles, type Task } from "../src/core/task";
 import { reviewStates } from "../src/data/reviews";
 import { saveExam } from "../src/data/settings";
@@ -360,6 +361,22 @@ describe.each(courses.map((c) => c.id))("%s", (id) => {
     await act(async () => fireEvent(screen.getByText("day"), "accessibilityAction"));
     expect(speak).toHaveBeenLastCalledWith("day");
     expect(onChange).toHaveBeenCalledWith([1]);
+  });
+
+  test("a word in the sentence leaves no gap among the others", async () => {
+    await render(<SentenceBuilder tiles={["good", "day"]} picked={[1]} />);
+    expect(screen.getAllByText("day")).toHaveLength(1);
+  });
+
+  test("a dragged word goes between the words it is dropped at", () => {
+    const box = (left: number, top: number) => ({ left, top, right: left + 50, bottom: top + 48 });
+    const words = [box(0, 0), box(60, 0), box(0, 56)];
+    expect(placeAt([], 30, 30)).toBe(0);
+    expect(placeAt(words, 10, 20)).toBe(0);
+    expect(placeAt(words, 55, 20)).toBe(1);
+    expect(placeAt(words, 200, 20)).toBe(2);
+    expect(placeAt(words, 10, 70)).toBe(2);
+    expect(placeAt(words, 200, 200)).toBe(3);
   });
 
   test("an exam can be started, handed in and left", async () => {
