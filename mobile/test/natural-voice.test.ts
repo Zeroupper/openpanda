@@ -1,6 +1,12 @@
-import { sentences } from "../src/core/sentences";
+import { sentences, spokenParts } from "../src/core/sentences";
 import { courses, setCurrentCourse } from "../src/courses";
-import { deleteVoices, downloadVoices, setVoice, useVoices } from "../src/device/natural-voice";
+import {
+  deleteVoices,
+  downloadVoices,
+  prepareEveryVoice,
+  setVoice,
+  useVoices,
+} from "../src/device/natural-voice";
 import { prepare, speak, stopSpeaking } from "../src/device/speech";
 
 const mockSay = jest.fn<Promise<number>, [{ text: string; voice: number; language: string }, string]>();
@@ -84,6 +90,26 @@ test("a text is cut into sentences, very short ones go with the next", () => {
     "Jeg er 3.5 år.",
   ]);
   expect(sentences("hund")).toEqual(["hund"]);
+});
+
+test("a long first sentence starts with its first clause", () => {
+  expect(spokenParts("Hvis jeg havde mere tid, ville jeg lære at spille klaver. Og dig?")).toEqual([
+    "Hvis jeg havde mere tid,",
+    "ville jeg lære at spille klaver.",
+    "Og dig?",
+  ]);
+  expect(spokenParts("Ja, det vil jeg gerne.")).toEqual(["Ja, det vil jeg gerne."]);
+  expect(spokenParts("")).toEqual([]);
+});
+
+test("the sample is ready in every voice before one is picked", async () => {
+  prepareEveryVoice("Vi prøver stemmerne.", 0.9);
+  await settle();
+  const count = said().length;
+  setVoice(9);
+  speak("Vi prøver stemmerne.");
+  await settle();
+  expect(said()).toHaveLength(count);
 });
 
 test("the next sentence is made while one is said", async () => {

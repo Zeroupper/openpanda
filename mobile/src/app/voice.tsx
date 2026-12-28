@@ -9,12 +9,14 @@ import {
   downloadMb,
   downloadVoices,
   men,
+  names,
+  prepareEveryVoice,
   setVoice,
   useVoices,
   women,
   type Voice,
 } from "../device/natural-voice";
-import { speak, stopSpeaking } from "../device/speech";
+import { speak, speeds, stopSpeaking } from "../device/speech";
 import { tr } from "../languages/tr";
 import { Button } from "../ui/button";
 import { Card } from "../ui/card";
@@ -28,7 +30,7 @@ export const voiceName = (voice: Voice) =>
     ? tr("Your phone's voice")
     : voice === "mix"
       ? tr("A mix")
-      : tr("Voice {0}", voice);
+      : names[voice - 1];
 
 /** The same for every voice, to compare them. */
 const sample = () =>
@@ -39,6 +41,9 @@ const sample = () =>
 export default function VoiceScreen() {
   const { isDownloaded, tookMs } = useVoices();
   useEffect(() => stopSpeaking, []);
+  useEffect(() => {
+    if (isDownloaded) prepareEveryVoice(sample(), speeds.normal);
+  }, [isDownloaded]);
   return (
     <Screen
       top={

@@ -4,7 +4,7 @@ import { Directory, File, Paths } from "expo-file-system";
 import { create } from "zustand";
 import { currentCourse } from "../courses";
 import { appSetting, setAppSetting } from "../data/settings";
-import { sentences } from "../core/sentences";
+import { spokenParts } from "../core/sentences";
 
 type Line = { text: string; language: string; voice: number; speed: number };
 type Native = {
@@ -39,6 +39,19 @@ export const downloadMb = Math.round(totalSize / 1e6);
 /** Each speaks every language. */
 export const women = [1, 2, 3, 4, 5];
 export const men = [6, 7, 8, 9, 10];
+/** In the order of their numbers. */
+export const names = [
+  "Emma",
+  "Sofia",
+  "Clara",
+  "Nora",
+  "Luna",
+  "Oscar",
+  "Leo",
+  "Hugo",
+  "Felix",
+  "Max",
+];
 /** Those a speech recognizer understood best. */
 const mix = [2, 4, 5, 6, 7];
 
@@ -126,10 +139,9 @@ function voiceFor(text: string): number {
   return number;
 }
 
-function linesOf(text: string, speed: number): Line[] {
+function linesOf(text: string, speed: number, number = voiceFor(text)): Line[] {
   const language = currentCourse().target.locale.split("-")[0];
-  const voice = voiceFor(text) - 1;
-  return sentences(text).map((text) => ({ text, language, voice, speed }));
+  return spokenParts(text).map((text) => ({ text, language, voice: number - 1, speed }));
 }
 
 const cache = new Directory(Paths.cache, "speech");
@@ -171,6 +183,12 @@ function makeNext() {
 /** Makes these ready in the background, instead of what was still to be made. */
 export function prepareNatural(texts: { text: string; speed: number }[]) {
   ahead = texts.flatMap(({ text, speed }) => linesOf(text, speed));
+  makeNext();
+}
+
+/** The same text in every voice, to compare them. */
+export function prepareEveryVoice(text: string, speed: number) {
+  ahead = [...women, ...men].flatMap((number) => linesOf(text, speed, number));
   makeNext();
 }
 
