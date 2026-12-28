@@ -38,6 +38,7 @@ jest.mock("../src/device/celebration", () => ({ celebrate: () => () => {} }));
 jest.mock("../src/device/reminders", () => ({ scheduleReminders: async () => {} }));
 jest.mock("../src/device/push", () => ({ pushPhone: async () => ({ token: "", words: {} }), clearNotifications: async () => {} }));
 jest.mock("../src/device/speech", () => ({
+  prepare: jest.fn(),
   speak: jest.fn(),
   praise: jest.fn(),
   stopSpeaking: jest.fn(),

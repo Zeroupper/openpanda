@@ -560,5 +560,21 @@
   "{0} of {1} correct. Can you beat that?": "{0} de {1} correctas. ¿Puedes superarlo?",
   "It starts as soon as you are both here. Every right answer makes your panda jump forward!": "Empieza en cuanto estéis los dos aquí. ¡Con cada respuesta correcta tu panda salta hacia delante!",
   "All answered! {0} is still playing…": "¡Todo respondido! {0} sigue jugando…",
-  "All answered! Now it is up to {0}.": "¡Todo respondido! Ahora le toca a {0}."
+  "All answered! Now it is up to {0}.": "¡Todo respondido! Ahora le toca a {0}.",
+  "Voice": "Voz",
+  "Your phone's voice": "La voz de tu teléfono",
+  "A mix": "Una mezcla",
+  "Voice {0}": "Voz {0}",
+  "Natural voices, made on your phone. Every voice speaks every language in the app.": "Voces naturales, creadas en tu teléfono. Cada voz habla todos los idiomas de la app.",
+  "Another voice for every sentence": "Otra voz para cada frase",
+  "Women": "Mujeres",
+  "Men": "Hombres",
+  "The last one started after {0} s.": "La última empezó a los {0} s.",
+  "Delete the voices": "Borrar las voces",
+  "Delete the voices?": "¿Borrar las voces?",
+  "This frees {0} MB. You can download them again.": "Esto libera {0} MB. Puedes descargarlas otra vez.",
+  "Downloading… keep the app open.": "Descargando… deja la app abierta.",
+  "Download the voices ({0} MB)": "Descargar las voces ({0} MB)",
+  "The natural voices. © Supertone Inc., OpenRAIL-M licence, which also says what they must not be used for.": "Las voces naturales. © Supertone Inc., licencia OpenRAIL-M, que también dice para qué no se pueden usar.",
+  "Licence of the voices": "Licencia de las voces"
 }

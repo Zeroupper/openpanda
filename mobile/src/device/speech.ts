@@ -2,6 +2,7 @@ import * as Speech from "expo-speech";
 import { Platform } from "react-native";
 import { currentCourse } from "../courses";
 import { tr } from "../languages/tr";
+import { isNatural, prepareNatural, sayNatural, stopNatural } from "./natural-voice";
 
 /** 1 is the voice's own speed; the default is clear for learners. */
 export const speeds = { slow: 0.6, normal: 0.9, fast: 1.2 } as const;
@@ -33,7 +34,13 @@ export function speak(
   text: string,
   { rate = speeds.normal, onDone }: { rate?: number; onDone?: () => void } = {},
 ) {
-  Speech.stop();
+  stopSpeaking();
+  const sayWithPhone = (rest: string) => speakWithPhone(rest, rate, onDone);
+  if (isNatural()) sayNatural(text, rate, { onDone, onFail: sayWithPhone });
+  else sayWithPhone(text);
+}
+
+function speakWithPhone(text: string, rate: number, onDone?: () => void) {
   // On Android expo-speech takes "en" but not "en-US", and then uses the voice of
   // the phone's own language.
   const { locale } = currentCourse().target;
@@ -42,7 +49,19 @@ export function speak(
   Speech.speak(text, { language, ...(voice && { voice }), rate, onDone, onError: onDone });
 }
 
-export const stopSpeaking = () => void Speech.stop();
+export function stopSpeaking() {
+  stopNatural();
+  Speech.stop();
+}
+
+/** Gets what will probably be said soon ready, the first of it first. */
+export function prepare(texts: string[]) {
+  if (!isNatural()) return;
+  prepareNatural([
+    ...texts.map((text) => ({ text, speed: speeds.normal })),
+    { text: tr(nextPraise), speed: praiseSpeed },
+  ]);
+}
 
 const praises = [
   "Nice job!",
@@ -57,5 +76,12 @@ const praises = [
   "Brilliant!",
 ];
 
-export const praise = () =>
-  speak(tr(praises[Math.floor(Math.random() * praises.length)]), { rate: 1 });
+const praiseSpeed = 1;
+const anyPraise = () => praises[Math.floor(Math.random() * praises.length)];
+/** Known beforehand, so that it can be made beforehand. */
+let nextPraise = anyPraise();
+
+export function praise() {
+  speak(tr(nextPraise), { rate: praiseSpeed });
+  nextPraise = anyPraise();
+}

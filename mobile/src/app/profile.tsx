@@ -6,6 +6,7 @@ import { CourseSheet } from "../components/course-sheet";
 import { PickerSheet } from "../components/picker-sheet";
 import { setAppSetting } from "../data/settings";
 import { toast } from "../device/dialogs";
+import { hasNaturalVoices, useVoices } from "../device/natural-voice";
 import { pickProgress, saveProgress, shareProgress } from "../device/progress-file";
 import { tr } from "../languages/tr";
 import {
@@ -20,6 +21,7 @@ import { Group, ListRow } from "../ui/list";
 import { Screen } from "../ui/screen";
 import { Text } from "../ui/text";
 import { useTheme } from "../ui/theme";
+import { voiceName } from "./voice";
 
 export default function Profile() {
   const hasKey = useApp((s) => s.hasKey);
@@ -37,6 +39,7 @@ export default function Profile() {
       </Group>
       <Group title={tr("Learning")}>
         <CourseSetting />
+        {hasNaturalVoices && <VoiceSetting />}
         <SessionSetting />
         <ListRow
           icon="speed"
@@ -93,6 +96,19 @@ function CourseSetting() {
       />
       {open && <CourseSheet onClose={() => setOpen(false)} />}
     </>
+  );
+}
+
+function VoiceSetting() {
+  const voice = useVoices((s) => s.voice);
+  return (
+    <ListRow
+      icon="record-voice-over"
+      hue="purple"
+      title={tr("Voice")}
+      value={voiceName(voice)}
+      onPress={() => router.push("/voice")}
+    />
   );
 }
 

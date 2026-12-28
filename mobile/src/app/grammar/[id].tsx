@@ -1,7 +1,7 @@
 import { Stack, useLocalSearchParams } from "expo-router";
 import { useState } from "react";
 import { RoundResult } from "../../components/round-result";
-import { Rule } from "../../components/rule";
+import { Rules } from "../../components/rule";
 import { TaskEnd } from "../../components/task-end";
 import { TaskRunner } from "../../components/task-runner";
 import { isLearned, topics } from "../../core/answers";
@@ -28,9 +28,7 @@ export default function GrammarLessonScreen() {
       <Stack.Screen options={{ title: lesson.title }} />
       {step.is === "rule" ? (
         <Screen>
-          {lesson.sections.map((section) => (
-            <Rule key={section.heading} section={section} />
-          ))}
+          <Rules sections={lesson.sections} />
           <Bottom>
             <Button label={tr("Practise")} onPress={practise} />
           </Bottom>

@@ -12,6 +12,7 @@ import { UpdateSheet } from "../components/update-sheet";
 import { useLive } from "../components/use-live";
 import { WordSheet } from "../components/words";
 import { scheduleReminders } from "../device/reminders";
+import { prepare } from "../device/speech";
 import { useApp } from "../state/app";
 import { useHeaderStyle } from "../ui/navigation";
 import { useTheme } from "../ui/theme";
@@ -35,6 +36,7 @@ export default function App() {
 
   useEffect(() => {
     scheduleReminders();
+    prepare([]); // the first speech would wait for the voice to open
   }, [opened]);
 
   useFreshStart();

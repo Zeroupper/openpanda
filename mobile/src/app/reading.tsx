@@ -6,7 +6,7 @@ import { textTopics, TopicPicker } from "../components/topic-picker";
 import { useRequest } from "../components/use-request";
 import { showWord, Words } from "../components/words";
 import { wordIn, type Place } from "../core/translate";
-import { speak, stopSpeaking } from "../device/speech";
+import { prepare, speak, stopSpeaking } from "../device/speech";
 import { tr } from "../languages/tr";
 import { useApp } from "../state/app";
 import { Button } from "../ui/button";
@@ -20,6 +20,9 @@ export default function Reading() {
   const [round, setRound] = useState(0);
   const request = useRequest();
   useEffect(() => stopSpeaking, []);
+  useEffect(() => {
+    if (exercise) prepare([exercise.text]);
+  }, [exercise]);
 
   /** The glossary has the meaning it has in this text. */
   function show(place: Place) {

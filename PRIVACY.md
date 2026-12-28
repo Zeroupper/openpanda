@@ -52,6 +52,9 @@ once.
   your voice goes to the speech recognition of your phone, from Apple or Google.
   It may process the recording on its servers. OpenPanda does not keep
   recordings.
+- **Natural voices: Hugging Face.** Only if you download them in the profile. The
+  file comes from [Hugging Face](https://huggingface.co/privacy), which sees your IP
+  address. The voices then run on your phone: what they say is not sent anywhere.
 - **Notifications from friends: Expo, and Google or Apple.** Only with Friends and
   if you allow notifications. The notification, with the name of the friend,
   goes through [Expo](https://expo.dev/privacy) and then Google (Android) or

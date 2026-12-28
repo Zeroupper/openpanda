@@ -560,5 +560,21 @@
   "{0} of {1} correct. Can you beat that?": "{0} ud af {1} rigtige. Kan du slå det?",
   "It starts as soon as you are both here. Every right answer makes your panda jump forward!": "Det starter, så snart I begge er her. Hvert rigtigt svar får din panda til at hoppe frem!",
   "All answered! {0} is still playing…": "Alt er besvaret! {0} spiller stadig…",
-  "All answered! Now it is up to {0}.": "Alt er besvaret! Nu er det op til {0}."
+  "All answered! Now it is up to {0}.": "Alt er besvaret! Nu er det op til {0}.",
+  "Voice": "Stemme",
+  "Your phone's voice": "Telefonens egen stemme",
+  "A mix": "En blanding",
+  "Voice {0}": "Stemme {0}",
+  "Natural voices, made on your phone. Every voice speaks every language in the app.": "Naturlige stemmer, lavet på din telefon. Alle stemmer taler alle sprog i appen.",
+  "Another voice for every sentence": "En ny stemme til hver sætning",
+  "Women": "Kvinder",
+  "Men": "Mænd",
+  "The last one started after {0} s.": "Den sidste startede efter {0} sek.",
+  "Delete the voices": "Slet stemmerne",
+  "Delete the voices?": "Slet stemmerne?",
+  "This frees {0} MB. You can download them again.": "Det frigør {0} MB. Du kan hente dem igen.",
+  "Downloading… keep the app open.": "Henter… lad appen være åben.",
+  "Download the voices ({0} MB)": "Hent stemmerne ({0} MB)",
+  "The natural voices. © Supertone Inc., OpenRAIL-M licence, which also says what they must not be used for.": "De naturlige stemmer. © Supertone Inc., OpenRAIL-M-licens, som også siger, hvad de ikke må bruges til.",
+  "Licence of the voices": "Stemmernes licens"
 }

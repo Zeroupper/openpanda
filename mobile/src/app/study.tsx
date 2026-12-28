@@ -1,5 +1,5 @@
 import { Stack, useLocalSearchParams } from "expo-router";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { View } from "react-native";
 import { useConfirmLeave } from "../components/confirm";
 import { TaskEnd } from "../components/task-end";
@@ -10,7 +10,7 @@ import { promptFor } from "../core/prompt";
 import { cardKey, type Card as StudyCard } from "../core/session";
 import { answerCard, nextCard, startStudy, type Study } from "../core/study";
 import { missCounts } from "../data/reviews";
-import { praise, stopSpeaking } from "../device/speech";
+import { praise, prepare, stopSpeaking } from "../device/speech";
 import { tr } from "../languages/tr";
 import { logAnswer, useApp } from "../state/app";
 import { readCards, saveFirstTry } from "../state/cards";
@@ -53,6 +53,10 @@ function Round({ cards, isPractice, onAgain }: RoundProps) {
   const [before] = useState(() => useApp.getState().stats);
   const card = study.queue.at(0);
   useConfirmLeave(card !== undefined);
+  useEffect(() => {
+    const { book } = useApp.getState();
+    prepare(study.queue.slice(0, 3).map((c) => book.byId(c.wordId)!.target));
+  }, [study.queue]);
 
   if (!card) {
     const { missed } = study;

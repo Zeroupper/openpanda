@@ -13,7 +13,7 @@ import { topics } from "../core/answers";
 import { shuffle } from "../core/shuffle";
 import type { Word } from "../courses";
 import { missedWordIds } from "../data/reviews";
-import { speak, stopSpeaking } from "../device/speech";
+import { prepare, speak, stopSpeaking } from "../device/speech";
 import { tr } from "../languages/tr";
 import { logAnswer, useApp } from "../state/app";
 import { finishExercise } from "../state/exercise";
@@ -115,6 +115,10 @@ function Play({ play: { turns }, isReplay, onAgain }: PlayProps) {
   const [index, setIndex] = useState(0);
   const [failed, setFailed] = useState<ReadonlySet<number>>(new Set());
   useConfirmLeave(index < turns.length);
+  useEffect(() => {
+    const [now, next] = turns.slice(index, index + 2);
+    if (now) prepare([now.question, now.answer.join(" "), ...(next ? [next.question] : []), ...now.answer]);
+  }, [turns, index]);
 
   if (index === turns.length) {
     // A word is only ticked if every sentence with it was right first time.

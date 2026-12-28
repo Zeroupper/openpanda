@@ -1,5 +1,6 @@
 import { Stack } from "expo-router";
 import { Linking, View } from "react-native";
+import { hasNaturalVoices } from "../device/natural-voice";
 import { tr } from "../languages/tr";
 import { useApp } from "../state/app";
 import { Button } from "../ui/button";
@@ -7,6 +8,7 @@ import { Divider } from "../ui/card";
 import { Screen } from "../ui/screen";
 import { Text } from "../ui/text";
 
+const voiceLicence = "https://huggingface.co/Supertone/supertonic-3/blob/main/LICENSE";
 export const privacyPolicy = "https://github.com/Zeroupper/openpanda/blob/main/PRIVACY.md";
 
 export default function About() {
@@ -51,6 +53,21 @@ export default function About() {
         )}
       />
       <Source title="Text-to-speech" about={tr("Text-to-speech using the device speech engine.")} />
+      {hasNaturalVoices && (
+        <>
+          <Source
+            title="Supertonic 3"
+            about={tr(
+              "The natural voices. © Supertone Inc., OpenRAIL-M licence, which also says what they must not be used for.",
+            )}
+          />
+          <Button
+            kind="text"
+            label={tr("Licence of the voices")}
+            onPress={() => Linking.openURL(voiceLicence)}
+          />
+        </>
+      )}
       <Source
         title="OpenRouter"
         about={tr("AI writing feedback and text generation (with your own API key).")}

@@ -19,7 +19,7 @@ import { matchedWords, saidRight } from "../core/spoken";
 import { courseSetting, setCourseSetting } from "../data/settings";
 import { toast } from "../device/dialogs";
 import { playVerdict } from "../device/sounds";
-import { praise, speak, stopSpeaking } from "../device/speech";
+import { praise, prepare, speak, stopSpeaking } from "../device/speech";
 import { cannotListen } from "../device/microphone";
 import { tr } from "../languages/tr";
 import { logAnswer, useApp } from "../state/app";
@@ -54,12 +54,15 @@ export default function Speaking() {
 
   const { level } = progress;
   const pool = sentences.filter((s) => s.level === level);
-  const target = pool[progress[level] % pool.length].text;
+  const sentence = (at: number) => pool[at % pool.length].text;
+  const target = sentence(progress[level]);
+  const following = sentence(progress[level] + 1);
 
   const speech = useSpeech(target, judge);
   const { heard, listening, available } = speech;
 
   useEffect(() => stopSpeaking, []);
+  useEffect(() => prepare([target, following]), [target, following]);
 
   function saveProgress(next: typeof progress) {
     setProgress(next);

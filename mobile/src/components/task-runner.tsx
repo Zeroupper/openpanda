@@ -14,7 +14,7 @@ import {
   type WriteDownTask,
 } from "../core/task";
 import { wrongByEar, wrongByMeaning } from "../core/wrong-words";
-import { praise, speak, stopSpeaking } from "../device/speech";
+import { praise, prepare, speak, stopSpeaking } from "../device/speech";
 import { tr } from "../languages/tr";
 import { logAnswer, useApp } from "../state/app";
 import { saveFirstTry } from "../state/cards";
@@ -52,6 +52,11 @@ type Props = {
   onDone: (right: Task[]) => void;
 };
 
+function spokenIn(task: Task): string[] {
+  if (task.kind === "choice") return [];
+  return [task.kind === "word" ? task.prompt.word.target : task.sentence];
+}
+
 /** Asks the tasks one at a time and logs every answer. One that goes wrong
  * comes back once at the end. */
 export function TaskRunner(props: Props) {
@@ -69,6 +74,11 @@ export function TaskRunner(props: Props) {
   const left = useRef(-1);
 
   useEffect(() => stopSpeaking, []);
+  useEffect(() => {
+    const [now, ...soon] = queue.slice(index, index + 3);
+    const tiles = now.kind === "build" ? sentenceTiles(now.sentence) : [];
+    prepare([now, ...soon].flatMap(spokenIn).concat(tiles));
+  }, [queue, index]);
 
   function answer({ grade, note = "", ...given }: Result) {
     if (answered.current === index) return;

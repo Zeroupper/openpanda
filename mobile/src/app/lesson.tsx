@@ -4,7 +4,7 @@ import { ActivityIndicator } from "react-native";
 import { patternLesson, type PatternLesson } from "../ai/pattern-lesson";
 import { AnswerCard } from "../components/answer-card";
 import { RoundResult } from "../components/round-result";
-import { Rule } from "../components/rule";
+import { Rules } from "../components/rule";
 import { skillHues, skillIcons } from "../components/skills";
 import { TaskEnd } from "../components/task-end";
 import { TaskRunner } from "../components/task-runner";
@@ -161,9 +161,7 @@ function PartOpening({ part, onPractise }: { part: LessonPart; onPractise: () =>
   return (
     <>
       <Words variant="large">{part.about}</Words>
-      {part.rules.map((section) => (
-        <Rule key={section.heading} section={section} />
-      ))}
+      <Rules sections={part.rules} />
       {part.rules.length > 0 && <Text variant="title">{tr("What went wrong")}</Text>}
       {part.points.map(({ miss, reason }) => (
         <AnswerCard key={miss.topic + miss.item + miss.at} answer={miss} note={reason} />

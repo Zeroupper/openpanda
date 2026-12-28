@@ -1,0 +1,38 @@
+plugins {
+  id 'com.android.library'
+  id 'expo-module-gradle-plugin'
+}
+
+group = 'openpanda'
+version = '1.0.0'
+
+expoModule {
+  v2 true
+}
+
+android {
+  namespace "expo.modules.naturalvoice"
+  defaultConfig {
+    consumerProguardFiles 'consumer-rules.pro'
+  }
+}
+
+// sherpa-onnx is only published as a file of its GitHub releases.
+rootProject.allprojects {
+  repositories {
+    exclusiveContent {
+      forRepository {
+        ivy {
+          url 'https://github.com/k2-fsa/sherpa-onnx/releases/download'
+          patternLayout { artifact 'v[revision]/[module]-[revision].[ext]' }
+          metadataSources { artifact() }
+        }
+      }
+      filter { includeGroup 'k2-fsa' }
+    }
+  }
+}
+
+dependencies {
+  implementation 'k2-fsa:sherpa-onnx-static-link-onnxruntime:2.0.4@aar'
+}

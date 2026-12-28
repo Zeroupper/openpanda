@@ -25,7 +25,7 @@ jest.mock("lottie-react-native", () => () => null);
 jest.mock("../src/device/celebration", () => ({ celebrate: () => () => {} }));
 jest.mock("../src/device/reminders", () => ({ scheduleReminders: async () => {} }));
 jest.mock("../src/device/push", () => ({ pushPhone: async () => ({ token: "", words: {} }), clearNotifications: async () => {} }));
-jest.mock("../src/device/speech", () => ({ speak: () => {}, praise: () => {}, stopSpeaking: () => {} }));
+jest.mock("../src/device/speech", () => ({ speak: () => {}, prepare: () => {}, praise: () => {}, stopSpeaking: () => {} }));
 jest.mock("../src/device/microphone", () => ({ canListen: async () => false, micWorks: () => false }));
 jest.mock("../src/device/sounds", () => ({ playSound: () => {}, playVerdict: () => {} }));
 jest.mock("expo-secure-store", () => {
