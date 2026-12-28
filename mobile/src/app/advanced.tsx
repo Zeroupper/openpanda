@@ -1,8 +1,7 @@
-import { router, Stack } from "expo-router";
+import { Stack } from "expo-router";
 import { useState } from "react";
 import { aiModel, defaultModel, setAppSetting } from "../data/settings";
 import { tr } from "../languages/tr";
-import { Group, ListRow } from "../ui/list";
 import { Screen } from "../ui/screen";
 import { Input, Text } from "../ui/text";
 
@@ -21,14 +20,6 @@ export default function Advanced() {
         size={16}
       />
       <Text variant="small">{tr("e.g. {0}", defaultModel)}</Text>
-      <Group>
-        <ListRow
-          icon="local-fire-department"
-          hue="orange"
-          title={tr("View streak screen")}
-          onPress={() => router.push("/streak")}
-        />
-      </Group>
     </Screen>
   );
 }
