@@ -1,6 +1,8 @@
 import { ExpoSpeechRecognitionModule as recognizer } from "expo-speech-recognition";
 import { Platform } from "react-native";
+import { spokenWords } from "../core/spoken";
 import { tr } from "../languages/tr";
+import { usePause } from "./pause";
 
 let isRefused = false;
 
@@ -35,8 +37,12 @@ export const cannotListen = () =>
         "Speech recognition is unavailable. Allow microphone access and install Google speech recognition.",
       );
 
+/** The recognizer ends by itself too, at a moment that cannot be shown. */
+const recognizerWaitsMs = 1500;
+
 type Options = {
-  /** Android only. By default give learners time to find the next word. */
+  /** The silence that ends it, once something was heard. By default learners get
+   * time to find the next word. */
   pauseMs?: number;
   /** What may well be said. Without it a word as short as "a" is often heard as
    * nothing at all. */
@@ -53,6 +59,24 @@ export function listen(locale: string, { expected, onHeard, onEnd, pauseMs = 250
   let started = false;
   let startedAt = 0;
   let error: string | undefined;
+  let latest = "";
+  let isStopping = false;
+  let timer: ReturnType<typeof setTimeout> | undefined;
+  const endPause = () => {
+    clearTimeout(timer);
+    usePause.setState({ pause: undefined });
+  };
+  const startPause = () => {
+    clearTimeout(timer);
+    timer = setTimeout(stop, pauseMs);
+    usePause.setState({ pause: { ms: pauseMs } });
+  };
+  function stop() {
+    if (isStopping) return;
+    isStopping = true;
+    endPause();
+    recognizer.stop();
+  }
   const subscriptions = [
     recognizer.addListener("start", () => {
       started = true;
@@ -65,7 +89,11 @@ export function listen(locale: string, { expected, onHeard, onEnd, pauseMs = 250
       const end = last && last.endTimeMillis > last.startTimeMillis
         ? startedAt + last.endTimeMillis
         : undefined;
-      if (guesses.length > 0) onHeard(guesses, end);
+      if (guesses.length === 0) return;
+      const words = spokenWords(guesses[0]).join(" ");
+      if (words !== latest && !isStopping) startPause();
+      latest = words;
+      onHeard(guesses, end);
     }),
     recognizer.addListener("error", (e) => {
       // Saying nothing is not a fault, and "aborted" is the previous round.
@@ -78,7 +106,10 @@ export function listen(locale: string, { expected, onHeard, onEnd, pauseMs = 250
       onEnd(error);
     }),
   ];
-  const release = () => subscriptions.forEach((s) => s.remove());
+  const release = () => {
+    endPause();
+    subscriptions.forEach((s) => s.remove());
+  };
   recognizer.start({
     lang: locale,
     interimResults: true,
@@ -91,13 +122,13 @@ export function listen(locale: string, { expected, onHeard, onEnd, pauseMs = 250
       mode: "default",
     },
     androidIntentOptions: {
-      EXTRA_SPEECH_INPUT_COMPLETE_SILENCE_LENGTH_MILLIS: pauseMs,
-      EXTRA_SPEECH_INPUT_POSSIBLY_COMPLETE_SILENCE_LENGTH_MILLIS: pauseMs,
+      EXTRA_SPEECH_INPUT_COMPLETE_SILENCE_LENGTH_MILLIS: pauseMs + recognizerWaitsMs,
+      EXTRA_SPEECH_INPUT_POSSIBLY_COMPLETE_SILENCE_LENGTH_MILLIS: pauseMs + recognizerWaitsMs,
     },
   });
   return {
     /** Ends early, keeping what was said. */
-    stop: () => recognizer.stop(),
+    stop,
     /** Ends without another word to the handlers. */
     cancel: () => {
       release();

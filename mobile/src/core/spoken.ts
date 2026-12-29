@@ -1,5 +1,5 @@
 /** Without case and punctuation. */
-const spokenWords = (text: string): string[] =>
+export const spokenWords = (text: string): string[] =>
   text
     .toLowerCase()
     .replace(/’/g, "'")
