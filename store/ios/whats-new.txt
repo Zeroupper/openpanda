@@ -1,6 +1,5 @@
 - New courses: Italian and German
 - Friends: add friends and challenge them to a race
-- Natural voices you can download and choose from
 - Grammar rounds of 20 tasks, now up to C1
 - Hold any word or menu text to translate it
 - A ring around the microphone shows when it is about to stop listening
