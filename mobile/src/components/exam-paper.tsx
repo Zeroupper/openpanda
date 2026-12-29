@@ -14,6 +14,7 @@ import { useTheme } from "../ui/theme";
 import { sectionLabel } from "./exam-result";
 import { MicButton } from "./mic-button";
 import { maxPlays, Recording } from "./recording";
+import { useShuffled } from "./use-shuffled";
 import { useSpeech } from "./use-speech";
 import { Words } from "./words";
 
@@ -156,12 +157,13 @@ type QuestionProps = {
 
 function Question({ question, number, isSpoken, answer, onAnswer }: QuestionProps) {
   const language = tr(useApp((s) => s.course).target.name);
+  const shuffled = useShuffled(question.options);
   return (
     <Card>
       <Text isSecret variant="label" style={{ marginBottom: 8 }}>
         {number}. {question.prompt}
       </Text>
-      {question.options.map((option) => (
+      {shuffled.map(({ option }) => (
         <Radio
           key={option}
           label={option}

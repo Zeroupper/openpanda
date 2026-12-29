@@ -1,6 +1,6 @@
 import type { Word } from "../courses";
 import { addDays, dayOf } from "./days";
-import { levels, type Level } from "./level";
+import { grammarLevels, type GrammarLevel } from "./level";
 import type { ReviewState } from "./srs";
 
 export const wordsPerHeart = 50;
@@ -31,7 +31,7 @@ export type Stats = {
   /** When each word was first right. */
   learnedAt: number[];
   levels: {
-    level: Level;
+    level: GrammarLevel;
     words: number;
     learned: number;
     mastered: number;
@@ -57,7 +57,7 @@ export function computeStats(h: History, now: number): Stats {
   for (const s of h.states) {
     repetitions.set(s.wordId, Math.min(s.repetitions, repetitions.get(s.wordId) ?? Infinity));
   }
-  const perLevel = levels.map((level) => {
+  const perLevel = grammarLevels.map((level) => {
     const words = h.words.filter((w) => w.level === level);
     const counts = words.map((w) => count.get(w.id) ?? 0);
     const strength = { weak: 0, growing: 0, strong: 0 };

@@ -12,7 +12,7 @@ describe.each(courses.map((c) => [c.id, c] as const))("%s course", (_, course) =
   test("words are complete, and their ids unique", () => {
     expect(new Set(vocabulary.map((w) => w.id)).size).toBe(vocabulary.length);
     expect(
-      vocabulary.filter((w) => !w.target || !w.known[0] || !levels.includes(w.level)),
+      vocabulary.filter((w) => !w.target || !w.known[0] || !grammarLevels.includes(w.level)),
     ).toEqual([]);
   });
 

@@ -1,6 +1,6 @@
 import { router } from "expo-router";
 import type { Grade } from "../core/check-answer";
-import { levels, type Level } from "../core/level";
+import { grammarLevels, type GrammarLevel } from "../core/level";
 import { topics } from "../core/answers";
 import { promptFor } from "../core/prompt";
 import { shuffle } from "../core/shuffle";
@@ -20,10 +20,16 @@ const directions = {
 } satisfies Record<string, Direction[]>;
 
 /** Which cards to practise, remembered between sessions. */
-export type CardChoice = { answerIn: keyof typeof directions; levels: Level[] };
+export type CardChoice = { answerIn: keyof typeof directions; levels: GrammarLevel[] };
 
 export const defaultSessionSize = 20;
 export const sessionSize = () => Number(appSetting("session_size")) || defaultSessionSize;
+
+/** The levels the course has words for. */
+export const wordLevels = () => {
+  const { words } = useApp.getState().book;
+  return grammarLevels.filter((level) => words.some((w) => w.level === level));
+};
 
 export function cardChoice(): CardChoice {
   const { db, level } = useApp.getState();
@@ -31,7 +37,7 @@ export function cardChoice(): CardChoice {
   const chosen = courseSetting(db, "card_levels")?.split(",");
   return {
     answerIn: answerIn === "toTarget" || answerIn === "toKnown" ? answerIn : "mixed",
-    levels: chosen ? levels.filter((l) => chosen.includes(l)) : [level],
+    levels: chosen ? wordLevels().filter((l) => chosen.includes(l)) : [level],
   };
 }
 
@@ -92,7 +98,7 @@ export function wordChoice(card: Card): ChoiceTask {
   )
     .slice(0, 2)
     .map((w) => promptOf({ wordId: w.id, direction: card.direction }).answer);
-  const options = shuffle([answer, ...others]);
+  const options = [answer, ...others];
   return {
     kind: "choice",
     topic: topics.word + cardKey(card),
@@ -100,7 +106,7 @@ export function wordChoice(card: Card): ChoiceTask {
     word,
     question,
     options,
-    correctIndex: options.indexOf(answer),
+    correctIndex: 0,
     explanation: `${question} = ${answer}`,
   };
 }

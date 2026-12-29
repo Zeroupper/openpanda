@@ -7,10 +7,11 @@ import {
   saveCardChoice,
   sessionCards,
   startCards,
+  wordLevels,
   type CardChoice,
 } from "../state/cards";
 import { Button } from "../ui/button";
-import { Chips, levelOptions } from "../ui/choice";
+import { Chips } from "../ui/choice";
 import { Bottom, Screen } from "../ui/screen";
 import { Text } from "../ui/text";
 
@@ -49,7 +50,7 @@ export default function Vocabulary() {
         {tr("Level")}
       </Text>
       <Chips
-        options={levelOptions}
+        options={wordLevels().map((value) => ({ value, label: value.toUpperCase() }))}
         selected={choice.levels}
         onPress={(level) => {
           const rest = choice.levels.filter((l) => l !== level);

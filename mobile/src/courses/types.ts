@@ -1,4 +1,4 @@
-import type { Level } from "../core/level";
+import type { GrammarLevel, Level } from "../core/level";
 import type { Language } from "../languages";
 
 export type Word = {
@@ -10,7 +10,7 @@ export type Word = {
   forms?: string[];
   /** What it means; the first is the one asked. */
   known: string[];
-  level: Level;
+  level: GrammarLevel;
   pos?: string;
 };
 

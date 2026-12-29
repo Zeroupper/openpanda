@@ -6,6 +6,7 @@ import { Pressable } from "../ui/pressable";
 import { Text } from "../ui/text";
 import { raised, useTheme } from "../ui/theme";
 import { Flag } from "./flags";
+import { useShuffled } from "./use-shuffled";
 import { Words } from "./words";
 
 type Props = {
@@ -31,6 +32,7 @@ export function ChoiceQuestion(props: Props) {
   const { question, options, correctIndex, chosen, onChoose } = props;
   const { isWord, language, isSpoken, isSecret } = props;
   const theme = useTheme();
+  const shuffled = useShuffled(options);
   const answered = chosen !== undefined;
   const Question = isSecret && !answered ? Text : Words;
   return (
@@ -47,7 +49,7 @@ export function ChoiceQuestion(props: Props) {
         </Question>
         {isSpoken && <SpeakButton text={question} size={32} />}
       </Row>
-      {options.map((option, i) => {
+      {shuffled.map(({ option, index: i }) => {
         const verdict =
           answered && i === correctIndex ? "correct" : answered && i === chosen ? "wrong" : null;
         const tint = verdict && theme.verdicts[verdict];
