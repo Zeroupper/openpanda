@@ -14,13 +14,19 @@ import { names, teacher } from "./names";
 import type { Scene } from "./role-play";
 
 /** Without a scene it takes one from the life of the learner. */
-export async function startTalk(level: Level, learner: string, scene?: Scene): Promise<Talk> {
+export async function startTalk(
+  level: Level,
+  learner: string,
+  scene?: Scene,
+  signal?: AbortSignal,
+): Promise<Talk> {
   const { target, known } = names();
   const about = scene
     ? `You play ${scene.aiRole}. The student's goal: "${scene.goal}"`
     : `Choose one concrete everyday situation with two people that fits what the student learns for, and play the other person. For example a waiter who comes to take the order, a receptionist at a hotel, a new colleague, a neighbour. Pick a different one each time.`;
   return chat<Talk>({
     name: "talk",
+    signal,
     system: `${teacher()} You set up a spoken conversation of at most ${talkSeconds / 60} minutes with a student at CEFR ${level.toUpperCase()} level. ${about}
 - "title": 2-4 ${target} words.
 - "situation": 1-2 short sentences in ${known}, said to the student: where they are, who is talking to them, and what they want, concretely enough to answer from (where to, for how many, on which day).
@@ -44,6 +50,7 @@ export async function answerTalk(
   lines: TalkLine[],
   level: Level,
   secondsLeft: number,
+  signal?: AbortSignal,
 ): Promise<Reply> {
   const { target } = names();
   const isEarly = talkSeconds - secondsLeft < minTalkSeconds;
@@ -59,6 +66,7 @@ export async function answerTalk(
       }`;
   const reply = await chat<Reply>({
     name: "talk_reply",
+    signal,
     system: `You are in a spoken conversation with someone who is learning ${target}. ${role}
 Stay in this role. "say" is your next line in ${target}. ${lead} One or two short sentences, natural spoken language, no lists, no emoji, no stage directions. They are at about CEFR ${level.toUpperCase()} level: speak a little more simply when they struggle, and more richly when they do well.
 Never correct them, teach, praise their language or translate. Their words come from a speech recognizer, so a word can be wrong: go by what they most likely meant. If you really cannot tell, ask again the way this person would. If they speak another language or ask for help, stay in the role and say it again in easier ${target}.
@@ -80,10 +88,12 @@ export async function markTalk(
   { situation }: Talk,
   lines: TalkLine[],
   learner: string,
+  signal?: AbortSignal,
 ): Promise<TalkMarks> {
   const { target, known, teaching } = names();
   const marks = await chat<RawMarks>({
     name: "talk_marks",
+    signal,
     system: `${teacher()} You mark a conversation the student had out loud. Judge only the STUDENT lines, as an experienced CEFR speaking examiner.
 You read what a speech recognizer wrote down. So punctuation, capitals and spelling are never mistakes, a single word that makes no sense was probably misheard, and you cannot hear pronunciation or pauses: say nothing about them. Short answers are normal in a conversation and are no mistake.
 What each level means:

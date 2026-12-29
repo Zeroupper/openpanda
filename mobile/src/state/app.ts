@@ -2,17 +2,19 @@ import type { SQLiteDatabase } from "expo-sqlite";
 import { PixelRatio } from "react-native";
 import { create } from "zustand";
 import { topics, type Answer } from "../core/answers";
+import { dayOf } from "../core/days";
+import type { ReviewState } from "../core/srs";
 import { levels, type Level } from "../core/level";
 import { plainLook, readLook, scarfLook, writeLook, type Look } from "../core/look";
 import { scarfWords } from "../core/mascot";
 import { computeStats, type Stats } from "../core/stats";
 import { wordBook, type WordBook } from "../core/word-book";
 import { courses, setCurrentCourse, type Course, type GrammarLesson } from "../courses";
-import { recentAnswers, saveAnswer, saveFixed } from "../data/answers";
+import { answerHistory, saveAnswer, saveFixed } from "../data/answers";
 import { setMenusInTarget } from "../languages/tr";
 import { deleteApiKey, loadApiKey, saveApiKey } from "../data/api-key";
 import { database, restore } from "../data/database";
-import { correctAnswers, reviewStates, reviewTimes } from "../data/reviews";
+import { correctAnswers, reviewStates, reviewsSince } from "../data/reviews";
 import {
   appSetting,
   courseSetting,
@@ -32,8 +34,13 @@ type App = {
   menusInTarget: boolean;
   book: WordBook;
   grammar: GrammarLesson[];
-  /** Recent ones, oldest first. */
+  /** The last two weeks at open, plus answers given since. */
   answers: Answer[];
+  earlier: () => Answer[];
+  /** Null after a card changed, until progress is refreshed. */
+  reviews: ReviewState[] | null;
+  progressDay: number;
+  nextDue: number;
   stats: Stats;
   finishedLessons: ReadonlySet<string>;
   level: Level;
@@ -46,17 +53,27 @@ type App = {
 };
 
 function progress(db: SQLiteDatabase, book: WordBook) {
+  const now = Date.now();
+  const progressDay = dayOf(now);
+  const reviews = reviewStates(db);
+  let nextDue = Infinity;
+  for (const { dueAt } of reviews) {
+    if (dueAt !== null && dueAt > now) nextDue = Math.min(nextDue, dueAt);
+  }
   return {
+    reviews,
+    progressDay,
+    nextDue,
     finishedLessons: finishedLessons(db),
     stats: computeStats(
       {
         words: book.words,
-        states: reviewStates(db),
+        states: reviews,
         correct: correctAnswers(db),
-        reviewTimes: reviewTimes(db),
+        reviewsToday: reviewsSince(db, progressDay),
         exerciseTimes: exerciseTimes(db),
       },
-      Date.now(),
+      now,
     ),
   };
 }
@@ -68,14 +85,15 @@ function load(course: Course) {
   setMenusInTarget(menusInTarget);
   const { vocabulary, grammar } = course.content();
   const book = wordBook(vocabulary, course);
+  const level = courseSetting(db, "level");
   return {
     course,
     db,
     menusInTarget,
     book,
     grammar,
-    answers: recentAnswers(db, book),
-    level: levels.find((l) => l === courseSetting(db, "level")) ?? "a1",
+    ...answerHistory(db, book),
+    level: levels.find((l) => l === level) ?? "a1",
     ...progress(db, book),
   };
 }
@@ -115,6 +133,19 @@ export function restoreProgress(course: Course, file: Uint8Array) {
 
 export const refreshProgress = () => useApp.setState((s) => progress(s.db, s.book));
 
+/** Also covers leaving an exercise halfway through and cards due later today. */
+export function refreshIfNeeded() {
+  const { reviews, progressDay, nextDue } = useApp.getState();
+  const now = Date.now();
+  if (!reviews || progressDay !== dayOf(now) || now >= nextDue) refreshProgress();
+}
+
+/** Lessons and detailed progress need the full six months. */
+export function allAnswers() {
+  const { answers, earlier } = useApp.getState();
+  return earlier().concat(answers);
+}
+
 /** Keeps an answer, for the lessons and the weekly score. */
 export function logAnswer(a: Omit<Answer, "at" | "item" | "note"> & Partial<Answer>) {
   const answer: Answer = { item: "", note: "", at: Date.now(), ...a };
@@ -125,13 +156,16 @@ export function logAnswer(a: Omit<Answer, "at" | "item" | "note"> & Partial<Answ
 /** Marks mistakes as learned from. Words are left out: they have their own
  * schedule, and have to be remembered one by one. */
 export function fixMistakes(which: (a: Answer) => boolean) {
-  const { db, answers } = useApp.getState();
+  const { db, answers, earlier } = useApp.getState();
   const fixedAt = Date.now();
   const fixed = new Set(
-    answers.filter((a) => !a.right && !a.fixedAt && !a.topic.startsWith(topics.word) && which(a)),
+    allAnswers().filter((a) => !a.right && !a.fixedAt && !a.topic.startsWith(topics.word) && which(a)),
   );
+  if (!fixed.size) return;
   db.withTransactionSync(() => fixed.forEach((a) => saveFixed(db, a, fixedAt)));
-  useApp.setState({ answers: answers.map((a) => (fixed.has(a) ? { ...a, fixedAt } : a)) });
+  const mark = (a: Answer) => (fixed.has(a) ? { ...a, fixedAt } : a);
+  const older = earlier().map(mark);
+  useApp.setState({ answers: answers.map(mark), earlier: () => older });
 }
 
 export function setLevel(level: Level) {

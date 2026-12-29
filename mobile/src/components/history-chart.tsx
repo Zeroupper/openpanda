@@ -5,7 +5,7 @@ import { dayOf } from "../core/days";
 import { history, ticks } from "../core/history";
 import { shortDate } from "../core/lesson";
 import { tr } from "../languages/tr";
-import { useApp } from "../state/app";
+import { allAnswers, useApp } from "../state/app";
 import { Row } from "../ui/card";
 import { fonts, Text } from "../ui/text";
 import { useTheme } from "../ui/theme";
@@ -19,7 +19,7 @@ const margin = 10;
 export function HistoryChart() {
   const theme = useTheme();
   const learnedAt = useApp((s) => s.stats.learnedAt);
-  const answers = useApp((s) => s.answers);
+  const [answers] = useState(allAnswers);
   const textScale = useApp((s) => s.textScale);
   const [width, setWidth] = useState(0);
   const [picked, setPicked] = useState<number>();

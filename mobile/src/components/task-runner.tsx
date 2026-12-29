@@ -42,6 +42,8 @@ type Result = { grade: Grade; question: string; given: string; correct: string; 
 type Props = {
   skill: Skill;
   tasks: Task[];
+  /** Same task objects, so first-try scores survive leaving a lesson. */
+  resume?: { queue: Task[]; index: number; right: Task[] };
   /** The answers are known, so nothing counts as a first try. */
   isReplay?: boolean;
   /** To see what the learner knows: they can pass, and nothing comes back. */
@@ -63,9 +65,9 @@ function spokenIn(task: Task): string[] {
  * comes back once at the end. */
 export function TaskRunner(props: Props) {
   const { skill, tasks, isReplay = false, isTest = false, top, onAnswered, onDone } = props;
-  const [queue, setQueue] = useState(tasks);
-  const [right, setRight] = useState<Task[]>([]);
-  const [index, setIndex] = useState(0);
+  const [queue, setQueue] = useState(props.resume?.queue ?? tasks);
+  const [right, setRight] = useState<Task[]>(props.resume?.right ?? []);
+  const [index, setIndex] = useState(props.resume?.index ?? 0);
   const [result, setResult] = useState<Result | null>(null);
   const task = queue[index];
   const isRepeat = index >= tasks.length;

@@ -12,26 +12,30 @@ export function errorMessage(e: unknown): string {
 export function useRequest() {
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string>();
-  const gone = useRef(false);
-  useEffect(() => {
-    gone.current = false;
-    return () => {
-      gone.current = true;
-    };
-  }, []);
+  const active = useRef<AbortController | null>(null);
+  useEffect(() => () => active.current?.abort(), []);
 
-  /** `onDone` is skipped when the learner has left the screen meanwhile. */
-  async function run<T>(request: () => Promise<T>, onDone: (result: T) => void) {
+  function cancel() {
+    active.current?.abort();
+    setBusy(false);
+  }
+
+  /** A late answer must not replace another request or a local exercise. */
+  async function run<T>(request: (signal: AbortSignal) => Promise<T>, onDone: (result: T) => void) {
+    active.current?.abort();
+    const controller = new AbortController();
+    active.current = controller;
+    const { signal } = controller;
     setBusy(true);
     setError(undefined);
     try {
-      const result = await request();
-      if (!gone.current) onDone(result);
+      const result = await request(signal);
+      if (!signal.aborted) onDone(result);
     } catch (e) {
-      setError(errorMessage(e));
+      if (!signal.aborted) setError(errorMessage(e));
     } finally {
-      setBusy(false);
+      if (!signal.aborted) setBusy(false);
     }
   }
-  return { busy, error, run };
+  return { busy, error, run, cancel };
 }

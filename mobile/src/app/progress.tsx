@@ -12,7 +12,7 @@ import { dayOf } from "../core/days";
 import { shortDate } from "../core/lesson";
 import { firstTryScore } from "../core/weak-spots";
 import { tr } from "../languages/tr";
-import { useApp } from "../state/app";
+import { allAnswers, useApp } from "../state/app";
 import { Card, Fill, Row } from "../ui/card";
 import { Chips } from "../ui/choice";
 import { Icon } from "../ui/icon";
@@ -22,9 +22,7 @@ import { Text } from "../ui/text";
 /** The words, the score of the week, then every wrong answer, newest first. */
 export default function Progress() {
   const insets = useSafeAreaInsets();
-  const wrong = useApp((s) => s.answers)
-    .filter((a) => !a.right)
-    .reverse();
+  const [wrong] = useState(() => allAnswers().filter((a) => !a.right).reverse());
   const skills = [...new Set(wrong.map((a) => a.skill))];
   const [only, setOnly] = useState<Skill | null>(null);
   const shown = only ? wrong.filter((a) => a.skill === only) : wrong;

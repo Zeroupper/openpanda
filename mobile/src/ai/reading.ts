@@ -17,10 +17,15 @@ export type ReadingExercise = {
 
 const words: Record<Level, string> = { a1: "60-90", a2: "100-140", b1: "150-200" };
 
-export async function readingExercise(topic: string, level: Level): Promise<ReadingExercise> {
+export async function readingExercise(
+  topic: string,
+  level: Level,
+  signal?: AbortSignal,
+): Promise<ReadingExercise> {
   const { target, known } = names();
   const exercise = await chat<Omit<ReadingExercise, "questions"> & { questions: Choices[] }>({
     name: "reading",
+    signal,
     system: `${teacher()} Write a reading exercise. You MUST write everything in ${target} except where noted.
 - "title": a short ${target} title.
 - "text": the reading passage, written entirely in ${target}, at CEFR ${level.toUpperCase()} level, ${words[level]} words long. NEVER write the text in ${known}.
@@ -36,7 +41,7 @@ Return JSON only.`,
     }),
     maxTokens: 4096,
   });
-  const questions = await checkQuestions(exercise.questions, exercise.text);
+  const questions = await checkQuestions(exercise.questions, exercise.text, signal);
   if (!exercise.text || questions.length === 0) {
     throw new AiError(tr("The text came back incomplete. Try again."));
   }

@@ -30,9 +30,6 @@ export function saveLevelCheck(parts: Check[]) {
   store([...kept, ...parts]);
 }
 
-/** The tutor knows how good the learner is, so it can plan for them. */
-export const isSetUp = () => allChecks().length > 0;
-
 const counts = { recognised: 4, recalled: 4, grammar: 8, listening: 4, speaking: 2 };
 
 /** A test of one level, from the course itself: it needs no key. */

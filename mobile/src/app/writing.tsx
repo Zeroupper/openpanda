@@ -29,7 +29,7 @@ export default function Writing() {
           label={tr("Get a task")}
           busyLabel={tr("Writing your task…")}
           request={request}
-          onStart={() => request.run(() => writingPrompt({ topic, level }), setQuestion)}
+          onStart={() => request.run((signal) => writingPrompt({ topic, level }, signal), setQuestion)}
         />
       )}
     </Screen>

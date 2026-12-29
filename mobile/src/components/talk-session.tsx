@@ -4,6 +4,7 @@ import type { Scene } from "../ai/role-play";
 import { markTalk, startTalk } from "../ai/talk";
 import type { Level } from "../core/level";
 import type { Talk, TalkLine, TalkMarks } from "../core/talk";
+import { prepare as prepareSpeech } from "../device/speech";
 import { tr } from "../languages/tr";
 import { logAnswer } from "../state/app";
 import { goalsRecord } from "../state/goals";
@@ -39,7 +40,14 @@ export function TalkSession({ level, scene, onMarked, onSkip, title, end }: Prop
   const [marks, setMarks] = useState<TalkMarks>();
   const request = useRequest();
 
-  const prepare = () => request.run(() => startTalk(level, goalsRecord(), scene), setTalk);
+  const prepare = () =>
+    request.run(
+      (signal) => startTalk(level, goalsRecord(), scene, signal),
+      (next) => {
+        prepareSpeech([next.opening]);
+        setTalk(next);
+      },
+    );
   useEffect(() => {
     prepare();
     // Once: another conversation is another session.
@@ -51,7 +59,7 @@ export function TalkSession({ level, scene, onMarked, onSkip, title, end }: Prop
     if (lines.every((l) => l.by === "partner")) return onSkip();
     setSaid(lines);
     request.run(
-      () => markTalk(talk, lines, learnerRecord()),
+      (signal) => markTalk(talk, lines, learnerRecord(), signal),
       (result) => {
         logTalk(result, lines);
         setMarks(result);

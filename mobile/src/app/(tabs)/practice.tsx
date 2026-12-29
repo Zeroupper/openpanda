@@ -1,5 +1,5 @@
 import { router, useFocusEffect } from "expo-router";
-import { useCallback, useState } from "react";
+import { useCallback, useRef, useState } from "react";
 import { AiPreview, type Preview } from "../../components/ai-preview";
 import { skillHues, skillIcons, skillLabel, skillRoutes } from "../../components/skills";
 import type { Skill } from "../../core/answers";
@@ -15,7 +15,13 @@ export default function Practice() {
   const language = tr(useApp((s) => s.course).target.name);
   const [shown, setShown] = useState<Preview>();
   const [lesson, setLesson] = useState(personalLesson);
-  useFocusEffect(useCallback(() => setLesson(personalLesson()), []));
+  const first = useRef(true);
+  useFocusEffect(
+    useCallback(() => {
+      if (!first.current) setLesson(personalLesson());
+      first.current = false;
+    }, []),
+  );
   const tile = (skill: Skill, about: string, title = skillLabel(skill)) => (
     <Tile
       wide

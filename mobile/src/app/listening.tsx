@@ -84,7 +84,7 @@ export default function ListeningPractice() {
           label={tr("Start listening")}
           busyLabel={tr("Writing your text…")}
           request={request}
-          onStart={() => request.run(() => readingExercise(topic, level), begin)}
+          onStart={() => request.run((signal) => readingExercise(topic, level, signal), begin)}
         />
       )}
     </Screen>

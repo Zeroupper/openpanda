@@ -67,9 +67,9 @@ export function skillOf({ skill, topic }: Answer): Skill {
 }
 
 /** Where the open mistakes since then are, most first. */
-export function mistakeAreas(answers: Answer[], since: number): MistakeArea[] {
+export function mistakeAreas(open: Answer[], since: number): MistakeArea[] {
   const counts = new Map<Skill, number>();
-  for (const a of openMistakes(answers)) {
+  for (const a of open) {
     if (a.at >= since) counts.set(skillOf(a), (counts.get(skillOf(a)) ?? 0) + 1);
   }
   return [...counts]
@@ -83,11 +83,11 @@ export type Quote = { mistake: Answer; given: string; correct: string };
 /** The newest open mistake that says something when quoted back, with the gap
  * of its question filled in. */
 export function quotableMistake(
-  answers: Answer[],
+  open: Answer[],
   since: number,
   wanted: (a: Answer) => boolean,
 ): Quote | undefined {
-  const mistake = openMistakes(answers).find(
+  const mistake = open.find(
     (a) => a.at >= since && a.given && a.given.length <= maxQuote && !isAboutText(a) && wanted(a),
   );
   if (!mistake) return undefined;

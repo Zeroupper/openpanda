@@ -53,7 +53,7 @@ export function WritingTask({ task, question, test }: TaskProps) {
     const written = text.trim();
     Keyboard.dismiss();
     request.run(
-      () => evaluateWriting(task, question, written),
+      (signal) => evaluateWriting(task, question, written, signal),
       (evaluation) => show(written, evaluation),
     );
   }

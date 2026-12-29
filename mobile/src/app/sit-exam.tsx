@@ -39,10 +39,10 @@ export default function SitExam() {
 
   const write = ({ level, isWeekly }: ExamChoice) =>
     request.run(
-      async () =>
-        isWeekly
-          ? writeExam(level, { record: learnerRecord(), canSpeak: await mayListen() })
-          : writeExam(level),
+      async (signal) => {
+        const weekly = isWeekly ? { record: learnerRecord(), canSpeak: await mayListen() } : undefined;
+        return writeExam(level, weekly, signal);
+      },
       setExam,
     );
   useEffect(() => {
@@ -77,7 +77,7 @@ export default function SitExam() {
     if (!sure) return;
     stopSpeaking();
     request.run(
-      () => markExam(paper, answers),
+      (signal) => markExam(paper, answers, signal),
       ({ marks, feedback }) => {
         const marked: ExamAttempt = {
           taken_at: new Date().toISOString(),

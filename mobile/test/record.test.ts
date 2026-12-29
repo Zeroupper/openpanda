@@ -87,7 +87,7 @@ test("open mistakes are counted by what they were in, also those of lessons and 
     answer({ skill: "speaking", topic: "say:I eat." }),
     answer({ skill: "speaking", topic: "say:I eat.", right: true }),
   ];
-  expect(mistakeAreas(answers, 2)).toEqual([
+  expect(mistakeAreas(openMistakes(answers), 2)).toEqual([
     { skill: "words", count: 2 },
     { skill: "grammar", count: 1 },
     { skill: "listening", count: 1 },
@@ -121,10 +121,10 @@ test("the home page quotes the newest mistake not put right since", () => {
     at,
   });
   const answers = [answer("1", false, 1), answer("2", false, 2), answer("2", true, 3)];
-  expect(quotableMistake(answers, 0, () => true)).toMatchObject({
+  expect(quotableMistake(openMistakes(answers), 0, () => true)).toMatchObject({
     given: "I want at go.",
     correct: "I want to go.",
     mistake: { item: "1" },
   });
-  expect(quotableMistake(answers, 2, () => true)).toBeUndefined();
+  expect(quotableMistake(openMistakes(answers), 2, () => true)).toBeUndefined();
 });

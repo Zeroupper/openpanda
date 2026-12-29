@@ -16,6 +16,7 @@ type CourseSetting =
   | "speaking_progress"
   | "speaking_best"
   | "last_lesson"
+  | "pending_lesson"
   | "checks"
   | "week"
   | "goals";

@@ -114,14 +114,19 @@ test("the sample is ready in every voice before one is picked", async () => {
 
 test("the next sentence is made while one is said", async () => {
   const onDone = jest.fn();
-  speak("Den første sætning. Den anden sætning.", { onDone });
+  const onStart = jest.fn();
+  speak("Den første sætning. Den anden sætning.", { onStart, onDone });
   await settle();
   expect(said()).toEqual(["Den første sætning.", "Den anden sætning."]);
   expect(mockSay.mock.calls[0][0]).toMatchObject({ voice: 5, language: "da" });
   expect(mockPlayed).toHaveLength(1);
+  expect(onStart).not.toHaveBeenCalled();
+  mockStart();
   mockFinish();
   await settle();
   expect(mockPlayed).toHaveLength(2);
+  mockStart();
+  expect(onStart).toHaveBeenCalledTimes(1);
   expect(onDone).not.toHaveBeenCalled();
   mockFinish();
   await settle();

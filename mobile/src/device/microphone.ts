@@ -36,28 +36,36 @@ export const cannotListen = () =>
       );
 
 type Options = {
+  /** Android only. By default give learners time to find the next word. */
+  pauseMs?: number;
   /** What may well be said. Without it a word as short as "a" is often heard as
    * nothing at all. */
   expected?: string[];
   /** Every guess at what was said so far, the best first. */
-  onHeard: (guesses: string[]) => void;
+  onHeard: (guesses: string[], lastWordAt?: number) => void;
   /** The microphone is off. `error` is set when that is not the speaker's
    * doing. */
   onEnd: (error?: string) => void;
 };
 
-/** Silence that ends a round; shorter ones are a learner looking for a word. */
-const pauseMs = 2500;
-
 /** Listens until the speaker falls silent. */
-export function listen(locale: string, { expected, onHeard, onEnd }: Options) {
+export function listen(locale: string, { expected, onHeard, onEnd, pauseMs = 2500 }: Options) {
   let started = false;
+  let startedAt = 0;
   let error: string | undefined;
   const subscriptions = [
-    recognizer.addListener("start", () => (started = true)),
+    recognizer.addListener("start", () => {
+      started = true;
+      startedAt = performance.now();
+    }),
     recognizer.addListener("result", (e) => {
       const guesses = e.results.map((r) => r.transcript).filter(Boolean);
-      if (guesses.length > 0) onHeard(guesses);
+      const last = e.results[0]?.segments?.at(-1);
+      // Android often reports only the start time, not the end of the word.
+      const end = last && last.endTimeMillis > last.startTimeMillis
+        ? startedAt + last.endTimeMillis
+        : undefined;
+      if (guesses.length > 0) onHeard(guesses, end);
     }),
     recognizer.addListener("error", (e) => {
       // Saying nothing is not a fault, and "aborted" is the previous round.

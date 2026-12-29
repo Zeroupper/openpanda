@@ -1,3 +1,4 @@
+import { tutorLesson } from "../src/ai/tutor";
 import { chat } from "../src/ai/chat";
 import { checkQuestions, choiceTasks, filled } from "../src/ai/check-questions";
 
@@ -53,4 +54,23 @@ test("a task says why each option is right or wrong", async () => {
 test("a question whose answer is not among the options is left out", async () => {
   judge([false, false, false]);
   expect(await checkQuestions([{ ...question, correct_index: 7 }])).toEqual([]);
+});
+
+test("the tutor uses one blind check for six candidates and keeps four fair ones", async () => {
+  const signal = new AbortController().signal;
+  const generate = jest.mocked(chat).mockClear();
+  generate.mockResolvedValueOnce({
+    message: "Hello", title: "Same", about: "", mistakes: [], sentences: [],
+    questions: Array.from({ length: 7 }, (_, i) => ({ ...question, question: `Question ${i}` })),
+  });
+  const fair = [true, false, false];
+  judge([true, true, false], fair, fair, [false, false, false], fair, fair);
+  const { tasks } = await tutorLesson("", signal);
+  expect(generate).toHaveBeenCalledTimes(2);
+  const [[request], [checker]] = generate.mock.calls;
+  expect(request.system).toContain('"questions": 6 questions');
+  expect(request.signal).toBe(signal);
+  expect(checker.signal).toBe(signal);
+  expect(checker.name).toBe("checked_questions");
+  expect(tasks.map((t) => t.item)).toEqual(["Question 1", "Question 2", "Question 4", "Question 5"]);
 });

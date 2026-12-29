@@ -11,10 +11,11 @@ const wholePaper = { maxTokens: 16384, timeoutMs: 180_000 };
 /** What the test at the end of a week is made for. */
 export type Weekly = { record: string; canSpeak: boolean };
 
-export async function writeExam(level: Level, weekly?: Weekly): Promise<Exam> {
+export async function writeExam(level: Level, weekly?: Weekly, signal?: AbortSignal): Promise<Exam> {
   const { parts } = await chat<Exam>({
     ...wholePaper,
     name: "exam",
+    signal,
     system: weekly ? weeklyPrompt(level, weekly.canSpeak) : examPrompt(level),
     user: weekly?.record ?? `Write the complete ${level.toUpperCase()} exam now.`,
     schema: object({
@@ -32,7 +33,8 @@ export async function writeExam(level: Level, weekly?: Weekly): Promise<Exam> {
       ),
     }),
   });
-  const written = (await Promise.all(parts.map(fair))).filter((p) => p.questions.length > 0);
+  const checked = await Promise.all(parts.map((part) => fair(part, signal)));
+  const written = checked.filter((p) => p.questions.length > 0);
   if (written.length === 0) throw new AiError(tr("The exam came back empty. Try again."));
   // Numbered here: the AI sometimes uses an id twice.
   let id = 0;
@@ -47,10 +49,10 @@ export async function writeExam(level: Level, weekly?: Weekly): Promise<Exam> {
 }
 
 /** Without the questions that have no single right answer. */
-async function fair(part: ExamPart): Promise<ExamPart> {
+async function fair(part: ExamPart, signal?: AbortSignal): Promise<ExamPart> {
   if (part.section === "writing" || part.section === "speaking") return part;
   const asked = part.questions.map((q) => ({ ...q, question: q.prompt }));
-  const checked = await checkQuestions(asked, part.passage);
+  const checked = await checkQuestions(asked, part.passage, signal);
   return {
     ...part,
     questions: checked.map(({ id, prompt, options, correct_index }) => ({
@@ -64,10 +66,11 @@ async function fair(part: ExamPart): Promise<ExamPart> {
 
 /** `answers` are by question id: the chosen option, or the learner's own
  * text. */
-export async function markExam(exam: Exam, answers: Record<string, string>) {
+export async function markExam(exam: Exam, answers: Record<string, string>, signal?: AbortSignal) {
   const { marks, overall_feedback } = await chat<{ marks: Mark[]; overall_feedback: string }>({
     ...wholePaper,
     name: "exam_marks",
+    signal,
     system: markingPrompt(exam.level),
     user: exam.parts
       .flatMap((part) => [

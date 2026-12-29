@@ -36,6 +36,12 @@ export default function Today() {
     // Once: the lesson is about how things stood when it was opened.
   }, []);
 
+  function finish(round: Task[], right: Task[]) {
+    const learned = !isReplay && finishLesson(round, right, tutor);
+    setResult({ right: right.length, learned });
+    finishExercise("lesson");
+  }
+
   const title = <Stack.Screen options={{ title: tr("Your lesson") }} />;
   if (result && tasks) {
     return (
@@ -82,11 +88,8 @@ export default function Today() {
           skill="lesson"
           tasks={tasks}
           isReplay={isReplay}
-          onDone={(right) => {
-            const learned = !isReplay && finishLesson(tasks, right, tutor);
-            setResult({ right: right.length, learned });
-            finishExercise("lesson");
-          }}
+          resume={isReplay ? undefined : tutor?.round}
+          onDone={(right) => finish(tasks, right)}
         />
       </>
     );
@@ -107,25 +110,39 @@ export default function Today() {
             <Words isKnown variant="large">{tutor.about}</Words>
           </Card>
           <Bottom>
-            <Button label={tr("Practise")} onPress={() => setTasks(todayLesson(tutor))} />
-          </Bottom>
-        </>
-      ) : request.error ? (
-        <>
-          <ErrorBox message={request.error} />
-          <Bottom>
-            <Button label={tr("Try again")} onPress={write} />
             <Button
-              kind="text"
-              label={tr("Practise without the tutor")}
-              onPress={() => setTasks(todayLesson())}
+              label={tutor.round.index ? tr("Continue") : tr("Practise")}
+              onPress={() => {
+                const { tasks, index, queue, right } = tutor.round;
+                setTasks(tasks);
+                // They may have left on the last answer's feedback.
+                if (index === queue.length) finish(tasks, right);
+              }}
             />
           </Bottom>
         </>
       ) : (
         <>
-          <ActivityIndicator size="large" />
-          <Text center>{tr("Your tutor is looking at your answers…")}</Text>
+          {request.error ? (
+            <ErrorBox message={request.error} />
+          ) : (
+            <>
+              <ActivityIndicator size="large" />
+              <Text center>{tr("Your tutor is looking at your answers…")}</Text>
+            </>
+          )}
+          <Bottom>
+            {request.error && <Button label={tr("Try again")} onPress={write} />}
+            <Button
+              kind="text"
+              label={tr("Practise without the tutor")}
+              onPress={() => {
+                request.cancel();
+                setTutor(undefined);
+                setTasks(todayLesson());
+              }}
+            />
+          </Bottom>
         </>
       )}
     </Screen>

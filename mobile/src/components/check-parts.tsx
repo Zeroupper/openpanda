@@ -28,9 +28,9 @@ const textCount = 2;
 
 /** Short texts with questions about them. */
 export function ReadingPart({ level, onMarked, onNext }: Props) {
-  async function write() {
+  async function write(signal: AbortSignal) {
     const subjects = shuffle(textTopics).slice(0, textCount);
-    const texts = await Promise.all(subjects.map((topic) => readingExercise(topic, level)));
+    const texts = await Promise.all(subjects.map((topic) => readingExercise(topic, level, signal)));
     return texts.flatMap(({ text, questions }) =>
       questions.map(
         (q): ChoiceTask => ({
@@ -70,7 +70,7 @@ export function WritingPart({ level, onMarked, onNext }: Props) {
   const task = { topic, level };
   return (
     <Prepared
-      prepare={() => writingPrompt(task)}
+      prepare={(signal) => writingPrompt(task, signal)}
       label={tr("Writing your task…")}
       onSkip={onNext}
     >
@@ -85,7 +85,7 @@ export function WritingPart({ level, onMarked, onNext }: Props) {
 }
 
 type PreparedProps<T> = {
-  prepare: () => Promise<T>;
+  prepare: (signal: AbortSignal) => Promise<T>;
   label: string;
   onSkip: () => void;
   children: (prepared: T) => ReactNode;

@@ -39,7 +39,7 @@ export default function Lesson() {
   const request = useRequest();
 
   const writePattern = (part: LessonPart) =>
-    request.run(() => patternLesson(part.points.map((p) => p.miss)), setPattern);
+    request.run((signal) => patternLesson(part.points.map((p) => p.miss), signal), setPattern);
 
   function start() {
     // Written while the learner is busy with the first parts.

@@ -1,4 +1,5 @@
 import type { SQLiteDatabase } from "expo-sqlite";
+import type { Card } from "../core/session";
 import { directionCode, directionOf, type ReviewState } from "../core/srs";
 
 type StateRow = {
@@ -12,17 +13,27 @@ type StateRow = {
   last_reviewed_at: number | null;
 };
 
+const stateOf = (r: StateRow): ReviewState => ({
+  wordId: r.word_id,
+  direction: directionOf(r.direction),
+  repetitions: r.repetitions,
+  ease: r.ease_factor,
+  intervalDays: r.interval_days,
+  dueAt: r.due_at,
+  lapses: r.lapses,
+  lastReviewedAt: r.last_reviewed_at,
+});
+
 export const reviewStates = (db: SQLiteDatabase): ReviewState[] =>
-  db.getAllSync<StateRow>("SELECT * FROM review_state").map((r) => ({
-    wordId: r.word_id,
-    direction: directionOf(r.direction),
-    repetitions: r.repetitions,
-    ease: r.ease_factor,
-    intervalDays: r.interval_days,
-    dueAt: r.due_at,
-    lapses: r.lapses,
-    lastReviewedAt: r.last_reviewed_at,
-  }));
+  db.getAllSync<StateRow>("SELECT * FROM review_state").map(stateOf);
+
+export function reviewState(db: SQLiteDatabase, card: Card) {
+  const row = db.getFirstSync<StateRow>(
+    "SELECT * FROM review_state WHERE word_id = ? AND direction = ?",
+    [card.wordId, directionCode[card.direction]],
+  );
+  return row && stateOf(row);
+}
 
 export function saveReview(db: SQLiteDatabase, s: ReviewState, quality: number) {
   const code = directionCode[s.direction];
@@ -67,5 +78,8 @@ export const missedWordIds = (db: SQLiteDatabase, limit: number): number[] =>
     )
     .map((r) => r.id);
 
-export const reviewTimes = (db: SQLiteDatabase): number[] =>
-  db.getAllSync<{ at: number }>("SELECT reviewed_at at FROM review_log").map((r) => r.at);
+export const reviewsSince = (db: SQLiteDatabase, since: number) =>
+  db.getFirstSync<{ count: number }>(
+    "SELECT COUNT(*) AS count FROM review_log WHERE reviewed_at >= ?",
+    [since],
+  )!.count;

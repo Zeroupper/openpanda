@@ -111,7 +111,7 @@ test("learned after one right answer, mastered after three", () => {
         { wordId: 1, count: 3, firstAt: day(1) },
         { wordId: 2, count: 1, firstAt: day(1) },
       ],
-      reviewTimes: [day(19), day(20)],
+      reviewsToday: 1,
       exerciseTimes: [],
     },
     now,

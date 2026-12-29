@@ -1,15 +1,16 @@
 import { router, useFocusEffect } from "expo-router";
-import { useCallback, useState } from "react";
+import { useCallback, useRef, useState } from "react";
 import { AppState } from "react-native";
 import { AddKey } from "../../components/add-key";
 import { Buddy } from "../../components/buddy";
 import { skillLabel } from "../../components/skills";
 import { TroubleCard } from "../../components/trouble-card";
 import { minutesToday, plannedLabel, startPlanned, WeekCard } from "../../components/week-card";
-import { mistakeAreas } from "../../core/record";
+import { mistakeAreas, openMistakes } from "../../core/record";
+import { homeWindow } from "../../data/answers";
 import { tr } from "../../languages/tr";
-import { refreshProgress, useApp } from "../../state/app";
-import { isSetUp } from "../../state/checks";
+import { refreshIfNeeded, useApp } from "../../state/app";
+import { allChecks } from "../../state/checks";
 import { mistakeToShow, todayLesson } from "../../state/today";
 import { weekPlan } from "../../state/week";
 import { Button } from "../../ui/button";
@@ -18,39 +19,56 @@ import { Group, ListRow } from "../../ui/list";
 import { Bottom, Screen } from "../../ui/screen";
 import { Text } from "../../ui/text";
 
-const twoWeeks = 14 * 24 * 60 * 60_000;
-
 function read() {
   const { answers, hasKey } = useApp.getState();
+  const checks = allChecks();
+  const open = openMistakes(answers);
+  const now = Date.now();
   return {
-    areas: mistakeAreas(answers, Date.now() - twoWeeks),
-    mistake: mistakeToShow(hasKey ? undefined : todayLesson()),
-    plan: isSetUp() ? weekPlan() : undefined,
+    open,
+    areas: mistakeAreas(open, now - homeWindow),
+    mistake: hasKey ? mistakeToShow(open) : undefined,
+    plan: checks.length ? weekPlan(now, checks) : undefined,
   };
 }
 
 /** The lesson of today, and below it what else there is. */
 export default function Home() {
-  const [{ areas, mistake, plan }, setNext] = useState(read);
-  const isDone = plan?.isDone ?? false;
-  const skill = plan?.planned.skill ?? "lesson";
-  const needsPlan = plan !== undefined && !plan.week.seen;
+  const [next, setNext] = useState(read);
+  // The initial render is also the first focus.
+  const first = useRef<typeof next | null>(next);
   const hasKey = useApp((s) => s.hasKey);
   const { learned, words } = useApp((s) => s.stats);
-  // The day may have changed since, and with it what is due.
   useFocusEffect(
     useCallback(() => {
+      let pending: number | undefined;
       const refresh = () => {
-        refreshProgress();
-        setNext(read());
+        if (pending !== undefined) cancelIdleCallback(pending);
+        refreshIfNeeded();
+        const home = first.current ?? read();
+        first.current = null;
+        setNext(home);
+        // Only the optional quote needs the full offline lesson. Paint Home first.
+        if (!hasKey && home.areas.length) {
+          pending = requestIdleCallback(() => {
+            setNext({ ...home, mistake: mistakeToShow(home.open, todayLesson()) });
+          });
+        }
       };
       refresh();
       const opened = AppState.addEventListener("change", (state) => {
         if (state === "active") refresh();
       });
-      return () => opened.remove();
-    }, []),
+      return () => {
+        if (pending !== undefined) cancelIdleCallback(pending);
+        opened.remove();
+      };
+    }, [hasKey]),
   );
+  const { areas, mistake, plan } = next;
+  const isDone = plan?.isDone ?? false;
+  const skill = plan?.planned.skill ?? "lesson";
+  const needsPlan = plan !== undefined && !plan.week.seen;
   return (
     <Screen>
       <Buddy

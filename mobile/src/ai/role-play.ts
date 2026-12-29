@@ -83,6 +83,7 @@ type RawTurn = {
 export async function rolePlay(
   level: Level,
   source: { scene: Scene } | { missed: Word[] },
+  signal?: AbortSignal,
 ): Promise<RolePlay> {
   const { target, known } = names();
   const scene = "scene" in source ? source.scene : undefined;
@@ -97,6 +98,7 @@ Invent ONE everyday two-person situation in which several of them come up natura
 
   const raw = await chat<{ title: string; turns: RawTurn[] }>({
     name: "role_play",
+    signal,
     system: `You write role-plays for a ${known} speaker learning ${target} at CEFR ${level.toUpperCase()} level. ${situation}
 "title" is 2-4 ${target} words. "turns" are 5 exchanges that make one connected conversation. In each:
 - "question": your line, in ${target}, one short sentence the student answers.

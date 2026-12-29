@@ -16,8 +16,21 @@ export const gapRules = `Read the whole sentence with each option in the gap: ex
 export const choices = object({ question: text, options: list(text), correct_index: integer });
 
 /** The first `count` fair ones, to practise. Ask the AI for a few more. */
-export async function choiceTasks(questions: Choices[], topic: string, count: number) {
-  return (await checkQuestions(questions)).slice(0, count).map(
+export async function choiceTasks(
+  questions: Choices[],
+  topic: string,
+  count: number,
+  signal?: AbortSignal,
+) {
+  const checked = await checkQuestions(questions, undefined, signal);
+  if (__DEV__) {
+    console.debug("Question check", {
+      candidates: questions.length,
+      rejected: questions.length - checked.length,
+      shortfall: Math.max(0, count - checked.length),
+    });
+  }
+  return checked.slice(0, count).map(
     (q): ChoiceTask => ({
       kind: "choice",
       topic,
@@ -41,11 +54,12 @@ export const filled = ({ question, options }: Pick<Choices, "question" | "option
 export async function checkQuestions<T extends Choices>(
   questions: T[],
   passage?: string,
+  signal?: AbortSignal,
 ): Promise<(T & { why: string[] })[]> {
   const batches = Array.from({ length: Math.ceil(questions.length / atOnce) }, (_, i) =>
     questions.slice(i * atOnce, (i + 1) * atOnce),
   );
-  const judged = (await Promise.all(batches.map((b) => judge(b, passage)))).flat();
+  const judged = (await Promise.all(batches.map((b) => judge(b, passage, signal)))).flat();
   return questions.flatMap((q, i) =>
     q.options[q.correct_index] !== undefined &&
     judged[i]?.length === q.options.length &&
@@ -55,10 +69,11 @@ export async function checkQuestions<T extends Choices>(
   );
 }
 
-async function judge(questions: Choices[], passage?: string): Promise<Judged[]> {
+async function judge(questions: Choices[], passage?: string, signal?: AbortSignal): Promise<Judged[]> {
   const { target, known } = names();
   const { questions: judged } = await chat<{ questions: { options: Judged }[] }>({
     name: "checked_questions",
+    signal,
     system: `${teacher()} You check multiple-choice questions before students see them. For each question, judge EVERY option on its own, in the given order. More than one may be correct, or none.
 - "why": one short, simple ${known} sentence to the student: why this option is right, or what exactly is wrong with it. Quote ${target} words as they are.
 - "correct": true if a careful native speaker would accept it as an answer. For a question with a gap you get the whole sentence with the option filled in: true if that sentence is grammatical and makes sense, even if another option sounds better; false if a word is doubled or missing.

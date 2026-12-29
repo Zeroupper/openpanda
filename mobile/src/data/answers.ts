@@ -4,7 +4,9 @@ import { directionOf } from "../core/srs";
 import type { WordBook } from "../core/word-book";
 
 /** Older answers stay in the database but no longer shape the lessons. */
-const window = 180 * 24 * 60 * 60_000;
+const day = 24 * 60 * 60_000;
+const window = 180 * day;
+export const homeWindow = 14 * day;
 
 type Row = {
   skill: Skill;
@@ -20,12 +22,33 @@ type Row = {
   fixed_at: number | null;
 };
 
+/** Home and the weekly plan only need two weeks. Keep the two queries on
+ * opposite sides of the same instant, even if the course stays open overnight. */
+export function answerHistory(db: SQLiteDatabase, book: WordBook, now = Date.now()) {
+  const split = now - homeWindow;
+  let older: Answer[] | undefined;
+  return {
+    answers: readAnswers(db, book, split),
+    earlier: () => (older ??= readAnswers(db, book, now - window, split)),
+  };
+}
+
 /** Every recent answer given anywhere in the app, oldest first. */
-export const recentAnswers = (db: SQLiteDatabase, book: WordBook, now = Date.now()): Answer[] =>
-  db
-    .getAllSync<Row>("SELECT * FROM answer_log WHERE answered_at >= ? ORDER BY answered_at, id", [
-      now - window,
-    ])
+export const recentAnswers = (db: SQLiteDatabase, book: WordBook, now = Date.now()) =>
+  readAnswers(db, book, now - window);
+
+function readAnswers(
+  db: SQLiteDatabase,
+  book: WordBook,
+  from: number,
+  before = Number.MAX_SAFE_INTEGER,
+): Answer[] {
+  return db
+    .getAllSync<Row>(
+      `SELECT skill, topic, item, question, given, correct, note, is_right, first_try, answered_at, fixed_at
+       FROM answer_log WHERE answered_at >= ? AND answered_at < ? ORDER BY answered_at, id`,
+      [from, before],
+    )
     .map(({ skill, topic, item, question, given, correct, note, ...r }) =>
       named(
         {
@@ -45,6 +68,7 @@ export const recentAnswers = (db: SQLiteDatabase, book: WordBook, now = Date.now
       ),
     )
     .filter((a) => a !== null);
+}
 
 /** How many were right on the first try since then. */
 export const rightSince = (db: SQLiteDatabase, since: number): number =>
@@ -52,6 +76,17 @@ export const rightSince = (db: SQLiteDatabase, since: number): number =>
     "SELECT COUNT(*) AS count FROM answer_log WHERE is_right AND first_try AND answered_at >= ?",
     [since],
   )!.count;
+
+/** A pending lesson can resume from the answers already logged, without
+ * writing an extra checkpoint on every question. */
+export const lastAnswerId = (db: SQLiteDatabase) =>
+  db.getFirstSync<{ id: number }>("SELECT IFNULL(MAX(id), 0) AS id FROM answer_log")!.id;
+
+export const answersAfter = (db: SQLiteDatabase, id: number, limit: number) =>
+  db.getAllSync<{ skill: Skill; topic: string; item: string; is_right: number }>(
+    "SELECT skill, topic, item, is_right FROM answer_log WHERE id > ? ORDER BY id LIMIT ?",
+    [id, limit],
+  );
 
 /** 0 without any. */
 export const lastAnswerAt = (db: SQLiteDatabase): number =>

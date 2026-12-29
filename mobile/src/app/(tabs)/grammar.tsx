@@ -1,5 +1,5 @@
-import { router } from "expo-router";
-import { useState } from "react";
+import { router, useFocusEffect } from "expo-router";
+import { useCallback, useState } from "react";
 import { View } from "react-native";
 import { toLearn, topics } from "../../core/answers";
 import { topicsLeft } from "../../core/grammar-path";
@@ -7,7 +7,7 @@ import { grammarLevels, type GrammarLevel } from "../../core/level";
 import { grammarRoundSize } from "../../core/task";
 import { findWeakSpots } from "../../core/weak-spots";
 import { tr } from "../../languages/tr";
-import { useApp } from "../../state/app";
+import { allAnswers, useApp } from "../../state/app";
 import { Button } from "../../ui/button";
 import { Fill, Row } from "../../ui/card";
 import { Icon } from "../../ui/icon";
@@ -32,8 +32,15 @@ const levelName = (level: GrammarLevel) =>
 /** All topics, with only the level of the next one unfolded. */
 export default function Grammar() {
   const { verdicts, accent } = useTheme();
-  const { grammar, finishedLessons, answers, level: own } = useApp();
-  const weak = new Set(findWeakSpots(answers, Date.now()).map((s) => s.topic));
+  const grammar = useApp((s) => s.grammar);
+  const finishedLessons = useApp((s) => s.finishedLessons);
+  const own = useApp((s) => s.level);
+  const [weak, setWeak] = useState(new Set<string>());
+  useFocusEffect(
+    useCallback(() => {
+      setWeak(new Set(findWeakSpots(allAnswers(), Date.now()).map((s) => s.topic)));
+    }, []),
+  );
   const next = topicsLeft(grammar, finishedLessons, own).at(0);
   const [folded, setFolded] = useState<Partial<Record<GrammarLevel, boolean>>>({});
   return (

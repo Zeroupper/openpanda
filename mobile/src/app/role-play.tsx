@@ -66,7 +66,7 @@ function Setup({ onPlay }: { onPlay: (play: RolePlay) => void }) {
   const [missed] = useState(recentlyMissed);
   const request = useRequest();
   const create = (source: Parameters<typeof rolePlay>[1]) =>
-    request.run(() => rolePlay(level, source), onPlay);
+    request.run((signal) => rolePlay(level, source, signal), onPlay);
   const enough = missed.length >= minMissed;
   return (
     <Screen>

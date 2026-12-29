@@ -6,7 +6,7 @@ import { openMistakes, studentRecord } from "../core/record";
 import { daysOf, nextWeek, plannedFor, refocus, type Week } from "../core/week";
 import { courseSetting, setCourseSetting } from "../data/settings";
 import { micWorks } from "../device/microphone";
-import { useApp } from "./app";
+import { allAnswers, useApp } from "./app";
 import { allChecks } from "./checks";
 import { goalsRecord } from "./goals";
 
@@ -22,27 +22,27 @@ const canDo = (skill: Skill) =>
 const save = (week: Week) =>
   setCourseSetting(useApp.getState().db, "week", JSON.stringify(week));
 
-function weakest(now: number): Skill[] {
+function weakest(now: number, checks = allChecks()): Skill[] {
   const { answers, level } = useApp.getState();
-  const known = { checks: allChecks(), answers, level };
+  const known = { checks, answers, level };
   return weakestFirst(planSkills.filter(canDo), known, now).slice(0, 2);
 }
 
 /** This week, planned the first time it is asked for. */
-export function currentWeek(now = Date.now()): Week {
+export function currentWeek(now = Date.now(), checks?: ReturnType<typeof allChecks>): Week {
   const saved = courseSetting(useApp.getState().db, "week");
   const last = saved ? (JSON.parse(saved) as Week) : undefined;
   if (last?.start === weekStart(now)) return last;
-  const week = nextWeek(last, weakest(now), now);
+  const week = nextWeek(last, weakest(now, checks), now);
   save(week);
   return week;
 }
 
 /** This week with what each day is about and what to do now. A lesson stands in
  * for what this phone cannot do at the moment. */
-export function weekPlan(now = Date.now()) {
-  const week = currentWeek(now);
-  const days = daysOf(week, allChecks().at(-1)).map((skill) => (canDo(skill) ? skill : "lesson"));
+export function weekPlan(now = Date.now(), checks = allChecks()) {
+  const week = currentWeek(now, checks);
+  const days = daysOf(week, checks.at(-1)).map((skill) => (canDo(skill) ? skill : "lesson"));
   const planned = plannedFor(week, days, now);
   return { week, days, planned, isDone: week.done.includes(planned.day) };
 }
@@ -63,7 +63,8 @@ export const planAgain = () =>
 
 /** Practice, mistakes, tests and how much of last week was done, for the AI. */
 export function learnerRecord(now = Date.now()): string {
-  const { answers, level } = useApp.getState();
+  const { level } = useApp.getState();
+  const answers = allAnswers();
   const mistakes = openMistakes(answers).slice(0, mistakesToRead);
   const { doneBefore } = currentWeek(now);
   return [
@@ -76,10 +77,10 @@ export function learnerRecord(now = Date.now()): string {
 }
 
 /** Has the tutor look back and plan the week. */
-export async function writeReview() {
+export async function writeReview(signal?: AbortSignal) {
   const { db } = useApp.getState();
   const { start } = currentWeek();
-  const { focus, ...review } = await weekReview(learnerRecord());
+  const { focus, ...review } = await weekReview(learnerRecord(), signal);
   const week = currentWeek();
   // Meanwhile it can be another course, or another week.
   if (useApp.getState().db !== db || week.start !== start) return;

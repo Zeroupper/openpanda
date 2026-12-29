@@ -23,10 +23,11 @@ type Raw = {
   tasks: Choices[];
 };
 
-export async function patternLesson(mistakes: Answer[]): Promise<PatternLesson> {
+export async function patternLesson(mistakes: Answer[], signal?: AbortSignal): Promise<PatternLesson> {
   const { target, known } = names();
   const raw = await chat<Raw>({
     name: "pattern_lesson",
+    signal,
     system: `${teacher()} You get the student's numbered mistakes. Find the ONE weakness that explains the most of them (a ${target} rule or a habit from ${known}, not a single word) and write a short lesson about it.
 - "title": the weakness in 2-5 ${known} words.
 - "about": 2-4 short, encouraging sentences in simple ${known}: what goes wrong, and the rule that fixes it, with one ${target} example.
@@ -44,10 +45,8 @@ Return JSON only.`,
     }),
     maxTokens: 3072,
   });
-  const tasks = (await choiceTasks(raw.tasks, `pattern:${raw.title}`, taskCount)).map((t) => ({
-    ...t,
-    item: "",
-  }));
+  const checked = await choiceTasks(raw.tasks, `pattern:${raw.title}`, taskCount, signal);
+  const tasks = checked.map((t) => ({ ...t, item: "" }));
   if (tasks.length === 0) throw new AiError(tr("Could not make this part, try again."));
   return {
     title: raw.title,

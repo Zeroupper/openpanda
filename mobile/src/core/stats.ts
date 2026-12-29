@@ -45,7 +45,7 @@ type History = {
   states: ReviewState[];
   /** Per word: how often it was right on the first try, and when it first was. */
   correct: { wordId: number; count: number; firstAt: number }[];
-  reviewTimes: number[];
+  reviewsToday: number;
   /** Of completed exercises. */
   exerciseTimes: number[];
 };
@@ -86,7 +86,7 @@ export function computeStats(h: History, now: number): Stats {
     learned,
     mastered: perLevel.reduce((sum, l) => sum + l.mastered, 0),
     due: h.states.filter((s) => s.dueAt !== null && s.dueAt <= now).length,
-    reviewsToday: h.reviewTimes.filter((t) => t >= today).length,
+    reviewsToday: h.reviewsToday,
     exercisesToday: h.exerciseTimes.filter((t) => t >= today).length,
     activeDays: [...new Set(h.exerciseTimes.map(dayOf))],
     streak,

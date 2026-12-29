@@ -238,22 +238,28 @@ const play = ({ uri, seconds }: Speech, onStart: () => void) =>
 export async function sayNatural(
   text: string,
   speed: number,
-  { onDone, onFail }: { onDone?: () => void; onFail: (rest: string) => void },
+  { onStart, onDone, onFail }: {
+    onStart?: () => void;
+    onDone?: () => void;
+    onFail: (rest: string) => void;
+  },
 ) {
   const mine = ++turn;
   const askedAt = Date.now();
   const lines = linesOf(text, speed);
   let hasStarted = false;
-  const onStart = () => {
-    if (!hasStarted) useVoices.setState({ tookMs: Date.now() - askedAt });
+  const started = () => {
+    if (hasStarted || turn !== mine) return;
     hasStarted = true;
+    useVoices.setState({ tookMs: Date.now() - askedAt });
+    onStart?.();
   };
   for (const [i, line] of lines.entries()) {
     try {
       const speech = await make(line);
       if (turn !== mine) return;
       if (lines[i + 1]) make(lines[i + 1]).catch(() => {});
-      await play(speech, onStart);
+      await play(speech, started);
     } catch (e) {
       console.warn("Natural voice:", e);
       if (turn !== mine) return;

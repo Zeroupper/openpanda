@@ -63,7 +63,7 @@ export default function Reading() {
           label={tr("Get a text")}
           busyLabel={tr("Writing your text…")}
           request={request}
-          onStart={() => request.run(() => readingExercise(topic, level), setExercise)}
+          onStart={() => request.run((signal) => readingExercise(topic, level, signal), setExercise)}
         />
       )}
     </Screen>

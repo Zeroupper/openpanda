@@ -32,21 +32,30 @@ function voiceFor(text: string, locale: string): string | undefined {
  * `onDone` runs once it is over or cannot be said, not when it is stopped. */
 export function speak(
   text: string,
-  { rate = speeds.normal, onDone }: { rate?: number; onDone?: () => void } = {},
+  { rate = speeds.normal, onStart, onDone }: {
+    rate?: number;
+    onStart?: () => void;
+    onDone?: () => void;
+  } = {},
 ) {
   stopSpeaking();
-  const sayWithPhone = (rest: string) => speakWithPhone(rest, rate, onDone);
-  if (isNatural()) sayNatural(text, rate, { onDone, onFail: sayWithPhone });
+  // Falling back to the phone partway through must not count as a second start.
+  const started = () => {
+    onStart?.();
+    onStart = undefined;
+  };
+  const sayWithPhone = (rest: string) => speakWithPhone(rest, rate, onStart, onDone);
+  if (isNatural()) sayNatural(text, rate, { onStart: started, onDone, onFail: sayWithPhone });
   else sayWithPhone(text);
 }
 
-function speakWithPhone(text: string, rate: number, onDone?: () => void) {
+function speakWithPhone(text: string, rate: number, onStart?: () => void, onDone?: () => void) {
   // On Android expo-speech takes "en" but not "en-US", and then uses the voice of
   // the phone's own language.
   const { locale } = currentCourse().target;
   const language = Platform.OS === "android" ? locale.split("-")[0] : locale;
   const voice = voiceFor(text, locale);
-  Speech.speak(text, { language, ...(voice && { voice }), rate, onDone, onError: onDone });
+  Speech.speak(text, { language, ...(voice && { voice }), rate, onStart, onDone, onError: onDone });
 }
 
 export function stopSpeaking() {

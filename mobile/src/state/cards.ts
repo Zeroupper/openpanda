@@ -7,7 +7,7 @@ import { shuffle } from "../core/shuffle";
 import type { ChoiceTask, WordTask } from "../core/task";
 import { buildSession, cardKey, type Card } from "../core/session";
 import { applyReview, directionOf, newState, quality, type Direction } from "../core/srs";
-import { reviewStates, saveReview } from "../data/reviews";
+import { reviewState, reviewStates, saveReview } from "../data/reviews";
 import { appSetting, courseSetting, setCourseSetting } from "../data/settings";
 import { toast } from "../device/dialogs";
 import { tr } from "../languages/tr";
@@ -41,13 +41,18 @@ export function saveCardChoice(choice: CardChoice) {
   setCourseSetting(db, "card_levels", choice.levels.join(","));
 }
 
-export function sessionCards(choice: CardChoice): Card[] {
-  const { db, book } = useApp.getState();
+export function cardStates() {
+  const { db, reviews } = useApp.getState();
+  return reviews ?? reviewStates(db);
+}
+
+export function sessionCards(choice: CardChoice, states = cardStates(), size = sessionSize()): Card[] {
+  const { book } = useApp.getState();
   return buildSession({
     words: book.words.filter((w) => choice.levels.includes(w.level)),
     directions: directions[choice.answerIn],
-    states: reviewStates(db),
-    size: sessionSize(),
+    states,
+    size,
     now: Date.now(),
   });
 }
@@ -98,10 +103,9 @@ const qualities = { correct: quality.correct, almost: quality.accentOnly, wrong:
 /** Schedules the card by how the first answer to it went. */
 export function saveFirstTry(card: Card, grade: Grade) {
   const { db } = useApp.getState();
-  const state =
-    reviewStates(db).find((s) => cardKey(s) === cardKey(card)) ??
-    newState(card.wordId, card.direction);
+  const state = reviewState(db, card) ?? newState(card.wordId, card.direction);
   saveReview(db, applyReview(state, qualities[grade], Date.now()), qualities[grade]);
+  if (useApp.getState().reviews) useApp.setState({ reviews: null });
 }
 
 export function startCards(choice: CardChoice) {

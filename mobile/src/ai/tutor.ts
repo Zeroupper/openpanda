@@ -18,6 +18,8 @@ export type TutorLesson = {
 
 const minTasks = 4;
 const questionCount = 4;
+// Two spares for ambiguous questions, still one batch for the checker.
+const candidates = questionCount + 2;
 
 type Raw = {
   message: string;
@@ -28,16 +30,17 @@ type Raw = {
   sentences: { sentence: string; meaning: string; wrong: string[] }[];
 };
 
-export async function tutorLesson(record: string): Promise<TutorLesson> {
+export async function tutorLesson(record: string, signal?: AbortSignal): Promise<TutorLesson> {
   const { target, known } = names();
   const raw = await chat<Raw>({
     name: "tutor_lesson",
+    signal,
     system: `${teacher()} You are this student's personal tutor. You get their record. Decide on the ONE thing that will help them most now: the rule or habit behind their recent mistakes, not a single word. Do not repeat a lesson they already scored well on; return to one they scored badly on, from a new angle. If the record names a mistake the student was just shown, teach what is behind that one. With too little record to tell, teach the most useful next thing at their level.
 - "message": 1-2 warm sentences in ${known} to the student saying what you noticed, quoting their own mistake if there is one. Never invent a mistake.
 - "title": the subject in 2-5 ${known} words.
 - "about": 2-4 short sentences in simple ${known}: the rule, with one ${target} example.
 - "mistakes": the numbers of the open mistakes that this rule explains; empty if none.
-- "questions": ${questionCount + 3} questions on exactly this, easiest first. "question": a ${target} sentence with one gap written as ___. "options": 3 ${target} ways to fill it, exactly one correct; the wrong ones are mistakes this student would make. ${gapRules} Vary the position of the correct option.
+- "questions": ${candidates} questions on exactly this, easiest first. "question": a ${target} sentence with one gap written as ___. "options": 3 ${target} ways to fill it, exactly one correct; the wrong ones are mistakes this student would make. ${gapRules} Vary the position of the correct option.
 - "sentences": 3 short ${target} sentences that use the same rule, with words the student got wrong where they fit. Normal written sentences, each with only one natural word order. "meaning": the ${known} translation. "wrong": 4 single ${target} words that are NOT part of the sentence, as tempting mistakes: another form of a word in it, a look-alike, a wrong preposition. None may fit into the sentence and leave it a correct translation of "meaning": where that does not tell the gender or person, do not offer the other one.
 If the record says what the student learns for, take the sentences from that part of life. Never go above the student's level. Return JSON only.`,
     user: record,
@@ -52,13 +55,14 @@ If the record says what the student learns for, take the sentences from that par
     maxTokens: 3072,
     timeoutMs: 40_000,
   });
+  const topic = `tutor:${raw.title}`;
   const tasks: Task[] = [
-    ...(await choiceTasks(raw.questions, `tutor:${raw.title}`, questionCount)),
+    ...(await choiceTasks(raw.questions.slice(0, candidates), topic, questionCount, signal)),
     ...raw.sentences
       .filter((s) => s.sentence.trim() && s.meaning.trim())
       .map((s): Task => ({
         kind: "build",
-        topic: `tutor:${raw.title}`,
+        topic,
         item: s.sentence,
         sentence: s.sentence,
         meaning: s.meaning,

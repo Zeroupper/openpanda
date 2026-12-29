@@ -27,12 +27,23 @@ type Request = {
   schema: Schema;
   maxTokens: number;
   timeoutMs?: number;
+  signal?: AbortSignal;
 };
 
-const sleep = (ms: number) => new Promise((done) => setTimeout(done, ms));
+const sleep = (ms: number, signal?: AbortSignal) =>
+  new Promise<void>((done) => {
+    const timer = setTimeout(finish, ms);
+    function finish() {
+      clearTimeout(timer);
+      signal?.removeEventListener("abort", finish);
+      done();
+    }
+    signal?.addEventListener("abort", finish);
+  });
 
 /** Asks the model on OpenRouter for JSON in the given schema. */
 export async function chat<T>(request: Request): Promise<T> {
+  const { signal } = request;
   const key = loadApiKey();
   if (!key) throw new AiError(tr("Add an OpenRouter API key in Profile."));
   const model = aiModel();
@@ -53,21 +64,23 @@ export async function chat<T>(request: Request): Promise<T> {
   });
 
   for (let attempt = 1; ; attempt++) {
-    const { status, retryAfter, answer } = await post(key, body, request.timeoutMs ?? 25_000);
+    signal?.throwIfAborted();
+    const { status, retryAfter, answer } = await post(key, body, request.timeoutMs ?? 25_000, signal);
+    signal?.throwIfAborted();
     if (status === 200) return parse<T>(answer);
     if (status === 401) throw new AiError(tr("Invalid API key. Check it in Profile."));
     if (status === 402) throw new AiError(tr("Not enough OpenRouter credit in your account."));
     if (status === 429 && attempt <= 2) {
-      await sleep(Math.min(Math.max(retryAfter, 1), 10) * 1000);
+      await sleep(Math.min(Math.max(retryAfter, 1), 10) * 1000, signal);
     } else if (status >= 500 && attempt <= 3) {
-      await sleep(2 ** (attempt - 1) * 1000);
+      await sleep(2 ** (attempt - 1) * 1000, signal);
     } else {
       throw new AiError(tr("Server error ({0}). Try again later.", status));
     }
   }
 }
 
-async function post(key: string, body: string, timeoutMs: number) {
+async function post(key: string, body: string, timeoutMs: number, signal?: AbortSignal) {
   const abort = new AbortController();
   const timer = setTimeout(() => abort.abort(), timeoutMs);
   try {
@@ -75,7 +88,7 @@ async function post(key: string, body: string, timeoutMs: number) {
       method: "POST",
       headers: { Authorization: `Bearer ${key}`, "Content-Type": "application/json" },
       body,
-      signal: abort.signal,
+      signal: signal ? AbortSignal.any([signal, abort.signal]) : abort.signal,
     });
     return {
       status: response.status,
@@ -83,6 +96,7 @@ async function post(key: string, body: string, timeoutMs: number) {
       answer: await response.text(),
     };
   } catch {
+    signal?.throwIfAborted();
     throw new AiError(
       abort.signal.aborted
         ? tr("Timed out. Check your internet and try again.")

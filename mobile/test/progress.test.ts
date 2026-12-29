@@ -1,14 +1,15 @@
 import { readFileSync } from "node:fs";
 import type { Answer } from "../src/core/answers";
+import { dayOf } from "../src/core/days";
 import { buildLesson } from "../src/core/lesson";
 import { newState, type Direction } from "../src/core/srs";
 import { computeStats } from "../src/core/stats";
 import { wordBook } from "../src/core/word-book";
 import { courses } from "../src/courses";
 import { findWeakSpots } from "../src/core/weak-spots";
-import { recentAnswers, saveAnswer, saveFixed } from "../src/data/answers";
+import { answerHistory, homeWindow, recentAnswers, saveAnswer, saveFixed } from "../src/data/answers";
 import { backup, database, deleteAll, migrate, restore } from "../src/data/database";
-import { correctAnswers, reviewStates, reviewTimes, saveReview } from "../src/data/reviews";
+import { correctAnswers, reviewState, reviewStates, reviewsSince, saveReview } from "../src/data/reviews";
 import {
   courseSetting,
   exerciseTimes,
@@ -26,6 +27,10 @@ test("a review is stored and read back", () => {
   const state = { ...newState(7, "toTarget"), dueAt: 2, lastReviewedAt: 1, ease: 2.6 };
   saveReview(db, state, 5);
   expect(reviewStates(db)).toEqual([state]);
+  expect(reviewState(db, state)).toEqual(state);
+  expect(reviewState(db, { ...state, direction: "toKnown" })).toBeNull();
+  expect(reviewsSince(db, 1)).toBe(1);
+  expect(reviewsSince(db, 2)).toBe(0);
   expect(correctAnswers(db)).toEqual([{ wordId: 7, count: 1, firstAt: 1 }]);
 });
 
@@ -52,6 +57,27 @@ test("a backup brings progress back, and a wrong file changes nothing", () => {
   expect(reviewStates(database(course))).toHaveLength(1);
   expect(() => restore(course, new TextEncoder().encode("not a database"))).toThrow();
   expect(reviewStates(database(course))).toHaveLength(1);
+});
+
+test("Home loads two weeks; the earlier query runs once with no overlap or gap", () => {
+  const db = database(course);
+  const book = wordBook(course.content().vocabulary, course);
+  const now = Date.now();
+  const split = now - homeWindow;
+  for (const at of [now - 181 * 86400000, split - 1, split, now]) {
+    saveAnswer(db, {
+      skill: "grammar", topic: "grammar:x", item: "", question: "?", given: "", correct: "x",
+      note: "", firstTry: true, right: false, at,
+    });
+  }
+  const read = jest.spyOn(db, "getAllSync");
+  const { answers, earlier } = answerHistory(db, book, now);
+  expect(answers.map((a) => a.at)).toEqual([split, now]);
+  expect(read).toHaveBeenCalledTimes(1);
+  expect(earlier().map((a) => a.at)).toEqual([split - 1]);
+  const all = earlier().concat(answers);
+  expect(read).toHaveBeenCalledTimes(2);
+  expect(all).toEqual(recentAnswers(db, book, now));
 });
 
 test("answers from before mistakes could be fixed are kept", () => {
@@ -123,7 +149,7 @@ test("a word is as strong as its weaker side", () => {
     state(2, "toKnown", 0),
   ];
   const { levels } = computeStats(
-    { words, states, correct: [], reviewTimes: [], exerciseTimes: [] },
+    { words, states, correct: [], reviewsToday: 0, exerciseTimes: [] },
     Date.now(),
   );
   expect(levels[0].strength).toEqual({ strong: 1, growing: 1, weak: 1 });
@@ -141,7 +167,7 @@ const real = process.env.PROGRESS_BACKUP;
       words,
       states: reviewStates(db),
       correct: correctAnswers(db),
-      reviewTimes: reviewTimes(db),
+      reviewsToday: reviewsSince(db, dayOf(lastExercise)),
       exerciseTimes: exerciseTimes(db),
     },
     lastExercise,

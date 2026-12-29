@@ -5,10 +5,11 @@ import { names, teacher } from "./names";
 type Task = { topic: string; level: Level };
 
 /** One short question to answer in a few sentences. */
-export async function writingPrompt({ topic, level }: Task): Promise<string> {
+export async function writingPrompt({ topic, level }: Task, signal?: AbortSignal): Promise<string> {
   const { target } = names();
   const { prompt } = await chat<{ prompt: string }>({
     name: "writing_prompt",
+    signal,
     system: `${teacher()} Write ONE short, clear writing prompt in ${target} at CEFR ${level.toUpperCase()} level about the given topic. The student will answer it in ${target} with a few sentences or a short paragraph. Return JSON only: {"prompt": "..."}.`,
     user: `Topic: ${topic}\nLevel: ${level}`,
     schema: object({ prompt: text }),
@@ -30,10 +31,12 @@ export function evaluateWriting(
   { topic, level }: Task,
   question: string,
   answer: string,
+  signal?: AbortSignal,
 ): Promise<Evaluation> {
   const { target, known, teaching } = names();
   return chat<Evaluation>({
     name: "evaluation",
+    signal,
     system: `${teacher()} Evaluate the student's ${target} writing at CEFR ${level.toUpperCase()} level, answering this question: "${question}". Score from 0 to 100 based on grammar, vocabulary, and how well it answers the question.
 
 ${teaching.rubric[level]}

@@ -23,6 +23,8 @@ import { Words } from "./words";
 
 /** After this many silences in a row the learner turns the microphone on. */
 const maxSilences = 3;
+// Keep the full thinking pause for beginners. Other exercises keep the default.
+const pauseMs = { a1: 2500, a2: 1800, b1: 1400 };
 
 const secondsUntil = (at: number) => Math.max(0, Math.ceil((at - Date.now()) / 1000));
 
@@ -56,15 +58,19 @@ export function Conversation({ talk, level, onDone }: Props) {
   const left = useSecondsUntil(endsAt);
   const isFinished = useRef(false);
   const request = useRequest();
-  const { heard, listening, available, toggle, reset } = useSpeech("", (text) => {
-    if (text) {
-      setSilences(0);
-      answer([...lines, { by: "learner", text }]);
-    } else {
-      setSilences(silences + 1);
-      setTurn(turn + 1);
-    }
-  });
+  const { heard, listening, available, toggle, reset } = useSpeech(
+    "",
+    (text, lastWordAt) => {
+      if (text) {
+        setSilences(0);
+        answer([...lines, { by: "learner", text }], lastWordAt);
+      } else {
+        setSilences(silences + 1);
+        setTurn(turn + 1);
+      }
+    },
+    pauseMs[level],
+  );
   const all: TalkLine[] = listening && heard ? [...lines, { by: "learner", text: heard }] : lines;
 
   function finish() {
@@ -73,21 +79,33 @@ export function Conversation({ talk, level, onDone }: Props) {
     onDone(all);
   }
 
-  function answer(said: TalkLine[]) {
+  function answer(said: TalkLine[], lastWordAt?: number) {
+    const sent = performance.now();
     setLines(said);
     request.run(
-      () => answerTalk(talk, said, level, secondsUntil(endsAt)),
+      (signal) => answerTalk(talk, said, level, secondsUntil(endsAt), signal),
       (reply) => {
         setIsOver(reply.isOver);
-        setIsSpeaking(true);
         setLines([...said, { by: "partner", text: reply.say }]);
+        const received = performance.now();
+        say(reply.say, () => {
+          if (!__DEV__ || lastWordAt === undefined) return;
+          const started = performance.now();
+          console.debug("Talk turn (ms)", {
+            recognition: Math.round(sent - lastWordAt),
+            reply: Math.round(received - sent),
+            playbackStart: Math.round(started - received),
+            total: Math.round(started - lastWordAt),
+          });
+        });
       },
     );
   }
 
-  function say(text: string) {
+  function say(text: string, onStart?: () => void) {
     setIsSpeaking(true);
     speak(text, {
+      onStart,
       onDone: () => {
         setIsSpeaking(false);
         setTurn((t) => t + 1);
@@ -118,9 +136,8 @@ export function Conversation({ talk, level, onDone }: Props) {
   // Each of these answers one event, with what is on the screen at that moment.
   /* eslint-disable react-hooks/exhaustive-deps */
   useEffect(() => {
-    const last = lines[lines.length - 1];
-    if (last.by === "partner") say(last.text);
-  }, [lines]);
+    say(talk.opening);
+  }, [talk.opening]);
   useEffect(() => {
     if (turn === 0 || listening) return;
     if (isOver || secondsUntil(endsAt) === 0) finish();

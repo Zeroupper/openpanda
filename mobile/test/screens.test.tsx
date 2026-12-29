@@ -8,6 +8,7 @@ import { readFileSync } from "node:fs";
 import { Linking } from "react-native";
 import { courses } from "../src/courses";
 import { markExam, writeExam } from "../src/ai/exam";
+import { tutorLesson, type TutorLesson } from "../src/ai/tutor";
 import { answerTalk, markTalk } from "../src/ai/talk";
 import { SentenceBuilder } from "../src/components/sentence-builder";
 import { TaskRunner } from "../src/components/task-runner";
@@ -16,19 +17,22 @@ import { promptFor } from "../src/core/prompt";
 import { placeAt } from "../src/core/place-at";
 import { grammarRoundSize, sentenceTiles, type Task } from "../src/core/task";
 import { reviewStates } from "../src/data/reviews";
-import { saveExam } from "../src/data/settings";
+import { courseSetting, saveExam } from "../src/data/settings";
 import { playVerdict } from "../src/device/sounds";
 import { canListen, listen } from "../src/device/microphone";
 import { speak } from "../src/device/speech";
 import { tr, trKnown, trTarget } from "../src/languages/tr";
-import { logAnswer, restoreProgress, setMenuLanguage, switchCourse, useApp } from "../src/state/app";
-import { cardChoice, sessionCards, writeCards } from "../src/state/cards";
+import {
+  allAnswers, fixMistakes, logAnswer, refreshIfNeeded, restoreProgress, setLevel,
+  setMenuLanguage, switchCourse, useApp,
+} from "../src/state/app";
+import { cardChoice, saveFirstTry, sessionCards, writeCards } from "../src/state/cards";
 import { allChecks, saveLevelCheck, saveWeekly } from "../src/state/checks";
 import { goals, saveGoals } from "../src/state/goals";
 import { startLogin } from "../src/state/openrouter-login";
 import { useShown } from "../src/state/shown-word";
 import { currentWeek, writeReview } from "../src/state/week";
-import { finishLesson, writeLesson } from "../src/state/today";
+import { finishLesson, todayLesson, writeLesson } from "../src/state/today";
 
 // English menus in the course from Hungarian, to find things by.
 jest.mock("../src/languages/hungarian.menus.json", () => ({}));
@@ -107,7 +111,7 @@ jest.mock("../src/ai/writing", () => ({
 }));
 jest.mock("../src/ai/exam", () => ({ writeExam: jest.fn(), markExam: jest.fn() }));
 jest.mock("../src/ai/tutor", () => ({
-  tutorLesson: async () => ({
+  tutorLesson: jest.fn(async () => ({
     message: "You keep leaving out “to”.",
     title: "Verbs with to",
     about: "I want to go.",
@@ -123,7 +127,7 @@ jest.mock("../src/ai/tutor", () => ({
         explanation: "want to",
       },
     ],
-  }),
+  })),
 }));
 jest.mock("../src/ai/review", () => ({
   weekReview: async () => ({
@@ -722,6 +726,120 @@ describe("someone new", () => {
     switchCourse(english);
   });
 
+  const miss = {
+    skill: "lesson", topic: "grammar:article", question: "___ cat", given: "an", correct: "a",
+    firstTry: true, right: false,
+  } as const;
+
+  test("Home reuses the same preview up to an answer or newly due card", () => {
+    const first = todayLesson();
+    const { stats } = useApp.getState();
+    refreshIfNeeded();
+    expect(useApp.getState().stats).toBe(stats);
+    expect(todayLesson()).toBe(first);
+    logAnswer(miss);
+    expect(todayLesson()).not.toBe(first);
+    const card = sessionCards(cardChoice())[0];
+    saveFirstTry(card, "wrong");
+    refreshIfNeeded();
+    expect(useApp.getState().stats.reviewsToday).toBe(1);
+    const before = todayLesson();
+    const clock = jest.spyOn(Date, "now").mockReturnValue(useApp.getState().nextDue);
+    refreshIfNeeded();
+    expect(useApp.getState().stats.due).toBe(1);
+    expect(todayLesson()).not.toBe(before);
+    clock.mockRestore();
+  });
+
+  test("Home cancels the offline preview when the learner leaves", async () => {
+    const { hasKey, earlier } = useApp.getState();
+    const history = jest.fn(earlier);
+    const { requestIdleCallback, cancelIdleCallback } = globalThis;
+    const idle = jest.fn(() => 123);
+    const cancel = jest.fn();
+    Object.assign(globalThis, { requestIdleCallback: idle, cancelIdleCallback: cancel });
+    try {
+      useApp.setState({ hasKey: false, earlier: history });
+      logAnswer(miss);
+      await open("/");
+      expect(idle).toHaveBeenCalled();
+      expect(history).not.toHaveBeenCalled();
+      await act(async () => router.push("/goals"));
+      expect(cancel).toHaveBeenCalledWith(123);
+    } finally {
+      Object.assign(globalThis, { requestIdleCallback, cancelIdleCallback });
+      useApp.setState({ hasKey, earlier });
+    }
+  });
+
+  test("fixing a mistake updates both halves of history and survives reopening", () => {
+    logAnswer({ ...miss, at: Date.now() - 30 * 86400000 });
+    logAnswer(miss);
+    switchCourse(english);
+    expect(useApp.getState().answers).toHaveLength(1);
+    fixMistakes((a) => a.topic === miss.topic);
+    expect(allAnswers().filter((a) => a.fixedAt)).toHaveLength(2);
+    switchCourse(english);
+    expect(allAnswers().filter((a) => a.fixedAt)).toHaveLength(2);
+  });
+
+  test("a paid lesson resumes the exact queue, without a second first try", async () => {
+    jest.mocked(tutorLesson).mockClear();
+    const first = await writeLesson();
+    await writeReview(); // A weekly review can finish after the lesson started.
+    switchCourse(english);
+    expect((await writeLesson()).round.tasks).toEqual(first.round.tasks);
+    const [a, b] = first.round.tasks;
+    logAnswer({ ...miss, topic: a.topic, item: a.item });
+    logAnswer({ ...miss, topic: b.topic, item: b.item, right: true });
+    switchCourse(english);
+    const { round } = await writeLesson();
+    expect(round.index).toBe(2);
+    expect(round.queue.at(-1)).toBe(round.tasks[0]);
+    expect(round.right[0]).toBe(round.tasks[1]);
+    await open("/today");
+    await press("Continue");
+    // Only one is done: the missed question is at the back of the queue.
+    expect(screen.getByText(`1 / ${round.tasks.length}`)).toBeTruthy();
+    expect(screen.queryByText("I want ___ go.")).toBeNull();
+    expect(tutorLesson).toHaveBeenCalledTimes(1);
+  });
+
+  test("a different lesson, level change and completion each retire the draft", async () => {
+    jest.mocked(tutorLesson).mockClear();
+    await writeLesson();
+    logAnswer(miss); // Fix mistakes also logs skill = lesson.
+    await writeLesson();
+    setLevel("a2");
+    const next = await writeLesson();
+    finishLesson(next.round.tasks, [], next);
+    await writeLesson();
+    expect(tutorLesson).toHaveBeenCalledTimes(4);
+  });
+
+  test("local practice cancels the request and ignores a late tutor response", async () => {
+    let complete!: (lesson: TutorLesson) => void;
+    jest.mocked(tutorLesson).mockImplementationOnce(() => new Promise((done) => (complete = done)));
+    await open("/today");
+    const signal = jest.mocked(tutorLesson).mock.lastCall![1]!;
+    expect(signal.aborted).toBe(false);
+    await press("Practise without the tutor");
+    expect(signal.aborted).toBe(true);
+    await act(async () => complete({ title: "Late", message: "Late", about: "", mistakes: [], tasks: [] }));
+    expect(screen.queryByText("Late")).toBeNull();
+    expect(screen.getByText(/^0 \/ \d+$/)).toBeTruthy();
+    expect(courseSetting(useApp.getState().db, "pending_lesson")).toBeNull();
+  });
+
+  test("leaving while the tutor prepares cancels generation", async () => {
+    jest.mocked(tutorLesson).mockImplementationOnce(() => new Promise(() => {}));
+    await open("/");
+    await press("Start lesson");
+    const signal = jest.mocked(tutorLesson).mock.lastCall![1]!;
+    await act(async () => router.back());
+    expect(signal.aborted).toBe(true);
+  });
+
   test("is asked how good they are, and gets a plan", async () => {
     await setUp();
     expect(goals()).toMatchObject({ why: ["Travel"], minutes: 10 });
@@ -775,6 +893,32 @@ describe("someone new", () => {
     expect(screen).toHavePathname("/week");
   });
 
+  test.each([["a2", 1800], ["b1", 1400]] as const)(
+    "a %s talk measures through playback start, without logging the conversation",
+    async (level, pauseMs) => {
+      setLevel(level);
+      talking("i want coffee");
+      const log = jest.spyOn(console, "debug").mockImplementation(() => {});
+      try {
+        jest.mocked(speak).mockImplementation((_, options) => {
+          setTimeout(() => options?.onStart?.(), 5);
+          setTimeout(() => options?.onDone?.(), 10);
+        });
+        await open("/talk");
+        await press("Surprise me");
+        await press("Start talking");
+        await wait(100);
+        expect(jest.mocked(listen).mock.calls[0][1].pauseMs).toBe(pauseMs);
+        expect(log).toHaveBeenCalledWith("Talk turn (ms)", {
+          recognition: expect.any(Number), reply: expect.any(Number),
+          playbackStart: 5, total: expect.any(Number),
+        });
+      } finally {
+        log.mockRestore();
+      }
+    },
+  );
+
   test("who says nothing gets no marks", async () => {
     talking("");
     jest.mocked(markTalk).mockClear();
@@ -784,6 +928,7 @@ describe("someone new", () => {
     await wait(100);
     // It waits for a tap after a few silences.
     expect(listen).toHaveBeenCalledTimes(3);
+    expect(jest.mocked(listen).mock.lastCall![1].pauseMs).toBe(2500);
     await press("End the conversation");
     expect(markTalk).not.toHaveBeenCalled();
     expect(screen.getByText(tr("Pick a scene"))).toBeTruthy();

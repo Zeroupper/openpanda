@@ -7,10 +7,11 @@ import { names, teacher } from "./names";
 type Planned = Review & { focus: Skill[] };
 
 /** The tutor's talk at the start of a week. */
-export async function weekReview(record: string): Promise<Planned> {
+export async function weekReview(record: string, signal?: AbortSignal): Promise<Planned> {
   const { target, known } = names();
   const planned = await chat<Planned>({
     name: "week_review",
+    signal,
     system: `${teacher()} You are this student's personal tutor, and a new week starts. You get their record: tests, practice and open mistakes. Look back with them and plan the week. Every text is in simple ${known}, said to the student, warm and concrete, 1-3 short sentences.
 - "summary": how good they are now and how last week went.
 - "better": what got better, with the numbers from the record that show it. With only one test there is nothing to compare yet: say what already works instead.
