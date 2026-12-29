@@ -10,6 +10,7 @@ import { ConfirmSheet } from "../components/confirm";
 import { LiveCard } from "../components/live-card";
 import { UpdateSheet } from "../components/update-sheet";
 import { useLive } from "../components/use-live";
+import { Welcome } from "../components/welcome";
 import { WordSheet } from "../components/words";
 import { scheduleReminders } from "../device/reminders";
 import { prepare } from "../device/speech";
@@ -36,11 +37,13 @@ export default function App() {
   const theme = useTheme();
   const header = useHeaderStyle();
   const opened = useApp((s) => s.opened);
+  const isNew = useApp((s) => s.isNew);
 
   useEffect(() => {
+    if (isNew) return;
     scheduleReminders();
     prepare([]); // the first speech would wait for the voice to open
-  }, [opened]);
+  }, [opened, isNew]);
 
   useFreshStart();
   useLive();
@@ -61,10 +64,14 @@ export default function App() {
     <ThemeProvider value={{ ...base, colors }}>
       <StatusBar style={theme.dark ? "light" : "dark"} />
       {/* Another course has other menus, so every screen is built again. */}
-      <Stack key={opened} screenOptions={{ ...header, title: "" }}>
-        <Stack.Screen name="(tabs)" options={{ headerShown: false }} />
-        <Stack.Screen name="streak" options={{ headerShown: false, animation: "fade" }} />
-      </Stack>
+      {isNew ? (
+        <Welcome />
+      ) : (
+        <Stack key={opened} screenOptions={{ ...header, title: "" }}>
+          <Stack.Screen name="(tabs)" options={{ headerShown: false }} />
+          <Stack.Screen name="streak" options={{ headerShown: false, animation: "fade" }} />
+        </Stack>
+      )}
       <LiveCard />
       <WordSheet />
       <ConfirmSheet />

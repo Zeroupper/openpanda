@@ -17,8 +17,12 @@ export const setMenusInTarget = (yes: boolean) => (inTarget = yes);
 
 type Values = (string | number)[];
 
+/** `english` in the menus of `language`. */
+export const menuText = (language: Language, english: string) =>
+  language.menus?.[english] ?? english;
+
 function say(language: Language, english: string, values: Values): string {
-  const text = (language.menus?.[english] ?? english).replace(/\{(\d)\}/g, (_, i) =>
+  const text = menuText(language, english).replace(/\{(\d)\}/g, (_, i) =>
     String(values[Number(i)]),
   );
   fixed.set(text, language);

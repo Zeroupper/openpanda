@@ -594,5 +594,7 @@
   "Next topic: {0}": "Næste emne: {0}",
   "You need {0} right first time to finish this topic.": "Du skal have {0} rigtige i første forsøg for at blive færdig med emnet.",
   "Proficient": "Avanceret",
-  "Below your level, so you can skip it": "Under dit niveau, så du kan springe det over"
+  "Below your level, so you can skip it": "Under dit niveau, så du kan springe det over",
+  "Which language do you speak?": "Hvilket sprog taler du?",
+  "What do you want to learn?": "Hvad vil du gerne lære?"
 }

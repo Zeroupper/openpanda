@@ -181,6 +181,17 @@ const routes = [
   "/talk",
 ];
 
+test("the first start asks for a language and a course", async () => {
+  await open("/");
+  expect(screen.getAllByText("Which language do you speak?")).toHaveLength(2);
+  expect(screen.queryByText("Danish")).toBeNull();
+  await act(async () => fireEvent.press(screen.getByText("English")));
+  expect(screen.getByText("Hungarian")).toBeTruthy(); // Can still be changed.
+  await act(async () => fireEvent.press(screen.getByText("Danish")));
+  expect(screen.getByText(tr("Today’s lesson"))).toBeTruthy();
+  expect(useApp.getState()).toMatchObject({ isNew: false, course: { id: "danish" } });
+});
+
 describe.each(courses.map((c) => c.id))("%s", (id) => {
   beforeAll(() => {
     const course = courses.find((c) => c.id === id)!;

@@ -25,7 +25,7 @@ export function usableWrong(words: string[], sentence: string[]): string[] {
 
 type Source = { book: WordBook; language: Language };
 
-const capital = (text: string) => text[0].toUpperCase() + text.slice(1);
+export const capital = (text: string) => text[0].toUpperCase() + text.slice(1);
 
 const formsOf = (w: Word, language: Language) =>
   [bare(w.target, language), ...(w.forms ?? [])].filter((text) => !text.includes(" "));

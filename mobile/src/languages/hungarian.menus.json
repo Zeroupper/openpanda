@@ -595,5 +595,7 @@
   "Next topic: {0}": "Következő téma: {0}",
   "You need {0} right first time to finish this topic.": "{0} elsőre jó válasz kell, hogy kész legyen a téma.",
   "Proficient": "Felsőfok",
-  "Below your level, so you can skip it": "A szinted alatt van, kihagyhatod"
+  "Below your level, so you can skip it": "A szinted alatt van, kihagyhatod",
+  "Which language do you speak?": "Milyen nyelven beszélsz?",
+  "What do you want to learn?": "Mit szeretnél tanulni?"
 }

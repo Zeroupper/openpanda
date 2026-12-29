@@ -48,6 +48,8 @@ type App = {
   textScale: number;
   /** Of my panda, once it was changed. */
   look?: Look;
+  /** No course was picked yet, and nothing was learnt in the first one. */
+  isNew: boolean;
   /** Changes when everything on screen has to be built again. */
   opened: number;
 };
@@ -107,16 +109,21 @@ function savedSettings() {
   };
 }
 
-export const useApp = create<App>()(() => ({
-  ...load(courses.find((c) => c.id === appSetting("course")) ?? courses[0]),
-  ...savedSettings(),
-  hasKey: loadApiKey() !== "",
-  opened: 0,
-}));
+export const useApp = create<App>()(() => {
+  const picked = courses.find((c) => c.id === appSetting("course"));
+  const loaded = load(picked ?? courses[0]);
+  return {
+    ...loaded,
+    ...savedSettings(),
+    hasKey: loadApiKey() !== "",
+    isNew: !picked && loaded.stats.activeDays.length === 0,
+    opened: 0,
+  };
+});
 
 export function switchCourse(course: Course) {
   setAppSetting("course", course.id);
-  useApp.setState((s) => ({ ...load(course), ...savedSettings(), opened: s.opened + 1 }));
+  useApp.setState((s) => ({ ...load(course), ...savedSettings(), isNew: false, opened: s.opened + 1 }));
 }
 
 export function setMenuLanguage(menusInTarget: boolean) {
