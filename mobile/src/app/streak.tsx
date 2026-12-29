@@ -659,8 +659,9 @@ const Digits = ({ value, style }: DigitsProps) => (
     allowFontScaling={false}
     style={[
       {
-        height: digitHeight,
-        lineHeight: digitHeight,
+        // iOS cuts off what is outside the line, and the font needs 1.37 of its size.
+        lineHeight: digitHeight * 1.4,
+        marginVertical: digitHeight * -0.2,
         // Room for the shadow.
         paddingHorizontal: 20,
         fontSize: value > 999 ? 76 : 100,
