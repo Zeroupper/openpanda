@@ -6,8 +6,9 @@ import { newState, type Direction } from "../src/core/srs";
 import { computeStats } from "../src/core/stats";
 import { wordBook } from "../src/core/word-book";
 import { courses } from "../src/courses";
+import { mistakeWindow } from "../src/core/days";
 import { findWeakSpots } from "../src/core/weak-spots";
-import { answerHistory, homeWindow, recentAnswers, saveAnswer, saveFixed } from "../src/data/answers";
+import { answerHistory, recentAnswers, saveAnswer, saveFixed } from "../src/data/answers";
 import { backup, database, deleteAll, migrate, restore } from "../src/data/database";
 import { correctAnswers, reviewState, reviewStates, reviewsSince, saveReview } from "../src/data/reviews";
 import {
@@ -59,11 +60,11 @@ test("a backup brings progress back, and a wrong file changes nothing", () => {
   expect(reviewStates(database(course))).toHaveLength(1);
 });
 
-test("Home loads two weeks; the earlier query runs once with no overlap or gap", () => {
+test("Home loads a month; the earlier query runs once with no overlap or gap", () => {
   const db = database(course);
   const book = wordBook(course.content().vocabulary, course);
   const now = Date.now();
-  const split = now - homeWindow;
+  const split = now - mistakeWindow;
   for (const at of [now - 181 * 86400000, split - 1, split, now]) {
     saveAnswer(db, {
       skill: "grammar", topic: "grammar:x", item: "", question: "?", given: "", correct: "x",

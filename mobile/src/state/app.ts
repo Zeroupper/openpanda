@@ -34,7 +34,7 @@ type App = {
   menusInTarget: boolean;
   book: WordBook;
   grammar: GrammarLesson[];
-  /** The last two weeks at open, plus answers given since. */
+  /** The last month at open, plus answers given since. */
   answers: Answer[];
   earlier: () => Answer[];
   /** Null after a card changed, until progress is refreshed. */

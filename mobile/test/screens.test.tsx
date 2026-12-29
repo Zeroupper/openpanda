@@ -773,7 +773,7 @@ describe("someone new", () => {
   });
 
   test("fixing a mistake updates both halves of history and survives reopening", () => {
-    logAnswer({ ...miss, at: Date.now() - 30 * 86400000 });
+    logAnswer({ ...miss, at: Date.now() - 40 * 86400000 });
     logAnswer(miss);
     switchCourse(english);
     expect(useApp.getState().answers).toHaveLength(1);

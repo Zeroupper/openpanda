@@ -1,12 +1,11 @@
 import { topics } from "../core/answers";
+import { mistakeWindow } from "../core/days";
 import { buildLesson, type LessonPart } from "../core/lesson";
 import { grammarTasks } from "../core/task";
 import { findWeakSpots, sentenceMistakes } from "../core/weak-spots";
 import type { GrammarLesson } from "../courses";
 import { allAnswers, useApp } from "./app";
 import { cardChoice } from "./cards";
-
-const week = 7 * 24 * 60 * 60_000;
 
 /** Made from the learner's own mistakes. */
 export function personalLesson(): LessonPart[] {
@@ -15,7 +14,7 @@ export function personalLesson(): LessonPart[] {
   const now = Date.now();
   return buildLesson({
     spots: findWeakSpots(answers, now),
-    ownSentences: hasKey ? sentenceMistakes(answers, now - week) : [],
+    ownSentences: hasKey ? sentenceMistakes(answers, now - mistakeWindow) : [],
     course,
     book,
     grammar,

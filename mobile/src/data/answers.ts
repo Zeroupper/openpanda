@@ -1,12 +1,12 @@
 import type { SQLiteDatabase } from "expo-sqlite";
 import { topics, type Answer, type Skill } from "../core/answers";
+import { mistakeWindow } from "../core/days";
 import { directionOf } from "../core/srs";
 import type { WordBook } from "../core/word-book";
 
 /** Older answers stay in the database but no longer shape the lessons. */
 const day = 24 * 60 * 60_000;
 const window = 180 * day;
-export const homeWindow = 14 * day;
 
 type Row = {
   skill: Skill;
@@ -22,10 +22,10 @@ type Row = {
   fixed_at: number | null;
 };
 
-/** Home and the weekly plan only need two weeks. Keep the two queries on
+/** Home and the weekly plan only need the last month. Keep the two queries on
  * opposite sides of the same instant, even if the course stays open overnight. */
 export function answerHistory(db: SQLiteDatabase, book: WordBook, now = Date.now()) {
-  const split = now - homeWindow;
+  const split = now - mistakeWindow;
   let older: Answer[] | undefined;
   return {
     answers: readAnswers(db, book, split),

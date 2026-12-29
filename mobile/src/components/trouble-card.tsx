@@ -27,7 +27,7 @@ export function TroubleCard({ areas, mistake }: Props) {
     <Card style={{ gap: 14 }}>
       <View>
         <Words variant="heading">{tr("Ready to practise")}</Words>
-        <Words variant="small">{tr("From your last two weeks. Each one you get right is gone.")}</Words>
+        <Words variant="small">{tr("From the last month. Each one you get right is gone.")}</Words>
       </View>
       {areas.slice(0, maxAreas).map((area) => (
         <Area key={area.skill} {...area} share={area.count / areas[0].count} />

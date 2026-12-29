@@ -149,7 +149,15 @@ describe("weak spots", () => {
     expect(spots.map((s) => [s.topic, s.badDays, s.knownOn !== null])).toEqual([
       ["word:2:en_hu", 2, true],
       ["word:1:en_hu", 1, false],
+      ["word:4:en_hu", 1, false],
     ]);
+  });
+
+  test("a single mistake counts for a month", () => {
+    const miss = [answer("word:1:en_hu", 1, false)];
+    const after = (days: number) => findWeakSpots(miss, day(1) + days * 24 * 60 * 60_000);
+    expect(after(29)).toHaveLength(1);
+    expect(after(31)).toHaveLength(0);
   });
 });
 

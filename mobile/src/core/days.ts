@@ -22,3 +22,6 @@ export const weekday = (ms: number): number => (new Date(ms).getDay() + 6) % 7;
 
 /** Midnight at the start of the Monday before. */
 export const weekStart = (ms: number): number => addDays(ms, -weekday(ms));
+
+/** How far back lessons and Home look for what went wrong. */
+export const mistakeWindow = 30 * 24 * 60 * 60_000;

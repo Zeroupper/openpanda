@@ -6,8 +6,8 @@ import { Buddy } from "../../components/buddy";
 import { skillLabel } from "../../components/skills";
 import { TroubleCard } from "../../components/trouble-card";
 import { minutesToday, plannedLabel, startPlanned, WeekCard } from "../../components/week-card";
+import { mistakeWindow } from "../../core/days";
 import { mistakeAreas, openMistakes } from "../../core/record";
-import { homeWindow } from "../../data/answers";
 import { tr } from "../../languages/tr";
 import { refreshIfNeeded, useApp } from "../../state/app";
 import { allChecks } from "../../state/checks";
@@ -26,7 +26,7 @@ function read() {
   const now = Date.now();
   return {
     open,
-    areas: mistakeAreas(open, now - homeWindow),
+    areas: mistakeAreas(open, now - mistakeWindow),
     mistake: hasKey ? mistakeToShow(open) : undefined,
     plan: checks.length ? weekPlan(now, checks) : undefined,
   };

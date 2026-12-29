@@ -1,5 +1,5 @@
 import { topics, type Answer, type Skill } from "./answers";
-import { dayOf } from "./days";
+import { dayOf, mistakeWindow } from "./days";
 
 /** Something the learner still gets wrong. */
 export type WeakSpot = {
@@ -11,8 +11,6 @@ export type WeakSpot = {
   /** The last day it was right before it went wrong again. */
   knownOn: number | null;
 };
-
-const week = 7 * 24 * 60 * 60_000;
 
 /** Open problems, the most persistent first. One is closed by getting it right
  * first time, and comes back stronger if it goes wrong again after that.
@@ -27,12 +25,12 @@ export function findWeakSpots(answers: Answer[], now: number): WeakSpot[] {
   }
   const weight = (s: WeakSpot) => s.badDays + (s.knownOn === null ? 0 : 1);
   return [...byTopic]
-    .map(([topic, history]) => weakSpot(topic, history, now - week))
+    .map(([topic, history]) => weakSpot(topic, history, now - mistakeWindow))
     .filter((s) => s !== null)
     .sort((a, b) => weight(b) - weight(a) || b.misses[0].at - a.misses[0].at);
 }
 
-function weakSpot(topic: string, history: Answer[], weekAgo: number): WeakSpot | null {
+function weakSpot(topic: string, history: Answer[], oldBefore: number): WeakSpot | null {
   const open = new Map<string, Answer[]>();
   const good = new Set<number>();
   const bad = new Set<number>();
@@ -49,7 +47,7 @@ function weakSpot(topic: string, history: Answer[], weekAgo: number): WeakSpot |
   const lastMiss = dayOf(misses[0].at);
   const known = [...good].filter((d) => !bad.has(d) && d < lastMiss);
   const knownOn = known.length ? Math.max(...known) : null;
-  const oldOneOff = knownOn === null && bad.size < 2 && misses[0].at < weekAgo;
+  const oldOneOff = knownOn === null && bad.size < 2 && misses[0].at < oldBefore;
   return oldOneOff ? null : { topic, misses, badDays: bad.size, knownOn };
 }
 

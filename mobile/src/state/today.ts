@@ -1,6 +1,6 @@
 import { tutorLesson, type TutorLesson } from "../ai/tutor";
 import { isLearned, taskId, topics, type Answer } from "../core/answers";
-import { dayOf } from "../core/days";
+import { dayOf, mistakeWindow } from "../core/days";
 import { topicsLeft } from "../core/grammar-path";
 import { buildLesson } from "../core/lesson";
 import { openMistakes, quotableMistake, studentRecord } from "../core/record";
@@ -30,7 +30,6 @@ const mistakes = 3;
 const grammarQuestions = 2;
 const sentences = 2;
 const mistakesToRead = 30;
-const week = 7 * 24 * 60 * 60_000;
 
 // Keep the exact shuffled tasks promised on Home until the inputs change.
 type Preview = { answers: Answer[]; finished: ReadonlySet<string>; key: string; tasks: Task[] };
@@ -250,7 +249,7 @@ export function lastLesson(): LastLesson | undefined {
  * them, one with a rule behind it for the tutor to teach. */
 export function mistakeToShow(open: Answer[], tasks?: Task[]) {
   const asked = tasks && new Set(tasks.map((t) => `${t.topic} ${t.item}`));
-  return quotableMistake(open, Date.now() - week, (a) =>
+  return quotableMistake(open, Date.now() - mistakeWindow, (a) =>
     asked ? asked.has(`${a.topic} ${a.item}`) : !a.topic.startsWith(topics.word),
   );
 }
