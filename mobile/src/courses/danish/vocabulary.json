@@ -30137,5 +30137,5959 @@
   ],
   "level": "b1",
   "pos": "adjective"
+ },
+ {
+  "id": 2290,
+  "target": "selvfølgelig",
+  "forms": [
+   "selvfølgeligt",
+   "selvfølgelige"
+  ],
+  "known": [
+   "natural"
+  ],
+  "level": "b2",
+  "pos": "adjective"
+ },
+ {
+  "id": 2291,
+  "target": "stort set",
+  "forms": [],
+  "known": [
+   "by and large"
+  ],
+  "level": "b2",
+  "pos": "adverb"
+ },
+ {
+  "id": 2292,
+  "target": "en baggrund",
+  "forms": [
+   "baggrunden",
+   "baggrunde",
+   "baggrundene"
+  ],
+  "known": [
+   "background"
+  ],
+  "level": "b2",
+  "pos": "noun"
+ },
+ {
+  "id": 2293,
+  "target": "at leve op til",
+  "forms": [
+   "lever op til",
+   "levede op til",
+   "levet op til"
+  ],
+  "known": [
+   "to live up to"
+  ],
+  "level": "b2",
+  "pos": "verb"
+ },
+ {
+  "id": 2294,
+  "target": "en indsats",
+  "forms": [
+   "indsatsen",
+   "indsatser",
+   "indsatserne"
+  ],
+  "known": [
+   "effort"
+  ],
+  "level": "b2",
+  "pos": "noun"
+ },
+ {
+  "id": 2295,
+  "target": "en vælger",
+  "forms": [
+   "vælgeren",
+   "vælgere",
+   "vælgerne"
+  ],
+  "known": [
+   "voter"
+  ],
+  "level": "b2",
+  "pos": "noun"
+ },
+ {
+  "id": 2296,
+  "target": "afgørende",
+  "forms": [],
+  "known": [
+   "decisive"
+  ],
+  "level": "b2",
+  "pos": "adjective"
+ },
+ {
+  "id": 2297,
+  "target": "en udgave",
+  "forms": [
+   "udgaven",
+   "udgaver",
+   "udgaverne"
+  ],
+  "known": [
+   "edition",
+   "version"
+  ],
+  "level": "b2",
+  "pos": "noun"
+ },
+ {
+  "id": 2298,
+  "target": "en læser",
+  "forms": [
+   "læseren",
+   "læsere",
+   "læserne"
+  ],
+  "known": [
+   "reader"
+  ],
+  "level": "b2",
+  "pos": "noun"
+ },
+ {
+  "id": 2299,
+  "target": "ligeledes",
+  "forms": [],
+  "known": [
+   "likewise"
+  ],
+  "level": "b2",
+  "pos": "adverb"
+ },
+ {
+  "id": 2300,
+  "target": "en anledning",
+  "forms": [
+   "anledningen",
+   "anledninger",
+   "anledningerne"
+  ],
+  "known": [
+   "occasion"
+  ],
+  "level": "b2",
+  "pos": "noun"
+ },
+ {
+  "id": 2301,
+  "target": "et hensyn",
+  "forms": [
+   "hensynet",
+   "hensynene"
+  ],
+  "known": [
+   "consideration"
+  ],
+  "level": "b2",
+  "pos": "noun"
+ },
+ {
+  "id": 2302,
+  "target": "udelukkende",
+  "forms": [],
+  "known": [
+   "exclusively"
+  ],
+  "level": "b2",
+  "pos": "adverb"
+ },
+ {
+  "id": 2303,
+  "target": "en lytter",
+  "forms": [
+   "lytteren",
+   "lyttere",
+   "lytterne"
+  ],
+  "known": [
+   "listener"
+  ],
+  "level": "b2",
+  "pos": "noun"
+ },
+ {
+  "id": 2304,
+  "target": "at fremme",
+  "forms": [
+   "fremmer",
+   "fremmede",
+   "fremmet"
+  ],
+  "known": [
+   "to promote"
+  ],
+  "level": "b2",
+  "pos": "verb"
+ },
+ {
+  "id": 2305,
+  "target": "en sundhed",
+  "forms": [
+   "sundheden"
+  ],
+  "known": [
+   "health"
+  ],
+  "level": "b2",
+  "pos": "noun"
+ },
+ {
+  "id": 2306,
+  "target": "grundlæggende",
+  "forms": [],
+  "known": [
+   "basic",
+   "fundamental"
+  ],
+  "level": "b2",
+  "pos": "adjective"
+ },
+ {
+  "id": 2307,
+  "target": "at sørge",
+  "forms": [
+   "sørger",
+   "sørgede",
+   "sørget"
+  ],
+  "known": [
+   "to mourn"
+  ],
+  "level": "b2",
+  "pos": "verb"
+ },
+ {
+  "id": 2308,
+  "target": "en anmeldelse",
+  "forms": [
+   "anmeldelsen",
+   "anmeldelser",
+   "anmeldelserne"
+  ],
+  "known": [
+   "review"
+  ],
+  "level": "b2",
+  "pos": "noun"
+ },
+ {
+  "id": 2309,
+  "target": "kritisk",
+  "forms": [
+   "kritiske"
+  ],
+  "known": [
+   "critical"
+  ],
+  "level": "b2",
+  "pos": "adjective"
+ },
+ {
+  "id": 2310,
+  "target": "et omfang",
+  "forms": [
+   "omfanget"
+  ],
+  "known": [
+   "extent",
+   "scale"
+  ],
+  "level": "b2",
+  "pos": "noun"
+ },
+ {
+  "id": 2311,
+  "target": "et bidrag",
+  "forms": [
+   "bidraget",
+   "bidragene"
+  ],
+  "known": [
+   "contribution"
+  ],
+  "level": "b2",
+  "pos": "noun"
+ },
+ {
+  "id": 2312,
+  "target": "overraskende",
+  "forms": [],
+  "known": [
+   "surprising"
+  ],
+  "level": "b2",
+  "pos": "adjective"
+ },
+ {
+  "id": 2313,
+  "target": "et værk",
+  "forms": [
+   "værket",
+   "værker",
+   "værkerne"
+  ],
+  "known": [
+   "work of art",
+   "work"
+  ],
+  "level": "b2",
+  "pos": "noun"
+ },
+ {
+  "id": 2314,
+  "target": "en opfattelse",
+  "forms": [
+   "opfattelsen",
+   "opfattelser",
+   "opfattelserne"
+  ],
+  "known": [
+   "perception",
+   "view"
+  ],
+  "level": "b2",
+  "pos": "noun"
+ },
+ {
+  "id": 2315,
+  "target": "en lovgivning",
+  "forms": [
+   "lovgivningen",
+   "lovgivninger",
+   "lovgivningerne"
+  ],
+  "known": [
+   "legislation"
+  ],
+  "level": "b2",
+  "pos": "noun"
+ },
+ {
+  "id": 2316,
+  "target": "et vilkår",
+  "forms": [
+   "vilkåret",
+   "vilkårene"
+  ],
+  "known": [
+   "term",
+   "condition"
+  ],
+  "level": "b2",
+  "pos": "noun"
+ },
+ {
+  "id": 2317,
+  "target": "en modstand",
+  "forms": [
+   "modstanden"
+  ],
+  "known": [
+   "resistance"
+  ],
+  "level": "b2",
+  "pos": "noun"
+ },
+ {
+  "id": 2318,
+  "target": "at håndtere",
+  "forms": [
+   "håndterer",
+   "håndterede",
+   "håndteret"
+  ],
+  "known": [
+   "to handle"
+  ],
+  "level": "b2",
+  "pos": "verb"
+ },
+ {
+  "id": 2319,
+  "target": "et forløb",
+  "forms": [
+   "forløbet",
+   "forløbene"
+  ],
+  "known": [
+   "course of events"
+  ],
+  "level": "b2",
+  "pos": "noun"
+ },
+ {
+  "id": 2320,
+  "target": "et demokrati",
+  "forms": [
+   "demokratiet",
+   "demokratier",
+   "demokratierne"
+  ],
+  "known": [
+   "democracy"
+  ],
+  "level": "b2",
+  "pos": "noun"
+ },
+ {
+  "id": 2321,
+  "target": "at bevare",
+  "forms": [
+   "bevarer",
+   "bevarede",
+   "bevaret"
+  ],
+  "known": [
+   "to preserve"
+  ],
+  "level": "b2",
+  "pos": "verb"
+ },
+ {
+  "id": 2322,
+  "target": "en andel",
+  "forms": [
+   "andelen",
+   "andele",
+   "andelene"
+  ],
+  "known": [
+   "share"
+  ],
+  "level": "b2",
+  "pos": "noun"
+ },
+ {
+  "id": 2323,
+  "target": "en bestyrelse",
+  "forms": [
+   "bestyrelsen",
+   "bestyrelser",
+   "bestyrelserne"
+  ],
+  "known": [
+   "board of directors"
+  ],
+  "level": "b2",
+  "pos": "noun"
+ },
+ {
+  "id": 2324,
+  "target": "at modtage",
+  "forms": [
+   "modtager",
+   "modtog",
+   "modtaget"
+  ],
+  "known": [
+   "to receive"
+  ],
+  "level": "b2",
+  "pos": "verb"
+ },
+ {
+  "id": 2325,
+  "target": "en dannelse",
+  "forms": [
+   "dannelsen"
+  ],
+  "known": [
+   "formation",
+   "general education"
+  ],
+  "level": "b2",
+  "pos": "noun"
+ },
+ {
+  "id": 2326,
+  "target": "at foretage",
+  "forms": [
+   "foretager",
+   "foretog",
+   "foretaget"
+  ],
+  "known": [
+   "to carry out"
+  ],
+  "level": "b2",
+  "pos": "verb"
+ },
+ {
+  "id": 2327,
+  "target": "at benytte",
+  "forms": [
+   "benytter",
+   "benyttede",
+   "benyttet"
+  ],
+  "known": [
+   "to use"
+  ],
+  "level": "b2",
+  "pos": "verb"
+ },
+ {
+  "id": 2328,
+  "target": "at begå",
+  "forms": [
+   "begår",
+   "begik",
+   "begået"
+  ],
+  "known": [
+   "to commit"
+  ],
+  "level": "b2",
+  "pos": "verb"
+ },
+ {
+  "id": 2329,
+  "target": "at overtage",
+  "forms": [
+   "overtager",
+   "overtog",
+   "overtaget"
+  ],
+  "known": [
+   "to take over"
+  ],
+  "level": "b2",
+  "pos": "verb"
+ },
+ {
+  "id": 2330,
+  "target": "en fremgang",
+  "forms": [
+   "fremgangen",
+   "fremgange",
+   "fremgangene"
+  ],
+  "known": [
+   "progress"
+  ],
+  "level": "b2",
+  "pos": "noun"
+ },
+ {
+  "id": 2331,
+  "target": "at bekæmpe",
+  "forms": [
+   "bekæmper",
+   "bekæmpede",
+   "bekæmpet"
+  ],
+  "known": [
+   "to fight",
+   "to combat"
+  ],
+  "level": "b2",
+  "pos": "verb"
+ },
+ {
+  "id": 2332,
+  "target": "en tendens",
+  "forms": [
+   "tendensen",
+   "tendenser",
+   "tendenserne"
+  ],
+  "known": [
+   "tendency",
+   "trend"
+  ],
+  "level": "b2",
+  "pos": "noun"
+ },
+ {
+  "id": 2333,
+  "target": "en overvågning",
+  "forms": [
+   "overvågningen"
+  ],
+  "known": [
+   "surveillance"
+  ],
+  "level": "b2",
+  "pos": "noun"
+ },
+ {
+  "id": 2334,
+  "target": "truet",
+  "forms": [
+   "truede"
+  ],
+  "known": [
+   "threatened"
+  ],
+  "level": "b2",
+  "pos": "adjective"
+ },
+ {
+  "id": 2335,
+  "target": "en fornuft",
+  "forms": [
+   "fornuften"
+  ],
+  "known": [
+   "reason",
+   "common sense"
+  ],
+  "level": "b2",
+  "pos": "noun"
+ },
+ {
+  "id": 2336,
+  "target": "at true",
+  "forms": [
+   "truer",
+   "truede",
+   "truet"
+  ],
+  "known": [
+   "to threaten"
+  ],
+  "level": "b2",
+  "pos": "verb"
+ },
+ {
+  "id": 2337,
+  "target": "en omsætning",
+  "forms": [
+   "omsætningen"
+  ],
+  "known": [
+   "turnover"
+  ],
+  "level": "b2",
+  "pos": "noun"
+ },
+ {
+  "id": 2338,
+  "target": "en integration",
+  "forms": [
+   "integrationen"
+  ],
+  "known": [
+   "integration"
+  ],
+  "level": "b2",
+  "pos": "noun"
+ },
+ {
+  "id": 2339,
+  "target": "at udvide",
+  "forms": [
+   "udvider",
+   "udvidede",
+   "udvidet"
+  ],
+  "known": [
+   "to expand"
+  ],
+  "level": "b2",
+  "pos": "verb"
+ },
+ {
+  "id": 2340,
+  "target": "at opgive",
+  "forms": [
+   "opgiver",
+   "opgav",
+   "opgivet"
+  ],
+  "known": [
+   "to give up"
+  ],
+  "level": "b2",
+  "pos": "verb"
+ },
+ {
+  "id": 2341,
+  "target": "et overgreb",
+  "forms": [
+   "overgrebet",
+   "overgrebene"
+  ],
+  "known": [
+   "assault"
+  ],
+  "level": "b2",
+  "pos": "noun"
+ },
+ {
+  "id": 2342,
+  "target": "en henvisning",
+  "forms": [
+   "henvisningen",
+   "henvisninger",
+   "henvisningerne"
+  ],
+  "known": [
+   "reference",
+   "referral"
+  ],
+  "level": "b2",
+  "pos": "noun"
+ },
+ {
+  "id": 2343,
+  "target": "at afsløre",
+  "forms": [
+   "afslører",
+   "afslørede",
+   "afsløret"
+  ],
+  "known": [
+   "to reveal"
+  ],
+  "level": "b2",
+  "pos": "verb"
+ },
+ {
+  "id": 2344,
+  "target": "udbredt",
+  "forms": [
+   "udbredte"
+  ],
+  "known": [
+   "widespread"
+  ],
+  "level": "b2",
+  "pos": "adjective"
+ },
+ {
+  "id": 2345,
+  "target": "en afstemning",
+  "forms": [
+   "afstemningen",
+   "afstemninger",
+   "afstemningerne"
+  ],
+  "known": [
+   "vote"
+  ],
+  "level": "b2",
+  "pos": "noun"
+ },
+ {
+  "id": 2346,
+  "target": "målrettet",
+  "forms": [
+   "målrettede"
+  ],
+  "known": [
+   "goal-oriented"
+  ],
+  "level": "b2",
+  "pos": "adjective"
+ },
+ {
+  "id": 2347,
+  "target": "en fremstilling",
+  "forms": [
+   "fremstillingen",
+   "fremstillinger",
+   "fremstillingerne"
+  ],
+  "known": [
+   "production"
+  ],
+  "level": "b2",
+  "pos": "noun"
+ },
+ {
+  "id": 2348,
+  "target": "en påstand",
+  "forms": [
+   "påstanden",
+   "påstande",
+   "påstandene"
+  ],
+  "known": [
+   "claim"
+  ],
+  "level": "b2",
+  "pos": "noun"
+ },
+ {
+  "id": 2349,
+  "target": "et tilskud",
+  "forms": [
+   "tilskuddet",
+   "tilskuddene"
+  ],
+  "known": [
+   "subsidy"
+  ],
+  "level": "b2",
+  "pos": "noun"
+ },
+ {
+  "id": 2350,
+  "target": "et motiv",
+  "forms": [
+   "motivet",
+   "motiver",
+   "motiverne"
+  ],
+  "known": [
+   "motive"
+  ],
+  "level": "b2",
+  "pos": "noun"
+ },
+ {
+  "id": 2351,
+  "target": "at sigte",
+  "forms": [
+   "sigter",
+   "sigtede",
+   "sigtet"
+  ],
+  "known": [
+   "to aim"
+  ],
+  "level": "b2",
+  "pos": "verb"
+ },
+ {
+  "id": 2352,
+  "target": "foreløbig",
+  "forms": [
+   "foreløbigt",
+   "foreløbige"
+  ],
+  "known": [
+   "provisional"
+  ],
+  "level": "b2",
+  "pos": "adjective"
+ },
+ {
+  "id": 2353,
+  "target": "angiveligt",
+  "forms": [],
+  "known": [
+   "allegedly"
+  ],
+  "level": "b2",
+  "pos": "adverb"
+ },
+ {
+  "id": 2354,
+  "target": "en myndighed",
+  "forms": [
+   "myndigheden",
+   "myndigheder",
+   "myndighederne"
+  ],
+  "known": [
+   "authority"
+  ],
+  "level": "b2",
+  "pos": "noun"
+ },
+ {
+  "id": 2355,
+  "target": "en hensigt",
+  "forms": [
+   "hensigten",
+   "hensigter",
+   "hensigterne"
+  ],
+  "known": [
+   "intention"
+  ],
+  "level": "b2",
+  "pos": "noun"
+ },
+ {
+  "id": 2356,
+  "target": "en bevidsthed",
+  "forms": [
+   "bevidstheden",
+   "bevidstheder",
+   "bevidsthederne"
+  ],
+  "known": [
+   "awareness",
+   "consciousness"
+  ],
+  "level": "b2",
+  "pos": "noun"
+ },
+ {
+  "id": 2357,
+  "target": "at vidne",
+  "forms": [
+   "vidner",
+   "vidnede",
+   "vidnet"
+  ],
+  "known": [
+   "to testify"
+  ],
+  "level": "b2",
+  "pos": "verb"
+ },
+ {
+  "id": 2358,
+  "target": "et samtykke",
+  "forms": [
+   "samtykket",
+   "samtykker",
+   "samtykkerne"
+  ],
+  "known": [
+   "consent"
+  ],
+  "level": "b2",
+  "pos": "noun"
+ },
+ {
+  "id": 2359,
+  "target": "en omsorg",
+  "forms": [
+   "omsorgen"
+  ],
+  "known": [
+   "care"
+  ],
+  "level": "b2",
+  "pos": "noun"
+ },
+ {
+  "id": 2360,
+  "target": "en afgift",
+  "forms": [
+   "afgiften",
+   "afgifter",
+   "afgifterne"
+  ],
+  "known": [
+   "tax",
+   "duty"
+  ],
+  "level": "b2",
+  "pos": "noun"
+ },
+ {
+  "id": 2361,
+  "target": "en mistænkt",
+  "forms": [
+   "mistænkte"
+  ],
+  "known": [
+   "suspect"
+  ],
+  "level": "b2",
+  "pos": "noun"
+ },
+ {
+  "id": 2362,
+  "target": "en fattigdom",
+  "forms": [
+   "fattigdommen"
+  ],
+  "known": [
+   "poverty"
+  ],
+  "level": "b2",
+  "pos": "noun"
+ },
+ {
+  "id": 2363,
+  "target": "en rigdom",
+  "forms": [
+   "rigdommen",
+   "rigdomme",
+   "rigdommene"
+  ],
+  "known": [
+   "wealth"
+  ],
+  "level": "b2",
+  "pos": "noun"
+ },
+ {
+  "id": 2364,
+  "target": "en ansættelse",
+  "forms": [
+   "ansættelsen",
+   "ansættelser",
+   "ansættelserne"
+  ],
+  "known": [
+   "employment"
+  ],
+  "level": "b2",
+  "pos": "noun"
+ },
+ {
+  "id": 2365,
+  "target": "en lidelse",
+  "forms": [
+   "lidelsen",
+   "lidelser",
+   "lidelserne"
+  ],
+  "known": [
+   "suffering",
+   "disorder"
+  ],
+  "level": "b2",
+  "pos": "noun"
+ },
+ {
+  "id": 2366,
+  "target": "en folkeafstemning",
+  "forms": [
+   "folkeafstemningen",
+   "folkeafstemninger",
+   "folkeafstemningerne"
+  ],
+  "known": [
+   "referendum"
+  ],
+  "level": "b2",
+  "pos": "noun"
+ },
+ {
+  "id": 2367,
+  "target": "en oprindelse",
+  "forms": [
+   "oprindelsen",
+   "oprindelser",
+   "oprindelserne"
+  ],
+  "known": [
+   "origin"
+  ],
+  "level": "b2",
+  "pos": "noun"
+ },
+ {
+  "id": 2368,
+  "target": "at foregå",
+  "forms": [
+   "foregår",
+   "foregik",
+   "foregået"
+  ],
+  "known": [
+   "to take place"
+  ],
+  "level": "b2",
+  "pos": "verb"
+ },
+ {
+  "id": 2369,
+  "target": "overbevisende",
+  "forms": [],
+  "known": [
+   "convincing"
+  ],
+  "level": "b2",
+  "pos": "adjective"
+ },
+ {
+  "id": 2370,
+  "target": "en ordning",
+  "forms": [
+   "ordningen",
+   "ordninger",
+   "ordningerne"
+  ],
+  "known": [
+   "arrangement",
+   "scheme"
+  ],
+  "level": "b2",
+  "pos": "noun"
+ },
+ {
+  "id": 2371,
+  "target": "en investering",
+  "forms": [
+   "investeringen",
+   "investeringer",
+   "investeringerne"
+  ],
+  "known": [
+   "investment"
+  ],
+  "level": "b2",
+  "pos": "noun"
+ },
+ {
+  "id": 2372,
+  "target": "en redaktør",
+  "forms": [
+   "redaktøren",
+   "redaktører",
+   "redaktørerne"
+  ],
+  "known": [
+   "editor"
+  ],
+  "level": "b2",
+  "pos": "noun"
+ },
+ {
+  "id": 2373,
+  "target": "at ane",
+  "forms": [
+   "aner",
+   "anede",
+   "anet"
+  ],
+  "known": [
+   "to suspect",
+   "to sense"
+  ],
+  "level": "b2",
+  "pos": "verb"
+ },
+ {
+  "id": 2374,
+  "target": "at opfylde",
+  "forms": [
+   "opfylder",
+   "opfyldte",
+   "opfyldt"
+  ],
+  "known": [
+   "to fulfil"
+  ],
+  "level": "b2",
+  "pos": "verb"
+ },
+ {
+  "id": 2375,
+  "target": "en påvirkning",
+  "forms": [
+   "påvirkningen",
+   "påvirkningerne"
+  ],
+  "known": [
+   "influence"
+  ],
+  "level": "b2",
+  "pos": "noun"
+ },
+ {
+  "id": 2376,
+  "target": "at anerkende",
+  "forms": [
+   "anerkender",
+   "anerkendte",
+   "anerkendt"
+  ],
+  "known": [
+   "to acknowledge"
+  ],
+  "level": "b2",
+  "pos": "verb"
+ },
+ {
+  "id": 2377,
+  "target": "at omfatte",
+  "forms": [
+   "omfatter",
+   "omfattede",
+   "omfattet"
+  ],
+  "known": [
+   "to include",
+   "to comprise"
+  ],
+  "level": "b2",
+  "pos": "verb"
+ },
+ {
+  "id": 2378,
+  "target": "en forhandling",
+  "forms": [
+   "forhandlingen",
+   "forhandlinger",
+   "forhandlingerne"
+  ],
+  "known": [
+   "negotiation"
+  ],
+  "level": "b2",
+  "pos": "noun"
+ },
+ {
+  "id": 2379,
+  "target": "at opstå",
+  "forms": [
+   "opstår",
+   "opstod",
+   "opstået"
+  ],
+  "known": [
+   "to arise"
+  ],
+  "level": "b2",
+  "pos": "verb"
+ },
+ {
+  "id": 2380,
+  "target": "at finansiere",
+  "forms": [
+   "finansierer",
+   "finansierede",
+   "finansieret"
+  ],
+  "known": [
+   "to finance"
+  ],
+  "level": "b2",
+  "pos": "verb"
+ },
+ {
+  "id": 2381,
+  "target": "en overenskomst",
+  "forms": [
+   "overenskomsten",
+   "overenskomster",
+   "overenskomsterne"
+  ],
+  "known": [
+   "collective agreement"
+  ],
+  "level": "b2",
+  "pos": "noun"
+ },
+ {
+  "id": 2382,
+  "target": "en betingelse",
+  "forms": [
+   "betingelsen",
+   "betingelser",
+   "betingelserne"
+  ],
+  "known": [
+   "condition"
+  ],
+  "level": "b2",
+  "pos": "noun"
+ },
+ {
+  "id": 2383,
+  "target": "en forebyggelse",
+  "forms": [
+   "forebyggelsen"
+  ],
+  "known": [
+   "prevention"
+  ],
+  "level": "b2",
+  "pos": "noun"
+ },
+ {
+  "id": 2384,
+  "target": "øjeblikkeligt",
+  "forms": [],
+  "known": [
+   "immediately"
+  ],
+  "level": "b2",
+  "pos": "adverb"
+ },
+ {
+  "id": 2385,
+  "target": "en ensomhed",
+  "forms": [
+   "ensomheden"
+  ],
+  "known": [
+   "loneliness"
+  ],
+  "level": "b2",
+  "pos": "noun"
+ },
+ {
+  "id": 2386,
+  "target": "en fortolkning",
+  "forms": [
+   "fortolkningen",
+   "fortolkninger",
+   "fortolkningerne"
+  ],
+  "known": [
+   "interpretation"
+  ],
+  "level": "b2",
+  "pos": "noun"
+ },
+ {
+  "id": 2387,
+  "target": "en forudsætning",
+  "forms": [
+   "forudsætningen",
+   "forudsætninger",
+   "forudsætningerne"
+  ],
+  "known": [
+   "prerequisite",
+   "condition"
+  ],
+  "level": "b2",
+  "pos": "noun"
+ },
+ {
+  "id": 2388,
+  "target": "at opfordre",
+  "forms": [
+   "opfordrer",
+   "opfordrede",
+   "opfordret"
+  ],
+  "known": [
+   "to urge"
+  ],
+  "level": "b2",
+  "pos": "verb"
+ },
+ {
+  "id": 2389,
+  "target": "at fremhæve",
+  "forms": [
+   "fremhæver",
+   "fremhævede",
+   "fremhævet"
+  ],
+  "known": [
+   "to highlight"
+  ],
+  "level": "b2",
+  "pos": "verb"
+ },
+ {
+  "id": 2390,
+  "target": "at overgive",
+  "forms": [
+   "overgiver",
+   "overgav",
+   "overgivet"
+  ],
+  "known": [
+   "to hand over"
+  ],
+  "level": "b2",
+  "pos": "verb"
+ },
+ {
+  "id": 2391,
+  "target": "at henvise",
+  "forms": [
+   "henviser",
+   "henviste",
+   "henvist"
+  ],
+  "known": [
+   "to refer"
+  ],
+  "level": "b2",
+  "pos": "verb"
+ },
+ {
+  "id": 2392,
+  "target": "at indse",
+  "forms": [
+   "indser",
+   "indså",
+   "indset"
+  ],
+  "known": [
+   "to realise"
+  ],
+  "level": "b2",
+  "pos": "verb"
+ },
+ {
+  "id": 2393,
+  "target": "at udgive",
+  "forms": [
+   "udgiver",
+   "udgav",
+   "udgivet"
+  ],
+  "known": [
+   "to publish"
+  ],
+  "level": "b2",
+  "pos": "verb"
+ },
+ {
+  "id": 2394,
+  "target": "en bæredygtighed",
+  "forms": [
+   "bæredygtigheden"
+  ],
+  "known": [
+   "sustainability"
+  ],
+  "level": "b2",
+  "pos": "noun"
+ },
+ {
+  "id": 2395,
+  "target": "en livsstil",
+  "forms": [
+   "livsstilen",
+   "livsstile",
+   "livsstilene"
+  ],
+  "known": [
+   "lifestyle"
+  ],
+  "level": "b2",
+  "pos": "noun"
+ },
+ {
+  "id": 2396,
+  "target": "at betragte",
+  "forms": [
+   "betragter",
+   "betragtede",
+   "betragtet"
+  ],
+  "known": [
+   "to regard",
+   "to look at"
+  ],
+  "level": "b2",
+  "pos": "verb"
+ },
+ {
+  "id": 2397,
+  "target": "at udsætte",
+  "forms": [
+   "udsætter",
+   "udsatte",
+   "udsat"
+  ],
+  "known": [
+   "to postpone"
+  ],
+  "level": "b2",
+  "pos": "verb"
+ },
+ {
+  "id": 2398,
+  "target": "en lettelse",
+  "forms": [
+   "lettelsen",
+   "lettelser",
+   "lettelserne"
+  ],
+  "known": [
+   "relief"
+  ],
+  "level": "b2",
+  "pos": "noun"
+ },
+ {
+  "id": 2399,
+  "target": "at efterlade",
+  "forms": [
+   "efterlader",
+   "efterlod",
+   "efterladt"
+  ],
+  "known": [
+   "to leave behind"
+  ],
+  "level": "b2",
+  "pos": "verb"
+ },
+ {
+  "id": 2400,
+  "target": "at nedlægge",
+  "forms": [
+   "nedlægger",
+   "nedlagde",
+   "nedlagt"
+  ],
+  "known": [
+   "to close down"
+  ],
+  "level": "b2",
+  "pos": "verb"
+ },
+ {
+  "id": 2401,
+  "target": "rystet",
+  "forms": [
+   "rystede"
+  ],
+  "known": [
+   "shaken"
+  ],
+  "level": "b2",
+  "pos": "adjective"
+ },
+ {
+  "id": 2402,
+  "target": "en begrænsning",
+  "forms": [
+   "begrænsningen",
+   "begrænsninger",
+   "begrænsningerne"
+  ],
+  "known": [
+   "limitation"
+  ],
+  "level": "b2",
+  "pos": "noun"
+ },
+ {
+  "id": 2403,
+  "target": "en ydelse",
+  "forms": [
+   "ydelsen",
+   "ydelser",
+   "ydelserne"
+  ],
+  "known": [
+   "benefit",
+   "service"
+  ],
+  "level": "b2",
+  "pos": "noun"
+ },
+ {
+  "id": 2404,
+  "target": "en skuffelse",
+  "forms": [
+   "skuffelsen",
+   "skuffelser",
+   "skuffelserne"
+  ],
+  "known": [
+   "disappointment"
+  ],
+  "level": "b2",
+  "pos": "noun"
+ },
+ {
+  "id": 2405,
+  "target": "en levering",
+  "forms": [
+   "leveringen",
+   "leveringer",
+   "leveringerne"
+  ],
+  "known": [
+   "delivery"
+  ],
+  "level": "b2",
+  "pos": "noun"
+ },
+ {
+  "id": 2406,
+  "target": "en anklage",
+  "forms": [
+   "anklagen",
+   "anklager",
+   "anklagerne"
+  ],
+  "known": [
+   "accusation"
+  ],
+  "level": "b2",
+  "pos": "noun"
+ },
+ {
+  "id": 2407,
+  "target": "en diagnose",
+  "forms": [
+   "diagnosen",
+   "diagnoser",
+   "diagnoserne"
+  ],
+  "known": [
+   "diagnosis"
+  ],
+  "level": "b2",
+  "pos": "noun"
+ },
+ {
+  "id": 2408,
+  "target": "at udgøre",
+  "forms": [
+   "udgør",
+   "udgjorde",
+   "udgjort"
+  ],
+  "known": [
+   "to constitute"
+  ],
+  "level": "b2",
+  "pos": "verb"
+ },
+ {
+  "id": 2409,
+  "target": "en smitte",
+  "forms": [
+   "smitten"
+  ],
+  "known": [
+   "infection"
+  ],
+  "level": "b2",
+  "pos": "noun"
+ },
+ {
+  "id": 2410,
+  "target": "en konkurrent",
+  "forms": [
+   "konkurrenten",
+   "konkurrenter",
+   "konkurrenterne"
+  ],
+  "known": [
+   "competitor"
+  ],
+  "level": "b2",
+  "pos": "noun"
+ },
+ {
+  "id": 2411,
+  "target": "en efterforskning",
+  "forms": [
+   "efterforskningen",
+   "efterforskninger",
+   "efterforskningerne"
+  ],
+  "known": [
+   "investigation"
+  ],
+  "level": "b2",
+  "pos": "noun"
+ },
+ {
+  "id": 2412,
+  "target": "et gebyr",
+  "forms": [
+   "gebyret",
+   "gebyrer",
+   "gebyrerne"
+  ],
+  "known": [
+   "fee"
+  ],
+  "level": "b2",
+  "pos": "noun"
+ },
+ {
+  "id": 2413,
+  "target": "aggressiv",
+  "forms": [
+   "aggressivt",
+   "aggressive",
+   "aggressivere"
+  ],
+  "known": [
+   "aggressive"
+  ],
+  "level": "b2",
+  "pos": "adjective"
+ },
+ {
+  "id": 2414,
+  "target": "giftig",
+  "forms": [
+   "giftigt",
+   "giftige",
+   "giftigere"
+  ],
+  "known": [
+   "poisonous"
+  ],
+  "level": "b2",
+  "pos": "adjective"
+ },
+ {
+  "id": 2415,
+  "target": "en overskrift",
+  "forms": [
+   "overskriften",
+   "overskrifter",
+   "overskrifterne"
+  ],
+  "known": [
+   "headline"
+  ],
+  "level": "b2",
+  "pos": "noun"
+ },
+ {
+  "id": 2416,
+  "target": "en aktie",
+  "forms": [
+   "aktien",
+   "aktier",
+   "aktierne"
+  ],
+  "known": [
+   "share"
+  ],
+  "level": "b2",
+  "pos": "noun"
+ },
+ {
+  "id": 2417,
+  "target": "en ytringsfrihed",
+  "forms": [
+   "ytringsfriheden"
+  ],
+  "known": [
+   "freedom of speech"
+  ],
+  "level": "b2",
+  "pos": "noun"
+ },
+ {
+  "id": 2418,
+  "target": "en afhængighed",
+  "forms": [
+   "afhængigheden",
+   "afhængigheder",
+   "afhængighederne"
+  ],
+  "known": [
+   "addiction",
+   "dependence"
+  ],
+  "level": "b2",
+  "pos": "noun"
+ },
+ {
+  "id": 2419,
+  "target": "en skik",
+  "forms": [
+   "skikken",
+   "skikke",
+   "skikkene"
+  ],
+  "known": [
+   "custom"
+  ],
+  "level": "b2",
+  "pos": "noun"
+ },
+ {
+  "id": 2420,
+  "target": "en leverandør",
+  "forms": [
+   "leverandøren",
+   "leverandører",
+   "leverandørerne"
+  ],
+  "known": [
+   "supplier"
+  ],
+  "level": "b2",
+  "pos": "noun"
+ },
+ {
+  "id": 2421,
+  "target": "misundelig",
+  "forms": [
+   "misundeligt",
+   "misundelige"
+  ],
+  "known": [
+   "envious"
+  ],
+  "level": "b2",
+  "pos": "adjective"
+ },
+ {
+  "id": 2422,
+  "target": "en svindel",
+  "forms": [
+   "svindelen"
+  ],
+  "known": [
+   "fraud"
+  ],
+  "level": "b2",
+  "pos": "noun"
+ },
+ {
+  "id": 2423,
+  "target": "en frist",
+  "forms": [
+   "fristen",
+   "frister",
+   "fristerne"
+  ],
+  "known": [
+   "deadline"
+  ],
+  "level": "b2",
+  "pos": "noun"
+ },
+ {
+  "id": 2424,
+  "target": "at forlange",
+  "forms": [
+   "forlanger",
+   "forlangte",
+   "forlangt"
+  ],
+  "known": [
+   "to demand"
+  ],
+  "level": "b2",
+  "pos": "verb"
+ },
+ {
+  "id": 2425,
+  "target": "en ledighed",
+  "forms": [
+   "ledigheden"
+  ],
+  "known": [
+   "unemployment"
+  ],
+  "level": "b2",
+  "pos": "noun"
+ },
+ {
+  "id": 2426,
+  "target": "at understrege",
+  "forms": [
+   "understreger",
+   "understregede",
+   "understreget"
+  ],
+  "known": [
+   "to emphasise"
+  ],
+  "level": "b2",
+  "pos": "verb"
+ },
+ {
+  "id": 2427,
+  "target": "gensidig",
+  "forms": [
+   "gensidigt",
+   "gensidige"
+  ],
+  "known": [
+   "mutual"
+  ],
+  "level": "b2",
+  "pos": "adjective"
+ },
+ {
+  "id": 2428,
+  "target": "krævende",
+  "forms": [],
+  "known": [
+   "demanding"
+  ],
+  "level": "b2",
+  "pos": "adjective"
+ },
+ {
+  "id": 2429,
+  "target": "en vaccine",
+  "forms": [
+   "vaccinen",
+   "vacciner",
+   "vaccinerne"
+  ],
+  "known": [
+   "vaccine"
+  ],
+  "level": "b2",
+  "pos": "noun"
+ },
+ {
+  "id": 2430,
+  "target": "at gavne",
+  "forms": [
+   "gavner",
+   "gavnede",
+   "gavnet"
+  ],
+  "known": [
+   "to benefit"
+  ],
+  "level": "b2",
+  "pos": "verb"
+ },
+ {
+  "id": 2431,
+  "target": "en ansvarlighed",
+  "forms": [
+   "ansvarligheden"
+  ],
+  "known": [
+   "responsibility"
+  ],
+  "level": "b2",
+  "pos": "noun"
+ },
+ {
+  "id": 2432,
+  "target": "omstridt",
+  "forms": [
+   "omstridte"
+  ],
+  "known": [
+   "controversial"
+  ],
+  "level": "b2",
+  "pos": "adjective"
+ },
+ {
+  "id": 2433,
+  "target": "ensartet",
+  "forms": [
+   "ensartede"
+  ],
+  "known": [
+   "uniform"
+  ],
+  "level": "b2",
+  "pos": "adjective"
+ },
+ {
+  "id": 2434,
+  "target": "en rente",
+  "forms": [
+   "renten",
+   "renter",
+   "renterne"
+  ],
+  "known": [
+   "interest"
+  ],
+  "level": "b2",
+  "pos": "noun"
+ },
+ {
+  "id": 2435,
+  "target": "en modgang",
+  "forms": [
+   "modgangen"
+  ],
+  "known": [
+   "adversity"
+  ],
+  "level": "b2",
+  "pos": "noun"
+ },
+ {
+  "id": 2436,
+  "target": "at undlade",
+  "forms": [
+   "undlader",
+   "undlod",
+   "undladt"
+  ],
+  "known": [
+   "to refrain from"
+  ],
+  "level": "b2",
+  "pos": "verb"
+ },
+ {
+  "id": 2437,
+  "target": "en opsigelse",
+  "forms": [
+   "opsigelsen",
+   "opsigelser",
+   "opsigelserne"
+  ],
+  "known": [
+   "dismissal",
+   "notice"
+  ],
+  "level": "b2",
+  "pos": "noun"
+ },
+ {
+  "id": 2438,
+  "target": "bekymrende",
+  "forms": [],
+  "known": [
+   "worrying"
+  ],
+  "level": "b2",
+  "pos": "adjective"
+ },
+ {
+  "id": 2439,
+  "target": "ubevidst",
+  "forms": [
+   "ubevidste"
+  ],
+  "known": [
+   "unconscious"
+  ],
+  "level": "b2",
+  "pos": "adjective"
+ },
+ {
+  "id": 2440,
+  "target": "en trøst",
+  "forms": [
+   "trøsten"
+  ],
+  "known": [
+   "comfort"
+  ],
+  "level": "b2",
+  "pos": "noun"
+ },
+ {
+  "id": 2441,
+  "target": "en overtro",
+  "forms": [
+   "overtroen"
+  ],
+  "known": [
+   "superstition"
+  ],
+  "level": "b2",
+  "pos": "noun"
+ },
+ {
+  "id": 2442,
+  "target": "at udelukke",
+  "forms": [
+   "udelukker",
+   "udelukkede",
+   "udelukket"
+  ],
+  "known": [
+   "to exclude",
+   "to rule out"
+  ],
+  "level": "b2",
+  "pos": "verb"
+ },
+ {
+  "id": 2443,
+  "target": "at forudsige",
+  "forms": [
+   "forudsiger",
+   "forudsagde",
+   "forudsagt"
+  ],
+  "known": [
+   "to predict"
+  ],
+  "level": "b2",
+  "pos": "verb"
+ },
+ {
+  "id": 2444,
+  "target": "et symptom",
+  "forms": [
+   "symptomet",
+   "symptomer",
+   "symptomerne"
+  ],
+  "known": [
+   "symptom"
+  ],
+  "level": "b2",
+  "pos": "noun"
+ },
+ {
+  "id": 2445,
+  "target": "overfladisk",
+  "forms": [
+   "overfladiske"
+  ],
+  "known": [
+   "superficial"
+  ],
+  "level": "b2",
+  "pos": "adjective"
+ },
+ {
+  "id": 2446,
+  "target": "en jalousi",
+  "forms": [
+   "jalousien"
+  ],
+  "known": [
+   "jealousy"
+  ],
+  "level": "b2",
+  "pos": "noun"
+ },
+ {
+  "id": 2447,
+  "target": "at udrydde",
+  "forms": [
+   "udrydder",
+   "udryddede",
+   "udryddet"
+  ],
+  "known": [
+   "to exterminate"
+  ],
+  "level": "b2",
+  "pos": "verb"
+ },
+ {
+  "id": 2448,
+  "target": "at tilstå",
+  "forms": [
+   "tilstår",
+   "tilstod",
+   "tilstået"
+  ],
+  "known": [
+   "to confess"
+  ],
+  "level": "b2",
+  "pos": "verb"
+ },
+ {
+  "id": 2449,
+  "target": "at forøge",
+  "forms": [
+   "forøger",
+   "forøgede",
+   "forøget"
+  ],
+  "known": [
+   "to increase"
+  ],
+  "level": "b2",
+  "pos": "verb"
+ },
+ {
+  "id": 2450,
+  "target": "tvivlsom",
+  "forms": [
+   "tvivlsomt",
+   "tvivlsomme"
+  ],
+  "known": [
+   "doubtful"
+  ],
+  "level": "b2",
+  "pos": "adjective"
+ },
+ {
+  "id": 2451,
+  "target": "at forsørge",
+  "forms": [
+   "forsørger",
+   "forsørgede",
+   "forsørget"
+  ],
+  "known": [
+   "to provide for"
+  ],
+  "level": "b2",
+  "pos": "verb"
+ },
+ {
+  "id": 2452,
+  "target": "at iværksætte",
+  "forms": [
+   "iværksætter",
+   "iværksatte",
+   "iværksat"
+  ],
+  "known": [
+   "to launch",
+   "to initiate"
+  ],
+  "level": "b2",
+  "pos": "verb"
+ },
+ {
+  "id": 2453,
+  "target": "en tilbagegang",
+  "forms": [
+   "tilbagegangen",
+   "tilbagegange",
+   "tilbagegangene"
+  ],
+  "known": [
+   "decline"
+  ],
+  "level": "b2",
+  "pos": "noun"
+ },
+ {
+  "id": 2454,
+  "target": "en besparelse",
+  "forms": [
+   "besparelsen",
+   "besparelser",
+   "besparelserne"
+  ],
+  "known": [
+   "saving"
+  ],
+  "level": "b2",
+  "pos": "noun"
+ },
+ {
+  "id": 2455,
+  "target": "en aftager",
+  "forms": [
+   "aftageren",
+   "aftagere",
+   "aftagerne"
+  ],
+  "known": [
+   "buyer",
+   "customer"
+  ],
+  "level": "b2",
+  "pos": "noun"
+ },
+ {
+  "id": 2456,
+  "target": "troværdig",
+  "forms": [
+   "troværdigt",
+   "troværdige",
+   "troværdigere"
+  ],
+  "known": [
+   "credible"
+  ],
+  "level": "b2",
+  "pos": "adjective"
+ },
+ {
+  "id": 2457,
+  "target": "hyppig",
+  "forms": [
+   "hyppigt",
+   "hyppige",
+   "hyppigere"
+  ],
+  "known": [
+   "frequent"
+  ],
+  "level": "b2",
+  "pos": "adjective"
+ },
+ {
+  "id": 2458,
+  "target": "skeptisk",
+  "forms": [
+   "skeptiske"
+  ],
+  "known": [
+   "sceptical"
+  ],
+  "level": "b2",
+  "pos": "adjective"
+ },
+ {
+  "id": 2459,
+  "target": "en mistillid",
+  "forms": [
+   "mistilliden"
+  ],
+  "known": [
+   "distrust"
+  ],
+  "level": "b2",
+  "pos": "noun"
+ },
+ {
+  "id": 2460,
+  "target": "at efterligne",
+  "forms": [
+   "efterligner",
+   "efterlignede",
+   "efterlignet"
+  ],
+  "known": [
+   "to imitate"
+  ],
+  "level": "b2",
+  "pos": "verb"
+ },
+ {
+  "id": 2461,
+  "target": "en helbredelse",
+  "forms": [
+   "helbredelsen",
+   "helbredelser",
+   "helbredelserne"
+  ],
+  "known": [
+   "cure"
+  ],
+  "level": "b2",
+  "pos": "noun"
+ },
+ {
+  "id": 2462,
+  "target": "at bearbejde",
+  "forms": [
+   "bearbejder",
+   "bearbejdede",
+   "bearbejdet"
+  ],
+  "known": [
+   "to process",
+   "to adapt"
+  ],
+  "level": "b2",
+  "pos": "verb"
+ },
+ {
+  "id": 2463,
+  "target": "at undertrykke",
+  "forms": [
+   "undertrykker",
+   "undertrykte",
+   "undertrykt"
+  ],
+  "known": [
+   "to suppress",
+   "to oppress"
+  ],
+  "level": "b2",
+  "pos": "verb"
+ },
+ {
+  "id": 2464,
+  "target": "indviklet",
+  "forms": [
+   "indviklede"
+  ],
+  "known": [
+   "complicated"
+  ],
+  "level": "b2",
+  "pos": "adjective"
+ },
+ {
+  "id": 2465,
+  "target": "at spekulere",
+  "forms": [
+   "spekulerer",
+   "spekulerede",
+   "spekuleret"
+  ],
+  "known": [
+   "to wonder",
+   "to speculate"
+  ],
+  "level": "b2",
+  "pos": "verb"
+ },
+ {
+  "id": 2466,
+  "target": "en overvægt",
+  "forms": [
+   "overvægten"
+  ],
+  "known": [
+   "excess weight"
+  ],
+  "level": "b2",
+  "pos": "noun"
+ },
+ {
+  "id": 2467,
+  "target": "en hindring",
+  "forms": [
+   "hindringen",
+   "hindringer",
+   "hindringerne"
+  ],
+  "known": [
+   "obstacle"
+  ],
+  "level": "b2",
+  "pos": "noun"
+ },
+ {
+  "id": 2468,
+  "target": "at forudse",
+  "forms": [
+   "forudser",
+   "forudså",
+   "forudset"
+  ],
+  "known": [
+   "to foresee"
+  ],
+  "level": "b2",
+  "pos": "verb"
+ },
+ {
+  "id": 2469,
+  "target": "forudsigelig",
+  "forms": [
+   "forudsigeligt",
+   "forudsigelige"
+  ],
+  "known": [
+   "predictable"
+  ],
+  "level": "b2",
+  "pos": "adjective"
+ },
+ {
+  "id": 2470,
+  "target": "at besidde",
+  "forms": [
+   "besidder",
+   "besad",
+   "besiddet"
+  ],
+  "known": [
+   "to possess"
+  ],
+  "level": "b2",
+  "pos": "verb"
+ },
+ {
+  "id": 2471,
+  "target": "en målsætning",
+  "forms": [
+   "målsætningen",
+   "målsætninger",
+   "målsætningerne"
+  ],
+  "known": [
+   "objective"
+  ],
+  "level": "b2",
+  "pos": "noun"
+ },
+ {
+  "id": 2472,
+  "target": "at befinde sig",
+  "forms": [
+   "befinder sig",
+   "befandt sig",
+   "befundet sig"
+  ],
+  "known": [
+   "to be located"
+  ],
+  "level": "b2",
+  "pos": "verb"
+ },
+ {
+  "id": 2473,
+  "target": "at værdsætte",
+  "forms": [
+   "værdsætter",
+   "værdsatte",
+   "værdsat"
+  ],
+  "known": [
+   "to appreciate"
+  ],
+  "level": "b2",
+  "pos": "verb"
+ },
+ {
+  "id": 2474,
+  "target": "at overdrive",
+  "forms": [
+   "overdriver",
+   "overdrev",
+   "overdrevet"
+  ],
+  "known": [
+   "to exaggerate"
+  ],
+  "level": "b2",
+  "pos": "verb"
+ },
+ {
+  "id": 2475,
+  "target": "at henvende sig",
+  "forms": [
+   "henvender sig",
+   "henvendte sig",
+   "henvendt sig"
+  ],
+  "known": [
+   "to make contact"
+  ],
+  "level": "b2",
+  "pos": "verb"
+ },
+ {
+  "id": 2476,
+  "target": "sandsynlig",
+  "forms": [
+   "sandsynligt",
+   "sandsynlige",
+   "sandsynligere"
+  ],
+  "known": [
+   "probable"
+  ],
+  "level": "b2",
+  "pos": "adjective"
+ },
+ {
+  "id": 2477,
+  "target": "en udryddelse",
+  "forms": [
+   "udryddelsen",
+   "udryddelser",
+   "udryddelserne"
+  ],
+  "known": [
+   "extinction"
+  ],
+  "level": "b2",
+  "pos": "noun"
+ },
+ {
+  "id": 2478,
+  "target": "at udlede",
+  "forms": [
+   "udleder",
+   "udledte",
+   "udledt"
+  ],
+  "known": [
+   "to emit"
+  ],
+  "level": "b2",
+  "pos": "verb"
+ },
+ {
+  "id": 2479,
+  "target": "en færdighed",
+  "forms": [
+   "færdigheden",
+   "færdigheder",
+   "færdighederne"
+  ],
+  "known": [
+   "skill"
+  ],
+  "level": "b2",
+  "pos": "noun"
+ },
+ {
+  "id": 2480,
+  "target": "en forbryder",
+  "forms": [
+   "forbryderen",
+   "forbrydere",
+   "forbryderne"
+  ],
+  "known": [
+   "criminal"
+  ],
+  "level": "b2",
+  "pos": "noun"
+ },
+ {
+  "id": 2481,
+  "target": "en udledning",
+  "forms": [
+   "udledningen",
+   "udledninger",
+   "udledningerne"
+  ],
+  "known": [
+   "emission"
+  ],
+  "level": "b2",
+  "pos": "noun"
+ },
+ {
+  "id": 2482,
+  "target": "et immunforsvar",
+  "forms": [
+   "immunforsvaret"
+  ],
+  "known": [
+   "immune system"
+  ],
+  "level": "b2",
+  "pos": "noun"
+ },
+ {
+  "id": 2483,
+  "target": "en fortrydelse",
+  "forms": [
+   "fortrydelsen"
+  ],
+  "known": [
+   "regret"
+  ],
+  "level": "b2",
+  "pos": "noun"
+ },
+ {
+  "id": 2484,
+  "target": "et påskud",
+  "forms": [
+   "påskuddet",
+   "påskuddene"
+  ],
+  "known": [
+   "pretext"
+  ],
+  "level": "b2",
+  "pos": "noun"
+ },
+ {
+  "id": 2485,
+  "target": "hensynsløs",
+  "forms": [
+   "hensynsløst",
+   "hensynsløse"
+  ],
+  "known": [
+   "inconsiderate",
+   "reckless"
+  ],
+  "level": "b2",
+  "pos": "adjective"
+ },
+ {
+  "id": 2486,
+  "target": "en ophavsret",
+  "forms": [
+   "ophavsretten"
+  ],
+  "known": [
+   "copyright"
+  ],
+  "level": "b2",
+  "pos": "noun"
+ },
+ {
+  "id": 2487,
+  "target": "at hæmme",
+  "forms": [
+   "hæmmer",
+   "hæmmede",
+   "hæmmet"
+  ],
+  "known": [
+   "to inhibit"
+  ],
+  "level": "b2",
+  "pos": "verb"
+ },
+ {
+  "id": 2488,
+  "target": "at beklage",
+  "forms": [
+   "beklager",
+   "beklagede",
+   "beklaget"
+  ],
+  "known": [
+   "to regret",
+   "to apologise for"
+  ],
+  "level": "b2",
+  "pos": "verb"
+ },
+ {
+  "id": 2489,
+  "target": "at fortolke",
+  "forms": [
+   "fortolker",
+   "fortolkede",
+   "fortolket"
+  ],
+  "known": [
+   "to interpret"
+  ],
+  "level": "b2",
+  "pos": "verb"
+ },
+ {
+  "id": 2490,
+  "target": "at efterforske",
+  "forms": [
+   "efterforsker",
+   "efterforskede",
+   "efterforsket"
+  ],
+  "known": [
+   "to investigate"
+  ],
+  "level": "b2",
+  "pos": "verb"
+ },
+ {
+  "id": 2491,
+  "target": "et tilbageslag",
+  "forms": [
+   "tilbageslaget",
+   "tilbageslagene"
+  ],
+  "known": [
+   "setback"
+  ],
+  "level": "b2",
+  "pos": "noun"
+ },
+ {
+  "id": 2492,
+  "target": "at indebære",
+  "forms": [
+   "indebærer",
+   "indebar",
+   "indebåret"
+  ],
+  "known": [
+   "to involve",
+   "to entail"
+  ],
+  "level": "b2",
+  "pos": "verb"
+ },
+ {
+  "id": 2493,
+  "target": "en bivirkning",
+  "forms": [
+   "bivirkningen",
+   "bivirkninger",
+   "bivirkningerne"
+  ],
+  "known": [
+   "side effect"
+  ],
+  "level": "b2",
+  "pos": "noun"
+ },
+ {
+  "id": 2494,
+  "target": "at antyde",
+  "forms": [
+   "antyder",
+   "antydede",
+   "antydet"
+  ],
+  "known": [
+   "to hint",
+   "to imply"
+  ],
+  "level": "b2",
+  "pos": "verb"
+ },
+ {
+  "id": 2495,
+  "target": "et økosystem",
+  "forms": [
+   "økosystemet",
+   "økosystemer",
+   "økosystemerne"
+  ],
+  "known": [
+   "ecosystem"
+  ],
+  "level": "b2",
+  "pos": "noun"
+ },
+ {
+  "id": 2496,
+  "target": "antagelig",
+  "forms": [],
+  "known": [
+   "presumably"
+  ],
+  "level": "b2",
+  "pos": "adverb"
+ },
+ {
+  "id": 2497,
+  "target": "at afskedige",
+  "forms": [
+   "afskediger",
+   "afskedigede",
+   "afskediget"
+  ],
+  "known": [
+   "to dismiss"
+  ],
+  "level": "b2",
+  "pos": "verb"
+ },
+ {
+  "id": 2498,
+  "target": "at bebrejde",
+  "forms": [
+   "bebrejder",
+   "bebrejdede",
+   "bebrejdet"
+  ],
+  "known": [
+   "to blame"
+  ],
+  "level": "b2",
+  "pos": "verb"
+ },
+ {
+  "id": 2499,
+  "target": "at forpligte",
+  "forms": [
+   "forpligter",
+   "forpligtede",
+   "forpligtet"
+  ],
+  "known": [
+   "to oblige"
+  ],
+  "level": "b2",
+  "pos": "verb"
+ },
+ {
+  "id": 2500,
+  "target": "at formindske",
+  "forms": [
+   "formindsker",
+   "formindskede",
+   "formindsket"
+  ],
+  "known": [
+   "to reduce"
+  ],
+  "level": "b2",
+  "pos": "verb"
+ },
+ {
+  "id": 2501,
+  "target": "en aktionær",
+  "forms": [
+   "aktionæren",
+   "aktionærer",
+   "aktionærerne"
+  ],
+  "known": [
+   "shareholder"
+  ],
+  "level": "b2",
+  "pos": "noun"
+ },
+ {
+  "id": 2502,
+  "target": "at eksportere",
+  "forms": [
+   "eksporterer",
+   "eksporterede",
+   "eksporteret"
+  ],
+  "known": [
+   "to export"
+  ],
+  "level": "b2",
+  "pos": "verb"
+ },
+ {
+  "id": 2503,
+  "target": "at nedbringe",
+  "forms": [
+   "nedbringer",
+   "nedbragte",
+   "nedbragt"
+  ],
+  "known": [
+   "to bring down"
+  ],
+  "level": "b2",
+  "pos": "verb"
+ },
+ {
+  "id": 2504,
+  "target": "usandsynlig",
+  "forms": [
+   "usandsynligt",
+   "usandsynlige",
+   "usandsynligere"
+  ],
+  "known": [
+   "improbable"
+  ],
+  "level": "b2",
+  "pos": "adjective"
+ },
+ {
+  "id": 2505,
+  "target": "en fristelse",
+  "forms": [
+   "fristelsen",
+   "fristelser",
+   "fristelserne"
+  ],
+  "known": [
+   "temptation"
+  ],
+  "level": "b2",
+  "pos": "noun"
+ },
+ {
+  "id": 2506,
+  "target": "en levestandard",
+  "forms": [
+   "levestandarden",
+   "levestandarder",
+   "levestandarderne"
+  ],
+  "known": [
+   "standard of living"
+  ],
+  "level": "b2",
+  "pos": "noun"
+ },
+ {
+  "id": 2507,
+  "target": "at forværre",
+  "forms": [
+   "forværrer",
+   "forværrede",
+   "forværret"
+  ],
+  "known": [
+   "to worsen"
+  ],
+  "level": "b2",
+  "pos": "verb"
+ },
+ {
+  "id": 2508,
+  "target": "at løsrive sig",
+  "forms": [
+   "løsriver sig",
+   "løsrev sig",
+   "løsrevet sig"
+  ],
+  "known": [
+   "to break away"
+  ],
+  "level": "b2",
+  "pos": "verb"
+ },
+ {
+  "id": 2509,
+  "target": "gavnlig",
+  "forms": [
+   "gavnligt",
+   "gavnlige"
+  ],
+  "known": [
+   "beneficial"
+  ],
+  "level": "b2",
+  "pos": "adjective"
+ },
+ {
+  "id": 2510,
+  "target": "livsfarlig",
+  "forms": [
+   "livsfarligt",
+   "livsfarlige"
+  ],
+  "known": [
+   "extremely dangerous"
+  ],
+  "level": "b2",
+  "pos": "adjective"
+ },
+ {
+  "id": 2511,
+  "target": "en omkostning",
+  "forms": [
+   "omkostningen",
+   "omkostninger",
+   "omkostningerne"
+  ],
+  "known": [
+   "cost",
+   "expense"
+  ],
+  "level": "b2",
+  "pos": "noun"
+ },
+ {
+  "id": 2512,
+  "target": "samfundsmæssig",
+  "forms": [
+   "samfundsmæssigt",
+   "samfundsmæssige"
+  ],
+  "known": [
+   "social"
+  ],
+  "level": "b2",
+  "pos": "adjective"
+ },
+ {
+  "id": 2513,
+  "target": "en fordom",
+  "forms": [
+   "fordommen",
+   "fordomme",
+   "fordommene"
+  ],
+  "known": [
+   "prejudice"
+  ],
+  "level": "b2",
+  "pos": "noun"
+ },
+ {
+  "id": 2514,
+  "target": "et råstof",
+  "forms": [
+   "råstoffet",
+   "råstoffer",
+   "råstofferne"
+  ],
+  "known": [
+   "raw material"
+  ],
+  "level": "b2",
+  "pos": "noun"
+ },
+ {
+  "id": 2515,
+  "target": "en nedskæring",
+  "forms": [
+   "nedskæringen",
+   "nedskæringer",
+   "nedskæringerne"
+  ],
+  "known": [
+   "cutback"
+  ],
+  "level": "b2",
+  "pos": "noun"
+ },
+ {
+  "id": 2516,
+  "target": "en råvare",
+  "forms": [
+   "råvaren",
+   "råvarer",
+   "råvarerne"
+  ],
+  "known": [
+   "raw material",
+   "commodity"
+  ],
+  "level": "b2",
+  "pos": "noun"
+ },
+ {
+  "id": 2517,
+  "target": "en drivhusgas",
+  "forms": [
+   "drivhusgassen",
+   "drivhusgasser",
+   "drivhusgasserne"
+  ],
+  "known": [
+   "greenhouse gas"
+  ],
+  "level": "b2",
+  "pos": "noun"
+ },
+ {
+  "id": 2518,
+  "target": "at forudsætte",
+  "forms": [
+   "forudsætter",
+   "forudsatte",
+   "forudsat"
+  ],
+  "known": [
+   "to presuppose"
+  ],
+  "level": "b2",
+  "pos": "verb"
+ },
+ {
+  "id": 2519,
+  "target": "at beskylde",
+  "forms": [
+   "beskylder",
+   "beskyldte",
+   "beskyldt"
+  ],
+  "known": [
+   "to accuse"
+  ],
+  "level": "b2",
+  "pos": "verb"
+ },
+ {
+  "id": 2520,
+  "target": "at beslaglægge",
+  "forms": [
+   "beslaglægger",
+   "beslaglagde",
+   "beslaglagt"
+  ],
+  "known": [
+   "to confiscate"
+  ],
+  "level": "b2",
+  "pos": "verb"
+ },
+ {
+  "id": 2521,
+  "target": "at bestikke",
+  "forms": [
+   "bestikker",
+   "bestak",
+   "bestukket"
+  ],
+  "known": [
+   "to bribe"
+  ],
+  "level": "b2",
+  "pos": "verb"
+ },
+ {
+  "id": 2522,
+  "target": "at efterlyse",
+  "forms": [
+   "efterlyser",
+   "efterlyste",
+   "efterlyst"
+  ],
+  "known": [
+   "to appeal for",
+   "to search for"
+  ],
+  "level": "b2",
+  "pos": "verb"
+ },
+ {
+  "id": 2523,
+  "target": "at forråde",
+  "forms": [
+   "forråder",
+   "forrådte",
+   "forrådt"
+  ],
+  "known": [
+   "to betray"
+  ],
+  "level": "b2",
+  "pos": "verb"
+ },
+ {
+  "id": 2524,
+  "target": "at forsømme",
+  "forms": [
+   "forsømmer",
+   "forsømte",
+   "forsømt"
+  ],
+  "known": [
+   "to neglect"
+  ],
+  "level": "b2",
+  "pos": "verb"
+ },
+ {
+  "id": 2525,
+  "target": "at fraråde",
+  "forms": [
+   "fraråder",
+   "frarådede",
+   "frarådet"
+  ],
+  "known": [
+   "to advise against"
+  ],
+  "level": "b2",
+  "pos": "verb"
+ },
+ {
+  "id": 2526,
+  "target": "at hentyde",
+  "forms": [
+   "hentyder",
+   "hentydede",
+   "hentydet"
+  ],
+  "known": [
+   "to allude"
+  ],
+  "level": "b2",
+  "pos": "verb"
+ },
+ {
+  "id": 2527,
+  "target": "at pådrage sig",
+  "forms": [
+   "pådrager sig",
+   "pådrog sig",
+   "pådraget sig"
+  ],
+  "known": [
+   "to incur"
+  ],
+  "level": "b2",
+  "pos": "verb"
+ },
+ {
+  "id": 2528,
+  "target": "at skærpe",
+  "forms": [
+   "skærper",
+   "skærpede",
+   "skærpet"
+  ],
+  "known": [
+   "to sharpen",
+   "to tighten"
+  ],
+  "level": "b2",
+  "pos": "verb"
+ },
+ {
+  "id": 2529,
+  "target": "at vedrøre",
+  "forms": [
+   "vedrører",
+   "vedrørte",
+   "vedrørt"
+  ],
+  "known": [
+   "to concern"
+  ],
+  "level": "b2",
+  "pos": "verb"
+ },
+ {
+  "id": 2530,
+  "target": "hensynsfuld",
+  "forms": [
+   "hensynsfuldt",
+   "hensynsfulde"
+  ],
+  "known": [
+   "considerate"
+  ],
+  "level": "b2",
+  "pos": "adjective"
+ },
+ {
+  "id": 2531,
+  "target": "fordomsfri",
+  "forms": [
+   "fordomsfrit",
+   "fordomsfrie"
+  ],
+  "known": [
+   "unprejudiced"
+  ],
+  "level": "b2",
+  "pos": "adjective"
+ },
+ {
+  "id": 2532,
+  "target": "ensformig",
+  "forms": [
+   "ensformigt",
+   "ensformige"
+  ],
+  "known": [
+   "monotonous"
+  ],
+  "level": "b2",
+  "pos": "adjective"
+ },
+ {
+  "id": 2533,
+  "target": "utilgængelig",
+  "forms": [
+   "utilgængeligt",
+   "utilgængelige"
+  ],
+  "known": [
+   "inaccessible"
+  ],
+  "level": "b2",
+  "pos": "adjective"
+ },
+ {
+  "id": 2534,
+  "target": "upålidelig",
+  "forms": [
+   "upålideligt",
+   "upålidelige"
+  ],
+  "known": [
+   "unreliable"
+  ],
+  "level": "b2",
+  "pos": "adjective"
+ },
+ {
+  "id": 2535,
+  "target": "utålelig",
+  "forms": [
+   "utåleligt",
+   "utålelige"
+  ],
+  "known": [
+   "unbearable"
+  ],
+  "level": "b2",
+  "pos": "adjective"
+ },
+ {
+  "id": 2536,
+  "target": "velbegrundet",
+  "forms": [
+   "velbegrundede"
+  ],
+  "known": [
+   "well-founded"
+  ],
+  "level": "b2",
+  "pos": "adjective"
+ },
+ {
+  "id": 2537,
+  "target": "at styrke",
+  "forms": [
+   "styrker",
+   "styrkede",
+   "styrket"
+  ],
+  "known": [
+   "to strengthen"
+  ],
+  "level": "c1",
+  "pos": "verb"
+ },
+ {
+  "id": 2538,
+  "target": "knap",
+  "forms": [
+   "knapt",
+   "knappe"
+  ],
+  "known": [
+   "scarce"
+  ],
+  "level": "c1",
+  "pos": "adjective"
+ },
+ {
+  "id": 2539,
+  "target": "såvel som",
+  "forms": [],
+  "known": [
+   "as well as"
+  ],
+  "level": "c1",
+  "pos": "adverb"
+ },
+ {
+  "id": 2540,
+  "target": "endvidere",
+  "forms": [],
+  "known": [
+   "furthermore"
+  ],
+  "level": "c1",
+  "pos": "adverb"
+ },
+ {
+  "id": 2541,
+  "target": "et grundlag",
+  "forms": [
+   "grundlaget",
+   "grundlagene"
+  ],
+  "known": [
+   "basis"
+  ],
+  "level": "c1",
+  "pos": "noun"
+ },
+ {
+  "id": 2542,
+  "target": "heraf",
+  "forms": [],
+  "known": [
+   "from this"
+  ],
+  "level": "c1",
+  "pos": "adverb"
+ },
+ {
+  "id": 2543,
+  "target": "derved",
+  "forms": [],
+  "known": [
+   "thereby"
+  ],
+  "level": "c1",
+  "pos": "adverb"
+ },
+ {
+  "id": 2544,
+  "target": "en last",
+  "forms": [
+   "lasten",
+   "laster",
+   "lasterne"
+  ],
+  "known": [
+   "vice"
+  ],
+  "level": "c1",
+  "pos": "noun"
+ },
+ {
+  "id": 2545,
+  "target": "i bund og grund",
+  "forms": [],
+  "known": [
+   "basically"
+  ],
+  "level": "c1",
+  "pos": "adverb"
+ },
+ {
+  "id": 2546,
+  "target": "en samvittighed",
+  "forms": [
+   "samvittigheden"
+  ],
+  "known": [
+   "conscience"
+  ],
+  "level": "c1",
+  "pos": "noun"
+ },
+ {
+  "id": 2547,
+  "target": "et oprør",
+  "forms": [
+   "oprøret",
+   "oprørene"
+  ],
+  "known": [
+   "rebellion"
+  ],
+  "level": "c1",
+  "pos": "noun"
+ },
+ {
+  "id": 2548,
+  "target": "en konkurs",
+  "forms": [
+   "konkursen",
+   "konkurser",
+   "konkurserne"
+  ],
+  "known": [
+   "bankruptcy"
+  ],
+  "level": "c1",
+  "pos": "noun"
+ },
+ {
+  "id": 2549,
+  "target": "en rækkevidde",
+  "forms": [
+   "rækkevidden"
+  ],
+  "known": [
+   "reach",
+   "range"
+  ],
+  "level": "c1",
+  "pos": "noun"
+ },
+ {
+  "id": 2550,
+  "target": "at opretholde",
+  "forms": [
+   "opretholder",
+   "opretholdt"
+  ],
+  "known": [
+   "to maintain"
+  ],
+  "level": "c1",
+  "pos": "verb"
+ },
+ {
+  "id": 2551,
+  "target": "en fusion",
+  "forms": [
+   "fusionen",
+   "fusioner",
+   "fusionerne"
+  ],
+  "known": [
+   "merger"
+  ],
+  "level": "c1",
+  "pos": "noun"
+ },
+ {
+  "id": 2552,
+  "target": "en retfærdighed",
+  "forms": [
+   "retfærdigheden"
+  ],
+  "known": [
+   "justice"
+  ],
+  "level": "c1",
+  "pos": "noun"
+ },
+ {
+  "id": 2553,
+  "target": "at konstatere",
+  "forms": [
+   "konstaterer",
+   "konstaterede",
+   "konstateret"
+  ],
+  "known": [
+   "to ascertain"
+  ],
+  "level": "c1",
+  "pos": "verb"
+ },
+ {
+  "id": 2554,
+  "target": "nærliggende",
+  "forms": [],
+  "known": [
+   "obvious",
+   "nearby"
+  ],
+  "level": "c1",
+  "pos": "adjective"
+ },
+ {
+  "id": 2555,
+  "target": "at vække",
+  "forms": [
+   "vækker",
+   "vækkede",
+   "vækket"
+  ],
+  "known": [
+   "to wake",
+   "to arouse"
+  ],
+  "level": "c1",
+  "pos": "verb"
+ },
+ {
+  "id": 2556,
+  "target": "at varetage",
+  "forms": [
+   "varetager",
+   "varetog",
+   "varetaget"
+  ],
+  "known": [
+   "to look after"
+  ],
+  "level": "c1",
+  "pos": "verb"
+ },
+ {
+  "id": 2557,
+  "target": "en efterspørgsel",
+  "forms": [
+   "efterspørgslen",
+   "efterspørgsler",
+   "efterspørgslerne"
+  ],
+  "known": [
+   "demand"
+  ],
+  "level": "c1",
+  "pos": "noun"
+ },
+ {
+  "id": 2558,
+  "target": "en redegørelse",
+  "forms": [
+   "redegørelsen",
+   "redegørelser",
+   "redegørelserne"
+  ],
+  "known": [
+   "account",
+   "report"
+  ],
+  "level": "c1",
+  "pos": "noun"
+ },
+ {
+  "id": 2559,
+  "target": "en nedgang",
+  "forms": [
+   "nedgangen",
+   "nedgange",
+   "nedgangene"
+  ],
+  "known": [
+   "decline"
+  ],
+  "level": "c1",
+  "pos": "noun"
+ },
+ {
+  "id": 2560,
+  "target": "en undergang",
+  "forms": [
+   "undergangen",
+   "undergange",
+   "undergangene"
+  ],
+  "known": [
+   "downfall"
+  ],
+  "level": "c1",
+  "pos": "noun"
+ },
+ {
+  "id": 2561,
+  "target": "sågar",
+  "forms": [],
+  "known": [
+   "even"
+  ],
+  "level": "c1",
+  "pos": "adverb"
+ },
+ {
+  "id": 2562,
+  "target": "omsider",
+  "forms": [],
+  "known": [
+   "at last"
+  ],
+  "level": "c1",
+  "pos": "adverb"
+ },
+ {
+  "id": 2563,
+  "target": "banebrydende",
+  "forms": [],
+  "known": [
+   "groundbreaking"
+  ],
+  "level": "c1",
+  "pos": "adjective"
+ },
+ {
+  "id": 2564,
+  "target": "et sammenbrud",
+  "forms": [
+   "sammenbruddet",
+   "sammenbruddene"
+  ],
+  "known": [
+   "collapse"
+  ],
+  "level": "c1",
+  "pos": "noun"
+ },
+ {
+  "id": 2565,
+  "target": "en begrundelse",
+  "forms": [
+   "begrundelsen",
+   "begrundelser",
+   "begrundelserne"
+  ],
+  "known": [
+   "justification",
+   "reason"
+  ],
+  "level": "c1",
+  "pos": "noun"
+ },
+ {
+  "id": 2566,
+  "target": "et kendetegn",
+  "forms": [
+   "kendetegnet",
+   "kendetegnene"
+  ],
+  "known": [
+   "characteristic"
+  ],
+  "level": "c1",
+  "pos": "noun"
+ },
+ {
+  "id": 2567,
+  "target": "forældet",
+  "forms": [
+   "forældede"
+  ],
+  "known": [
+   "obsolete"
+  ],
+  "level": "c1",
+  "pos": "adjective"
+ },
+ {
+  "id": 2568,
+  "target": "en værdighed",
+  "forms": [
+   "værdigheden",
+   "værdigheder",
+   "værdighederne"
+  ],
+  "known": [
+   "dignity"
+  ],
+  "level": "c1",
+  "pos": "noun"
+ },
+ {
+  "id": 2569,
+  "target": "at udøve",
+  "forms": [
+   "udøver",
+   "udøvede",
+   "udøvet"
+  ],
+  "known": [
+   "to exercise"
+  ],
+  "level": "c1",
+  "pos": "verb"
+ },
+ {
+  "id": 2570,
+  "target": "at fastslå",
+  "forms": [
+   "fastslår",
+   "fastslog",
+   "fastslået"
+  ],
+  "known": [
+   "to establish"
+  ],
+  "level": "c1",
+  "pos": "verb"
+ },
+ {
+  "id": 2571,
+  "target": "en tilhænger",
+  "forms": [
+   "tilhængeren",
+   "tilhængere",
+   "tilhængerne"
+  ],
+  "known": [
+   "supporter"
+  ],
+  "level": "c1",
+  "pos": "noun"
+ },
+ {
+  "id": 2572,
+  "target": "ligegyldig",
+  "forms": [
+   "ligegyldigt",
+   "ligegyldige"
+  ],
+  "known": [
+   "indifferent"
+  ],
+  "level": "c1",
+  "pos": "adjective"
+ },
+ {
+  "id": 2573,
+  "target": "en efterfølger",
+  "forms": [
+   "efterfølgeren",
+   "efterfølgere",
+   "efterfølgerne"
+  ],
+  "known": [
+   "successor"
+  ],
+  "level": "c1",
+  "pos": "noun"
+ },
+ {
+  "id": 2574,
+  "target": "et dilemma",
+  "forms": [
+   "dilemmaet",
+   "dilemmaer",
+   "dilemmaerne"
+  ],
+  "known": [
+   "dilemma"
+  ],
+  "level": "c1",
+  "pos": "noun"
+ },
+ {
+  "id": 2575,
+  "target": "at afskaffe",
+  "forms": [
+   "afskaffer",
+   "afskaffede",
+   "afskaffet"
+  ],
+  "known": [
+   "to abolish"
+  ],
+  "level": "c1",
+  "pos": "verb"
+ },
+ {
+  "id": 2576,
+  "target": "utvivlsomt",
+  "forms": [],
+  "known": [
+   "undoubtedly"
+  ],
+  "level": "c1",
+  "pos": "adverb"
+ },
+ {
+  "id": 2577,
+  "target": "en list",
+  "forms": [
+   "listen"
+  ],
+  "known": [
+   "cunning"
+  ],
+  "level": "c1",
+  "pos": "noun"
+ },
+ {
+  "id": 2578,
+  "target": "et bedrag",
+  "forms": [
+   "bedraget",
+   "bedragene"
+  ],
+  "known": [
+   "deceit"
+  ],
+  "level": "c1",
+  "pos": "noun"
+ },
+ {
+  "id": 2579,
+  "target": "at overgå",
+  "forms": [
+   "overgår",
+   "overgik",
+   "overgået"
+  ],
+  "known": [
+   "to surpass"
+  ],
+  "level": "c1",
+  "pos": "verb"
+ },
+ {
+  "id": 2580,
+  "target": "en bevilling",
+  "forms": [
+   "bevillingen",
+   "bevillinger",
+   "bevillingerne"
+  ],
+  "known": [
+   "licence",
+   "grant"
+  ],
+  "level": "c1",
+  "pos": "noun"
+ },
+ {
+  "id": 2581,
+  "target": "et forfald",
+  "forms": [
+   "forfaldet"
+  ],
+  "known": [
+   "decay"
+  ],
+  "level": "c1",
+  "pos": "noun"
+ },
+ {
+  "id": 2582,
+  "target": "at ydmyge",
+  "forms": [
+   "ydmyger",
+   "ydmygede",
+   "ydmyget"
+  ],
+  "known": [
+   "to humiliate"
+  ],
+  "level": "c1",
+  "pos": "verb"
+ },
+ {
+  "id": 2583,
+  "target": "en eftertanke",
+  "forms": [
+   "eftertanken",
+   "eftertanker",
+   "eftertankerne"
+  ],
+  "known": [
+   "reflection"
+  ],
+  "level": "c1",
+  "pos": "noun"
+ },
+ {
+  "id": 2584,
+  "target": "at ophæve",
+  "forms": [
+   "ophæver",
+   "ophævede",
+   "ophævet"
+  ],
+  "known": [
+   "to repeal",
+   "to lift"
+  ],
+  "level": "c1",
+  "pos": "verb"
+ },
+ {
+  "id": 2585,
+  "target": "ydmyg",
+  "forms": [
+   "ydmygt",
+   "ydmyge",
+   "ydmygere"
+  ],
+  "known": [
+   "humble"
+  ],
+  "level": "c1",
+  "pos": "adjective"
+ },
+ {
+  "id": 2586,
+  "target": "et forbehold",
+  "forms": [
+   "forbeholdet",
+   "forbeholdene"
+  ],
+  "known": [
+   "reservation"
+  ],
+  "level": "c1",
+  "pos": "noun"
+ },
+ {
+  "id": 2587,
+  "target": "en gengivelse",
+  "forms": [
+   "gengivelsen",
+   "gengivelser",
+   "gengivelserne"
+  ],
+  "known": [
+   "rendering"
+  ],
+  "level": "c1",
+  "pos": "noun"
+ },
+ {
+  "id": 2588,
+  "target": "at uddybe",
+  "forms": [
+   "uddyber",
+   "uddybede",
+   "uddybet"
+  ],
+  "known": [
+   "to elaborate on"
+  ],
+  "level": "c1",
+  "pos": "verb"
+ },
+ {
+  "id": 2589,
+  "target": "at vedligeholde",
+  "forms": [
+   "vedligeholder",
+   "vedligeholdt"
+  ],
+  "known": [
+   "to maintain"
+  ],
+  "level": "c1",
+  "pos": "verb"
+ },
+ {
+  "id": 2590,
+  "target": "en ophævelse",
+  "forms": [
+   "ophævelsen",
+   "ophævelser",
+   "ophævelserne"
+  ],
+  "known": [
+   "repeal"
+  ],
+  "level": "c1",
+  "pos": "noun"
+ },
+ {
+  "id": 2591,
+  "target": "en undertrykkelse",
+  "forms": [
+   "undertrykkelsen",
+   "undertrykkelser",
+   "undertrykkelserne"
+  ],
+  "known": [
+   "oppression"
+  ],
+  "level": "c1",
+  "pos": "noun"
+ },
+ {
+  "id": 2592,
+  "target": "en omhu",
+  "forms": [
+   "omhuen"
+  ],
+  "known": [
+   "care"
+  ],
+  "level": "c1",
+  "pos": "noun"
+ },
+ {
+  "id": 2593,
+  "target": "en dyd",
+  "forms": [
+   "dyden",
+   "dyder",
+   "dyderne"
+  ],
+  "known": [
+   "virtue"
+  ],
+  "level": "c1",
+  "pos": "noun"
+ },
+ {
+  "id": 2594,
+  "target": "et ærinde",
+  "forms": [
+   "ærindet",
+   "ærinder",
+   "ærinderne"
+  ],
+  "known": [
+   "errand"
+  ],
+  "level": "c1",
+  "pos": "noun"
+ },
+ {
+  "id": 2595,
+  "target": "at svække",
+  "forms": [
+   "svækker",
+   "svækkede",
+   "svækket"
+  ],
+  "known": [
+   "to weaken"
+  ],
+  "level": "c1",
+  "pos": "verb"
+ },
+ {
+  "id": 2596,
+  "target": "en fordybelse",
+  "forms": [
+   "fordybelsen"
+  ],
+  "known": [
+   "immersion"
+  ],
+  "level": "c1",
+  "pos": "noun"
+ },
+ {
+  "id": 2597,
+  "target": "at fremkalde",
+  "forms": [
+   "fremkalder",
+   "fremkaldte",
+   "fremkaldt"
+  ],
+  "known": [
+   "to provoke",
+   "to bring about"
+  ],
+  "level": "c1",
+  "pos": "verb"
+ },
+ {
+  "id": 2598,
+  "target": "skelsættende",
+  "forms": [],
+  "known": [
+   "epoch-making"
+  ],
+  "level": "c1",
+  "pos": "adjective"
+ },
+ {
+  "id": 2599,
+  "target": "at redegøre",
+  "forms": [
+   "redegør",
+   "redegjorde",
+   "redegjort"
+  ],
+  "known": [
+   "to give an account"
+  ],
+  "level": "c1",
+  "pos": "verb"
+ },
+ {
+  "id": 2600,
+  "target": "at retfærdiggøre",
+  "forms": [
+   "retfærdiggør",
+   "retfærdiggjorde",
+   "retfærdiggjort"
+  ],
+  "known": [
+   "to justify"
+  ],
+  "level": "c1",
+  "pos": "verb"
+ },
+ {
+  "id": 2601,
+  "target": "at videreføre",
+  "forms": [
+   "viderefører",
+   "videreførte",
+   "videreført"
+  ],
+  "known": [
+   "to carry on"
+  ],
+  "level": "c1",
+  "pos": "verb"
+ },
+ {
+  "id": 2602,
+  "target": "gennemgribende",
+  "forms": [],
+  "known": [
+   "thorough"
+  ],
+  "level": "c1",
+  "pos": "adjective"
+ },
+ {
+  "id": 2603,
+  "target": "en ydmygelse",
+  "forms": [
+   "ydmygelsen",
+   "ydmygelser",
+   "ydmygelserne"
+  ],
+  "known": [
+   "humiliation"
+  ],
+  "level": "c1",
+  "pos": "noun"
+ },
+ {
+  "id": 2604,
+  "target": "en medfølelse",
+  "forms": [
+   "medfølelsen"
+  ],
+  "known": [
+   "compassion"
+  ],
+  "level": "c1",
+  "pos": "noun"
+ },
+ {
+  "id": 2605,
+  "target": "et anliggende",
+  "forms": [
+   "anliggendet",
+   "anliggender",
+   "anliggenderne"
+  ],
+  "known": [
+   "matter"
+  ],
+  "level": "c1",
+  "pos": "noun"
+ },
+ {
+  "id": 2606,
+  "target": "tavs",
+  "forms": [
+   "tavst",
+   "tavse",
+   "tavsere"
+  ],
+  "known": [
+   "silent"
+  ],
+  "level": "c1",
+  "pos": "adjective"
+ },
+ {
+  "id": 2607,
+  "target": "rigelig",
+  "forms": [
+   "rigeligt",
+   "rigelige",
+   "rigeligere"
+  ],
+  "known": [
+   "ample"
+  ],
+  "level": "c1",
+  "pos": "adjective"
+ },
+ {
+  "id": 2608,
+  "target": "iøjnefaldende",
+  "forms": [],
+  "known": [
+   "conspicuous"
+  ],
+  "level": "c1",
+  "pos": "adjective"
+ },
+ {
+  "id": 2609,
+  "target": "en vending",
+  "forms": [
+   "vendingen",
+   "vendinger",
+   "vendingerne"
+  ],
+  "known": [
+   "phrase"
+  ],
+  "level": "c1",
+  "pos": "noun"
+ },
+ {
+  "id": 2610,
+  "target": "en vedtagelse",
+  "forms": [
+   "vedtagelsen",
+   "vedtagelser",
+   "vedtagelserne"
+  ],
+  "known": [
+   "adoption"
+  ],
+  "level": "c1",
+  "pos": "noun"
+ },
+ {
+  "id": 2611,
+  "target": "en bestikkelse",
+  "forms": [
+   "bestikkelsen",
+   "bestikkelser",
+   "bestikkelserne"
+  ],
+  "known": [
+   "bribery"
+  ],
+  "level": "c1",
+  "pos": "noun"
+ },
+ {
+  "id": 2612,
+  "target": "en skepsis",
+  "forms": [
+   "skepsissen"
+  ],
+  "known": [
+   "scepticism"
+  ],
+  "level": "c1",
+  "pos": "noun"
+ },
+ {
+  "id": 2613,
+  "target": "en bemyndigelse",
+  "forms": [
+   "bemyndigelsen",
+   "bemyndigelser",
+   "bemyndigelserne"
+  ],
+  "known": [
+   "authorisation"
+  ],
+  "level": "c1",
+  "pos": "noun"
+ },
+ {
+  "id": 2614,
+  "target": "en forgænger",
+  "forms": [
+   "forgængeren",
+   "forgængere",
+   "forgængerne"
+  ],
+  "known": [
+   "predecessor"
+  ],
+  "level": "c1",
+  "pos": "noun"
+ },
+ {
+  "id": 2615,
+  "target": "et incitament",
+  "forms": [
+   "incitamentet",
+   "incitamenter",
+   "incitamenterne"
+  ],
+  "known": [
+   "incentive"
+  ],
+  "level": "c1",
+  "pos": "noun"
+ },
+ {
+  "id": 2616,
+  "target": "at gengive",
+  "forms": [
+   "gengiver",
+   "gengav",
+   "gengivet"
+  ],
+  "known": [
+   "to reproduce"
+  ],
+  "level": "c1",
+  "pos": "verb"
+ },
+ {
+  "id": 2617,
+  "target": "en overflod",
+  "forms": [
+   "overfloden"
+  ],
+  "known": [
+   "abundance"
+  ],
+  "level": "c1",
+  "pos": "noun"
+ },
+ {
+  "id": 2618,
+  "target": "en afvigelse",
+  "forms": [
+   "afvigelsen",
+   "afvigelser",
+   "afvigelserne"
+  ],
+  "known": [
+   "deviation"
+  ],
+  "level": "c1",
+  "pos": "noun"
+ },
+ {
+  "id": 2619,
+  "target": "et omdrejningspunkt",
+  "forms": [
+   "omdrejningspunktet",
+   "omdrejningspunkter",
+   "omdrejningspunkterne"
+  ],
+  "known": [
+   "focal point"
+  ],
+  "level": "c1",
+  "pos": "noun"
+ },
+ {
+  "id": 2620,
+  "target": "en talemåde",
+  "forms": [
+   "talemåden",
+   "talemåder",
+   "talemåderne"
+  ],
+  "known": [
+   "saying"
+  ],
+  "level": "c1",
+  "pos": "noun"
+ },
+ {
+  "id": 2621,
+  "target": "uundgåelig",
+  "forms": [
+   "uundgåeligt",
+   "uundgåelige"
+  ],
+  "known": [
+   "inevitable"
+  ],
+  "level": "c1",
+  "pos": "adjective"
+ },
+ {
+  "id": 2622,
+  "target": "vedholdende",
+  "forms": [],
+  "known": [
+   "persistent"
+  ],
+  "level": "c1",
+  "pos": "adjective"
+ },
+ {
+  "id": 2623,
+  "target": "følgelig",
+  "forms": [],
+  "known": [
+   "consequently"
+  ],
+  "level": "c1",
+  "pos": "adverb"
+ },
+ {
+  "id": 2624,
+  "target": "at vedtage",
+  "forms": [
+   "vedtager",
+   "vedtog",
+   "vedtaget"
+  ],
+  "known": [
+   "to adopt",
+   "to pass"
+  ],
+  "level": "c1",
+  "pos": "verb"
+ },
+ {
+  "id": 2625,
+  "target": "en uretfærdighed",
+  "forms": [
+   "uretfærdigheden",
+   "uretfærdigheder",
+   "uretfærdighederne"
+  ],
+  "known": [
+   "injustice"
+  ],
+  "level": "c1",
+  "pos": "noun"
+ },
+ {
+  "id": 2626,
+  "target": "at afspejle",
+  "forms": [
+   "afspejler",
+   "afspejlede",
+   "afspejlet"
+  ],
+  "known": [
+   "to reflect"
+  ],
+  "level": "c1",
+  "pos": "verb"
+ },
+ {
+  "id": 2627,
+  "target": "at håndhæve",
+  "forms": [
+   "håndhæver",
+   "håndhævede",
+   "håndhævet"
+  ],
+  "known": [
+   "to enforce"
+  ],
+  "level": "c1",
+  "pos": "verb"
+ },
+ {
+  "id": 2628,
+  "target": "at overskride",
+  "forms": [
+   "overskrider",
+   "overskred",
+   "overskredet"
+  ],
+  "known": [
+   "to exceed"
+  ],
+  "level": "c1",
+  "pos": "verb"
+ },
+ {
+  "id": 2629,
+  "target": "kortfattet",
+  "forms": [
+   "kortfattede"
+  ],
+  "known": [
+   "concise"
+  ],
+  "level": "c1",
+  "pos": "adjective"
+ },
+ {
+  "id": 2630,
+  "target": "en ydmyghed",
+  "forms": [
+   "ydmygheden"
+  ],
+  "known": [
+   "humility"
+  ],
+  "level": "c1",
+  "pos": "noun"
+ },
+ {
+  "id": 2631,
+  "target": "tilbageholdende",
+  "forms": [],
+  "known": [
+   "reserved"
+  ],
+  "level": "c1",
+  "pos": "adjective"
+ },
+ {
+  "id": 2632,
+  "target": "en tilbøjelighed",
+  "forms": [
+   "tilbøjeligheden",
+   "tilbøjeligheder",
+   "tilbøjelighederne"
+  ],
+  "known": [
+   "inclination"
+  ],
+  "level": "c1",
+  "pos": "noun"
+ },
+ {
+  "id": 2633,
+  "target": "at forringe",
+  "forms": [
+   "forringer",
+   "forringede",
+   "forringet"
+  ],
+  "known": [
+   "to impair"
+  ],
+  "level": "c1",
+  "pos": "verb"
+ },
+ {
+  "id": 2634,
+  "target": "at påpege",
+  "forms": [
+   "påpeger",
+   "påpegede",
+   "påpeget"
+  ],
+  "known": [
+   "to point out"
+  ],
+  "level": "c1",
+  "pos": "verb"
+ },
+ {
+  "id": 2635,
+  "target": "et særpræg",
+  "forms": [
+   "særpræget",
+   "særprægene"
+  ],
+  "known": [
+   "distinctive character"
+  ],
+  "level": "c1",
+  "pos": "noun"
+ },
+ {
+  "id": 2636,
+  "target": "en foranstaltning",
+  "forms": [
+   "foranstaltningen",
+   "foranstaltninger",
+   "foranstaltningerne"
+  ],
+  "known": [
+   "measure"
+  ],
+  "level": "c1",
+  "pos": "noun"
+ },
+ {
+  "id": 2637,
+  "target": "tidssvarende",
+  "forms": [],
+  "known": [
+   "up-to-date"
+  ],
+  "level": "c1",
+  "pos": "adjective"
+ },
+ {
+  "id": 2638,
+  "target": "vidtrækkende",
+  "forms": [],
+  "known": [
+   "far-reaching"
+  ],
+  "level": "c1",
+  "pos": "adjective"
+ },
+ {
+  "id": 2639,
+  "target": "en uoverensstemmelse",
+  "forms": [
+   "uoverensstemmelsen",
+   "uoverensstemmelser",
+   "uoverensstemmelserne"
+  ],
+  "known": [
+   "discrepancy"
+  ],
+  "level": "c1",
+  "pos": "noun"
+ },
+ {
+  "id": 2640,
+  "target": "at skildre",
+  "forms": [
+   "skildrer",
+   "skildrede",
+   "skildret"
+  ],
+  "known": [
+   "to portray"
+  ],
+  "level": "c1",
+  "pos": "verb"
+ },
+ {
+  "id": 2641,
+  "target": "snu",
+  "forms": [],
+  "known": [
+   "sly"
+  ],
+  "level": "c1",
+  "pos": "adjective"
+ },
+ {
+  "id": 2642,
+  "target": "en tilblivelse",
+  "forms": [
+   "tilblivelsen"
+  ],
+  "known": [
+   "genesis"
+  ],
+  "level": "c1",
+  "pos": "noun"
+ },
+ {
+  "id": 2643,
+  "target": "en omvæltning",
+  "forms": [
+   "omvæltningen",
+   "omvæltninger",
+   "omvæltningerne"
+  ],
+  "known": [
+   "upheaval"
+  ],
+  "level": "c1",
+  "pos": "noun"
+ },
+ {
+  "id": 2644,
+  "target": "en antydning",
+  "forms": [
+   "antydningen",
+   "antydninger",
+   "antydningerne"
+  ],
+  "known": [
+   "hint"
+  ],
+  "level": "c1",
+  "pos": "noun"
+ },
+ {
+  "id": 2645,
+  "target": "en afpresning",
+  "forms": [
+   "afpresningen",
+   "afpresninger",
+   "afpresningerne"
+  ],
+  "known": [
+   "extortion"
+  ],
+  "level": "c1",
+  "pos": "noun"
+ },
+ {
+  "id": 2646,
+  "target": "et islæt",
+  "forms": [
+   "islættet",
+   "islættene"
+  ],
+  "known": [
+   "element",
+   "touch"
+  ],
+  "level": "c1",
+  "pos": "noun"
+ },
+ {
+  "id": 2647,
+  "target": "en ligegyldighed",
+  "forms": [
+   "ligegyldigheden",
+   "ligegyldigheder",
+   "ligegyldighederne"
+  ],
+  "known": [
+   "indifference"
+  ],
+  "level": "c1",
+  "pos": "noun"
+ },
+ {
+  "id": 2648,
+  "target": "ihærdig",
+  "forms": [
+   "ihærdigt",
+   "ihærdige",
+   "ihærdigere"
+  ],
+  "known": [
+   "persistent"
+  ],
+  "level": "c1",
+  "pos": "adjective"
+ },
+ {
+  "id": 2649,
+  "target": "forbigående",
+  "forms": [],
+  "known": [
+   "passing"
+  ],
+  "level": "c1",
+  "pos": "adjective"
+ },
+ {
+  "id": 2650,
+  "target": "en ildsjæl",
+  "forms": [
+   "ildsjælen",
+   "ildsjæle",
+   "ildsjælene"
+  ],
+  "known": [
+   "enthusiast"
+  ],
+  "level": "c1",
+  "pos": "noun"
+ },
+ {
+  "id": 2651,
+  "target": "uforudsigelig",
+  "forms": [
+   "uforudsigeligt",
+   "uforudsigelige"
+  ],
+  "known": [
+   "unpredictable"
+  ],
+  "level": "c1",
+  "pos": "adjective"
+ },
+ {
+  "id": 2652,
+  "target": "en hentydning",
+  "forms": [
+   "hentydningen",
+   "hentydninger",
+   "hentydningerne"
+  ],
+  "known": [
+   "allusion"
+  ],
+  "level": "c1",
+  "pos": "noun"
+ },
+ {
+  "id": 2653,
+  "target": "en forargelse",
+  "forms": [
+   "forargelsen",
+   "forargelser",
+   "forargelserne"
+  ],
+  "known": [
+   "indignation"
+  ],
+  "level": "c1",
+  "pos": "noun"
+ },
+ {
+  "id": 2654,
+  "target": "en tyngde",
+  "forms": [
+   "tyngden",
+   "tyngder",
+   "tyngderne"
+  ],
+  "known": [
+   "weight"
+  ],
+  "level": "c1",
+  "pos": "noun"
+ },
+ {
+  "id": 2655,
+  "target": "en ordlyd",
+  "forms": [
+   "ordlyden"
+  ],
+  "known": [
+   "wording"
+  ],
+  "level": "c1",
+  "pos": "noun"
+ },
+ {
+  "id": 2656,
+  "target": "at begære",
+  "forms": [
+   "begærer",
+   "begærede",
+   "begæret"
+  ],
+  "known": [
+   "to desire"
+  ],
+  "level": "c1",
+  "pos": "verb"
+ },
+ {
+  "id": 2657,
+  "target": "at krænke",
+  "forms": [
+   "krænker",
+   "krænkede",
+   "krænket"
+  ],
+  "known": [
+   "to violate",
+   "to offend"
+  ],
+  "level": "c1",
+  "pos": "verb"
+ },
+ {
+  "id": 2658,
+  "target": "hensigtsmæssig",
+  "forms": [
+   "hensigtsmæssigt",
+   "hensigtsmæssige"
+  ],
+  "known": [
+   "expedient"
+  ],
+  "level": "c1",
+  "pos": "adjective"
+ },
+ {
+  "id": 2659,
+  "target": "at bestride",
+  "forms": [
+   "bestrider",
+   "bestred",
+   "bestridt"
+  ],
+  "known": [
+   "to contest"
+  ],
+  "level": "c1",
+  "pos": "verb"
+ },
+ {
+  "id": 2660,
+  "target": "at tilsidesætte",
+  "forms": [
+   "tilsidesætter",
+   "tilsidesatte",
+   "tilsidesat"
+  ],
+  "known": [
+   "to disregard"
+  ],
+  "level": "c1",
+  "pos": "verb"
+ },
+ {
+  "id": 2661,
+  "target": "at pålægge",
+  "forms": [
+   "pålægger",
+   "pålagde",
+   "pålagt"
+  ],
+  "known": [
+   "to impose on"
+  ],
+  "level": "c1",
+  "pos": "verb"
+ },
+ {
+  "id": 2662,
+  "target": "fyldestgørende",
+  "forms": [],
+  "known": [
+   "adequate"
+  ],
+  "level": "c1",
+  "pos": "adjective"
+ },
+ {
+  "id": 2663,
+  "target": "at undergrave",
+  "forms": [
+   "undergraver",
+   "undergravede",
+   "undergravet"
+  ],
+  "known": [
+   "to undermine"
+  ],
+  "level": "c1",
+  "pos": "verb"
+ },
+ {
+  "id": 2664,
+  "target": "en bestræbelse",
+  "forms": [
+   "bestræbelsen",
+   "bestræbelser",
+   "bestræbelserne"
+  ],
+  "known": [
+   "endeavour"
+  ],
+  "level": "c1",
+  "pos": "noun"
+ },
+ {
+  "id": 2665,
+  "target": "en forudindtagethed",
+  "forms": [
+   "forudindtagetheden",
+   "forudindtagetheder",
+   "forudindtagethederne"
+  ],
+  "known": [
+   "bias"
+  ],
+  "level": "c1",
+  "pos": "noun"
+ },
+ {
+  "id": 2666,
+  "target": "en selvmodsigelse",
+  "forms": [
+   "selvmodsigelsen",
+   "selvmodsigelser",
+   "selvmodsigelserne"
+  ],
+  "known": [
+   "contradiction"
+  ],
+  "level": "c1",
+  "pos": "noun"
+ },
+ {
+  "id": 2667,
+  "target": "en indvending",
+  "forms": [
+   "indvendingen",
+   "indvendinger",
+   "indvendingerne"
+  ],
+  "known": [
+   "objection"
+  ],
+  "level": "c1",
+  "pos": "noun"
+ },
+ {
+  "id": 2668,
+  "target": "en betænkelighed",
+  "forms": [
+   "betænkeligheden",
+   "betænkeligheder",
+   "betænkelighederne"
+  ],
+  "known": [
+   "misgiving"
+  ],
+  "level": "c1",
+  "pos": "noun"
+ },
+ {
+  "id": 2669,
+  "target": "en ihærdighed",
+  "forms": [
+   "ihærdigheden"
+  ],
+  "known": [
+   "perseverance"
+  ],
+  "level": "c1",
+  "pos": "noun"
+ },
+ {
+  "id": 2670,
+  "target": "en opblomstring",
+  "forms": [
+   "opblomstringen"
+  ],
+  "known": [
+   "flourishing",
+   "upsurge"
+  ],
+  "level": "c1",
+  "pos": "noun"
+ },
+ {
+  "id": 2671,
+  "target": "et virkemiddel",
+  "forms": [
+   "virkemidlet",
+   "virkemidler",
+   "virkemidlerne"
+  ],
+  "known": [
+   "means"
+  ],
+  "level": "c1",
+  "pos": "noun"
+ },
+ {
+  "id": 2672,
+  "target": "et råderum",
+  "forms": [
+   "råderummet"
+  ],
+  "known": [
+   "room for manoeuvre"
+  ],
+  "level": "c1",
+  "pos": "noun"
+ },
+ {
+  "id": 2673,
+  "target": "en knaphed",
+  "forms": [
+   "knapheden"
+  ],
+  "known": [
+   "scarcity"
+  ],
+  "level": "c1",
+  "pos": "noun"
+ },
+ {
+  "id": 2674,
+  "target": "en undertone",
+  "forms": [
+   "undertonen",
+   "undertoner",
+   "undertonerne"
+  ],
+  "known": [
+   "undertone"
+  ],
+  "level": "c1",
+  "pos": "noun"
+ },
+ {
+  "id": 2675,
+  "target": "en tvetydighed",
+  "forms": [
+   "tvetydigheden",
+   "tvetydigheder",
+   "tvetydighederne"
+  ],
+  "known": [
+   "ambiguity"
+  ],
+  "level": "c1",
+  "pos": "noun"
+ },
+ {
+  "id": 2676,
+  "target": "en anskuelse",
+  "forms": [
+   "anskuelsen",
+   "anskuelser",
+   "anskuelserne"
+  ],
+  "known": [
+   "view"
+  ],
+  "level": "c1",
+  "pos": "noun"
+ },
+ {
+  "id": 2677,
+  "target": "at anfægte",
+  "forms": [
+   "anfægter",
+   "anfægtede",
+   "anfægtet"
+  ],
+  "known": [
+   "to dispute"
+  ],
+  "level": "c1",
+  "pos": "verb"
+ },
+ {
+  "id": 2678,
+  "target": "at tilbagevise",
+  "forms": [
+   "tilbageviser",
+   "tilbageviste",
+   "tilbagevist"
+  ],
+  "known": [
+   "to refute"
+  ],
+  "level": "c1",
+  "pos": "verb"
+ },
+ {
+  "id": 2679,
+  "target": "at gendrive",
+  "forms": [
+   "gendriver",
+   "gendrev",
+   "gendrevet"
+  ],
+  "known": [
+   "to refute"
+  ],
+  "level": "c1",
+  "pos": "verb"
+ },
+ {
+  "id": 2680,
+  "target": "at pointere",
+  "forms": [
+   "pointerer",
+   "pointerede",
+   "pointeret"
+  ],
+  "known": [
+   "to point out"
+  ],
+  "level": "c1",
+  "pos": "verb"
+ },
+ {
+  "id": 2681,
+  "target": "at præcisere",
+  "forms": [
+   "præciserer",
+   "præciserede",
+   "præciseret"
+  ],
+  "known": [
+   "to clarify"
+  ],
+  "level": "c1",
+  "pos": "verb"
+ },
+ {
+  "id": 2682,
+  "target": "at begrunde",
+  "forms": [
+   "begrunder",
+   "begrundede",
+   "begrundet"
+  ],
+  "known": [
+   "to give reasons for"
+  ],
+  "level": "c1",
+  "pos": "verb"
+ },
+ {
+  "id": 2683,
+  "target": "at fordreje",
+  "forms": [
+   "fordrejer",
+   "fordrejede",
+   "fordrejet"
+  ],
+  "known": [
+   "to distort"
+  ],
+  "level": "c1",
+  "pos": "verb"
+ },
+ {
+  "id": 2684,
+  "target": "at forvrænge",
+  "forms": [
+   "forvrænger",
+   "forvrængede",
+   "forvrænget"
+  ],
+  "known": [
+   "to distort"
+  ],
+  "level": "c1",
+  "pos": "verb"
+ },
+ {
+  "id": 2685,
+  "target": "at fortie",
+  "forms": [
+   "fortier",
+   "fortiede",
+   "fortiet"
+  ],
+  "known": [
+   "to conceal"
+  ],
+  "level": "c1",
+  "pos": "verb"
+ },
+ {
+  "id": 2686,
+  "target": "at forvanske",
+  "forms": [
+   "forvansker",
+   "forvanskede",
+   "forvansket"
+  ],
+  "known": [
+   "to corrupt"
+  ],
+  "level": "c1",
+  "pos": "verb"
+ },
+ {
+  "id": 2687,
+  "target": "at foregive",
+  "forms": [
+   "foregiver",
+   "foregav",
+   "foregivet"
+  ],
+  "known": [
+   "to pretend"
+  ],
+  "level": "c1",
+  "pos": "verb"
+ },
+ {
+  "id": 2688,
+  "target": "at fornægte",
+  "forms": [
+   "fornægter",
+   "fornægtede",
+   "fornægtet"
+  ],
+  "known": [
+   "to disown"
+  ],
+  "level": "c1",
+  "pos": "verb"
+ },
+ {
+  "id": 2689,
+  "target": "at fritage",
+  "forms": [
+   "fritager",
+   "fritog",
+   "fritaget"
+  ],
+  "known": [
+   "to exempt"
+  ],
+  "level": "c1",
+  "pos": "verb"
+ },
+ {
+  "id": 2690,
+  "target": "at bemyndige",
+  "forms": [
+   "bemyndiger",
+   "bemyndigede",
+   "bemyndiget"
+  ],
+  "known": [
+   "to authorise"
+  ],
+  "level": "c1",
+  "pos": "verb"
+ },
+ {
+  "id": 2691,
+  "target": "at nedtone",
+  "forms": [
+   "nedtoner",
+   "nedtonede",
+   "nedtonet"
+  ],
+  "known": [
+   "to play down"
+  ],
+  "level": "c1",
+  "pos": "verb"
+ },
+ {
+  "id": 2692,
+  "target": "at afstedkomme",
+  "forms": [
+   "afstedkommer",
+   "afstedkom",
+   "afstedkommet"
+  ],
+  "known": [
+   "to give rise to"
+  ],
+  "level": "c1",
+  "pos": "verb"
+ },
+ {
+  "id": 2693,
+  "target": "at afføde",
+  "forms": [
+   "afføder",
+   "affødte",
+   "affødt"
+  ],
+  "known": [
+   "to give rise to"
+  ],
+  "level": "c1",
+  "pos": "verb"
+ },
+ {
+  "id": 2694,
+  "target": "at udmønte",
+  "forms": [
+   "udmønter",
+   "udmøntede",
+   "udmøntet"
+  ],
+  "known": [
+   "to translate into practice"
+  ],
+  "level": "c1",
+  "pos": "verb"
+ },
+ {
+  "id": 2695,
+  "target": "at genspejle",
+  "forms": [
+   "genspejler",
+   "genspejlede",
+   "genspejlet"
+  ],
+  "known": [
+   "to mirror"
+  ],
+  "level": "c1",
+  "pos": "verb"
+ },
+ {
+  "id": 2696,
+  "target": "at kendetegne",
+  "forms": [
+   "kendetegner",
+   "kendetegnede",
+   "kendetegnet"
+  ],
+  "known": [
+   "to characterise"
+  ],
+  "level": "c1",
+  "pos": "verb"
+ },
+ {
+  "id": 2697,
+  "target": "at sidestille",
+  "forms": [
+   "sidestiller",
+   "sidestillede",
+   "sidestillet"
+  ],
+  "known": [
+   "to equate"
+  ],
+  "level": "c1",
+  "pos": "verb"
+ },
+ {
+  "id": 2698,
+  "target": "at underkende",
+  "forms": [
+   "underkender",
+   "underkendte",
+   "underkendt"
+  ],
+  "known": [
+   "to overrule"
+  ],
+  "level": "c1",
+  "pos": "verb"
+ },
+ {
+  "id": 2699,
+  "target": "at forspilde",
+  "forms": [
+   "forspilder",
+   "forspildte",
+   "forspildt"
+  ],
+  "known": [
+   "to waste"
+  ],
+  "level": "c1",
+  "pos": "verb"
+ },
+ {
+  "id": 2700,
+  "target": "at forlige",
+  "forms": [
+   "forliger",
+   "forligede",
+   "forliget"
+  ],
+  "known": [
+   "to reconcile"
+  ],
+  "level": "c1",
+  "pos": "verb"
+ },
+ {
+  "id": 2701,
+  "target": "at formilde",
+  "forms": [
+   "formilder",
+   "formildede",
+   "formildet"
+  ],
+  "known": [
+   "to mollify"
+  ],
+  "level": "c1",
+  "pos": "verb"
+ },
+ {
+  "id": 2702,
+  "target": "at formane",
+  "forms": [
+   "formaner",
+   "formanede",
+   "formanet"
+  ],
+  "known": [
+   "to admonish"
+  ],
+  "level": "c1",
+  "pos": "verb"
+ },
+ {
+  "id": 2703,
+  "target": "at irettesætte",
+  "forms": [
+   "irettesætter",
+   "irettesatte",
+   "irettesat"
+  ],
+  "known": [
+   "to reprimand"
+  ],
+  "level": "c1",
+  "pos": "verb"
+ },
+ {
+  "id": 2704,
+  "target": "at håne",
+  "forms": [
+   "håner",
+   "hånede",
+   "hånet"
+  ],
+  "known": [
+   "to mock"
+  ],
+  "level": "c1",
+  "pos": "verb"
+ },
+ {
+  "id": 2705,
+  "target": "at forarge",
+  "forms": [
+   "forarger",
+   "forargede",
+   "forarget"
+  ],
+  "known": [
+   "to scandalise"
+  ],
+  "level": "c1",
+  "pos": "verb"
+ },
+ {
+  "id": 2706,
+  "target": "at forbløffe",
+  "forms": [
+   "forbløffer",
+   "forbløffede",
+   "forbløffet"
+  ],
+  "known": [
+   "to amaze"
+  ],
+  "level": "c1",
+  "pos": "verb"
+ },
+ {
+  "id": 2707,
+  "target": "at fortrylle",
+  "forms": [
+   "fortryller",
+   "fortryllede",
+   "fortryllet"
+  ],
+  "known": [
+   "to enchant"
+  ],
+  "level": "c1",
+  "pos": "verb"
+ },
+ {
+  "id": 2708,
+  "target": "at eftertragte",
+  "forms": [
+   "eftertragter",
+   "eftertragtede",
+   "eftertragtet"
+  ],
+  "known": [
+   "to covet"
+  ],
+  "level": "c1",
+  "pos": "verb"
+ },
+ {
+  "id": 2709,
+  "target": "at hige",
+  "forms": [
+   "higer",
+   "higede",
+   "higet"
+  ],
+  "known": [
+   "to yearn"
+  ],
+  "level": "c1",
+  "pos": "verb"
+ },
+ {
+  "id": 2710,
+  "target": "uomtvistelig",
+  "forms": [
+   "uomtvisteligt",
+   "uomtvistelige"
+  ],
+  "known": [
+   "indisputable"
+  ],
+  "level": "c1",
+  "pos": "adjective"
+ },
+ {
+  "id": 2711,
+  "target": "uigenkaldelig",
+  "forms": [
+   "uigenkaldeligt",
+   "uigenkaldelige"
+  ],
+  "known": [
+   "irrevocable"
+  ],
+  "level": "c1",
+  "pos": "adjective"
+ },
+ {
+  "id": 2712,
+  "target": "uoverskuelig",
+  "forms": [
+   "uoverskueligt",
+   "uoverskuelige"
+  ],
+  "known": [
+   "unmanageable"
+  ],
+  "level": "c1",
+  "pos": "adjective"
+ },
+ {
+  "id": 2713,
+  "target": "uforenelig",
+  "forms": [
+   "uforeneligt",
+   "uforenelige"
+  ],
+  "known": [
+   "incompatible"
+  ],
+  "level": "c1",
+  "pos": "adjective"
+ },
+ {
+  "id": 2714,
+  "target": "ufravigelig",
+  "forms": [
+   "ufravigeligt",
+   "ufravigelige"
+  ],
+  "known": [
+   "unalterable"
+  ],
+  "level": "c1",
+  "pos": "adjective"
+ },
+ {
+  "id": 2715,
+  "target": "uanselig",
+  "forms": [
+   "uanseligt",
+   "uanselige",
+   "uanseligere"
+  ],
+  "known": [
+   "insignificant"
+  ],
+  "level": "c1",
+  "pos": "adjective"
+ },
+ {
+  "id": 2716,
+  "target": "altoverskyggende",
+  "forms": [],
+  "known": [
+   "overriding"
+  ],
+  "level": "c1",
+  "pos": "adjective"
+ },
+ {
+  "id": 2717,
+  "target": "utvetydig",
+  "forms": [
+   "utvetydigt",
+   "utvetydige"
+  ],
+  "known": [
+   "unambiguous"
+  ],
+  "level": "c1",
+  "pos": "adjective"
+ },
+ {
+  "id": 2718,
+  "target": "tvetydig",
+  "forms": [
+   "tvetydige"
+  ],
+  "known": [
+   "ambiguous"
+  ],
+  "level": "c1",
+  "pos": "adjective"
+ },
+ {
+  "id": 2719,
+  "target": "selvmodsigende",
+  "forms": [],
+  "known": [
+   "contradictory"
+  ],
+  "level": "c1",
+  "pos": "adjective"
+ },
+ {
+  "id": 2720,
+  "target": "uhensigtsmæssig",
+  "forms": [
+   "uhensigtsmæssige",
+   "uhensigtsmæssigere"
+  ],
+  "known": [
+   "inexpedient"
+  ],
+  "level": "c1",
+  "pos": "adjective"
+ },
+ {
+  "id": 2721,
+  "target": "formålstjenlig",
+  "forms": [
+   "formålstjenligt",
+   "formålstjenlige"
+  ],
+  "known": [
+   "expedient"
+  ],
+  "level": "c1",
+  "pos": "adjective"
+ },
+ {
+  "id": 2722,
+  "target": "vægtig",
+  "forms": [
+   "vægtigt",
+   "vægtige",
+   "vægtigere"
+  ],
+  "known": [
+   "weighty"
+  ],
+  "level": "c1",
+  "pos": "adjective"
+ },
+ {
+  "id": 2723,
+  "target": "nøjsom",
+  "forms": [
+   "nøjsomt",
+   "nøjsomme",
+   "nøjsommere"
+  ],
+  "known": [
+   "frugal"
+  ],
+  "level": "c1",
+  "pos": "adjective"
+ },
+ {
+  "id": 2724,
+  "target": "ødsel",
+  "forms": [
+   "ødselt",
+   "ødsle"
+  ],
+  "known": [
+   "extravagant"
+  ],
+  "level": "c1",
+  "pos": "adjective"
+ },
+ {
+  "id": 2725,
+  "target": "samvittighedsfuld",
+  "forms": [
+   "samvittighedsfuldt",
+   "samvittighedsfulde"
+  ],
+  "known": [
+   "conscientious"
+  ],
+  "level": "c1",
+  "pos": "adjective"
+ },
+ {
+  "id": 2726,
+  "target": "skødesløs",
+  "forms": [
+   "skødesløst",
+   "skødesløse"
+  ],
+  "known": [
+   "careless"
+  ],
+  "level": "c1",
+  "pos": "adjective"
+ },
+ {
+  "id": 2727,
+  "target": "snæversynet",
+  "forms": [
+   "snæversynede"
+  ],
+  "known": [
+   "narrow-minded"
+  ],
+  "level": "c1",
+  "pos": "adjective"
+ },
+ {
+  "id": 2728,
+  "target": "fordomsfuld",
+  "forms": [
+   "fordomsfuldt",
+   "fordomsfulde"
+  ],
+  "known": [
+   "prejudiced"
+  ],
+  "level": "c1",
+  "pos": "adjective"
+ },
+ {
+  "id": 2729,
+  "target": "hovmodig",
+  "forms": [
+   "hovmodigt",
+   "hovmodige",
+   "hovmodigere"
+  ],
+  "known": [
+   "arrogant"
+  ],
+  "level": "c1",
+  "pos": "adjective"
+ },
+ {
+  "id": 2730,
+  "target": "snedig",
+  "forms": [
+   "snedigt",
+   "snedige",
+   "snedigere"
+  ],
+  "known": [
+   "cunning"
+  ],
+  "level": "c1",
+  "pos": "adjective"
+ },
+ {
+  "id": 2731,
+  "target": "veltalende",
+  "forms": [],
+  "known": [
+   "eloquent"
+  ],
+  "level": "c1",
+  "pos": "adjective"
+ },
+ {
+  "id": 2732,
+  "target": "langtrukken",
+  "forms": [
+   "langtrukkent",
+   "langtrukne"
+  ],
+  "known": [
+   "long-winded"
+  ],
+  "level": "c1",
+  "pos": "adjective"
+ },
+ {
+  "id": 2733,
+  "target": "uophørlig",
+  "forms": [
+   "uophørligt",
+   "uophørlige"
+  ],
+  "known": [
+   "incessant"
+  ],
+  "level": "c1",
+  "pos": "adjective"
+ },
+ {
+  "id": 2734,
+  "target": "uvilkårligt",
+  "forms": [],
+  "known": [
+   "involuntarily"
+  ],
+  "level": "c1",
+  "pos": "adverb"
  }
 ]

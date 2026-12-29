@@ -1,0 +1,256 @@
+{
+  "id": "know_go",
+  "title": "Vide eller kende? Gå eller tage?",
+  "subtitle": "To know and to go",
+  "level": "a2",
+  "sections": [
+    {
+      "heading": "To know: vide, kende, kunne",
+      "body": "\"Vide\" is a fact, \"kende\" is a person or a place, and \"kunne\" is a language or something learned.",
+      "examples": [
+        {
+          "target": "Jeg ved, hvor hun bor.",
+          "known": "I know where she lives."
+        },
+        {
+          "target": "Jeg kender hendes bror.",
+          "known": "I know her brother."
+        },
+        {
+          "target": "Han kan dansk.",
+          "known": "He knows Danish."
+        }
+      ]
+    },
+    {
+      "heading": "To go: gå, køre, tage, rejse",
+      "body": "\"Gå\" is on foot. \"Køre\" is by car, \"tage\" is for going somewhere in general, and \"rejse\" is far away.",
+      "examples": [
+        {
+          "target": "Jeg går i skole.",
+          "known": "I go to school."
+        },
+        {
+          "target": "Vi tager til København i morgen.",
+          "known": "We are going to Copenhagen tomorrow."
+        }
+      ]
+    },
+    {
+      "heading": "To think: synes, tror, tænker",
+      "body": "\"Synes\" is your opinion, \"tror\" is a guess, and \"tænke\" is what goes on in your head.",
+      "examples": [
+        {
+          "target": "Jeg synes, at filmen er god.",
+          "known": "I think the film is good."
+        },
+        {
+          "target": "Jeg tror, at hun er hjemme.",
+          "known": "I think she is at home."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "___ du, hvad klokken er?",
+      "options": [
+        "Ved",
+        "Kender",
+        "Kan"
+      ],
+      "correct_index": 0,
+      "explanation": "A fact takes \"vide\"."
+    },
+    {
+      "prompt": "___ du min søster?",
+      "options": [
+        "Ved",
+        "Kender",
+        "Kan"
+      ],
+      "correct_index": 1,
+      "explanation": "A person takes \"kende\"."
+    },
+    {
+      "prompt": "Jeg ___ ikke, hvor han er.",
+      "options": [
+        "kender",
+        "kan",
+        "ved"
+      ],
+      "correct_index": 2,
+      "explanation": "A fact takes \"vide\"."
+    },
+    {
+      "prompt": "Hun ___ både tysk og fransk. (she speaks them)",
+      "options": [
+        "kan",
+        "ved",
+        "tror"
+      ],
+      "correct_index": 0,
+      "explanation": "Languages take \"kan\"."
+    },
+    {
+      "prompt": "Jeg ___ byen godt.",
+      "options": [
+        "ved",
+        "kender",
+        "tror"
+      ],
+      "correct_index": 1,
+      "explanation": "A place takes \"kende\"."
+    },
+    {
+      "prompt": "Vi har ___ hinanden i ti år.",
+      "options": [
+        "vidst",
+        "kunnet",
+        "kendt"
+      ],
+      "correct_index": 2,
+      "explanation": "People take \"kende\"."
+    },
+    {
+      "prompt": "Det ___ jeg ikke. (I don't know)",
+      "options": [
+        "ved",
+        "kender til at",
+        "tænker"
+      ],
+      "correct_index": 0,
+      "explanation": "\"I don't know\" is \"det ved jeg ikke\"."
+    },
+    {
+      "prompt": "Vi ___ til Spanien med fly.",
+      "options": [
+        "går",
+        "rejser",
+        "kører"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Gå\" is on foot and \"køre\" is on wheels."
+    },
+    {
+      "prompt": "Bussen er væk, så vi må ___ hjem. (on foot)",
+      "options": [
+        "køre",
+        "rejse",
+        "gå"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Gå\" is on foot."
+    },
+    {
+      "prompt": "Hun ___ på arbejde i sin nye bil.",
+      "options": [
+        "kører",
+        "går",
+        "flyver"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Køre\" is by car."
+    },
+    {
+      "prompt": "Vi ___ i sommerhus i weekenden. (are going)",
+      "options": [
+        "går",
+        "tager",
+        "ved"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Tage\" is for going somewhere in general."
+    },
+    {
+      "prompt": "Min datter ___ i skole. (is a pupil)",
+      "options": [
+        "rejser",
+        "kører",
+        "går"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Gå i skole\" is to be a pupil."
+    },
+    {
+      "prompt": "Jeg ___, at det bliver regnvejr. (a guess)",
+      "options": [
+        "tror",
+        "synes",
+        "kender"
+      ],
+      "correct_index": 0,
+      "explanation": "A guess takes \"tror\"."
+    },
+    {
+      "prompt": "Jeg ___, at din kjole er flot. (opinion)",
+      "options": [
+        "tror",
+        "synes",
+        "ved"
+      ],
+      "correct_index": 1,
+      "explanation": "Your opinion takes \"synes\"."
+    },
+    {
+      "prompt": "Hvad ___ du på? (what is on your mind)",
+      "options": [
+        "synes",
+        "tror",
+        "tænker"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Tænke på\" is to have in mind."
+    },
+    {
+      "prompt": "Hvad ___ du om maden? (do you like it)",
+      "options": [
+        "synes",
+        "tror",
+        "ved"
+      ],
+      "correct_index": 0,
+      "explanation": "Asking for an opinion takes \"synes om\"."
+    },
+    {
+      "prompt": "Jeg har ikke set filmen, men jeg ___, den er god.",
+      "options": [
+        "synes",
+        "tror",
+        "kender"
+      ],
+      "correct_index": 1,
+      "explanation": "You have not seen it, so it is a guess."
+    },
+    {
+      "prompt": "Jeg så filmen i går. Jeg ___, den var god.",
+      "options": [
+        "tror",
+        "tænker på",
+        "synes"
+      ],
+      "correct_index": 2,
+      "explanation": "You have seen it, so it is an opinion."
+    },
+    {
+      "prompt": "\"I know that he is ill\" is ___.",
+      "options": [
+        "Jeg ved, at han er syg",
+        "Jeg kender, at han er syg",
+        "Jeg kan, at han er syg"
+      ],
+      "correct_index": 0,
+      "explanation": "A fact takes \"vide\"."
+    },
+    {
+      "prompt": "\"Do you know Copenhagen?\" is ___.",
+      "options": [
+        "Ved du København?",
+        "Kender du København?",
+        "Kan du København?"
+      ],
+      "correct_index": 1,
+      "explanation": "A place takes \"kende\"."
+    }
+  ]
+}

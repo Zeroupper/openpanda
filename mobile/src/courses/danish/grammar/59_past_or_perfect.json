@@ -1,0 +1,292 @@
+{
+  "id": "past_or_perfect",
+  "title": "Spiste eller har spist?",
+  "subtitle": "Past or perfect?",
+  "level": "b1",
+  "sections": [
+    {
+      "heading": "A finished time: the past",
+      "body": "With i går, sidste år, i 2010, for to år siden and da, the time is over. Use the past.",
+      "examples": [
+        {
+          "target": "Jeg så hende i går.",
+          "known": "I saw her yesterday."
+        },
+        {
+          "target": "Vi flyttede for to år siden.",
+          "known": "We moved two years ago."
+        }
+      ]
+    },
+    {
+      "heading": "It matters now, or no time is given: the perfect",
+      "body": "Endnu, allerede, aldrig, nogensinde and lige often go with the perfect.",
+      "examples": [
+        {
+          "target": "Jeg har allerede spist.",
+          "known": "I have already eaten."
+        },
+        {
+          "target": "Hun er lige gået.",
+          "known": "She has just left."
+        }
+      ]
+    },
+    {
+      "heading": "Still going on: the perfect with i",
+      "body": "\"I have lived here for ten years\" is the perfect in Danish too, never the present.",
+      "examples": [
+        {
+          "target": "Jeg har boet her i ti år.",
+          "known": "I have lived here for ten years."
+        },
+        {
+          "target": "Jeg boede der i ti år.",
+          "known": "I lived there for ten years, but not any more."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "Jeg ___ hende i går.",
+      "options": [
+        "så",
+        "har set",
+        "ser"
+      ],
+      "correct_index": 0,
+      "explanation": "\"I går\" is over, so the past."
+    },
+    {
+      "prompt": "Jeg ___ aldrig spist sushi. Er det godt?",
+      "options": [
+        "er",
+        "har",
+        "var"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Aldrig\" up to now takes the perfect, and \"spise\" goes with \"har\"."
+    },
+    {
+      "prompt": "Vi ___ her i ti år, og vi elsker stadig huset.",
+      "options": [
+        "bor",
+        "boede",
+        "har boet"
+      ],
+      "correct_index": 2,
+      "explanation": "You still live here, so the perfect."
+    },
+    {
+      "prompt": "Hun ___ i Berlin i to år, men nu bor hun i Rom.",
+      "options": [
+        "boede",
+        "bor",
+        "er boet"
+      ],
+      "correct_index": 0,
+      "explanation": "It is over: she lives in Rome now."
+    },
+    {
+      "prompt": "___ du nogensinde været i Norge?",
+      "options": [
+        "Er",
+        "Har",
+        "Var"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Nogensinde\" takes the perfect, and \"være\" goes with \"har\"."
+    },
+    {
+      "prompt": "Han ___ for en time siden.",
+      "options": [
+        "er gået",
+        "har gået",
+        "gik"
+      ],
+      "correct_index": 2,
+      "explanation": "\"For en time siden\" gives a finished time."
+    },
+    {
+      "prompt": "Hun er her ikke. Hun ___ hjem.",
+      "options": [
+        "er gået",
+        "går",
+        "har gået"
+      ],
+      "correct_index": 0,
+      "explanation": "It matters now: she is not here. \"Gå hjem\" goes with \"er\"."
+    },
+    {
+      "prompt": "Min bedstefar ___ i 1998.",
+      "options": [
+        "er død",
+        "døde",
+        "har dødet"
+      ],
+      "correct_index": 1,
+      "explanation": "A year in the past takes the past."
+    },
+    {
+      "prompt": "Jeg ___ mine nøgler. Kan du hjælpe mig med at lede?",
+      "options": [
+        "taber",
+        "er tabt",
+        "har tabt"
+      ],
+      "correct_index": 2,
+      "explanation": "They are still gone, so the perfect."
+    },
+    {
+      "prompt": "Da jeg var barn, ___ vi på landet.",
+      "options": [
+        "boede",
+        "har boet",
+        "bor"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Da jeg var barn\" is over."
+    },
+    {
+      "prompt": "Jeg ___ ham siden 2015. (I have known)",
+      "options": [
+        "kender",
+        "har kendt",
+        "kendte"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Siden 2015\" reaches until now, so the perfect."
+    },
+    {
+      "prompt": "Hvornår ___ du til Danmark?",
+      "options": [
+        "er kommet",
+        "har kommet",
+        "kom"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Hvornår\" asks for a point in the past."
+    },
+    {
+      "prompt": "Toget ___ endnu ikke kommet.",
+      "options": [
+        "er",
+        "har",
+        "var ved"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Endnu ikke\" takes the perfect, and \"komme\" goes with \"er\"."
+    },
+    {
+      "prompt": "I sidste uge ___ vi til Odense.",
+      "options": [
+        "er kørt",
+        "kørte",
+        "har kørt"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Sidste uge\" is over."
+    },
+    {
+      "prompt": "Hvor længe ___ du lært dansk? (you still do)",
+      "options": [
+        "er",
+        "gør",
+        "har"
+      ],
+      "correct_index": 2,
+      "explanation": "From then until now is the perfect."
+    },
+    {
+      "prompt": "Hvad ___ du i lørdags?",
+      "options": [
+        "lavede",
+        "har lavet",
+        "laver"
+      ],
+      "correct_index": 0,
+      "explanation": "\"I lørdags\" is last Saturday, so the past."
+    },
+    {
+      "prompt": "\"I have worked here since May\" is ___.",
+      "options": [
+        "Jeg arbejder her siden maj",
+        "Jeg har arbejdet her siden maj",
+        "Jeg arbejdede her siden maj"
+      ],
+      "correct_index": 1,
+      "explanation": "English and Danish both take the perfect."
+    },
+    {
+      "prompt": "\"Did you see the match yesterday?\" is ___.",
+      "options": [
+        "Har du set kampen i går?",
+        "Gjorde du se kampen i går?",
+        "Så du kampen i går?"
+      ],
+      "correct_index": 2,
+      "explanation": "A finished time, and no \"did\"."
+    },
+    {
+      "prompt": "\"She has just left\" is ___.",
+      "options": [
+        "Hun er lige gået",
+        "Hun gik for længe siden",
+        "Hun har lige gået"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Gå\" in the sense of leaving goes with \"er\"."
+    },
+    {
+      "prompt": "Jeg ___ bogen tre gange, og jeg læser den nu igen.",
+      "options": [
+        "læser",
+        "har læst",
+        "er læst"
+      ],
+      "correct_index": 1,
+      "explanation": "Three times up to now takes the perfect."
+    },
+    {
+      "prompt": "H.C. Andersen ___ mange eventyr, før han døde.",
+      "options": [
+        "har skrevet",
+        "skriver",
+        "skrev"
+      ],
+      "correct_index": 2,
+      "explanation": "He is dead and the time is over."
+    },
+    {
+      "prompt": "Vi kan spise nu. Jeg ___ mad.",
+      "options": [
+        "har lavet",
+        "er lavet",
+        "laver ikke"
+      ],
+      "correct_index": 0,
+      "explanation": "The result is here now: the food is ready."
+    },
+    {
+      "prompt": "For fem år siden ___ hun sit job.",
+      "options": [
+        "har mistet",
+        "mistede",
+        "er mistet"
+      ],
+      "correct_index": 1,
+      "explanation": "\"For fem år siden\" takes the past."
+    },
+    {
+      "prompt": "Klokken er ti, og jeg ___ ikke spist morgenmad endnu.",
+      "options": [
+        "er",
+        "var",
+        "har"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Endnu\" takes the perfect, and \"spise\" goes with \"har\"."
+    }
+  ]
+}

@@ -1,0 +1,292 @@
+{
+  "id": "conditionals_mixed",
+  "title": "Havde jeg vidst det, var jeg her ikke",
+  "subtitle": "All the conditions, mixed",
+  "level": "c1",
+  "sections": [
+    {
+      "heading": "Two times in one sentence",
+      "body": "The condition can be about the past and the result about now, or the other way round. Each half takes the verb of its own time.",
+      "examples": [
+        {
+          "target": "Hvis jeg havde taget medicinen, ville jeg være rask nu.",
+          "known": "If I had taken the medicine, I would be well now."
+        },
+        {
+          "target": "Hvis jeg var modig, havde jeg sagt det i går.",
+          "known": "If I were brave, I would have said it yesterday."
+        }
+      ]
+    },
+    {
+      "heading": "Without hvis",
+      "body": "Put the verb first. \"Så\" can begin the result.",
+      "examples": [
+        {
+          "target": "Havde du ringet, var jeg kommet.",
+          "known": "Had you called, I would have come."
+        },
+        {
+          "target": "Skulle det regne, så rykker vi ind.",
+          "known": "Should it rain, we move inside."
+        }
+      ]
+    },
+    {
+      "heading": "Other ways to set a condition",
+      "body": "Medmindre, forudsat at, på betingelse af at, i så fald, ellers.",
+      "examples": [
+        {
+          "target": "Du kan låne den, forudsat at du passer på den.",
+          "known": "You can borrow it, provided that you look after it."
+        },
+        {
+          "target": "Måske regner det. I så fald bliver vi hjemme.",
+          "known": "It may rain. In that case we stay at home."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "Hvis jeg havde læst jura, ___ jeg være advokat i dag.",
+      "options": [
+        "ville",
+        "havde",
+        "har"
+      ],
+      "correct_index": 0,
+      "explanation": "The result is about now: \"ville være\"."
+    },
+    {
+      "prompt": "Hvis hun ikke var så genert, ___ hun have spurgt dig i går.",
+      "options": [
+        "havde",
+        "ville",
+        "vil"
+      ],
+      "correct_index": 1,
+      "explanation": "The result is about yesterday: \"ville have spurgt\"."
+    },
+    {
+      "prompt": "___ du sagt det før, var vi ikke gået.",
+      "options": [
+        "Hvis",
+        "Ville",
+        "Havde"
+      ],
+      "correct_index": 2,
+      "explanation": "Without \"hvis\" the verb comes first."
+    },
+    {
+      "prompt": "___ der opstå problemer, er du velkommen til at ringe.",
+      "options": [
+        "Skulle",
+        "Hvis",
+        "Havde"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Skulle der ...\" is \"should there ...\"."
+    },
+    {
+      "prompt": "Du må gerne tage bilen, ___ at du tanker den bagefter.",
+      "options": [
+        "medmindre",
+        "forudsat",
+        "ellers"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Forudsat at\" is \"provided that\"."
+    },
+    {
+      "prompt": "Vi når det ikke, ___ vi går nu.",
+      "options": [
+        "forudsat",
+        "i så fald",
+        "medmindre"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Medmindre\" is \"unless\"."
+    },
+    {
+      "prompt": "Måske er hun syg. ___ må vi udsætte mødet.",
+      "options": [
+        "I så fald",
+        "Medmindre",
+        "Forudsat"
+      ],
+      "correct_index": 0,
+      "explanation": "\"I så fald\" is \"in that case\"."
+    },
+    {
+      "prompt": "Tag en paraply med, ___ bliver du våd.",
+      "options": [
+        "hvis",
+        "ellers",
+        "medmindre"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Ellers\" is \"otherwise\"."
+    },
+    {
+      "prompt": "Hvis vandet når 100 grader, ___ det.",
+      "options": [
+        "kogte",
+        "havde kogt",
+        "koger"
+      ],
+      "correct_index": 2,
+      "explanation": "Always true, so the present in both halves."
+    },
+    {
+      "prompt": "Hvis jeg ___ dig, ville jeg sige op.",
+      "options": [
+        "var",
+        "er",
+        "har været"
+      ],
+      "correct_index": 0,
+      "explanation": "Imagined, so the past."
+    },
+    {
+      "prompt": "Hvis vi ikke var faret vild, ___ vi hjemme nu.",
+      "options": [
+        "er",
+        "ville være",
+        "har været"
+      ],
+      "correct_index": 1,
+      "explanation": "The result is about now and it is not true."
+    },
+    {
+      "prompt": "Hvis han kunne køre bil, ville han have ___ os i går.",
+      "options": [
+        "hente",
+        "hentede",
+        "hentet"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Ville have\" takes \"hentet\"."
+    },
+    {
+      "prompt": "Uden din hjælp ___ jeg aldrig have bestået.",
+      "options": [
+        "ville",
+        "havde",
+        "er"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Uden\" can stand for the whole condition."
+    },
+    {
+      "prompt": "Han låner dig pengene på ___, at du betaler tilbage i maj.",
+      "options": [
+        "grund af",
+        "betingelse af",
+        "trods af"
+      ],
+      "correct_index": 1,
+      "explanation": "\"På betingelse af at\" is \"on condition that\"."
+    },
+    {
+      "prompt": "Var hun kommet til tiden, ___ hun mødt ham.",
+      "options": [
+        "har",
+        "er",
+        "havde"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Havde mødt\" is short for \"ville have mødt\"."
+    },
+    {
+      "prompt": "Hvis du ___ i morgen, så ring først.",
+      "options": [
+        "kommer",
+        "kom",
+        "var kommet"
+      ],
+      "correct_index": 0,
+      "explanation": "A real possibility takes the present."
+    },
+    {
+      "prompt": "Vi tager af sted, ___ det regner eller ej.",
+      "options": [
+        "medmindre",
+        "hvad enten",
+        "forudsat"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Hvad enten ... eller ej\" is \"whether ... or not\"."
+    },
+    {
+      "prompt": "Hvis du ikke havde vækket mig, ___ jeg stadig.",
+      "options": [
+        "sover",
+        "har sovet",
+        "sov"
+      ],
+      "correct_index": 2,
+      "explanation": "Result about now, and not true: the past \"sov\"."
+    },
+    {
+      "prompt": "\"Had I known, I would have stayed\" is ___.",
+      "options": [
+        "Havde jeg vidst det, var jeg blevet",
+        "Hvis jeg vidste det, bliver jeg",
+        "Har jeg vidst det, ville jeg blive"
+      ],
+      "correct_index": 0,
+      "explanation": "Too late: \"havde vidst\", and \"blive\" goes with \"være\"."
+    },
+    {
+      "prompt": "\"If I had slept, I wouldn't be tired now\" is ___.",
+      "options": [
+        "Hvis jeg sov, havde jeg ikke været træt nu",
+        "Hvis jeg havde sovet, ville jeg ikke være træt nu",
+        "Hvis jeg har sovet, er jeg ikke træt nu"
+      ],
+      "correct_index": 1,
+      "explanation": "The condition is past and the result is now."
+    },
+    {
+      "prompt": "\"Unless you object, we start\" is ___.",
+      "options": [
+        "Medmindre du ikke protesterer, begynder vi",
+        "Forudsat at du protesterer, begynder vi",
+        "Medmindre du protesterer, begynder vi"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Medmindre\" already has the \"not\" in it."
+    },
+    {
+      "prompt": "Bare tanken om det ___ have gjort mig bange dengang.",
+      "options": [
+        "ville",
+        "havde",
+        "har"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Ville have gjort\" is \"would have made\"."
+    },
+    {
+      "prompt": "___ jeg dig, ville jeg tage imod tilbuddet.",
+      "options": [
+        "Hvis",
+        "Var",
+        "Er"
+      ],
+      "correct_index": 1,
+      "explanation": "Without \"hvis\" the verb comes first, in the past."
+    },
+    {
+      "prompt": "Så længe du ___ reglerne, sker der ikke noget.",
+      "options": [
+        "havde fulgt",
+        "ville følge",
+        "følger"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Så længe\" about something real takes the present."
+    }
+  ]
+}

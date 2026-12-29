@@ -1,0 +1,248 @@
+{
+  "id": "short_answers",
+  "title": "Ja, det gør jeg",
+  "subtitle": "Short answers",
+  "level": "a1",
+  "sections": [
+    {
+      "heading": "Det, the verb, the person",
+      "body": "Danes rarely say only \"ja\". They add \"det\", then the verb, then the person. With most verbs the answer uses \"gør\".",
+      "examples": [
+        {
+          "target": "Bor du her? Ja, det gør jeg.",
+          "known": "Do you live here? Yes, I do."
+        },
+        {
+          "target": "Spiser han kød? Nej, det gør han ikke.",
+          "known": "Does he eat meat? No, he doesn't."
+        }
+      ]
+    },
+    {
+      "heading": "Er, har and the helpers repeat themselves",
+      "body": "Er, har, kan, skal, vil and må come back in the answer.",
+      "examples": [
+        {
+          "target": "Er du træt? Ja, det er jeg.",
+          "known": "Are you tired? Yes, I am."
+        },
+        {
+          "target": "Kan hun svømme? Nej, det kan hun ikke.",
+          "known": "Can she swim? No, she can't."
+        }
+      ]
+    },
+    {
+      "heading": "Me too",
+      "body": "\"Det gør jeg også\" is \"so do I\". \"Det gør jeg heller ikke\" is \"neither do I\".",
+      "examples": [
+        {
+          "target": "Jeg elsker kaffe. Det gør jeg også.",
+          "known": "I love coffee. So do I."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "Bor du i Aarhus? Ja, det ___ jeg.",
+      "options": [
+        "gør",
+        "bor",
+        "er"
+      ],
+      "correct_index": 0,
+      "explanation": "Most verbs are answered with \"gør\"."
+    },
+    {
+      "prompt": "Er du sulten? Ja, det ___ jeg.",
+      "options": [
+        "gør",
+        "er",
+        "har"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Er\" comes back in the answer."
+    },
+    {
+      "prompt": "Kan du svømme? Ja, det ___ jeg.",
+      "options": [
+        "gør",
+        "er",
+        "kan"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Kan\" comes back in the answer."
+    },
+    {
+      "prompt": "Har du en bil? Ja, det ___ jeg.",
+      "options": [
+        "har",
+        "gør",
+        "er"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Har\" comes back in the answer."
+    },
+    {
+      "prompt": "Arbejder hun her? Nej, det ___ hun ikke.",
+      "options": [
+        "er",
+        "gør",
+        "arbejde"
+      ],
+      "correct_index": 1,
+      "explanation": "Most verbs are answered with \"gør\"."
+    },
+    {
+      "prompt": "Skal I på ferie? Ja, det ___ vi.",
+      "options": [
+        "gør",
+        "er",
+        "skal"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Skal\" comes back in the answer."
+    },
+    {
+      "prompt": "Taler du dansk? Ja, ___.",
+      "options": [
+        "det gør jeg",
+        "jeg gør det er",
+        "det jeg gør"
+      ],
+      "correct_index": 0,
+      "explanation": "The order is det, verb, person."
+    },
+    {
+      "prompt": "Er han læge? Nej, ___.",
+      "options": [
+        "det gør han ikke",
+        "det er han ikke",
+        "han ikke er"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Er\" comes back, and \"ikke\" stands last."
+    },
+    {
+      "prompt": "Vil du have kaffe? Ja, det ___ jeg gerne.",
+      "options": [
+        "gør",
+        "er",
+        "vil"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Vil\" comes back in the answer."
+    },
+    {
+      "prompt": "Jeg er træt. Det ___ jeg også.",
+      "options": [
+        "er",
+        "gør",
+        "har"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Me too\" uses the same verb."
+    },
+    {
+      "prompt": "Jeg spiser ikke fisk. Det gør jeg ___. (neither do I)",
+      "options": [
+        "også ikke",
+        "heller ikke",
+        "ikke også"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Neither\" is \"heller ikke\"."
+    },
+    {
+      "prompt": "Jeg elsker sommeren. Det ___ jeg også.",
+      "options": [
+        "er",
+        "har",
+        "gør"
+      ],
+      "correct_index": 2,
+      "explanation": "Most verbs are answered with \"gør\"."
+    },
+    {
+      "prompt": "Har du ikke en bror? ___, det har jeg.",
+      "options": [
+        "Jo",
+        "Ja",
+        "Nej"
+      ],
+      "correct_index": 0,
+      "explanation": "Yes to a question with \"ikke\" is \"jo\"."
+    },
+    {
+      "prompt": "Kommer de i aften? Ja, det gør ___.",
+      "options": [
+        "dem",
+        "de",
+        "der"
+      ],
+      "correct_index": 1,
+      "explanation": "The person is the subject: \"de\"."
+    },
+    {
+      "prompt": "Må jeg sidde her? Ja, det ___ du gerne.",
+      "options": [
+        "gør",
+        "er",
+        "må"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Må\" comes back in the answer."
+    },
+    {
+      "prompt": "Er det dyrt? Ja, det ___ det.",
+      "options": [
+        "er",
+        "gør",
+        "har"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Er\" comes back in the answer."
+    },
+    {
+      "prompt": "Regner det? Nej, det ___ det ikke.",
+      "options": [
+        "er",
+        "gør",
+        "har"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Regner\" is answered with \"gør\"."
+    },
+    {
+      "prompt": "\"Yes, I do\" (Do you smoke?) is ___.",
+      "options": [
+        "Ja, jeg er",
+        "Ja, det ryger",
+        "Ja, det gør jeg"
+      ],
+      "correct_index": 2,
+      "explanation": "Det, verb, person."
+    },
+    {
+      "prompt": "\"No, she can't\" is ___.",
+      "options": [
+        "Nej, det kan hun ikke",
+        "Nej, hun ikke kan",
+        "Nej, det gør hun ikke"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Kan\" comes back."
+    },
+    {
+      "prompt": "\"So do I\" (I live here) is ___.",
+      "options": [
+        "Så gør jeg",
+        "Det gør jeg også",
+        "Det er jeg også"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Bor\" is answered with \"gør\"."
+    }
+  ]
+}

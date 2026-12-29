@@ -1,0 +1,288 @@
+{
+  "id": "reporting_verbs",
+  "title": "Hun nægtede at have gjort det",
+  "subtitle": "Reporting what people say",
+  "level": "c1",
+  "sections": [
+    {
+      "heading": "With a small word and at",
+      "body": "Many verbs keep their own small word: beskylde for, advare mod, opfordre til, insistere på, undskylde for, takke for.",
+      "examples": [
+        {
+          "target": "De beskyldte ham for at lyve.",
+          "known": "They accused him of lying."
+        },
+        {
+          "target": "Hun insisterede på at betale.",
+          "known": "She insisted on paying."
+        }
+      ]
+    },
+    {
+      "heading": "At have done",
+      "body": "What happened before takes \"at have\" or \"at være\" plus the verb.",
+      "examples": [
+        {
+          "target": "Han nægter at have set brevet.",
+          "known": "He denies having seen the letter."
+        },
+        {
+          "target": "Hun indrømmede at have løjet.",
+          "known": "She admitted having lied."
+        }
+      ]
+    },
+    {
+      "heading": "Nouns that report",
+      "body": "En påstand om, et løfte om, en advarsel mod, et forslag om.",
+      "examples": [
+        {
+          "target": "Han gentog sin påstand om, at brevet var falsk.",
+          "known": "He repeated his claim that the letter was forged."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "De beskyldte ham ___ at have stjålet pengene.",
+      "options": [
+        "for",
+        "om",
+        "til"
+      ],
+      "correct_index": 0,
+      "explanation": "It is \"beskylde nogen for\"."
+    },
+    {
+      "prompt": "Lægen advarede hende ___ at ryge.",
+      "options": [
+        "til",
+        "mod",
+        "på"
+      ],
+      "correct_index": 1,
+      "explanation": "It is \"advare mod\"."
+    },
+    {
+      "prompt": "Politiet opfordrer alle ___ at blive hjemme.",
+      "options": [
+        "for",
+        "mod",
+        "til"
+      ],
+      "correct_index": 2,
+      "explanation": "It is \"opfordre til\"."
+    },
+    {
+      "prompt": "Han insisterede ___ at betale regningen.",
+      "options": [
+        "på",
+        "til",
+        "om"
+      ],
+      "correct_index": 0,
+      "explanation": "It is \"insistere på\"."
+    },
+    {
+      "prompt": "Hun undskyldte ___ at være kommet for sent.",
+      "options": [
+        "om",
+        "for",
+        "på"
+      ],
+      "correct_index": 1,
+      "explanation": "It is \"undskylde for\"."
+    },
+    {
+      "prompt": "De takkede os ___ at have hjulpet.",
+      "options": [
+        "om",
+        "til",
+        "for"
+      ],
+      "correct_index": 2,
+      "explanation": "It is \"takke for\"."
+    },
+    {
+      "prompt": "Han nægter at ___ set brevet.",
+      "options": [
+        "have",
+        "har",
+        "havde"
+      ],
+      "correct_index": 0,
+      "explanation": "After \"at\" comes the plain verb \"have\"."
+    },
+    {
+      "prompt": "Hun indrømmede at ___ gået for tidligt.",
+      "options": [
+        "have været",
+        "være",
+        "er"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Gå\" in the sense of leaving goes with \"være\"."
+    },
+    {
+      "prompt": "Ministeren gav et løfte ___ lavere skatter.",
+      "options": [
+        "til",
+        "på",
+        "om"
+      ],
+      "correct_index": 2,
+      "explanation": "It is \"et løfte om\"."
+    },
+    {
+      "prompt": "Han gentog sin påstand ___, at brevet var falsk.",
+      "options": [
+        "om",
+        "for",
+        "til"
+      ],
+      "correct_index": 0,
+      "explanation": "It is \"en påstand om, at\"."
+    },
+    {
+      "prompt": "Rapporten indeholder en advarsel ___ nye angreb.",
+      "options": [
+        "på",
+        "mod",
+        "til"
+      ],
+      "correct_index": 1,
+      "explanation": "It is \"en advarsel mod\"."
+    },
+    {
+      "prompt": "Hun bebrejdede ham, at han ___ ringet.",
+      "options": [
+        "havde ikke",
+        "ikke var",
+        "ikke havde"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Ikke\" comes before the verb, and \"ringe\" goes with \"har\"."
+    },
+    {
+      "prompt": "Han truede ___ at sige op.",
+      "options": [
+        "med",
+        "for",
+        "på"
+      ],
+      "correct_index": 0,
+      "explanation": "It is \"true med\"."
+    },
+    {
+      "prompt": "Hun overtalte mig ___ at blive.",
+      "options": [
+        "for",
+        "til",
+        "om"
+      ],
+      "correct_index": 1,
+      "explanation": "It is \"overtale til\"."
+    },
+    {
+      "prompt": "Han pralede ___ at kende ministeren.",
+      "options": [
+        "til",
+        "om",
+        "af"
+      ],
+      "correct_index": 2,
+      "explanation": "It is \"prale af\"."
+    },
+    {
+      "prompt": "Hun mindede mig ___ at låse døren.",
+      "options": [
+        "om",
+        "til",
+        "på"
+      ],
+      "correct_index": 0,
+      "explanation": "It is \"minde om\"."
+    },
+    {
+      "prompt": "Hun lykønskede ham ___ det nye job.",
+      "options": [
+        "for",
+        "med",
+        "til"
+      ],
+      "correct_index": 1,
+      "explanation": "It is \"lykønske med\"."
+    },
+    {
+      "prompt": "Han benægtede, ___ han kendte hende.",
+      "options": [
+        "om",
+        "hvis",
+        "at"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Benægte\" takes \"at\"."
+    },
+    {
+      "prompt": "Hun tvivlede på, ___ han talte sandt. (whether)",
+      "options": [
+        "om",
+        "hvis",
+        "der"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Whether\" is \"om\"."
+    },
+    {
+      "prompt": "De foreslog, ___ tidligere.",
+      "options": [
+        "vi mødtes at",
+        "at vi mødtes",
+        "om vi mødtes"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Foreslå\" takes \"at\" and then the subject."
+    },
+    {
+      "prompt": "\"He denies having lied\" is ___.",
+      "options": [
+        "Han nægter at har løjet",
+        "Han nægter for at lyve",
+        "Han nægter at have løjet"
+      ],
+      "correct_index": 2,
+      "explanation": "\"At have\" plus the verb."
+    },
+    {
+      "prompt": "\"She warned me not to go\" is ___.",
+      "options": [
+        "Hun advarede mig mod at gå",
+        "Hun advarede mig til ikke at gå",
+        "Hun advarede mig om at gå"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Advare mod\" already has the \"not\" in it."
+    },
+    {
+      "prompt": "\"They urged us to wait\" is ___.",
+      "options": [
+        "De opfordrede os for at vente",
+        "De opfordrede os til at vente",
+        "De opfordrede os med at vente"
+      ],
+      "correct_index": 1,
+      "explanation": "It is \"opfordre til\"."
+    },
+    {
+      "prompt": "\"I was accused of cheating\" is ___.",
+      "options": [
+        "Jeg blev beskyldt om at snyde",
+        "Jeg har beskyldt for at snyde",
+        "Jeg blev beskyldt for at snyde"
+      ],
+      "correct_index": 2,
+      "explanation": "The passive with \"blev\", and \"beskylde for\"."
+    }
+  ]
+}

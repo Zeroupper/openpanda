@@ -1,0 +1,252 @@
+{
+  "id": "adverbs",
+  "title": "Hun synger smukt",
+  "subtitle": "How something is done",
+  "level": "a2",
+  "sections": [
+    {
+      "heading": "Add -t",
+      "body": "An adjective tells what a thing is like. To tell how somebody does something, add -t.",
+      "examples": [
+        {
+          "target": "Bilen er hurtig.",
+          "known": "The car is fast."
+        },
+        {
+          "target": "Han kører hurtigt.",
+          "known": "He drives fast."
+        }
+      ]
+    },
+    {
+      "heading": "Godt is well",
+      "body": "\"God\" is good and \"godt\" is well.",
+      "examples": [
+        {
+          "target": "Hun er en god kok.",
+          "known": "She is a good cook."
+        },
+        {
+          "target": "Hun taler godt dansk.",
+          "known": "She speaks Danish well."
+        }
+      ]
+    },
+    {
+      "heading": "Long: langt and længe",
+      "body": "\"Langt\" is distance and \"længe\" is time.",
+      "examples": [
+        {
+          "target": "Vi gik langt.",
+          "known": "We walked far."
+        },
+        {
+          "target": "Vi ventede længe.",
+          "known": "We waited a long time."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "Han kører ___.",
+      "options": [
+        "hurtigt",
+        "hurtig",
+        "hurtige"
+      ],
+      "correct_index": 0,
+      "explanation": "It tells how he drives, so -t."
+    },
+    {
+      "prompt": "Bilen er ___.",
+      "options": [
+        "hurtigt",
+        "hurtig",
+        "hurtige"
+      ],
+      "correct_index": 1,
+      "explanation": "It tells what the car is like, and \"bil\" is an en-word."
+    },
+    {
+      "prompt": "Hun synger ___.",
+      "options": [
+        "smuk",
+        "smukke",
+        "smukt"
+      ],
+      "correct_index": 2,
+      "explanation": "It tells how she sings."
+    },
+    {
+      "prompt": "Du taler ___ dansk!",
+      "options": [
+        "godt",
+        "gode",
+        "god"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Dansk\" is an et-word here, so \"godt dansk\"."
+    },
+    {
+      "prompt": "Jeg har sovet ___. (well)",
+      "options": [
+        "god",
+        "godt",
+        "gode"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Well\" is \"godt\"."
+    },
+    {
+      "prompt": "Tal lidt ___, tak. (slowly)",
+      "options": [
+        "langsom",
+        "langsomme",
+        "langsomt"
+      ],
+      "correct_index": 2,
+      "explanation": "It tells how to speak."
+    },
+    {
+      "prompt": "Det er en ___ bus. (slow)",
+      "options": [
+        "langsom",
+        "langsomt",
+        "langsomme"
+      ],
+      "correct_index": 0,
+      "explanation": "It describes the bus, an en-word."
+    },
+    {
+      "prompt": "Vi ventede ___. (a long time)",
+      "options": [
+        "langt",
+        "længe",
+        "lang"
+      ],
+      "correct_index": 1,
+      "explanation": "Time is \"længe\"."
+    },
+    {
+      "prompt": "Vi gik ___. (far)",
+      "options": [
+        "længe",
+        "lang",
+        "langt"
+      ],
+      "correct_index": 2,
+      "explanation": "Distance is \"langt\"."
+    },
+    {
+      "prompt": "Er der ___ til stationen? (is it far)",
+      "options": [
+        "langt",
+        "længe",
+        "lang"
+      ],
+      "correct_index": 0,
+      "explanation": "Distance is \"langt\"."
+    },
+    {
+      "prompt": "Hun arbejder ___. (hard)",
+      "options": [
+        "hård",
+        "hårdt",
+        "hårde"
+      ],
+      "correct_index": 1,
+      "explanation": "It tells how she works."
+    },
+    {
+      "prompt": "Børnene legede ___. (quietly)",
+      "options": [
+        "stillet",
+        "stilt",
+        "stille"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Stille\" never changes."
+    },
+    {
+      "prompt": "Han skriver ___. (clearly)",
+      "options": [
+        "tydeligt",
+        "tydelig",
+        "tydelige"
+      ],
+      "correct_index": 0,
+      "explanation": "It tells how he writes."
+    },
+    {
+      "prompt": "Hans skrift er ___. (clear; en-word)",
+      "options": [
+        "tydeligt",
+        "tydelig",
+        "tydelige"
+      ],
+      "correct_index": 1,
+      "explanation": "It describes the handwriting."
+    },
+    {
+      "prompt": "Hun svarede ___. (politely)",
+      "options": [
+        "høflig",
+        "høflige",
+        "høfligt"
+      ],
+      "correct_index": 2,
+      "explanation": "It tells how she answered."
+    },
+    {
+      "prompt": "Hun er altid ___. (polite)",
+      "options": [
+        "høflig",
+        "høfligt",
+        "høflige"
+      ],
+      "correct_index": 0,
+      "explanation": "It describes her."
+    },
+    {
+      "prompt": "Hvor ___ har du boet her? (how long)",
+      "options": [
+        "langt",
+        "længe",
+        "lang"
+      ],
+      "correct_index": 1,
+      "explanation": "Time is \"længe\"."
+    },
+    {
+      "prompt": "Filmen var ___. (good)",
+      "options": [
+        "godt",
+        "gode",
+        "god"
+      ],
+      "correct_index": 2,
+      "explanation": "It describes the film, an en-word."
+    },
+    {
+      "prompt": "\"He swims well\" is ___.",
+      "options": [
+        "Han svømmer godt",
+        "Han svømmer god",
+        "Han godt svømmer"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Well\" is \"godt\"."
+    },
+    {
+      "prompt": "\"She smiled happily\" is ___.",
+      "options": [
+        "Hun smilede glade",
+        "Hun smilede glad",
+        "Hun glad smilede"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Glad\" gets no -t, and here it describes her."
+    }
+  ]
+}

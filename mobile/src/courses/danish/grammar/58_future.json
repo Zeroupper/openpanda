@@ -1,0 +1,292 @@
+{
+  "id": "future",
+  "title": "Jeg skal, jeg vil, jeg kommer til at",
+  "subtitle": "Which future?",
+  "level": "a2",
+  "sections": [
+    {
+      "heading": "Plans: the present or skal",
+      "body": "Danish has no future ending. With a time word the present is enough. \"Skal\" is for something arranged.",
+      "examples": [
+        {
+          "target": "Jeg rejser i morgen.",
+          "known": "I am leaving tomorrow."
+        },
+        {
+          "target": "Vi skal til fest på lørdag.",
+          "known": "We are going to a party on Saturday."
+        }
+      ]
+    },
+    {
+      "heading": "Want: vil",
+      "body": "\"Vil\" is mostly about what you want. \"Vil gerne\" is the polite way to say it.",
+      "examples": [
+        {
+          "target": "Hun vil ikke hjælpe mig.",
+          "known": "She doesn't want to help me."
+        },
+        {
+          "target": "Jeg vil gerne betale.",
+          "known": "I would like to pay."
+        }
+      ]
+    },
+    {
+      "heading": "It will happen: kommer til at, bliver",
+      "body": "\"Kommer til at\" is for what happens without anybody planning it. \"Will be\" is usually \"bliver\".",
+      "examples": [
+        {
+          "target": "Du kommer til at savne hende.",
+          "known": "You are going to miss her."
+        },
+        {
+          "target": "Det bliver koldt i morgen.",
+          "known": "It will be cold tomorrow."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "Vi ___ til fødselsdag på lørdag. (it is arranged)",
+      "options": [
+        "skal",
+        "kommer",
+        "bliver"
+      ],
+      "correct_index": 0,
+      "explanation": "Something arranged takes \"skal\". The verb \"to go\" can be left out."
+    },
+    {
+      "prompt": "Det ___ koldt i morgen. (will be)",
+      "options": [
+        "skal",
+        "bliver",
+        "er blevet"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Will be\" about the weather is \"bliver\"."
+    },
+    {
+      "prompt": "Du ___ at fortryde det! (you are going to)",
+      "options": [
+        "vil",
+        "skal",
+        "kommer til"
+      ],
+      "correct_index": 2,
+      "explanation": "Before \"at\", only \"kommer til\" fits. Nobody plans to regret something."
+    },
+    {
+      "prompt": "Jeg ___ gerne have en kop te. (would like)",
+      "options": [
+        "vil",
+        "skal",
+        "bliver"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Vil gerne have\" is \"would like\"."
+    },
+    {
+      "prompt": "Toget ___ klokken otte i morgen.",
+      "options": [
+        "kørte",
+        "kører",
+        "har kørt"
+      ],
+      "correct_index": 1,
+      "explanation": "With a time word the present is enough."
+    },
+    {
+      "prompt": "Hvad ___ du lave i weekenden? (are your plans)",
+      "options": [
+        "bliver",
+        "kommer",
+        "skal"
+      ],
+      "correct_index": 2,
+      "explanation": "Asking about plans takes \"skal\"."
+    },
+    {
+      "prompt": "Hun ___ ikke spise sin mad. (she refuses)",
+      "options": [
+        "vil",
+        "bliver",
+        "kommer"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Vil ikke\" is \"doesn't want to\"."
+    },
+    {
+      "prompt": "Hun ___ læge om to år. (will become)",
+      "options": [
+        "kommer",
+        "bliver",
+        "har"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Blive\" is \"become\", and the present is used for the future."
+    },
+    {
+      "prompt": "Vi ___ at mangle penge. (it will happen, sadly)",
+      "options": [
+        "skal",
+        "vil",
+        "kommer til"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Kommer til at\" is for what nobody plans."
+    },
+    {
+      "prompt": "Jeg ___ dig i aften. (I'll call)",
+      "options": [
+        "ringer til",
+        "ringede til",
+        "har ringet til"
+      ],
+      "correct_index": 0,
+      "explanation": "The present works for a promise about tonight."
+    },
+    {
+      "prompt": "\"What are you doing tonight?\" is ___.",
+      "options": [
+        "Hvad bliver du i aften?",
+        "Hvad skal du i aften?",
+        "Hvad gjorde du i aften?"
+      ],
+      "correct_index": 1,
+      "explanation": "Plans take \"skal\"."
+    },
+    {
+      "prompt": "\"It will be fun\" is ___.",
+      "options": [
+        "Det skal sjovt",
+        "Det vil sjovt",
+        "Det bliver sjovt"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Will be\" is \"bliver\"."
+    },
+    {
+      "prompt": "\"I want to go home\" is ___.",
+      "options": [
+        "Jeg vil hjem",
+        "Jeg bliver hjem",
+        "Jeg kommer til hjem"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Vil\" is what you want."
+    },
+    {
+      "prompt": "Jeg ___ til tandlægen i morgen. (I have an appointment)",
+      "options": [
+        "bliver",
+        "skal",
+        "har"
+      ],
+      "correct_index": 1,
+      "explanation": "An appointment takes \"skal\"."
+    },
+    {
+      "prompt": "Pas på, du ___ at vælte glasset!",
+      "options": [
+        "vil",
+        "skal",
+        "kommer til"
+      ],
+      "correct_index": 2,
+      "explanation": "It would be an accident, so \"kommer til at\"."
+    },
+    {
+      "prompt": "___ du med i biografen? (do you want to come)",
+      "options": [
+        "Vil",
+        "Bliver",
+        "Har"
+      ],
+      "correct_index": 0,
+      "explanation": "An invitation asks what somebody wants."
+    },
+    {
+      "prompt": "Hvornår ___ I tilbage? (are you coming)",
+      "options": [
+        "kom til",
+        "kommer",
+        "bliver til"
+      ],
+      "correct_index": 1,
+      "explanation": "The present is used for the future."
+    },
+    {
+      "prompt": "Hvis det regner i morgen, ___ vi hjemme.",
+      "options": [
+        "blev",
+        "er blevet",
+        "bliver"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Blive hjemme\" is \"stay at home\", in the present."
+    },
+    {
+      "prompt": "Min søster ___ giftes til sommer. (the date is set)",
+      "options": [
+        "skal",
+        "bliver",
+        "kommer"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Skal giftes\" is \"is getting married\"."
+    },
+    {
+      "prompt": "Han siger, at han ___ gerne hjælpe os. (would like to)",
+      "options": [
+        "kommer",
+        "vil",
+        "bliver"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Vil gerne\" is \"would like to\"."
+    },
+    {
+      "prompt": "Du ___ at elske København!",
+      "options": [
+        "skal",
+        "vil",
+        "kommer til"
+      ],
+      "correct_index": 2,
+      "explanation": "A prediction, not a plan."
+    },
+    {
+      "prompt": "Prisen ___ højere næste år.",
+      "options": [
+        "bliver",
+        "skal",
+        "vil"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Bliver højere\" is \"will be higher\"."
+    },
+    {
+      "prompt": "Jeg ___ arbejde på søndag. (I'm on the rota)",
+      "options": [
+        "bliver",
+        "skal",
+        "kommer"
+      ],
+      "correct_index": 1,
+      "explanation": "It is arranged, so \"skal\"."
+    },
+    {
+      "prompt": "\"I'm going to Aarhus tomorrow\" is ___.",
+      "options": [
+        "Jeg bliver til Aarhus i morgen",
+        "Jeg var til Aarhus i morgen",
+        "Jeg skal til Aarhus i morgen"
+      ],
+      "correct_index": 2,
+      "explanation": "A plan takes \"skal\", and \"to go\" can be left out."
+    }
+  ]
+}

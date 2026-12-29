@@ -1,0 +1,252 @@
+{
+  "id": "numbers_time",
+  "title": "Halv tre, halvtreds",
+  "subtitle": "Numbers and the clock",
+  "level": "a1",
+  "sections": [
+    {
+      "heading": "The ones come first",
+      "body": "From 21 on, Danish says \"one and twenty\": enogtyve, toogtredive, femogfyrre.",
+      "examples": [
+        {
+          "target": "femogtyve",
+          "known": "twenty-five"
+        },
+        {
+          "target": "enogtredive",
+          "known": "thirty-one"
+        }
+      ]
+    },
+    {
+      "heading": "50 to 90",
+      "body": "Learn these by heart: halvtreds (50), tres (60), halvfjerds (70), firs (80), halvfems (90).",
+      "examples": [
+        {
+          "target": "Hun er halvtreds år.",
+          "known": "She is fifty years old."
+        },
+        {
+          "target": "Det koster femoghalvfems kroner.",
+          "known": "It costs ninety-five kroner."
+        }
+      ]
+    },
+    {
+      "heading": "Halv is half an hour before",
+      "body": "\"Halv tre\" is half past two, not half past three. \"Over\" is past, \"i\" is to, and \"kvart\" is a quarter.",
+      "examples": [
+        {
+          "target": "Klokken er halv tre.",
+          "known": "It is half past two."
+        },
+        {
+          "target": "Klokken er kvart i otte.",
+          "known": "It is a quarter to eight."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "25 is ___.",
+      "options": [
+        "femogtyve",
+        "tyvefem",
+        "tyveogfem"
+      ],
+      "correct_index": 0,
+      "explanation": "The ones come first: five and twenty."
+    },
+    {
+      "prompt": "50 is ___.",
+      "options": [
+        "tres",
+        "halvtreds",
+        "halvfems"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Halvtreds\" is 50, \"tres\" is 60, \"halvfems\" is 90."
+    },
+    {
+      "prompt": "60 is ___.",
+      "options": [
+        "tredive",
+        "halvtreds",
+        "tres"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Tres\" is 60, \"tredive\" is 30."
+    },
+    {
+      "prompt": "70 is ___.",
+      "options": [
+        "halvfjerds",
+        "firs",
+        "halvfems"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Halvfjerds\" is 70."
+    },
+    {
+      "prompt": "80 is ___.",
+      "options": [
+        "fyrre",
+        "firs",
+        "halvfjerds"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Firs\" is 80, \"fyrre\" is 40."
+    },
+    {
+      "prompt": "90 is ___.",
+      "options": [
+        "halvtreds",
+        "firs",
+        "halvfems"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Halvfems\" is 90."
+    },
+    {
+      "prompt": "42 is ___.",
+      "options": [
+        "toogfyrre",
+        "fireogtyve",
+        "fyrreto"
+      ],
+      "correct_index": 0,
+      "explanation": "Two and forty."
+    },
+    {
+      "prompt": "73 is ___.",
+      "options": [
+        "syvogtredive",
+        "treoghalvfjerds",
+        "treoghalvtreds"
+      ],
+      "correct_index": 1,
+      "explanation": "Three and seventy."
+    },
+    {
+      "prompt": "\"Det koster femoghalvtreds kroner.\" It costs ___.",
+      "options": [
+        "65 kr.",
+        "95 kr.",
+        "55 kr."
+      ],
+      "correct_index": 2,
+      "explanation": "\"Halvtreds\" is 50."
+    },
+    {
+      "prompt": "\"Hun er seksogtres.\" She is ___.",
+      "options": [
+        "66",
+        "36",
+        "56"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Tres\" is 60."
+    },
+    {
+      "prompt": "Half past two is ___.",
+      "options": [
+        "halv to",
+        "halv tre",
+        "to halv"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Halv\" counts towards the next hour."
+    },
+    {
+      "prompt": "\"Klokken er halv otte.\" It is ___.",
+      "options": [
+        "8:30",
+        "8:15",
+        "7:30"
+      ],
+      "correct_index": 2,
+      "explanation": "Half an hour before eight."
+    },
+    {
+      "prompt": "7:45 is ___.",
+      "options": [
+        "kvart i otte",
+        "kvart over otte",
+        "kvart i syv"
+      ],
+      "correct_index": 0,
+      "explanation": "A quarter to eight."
+    },
+    {
+      "prompt": "9:15 is ___.",
+      "options": [
+        "kvart i ni",
+        "kvart over ni",
+        "kvart over ti"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Over\" is past."
+    },
+    {
+      "prompt": "10:10 is ___.",
+      "options": [
+        "ti minutter i ti",
+        "halv ti",
+        "ti minutter over ti"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Over\" is past."
+    },
+    {
+      "prompt": "___ er klokken? (what time is it)",
+      "options": [
+        "Hvad",
+        "Hvor",
+        "Hvornår"
+      ],
+      "correct_index": 0,
+      "explanation": "Danish asks \"what is the clock\"."
+    },
+    {
+      "prompt": "Vi spiser ___ seks. (at six o'clock)",
+      "options": [
+        "på",
+        "klokken",
+        "timen"
+      ],
+      "correct_index": 1,
+      "explanation": "\"At six\" is \"klokken seks\"."
+    },
+    {
+      "prompt": "Toget kører klokken halv ni. It leaves at ___.",
+      "options": [
+        "9:30",
+        "9:00",
+        "8:30"
+      ],
+      "correct_index": 2,
+      "explanation": "Half an hour before nine."
+    },
+    {
+      "prompt": "Den ___ maj. (3 May)",
+      "options": [
+        "tredje",
+        "tre",
+        "tredive"
+      ],
+      "correct_index": 0,
+      "explanation": "Dates take \"third\": \"den tredje\"."
+    },
+    {
+      "prompt": "Hun bor på ___ sal. (second floor)",
+      "options": [
+        "to",
+        "anden",
+        "andet"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Second\" is \"anden\" with an en-word like \"sal\"."
+    }
+  ]
+}

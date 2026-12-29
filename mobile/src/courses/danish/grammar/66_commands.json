@@ -1,0 +1,256 @@
+{
+  "id": "commands",
+  "title": "Kom ind!",
+  "subtitle": "Telling people what to do",
+  "level": "a1",
+  "sections": [
+    {
+      "heading": "Take the -e away",
+      "body": "The command is the dictionary form without its last -e. Verbs without that -e stay as they are.",
+      "examples": [
+        {
+          "target": "at vente – Vent!",
+          "known": "to wait – Wait!"
+        },
+        {
+          "target": "at gå – Gå!",
+          "known": "to go – Go!"
+        }
+      ]
+    },
+    {
+      "heading": "Double consonants",
+      "body": "A word cannot end in two of the same letter, so one goes: komme – kom, sidde – sid.",
+      "examples": [
+        {
+          "target": "Kom ind!",
+          "known": "Come in!"
+        },
+        {
+          "target": "Sid ned!",
+          "known": "Sit down!"
+        }
+      ]
+    },
+    {
+      "heading": "Not, and polite",
+      "body": "\"Ikke\" comes after the verb. To be polite, add \"lige\" or ask with \"vil du\".",
+      "examples": [
+        {
+          "target": "Rør ikke ved den!",
+          "known": "Don't touch it!"
+        },
+        {
+          "target": "Vent lige lidt.",
+          "known": "Just wait a moment."
+        },
+        {
+          "target": "Vil du lukke døren?",
+          "known": "Will you close the door?"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "___ lidt! (at vente)",
+      "options": [
+        "Vent",
+        "Vente",
+        "Venter"
+      ],
+      "correct_index": 0,
+      "explanation": "Take the -e away."
+    },
+    {
+      "prompt": "___ ind! (at komme)",
+      "options": [
+        "Komm",
+        "Kom",
+        "Kommer"
+      ],
+      "correct_index": 1,
+      "explanation": "One \"m\" goes at the end."
+    },
+    {
+      "prompt": "___ ned! (at sidde)",
+      "options": [
+        "Sidd",
+        "Sidder",
+        "Sid"
+      ],
+      "correct_index": 2,
+      "explanation": "One \"d\" goes at the end."
+    },
+    {
+      "prompt": "___ din mor! (at ringe til)",
+      "options": [
+        "Ring til",
+        "Ringe til",
+        "Ringer til"
+      ],
+      "correct_index": 0,
+      "explanation": "Take the -e away."
+    },
+    {
+      "prompt": "___ hjem! (at gå)",
+      "options": [
+        "Går",
+        "Gå",
+        "Gået"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Gå\" has no -e to lose."
+    },
+    {
+      "prompt": "___ døren! (at lukke)",
+      "options": [
+        "Lukk",
+        "Lukker",
+        "Luk"
+      ],
+      "correct_index": 2,
+      "explanation": "One \"k\" goes at the end."
+    },
+    {
+      "prompt": "___ ikke så højt! (at tale)",
+      "options": [
+        "Tal",
+        "Tale",
+        "Taler"
+      ],
+      "correct_index": 0,
+      "explanation": "Take the -e away."
+    },
+    {
+      "prompt": "___ ikke ved den! (at røre)",
+      "options": [
+        "Røre",
+        "Rør",
+        "Rørt"
+      ],
+      "correct_index": 1,
+      "explanation": "Take the -e away."
+    },
+    {
+      "prompt": "___ mig bogen! (at give)",
+      "options": [
+        "Give",
+        "Giver",
+        "Giv"
+      ],
+      "correct_index": 2,
+      "explanation": "Take the -e away."
+    },
+    {
+      "prompt": "___ stille! (at være)",
+      "options": [
+        "Vær",
+        "Være",
+        "Er"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Be\" is \"vær\"."
+    },
+    {
+      "prompt": "___ til venstre her. (at dreje)",
+      "options": [
+        "Dreje",
+        "Drej",
+        "Drejer"
+      ],
+      "correct_index": 1,
+      "explanation": "Take the -e away."
+    },
+    {
+      "prompt": "___ din medicin! (at tage)",
+      "options": [
+        "Tage",
+        "Tager",
+        "Tag"
+      ],
+      "correct_index": 2,
+      "explanation": "Take the -e away."
+    },
+    {
+      "prompt": "___ på mig! (at se)",
+      "options": [
+        "Se",
+        "Ser",
+        "Set"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Se\" is short and keeps its -e."
+    },
+    {
+      "prompt": "Vent ___ lidt. (just, polite)",
+      "options": [
+        "gerne",
+        "lige",
+        "meget"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Lige\" makes it friendly."
+    },
+    {
+      "prompt": "Vil du ___ vinduet?",
+      "options": [
+        "åbn",
+        "åbner",
+        "åbne"
+      ],
+      "correct_index": 2,
+      "explanation": "After \"vil\" comes the dictionary form without \"at\"."
+    },
+    {
+      "prompt": "\"Don't run!\" is ___.",
+      "options": [
+        "Løb ikke!",
+        "Ikke løb!",
+        "Gør ikke løbe!"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Ikke\" comes after the verb."
+    },
+    {
+      "prompt": "\"Don't forget it!\" is ___.",
+      "options": [
+        "Ikke glem det!",
+        "Glem det ikke!",
+        "Glemme det ikke!"
+      ],
+      "correct_index": 1,
+      "explanation": "A short \"det\" goes before \"ikke\"."
+    },
+    {
+      "prompt": "\"Help me!\" is ___.",
+      "options": [
+        "Hjælpe mig!",
+        "Hjælper mig!",
+        "Hjælp mig!"
+      ],
+      "correct_index": 2,
+      "explanation": "Take the -e away."
+    },
+    {
+      "prompt": "\"Have a good trip!\" is ___.",
+      "options": [
+        "Hav en god tur!",
+        "Have en god tur!",
+        "Har en god tur!"
+      ],
+      "correct_index": 0,
+      "explanation": "Take the -e away."
+    },
+    {
+      "prompt": "\"Eat your food!\" is ___.",
+      "options": [
+        "Spise din mad!",
+        "Spis din mad!",
+        "Spiser din mad!"
+      ],
+      "correct_index": 1,
+      "explanation": "Take the -e away."
+    }
+  ]
+}

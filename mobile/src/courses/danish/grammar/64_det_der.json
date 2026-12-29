@@ -1,0 +1,252 @@
+{
+  "id": "det_der",
+  "title": "Den, det eller der?",
+  "subtitle": "It is, there is",
+  "level": "a1",
+  "sections": [
+    {
+      "heading": "There is something: der",
+      "body": "\"Der er\" says that something exists or is somewhere. What follows is new: en, et, a number, nogen or many.",
+      "examples": [
+        {
+          "target": "Der er en mand ved døren.",
+          "known": "There is a man at the door."
+        },
+        {
+          "target": "Der bor mange studerende her.",
+          "known": "Many students live here."
+        }
+      ]
+    },
+    {
+      "heading": "What or how it is: det",
+      "body": "\"Det er\" says who, what or how. It is also for the weather and the time.",
+      "examples": [
+        {
+          "target": "Det er min bror.",
+          "known": "It is my brother."
+        },
+        {
+          "target": "Det regner.",
+          "known": "It is raining."
+        }
+      ]
+    },
+    {
+      "heading": "It for a thing: den or det",
+      "body": "For a thing you have already named, \"den\" stands for an en-word and \"det\" for an et-word.",
+      "examples": [
+        {
+          "target": "Bilen? Den er ny.",
+          "known": "The car? It is new."
+        },
+        {
+          "target": "Huset? Det er gammelt.",
+          "known": "The house? It is old."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "___ er en kat i haven.",
+      "options": [
+        "Der",
+        "Det",
+        "Den"
+      ],
+      "correct_index": 0,
+      "explanation": "Something new is somewhere: \"der er\"."
+    },
+    {
+      "prompt": "___ er min søster.",
+      "options": [
+        "Der",
+        "Det",
+        "Den"
+      ],
+      "correct_index": 1,
+      "explanation": "Saying who it is: \"det er\"."
+    },
+    {
+      "prompt": "___ regner i dag.",
+      "options": [
+        "Der",
+        "Den",
+        "Det"
+      ],
+      "correct_index": 2,
+      "explanation": "The weather takes \"det\"."
+    },
+    {
+      "prompt": "Jeg har en ny cykel. ___ er rød.",
+      "options": [
+        "Den",
+        "Der",
+        "Det"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Cykel\" is an en-word."
+    },
+    {
+      "prompt": "Jeg har et nyt bord. ___ er stort.",
+      "options": [
+        "Den",
+        "Det",
+        "Der"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Bord\" is an et-word."
+    },
+    {
+      "prompt": "___ er mange mennesker i dag.",
+      "options": [
+        "Det",
+        "Den",
+        "Der"
+      ],
+      "correct_index": 2,
+      "explanation": "\"There are\" is \"der er\"."
+    },
+    {
+      "prompt": "___ er koldt udenfor.",
+      "options": [
+        "Det",
+        "Der",
+        "Den"
+      ],
+      "correct_index": 0,
+      "explanation": "The weather takes \"det\"."
+    },
+    {
+      "prompt": "Er ___ mælk i køleskabet?",
+      "options": [
+        "det",
+        "der",
+        "den"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Is there\" is \"er der\"."
+    },
+    {
+      "prompt": "Hvor er bogen? ___ ligger på bordet.",
+      "options": [
+        "Det",
+        "Der",
+        "Den"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Bogen\" is an en-word."
+    },
+    {
+      "prompt": "Hvor er brevet? ___ ligger på bordet.",
+      "options": [
+        "Det",
+        "Den",
+        "Der"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Brevet\" is an et-word."
+    },
+    {
+      "prompt": "___ er svært at lære dansk.",
+      "options": [
+        "Der",
+        "Det",
+        "Den"
+      ],
+      "correct_index": 1,
+      "explanation": "\"It is hard to ...\" is \"det er svært at\"."
+    },
+    {
+      "prompt": "___ bor to familier i huset.",
+      "options": [
+        "Det",
+        "Den",
+        "Der"
+      ],
+      "correct_index": 2,
+      "explanation": "Something new is somewhere, also with \"bor\"."
+    },
+    {
+      "prompt": "___ er mandag i dag.",
+      "options": [
+        "Det",
+        "Der",
+        "Den"
+      ],
+      "correct_index": 0,
+      "explanation": "Days and time take \"det\"."
+    },
+    {
+      "prompt": "Er ___ dig, Peter?",
+      "options": [
+        "der",
+        "det",
+        "den"
+      ],
+      "correct_index": 1,
+      "explanation": "Asking who it is: \"er det\"."
+    },
+    {
+      "prompt": "___ er ikke noget problem. (there is)",
+      "options": [
+        "Det er",
+        "Den",
+        "Der"
+      ],
+      "correct_index": 2,
+      "explanation": "\"There is no\" is \"der er ikke noget\"."
+    },
+    {
+      "prompt": "Hvem er ___? (who is it)",
+      "options": [
+        "det",
+        "der er",
+        "den der er"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Who is it?\" is \"hvem er det?\""
+    },
+    {
+      "prompt": "___ står en bil foran huset.",
+      "options": [
+        "Det",
+        "Der",
+        "Den"
+      ],
+      "correct_index": 1,
+      "explanation": "Something new stands there: \"der står\"."
+    },
+    {
+      "prompt": "Kaffen er god, men ___ er for varm.",
+      "options": [
+        "det",
+        "der",
+        "den"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Kaffen\" is an en-word."
+    },
+    {
+      "prompt": "\"There is a bank here\" is ___.",
+      "options": [
+        "Der er en bank her",
+        "Det er en bank her",
+        "Den er en bank her"
+      ],
+      "correct_index": 0,
+      "explanation": "\"There is\" is \"der er\"."
+    },
+    {
+      "prompt": "\"It is a good book\" is ___.",
+      "options": [
+        "Der er en god bog",
+        "Det er en god bog",
+        "Den er god bog"
+      ],
+      "correct_index": 1,
+      "explanation": "Saying what it is: \"det er\"."
+    }
+  ]
+}

@@ -56,6 +56,17 @@ import heavyAdjectivesLesson from "./grammar/54_heavy_adjectives.json";
 import limitingLesson from "./grammar/55_limiting.json";
 import particlesC1Lesson from "./grammar/56_particles_c1.json";
 import fixedFormsLesson from "./grammar/57_fixed_forms.json";
+import futureLesson from "./grammar/58_future.json";
+import pastOrPerfectLesson from "./grammar/59_past_or_perfect.json";
+import reportedSpeechLesson from "./grammar/60_reported_speech.json";
+import conditionalsMixedLesson from "./grammar/61_conditionals_mixed.json";
+import reportingVerbsLesson from "./grammar/62_reporting_verbs.json";
+import numbersTimeLesson from "./grammar/63_numbers_time.json";
+import detDerLesson from "./grammar/64_det_der.json";
+import shortAnswersLesson from "./grammar/65_short_answers.json";
+import commandsLesson from "./grammar/66_commands.json";
+import adverbsLesson from "./grammar/67_adverbs.json";
+import knowGoLesson from "./grammar/68_know_go.json";
 import examples from "./examples.json";
 import speakingSentences from "./speaking_sentences.json";
 import vocabulary from "./vocabulary.json";
@@ -74,23 +85,31 @@ export default {
     negationLesson,
     wordOrderLesson,
     questionsLesson,
+    numbersTimeLesson,
     pluralsLesson,
     possessivesLesson,
     adjectivesLesson,
     modalsLesson,
+    shortAnswersLesson,
+    commandsLesson,
     placesLesson,
+    detDerLesson,
     pastLesson,
     irregularPastLesson,
     perfectLesson,
     doubleDefiniteLesson,
     comparisonLesson,
+    adverbsLesson,
     ownPossessiveLesson,
     reflexiveLesson,
     whenLesson,
     subordinateLesson,
     timeLesson,
+    futureLesson,
     positionLesson,
     likeWantLesson,
+    knowGoLesson,
+    pastOrPerfectLesson,
     relativeLesson,
     passiveLesson,
     conditionalLesson,
@@ -102,6 +121,7 @@ export default {
     emphasisLesson,
     objectOrderLesson,
     hvClausesLesson,
+    reportedSpeechLesson,
     sVerbsLesson,
     sidderOgLesson,
     modalPastLesson,
@@ -116,6 +136,8 @@ export default {
     impersonalPassiveLesson,
     whichClausesLesson,
     hearsayLesson,
+    conditionalsMixedLesson,
+    reportingVerbsLesson,
     concessionLesson,
     formalLinkersLesson,
     nounStyleLesson,

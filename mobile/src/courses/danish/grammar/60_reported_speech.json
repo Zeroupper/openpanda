@@ -1,0 +1,292 @@
+{
+  "id": "reported_speech",
+  "title": "Hun sagde, at ...",
+  "subtitle": "Reported speech",
+  "level": "b2",
+  "sections": [
+    {
+      "heading": "One step back",
+      "body": "After \"sagde\" or \"fortalte\" the verb usually moves back: er to var, har to havde, vil to ville, kan to kunne, skal to skulle.",
+      "examples": [
+        {
+          "target": "\"Jeg er syg.\" Hun sagde, at hun var syg.",
+          "known": "She said that she was ill."
+        },
+        {
+          "target": "\"Jeg har spist.\" Han sagde, at han havde spist.",
+          "known": "He said that he had eaten."
+        }
+      ]
+    },
+    {
+      "heading": "Questions",
+      "body": "Yes-or-no questions take \"om\". After a question word comes the subject, then the verb.",
+      "examples": [
+        {
+          "target": "\"Kommer du?\" Hun spurgte, om jeg kom.",
+          "known": "She asked if I was coming."
+        },
+        {
+          "target": "\"Hvor bor du?\" Han spurgte, hvor jeg boede.",
+          "known": "He asked where I lived."
+        }
+      ]
+    },
+    {
+      "heading": "Orders and time words",
+      "body": "An order becomes \"sagde, at ... skulle\" or \"bad ... om at\". I dag becomes \"den dag\", i morgen \"dagen efter\", i går \"dagen før\".",
+      "examples": [
+        {
+          "target": "\"Vent!\" Hun sagde, at jeg skulle vente.",
+          "known": "She told me to wait."
+        },
+        {
+          "target": "Han bad mig om at komme dagen efter.",
+          "known": "He asked me to come the day after."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "\"Jeg er træt.\" Hun sagde, at hun ___ træt.",
+      "options": [
+        "var",
+        "havde",
+        "blive"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Er\" moves back to \"var\"."
+    },
+    {
+      "prompt": "\"Jeg har set filmen.\" Han sagde, at han ___ filmen.",
+      "options": [
+        "så på",
+        "havde set",
+        "ville se"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Har set\" moves back to \"havde set\"."
+    },
+    {
+      "prompt": "\"Jeg vil hjælpe.\" Hun lovede, at hun ___ hjælpe.",
+      "options": [
+        "vil have",
+        "havde",
+        "ville"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Vil\" moves back to \"ville\"."
+    },
+    {
+      "prompt": "\"Jeg kan svømme.\" Drengen sagde, at han ___ svømme.",
+      "options": [
+        "kunne",
+        "kunnet",
+        "havde"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Kan\" moves back to \"kunne\"."
+    },
+    {
+      "prompt": "\"Kommer du?\" Hun spurgte, ___ jeg kom.",
+      "options": [
+        "at",
+        "om",
+        "hvad"
+      ],
+      "correct_index": 1,
+      "explanation": "A yes-or-no question takes \"om\"."
+    },
+    {
+      "prompt": "\"Hvor bor du?\" Han spurgte, hvor ___.",
+      "options": [
+        "boede jeg",
+        "boede du",
+        "jeg boede"
+      ],
+      "correct_index": 2,
+      "explanation": "The subject comes before the verb."
+    },
+    {
+      "prompt": "\"Luk døren!\" Hun sagde, at jeg ___ lukke døren.",
+      "options": [
+        "skulle",
+        "havde",
+        "blev"
+      ],
+      "correct_index": 0,
+      "explanation": "A reported order takes \"skulle\"."
+    },
+    {
+      "prompt": "\"Vil du ikke nok vente?\" Han bad mig ___ vente.",
+      "options": [
+        "at",
+        "om at",
+        "for at"
+      ],
+      "correct_index": 1,
+      "explanation": "It is \"bede nogen om at\"."
+    },
+    {
+      "prompt": "\"Jeg kommer i morgen.\" Hun sagde sidste mandag, at hun ville komme ___.",
+      "options": [
+        "i går",
+        "dagen før",
+        "dagen efter"
+      ],
+      "correct_index": 2,
+      "explanation": "\"I morgen\" becomes \"dagen efter\"."
+    },
+    {
+      "prompt": "\"Jeg så ham i går.\" Hun sagde dengang, at hun havde set ham ___.",
+      "options": [
+        "dagen før",
+        "dagen efter",
+        "i morgen"
+      ],
+      "correct_index": 0,
+      "explanation": "\"I går\" becomes \"dagen før\"."
+    },
+    {
+      "prompt": "Hun sagde, at hun ___ have tid.",
+      "options": [
+        "ville ikke",
+        "ikke ville",
+        "ikke havde"
+      ],
+      "correct_index": 1,
+      "explanation": "In the clause \"ikke\" comes before the verb."
+    },
+    {
+      "prompt": "\"Hvad laver du?\" Hun spurgte, hvad ___.",
+      "options": [
+        "lavede jeg",
+        "der lavede",
+        "jeg lavede"
+      ],
+      "correct_index": 2,
+      "explanation": "The subject comes before the verb."
+    },
+    {
+      "prompt": "\"Hvem ringede?\" Han spurgte, hvem ___ havde ringet.",
+      "options": [
+        "der",
+        "han",
+        "det"
+      ],
+      "correct_index": 0,
+      "explanation": "When \"hvem\" is the subject, add \"der\"."
+    },
+    {
+      "prompt": "\"Skal vi gå?\" Hun spurgte, om vi ___ gå.",
+      "options": [
+        "havde",
+        "skulle",
+        "skullet"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Skal\" moves back to \"skulle\"."
+    },
+    {
+      "prompt": "\"Rør den ikke!\" Han sagde, at jeg ___ røre den.",
+      "options": [
+        "måtte ikke",
+        "ikke havde",
+        "ikke måtte"
+      ],
+      "correct_index": 2,
+      "explanation": "A ban takes \"måtte\", and \"ikke\" comes before the verb."
+    },
+    {
+      "prompt": "\"Toget er kørt.\" Manden sagde, at toget ___ kørt.",
+      "options": [
+        "var",
+        "havde",
+        "blev"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Er kørt\" moves back to \"var kørt\"."
+    },
+    {
+      "prompt": "\"Har du spist?\" Mor spurgte, om jeg ___ spist.",
+      "options": [
+        "var",
+        "havde",
+        "ville"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Har\" moves back to \"havde\"."
+    },
+    {
+      "prompt": "\"He asked if I was ill\" is ___.",
+      "options": [
+        "Han spurgte, hvis jeg var syg",
+        "Han spurgte, om var jeg syg",
+        "Han spurgte, om jeg var syg"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Whether\" is \"om\", and the subject comes first."
+    },
+    {
+      "prompt": "\"She told me to wait\" is ___.",
+      "options": [
+        "Hun sagde, at jeg skulle vente",
+        "Hun sagde mig at vente",
+        "Hun sagde, at jeg ventede"
+      ],
+      "correct_index": 0,
+      "explanation": "A reported order takes \"at ... skulle\"."
+    },
+    {
+      "prompt": "\"He said he didn't know\" is ___.",
+      "options": [
+        "Han sagde, at han vidste ikke det",
+        "Han sagde, at han ikke vidste det",
+        "Han sagde, om han ikke vidste det"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Ikke\" comes before the verb in the clause."
+    },
+    {
+      "prompt": "Hun fortalte ___, at hun skulle giftes.",
+      "options": [
+        "til mig",
+        "for mig",
+        "mig"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Fortælle\" takes the person without a small word."
+    },
+    {
+      "prompt": "Han sagde ___, at han var syg.",
+      "options": [
+        "til mig",
+        "mig",
+        "for mig"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Sige\" needs \"til\" before the person."
+    },
+    {
+      "prompt": "\"Hvornår begynder mødet?\" Jeg spurgte, hvornår ___.",
+      "options": [
+        "begyndte mødet",
+        "mødet begyndte",
+        "der begyndte mødet"
+      ],
+      "correct_index": 1,
+      "explanation": "The subject comes before the verb."
+    },
+    {
+      "prompt": "\"Jeg må gå nu.\" Han sagde, at han ___ gå.",
+      "options": [
+        "måttet",
+        "havde",
+        "måtte"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Må\" moves back to \"måtte\"."
+    }
+  ]
+}

@@ -72,7 +72,7 @@ ids = {}
 if OUT.exists():
     ids = {(w['target'], w['pos']): w['id'] for w in json.loads(OUT.read_text())}
 words = []
-for level in ('a1', 'a2', 'b1'):
+for level in ('a1', 'a2', 'b1', 'b2', 'c1'):
     batch = []
     for line in (HERE / f'words_{level}.txt').read_text().splitlines():
         if line.startswith('# '):
