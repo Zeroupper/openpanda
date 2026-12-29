@@ -3,6 +3,7 @@ import { useCallback, useState } from "react";
 import { ActivityIndicator, Linking, Share } from "react-native";
 import { cheers, FriendSheet } from "../../components/friend-sheet";
 import { PandaPicture } from "../../components/panda-picture";
+import { RecoverySheet } from "../../components/recovery-code";
 import { useRequest } from "../../components/use-request";
 import { readLook } from "../../core/look";
 import { finishMs, isByTime, leadOf, readRun, seconds } from "../../core/race";
@@ -113,6 +114,7 @@ function Everyone() {
 
   return (
     <>
+      <RecoverySheet />
       {error && <ErrorBox message={error} />}
       {view ? (
         <>

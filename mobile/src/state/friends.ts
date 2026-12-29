@@ -210,7 +210,8 @@ async function sendProgress(since: number) {
   for (const course of courses.filter((c) => lastPractisedAt(database(c)) > since)) {
     await server.upload(course.id, encrypt(backup(course), profile.code));
   }
-  if (isMine(profile)) keep({ ...profile, uploadedAt });
+  const { profile: current } = useFriends.getState();
+  if (current && isMine(profile)) keep({ ...current, uploadedAt });
 }
 
 function keep(profile: Profile, view?: View) {
@@ -223,6 +224,11 @@ export async function join(name: string) {
   const code = newCode();
   const { token, view } = await createProfile(name.trim(), profileKey(code));
   keep({ code, token }, view);
+}
+
+export function confirmCodeSaved() {
+  const { profile } = useFriends.getState();
+  if (profile) keep({ ...profile, codeSaved: true });
 }
 
 /** Brings the profile and its progress to this phone, and signs out the one it
@@ -245,7 +251,10 @@ export async function comeBack(code: string) {
     for (const { course, file } of before) restore(course, file);
     throw e;
   }
-  keep({ code, token, uploadedAt: Date.now() }, view);
+  const old = loadProfile();
+  // The iPhone may have filled it in by itself.
+  const codeSaved = old?.code !== code || old.codeSaved;
+  keep({ code, codeSaved, token, uploadedAt: Date.now() }, view);
   switchCourse(courses.find((c) => c.id === appSetting("course")) ?? courses[0]);
 }
 

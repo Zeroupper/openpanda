@@ -1,12 +1,12 @@
 import { Redirect, router, Stack } from "expo-router";
 import { useEffect, useState } from "react";
 import { confirm } from "../components/confirm";
+import { RecoveryCode } from "../components/recovery-code";
 import { useRequest } from "../components/use-request";
 import { toast } from "../device/dialogs";
 import { tr, trKnown } from "../languages/tr";
 import { leaveFriends, rename, uploadProgress, useFriends, withServer } from "../state/friends";
 import { Button } from "../ui/button";
-import { Card } from "../ui/card";
 import { ErrorBox } from "../ui/feedback";
 import { IconButton } from "../ui/icon";
 import { Group, ListRow } from "../ui/list";
@@ -39,17 +39,7 @@ export default function FriendsProfile() {
   return (
     <Screen>
       <Stack.Screen options={{ title: tr("Your friends profile") }} />
-      <Text variant="title">{tr("Recovery code")}</Text>
-      <Card>
-        <Text variant="heading" selectable>
-          {profile.code}
-        </Text>
-      </Card>
-      <Text>
-        {trKnown(
-          "Write these 8 words down. On a new phone they bring back your friends and your progress. Without them nobody can, not even we. Never share them.",
-        )}
-      </Text>
+      <RecoveryCode code={profile.code} />
       <Text variant="small">
         {saving.busy
           ? tr("Saving your progress…")

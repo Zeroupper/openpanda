@@ -49,7 +49,7 @@ export default function Recovery() {
       <Stack.Screen options={{ title: tr("I already have a profile") }} />
       <Text variant="large">
         {tr(
-          "Type the 8 words of your recovery code. They are on your other phone, under Friends.",
+          "Type the 8 words of your recovery code. If you did not save them, they are on your other phone, under Friends.",
         )}
       </Text>
       <Input

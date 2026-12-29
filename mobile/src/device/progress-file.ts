@@ -15,24 +15,31 @@ const documents =
 /** Of the folder picker on Android and on iOS. */
 const cancelled = ["ERR_PICKER_CANCELLED", "ERR_FILE_PICKING_CANCELLED"];
 
-const fileName = (course: Course) =>
-  `openpanda-${course.id}-${new Date().toISOString().slice(0, 10)}.db`;
+/** With the time, as the iPhone refuses a name that is there already. */
+const fileName = (what: string) =>
+  `openpanda-${what}-${new Date().toISOString().slice(0, 19).replaceAll(":", "-")}`;
+const progressName = (course: Course) => `${fileName(course.id)}.db`;
 
-/** Saves the progress in a course in a folder the learner picks. False if they
- * pick none. */
-export async function saveProgress(course: Course) {
+/** In a folder the learner picks. False if they pick none. */
+async function save(name: string, type: string, content: string | Uint8Array) {
   const folder = await Directory.pickDirectoryAsync(documents).catch((e) => {
     if (cancelled.includes(e.code)) return undefined;
     throw e;
   });
   if (!folder) return false;
-  await folder.createFile(fileName(course), mimeType).write(backup(course));
+  await folder.createFile(name, type).write(content);
   return true;
 }
 
+export const saveProgress = (course: Course) =>
+  save(progressName(course), mimeType, backup(course));
+
+export const saveCode = (code: string) =>
+  save(`${fileName("recovery-code")}.txt`, "text/plain", code);
+
 /** Hands the progress in a course over as a file, to send or upload. */
 export async function shareProgress(course: Course) {
-  const file = new File(Paths.cache, fileName(course));
+  const file = new File(Paths.cache, progressName(course));
   file.create({ overwrite: true });
   await file.write(backup(course));
   await shareAsync(file.uri, { mimeType });

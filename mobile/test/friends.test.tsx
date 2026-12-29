@@ -6,9 +6,10 @@ import { decrypt, encrypt, newCode, readCode } from "../src/core/recovery-code";
 import { courses } from "../src/courses";
 import { database, deleteAll } from "../src/data/database";
 import { rightSince } from "../src/data/answers";
+import { loadProfile } from "../src/data/profile";
 import type { View } from "../src/data/friends-server";
 import { logAnswer, switchCourse, useApp } from "../src/state/app";
-import { challengeTasks, comeBack, join, syncFriends, useFriends, withAnswered, withServer } from "../src/state/friends";
+import { challengeTasks, comeBack, join, syncFriends, uploadProgress, useFriends, withAnswered, withServer } from "../src/state/friends";
 
 // A race is a lot to draw on a busy machine.
 jest.setTimeout(20_000);
@@ -191,6 +192,11 @@ test("joining, a request, and a race against who ran before", async () => {
     challenges: [{ ...round, ...sameWords(), friendDone: 15, friendStart: 1 }],
   };
   await act(async () => fireEvent.press(screen.getByText("Find friends")));
+  expect(screen.getByText(useFriends.getState().profile!.code)).toBeTruthy();
+  await act(async () => fireEvent.press(screen.getByText("I saved it")));
+  expect(screen.queryByText("I saved it")).toBeNull();
+  await act(async () => uploadProgress());
+  expect(loadProfile()?.codeSaved).toBe(true);
   expect(screen.getByText("Anna#0001")).toBeTruthy();
   expect(screen.getByDisplayValue("Bo#0002")).toBeTruthy();
   expect(screen.queryByText("500")).toBeNull(); // Of another week.

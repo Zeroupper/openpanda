@@ -5,6 +5,8 @@ import { Storage } from "expo-sqlite/kv-store";
 export type Profile = {
   /** Eight words that open the profile on another phone. */
   code: string;
+  /** Whether the learner says to have it somewhere else too. */
+  codeSaved?: boolean;
   /** Of this phone, until another one opens the profile. */
   token: string;
   /** When the progress was last copied to the server. */
