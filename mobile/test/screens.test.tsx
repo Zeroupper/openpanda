@@ -410,6 +410,7 @@ describe.each(courses.map((c) => c.id))("%s", (id) => {
       await act(async () => fireEvent.press(screen.getAllByLabelText(tr("Back")).at(-1)!));
     };
     await open("/profile");
+    expect(screen.getByText(/^OpenPanda \d+\.\d+\.\d+/)).toBeTruthy();
     // On a row, with what is below it.
     await hold(tr("Your goals"));
     expect(last()).toBe(

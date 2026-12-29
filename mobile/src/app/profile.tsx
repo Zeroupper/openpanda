@@ -1,5 +1,7 @@
 import { router, Stack } from "expo-router";
+import { createdAt } from "expo-updates";
 import { useState } from "react";
+import { expo } from "../../app.json";
 import { confirm } from "../components/confirm";
 import { CourseSheet } from "../components/course-sheet";
 import { PickerSheet } from "../components/picker-sheet";
@@ -76,11 +78,18 @@ export default function Profile() {
         <ListRow
           icon="info"
           title={tr("About and licences")}
+          about={version()}
           onPress={() => router.push("/about")}
         />
       </Group>
     </Screen>
   );
+}
+
+/** Live updates keep the version number, so their date tells them apart. */
+function version() {
+  const updated = createdAt?.toLocaleString(undefined, { dateStyle: "short", timeStyle: "short" });
+  return [`OpenPanda ${expo.version}`, updated].filter(Boolean).join(" · ");
 }
 
 function CourseSetting() {
