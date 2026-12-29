@@ -130,7 +130,8 @@ type FeedbackProps = { prompt: Prompt; given: string; grade: Grade; onNext: () =
  * for wrong. */
 export function WordFeedback({ prompt, given, grade, onNext }: FeedbackProps) {
   const wrong = grade === "wrong";
-  const Answer = prompt.answer === prompt.word.target ? Words : Text;
+  const inTarget = prompt.answer === prompt.word.target;
+  const Answer = inTarget ? Words : Text;
   const title = {
     correct: tr("Correct!"),
     almost: tr("Almost! Look closely"),
@@ -150,7 +151,7 @@ export function WordFeedback({ prompt, given, grade, onNext }: FeedbackProps) {
         <Answer variant="headline" style={{ flexShrink: 1 }}>
           {prompt.answer}
         </Answer>
-        <SpeakButton text={prompt.word.target} />
+        {inTarget && <SpeakButton text={prompt.answer} />}
       </Row>
       <Example word={prompt.word} />
     </FeedbackCard>

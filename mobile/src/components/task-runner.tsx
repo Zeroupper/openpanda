@@ -21,7 +21,6 @@ import { saveFirstTry } from "../state/cards";
 import { Button } from "../ui/button";
 import { Card, Fill, Row } from "../ui/card";
 import { FeedbackCard } from "../ui/feedback";
-import { SpeakButton } from "../ui/icon";
 import { ProgressBar } from "../ui/progress";
 import { Bottom, Screen } from "../ui/screen";
 import { Input, Text } from "../ui/text";
@@ -366,27 +365,14 @@ function WriteDown({ task: { sentence }, result, onAnswer, onNext }: TaskProps<W
   );
 }
 
-/** What the sentence means. The sentence itself is on the screen already, so it
- * only comes back to correct what was `built`. */
+/** The sentence, with what was `built` wrong in red, and what it means. */
 function Solution(props: { sentence: string; meaning?: string; built?: string[] }) {
-  const { sentence, meaning, built } = props;
-  const known = (
-    <Meaning
-      phrase={sentence}
-      meaning={meaning || undefined}
-      fallback={built ? undefined : sentence}
-    />
-  );
-  return built ? (
+  const { sentence, meaning, built = sentenceTiles(sentence) } = props;
+  return (
     <>
       <Correction sentence={sentence} built={built} />
-      {known}
+      <Meaning phrase={sentence} meaning={meaning || undefined} />
     </>
-  ) : (
-    <Row gap={4}>
-      {known}
-      <SpeakButton text={sentence} />
-    </Row>
   );
 }
 

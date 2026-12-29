@@ -5,13 +5,14 @@ import { act } from "react";
 import { setItem } from "expo-secure-store";
 import { createHash } from "node:crypto";
 import { readFileSync } from "node:fs";
-import { Linking } from "react-native";
+import { Linking, StyleSheet } from "react-native";
 import { courses } from "../src/courses";
 import { markExam, writeExam } from "../src/ai/exam";
 import { tutorLesson, type TutorLesson } from "../src/ai/tutor";
 import { answerTalk, markTalk } from "../src/ai/talk";
 import { SentenceBuilder } from "../src/components/sentence-builder";
 import { TaskRunner } from "../src/components/task-runner";
+import { WordFeedback } from "../src/components/word-question";
 import { bare } from "../src/core/check-answer";
 import { promptFor } from "../src/core/prompt";
 import { placeAt } from "../src/core/place-at";
@@ -31,6 +32,7 @@ import { allChecks, saveLevelCheck, saveWeekly } from "../src/state/checks";
 import { goals, saveGoals } from "../src/state/goals";
 import { startLogin } from "../src/state/openrouter-login";
 import { useShown } from "../src/state/shown-word";
+import { hues, palettes } from "../src/ui/palettes";
 import { currentWeek, writeReview } from "../src/state/week";
 import { finishLesson, todayLesson, writeLesson } from "../src/state/today";
 
@@ -676,7 +678,7 @@ describe.each(courses.map((c) => c.id))("%s", (id) => {
 
   test.each([
     ["means", "I have a dog.", async () => Response.json(["…"]), "…"],
-    ["is, without internet", "I have a cat.", () => Promise.reject(new Error("offline")), "I have a cat."],
+    ["says, without internet", "I have a cat.", () => Promise.reject(new Error("offline")), undefined],
   ])("a sentence built by ear shows what it %s", async (_, sentence, answer, shown) => {
     const asked = jest.spyOn(globalThis, "fetch").mockImplementation(answer);
     const task: Task = { kind: "build", topic: "say:", item: "", sentence, meaning: "" };
@@ -690,7 +692,8 @@ describe.each(courses.map((c) => c.id))("%s", (id) => {
     }
     await act(async () => fireEvent.press(screen.getByText(tr("Check"))));
     expect(screen.getByText(tr("Correct!"))).toBeTruthy();
-    expect(screen.getByText(shown)).toBeTruthy();
+    expect(screen.getByText(shown ?? tr("Could not translate it here."))).toBeTruthy();
+    expect(screen.getAllByLabelText(tr("Listen"))).toHaveLength(1);
     asked.mockRestore();
   });
 
@@ -881,6 +884,31 @@ describe("someone new", () => {
     const signal = jest.mocked(tutorLesson).mock.lastCall![1]!;
     await act(async () => router.back());
     expect(signal.aborted).toBe(true);
+  });
+
+  test("only the language being learnt is spoken", async () => {
+    const { book, course } = useApp.getState();
+    const speakers = async (direction: "toTarget" | "toKnown") => {
+      const [card] = sessionCards({ answerIn: direction, levels: ["a1"] });
+      const prompt = promptFor(book.byId(card.wordId)!, direction, { course, book });
+      await render(
+        <WordFeedback prompt={prompt} given="" grade="correct" onNext={jest.fn()} />,
+      );
+      return screen.queryAllByLabelText(tr("Listen")).length;
+    };
+    // The example always has one.
+    expect((await speakers("toTarget")) - (await speakers("toKnown"))).toBe(1);
+  });
+
+  test("the flame is only lit after an exercise today", async () => {
+    await open("/practice");
+    const color = (exercisesToday: number) => {
+      act(() => useApp.setState((s) => ({ stats: { ...s.stats, streak: 3, exercisesToday } })));
+      const flame = screen.getAllByLabelText(`${tr("Streak (days)")}: 3`)[0];
+      return StyleSheet.flatten(within(flame).getByText("3").props.style).color;
+    };
+    expect(color(0)).toBe(palettes.light.outline);
+    expect(color(1)).toBe(hues.orange);
   });
 
   test("is asked how good they are, and gets a plan", async () => {

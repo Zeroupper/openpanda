@@ -152,16 +152,14 @@ function InTarget({ phrase }: { phrase: string }) {
 type MeaningProps = {
   phrase: string;
   meaning?: string;
-  /** Shown when it cannot be translated, as without internet. */
-  fallback?: string | null;
 };
 
 /** From the deck, or else from the internet. */
-export function Meaning({ phrase, meaning, fallback = null }: MeaningProps) {
+export function Meaning({ phrase, meaning }: MeaningProps) {
   const { book, course } = useApp();
   const known = meaning ?? book.byTarget(phrase)?.known.join(", ");
   const online = useOnline(async () => known ?? translate(phrase, course.target, course.known));
-  return <Translation text={known ?? (online === null ? fallback : online)} />;
+  return <Translation text={known ?? online} />;
 }
 
 /** Not there yet while undefined. */
