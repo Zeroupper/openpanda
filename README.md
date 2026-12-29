@@ -39,8 +39,8 @@ Flashcards and grammar also work offline.
 
 | You speak | You learn | Status |
 |---|---|---|
-| Hungarian | English (A1–B1, grammar to C1) | Ready |
-| English | Danish (A1–B1, grammar to C1) | Ready, not yet reviewed by a native speaker |
+| Hungarian | English (A1–B1, words and grammar to C1) | Ready |
+| English | Danish (A1–B1, words and grammar to C1) | Ready, not yet reviewed by a native speaker |
 | English | Spanish (A1–B1) | Ready, not yet reviewed by a native speaker |
 | English | Italian (A1–B1) | Ready, not yet reviewed by a native speaker |
 | English | German (A1–B1) | Ready, not yet reviewed by a native speaker |
@@ -132,9 +132,12 @@ bun load.ts       # simulated players
 The scripts in `tool/` read the OpenRouter key from `.env` (gitignored, see
 `.env.example`).
 
-The English vocabulary (2000 words) is generated offline from the CEFR-J
+The A1–B1 English vocabulary (2000 words) is generated offline from the CEFR-J
 wordlist and a Wiktionary `.mobi` dictionary. Common words are hand-verified in
-`tool/overrides.json`.
+`tool/overrides.json`. The B2 and C1 words (id 2001 and up) are translated by hand:
+running the script again would drop them. The C1 words were picked from the
+[Octanove Vocabulary Profile](https://github.com/openlanguageprofiles/olp-en-cefrj)
+(CC BY-SA 4.0).
 
 ```bash
 pip install mobi beautifulsoup4 wordfreq

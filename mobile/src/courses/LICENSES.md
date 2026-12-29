@@ -5,6 +5,9 @@ Attribution is also shown in the app's About screen.
 
 ## Vocabulary
 
+- **C1 word list** — Octanove Vocabulary Profile C1/C2 v1.0
+  (github.com/openlanguageprofiles/olp-en-cefrj). © Octanove Labs. Licensed
+  under CC BY-SA 4.0.
 - **Word list & CEFR levels** — CEFR-J Wordlist v1.5
   (github.com/openlanguageprofiles/olp-en-cefrj). © CEFR-J. Licensed under
   **CC BY-SA 4.0**.
