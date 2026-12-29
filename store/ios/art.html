@@ -49,9 +49,12 @@ const tile = (x, y, turn, text, size = 44) => {
     <text y="${size * 0.34}" font-size="${size}" text-anchor="middle" fill="${ink}">${text}</text></g>`;
 };
 
-const header = `
+const yellow = (height) => `
   <defs><linearGradient id="g" x2="0" y2="1"><stop stop-color="#ffd350"/><stop offset="1" stop-color="#ffb91a"/></linearGradient></defs>
-  <rect width="1920" height="823" fill="url(#g)"/>
+  <rect width="1920" height="${height}" fill="url(#g)"/>`;
+
+const header = `
+  ${yellow(823)}
   <g opacity=".28">${rays(960, 430, "#fff3c4")}</g>
   <path d="M0 720Q960 590 1920 720V823H0Z" fill="#118450"/>
   ${tile(170, 180, -9, "gracias")}${tile(395, 385, 7, "tak")}${tile(150, 540, 6, "coffee")}${tile(430, 95, 5, "friend")}
@@ -62,20 +65,21 @@ const header = `
   ${bubble(1134, 258, 228, 124, "M1190 340L1112 410L1250 366Z", "Hello!", "#0b7fd6")}`;
 
 const answer = (y, colour, mark, text) => `
-  <path d="${mark}" transform="translate(872 ${y - 15})" fill="none" stroke="${colour}" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
-  <text x="912" y="${y}" font-size="51" fill="${colour}">${text}</text>`;
+  <path d="${mark}" transform="translate(870 ${y - 14})" fill="none" stroke="${colour}" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="908" y="${y}" font-size="48" fill="${colour}">${text}</text>`;
 
 const search = `
-  <rect width="1920" height="1280" fill="#0b7fd6"/>
-  <g opacity=".1">${rays(640, 640, "#fff")}</g>
-  <path d="M0 960Q960 800 1920 960V1280H0Z" fill="#0966ad"/>
+  ${yellow(1280)}
+  <g opacity=".28">${rays(640, 640, "#fff3c4")}</g>
+  <path d="M0 960Q960 800 1920 960V1280H0Z" fill="#118450"/>
   ${tile(250, 230, -8, "¡Hola!", 60)}${tile(960, 175, 3, "gracias", 60)}${tile(1660, 240, 7, "Hello!", 60)}
-  ${tile(260, 1080, 6, "café", 60)}${tile(960, 1125, -3, "thank you", 60)}${tile(1670, 1070, -7, "Hej!", 60)}
+  ${tile(260, 1080, 6, "Ciao!", 60)}${tile(960, 1125, -3, "danke", 60)}${tile(1670, 1070, -7, "Hej!", 60)}
   ${panda(606, 890, 3.02, { arms: [140, 140], happy: true })}
-  <text font-size="98" font-weight="900" fill="#fff"><tspan x="826" y="470">Learn from</tspan><tspan x="826" y="572">your mistakes</tspan></text>
-  <rect x="826" y="632" width="670" height="236" rx="40" fill="#0a4f86"/><rect x="826" y="622" width="670" height="236" rx="40" fill="#fff"/>
-  ${answer(718, "#b5143a", "M-14 -14L14 14M14 -14L-14 14", "Me <tspan font-weight='900'>gusta</tspan> los tacos.")}
-  ${answer(808, "#0a6b3d", "M-17 1L-5 13L17 -12", "Me <tspan font-weight='900'>gustan</tspan> los tacos.")}`;
+  <text font-weight="900" fill="${ink}"><tspan x="826" y="464" font-size="96">Your personal</tspan><tspan x="826" y="562" font-size="96">AI tutor</tspan>
+    <tspan x="828" y="636" font-size="53">Learn languages for real</tspan></text>
+  <rect x="826" y="680" width="670" height="196" rx="38" fill="${ink}" opacity=".18"/><rect x="826" y="670" width="670" height="196" rx="38" fill="#fff"/>
+  ${answer(750, "#b5143a", "M-14 -14L14 14M14 -14L-14 14", "Me <tspan font-weight='900'>gusta</tspan> los tacos.")}
+  ${answer(824, "#0a6b3d", "M-17 1L-5 13L17 -12", "Me <tspan font-weight='900'>gustan</tspan> los tacos.")}`;
 
 const q = new URLSearchParams(location.search);
 const [w, h, art, safe] = q.has("header") ? [1920, 823, header, [548.5, 246.5, 823, 330.5]] : [1920, 1280, search, [418, 382.5, 1084, 515]];
