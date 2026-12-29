@@ -1,13 +1,14 @@
 import { router } from "expo-router";
 import { Tabs } from "expo-router/js-tabs";
-import { useState } from "react";
+import { useEffect, useState } from "react";
+import { AppState } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { CourseSheet } from "../../components/course-sheet";
 import { Flags } from "../../components/flags";
 import { skillIcons } from "../../components/skills";
 import { toast } from "../../device/dialogs";
 import { isFixedInKnown, tr } from "../../languages/tr";
-import { useApp } from "../../state/app";
+import { refreshIfNeeded, useApp } from "../../state/app";
 import { useFriends, waiting } from "../../state/friends";
 import { showText } from "../../state/shown-word";
 import { Row } from "../../ui/card";
@@ -30,6 +31,13 @@ const tab = (title: string, icon: IconName, news = 0) => ({
 export default function TabsLayout() {
   const theme = useTheme();
   const news = useFriends((s) => waiting(s.view));
+  useEffect(() => {
+    // It may be another day.
+    const opened = AppState.addEventListener("change", (state) => {
+      if (state === "active") refreshIfNeeded();
+    });
+    return () => opened.remove();
+  }, []);
   return (
     <Tabs
       screenOptions={{
@@ -53,8 +61,8 @@ export default function TabsLayout() {
 const bright = { orange: "#ff9f1c", coral: "#ff5d73" };
 
 function Header() {
-  const { surface, dark, hues, onSurfaceVariant } = useTheme();
-  const { streak, hearts, wordsToNextHeart } = useApp((s) => s.stats);
+  const { surface, dark, hues, outline } = useTheme();
+  const { streak, exercisesToday, hearts, wordsToNextHeart } = useApp((s) => s.stats);
   const course = useApp((s) => s.course);
   const [picking, setPicking] = useState(false);
   const insets = useSafeAreaInsets();
@@ -81,13 +89,13 @@ function Header() {
       <Row gap={20}>
         <Counter
           icon="local-fire-department"
-          color={streak > 0 ? colors.orange : onSurfaceVariant}
+          color={exercisesToday > 0 ? colors.orange : outline}
           value={streak}
           label={tr("Streak (days)")}
         />
         <Counter
           icon="favorite"
-          color={hearts > 0 ? colors.coral : onSurfaceVariant}
+          color={hearts > 0 ? colors.coral : outline}
           value={hearts}
           label={
             wordsToNextHeart === 0
