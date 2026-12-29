@@ -22,7 +22,7 @@ export type NumberWords = {
   /** Other words that sound like a number or are a form of it. */
   alsoHeardAs: Record<number, string[]>;
   /** What follows a full hour, as in "seven o'clock". */
-  hour?: string;
+  hour?: (n: number) => string;
 };
 
 export type Language = {

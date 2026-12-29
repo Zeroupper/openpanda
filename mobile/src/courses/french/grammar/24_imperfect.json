@@ -1,0 +1,262 @@
+{
+  "id": "imperfect",
+  "title": "Je parlais, il était",
+  "subtitle": "The past: it used to be so",
+  "level": "a2",
+  "sections": [
+    {
+      "heading": "How to make it",
+      "body": "Take the \"nous\" form without -ons and add: -ais, -ais, -ait, -ions, -iez, -aient.",
+      "examples": [
+        {
+          "target": "nous parlons: je parlais, tu parlais, il parlait",
+          "known": "I used to speak ..."
+        },
+        {
+          "target": "nous parlions, vous parliez, ils parlaient",
+          "known": "we used to speak ..."
+        }
+      ]
+    },
+    {
+      "heading": "Only \"être\" is different",
+      "body": "",
+      "examples": [
+        {
+          "target": "j'étais, il était, nous étions",
+          "known": "I was, he was, we were"
+        }
+      ]
+    },
+    {
+      "heading": "What it is for",
+      "body": "How things were, and what somebody used to do.",
+      "examples": [
+        {
+          "target": "Quand j'étais petit, j'habitais à Lyon.",
+          "known": "When I was little, I lived in Lyon."
+        },
+        {
+          "target": "Il faisait beau.",
+          "known": "The weather was nice."
+        },
+        {
+          "target": "Le dimanche, on allait à la mer.",
+          "known": "On Sundays we used to go to the sea."
+        }
+      ]
+    },
+    {
+      "heading": "How about ...?",
+      "body": "",
+      "examples": [
+        {
+          "target": "Et si on allait au cinéma ?",
+          "known": "How about going to the cinema?"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "Quand j'___ petit, je jouais dehors. (être)",
+      "options": [
+        "était",
+        "étais",
+        "suis"
+      ],
+      "correct_index": 1,
+      "explanation": "Être: j'étais."
+    },
+    {
+      "prompt": "Il ___ beau hier matin. (faire)",
+      "options": [
+        "fait",
+        "faisais",
+        "faisait"
+      ],
+      "correct_index": 2,
+      "explanation": "Nous faisons, so il faisait."
+    },
+    {
+      "prompt": "Avant, nous ___ à la campagne. (habiter)",
+      "options": [
+        "habitons",
+        "habitaient",
+        "habitions"
+      ],
+      "correct_index": 2,
+      "explanation": "Nous takes -ions: habitions."
+    },
+    {
+      "prompt": "Ils ___ toujours ensemble. (jouer)",
+      "options": [
+        "jouait",
+        "jouaient",
+        "jouions"
+      ],
+      "correct_index": 1,
+      "explanation": "They take -aient: jouaient."
+    },
+    {
+      "prompt": "Tu ___ les cheveux longs. (avoir)",
+      "options": [
+        "avait",
+        "aviez",
+        "avais"
+      ],
+      "correct_index": 2,
+      "explanation": "Nous avons, so tu avais."
+    },
+    {
+      "prompt": "Avant, vous ___ à Paris ? (travailler)",
+      "options": [
+        "travaillez",
+        "travaillaient",
+        "travailliez"
+      ],
+      "correct_index": 2,
+      "explanation": "Vous takes -iez: travailliez."
+    },
+    {
+      "prompt": "Elle ___ fatiguée. (être)",
+      "options": [
+        "était",
+        "a",
+        "étais"
+      ],
+      "correct_index": 0,
+      "explanation": "Être: elle était."
+    },
+    {
+      "prompt": "Tous les étés, on ___ à la mer. (aller)",
+      "options": [
+        "allais",
+        "allaient",
+        "allait"
+      ],
+      "correct_index": 2,
+      "explanation": "\"On\" has the verb of \"he\": on allait."
+    },
+    {
+      "prompt": "Je ___ beaucoup avant. (lire)",
+      "options": [
+        "lisait",
+        "lirais",
+        "lisais"
+      ],
+      "correct_index": 2,
+      "explanation": "Nous lisons, so je lisais."
+    },
+    {
+      "prompt": "Il y ___ beaucoup de monde. (avoir)",
+      "options": [
+        "avait",
+        "était",
+        "avaient"
+      ],
+      "correct_index": 0,
+      "explanation": "\"There was\" and \"there were\" are \"il y avait\"."
+    },
+    {
+      "prompt": "Mon grand-père ___ de belles histoires. (raconter)",
+      "options": [
+        "racontait",
+        "racontaient",
+        "racontais"
+      ],
+      "correct_index": 0,
+      "explanation": "Il takes -ait: racontait."
+    },
+    {
+      "prompt": "Je ne ___ pas nager à cinq ans. (savoir)",
+      "options": [
+        "savais",
+        "saurais",
+        "savait"
+      ],
+      "correct_index": 0,
+      "explanation": "Nous savons, so je savais."
+    },
+    {
+      "prompt": "Les maisons ___ moins chères. (être)",
+      "options": [
+        "était",
+        "étaient",
+        "étions"
+      ],
+      "correct_index": 1,
+      "explanation": "They take -aient: étaient."
+    },
+    {
+      "prompt": "Et si on ___ une pizza ? (manger)",
+      "options": [
+        "mangeait",
+        "mange",
+        "mangera"
+      ],
+      "correct_index": 0,
+      "explanation": "\"How about\": et si on, and the imperfect."
+    },
+    {
+      "prompt": "Nous ___ faim. (avoir)",
+      "options": [
+        "avions",
+        "avez",
+        "avaient"
+      ],
+      "correct_index": 0,
+      "explanation": "Nous takes -ions: avions."
+    },
+    {
+      "prompt": "Vous ___ quoi, comme sport ? (faire, before)",
+      "options": [
+        "faisaient",
+        "faisiez",
+        "faites"
+      ],
+      "correct_index": 1,
+      "explanation": "Nous faisons, so vous faisiez."
+    },
+    {
+      "prompt": "Je ___ du lait quand j'étais petit. (boire)",
+      "options": [
+        "boivais",
+        "buvais",
+        "buvait"
+      ],
+      "correct_index": 1,
+      "explanation": "Nous buvons, so je buvais."
+    },
+    {
+      "prompt": "Il ne ___ jamais. (finir)",
+      "options": [
+        "finissait",
+        "finissais",
+        "finait"
+      ],
+      "correct_index": 0,
+      "explanation": "Nous finissons, so il finissait."
+    },
+    {
+      "prompt": "Les fleurs ___ magnifiques. (être)",
+      "options": [
+        "était",
+        "étaient",
+        "étais"
+      ],
+      "correct_index": 1,
+      "explanation": "They take -aient: étaient."
+    },
+    {
+      "prompt": "Avant, nous ___ du vin chaque dimanche. (prendre)",
+      "options": [
+        "prendions",
+        "prenons",
+        "prenions"
+      ],
+      "correct_index": 2,
+      "explanation": "Nous prenons, so nous prenions."
+    }
+  ]
+}

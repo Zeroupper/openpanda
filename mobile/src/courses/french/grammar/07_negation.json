@@ -1,0 +1,264 @@
+{
+  "id": "negation",
+  "title": "Ne … pas, jamais, rien",
+  "subtitle": "Saying no",
+  "level": "a1",
+  "sections": [
+    {
+      "heading": "Two words around the verb",
+      "body": "\"Ne\" goes in front of the verb, \"pas\" after it. Before a vowel \"ne\" becomes \"n'\".\nIn everyday speech you often hear only \"pas\": \"je sais pas\".",
+      "examples": [
+        {
+          "target": "Je ne parle pas allemand.",
+          "known": "I don't speak German."
+        },
+        {
+          "target": "Il n'est pas ici.",
+          "known": "He isn't here."
+        }
+      ]
+    },
+    {
+      "heading": "Others instead of \"pas\"",
+      "body": "jamais (never), rien (nothing), personne (nobody), plus (not any more)",
+      "examples": [
+        {
+          "target": "Je ne fume jamais.",
+          "known": "I never smoke."
+        },
+        {
+          "target": "Il ne mange rien.",
+          "known": "He eats nothing."
+        },
+        {
+          "target": "Je n'habite plus ici.",
+          "known": "I don't live here any more."
+        }
+      ]
+    },
+    {
+      "heading": "Pas de",
+      "body": "After a \"not\", \"un, une, des, du, de la\" become \"de\" or \"d'\".\nWith \"être\" nothing changes, and \"le, la, les\" stay.",
+      "examples": [
+        {
+          "target": "J'ai un chien. Je n'ai pas de chien.",
+          "known": "I have a dog. I don't have a dog."
+        },
+        {
+          "target": "Il n'y a pas d'eau.",
+          "known": "There is no water."
+        },
+        {
+          "target": "Ce n'est pas un problème.",
+          "known": "It's not a problem."
+        },
+        {
+          "target": "Je n'aime pas le café.",
+          "known": "I don't like coffee."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "Je ___ parle pas allemand.",
+      "options": [
+        "ne",
+        "n'",
+        "non"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Ne\" goes in front of the verb."
+    },
+    {
+      "prompt": "Il ___ est pas à la maison.",
+      "options": [
+        "n'",
+        "non",
+        "ne"
+      ],
+      "correct_index": 0,
+      "explanation": "Before a vowel \"ne\" becomes \"n'\"."
+    },
+    {
+      "prompt": "Je ne comprends ___. (not)",
+      "options": [
+        "non",
+        "ne",
+        "pas"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Not\" is \"ne … pas\"."
+    },
+    {
+      "prompt": "___, merci.",
+      "options": [
+        "Non",
+        "Ne",
+        "Pas"
+      ],
+      "correct_index": 0,
+      "explanation": "The answer \"no\" is \"non\"."
+    },
+    {
+      "prompt": "Je n'ai pas ___ voiture.",
+      "options": [
+        "de",
+        "une",
+        "la"
+      ],
+      "correct_index": 0,
+      "explanation": "After \"ne … pas\", \"une\" becomes \"de\"."
+    },
+    {
+      "prompt": "Il n'y a pas ___ eau.",
+      "options": [
+        "d'",
+        "l'",
+        "de l'"
+      ],
+      "correct_index": 0,
+      "explanation": "After \"ne … pas\", \"de l'\" becomes \"d'\"."
+    },
+    {
+      "prompt": "Je n'aime pas ___ café.",
+      "options": [
+        "le",
+        "du",
+        "de"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Le, la, les\" stay the same after a \"not\"."
+    },
+    {
+      "prompt": "Elle ne boit ___ d'alcool. (never)",
+      "options": [
+        "jamais",
+        "personne",
+        "rien"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Never\" is \"ne … jamais\"."
+    },
+    {
+      "prompt": "Je ne vois ___. (nothing)",
+      "options": [
+        "pas",
+        "personne",
+        "rien"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Nothing\" is \"ne … rien\"."
+    },
+    {
+      "prompt": "Il n'y a ___ dans la rue. (nobody)",
+      "options": [
+        "rien",
+        "personne",
+        "jamais"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Nobody\" is \"ne … personne\"."
+    },
+    {
+      "prompt": "Il ne travaille ___ ici. (not any more)",
+      "options": [
+        "jamais",
+        "plus",
+        "rien"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Not any more\" is \"ne … plus\"."
+    },
+    {
+      "prompt": "Ce n'est pas ___ problème.",
+      "options": [
+        "du",
+        "de",
+        "un"
+      ],
+      "correct_index": 2,
+      "explanation": "With \"être\" nothing changes: pas un problème."
+    },
+    {
+      "prompt": "Nous n'avons pas ___ enfants.",
+      "options": [
+        "d'",
+        "les",
+        "des"
+      ],
+      "correct_index": 0,
+      "explanation": "After \"ne … pas\", \"des\" becomes \"d'\" before a vowel."
+    },
+    {
+      "prompt": "Tu ne ___ pas ?",
+      "options": [
+        "viens-tu",
+        "venir",
+        "viens"
+      ],
+      "correct_index": 2,
+      "explanation": "The verb stands between \"ne\" and \"pas\"."
+    },
+    {
+      "prompt": "Ils ___ ont pas faim.",
+      "options": [
+        "ne",
+        "non",
+        "n'"
+      ],
+      "correct_index": 2,
+      "explanation": "Before a vowel \"ne\" becomes \"n'\"."
+    },
+    {
+      "prompt": "Je ne mange pas ___ viande.",
+      "options": [
+        "la",
+        "de la",
+        "de"
+      ],
+      "correct_index": 2,
+      "explanation": "After \"ne … pas\", \"de la\" becomes \"de\"."
+    },
+    {
+      "prompt": "___ ne répond au téléphone. (nobody)",
+      "options": [
+        "Pas",
+        "Personne",
+        "Rien"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Personne\" can also come first, with \"ne\"."
+    },
+    {
+      "prompt": "Tu aimes le thé ? – ___, je préfère le café.",
+      "options": [
+        "Pas",
+        "Ne",
+        "Non"
+      ],
+      "correct_index": 2,
+      "explanation": "The answer \"no\" is \"non\"."
+    },
+    {
+      "prompt": "Je n'ai ___ le temps aujourd'hui. (not)",
+      "options": [
+        "pas",
+        "rien",
+        "non"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Not\" is \"ne … pas\"."
+    },
+    {
+      "prompt": "Il n'y a plus ___ lait.",
+      "options": [
+        "du",
+        "de",
+        "le"
+      ],
+      "correct_index": 1,
+      "explanation": "After a \"not\" of any kind, \"du\" becomes \"de\"."
+    }
+  ]
+}

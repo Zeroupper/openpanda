@@ -1,0 +1,268 @@
+{
+  "id": "while_doing",
+  "title": "En mangeant",
+  "subtitle": "Doing two things at once",
+  "level": "b1",
+  "sections": [
+    {
+      "heading": "How to make it",
+      "body": "Take the \"nous\" form without -ons and add -ant. \"En\" goes in front.\nThree are different: étant (être), ayant (avoir), sachant (savoir).",
+      "examples": [
+        {
+          "target": "nous parlons: en parlant",
+          "known": "while speaking"
+        },
+        {
+          "target": "nous faisons: en faisant",
+          "known": "while doing"
+        }
+      ]
+    },
+    {
+      "heading": "At the same time",
+      "body": "",
+      "examples": [
+        {
+          "target": "Il chante en cuisinant.",
+          "known": "He sings while cooking."
+        }
+      ]
+    },
+    {
+      "heading": "How you do it",
+      "body": "",
+      "examples": [
+        {
+          "target": "J'apprends en lisant.",
+          "known": "I learn by reading."
+        }
+      ]
+    },
+    {
+      "heading": "One and the same person",
+      "body": "\"En … -ant\" is about the person who does the other thing.",
+      "examples": [
+        {
+          "target": "J'ai vu Paul en sortant.",
+          "known": "I saw Paul as I was going out."
+        }
+      ]
+    },
+    {
+      "heading": "Not every \"-ing\"",
+      "body": "After another verb French has the infinitive, and \"I'm eating\" is just \"je mange\".",
+      "examples": [
+        {
+          "target": "J'aime lire.",
+          "known": "I like reading."
+        },
+        {
+          "target": "avant de partir, sans parler",
+          "known": "before leaving, without speaking"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "Il chante en ___. (cuisiner)",
+      "options": [
+        "cuisine",
+        "cuisiner",
+        "cuisinant"
+      ],
+      "correct_index": 2,
+      "explanation": "After \"en\" comes -ant: cuisinant."
+    },
+    {
+      "prompt": "J'apprends le français en ___ des films. (regarder)",
+      "options": [
+        "regardent",
+        "regardant",
+        "regarder"
+      ],
+      "correct_index": 1,
+      "explanation": "After \"en\" comes -ant: regardant."
+    },
+    {
+      "prompt": "Elle s'est blessée en ___ du sport. (faire)",
+      "options": [
+        "faire",
+        "faisant",
+        "fairant"
+      ],
+      "correct_index": 1,
+      "explanation": "Nous faisons, so faisant."
+    },
+    {
+      "prompt": "Ne parle pas en ___ ! (manger)",
+      "options": [
+        "mangeant",
+        "manger",
+        "mangant"
+      ],
+      "correct_index": 0,
+      "explanation": "Nous mangeons, so mangeant."
+    },
+    {
+      "prompt": "J'aime ___. (lire)",
+      "options": [
+        "en lisant",
+        "lire",
+        "lisant"
+      ],
+      "correct_index": 1,
+      "explanation": "After another verb French has the infinitive."
+    },
+    {
+      "prompt": "Avant de ___, ferme la porte. (partir)",
+      "options": [
+        "partir",
+        "partant",
+        "pars"
+      ],
+      "correct_index": 0,
+      "explanation": "After \"avant de\" comes the infinitive."
+    },
+    {
+      "prompt": "Il est sorti sans ___. (parler)",
+      "options": [
+        "parle",
+        "parler",
+        "parlant"
+      ],
+      "correct_index": 1,
+      "explanation": "After \"sans\" comes the infinitive."
+    },
+    {
+      "prompt": "En ___ le bus, tu arriveras plus vite. (prendre)",
+      "options": [
+        "prendre",
+        "prenant",
+        "prendant"
+      ],
+      "correct_index": 1,
+      "explanation": "Nous prenons, so prenant."
+    },
+    {
+      "prompt": "On apprend en ___ des erreurs. (faire)",
+      "options": [
+        "faire",
+        "fait",
+        "faisant"
+      ],
+      "correct_index": 2,
+      "explanation": "How you do it: en faisant."
+    },
+    {
+      "prompt": "J'ai trouvé ces photos en ___ la maison. (ranger)",
+      "options": [
+        "rangeant",
+        "rangant",
+        "ranger"
+      ],
+      "correct_index": 0,
+      "explanation": "Nous rangeons, so rangeant."
+    },
+    {
+      "prompt": "___, je suis tombé. (going down)",
+      "options": [
+        "En descendant",
+        "De descendre",
+        "Descendre"
+      ],
+      "correct_index": 0,
+      "explanation": "At the same time: en descendant."
+    },
+    {
+      "prompt": "Elle écoute la radio ___ conduisant.",
+      "options": [
+        "par",
+        "à",
+        "en"
+      ],
+      "correct_index": 2,
+      "explanation": "\"While\" is \"en\"."
+    },
+    {
+      "prompt": "Il pleurait en ___ la lettre. (lire)",
+      "options": [
+        "lisant",
+        "lirant",
+        "lire"
+      ],
+      "correct_index": 0,
+      "explanation": "Nous lisons, so lisant."
+    },
+    {
+      "prompt": "Tu réussiras en ___ beaucoup. (travailler)",
+      "options": [
+        "travaillant",
+        "travaillent",
+        "travailler"
+      ],
+      "correct_index": 0,
+      "explanation": "How you do it: en travaillant."
+    },
+    {
+      "prompt": "Je ___, ne me dérange pas. (I'm working)",
+      "options": [
+        "travaille",
+        "suis travaillant",
+        "travaillant"
+      ],
+      "correct_index": 0,
+      "explanation": "\"I'm working\" is just \"je travaille\"."
+    },
+    {
+      "prompt": "En ___ la porte, j'ai vu un chat. (ouvrir)",
+      "options": [
+        "ouvrissant",
+        "ouvrir",
+        "ouvrant"
+      ],
+      "correct_index": 2,
+      "explanation": "Nous ouvrons, so ouvrant."
+    },
+    {
+      "prompt": "Il gagne sa vie en ___ des livres. (écrire)",
+      "options": [
+        "écrivant",
+        "écrire",
+        "écrisant"
+      ],
+      "correct_index": 0,
+      "explanation": "Nous écrivons, so écrivant."
+    },
+    {
+      "prompt": "Elle est partie en ___ au revoir. (dire)",
+      "options": [
+        "dire",
+        "disant",
+        "direant"
+      ],
+      "correct_index": 1,
+      "explanation": "Nous disons, so disant."
+    },
+    {
+      "prompt": "En ___ au travail, je passe devant le parc. (aller)",
+      "options": [
+        "aller",
+        "allant",
+        "vaisant"
+      ],
+      "correct_index": 1,
+      "explanation": "Nous allons, so allant."
+    },
+    {
+      "prompt": "Il a répondu en ___. (sourire)",
+      "options": [
+        "sourire",
+        "souriant",
+        "sourissant"
+      ],
+      "correct_index": 1,
+      "explanation": "Nous sourions, so souriant."
+    }
+  ]
+}

@@ -1,0 +1,262 @@
+{
+  "id": "adjectives",
+  "title": "Petit, petite",
+  "subtitle": "Words that describe",
+  "level": "a1",
+  "sections": [
+    {
+      "heading": "They agree",
+      "body": "Add -e for feminine, -s for plural, -es for both. If there is already an -e, the feminine does not change.",
+      "examples": [
+        {
+          "target": "un petit jardin, une petite maison",
+          "known": "a small garden, a small house"
+        },
+        {
+          "target": "des chats noirs, des robes noires",
+          "known": "black cats, black dresses"
+        },
+        {
+          "target": "un sac rouge, une robe rouge",
+          "known": "a red bag, a red dress"
+        }
+      ]
+    },
+    {
+      "heading": "You can hear it",
+      "body": "The -e makes you say the consonant before it: \"petit\" ends in a vowel sound, \"petite\" in a t.",
+      "examples": []
+    },
+    {
+      "heading": "Others",
+      "body": "heureux – heureuse, blanc – blanche, bon – bonne, long – longue, neuf – neuve, gentil – gentille",
+      "examples": []
+    },
+    {
+      "heading": "After the noun",
+      "body": "Most adjectives come after the noun, colours always.\nA few short ones come before it: petit, grand, bon, mauvais, beau, nouveau, vieux, jeune, joli.",
+      "examples": [
+        {
+          "target": "une voiture bleue",
+          "known": "a blue car"
+        },
+        {
+          "target": "un bon restaurant",
+          "known": "a good restaurant"
+        }
+      ]
+    },
+    {
+      "heading": "Beau, nouveau, vieux",
+      "body": "Before a masculine noun with a vowel: bel, nouvel, vieil. Feminine: belle, nouvelle, vieille.",
+      "examples": [
+        {
+          "target": "un bel homme, une belle femme",
+          "known": "a handsome man, a beautiful woman"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "La maison est ___.",
+      "options": [
+        "petits",
+        "petit",
+        "petite"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Maison\" is feminine: petite."
+    },
+    {
+      "prompt": "Les chats sont ___.",
+      "options": [
+        "noirs",
+        "noir",
+        "noires"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Chats\" is masculine plural: noirs."
+    },
+    {
+      "prompt": "Elle porte une robe ___.",
+      "options": [
+        "vert",
+        "verte",
+        "verts"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Robe\" is feminine: verte."
+    },
+    {
+      "prompt": "Mes sœurs sont ___.",
+      "options": [
+        "grands",
+        "grandes",
+        "grande"
+      ],
+      "correct_index": 1,
+      "explanation": "Feminine plural: grandes."
+    },
+    {
+      "prompt": "Julie est ___.",
+      "options": [
+        "heureux",
+        "heureuxe",
+        "heureuse"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Heureux\" becomes \"heureuse\"."
+    },
+    {
+      "prompt": "C'est une ___ idée.",
+      "options": [
+        "bonne",
+        "bone",
+        "bon"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Bon\" becomes \"bonne\"."
+    },
+    {
+      "prompt": "La neige est ___.",
+      "options": [
+        "blance",
+        "blanc",
+        "blanche"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Blanc\" becomes \"blanche\"."
+    },
+    {
+      "prompt": "C'est un ___ homme.",
+      "options": [
+        "vieux",
+        "vieil",
+        "vieille"
+      ],
+      "correct_index": 1,
+      "explanation": "Before a masculine noun with a vowel: vieil homme."
+    },
+    {
+      "prompt": "C'est une ___ voiture.",
+      "options": [
+        "vieux",
+        "vieil",
+        "vieille"
+      ],
+      "correct_index": 2,
+      "explanation": "Feminine: vieille voiture."
+    },
+    {
+      "prompt": "Il a un ___ ordinateur.",
+      "options": [
+        "nouvel",
+        "nouvelle",
+        "nouveau"
+      ],
+      "correct_index": 0,
+      "explanation": "Before a masculine noun with a vowel: nouvel ordinateur."
+    },
+    {
+      "prompt": "J'ai ___. (a red car)",
+      "options": [
+        "une voiture rouge",
+        "un voiture rouge",
+        "une rouge voiture"
+      ],
+      "correct_index": 0,
+      "explanation": "Colours come after the noun."
+    },
+    {
+      "prompt": "C'est ___. (a good restaurant)",
+      "options": [
+        "un restaurant bon",
+        "un bon restaurant",
+        "une bonne restaurant"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Bon\" comes before the noun."
+    },
+    {
+      "prompt": "Marie est très ___.",
+      "options": [
+        "gentile",
+        "gentil",
+        "gentille"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Gentil\" becomes \"gentille\"."
+    },
+    {
+      "prompt": "La rue est ___.",
+      "options": [
+        "longe",
+        "long",
+        "longue"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Long\" becomes \"longue\"."
+    },
+    {
+      "prompt": "Les fleurs sont ___.",
+      "options": [
+        "beaux",
+        "belle",
+        "belles"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Fleurs\" is feminine plural: belles."
+    },
+    {
+      "prompt": "Le livre est ___.",
+      "options": [
+        "intéressant",
+        "intéressants",
+        "intéressante"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Livre\" is masculine: intéressant."
+    },
+    {
+      "prompt": "La porte est ___.",
+      "options": [
+        "ouvertes",
+        "ouvert",
+        "ouverte"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Porte\" is feminine: ouverte."
+    },
+    {
+      "prompt": "Mon frère est ___.",
+      "options": [
+        "jeunes",
+        "jeun",
+        "jeune"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Jeune\" already has an -e."
+    },
+    {
+      "prompt": "Quelle ___ surprise !",
+      "options": [
+        "beau",
+        "bel",
+        "belle"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Surprise\" is feminine: belle."
+    },
+    {
+      "prompt": "Les enfants sont ___.",
+      "options": [
+        "fatiguées",
+        "fatigué",
+        "fatigués"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Enfants\" is masculine plural: fatigués."
+    }
+  ]
+}

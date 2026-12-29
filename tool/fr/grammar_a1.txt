@@ -1,0 +1,572 @@
+## genders | Le, la, l' | Every noun has a gender
+# Masculine and feminine
+Every noun is masculine or feminine, things too. "The" is "le" for masculine and "la" for feminine. Learn each noun together with its article.
+- le livre = the book
+- la maison = the house
+# L' before a vowel
+Before a vowel "le" and "la" both become "l'". The same goes for most words with an h, because you don't hear it.
+- l'ami = the friend
+- l'eau = the water
+- l'homme = the man
+# Endings that help
+Words in -tion, -té and -ette are nearly always feminine. Words in -age, -ment and -eau are nearly always masculine.
+- la question, la liberté = the question, freedom
+- le voyage, le gâteau = the trip, the cake
+# A few traps
+- la main = the hand
+- le problème = the problem
+- l'eau est froide (feminine) = the water is cold
+? ___ livre est sur la table. | Le | La | L' | "Livre" (book) is masculine: le livre.
+? ___ maison est grande. | La | Le | L' | "Maison" is feminine: la maison.
+? ___ école est fermée. | L' | La | Le | "École" starts with a vowel: l'école.
+? ___ homme est grand. | L' | Le | La | You don't hear the h, so it is l'homme.
+? ___ voiture est rouge. | La | Le | L' | "Voiture" is feminine: la voiture.
+? ___ problème est simple. | Le | La | L' | "Problème" is masculine, even with an e at the end: le problème.
+? ___ main gauche | la | le | l' | "Main" is feminine: la main.
+? ___ hôtel est près de la gare. | L' | Le | La | You don't hear the h, so it is l'hôtel.
+? ___ voyage est long. | Le | La | L' | Words in -age are nearly always masculine: le voyage.
+? ___ question est facile. | La | Le | L' | Words in -tion are feminine: la question.
+? ___ gâteau est bon. | Le | La | L' | Words in -eau are nearly always masculine: le gâteau.
+? ___ soleil et la lune | le | la | l' | "Soleil" is masculine: le soleil.
+? Où est ___ clé ? | la | le | l' | "Clé" is feminine: la clé.
+? Je cherche ___ gare. | la | le | l' | "Gare" is feminine: la gare.
+? Je ferme ___ porte. | la | le | l' | "Porte" is feminine: la porte.
+? Il mange ___ orange. | l' | la | le | "Orange" starts with a vowel: l'orange.
+? ___ appartement est petit. | L' | Le | La | "Appartement" starts with a vowel: l'appartement.
+? ___ chat dort. | Le | La | L' | "Chat" is masculine: le chat.
+? ___ nuit est longue. | La | Le | L' | "Nuit" is feminine: la nuit.
+? ___ université est loin. | L' | La | Le | "Université" starts with a vowel: l'université.
+
+## plurals | Les livres, les maisons | More than one
+# Les
+"The" is "les" for everything in the plural, and the noun gets an -s that you don't hear. You hear the plural in the article.
+- le livre, les livres = the book, the books
+- la maison, les maisons = the house, the houses
+- l'ami, les amis = the friend, the friends
+# Already an -s, -x or -z
+Then nothing changes.
+- le fils, les fils = the son, the sons
+- le prix, les prix = the price, the prices
+# -eau and -eu get an -x
+- le gâteau, les gâteaux = the cake, the cakes
+- le jeu, les jeux = the game, the games
+# -al becomes -aux
+- le journal, les journaux = the newspaper, the newspapers
+# Quite different
+- l'œil, les yeux = the eye, the eyes
+- monsieur, messieurs = sir, gentlemen
+? ___ enfants jouent. | Les | Le | L' | In the plural it is always "les".
+? ___ maisons sont blanches. | Les | La | Le | In the plural it is always "les".
+? Les ___ sont ouverts. | magasins | magasin | magasines | One shop, two shops: magasin, magasins.
+? J'aime les ___. | animaux | animals | animales | Words in -al change to -aux: animaux.
+? Elle lit les ___. | journaux | journals | journeaux | Words in -al change to -aux: journaux.
+? Ils ont deux ___. | fils | filses | filx | "Fils" already has an -s, so nothing changes.
+? Tu as les ___ bleus. | yeux | œils | yeuxs | One eye, two eyes: œil, yeux.
+? Les ___ sont dans le four. | gâteaux | gâteaus | gâteau | Words in -eau get an -x: gâteaux.
+? Les ___ sont trop hauts. | prix | prixes | pris | "Prix" already has an -x, so nothing changes.
+? Où sont ___ clés ? | les | la | le | Several keys: les clés.
+? Les ___ de Marie sont gentils. | amis | ami | amies | "Gentils" is masculine plural: amis.
+? Ils ont trois ___. | chevaux | chevals | cheveux | Words in -al change to -aux: chevaux. "Cheveux" is hair.
+? Elle a les ___ longs. | cheveux | chevaux | cheveu | "Cheveux" is hair, "chevaux" are horses.
+? Les ___ sont verts. | bus | buses | buss | "Bus" already has an -s, so nothing changes.
+? J'ai deux ___ pour toi. | cadeaux | cadeaus | cadeau | Words in -eau get an -x: cadeaux.
+? Les ___ de Paris sont grands. | hôpitaux | hôpitals | hôpital | Words in -al change to -aux: hôpitaux.
+? Les ___ sont dans le jardin. | oiseaux | oiseau | oiseaus | Words in -eau get an -x: oiseaux.
+? ___ ami de Paul est ici. | L' | Les | Le | One friend, and a vowel: l'ami.
+? Trois ___, s'il vous plaît. | cafés | café | cafées | Three coffees get an -s: cafés.
+? Les enfants aiment les ___. | jeux | jeus | jeu | Words in -eu get an -x: jeux.
+
+## a_an | Un, une, des | "A" and "some"
+# A
+"Un" goes with a masculine noun, "une" with a feminine one.
+- un chien = a dog
+- une chaise = a chair
+# Several: des
+English can leave "some" out. French can't: there is nearly always a word in front of the noun.
+- des livres = books, some books
+- J'ai des amis à Paris. = I have friends in Paris.
+# Things you don't count
+Then "some" is "du" for masculine, "de la" for feminine and "de l'" before a vowel.
+- du pain = some bread
+- de la salade = some salad
+- de l'eau = some water
+# Jobs
+Leave out "a" in front of a job.
+- Marie est professeur. = Marie is a teacher.
+? J'ai ___ chien. | un | une | des | "Chien" is masculine: un chien.
+? J'achète ___ chemise. | une | un | des | "Chemise" is feminine: une chemise.
+? C'est ___ idée ! | une | un | des | "Idée" is feminine: une idée.
+? Je voudrais ___ café. | un | une | des | "Café" is masculine: un café.
+? J'ai ___ amis à Lyon. | des | un | les | Friends, not all of them: des amis.
+? Il y a ___ chaise libre. | une | un | des | "Chaise" is feminine: une chaise.
+? Je mange ___ pain. | du | de la | des | "Pain" is masculine and you don't count it: du pain.
+? Je bois ___ eau. | de l' | de la | du | "Eau" starts with a vowel: de l'eau.
+? Tu veux ___ salade ? | de la | du | de l' | "Salade" is feminine: de la salade.
+? Elle est ___. (a doctor) | médecin | une médecin | la médecin | There is no "a" in front of a job.
+? Il a ___ problème. | un | une | des | "Problème" is masculine: un problème.
+? Nous avons ___ enfants. | des | un | une | More than one: des enfants.
+? Il y a ___ fromage dans le frigo. | du | de la | des | "Fromage" is masculine: du fromage.
+? C'est ___ grande ville. | une | un | des | "Ville" is feminine: une ville.
+? Elle porte ___ robe bleue. | une | un | des | "Robe" is feminine: une robe.
+? J'achète ___ pommes. | des | une | du | You count apples: des pommes.
+? Il met ___ huile dans la casserole. | de l' | du | de la | "Huile" starts with an h that you don't hear: de l'huile.
+? Je cherche ___ hôtel. | un | une | des | "Hôtel" is masculine: un hôtel.
+? Je mange ___ viande. | de la | du | de l' | "Viande" is feminine: de la viande.
+? Il y a ___ arbre devant la maison. | un | une | des | "Arbre" is masculine: un arbre.
+
+## etre | Je suis, tu es | Who you are: the verb "être"
+# The persons
+je (I), tu (you, one person you know well), il (he), elle (she), on (we, people), nous (we), vous (you, several people, or one person politely), ils and elles (they)
+# The forms of "être"
+je suis, tu es, il/elle/on est, nous sommes, vous êtes, ils/elles sont
+- Je suis anglais. = I'm English.
+- Tu es en retard. = You're late.
+- Nous sommes prêts. = We're ready.
+# On
+In everyday French "on" is "we". Its verb is the one of "he".
+- On est fatigués. = We're tired.
+# Ils or elles?
+"Elles" is only for women or feminine things. With one man among them it is "ils".
+- Marie et Paul ? Ils sont ici. = Marie and Paul? They are here.
+? Je ___ de Londres. | suis | es | est | Je suis.
+? Tu ___ très gentil. | es | est | suis | Tu es.
+? Lucie ___ médecin. | est | es | sont | Lucie is "she": elle est.
+? Nous ___ à la maison. | sommes | êtes | sont | Nous sommes.
+? Vous ___ français ? | êtes | sommes | est | Vous êtes.
+? Paul et Marie ___ mariés. | sont | est | sommes | Two people are "they": ils sont.
+? Le café ___ chaud. | est | es | et | "Is" is "est". "Et" means "and".
+? Paul ___ Julie sont ici. | et | est | es | "And" is "et": Paul et Julie.
+? Mon frère et moi, nous ___ grands. | sommes | sont | êtes | Nous sommes.
+? On ___ en vacances ! | est | sommes | sont | "On" means "we", with the verb of "he": on est.
+? Les clés ___ sur la table. | sont | est | êtes | The keys are "they": elles sont.
+? Madame, vous ___ anglaise ? | êtes | es | est | The polite "you" is "vous": vous êtes.
+? Où ___ les toilettes ? | sont | est | sommes | "Les toilettes" is plural: sont.
+? ___ suis fatigué. | Je | Tu | Il | "Suis" goes with "je".
+? Anna et Julie ? ___ sont à l'école. | Elles | Ils | Elle | Only women: elles.
+? Marc et Sophie ? ___ sont au cinéma. | Ils | Elles | Il | With a man among them it is "ils".
+? Tu ___ prêt ? | es | est | êtes | Tu es.
+? C'___ mon frère. | est | es | et | "This is" is "c'est".
+? Les enfants ___ contents. | sont | sommes | est | The children are "they": ils sont.
+? Vous ___ mes amis. | êtes | es | sont | Vous êtes.
+
+## present_er | Je parle, tu parles | Verbs in -er
+# One ending per person
+Take off -er and add: -e, -es, -e, -ons, -ez, -ent.
+- je parle, tu parles, il parle = I speak, you speak, he speaks
+- nous parlons, vous parlez, ils parlent = we speak, you speak, they speak
+# Many sound the same
+"Parle", "parles" and "parlent" all sound the same: you never hear -es or -ent.
+# Also "am speaking"
+"Je parle" means both "I speak" and "I'm speaking".
+- Je travaille dans une banque. = I work at a bank.
+- Je cherche mes clés. = I'm looking for my keys.
+# Je becomes j'
+- J'habite à Paris. = I live in Paris.
+# Small spelling changes
+Before -ons, "manger" keeps its e and "commencer" gets a ç. "Acheter" gets an accent where the ending is silent.
+- nous mangeons, nous commençons = we eat, we begin
+- j'achète, nous achetons = I buy, we buy
+? Je ___ français. (parler) | parle | parles | parlent | Je takes -e: parle.
+? Tu ___ bien. (chanter) | chantes | chante | chantent | Tu takes -es: chantes.
+? Marie ___ dans un bureau. (travailler) | travaille | travailles | travaillent | Elle takes -e: travaille.
+? Nous ___ à Lyon. (habiter) | habitons | habitez | habitent | Nous takes -ons: habitons.
+? Vous ___ la télévision ? (regarder) | regardez | regardons | regardent | Vous takes -ez: regardez.
+? Les enfants ___ dans le jardin. (jouer) | jouent | joue | jouons | They take -ent: jouent.
+? Nous ___ à midi. (manger) | mangeons | mangons | mangez | The e stays to keep the soft sound: mangeons.
+? Nous ___ demain. (commencer) | commençons | commencons | commencez | The ç keeps the soft sound: commençons.
+? J'___ du pain. (acheter) | achète | achete | achètes | It gets an accent where the ending is silent: j'achète.
+? ___ habite ici. | J' | Je | Tu | Before a vowel or a silent h "je" becomes "j'".
+? Ils ___ de la musique. (écouter) | écoutent | écoute | écoutez | They take -ent: écoutent.
+? On ___ au tennis. (jouer) | joue | jouons | jouent | "On" has the verb of "he": on joue.
+? Vous ___ anglais ? (parler) | parlez | parles | parlent | Vous takes -ez: parlez.
+? Mon père ___ la cuisine. (nettoyer) | nettoie | nettoye | nettoies | The y becomes i where the ending is silent: nettoie.
+? Tu ___ tes clés ? (chercher) | cherches | cherche | cherchez | Tu takes -es: cherches.
+? Paul et moi, nous ___ ensemble. (étudier) | étudions | étudient | étudiez | Nous takes -ons: étudions.
+? Elles ___ au restaurant. (manger) | mangent | mangeons | mange | They take -ent: mangent.
+? Je ___ mes amis à la gare. (retrouver) | retrouve | retrouves | retrouvent | Je takes -e: retrouve.
+? Le film ___ à huit heures. (commencer) | commence | commences | commencent | One film: commence.
+? Nous ___ une maison. (acheter) | achetons | achètons | achetez | "Nous" has no accent: achetons.
+
+## avoir | J'ai, tu as | To have, and to be hungry
+# The forms
+j'ai, tu as, il/elle/on a, nous avons, vous avez, ils/elles ont
+- J'ai deux enfants. = I have two children.
+- Tu as le temps ? = Do you have time?
+# Age, hunger, thirst
+French "has" years, hunger, thirst, cold, heat, fear and sleep.
+- J'ai vingt ans. = I'm twenty.
+- Nous avons faim. = We're hungry.
+- Tu as froid ? = Are you cold?
+# To need, to feel like
+"Avoir besoin de" is to need, "avoir envie de" is to feel like.
+- J'ai besoin d'aide. = I need help.
+- J'ai envie d'une glace. = I feel like an ice cream.
+# Ont or sont?
+"Ils ont" is "they have", with a z sound. "Ils sont" is "they are", with an s.
+? J'___ une voiture rouge. | ai | as | a | J'ai.
+? Tu ___ un frère ? | as | a | ai | Tu as.
+? Claire ___ les yeux verts. | a | as | ont | Elle a.
+? Nous ___ une petite maison. | avons | avez | ont | Nous avons.
+? Vous ___ les billets ? | avez | avons | ont | Vous avez.
+? Mes parents ___ un chien. | ont | a | sont | They have: ils ont.
+? Ma fille ___ six ans. | a | est | ont | French "has" years: elle a six ans.
+? J'___ faim. | ai | suis | es | Hunger is something you have: j'ai faim.
+? Tu ___ soif ? | as | es | a | Thirst is something you have: tu as soif.
+? Quel âge ___-tu ? | as | es | a | French "has" an age: quel âge as-tu ?
+? Le bébé ___ peur du chien. | a | est | fait | Fear is something you have: il a peur.
+? Nous ___ fatigués. | sommes | avons | êtes | "Tired" is an adjective, so it is "to be": nous sommes.
+? Ils ___ froid. | ont | sont | font | People "have" cold: ils ont froid.
+? J'ai besoin ___ un stylo. | d' | à | pour | "Avoir besoin" goes with "de", here "d'".
+? J'ai envie ___ dormir. | de | à | pour | "Avoir envie" goes with "de".
+? Paul ___ trente ans. | a | est | ont | French "has" years: il a trente ans.
+? Tu ___ raison. | as | es | fais | "To be right" is "avoir raison": tu as raison.
+? Julie ___ grande. | est | a | as | "Tall" is an adjective, so it is "to be": elle est.
+? On ___ une idée ! | a | avons | ont | "On" has the verb of "he": on a.
+? Les étudiants ___ beaucoup de livres. | ont | sont | a | They have: ils ont.
+
+## negation | Ne … pas, jamais, rien | Saying no
+# Two words around the verb
+"Ne" goes in front of the verb, "pas" after it. Before a vowel "ne" becomes "n'".
+- Je ne parle pas allemand. = I don't speak German.
+- Il n'est pas ici. = He isn't here.
+In everyday speech you often hear only "pas": "je sais pas".
+# Others instead of "pas"
+jamais (never), rien (nothing), personne (nobody), plus (not any more)
+- Je ne fume jamais. = I never smoke.
+- Il ne mange rien. = He eats nothing.
+- Je n'habite plus ici. = I don't live here any more.
+# Pas de
+After a "not", "un, une, des, du, de la" become "de" or "d'".
+- J'ai un chien. Je n'ai pas de chien. = I have a dog. I don't have a dog.
+- Il n'y a pas d'eau. = There is no water.
+With "être" nothing changes, and "le, la, les" stay.
+- Ce n'est pas un problème. = It's not a problem.
+- Je n'aime pas le café. = I don't like coffee.
+? Je ___ parle pas allemand. | ne | n' | non | "Ne" goes in front of the verb.
+? Il ___ est pas à la maison. | n' | ne | non | Before a vowel "ne" becomes "n'".
+? Je ne comprends ___. (not) | pas | non | ne | "Not" is "ne … pas".
+? ___, merci. | Non | Ne | Pas | The answer "no" is "non".
+? Je n'ai pas ___ voiture. | de | une | la | After "ne … pas", "une" becomes "de".
+? Il n'y a pas ___ eau. | d' | de l' | l' | After "ne … pas", "de l'" becomes "d'".
+? Je n'aime pas ___ café. | le | de | du | "Le, la, les" stay the same after a "not".
+? Elle ne boit ___ d'alcool. (never) | jamais | rien | personne | "Never" is "ne … jamais".
+? Je ne vois ___. (nothing) | rien | pas | personne | "Nothing" is "ne … rien".
+? Il n'y a ___ dans la rue. (nobody) | personne | rien | jamais | "Nobody" is "ne … personne".
+? Il ne travaille ___ ici. (not any more) | plus | jamais | rien | "Not any more" is "ne … plus".
+? Ce n'est pas ___ problème. | un | de | du | With "être" nothing changes: pas un problème.
+? Nous n'avons pas ___ enfants. | d' | des | les | After "ne … pas", "des" becomes "d'" before a vowel.
+? Tu ne ___ pas ? | viens | viens-tu | venir | The verb stands between "ne" and "pas".
+? Ils ___ ont pas faim. | n' | ne | non | Before a vowel "ne" becomes "n'".
+? Je ne mange pas ___ viande. | de | de la | la | After "ne … pas", "de la" becomes "de".
+? ___ ne répond au téléphone. (nobody) | Personne | Rien | Pas | "Personne" can also come first, with "ne".
+? Tu aimes le thé ? – ___, je préfère le café. | Non | Pas | Ne | The answer "no" is "non".
+? Je n'ai ___ le temps aujourd'hui. (not) | pas | rien | non | "Not" is "ne … pas".
+? Il n'y a plus ___ lait. | de | du | le | After a "not" of any kind, "du" becomes "de".
+
+## questions | Où, quand, est-ce que | Asking questions
+# Yes or no
+The easy way: say the sentence and let your voice go up. Or put "est-ce que" in front.
+- Tu parles anglais ? = Do you speak English?
+- Est-ce que tu parles anglais ? = Do you speak English?
+More formal is to turn the verb around: "Parlez-vous anglais ?"
+# Question words
+qui (who), où (where), quand (when), comment (how), pourquoi (why), combien (how much)
+- Où est-ce que tu habites ? = Where do you live?
+- Comment vas-tu ? = How are you?
+# What
+"Qu'est-ce que" before the verb and its person, "quoi" at the end.
+- Qu'est-ce que tu fais ? = What are you doing?
+- Tu fais quoi ? = What are you doing?
+# Quel changes
+Before a noun: quel, quelle, quels, quelles.
+- Quelle heure est-il ? = What time is it?
+- Tu as quel âge ? = How old are you?
+? ___ est-ce que tu habites ? – À Paris. | Où | Quand | Qui | The answer is a place: où.
+? ___ est cette femme ? – C'est ma tante. | Qui | Où | Quand | The answer is a person: qui.
+? ___ part le train ? – À neuf heures. | Quand | Où | Qui | The answer is a time: quand.
+? ___ tu t'appelles ? – Marie. | Comment | Qui | Quoi | French asks "how": comment tu t'appelles ?
+? ___ tu ne manges pas ? – Parce que je n'ai pas faim. | Pourquoi | Quand | Comment | The answer is a reason: pourquoi.
+? ___ coûte ce sac ? | Combien | Quel | Quoi | A price: combien.
+? ___ tu parles français ? | Est-ce que | Qu'est-ce que | Quel | A question with yes or no: est-ce que.
+? ___ tu fais ce soir ? (what) | Qu'est-ce que | Est-ce que | Quoi | "What" in front is "qu'est-ce que".
+? Tu fais ___ ce soir ? (what) | quoi | que | est-ce que | After the verb "what" is "quoi".
+? ___ heure est-il ? | Quelle | Quel | Quels | "Heure" is feminine: quelle heure.
+? Tu as ___ âge ? | quel | quelle | quels | "Âge" is masculine: quel âge.
+? ___ livres est-ce que tu préfères ? | Quels | Quelles | Quel | "Livres" is masculine plural: quels livres.
+? ___ allez-vous ? – Bien, merci. | Comment | Où | Quand | "How are you?" is "comment allez-vous ?".
+? Combien ___ enfants avez-vous ? | d' | des | les | "Combien" takes "de", here "d'".
+? Tu viens avec ___ ? – Avec Paul. | qui | quoi | où | The answer is a person: avec qui.
+? D'___ venez-vous ? – De Lyon. | où | qui | quand | "Where from" is "d'où".
+? ___ est la gare, s'il vous plaît ? | Où | Ou | Qui | "Where" has an accent: où. "Ou" means "or".
+? Tu veux du thé ___ du café ? | ou | où | qui | "Or" has no accent: ou.
+? Parlez-___ anglais ? | vous | tu | est | In this formal question the person follows the verb: parlez-vous.
+? ___ chaussures sont à toi ? | Quelles | Quels | Quelle | "Chaussures" is feminine plural: quelles chaussures.
+
+## possessives | Mon, ma, mes | My, your, his
+# They agree with the thing
+"My" is "mon" with a masculine noun, "ma" with a feminine one and "mes" in the plural.
+- mon frère, ma sœur, mes parents = my brother, my sister, my parents
+- ton frère, ta sœur, tes parents = your brother, your sister, your parents
+# His or her?
+"Son, sa, ses" don't tell. They look at the thing, not at the owner.
+- Paul et sa voiture = Paul and his car
+- Marie et son vélo = Marie and her bike
+# Our, your, their
+Here the gender does not matter: notre, nos; votre, vos; leur, leurs. "Votre" is also the polite "your".
+- notre maison, nos enfants = our house, our children
+- leur voiture = their car
+# Mon before a vowel
+Before a vowel it is "mon, ton, son", also with a feminine noun.
+- mon amie = my friend (a woman)
+- son école = his school, her school
+? C'est ___ livre. (my) | mon | ma | mes | "Livre" is masculine: mon livre.
+? ___ maison est petite. (my) | Ma | Mon | Mes | "Maison" is feminine: ma maison.
+? ___ parents habitent à Nice. (my) | Mes | Mon | Ma | Plural: mes parents.
+? Comment s'appelle ___ sœur ? (your) | ta | ton | tes | "Sœur" is feminine: ta sœur.
+? Où est ___ frère ? (your) | ton | ta | tes | "Frère" is masculine: ton frère.
+? Marie cherche ___ chien. (her) | son | sa | leur | It agrees with "chien", not with Marie: son chien.
+? Paul cherche ___ clé. (his) | sa | son | ses | It agrees with "clé", not with Paul: sa clé.
+? ___ amie s'appelle Léa. (my) | Mon | Ma | Mes | Before a vowel it is "mon", also with a feminine noun.
+? Voici ___ école. (her) | son | sa | ses | Before a vowel it is "son": son école.
+? ___ enfants sont à l'école. (our) | Nos | Notre | Vos | Plural: nos enfants.
+? ___ voiture est vieille. (our) | Notre | Nos | Leur | One car: notre voiture.
+? Madame, c'est ___ sac ? (your) | votre | vos | ton | The polite "your" is "votre".
+? Paul et Julie vendent ___ maison. (their) | leur | leurs | sa | Two owners, one house: leur maison.
+? Ils aiment ___ enfants. (their) | leurs | leur | ses | Two owners, several children: leurs enfants.
+? Où sont ___ lunettes ? (your, one friend) | tes | ton | ta | Plural: tes lunettes.
+? ___ mère est professeur. (his) | Sa | Son | Ses | "Mère" is feminine: sa mère.
+? J'aime ___ travail. (my) | mon | ma | mes | "Travail" is masculine: mon travail.
+? Les enfants, où sont ___ chaussures ? (your) | vos | votre | tes | To several people, and plural: vos chaussures.
+? ___ adresse, s'il vous plaît ? (your) | Votre | Vos | Ta | The polite "your" is "votre".
+? Elle parle avec ___ amis. (her) | ses | son | leurs | Plural, one owner: ses amis.
+
+## adjectives | Petit, petite | Words that describe
+# They agree
+Add -e for feminine, -s for plural, -es for both. If there is already an -e, the feminine does not change.
+- un petit jardin, une petite maison = a small garden, a small house
+- des chats noirs, des robes noires = black cats, black dresses
+- un sac rouge, une robe rouge = a red bag, a red dress
+# You can hear it
+The -e makes you say the consonant before it: "petit" ends in a vowel sound, "petite" in a t.
+# Others
+heureux – heureuse, blanc – blanche, bon – bonne, long – longue, neuf – neuve, gentil – gentille
+# After the noun
+Most adjectives come after the noun, colours always.
+- une voiture bleue = a blue car
+A few short ones come before it: petit, grand, bon, mauvais, beau, nouveau, vieux, jeune, joli.
+- un bon restaurant = a good restaurant
+# Beau, nouveau, vieux
+Before a masculine noun with a vowel: bel, nouvel, vieil. Feminine: belle, nouvelle, vieille.
+- un bel homme, une belle femme = a handsome man, a beautiful woman
+? La maison est ___. | petite | petit | petits | "Maison" is feminine: petite.
+? Les chats sont ___. | noirs | noir | noires | "Chats" is masculine plural: noirs.
+? Elle porte une robe ___. | verte | vert | verts | "Robe" is feminine: verte.
+? Mes sœurs sont ___. | grandes | grands | grande | Feminine plural: grandes.
+? Julie est ___. | heureuse | heureux | heureuxe | "Heureux" becomes "heureuse".
+? C'est une ___ idée. | bonne | bon | bone | "Bon" becomes "bonne".
+? La neige est ___. | blanche | blanc | blance | "Blanc" becomes "blanche".
+? C'est un ___ homme. | vieil | vieux | vieille | Before a masculine noun with a vowel: vieil homme.
+? C'est une ___ voiture. | vieille | vieux | vieil | Feminine: vieille voiture.
+? Il a un ___ ordinateur. | nouvel | nouveau | nouvelle | Before a masculine noun with a vowel: nouvel ordinateur.
+? J'ai ___. (a red car) | une voiture rouge | une rouge voiture | un voiture rouge | Colours come after the noun.
+? C'est ___. (a good restaurant) | un bon restaurant | un restaurant bon | une bonne restaurant | "Bon" comes before the noun.
+? Marie est très ___. | gentille | gentil | gentile | "Gentil" becomes "gentille".
+? La rue est ___. | longue | long | longe | "Long" becomes "longue".
+? Les fleurs sont ___. | belles | beaux | belle | "Fleurs" is feminine plural: belles.
+? Le livre est ___. | intéressant | intéressante | intéressants | "Livre" is masculine: intéressant.
+? La porte est ___. | ouverte | ouvert | ouvertes | "Porte" is feminine: ouverte.
+? Mon frère est ___. | jeune | jeun | jeunes | "Jeune" already has an -e.
+? Quelle ___ surprise ! | belle | bel | beau | "Surprise" is feminine: belle.
+? Les enfants sont ___. | fatigués | fatigué | fatiguées | "Enfants" is masculine plural: fatigués.
+
+## likes | J'aime le café | Saying what you like
+# Aimer with an article
+After "aimer", "adorer", "détester" and "préférer" French says "the", because you mean all of it.
+- J'aime le chocolat. = I like chocolate.
+- Elle déteste les araignées. = She hates spiders.
+# Aimer with a verb
+The second verb stays as it is in the dictionary.
+- J'aime danser. = I like dancing.
+- Il préfère rester ici. = He prefers to stay here.
+# How much
+J'adore (I love it), j'aime beaucoup (a lot), j'aime bien (I quite like it), je n'aime pas (I don't like it).
+With a person "je t'aime" is "I love you", and "je t'aime bien" is only "I like you".
+# I would like
+For something you want now: "je voudrais" or "j'aimerais".
+- Je voudrais un thé, s'il vous plaît. = I'd like a tea, please.
+# Me too
+"Moi aussi" agrees with a yes, "moi non plus" with a no.
+- Je n'aime pas le lait. – Moi non plus. = I don't like milk. – Me neither.
+? J'aime ___ chocolat. | le | du | un | You mean all chocolate: j'aime le chocolat.
+? Elle aime ___ musique. | la | de la | une | You mean music in general: la musique.
+? Il déteste ___ chats. | les | des | de | All cats: les chats.
+? J'aime ___ à la mer. (aller) | aller | vais | à aller | The second verb stays in the infinitive.
+? Tu aimes ___ ? (cuisiner) | cuisiner | cuisines | de cuisiner | The second verb stays in the infinitive, without "de".
+? ___ un café, s'il vous plaît. (I would like) | Je voudrais | J'aime | J'adore | For something you want now: je voudrais.
+? Je n'aime pas ___ poisson. | le | de | du | "Le" stays, also after a "not".
+? J'aime le thé. – Moi ___. (me too) | aussi | non plus | pas | After a yes: moi aussi.
+? Je n'aime pas le froid. – Moi ___. (me neither) | non plus | aussi | pas aussi | After a no: moi non plus.
+? Nous ___ les vacances ! (adorer) | adorons | adorez | adorent | Nous takes -ons: adorons.
+? Je ___ le train. (préférer) | préfère | préfére | préfères | The accent turns around where the ending is silent: je préfère.
+? Je ___ aime. (I love you) | t' | te | tu | Before a vowel "te" becomes "t'": je t'aime.
+? Vous ___ le vin rouge ? (aimer) | aimez | aimes | aimer | Vous takes -ez: aimez.
+? J'aime ___ les frites. (a lot) | beaucoup | très | bien sûr | With a verb "a lot" is "beaucoup".
+? Paul préfère ___ été. | l' | le | un | "Été" starts with a vowel: l'été.
+? Ils aiment ___ au football. (jouer) | jouer | jouent | joué | The second verb stays in the infinitive.
+? Je bois ___ café tous les matins. | du | des | de | You drink some of it, not all coffee: du café.
+? J'adore ___ frites. | les | des | de | All of them: les frites.
+? Qu'est-ce que vous ___ ? (préférer) | préférez | préfèrez | préfères | "Vous" keeps both accents: préférez.
+? J'___ visiter Rome. (I would like to) | aimerais | aime | adore | "I would like" is "j'aimerais" or "je voudrais".
+
+## there_is | Il y a, c'est | There is, it is, he is
+# Il y a
+"There is" and "there are" are both "il y a".
+- Il y a un chat dans le jardin. = There is a cat in the garden.
+- Il y a trois chambres. = There are three bedrooms.
+- Il n'y a pas de pain. = There is no bread.
+# C'est, ce sont
+To say what or who something is, use "c'est" before a noun with its article, a name or "moi".
+- C'est ma sœur. = This is my sister.
+- Ce sont mes enfants. = These are my children.
+# Il est, elle est
+Use it before an adjective about somebody, or before a job without an article.
+- Il est grand. = He is tall.
+- Elle est médecin. = She is a doctor.
+# C'est + adjective
+For something in general, always masculine.
+- C'est beau ! = It's beautiful!
+# Weather and time
+- Il fait froid. = It's cold.
+- Il est trois heures. = It's three o'clock.
+? ___ un chat dans le jardin. | Il y a | Il est | C'est | "There is" is "il y a".
+? ___ trois chambres dans la maison. | Il y a | Il est | Elles sont | "There are" is also "il y a".
+? ___ ma sœur. | C'est | Elle est | Il y a | Before a noun with its article or "my": c'est.
+? ___ grande et blonde. (she is) | Elle est | C'est | Elle a | Before an adjective about somebody: elle est.
+? ___ mes amis. | Ce sont | Ils sont | Il y a | Before a noun in the plural: ce sont.
+? Paul ? ___ médecin. | Il est | C'est | Il a | Before a job without an article: il est.
+? ___ un bon médecin. | C'est | Il est | Il y a | With "un" it is "c'est".
+? C'est ___ ! | beau | belle | beaux | After "c'est" the adjective is masculine.
+? Il n'y a pas ___ pain. | de | du | le | After "ne … pas", "du" becomes "de".
+? ___ froid aujourd'hui. (the weather) | Il fait | Il est | Il a | The weather takes "faire": il fait froid.
+? ___ trois heures. | Il est | Il fait | C'est à | The time is "il est".
+? ___ une banque près d'ici ? | Est-ce qu'il y a | Est-ce que c'est | Où est | You ask if there is one: est-ce qu'il y a.
+? Allô ? – Bonjour, ___ Marie. | c'est | elle est | il y a | On the phone you say "c'est" and your name.
+? Il ___ chaud en été. (the weather) | fait | est | a | The weather takes "faire": il fait chaud.
+? Qu'est-ce que ___ ? – C'est un cadeau. | c'est | il est | il y a | "What is it?" is "qu'est-ce que c'est ?".
+? Qui est-ce ? – ___ mon voisin. | C'est | Il est | Il y a | Before a noun with "my": c'est.
+? Il ___ a deux problèmes. | y | est | a | "There are" is "il y a".
+? ___ midi, on mange ! | Il est | Il fait | Il y a | The time is "il est": il est midi.
+? Le film ? ___ très bien ! | C'est | Il y a | Il fait | What you think of something: c'est très bien.
+? ___ beaucoup de gens ici. | Il y a | Ils sont | C'est | "There are" is "il y a".
+
+## irregular | Je vais, je fais, je viens | Going, doing, coming
+# Aller: to go
+je vais, tu vas, il va, nous allons, vous allez, ils vont
+- Je vais au travail. = I'm going to work.
+- Ça va ? = How are things?
+# Faire: to do, to make
+je fais, tu fais, il fait, nous faisons, vous faites, ils font
+- Qu'est-ce que tu fais ? = What are you doing?
+- Il fait beau. = The weather is nice.
+# Venir: to come
+je viens, tu viens, il vient, nous venons, vous venez, ils viennent
+- Je viens de Londres. = I come from London.
+# Prendre: to take
+je prends, tu prends, il prend, nous prenons, vous prenez, ils prennent. "Apprendre" and "comprendre" go the same way.
+- Je ne comprends pas. = I don't understand.
+# Dire: to say
+je dis, tu dis, il dit, nous disons, vous dites, ils disent
+? Je ___ au cinéma. (aller) | vais | vas | va | Aller: je vais.
+? Où ___-tu ? (aller) | vas | vais | va | Aller: tu vas.
+? Nous ___ à la plage. (aller) | allons | vons | allez | Aller: nous allons.
+? Les enfants ___ à l'école. (aller) | vont | sont | allent | Aller: ils vont.
+? Qu'est-ce que vous ___ ? (faire) | faites | faisez | font | Faire: vous faites.
+? Je ___ un gâteau. (faire) | fais | fait | faire | Faire: je fais.
+? Ils ___ du bruit. (faire) | font | faisent | vont | Faire: ils font.
+? Tu ___ avec nous ? (venir) | viens | vient | venis | Venir: tu viens.
+? Mes amis ___ ce soir. (venir) | viennent | vient | venent | Venir: ils viennent.
+? Vous ___ d'où ? (venir) | venez | viennez | viens | Venir: vous venez.
+? Je ___ le bus. (prendre) | prends | prend | prende | Prendre: je prends.
+? Nous ___ un café. (prendre) | prenons | prendons | prennent | Prendre has no d with "nous": prenons.
+? Je ne ___ pas. (comprendre) | comprends | comprend | comprens | It goes like "prendre": je comprends.
+? Elles ___ le français. (apprendre) | apprennent | apprendent | apprend | It goes like "prendre": elles apprennent.
+? Qu'est-ce que tu ___ ? (dire) | dis | dit | dites | Dire: tu dis.
+? Qu'est-ce que vous ___ ? (dire) | dites | disez | disent | Dire: vous dites.
+? Il ___ du sport. (faire) | fait | fais | va | You "make" sport: il fait du sport.
+? Comment ça ___ ? | va | est | fait | "How are things?" is "comment ça va ?".
+? Nous ___ les courses. (faire) | faisons | faions | faites | Faire: nous faisons.
+? Le train ___ de Lyon. (venir) | vient | viens | va | Venir: il vient.
+
+## present_ir_re | Je finis, je vends | Verbs in -ir and -re
+# Verbs in -ir
+Many put -iss- in the plural: je finis, tu finis, il finit, nous finissons, vous finissez, ils finissent. So do choisir, remplir, grandir, réussir.
+- Je finis à cinq heures. = I finish at five.
+- Ils choisissent un film. = They are choosing a film.
+# Verbs in -re
+je vends, tu vends, il vend, nous vendons, vous vendez, ils vendent. So do attendre, entendre, perdre, répondre.
+- J'attends le train. = I'm waiting for the train.
+# Dormir, partir, sortir
+They lose a letter in the singular: je dors, tu dors, il dort, nous dormons, vous dormez, ils dorment.
+- Le train part à huit heures. = The train leaves at eight.
+# Ouvrir, offrir
+They take the endings of -er: j'ouvre, tu ouvres, il ouvre.
+# Lire, écrire
+je lis, nous lisons, ils lisent; j'écris, nous écrivons, ils écrivent
+? Je ___ à cinq heures. (finir) | finis | finit | fine | Finir: je finis.
+? Nous ___ le travail. (finir) | finissons | finons | finissent | With "nous" there is -iss-: finissons.
+? Ils ___ un film. (choisir) | choisissent | choisent | choisit | In the plural there is -iss-: choisissent.
+? Il ___ sa voiture. (vendre) | vend | vends | vendt | Il has no ending: vend.
+? J'___ le bus. (attendre) | attends | attend | attende | Je takes -s: j'attends.
+? Vous ___ la musique ? (entendre) | entendez | entendons | entendent | Vous takes -ez: entendez.
+? Le bébé ___. (dormir) | dort | dorme | dors | Dormir: il dort.
+? Nous ___ bien ici. (dormir) | dormons | dorons | dormissons | "Dormir" has no -iss-: dormons.
+? Le train ___ à midi. (partir) | part | parte | partit | Partir: il part.
+? Je ___ ce soir. (sortir) | sors | sort | sortis | Sortir: je sors.
+? Tu ___ la fenêtre ? (ouvrir) | ouvres | ouvris | ouvrez | "Ouvrir" takes the endings of -er: tu ouvres.
+? Elle ___ un livre. (lire) | lit | lis | lise | Lire: elle lit.
+? Nous ___ une lettre. (écrire) | écrivons | écrions | écrivez | Écrire: nous écrivons.
+? Ils ne ___ pas. (répondre) | répondent | répond | réponsent | They take -ent: répondent.
+? Tu ___ toujours tes clés ! (perdre) | perds | perd | perdes | Tu takes -s: perds.
+? Vous ___ la rouge ou la bleue ? (choisir) | choisissez | choisez | choisissent | With "vous" there is -iss-: choisissez.
+? Mes parents ___ demain. (partir) | partent | partissent | part | "Partir" has no -iss-: partent.
+? Le magasin ___ à neuf heures. (ouvrir) | ouvre | ouvrit | ouvres | "Ouvrir" takes the endings of -er: il ouvre.
+? Les enfants ___ vite. (grandir) | grandissent | grandent | grandit | In the plural there is -iss-: grandissent.
+? Je ___ le journal. (lire) | lis | lit | lire | Lire: je lis.
+
+## places | À Paris, en France, chez moi | In, at and to
+# À becomes "au" and "aux"
+"À" and "le" melt into "au", "à" and "les" into "aux". "À la" and "à l'" stay.
+- Je vais au marché. = I'm going to the market.
+- Elle est à la plage. = She is at the beach.
+- Ils sont à l'école. = They are at school.
+# De becomes "du" and "des"
+- Je viens du bureau. = I'm coming from the office.
+- près de la gare = near the station
+# Towns and countries
+Towns take "à". Countries in -e are feminine and take "en", also those with a vowel. The others take "au", or "aux" in the plural.
+- à Paris, en France = in Paris, in France
+- au Canada, aux États-Unis = in Canada, in the United States
+# Chez
+To somebody's home, a doctor or a shopkeeper: "chez".
+- Je suis chez moi. = I'm at home.
+- Elle va chez le médecin. = She is going to the doctor.
+? J'habite ___ Paris. | à | en | au | Towns take "à".
+? J'habite ___ France. | en | à | au | Countries in -e take "en".
+? Il travaille ___ Canada. | au | en | à | "Canada" is masculine: au Canada.
+? Elle habite ___ États-Unis. | aux | en | au | "Les États-Unis" is plural: aux États-Unis.
+? Je vais ___ marché. | au | à le | à la | "À" and "le" melt into "au".
+? Les enfants sont ___ école. | à l' | au | à la | Before a vowel: à l'école.
+? On va ___ plage ? | à la | au | à | "Plage" is feminine: à la plage.
+? Je vais ___ dentiste. | chez le | au | à la | To a person: chez le dentiste.
+? Je suis ___ moi. | chez | à | en | At home: chez moi.
+? Je viens ___ bureau. | du | de le | de la | "De" and "le" melt into "du".
+? L'hôtel est près ___ gare. | de la | du | à la | "Près de", and "gare" is feminine: près de la gare.
+? Il parle ___ enfants. | aux | à les | au | "À" and "les" melt into "aux".
+? Nous allons ___ Italie. | en | à l' | au | A country with a vowel: en Italie.
+? Tu viens ___ Londres ? | de | du | à la | A town takes no article: de Londres.
+? Elle est ___ restaurant. | au | à la | en | "Restaurant" is masculine: au restaurant.
+? C'est la voiture ___ voisins. | des | de les | du | "De" and "les" melt into "des".
+? Je dîne ___ mes parents. | chez | à | en | At somebody's home: chez mes parents.
+? Il est ___ hôpital. | à l' | au | à la | Before a silent h: à l'hôpital.
+? Ils partent ___ Japon. | au | en | à | "Japon" is masculine: au Japon.
+? Le livre est ___ la table. | sur | dans | chez | "On" is "sur": sur la table.

@@ -1,0 +1,270 @@
+{
+  "id": "places",
+  "title": "À Paris, en France, chez moi",
+  "subtitle": "In, at and to",
+  "level": "a1",
+  "sections": [
+    {
+      "heading": "À becomes \"au\" and \"aux\"",
+      "body": "\"À\" and \"le\" melt into \"au\", \"à\" and \"les\" into \"aux\". \"À la\" and \"à l'\" stay.",
+      "examples": [
+        {
+          "target": "Je vais au marché.",
+          "known": "I'm going to the market."
+        },
+        {
+          "target": "Elle est à la plage.",
+          "known": "She is at the beach."
+        },
+        {
+          "target": "Ils sont à l'école.",
+          "known": "They are at school."
+        }
+      ]
+    },
+    {
+      "heading": "De becomes \"du\" and \"des\"",
+      "body": "",
+      "examples": [
+        {
+          "target": "Je viens du bureau.",
+          "known": "I'm coming from the office."
+        },
+        {
+          "target": "près de la gare",
+          "known": "near the station"
+        }
+      ]
+    },
+    {
+      "heading": "Towns and countries",
+      "body": "Towns take \"à\". Countries in -e are feminine and take \"en\", also those with a vowel. The others take \"au\", or \"aux\" in the plural.",
+      "examples": [
+        {
+          "target": "à Paris, en France",
+          "known": "in Paris, in France"
+        },
+        {
+          "target": "au Canada, aux États-Unis",
+          "known": "in Canada, in the United States"
+        }
+      ]
+    },
+    {
+      "heading": "Chez",
+      "body": "To somebody's home, a doctor or a shopkeeper: \"chez\".",
+      "examples": [
+        {
+          "target": "Je suis chez moi.",
+          "known": "I'm at home."
+        },
+        {
+          "target": "Elle va chez le médecin.",
+          "known": "She is going to the doctor."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "J'habite ___ Paris.",
+      "options": [
+        "en",
+        "à",
+        "au"
+      ],
+      "correct_index": 1,
+      "explanation": "Towns take \"à\"."
+    },
+    {
+      "prompt": "J'habite ___ France.",
+      "options": [
+        "en",
+        "au",
+        "à"
+      ],
+      "correct_index": 0,
+      "explanation": "Countries in -e take \"en\"."
+    },
+    {
+      "prompt": "Il travaille ___ Canada.",
+      "options": [
+        "à",
+        "en",
+        "au"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Canada\" is masculine: au Canada."
+    },
+    {
+      "prompt": "Elle habite ___ États-Unis.",
+      "options": [
+        "aux",
+        "au",
+        "en"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Les États-Unis\" is plural: aux États-Unis."
+    },
+    {
+      "prompt": "Je vais ___ marché.",
+      "options": [
+        "à le",
+        "à la",
+        "au"
+      ],
+      "correct_index": 2,
+      "explanation": "\"À\" and \"le\" melt into \"au\"."
+    },
+    {
+      "prompt": "Les enfants sont ___ école.",
+      "options": [
+        "à l'",
+        "au",
+        "à la"
+      ],
+      "correct_index": 0,
+      "explanation": "Before a vowel: à l'école."
+    },
+    {
+      "prompt": "On va ___ plage ?",
+      "options": [
+        "à",
+        "au",
+        "à la"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Plage\" is feminine: à la plage."
+    },
+    {
+      "prompt": "Je vais ___ dentiste.",
+      "options": [
+        "à la",
+        "chez le",
+        "au"
+      ],
+      "correct_index": 1,
+      "explanation": "To a person: chez le dentiste."
+    },
+    {
+      "prompt": "Je suis ___ moi.",
+      "options": [
+        "chez",
+        "en",
+        "à"
+      ],
+      "correct_index": 0,
+      "explanation": "At home: chez moi."
+    },
+    {
+      "prompt": "Je viens ___ bureau.",
+      "options": [
+        "de la",
+        "de le",
+        "du"
+      ],
+      "correct_index": 2,
+      "explanation": "\"De\" and \"le\" melt into \"du\"."
+    },
+    {
+      "prompt": "L'hôtel est près ___ gare.",
+      "options": [
+        "du",
+        "de la",
+        "à la"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Près de\", and \"gare\" is feminine: près de la gare."
+    },
+    {
+      "prompt": "Il parle ___ enfants.",
+      "options": [
+        "à les",
+        "au",
+        "aux"
+      ],
+      "correct_index": 2,
+      "explanation": "\"À\" and \"les\" melt into \"aux\"."
+    },
+    {
+      "prompt": "Nous allons ___ Italie.",
+      "options": [
+        "en",
+        "au",
+        "à l'"
+      ],
+      "correct_index": 0,
+      "explanation": "A country with a vowel: en Italie."
+    },
+    {
+      "prompt": "Tu viens ___ Londres ?",
+      "options": [
+        "de",
+        "à la",
+        "du"
+      ],
+      "correct_index": 0,
+      "explanation": "A town takes no article: de Londres."
+    },
+    {
+      "prompt": "Elle est ___ restaurant.",
+      "options": [
+        "au",
+        "en",
+        "à la"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Restaurant\" is masculine: au restaurant."
+    },
+    {
+      "prompt": "C'est la voiture ___ voisins.",
+      "options": [
+        "des",
+        "de les",
+        "du"
+      ],
+      "correct_index": 0,
+      "explanation": "\"De\" and \"les\" melt into \"des\"."
+    },
+    {
+      "prompt": "Je dîne ___ mes parents.",
+      "options": [
+        "chez",
+        "en",
+        "à"
+      ],
+      "correct_index": 0,
+      "explanation": "At somebody's home: chez mes parents."
+    },
+    {
+      "prompt": "Il est ___ hôpital.",
+      "options": [
+        "au",
+        "à la",
+        "à l'"
+      ],
+      "correct_index": 2,
+      "explanation": "Before a silent h: à l'hôpital."
+    },
+    {
+      "prompt": "Ils partent ___ Japon.",
+      "options": [
+        "au",
+        "à",
+        "en"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Japon\" is masculine: au Japon."
+    },
+    {
+      "prompt": "Le livre est ___ la table.",
+      "options": [
+        "dans",
+        "chez",
+        "sur"
+      ],
+      "correct_index": 2,
+      "explanation": "\"On\" is \"sur\": sur la table."
+    }
+  ]
+}

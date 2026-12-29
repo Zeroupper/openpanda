@@ -1,6 +1,6 @@
 import { differences } from "../src/core/task";
 import { checkAnswer } from "../src/core/check-answer";
-import { danish, english, german, hungarian } from "../src/languages";
+import { danish, english, french, german, hungarian } from "../src/languages";
 
 const hu = (input: string, ...solutions: string[]) => checkAnswer(input, solutions, hungarian);
 const en = (input: string, ...solutions: string[]) => checkAnswer(input, solutions, english);
@@ -58,6 +58,15 @@ test("German: without ß and umlauts on the keyboard", () => {
   expect(de("die Tuer", "die Tür")).toBe("correct");
   expect(de("das Tuer", "die Tür")).toBe("almost");
   expect(de("neu", "neu")).toBe("correct");
+});
+
+test("French: apostrophes, œ and articles", () => {
+  const fr = (input: string, ...solutions: string[]) => checkAnswer(input, solutions, french);
+  expect(fr("l’ eau", "l'eau")).toBe("correct");
+  expect(fr("la soeur", "la sœur")).toBe("correct");
+  expect(fr("sœur", "la sœur")).toBe("correct");
+  expect(fr("le maison", "la maison")).toBe("almost");
+  expect(fr("ecole", "l'école")).toBe("almost");
 });
 
 test("one slip is almost right, unless it makes another word", () => {

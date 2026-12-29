@@ -1,0 +1,266 @@
+{
+  "id": "questions",
+  "title": "Où, quand, est-ce que",
+  "subtitle": "Asking questions",
+  "level": "a1",
+  "sections": [
+    {
+      "heading": "Yes or no",
+      "body": "The easy way: say the sentence and let your voice go up. Or put \"est-ce que\" in front.\nMore formal is to turn the verb around: \"Parlez-vous anglais ?\"",
+      "examples": [
+        {
+          "target": "Tu parles anglais ?",
+          "known": "Do you speak English?"
+        },
+        {
+          "target": "Est-ce que tu parles anglais ?",
+          "known": "Do you speak English?"
+        }
+      ]
+    },
+    {
+      "heading": "Question words",
+      "body": "qui (who), où (where), quand (when), comment (how), pourquoi (why), combien (how much)",
+      "examples": [
+        {
+          "target": "Où est-ce que tu habites ?",
+          "known": "Where do you live?"
+        },
+        {
+          "target": "Comment vas-tu ?",
+          "known": "How are you?"
+        }
+      ]
+    },
+    {
+      "heading": "What",
+      "body": "\"Qu'est-ce que\" before the verb and its person, \"quoi\" at the end.",
+      "examples": [
+        {
+          "target": "Qu'est-ce que tu fais ?",
+          "known": "What are you doing?"
+        },
+        {
+          "target": "Tu fais quoi ?",
+          "known": "What are you doing?"
+        }
+      ]
+    },
+    {
+      "heading": "Quel changes",
+      "body": "Before a noun: quel, quelle, quels, quelles.",
+      "examples": [
+        {
+          "target": "Quelle heure est-il ?",
+          "known": "What time is it?"
+        },
+        {
+          "target": "Tu as quel âge ?",
+          "known": "How old are you?"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "___ est-ce que tu habites ? – À Paris.",
+      "options": [
+        "Quand",
+        "Où",
+        "Qui"
+      ],
+      "correct_index": 1,
+      "explanation": "The answer is a place: où."
+    },
+    {
+      "prompt": "___ est cette femme ? – C'est ma tante.",
+      "options": [
+        "Où",
+        "Qui",
+        "Quand"
+      ],
+      "correct_index": 1,
+      "explanation": "The answer is a person: qui."
+    },
+    {
+      "prompt": "___ part le train ? – À neuf heures.",
+      "options": [
+        "Qui",
+        "Où",
+        "Quand"
+      ],
+      "correct_index": 2,
+      "explanation": "The answer is a time: quand."
+    },
+    {
+      "prompt": "___ tu t'appelles ? – Marie.",
+      "options": [
+        "Comment",
+        "Quoi",
+        "Qui"
+      ],
+      "correct_index": 0,
+      "explanation": "French asks \"how\": comment tu t'appelles ?"
+    },
+    {
+      "prompt": "___ tu ne manges pas ? – Parce que je n'ai pas faim.",
+      "options": [
+        "Quand",
+        "Comment",
+        "Pourquoi"
+      ],
+      "correct_index": 2,
+      "explanation": "The answer is a reason: pourquoi."
+    },
+    {
+      "prompt": "___ coûte ce sac ?",
+      "options": [
+        "Combien",
+        "Quoi",
+        "Quel"
+      ],
+      "correct_index": 0,
+      "explanation": "A price: combien."
+    },
+    {
+      "prompt": "___ tu parles français ?",
+      "options": [
+        "Qu'est-ce que",
+        "Quel",
+        "Est-ce que"
+      ],
+      "correct_index": 2,
+      "explanation": "A question with yes or no: est-ce que."
+    },
+    {
+      "prompt": "___ tu fais ce soir ? (what)",
+      "options": [
+        "Est-ce que",
+        "Qu'est-ce que",
+        "Quoi"
+      ],
+      "correct_index": 1,
+      "explanation": "\"What\" in front is \"qu'est-ce que\"."
+    },
+    {
+      "prompt": "Tu fais ___ ce soir ? (what)",
+      "options": [
+        "que",
+        "quoi",
+        "est-ce que"
+      ],
+      "correct_index": 1,
+      "explanation": "After the verb \"what\" is \"quoi\"."
+    },
+    {
+      "prompt": "___ heure est-il ?",
+      "options": [
+        "Quels",
+        "Quel",
+        "Quelle"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Heure\" is feminine: quelle heure."
+    },
+    {
+      "prompt": "Tu as ___ âge ?",
+      "options": [
+        "quels",
+        "quel",
+        "quelle"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Âge\" is masculine: quel âge."
+    },
+    {
+      "prompt": "___ livres est-ce que tu préfères ?",
+      "options": [
+        "Quel",
+        "Quelles",
+        "Quels"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Livres\" is masculine plural: quels livres."
+    },
+    {
+      "prompt": "___ allez-vous ? – Bien, merci.",
+      "options": [
+        "Comment",
+        "Quand",
+        "Où"
+      ],
+      "correct_index": 0,
+      "explanation": "\"How are you?\" is \"comment allez-vous ?\"."
+    },
+    {
+      "prompt": "Combien ___ enfants avez-vous ?",
+      "options": [
+        "des",
+        "les",
+        "d'"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Combien\" takes \"de\", here \"d'\"."
+    },
+    {
+      "prompt": "Tu viens avec ___ ? – Avec Paul.",
+      "options": [
+        "quoi",
+        "où",
+        "qui"
+      ],
+      "correct_index": 2,
+      "explanation": "The answer is a person: avec qui."
+    },
+    {
+      "prompt": "D'___ venez-vous ? – De Lyon.",
+      "options": [
+        "quand",
+        "qui",
+        "où"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Where from\" is \"d'où\"."
+    },
+    {
+      "prompt": "___ est la gare, s'il vous plaît ?",
+      "options": [
+        "Où",
+        "Ou",
+        "Qui"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Where\" has an accent: où. \"Ou\" means \"or\"."
+    },
+    {
+      "prompt": "Tu veux du thé ___ du café ?",
+      "options": [
+        "qui",
+        "où",
+        "ou"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Or\" has no accent: ou."
+    },
+    {
+      "prompt": "Parlez-___ anglais ?",
+      "options": [
+        "vous",
+        "tu",
+        "est"
+      ],
+      "correct_index": 0,
+      "explanation": "In this formal question the person follows the verb: parlez-vous."
+    },
+    {
+      "prompt": "___ chaussures sont à toi ?",
+      "options": [
+        "Quels",
+        "Quelle",
+        "Quelles"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Chaussures\" is feminine plural: quelles chaussures."
+    }
+  ]
+}

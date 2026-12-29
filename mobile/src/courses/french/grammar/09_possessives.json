@@ -1,0 +1,266 @@
+{
+  "id": "possessives",
+  "title": "Mon, ma, mes",
+  "subtitle": "My, your, his",
+  "level": "a1",
+  "sections": [
+    {
+      "heading": "They agree with the thing",
+      "body": "\"My\" is \"mon\" with a masculine noun, \"ma\" with a feminine one and \"mes\" in the plural.",
+      "examples": [
+        {
+          "target": "mon frère, ma sœur, mes parents",
+          "known": "my brother, my sister, my parents"
+        },
+        {
+          "target": "ton frère, ta sœur, tes parents",
+          "known": "your brother, your sister, your parents"
+        }
+      ]
+    },
+    {
+      "heading": "His or her?",
+      "body": "\"Son, sa, ses\" don't tell. They look at the thing, not at the owner.",
+      "examples": [
+        {
+          "target": "Paul et sa voiture",
+          "known": "Paul and his car"
+        },
+        {
+          "target": "Marie et son vélo",
+          "known": "Marie and her bike"
+        }
+      ]
+    },
+    {
+      "heading": "Our, your, their",
+      "body": "Here the gender does not matter: notre, nos; votre, vos; leur, leurs. \"Votre\" is also the polite \"your\".",
+      "examples": [
+        {
+          "target": "notre maison, nos enfants",
+          "known": "our house, our children"
+        },
+        {
+          "target": "leur voiture",
+          "known": "their car"
+        }
+      ]
+    },
+    {
+      "heading": "Mon before a vowel",
+      "body": "Before a vowel it is \"mon, ton, son\", also with a feminine noun.",
+      "examples": [
+        {
+          "target": "mon amie",
+          "known": "my friend (a woman)"
+        },
+        {
+          "target": "son école",
+          "known": "his school, her school"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "C'est ___ livre. (my)",
+      "options": [
+        "mes",
+        "mon",
+        "ma"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Livre\" is masculine: mon livre."
+    },
+    {
+      "prompt": "___ maison est petite. (my)",
+      "options": [
+        "Ma",
+        "Mes",
+        "Mon"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Maison\" is feminine: ma maison."
+    },
+    {
+      "prompt": "___ parents habitent à Nice. (my)",
+      "options": [
+        "Ma",
+        "Mon",
+        "Mes"
+      ],
+      "correct_index": 2,
+      "explanation": "Plural: mes parents."
+    },
+    {
+      "prompt": "Comment s'appelle ___ sœur ? (your)",
+      "options": [
+        "tes",
+        "ton",
+        "ta"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Sœur\" is feminine: ta sœur."
+    },
+    {
+      "prompt": "Où est ___ frère ? (your)",
+      "options": [
+        "ton",
+        "tes",
+        "ta"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Frère\" is masculine: ton frère."
+    },
+    {
+      "prompt": "Marie cherche ___ chien. (her)",
+      "options": [
+        "leur",
+        "son",
+        "sa"
+      ],
+      "correct_index": 1,
+      "explanation": "It agrees with \"chien\", not with Marie: son chien."
+    },
+    {
+      "prompt": "Paul cherche ___ clé. (his)",
+      "options": [
+        "sa",
+        "son",
+        "ses"
+      ],
+      "correct_index": 0,
+      "explanation": "It agrees with \"clé\", not with Paul: sa clé."
+    },
+    {
+      "prompt": "___ amie s'appelle Léa. (my)",
+      "options": [
+        "Mon",
+        "Mes",
+        "Ma"
+      ],
+      "correct_index": 0,
+      "explanation": "Before a vowel it is \"mon\", also with a feminine noun."
+    },
+    {
+      "prompt": "Voici ___ école. (her)",
+      "options": [
+        "sa",
+        "ses",
+        "son"
+      ],
+      "correct_index": 2,
+      "explanation": "Before a vowel it is \"son\": son école."
+    },
+    {
+      "prompt": "___ enfants sont à l'école. (our)",
+      "options": [
+        "Nos",
+        "Vos",
+        "Notre"
+      ],
+      "correct_index": 0,
+      "explanation": "Plural: nos enfants."
+    },
+    {
+      "prompt": "___ voiture est vieille. (our)",
+      "options": [
+        "Notre",
+        "Nos",
+        "Leur"
+      ],
+      "correct_index": 0,
+      "explanation": "One car: notre voiture."
+    },
+    {
+      "prompt": "Madame, c'est ___ sac ? (your)",
+      "options": [
+        "votre",
+        "ton",
+        "vos"
+      ],
+      "correct_index": 0,
+      "explanation": "The polite \"your\" is \"votre\"."
+    },
+    {
+      "prompt": "Paul et Julie vendent ___ maison. (their)",
+      "options": [
+        "leur",
+        "sa",
+        "leurs"
+      ],
+      "correct_index": 0,
+      "explanation": "Two owners, one house: leur maison."
+    },
+    {
+      "prompt": "Ils aiment ___ enfants. (their)",
+      "options": [
+        "ses",
+        "leur",
+        "leurs"
+      ],
+      "correct_index": 2,
+      "explanation": "Two owners, several children: leurs enfants."
+    },
+    {
+      "prompt": "Où sont ___ lunettes ? (your, one friend)",
+      "options": [
+        "tes",
+        "ton",
+        "ta"
+      ],
+      "correct_index": 0,
+      "explanation": "Plural: tes lunettes."
+    },
+    {
+      "prompt": "___ mère est professeur. (his)",
+      "options": [
+        "Ses",
+        "Son",
+        "Sa"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Mère\" is feminine: sa mère."
+    },
+    {
+      "prompt": "J'aime ___ travail. (my)",
+      "options": [
+        "mes",
+        "ma",
+        "mon"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Travail\" is masculine: mon travail."
+    },
+    {
+      "prompt": "Les enfants, où sont ___ chaussures ? (your)",
+      "options": [
+        "vos",
+        "tes",
+        "votre"
+      ],
+      "correct_index": 0,
+      "explanation": "To several people, and plural: vos chaussures."
+    },
+    {
+      "prompt": "___ adresse, s'il vous plaît ? (your)",
+      "options": [
+        "Votre",
+        "Vos",
+        "Ta"
+      ],
+      "correct_index": 0,
+      "explanation": "The polite \"your\" is \"votre\"."
+    },
+    {
+      "prompt": "Elle parle avec ___ amis. (her)",
+      "options": [
+        "ses",
+        "leurs",
+        "son"
+      ],
+      "correct_index": 0,
+      "explanation": "Plural, one owner: ses amis."
+    }
+  ]
+}

@@ -1,0 +1,282 @@
+{
+  "id": "quantities",
+  "title": "Un peu de, trop de",
+  "subtitle": "How much of it",
+  "level": "a2",
+  "sections": [
+    {
+      "heading": "Quantity + de",
+      "body": "After a word for how much, there is only \"de\" or \"d'\", never \"du\" or \"des\".",
+      "examples": [
+        {
+          "target": "beaucoup de travail",
+          "known": "a lot of work"
+        },
+        {
+          "target": "un peu de sucre",
+          "known": "a little sugar"
+        },
+        {
+          "target": "trop de sel",
+          "known": "too much salt"
+        },
+        {
+          "target": "assez d'argent",
+          "known": "enough money"
+        },
+        {
+          "target": "combien de temps",
+          "known": "how much time"
+        }
+      ]
+    },
+    {
+      "heading": "Weights and containers",
+      "body": "",
+      "examples": [
+        {
+          "target": "un kilo de pommes",
+          "known": "a kilo of apples"
+        },
+        {
+          "target": "un verre d'eau",
+          "known": "a glass of water"
+        },
+        {
+          "target": "une bouteille de vin",
+          "known": "a bottle of wine"
+        }
+      ]
+    },
+    {
+      "heading": "Words without \"de\"",
+      "body": "quelques (a few), plusieurs (several), chaque (each)",
+      "examples": [
+        {
+          "target": "quelques amis",
+          "known": "a few friends"
+        },
+        {
+          "target": "chaque jour",
+          "known": "every day"
+        }
+      ]
+    },
+    {
+      "heading": "Tout",
+      "body": "Before \"the\" it agrees: tout le, toute la, tous les, toutes les.",
+      "examples": [
+        {
+          "target": "tous les jours",
+          "known": "every day"
+        },
+        {
+          "target": "toute la nuit",
+          "known": "all night"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "Il y a beaucoup ___ voitures.",
+      "options": [
+        "les",
+        "des",
+        "de"
+      ],
+      "correct_index": 2,
+      "explanation": "After \"beaucoup\" only \"de\"."
+    },
+    {
+      "prompt": "Je voudrais un peu ___ lait.",
+      "options": [
+        "du",
+        "le",
+        "de"
+      ],
+      "correct_index": 2,
+      "explanation": "After \"un peu\" only \"de\"."
+    },
+    {
+      "prompt": "Il a trop ___ travail.",
+      "options": [
+        "de",
+        "du",
+        "des"
+      ],
+      "correct_index": 0,
+      "explanation": "After \"trop\" only \"de\"."
+    },
+    {
+      "prompt": "Tu as assez ___ argent ?",
+      "options": [
+        "l'",
+        "de l'",
+        "d'"
+      ],
+      "correct_index": 2,
+      "explanation": "After \"assez\" only \"de\", here \"d'\"."
+    },
+    {
+      "prompt": "Combien ___ frères as-tu ?",
+      "options": [
+        "les",
+        "des",
+        "de"
+      ],
+      "correct_index": 2,
+      "explanation": "After \"combien\" only \"de\"."
+    },
+    {
+      "prompt": "un kilo ___ tomates",
+      "options": [
+        "des",
+        "les",
+        "de"
+      ],
+      "correct_index": 2,
+      "explanation": "After a weight only \"de\"."
+    },
+    {
+      "prompt": "un verre ___ eau",
+      "options": [
+        "l'",
+        "de l'",
+        "d'"
+      ],
+      "correct_index": 2,
+      "explanation": "After a container only \"de\", here \"d'\"."
+    },
+    {
+      "prompt": "Elle a ___ amis à Paris. (a few)",
+      "options": [
+        "chaque",
+        "quelque",
+        "quelques"
+      ],
+      "correct_index": 2,
+      "explanation": "\"A few\" is \"quelques\", with an -s."
+    },
+    {
+      "prompt": "___ jour, je prends le bus. (every)",
+      "options": [
+        "Chaque",
+        "Tous",
+        "Tout"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Every\" with one day is \"chaque jour\"."
+    },
+    {
+      "prompt": "___ les jours, je prends le bus.",
+      "options": [
+        "Tout",
+        "Tous",
+        "Toutes"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Jours\" is masculine plural: tous les jours."
+    },
+    {
+      "prompt": "Il a plu ___ la nuit.",
+      "options": [
+        "toute",
+        "tous",
+        "tout"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Nuit\" is feminine: toute la nuit."
+    },
+    {
+      "prompt": "J'ai lu ___ le livre.",
+      "options": [
+        "tous",
+        "tout",
+        "toute"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Livre\" is masculine: tout le livre."
+    },
+    {
+      "prompt": "___ les filles sont là.",
+      "options": [
+        "Toute",
+        "Tous",
+        "Toutes"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Filles\" is feminine plural: toutes les filles."
+    },
+    {
+      "prompt": "J'ai lu ce livre ___ fois. (several)",
+      "options": [
+        "plusieurs",
+        "quelque",
+        "chaque"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Several\" is \"plusieurs\". It never changes."
+    },
+    {
+      "prompt": "Je mange ___ fromage. (some)",
+      "options": [
+        "beaucoup",
+        "de",
+        "du"
+      ],
+      "correct_index": 2,
+      "explanation": "Without a word for how much, \"some\" is \"du\"."
+    },
+    {
+      "prompt": "une bouteille ___ vin",
+      "options": [
+        "en",
+        "de",
+        "du"
+      ],
+      "correct_index": 1,
+      "explanation": "After a container only \"de\"."
+    },
+    {
+      "prompt": "Je n'ai pas assez ___ temps.",
+      "options": [
+        "du",
+        "de",
+        "le"
+      ],
+      "correct_index": 1,
+      "explanation": "After \"assez\" only \"de\"."
+    },
+    {
+      "prompt": "Chaque ___ a un livre.",
+      "options": [
+        "les élèves",
+        "élèves",
+        "élève"
+      ],
+      "correct_index": 2,
+      "explanation": "After \"chaque\" comes one: chaque élève."
+    },
+    {
+      "prompt": "Il reste ___ gâteau. (a little)",
+      "options": [
+        "un peu de",
+        "une peu de",
+        "un peu"
+      ],
+      "correct_index": 0,
+      "explanation": "\"A little\" is \"un peu de\"."
+    },
+    {
+      "prompt": "Il y a ___ monde ici ! (too many people)",
+      "options": [
+        "trop de",
+        "très de",
+        "trop du"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Too many\" is \"trop de\"."
+    }
+  ]
+}

@@ -1,0 +1,563 @@
+## modals | Je peux, je veux, je dois | Can, want, must
+# Pouvoir: can, may
+je peux, tu peux, il peut, nous pouvons, vous pouvez, ils peuvent
+- Je peux entrer ? = May I come in?
+# Vouloir: to want
+je veux, tu veux, il veut, nous voulons, vous voulez, ils veulent
+- Tu veux un café ? = Do you want a coffee?
+- Je voudrais un thé. = I'd like a tea.
+# Devoir: must, to have to
+je dois, tu dois, il doit, nous devons, vous devez, ils doivent
+- Je dois travailler. = I have to work.
+# The next verb stays in the infinitive
+- Je ne peux pas venir. = I can't come.
+# Can you swim?
+A skill you learned takes "savoir", not "pouvoir".
+- Je sais nager. = I can swim.
+# Il faut
+"You have to", for everybody. It never changes.
+- Il faut manger. = You have to eat.
+? Je ___ entrer ? (pouvoir) | peux | peut | peus | Pouvoir: je peux.
+? Tu ___ venir demain ? (pouvoir) | peux | peut | pouvez | Pouvoir: tu peux.
+? Marc ne ___ pas sortir. (pouvoir) | peut | peux | peuvent | Pouvoir: il peut.
+? Nous ___ manger ici. (pouvoir) | pouvons | peuvons | pouvez | Pouvoir: nous pouvons.
+? Ils ne ___ pas dormir. (pouvoir) | peuvent | pouvent | peut | Pouvoir: ils peuvent.
+? Je ___ apprendre le français. (vouloir) | veux | veut | voux | Vouloir: je veux.
+? Vous ___ une glace ? (vouloir) | voulez | veulez | veulent | Vouloir: vous voulez.
+? Elles ___ acheter une maison. (vouloir) | veulent | voulent | veut | Vouloir: elles veulent.
+? Je ___ étudier. (devoir) | dois | doit | devois | Devoir: je dois.
+? Nous ___ partir tôt. (devoir) | devons | doivons | devez | Devoir: nous devons.
+? Les enfants ___ aller au lit. (devoir) | doivent | devent | doit | Devoir: ils doivent.
+? Je dois ___ le médecin. | appeler | appelle | appelé | After "je dois" the verb stays in the infinitive.
+? Tu veux ___ avec moi ? | venir | viens | venu | After "tu veux" the verb stays in the infinitive.
+? Ma fille ___ nager, elle a appris à l'école. (can) | sait | peut | veut | A skill you learned takes "savoir": elle sait nager.
+? Je ne ___ pas conduire, je n'ai jamais appris. (can) | sais | peux | dois | A skill you learned takes "savoir": je ne sais pas.
+? Il est tard, je ___ rentrer. (I must) | dois | veux | sais | "Must" is "devoir": je dois.
+? ___ manger pour vivre. (you have to) | Il faut | Il doit | On veut | "You have to", for everybody, is "il faut".
+? Pardon, je ___ ouvrir la fenêtre ? (may I) | peux | dois | sais | "May I" is "je peux".
+? Vous ___ parler plus lentement ? (pouvoir) | pouvez | peuvez | peuvent | Pouvoir: vous pouvez.
+? Paul ___ partir, mais il reste. (he wants) | veut | veux | doit | Vouloir: il veut.
+
+## reflexive | Je me lève | Verbs with "myself"
+# The extra word
+me, te, se, nous, vous, se. It says that you do it to yourself, and it goes in front of the verb.
+- Je me lève à sept heures. = I get up at seven.
+- Comment tu t'appelles ? = What's your name?
+- Il se lave. = He washes himself.
+Before a vowel: m', t', s'.
+# Everyday verbs
+se lever (get up), se réveiller (wake up), s'habiller (get dressed), s'asseoir (sit down), se coucher (go to bed), s'endormir (fall asleep), se dépêcher (hurry)
+# With "not"
+"Ne" comes before the little word, "pas" after the verb.
+- Je ne me lève pas tôt. = I don't get up early.
+# After another verb
+The little word stays in front of its own verb and still agrees.
+- Je dois me lever. = I have to get up.
+# "The" hands, not "my" hands
+- Je me lave les mains. = I wash my hands.
+# Each other
+- On se voit demain. = We'll see each other tomorrow.
+? Je ___ lève à six heures. (se lever) | me | se | te | Je goes with "me".
+? Tu ___ réveilles tôt ? (se réveiller) | te | se | me | Tu goes with "te".
+? Ma sœur ___ appelle Hélène. (s'appeler) | s' | se | t' | Before a vowel "se" becomes "s'".
+? Nous ___ habillons. (s'habiller) | nous | se | vous | Nous goes with "nous".
+? Vous ___ levez à quelle heure ? (se lever) | vous | se | nous | Vous goes with "vous".
+? Les enfants ___ lavent. (se laver) | se | les | nous | They go with "se".
+? On ___ voit demain ? (each other) | se | nous | me | "On" goes with "se".
+? Je ne ___ pas tôt. (se coucher) | me couche | couche me | me coucher | The little word stands right before the verb.
+? Je dois ___ lever. (I) | me | se | le | It still agrees with "je": me lever.
+? Nous allons ___ promener. (we) | nous | se | vous | It still agrees with "nous": nous promener.
+? Il se lave ___ mains. | les | ses | des | With the body French says "the": les mains.
+? Tu ___ brosses les dents ? | te | se | tu | Tu goes with "te".
+? Dépêche-___ ! (you, one friend) | toi | te | tu | In a command "te" becomes "toi" and goes behind: dépêche-toi.
+? Asseyez-___, madame. | vous | nous | toi | The polite command: asseyez-vous.
+? Paul et Julie ___ marient samedi. (se marier) | se | les | leur | They go with "se": they marry each other.
+? Je ___ endors toujours tard. (s'endormir) | m' | me | s' | Before a vowel "me" becomes "m'".
+? Elle ne ___ souvient pas de moi. | se | s' | me | Elle goes with "se".
+? Tu ___ amuses bien ? (s'amuser) | t' | te | s' | Before a vowel "te" becomes "t'".
+? Je lave ___. (the car) | la voiture | me la voiture | se la voiture | You wash something else, so there is no "me".
+? Vous voulez ___ reposer ? | vous | se | nous | It still agrees with "vous": vous reposer.
+
+## going_to | Je vais partir, je viens de partir | About to, busy, just done
+# Going to
+"Aller" and the infinitive. In everyday French this is the usual way to talk about plans.
+- Je vais partir. = I'm going to leave.
+- Il va pleuvoir. = It's going to rain.
+# With "not"
+"Ne … pas" goes around "aller".
+- Je ne vais pas venir. = I'm not going to come.
+# Just now
+"Venir de" and the infinitive.
+- Je viens de manger. = I have just eaten.
+- Elle vient d'arriver. = She has just arrived.
+# Doing it right now
+Often the plain present is enough. To stress it: "être en train de".
+- Je suis en train de cuisiner. = I'm cooking right now.
+? Je ___ partir demain. (going to) | vais | viens | suis | "Going to" is "aller" and the infinitive: je vais partir.
+? Il va ___. (pleuvoir) | pleuvoir | pleut | plu | After "il va" the verb stays in the infinitive.
+? Nous ___ acheter une voiture. (going to) | allons | avons | venons | "Going to": nous allons acheter.
+? Je viens ___ manger. (just) | de | à | pour | "To have just done" is "venir de".
+? Elle ___ d'arriver. (she has just) | vient | va | est | "To have just done" is "venir de": elle vient d'arriver.
+? Je suis en train ___ cuisiner. | de | à | pour | "Right now" is "être en train de".
+? Je ne ___ venir. (not going to) | vais pas | pas vais | vais ne pas | "Ne … pas" goes around "aller": je ne vais pas venir.
+? Ils ___ se marier en juin. (going to) | vont | viennent | sont | "Going to": ils vont se marier.
+? Chut ! Le bébé est ___ de dormir. | en train | en cours | au train | "He's sleeping right now": il est en train de dormir.
+? Qu'est-ce que tu vas ___ ce soir ? | faire | fais | fait | After "tu vas" the verb stays in the infinitive.
+? Le train vient ___ partir. (just) | de | à | en | "It has just left": il vient de partir.
+? Attention, tu ___ tomber ! (going to) | vas | viens | es | "You are going to fall": tu vas tomber.
+? Vous ___ aimer ce film. (going to) | allez | venez | êtes | "Going to": vous allez aimer.
+? Je n'ai pas faim, je ___ de déjeuner. | viens | vais | suis | You have just eaten: je viens de déjeuner.
+? On ___ prendre le bus. (going to) | va | allons | vont | "On" has the verb of "he": on va prendre.
+? Qu'est-ce que tu ___ en train de faire ? | es | as | vas | It is "être en train de": tu es.
+? Regarde le ciel : il ___ neiger. | va | vient | est | It is about to happen: il va neiger.
+? Tu vas te ___ ? (reposer) | reposer | reposes | reposé | After "tu vas" the verb stays in the infinitive.
+? Mes parents ___ de m'appeler. (they have just) | viennent | vont | sont | "To have just done": ils viennent de.
+? Ne mange pas la tarte, elle ___ de sortir du four. | vient | va | est | It has just come out: elle vient de sortir.
+
+## this_that | Ce, cette, celui | This one, that one
+# This and that
+ce (masculine), cet (masculine before a vowel), cette (feminine), ces (plural). It means both "this" and "that".
+- ce livre, cet homme, cette maison = this book, this man, this house
+- ces enfants = these children
+# To tell them apart
+Add -ci for near and -là for far.
+- ce livre-ci, ce livre-là = this book, that book
+# Without the noun
+celui, celle, ceux, celles, always with something after it.
+- celui-ci, celui-là = this one, that one
+- la voiture de Paul et celle de Marie = Paul's car and Marie's
+- celui qui parle = the one who is speaking
+# Ça
+For something without a name: "ça", in writing also "cela".
+- Je voudrais ça. = I'd like that.
+- Ça marche ! = It works!
+? ___ livre est intéressant. | Ce | Cet | Cette | "Livre" is masculine: ce livre.
+? ___ maison est vieille. | Cette | Ce | Cet | "Maison" is feminine: cette maison.
+? ___ homme est mon oncle. | Cet | Ce | Cette | Masculine before a silent h: cet homme.
+? ___ enfants sont gentils. | Ces | Cet | Ses | "These" is "ces". "Ses" means "his" or "her".
+? ___ école est grande. | Cette | Cet | Ce | "École" is feminine: cette école.
+? ___ hôtel est cher. | Cet | Ce | Cette | Masculine before a silent h: cet hôtel.
+? ___ chaussures sont belles. | Ces | Cette | Cettes | The plural is always "ces".
+? Quel gâteau ? – ___-ci. | Celui | Celle | Ce | "Gâteau" is masculine: celui-ci.
+? Quelle robe ? – ___-là. | Celle | Celui | Cette | "Robe" is feminine: celle-là.
+? Ma voiture est rouge, ___ de Paul est bleue. | celle | cette | celui | "Voiture" is feminine: celle de Paul.
+? Mes livres et ___ de Julie | ceux | celles | ces | "Livres" is masculine plural: ceux de Julie.
+? Qu'est-ce que c'est, ___ ? | ça | ce | cette | For something without a name: ça.
+? ___ soir, je reste à la maison. | Ce | Cette | Cet | "This evening" is "ce soir".
+? ___ année, on va en Espagne. | Cette | Cet | Ce | "Année" is feminine: cette année.
+? ___ après-midi, je travaille. | Cet | Ces | Ce | Before a vowel: cet après-midi.
+? Je préfère cette veste-___. (near me) | ci | là | ça | Near is -ci, far is -là.
+? Quelles fleurs ? – ___ qui sont sur la table. | Celles | Ceux | Ces | "Fleurs" is feminine plural: celles.
+? ___ ne fait rien. | Ça | Ce | Celui | "It doesn't matter" is "ça ne fait rien".
+? ___ arbre a cent ans. | Cet | Ce | Cette | Masculine before a vowel: cet arbre.
+? Les gens ? ___ qui habitent ici sont gentils. | Ceux | Celles | Ces | The ones who live here, masculine plural: ceux qui.
+
+## quantities | Un peu de, trop de | How much of it
+# Quantity + de
+After a word for how much, there is only "de" or "d'", never "du" or "des".
+- beaucoup de travail = a lot of work
+- un peu de sucre = a little sugar
+- trop de sel = too much salt
+- assez d'argent = enough money
+- combien de temps = how much time
+# Weights and containers
+- un kilo de pommes = a kilo of apples
+- un verre d'eau = a glass of water
+- une bouteille de vin = a bottle of wine
+# Words without "de"
+quelques (a few), plusieurs (several), chaque (each)
+- quelques amis = a few friends
+- chaque jour = every day
+# Tout
+Before "the" it agrees: tout le, toute la, tous les, toutes les.
+- tous les jours = every day
+- toute la nuit = all night
+? Il y a beaucoup ___ voitures. | de | des | les | After "beaucoup" only "de".
+? Je voudrais un peu ___ lait. | de | du | le | After "un peu" only "de".
+? Il a trop ___ travail. | de | du | des | After "trop" only "de".
+? Tu as assez ___ argent ? | d' | de l' | l' | After "assez" only "de", here "d'".
+? Combien ___ frères as-tu ? | de | des | les | After "combien" only "de".
+? un kilo ___ tomates | de | des | les | After a weight only "de".
+? un verre ___ eau | d' | de l' | l' | After a container only "de", here "d'".
+? Elle a ___ amis à Paris. (a few) | quelques | quelque | chaque | "A few" is "quelques", with an -s.
+? ___ jour, je prends le bus. (every) | Chaque | Tout | Tous | "Every" with one day is "chaque jour".
+? ___ les jours, je prends le bus. | Tous | Tout | Toutes | "Jours" is masculine plural: tous les jours.
+? Il a plu ___ la nuit. | toute | tout | tous | "Nuit" is feminine: toute la nuit.
+? J'ai lu ___ le livre. | tout | toute | tous | "Livre" is masculine: tout le livre.
+? ___ les filles sont là. | Toutes | Tous | Toute | "Filles" is feminine plural: toutes les filles.
+? J'ai lu ce livre ___ fois. (several) | plusieurs | chaque | quelque | "Several" is "plusieurs". It never changes.
+? Je mange ___ fromage. (some) | du | de | beaucoup | Without a word for how much, "some" is "du".
+? une bouteille ___ vin | de | du | en | After a container only "de".
+? Je n'ai pas assez ___ temps. | de | du | le | After "assez" only "de".
+? Chaque ___ a un livre. | élève | élèves | les élèves | After "chaque" comes one: chaque élève.
+? Il reste ___ gâteau. (a little) | un peu de | un peu | une peu de | "A little" is "un peu de".
+? Il y a ___ monde ici ! (too many people) | trop de | trop du | très de | "Too many" is "trop de".
+
+## perfect | J'ai mangé | The past: what you did
+# How to make it
+The present of "avoir" and the participle. Verbs in -er get -é, most in -ir get -i, most in -re get -u.
+- parler – parlé, finir – fini, vendre – vendu = spoken, finished, sold
+- J'ai mangé une pomme. = I ate an apple.
+# Two meanings
+"J'ai mangé" is both "I ate" and "I have eaten". It is the normal past in spoken French.
+- Hier, on a regardé un film. = Yesterday we watched a film.
+# With "not"
+"Ne … pas" goes around "avoir".
+- Je n'ai pas compris. = I didn't understand.
+# Small words
+déjà (already), toujours, encore, bien and mal stand before the participle.
+- J'ai déjà mangé. = I have already eaten.
+? J'ai ___ une pomme. (manger) | mangé | manger | mange | Verbs in -er get -é: mangé.
+? Nous ___ regardé un film. | avons | sommes | avez | It takes the present of "avoir": nous avons.
+? Elle a ___ son travail. (finir) | fini | finie | finé | Verbs in -ir get -i: fini.
+? Ils ont ___ leur maison. (vendre) | vendu | vendé | vendi | Verbs in -re get -u: vendu.
+? Tu ___ parlé avec Paul ? | as | es | a | It takes the present of "avoir": tu as.
+? Je ___ compris. (not) | n'ai pas | ai ne pas | ne pas ai | "Ne … pas" goes around "avoir".
+? Vous ___ travaillé hier ? | avez | êtes | avons | It takes the present of "avoir": vous avez.
+? J'ai ___ le bus. (attendre) | attendu | attendi | attendé | Verbs in -re get -u: attendu.
+? On a ___ un restaurant. (choisir) | choisi | choisu | choisé | Verbs in -ir get -i: choisi.
+? J'ai ___ mangé. (already) | déjà | encore | jamais | "Already" stands before the participle: déjà mangé.
+? Hier, il ___ cuisiné. | a | est | va | It takes the present of "avoir": il a cuisiné.
+? Tu n'as pas ___ ? (dormir) | dormi | dormu | dormir | Verbs in -ir get -i: dormi.
+? Ils ___ joué au football. | ont | sont | vont | It takes the present of "avoir": ils ont joué.
+? Elle a ___ ses clés. (perdre) | perdu | perdé | perdi | Verbs in -re get -u: perdu.
+? Je n'ai ___ fumé. (never) | jamais | rien | personne | "Never" is "ne … jamais", around "avoir".
+? Qu'est-ce que tu as ___ ? (acheter) | acheté | achetée | acheter | Verbs in -er get -é: acheté.
+? J'ai ___ dormi, merci. (well) | bien | bon | bonne | "Well" stands before the participle: bien dormi.
+? Nous avons ___ à la question. (répondre) | répondu | répondi | répondé | Verbs in -re get -u: répondu.
+? Il n'a ___ dit. (nothing) | rien | pas | personne | "Nothing" also goes around "avoir": il n'a rien dit.
+? Hier soir, j'___ écouté la radio. | ai | étais | suis | It takes the present of "avoir": j'ai écouté.
+
+## perfect_etre | Je suis allé | The past with "être"
+# Coming and going
+A few verbs take "être" instead of "avoir": aller, venir, arriver, partir, entrer, sortir, monter, descendre, rentrer, retourner, rester, tomber, naître, mourir, devenir.
+- Je suis allé au cinéma. = I went to the cinema.
+- Il est parti. = He has left.
+# The participle agrees
+With "être" it behaves like an adjective: -e for a woman, -s for several.
+- Marie est arrivée. = Marie has arrived.
+- Ils sont venus. = They came.
+- Elles sont parties. = They (women) left.
+# Reflexive verbs too
+All of them take "être".
+- Je me suis levé tôt. = I got up early.
+- Elle s'est couchée. = She went to bed.
+# With an object: avoir
+"Sortir, monter, descendre, passer, rentrer" take "avoir" when you do it to something.
+- J'ai sorti le chien. = I took the dog out.
+? Je ___ allé au marché. | suis | ai | vais | "Aller" takes "être": je suis allé.
+? Marie est ___ hier. (arriver) | arrivée | arrivé | arrivés | Marie is a woman, so the participle gets -e.
+? Ils ___ partis à midi. | sont | ont | vont | "Partir" takes "être": ils sont partis.
+? Paul et Marc sont ___. (venir) | venus | venu | venues | Two men, so the participle gets -s.
+? Mes sœurs sont ___. (sortir) | sorties | sortis | sortie | Several women: -es.
+? Il ___ né en 1990. | est | a | va | "Naître" takes "être": il est né.
+? Elle est ___ dans la rue. (tomber) | tombée | tombé | tomber | A woman: -ée.
+? Je me ___ levé tôt. | suis | ai | es | Reflexive verbs take "être": je me suis levé.
+? Elle ___ couchée à dix heures. | s'est | s'a | se | Reflexive verbs take "être": elle s'est couchée.
+? Nous ___ restés à la maison. | sommes | avons | êtes | "Rester" takes "être": nous sommes restés.
+? J'___ mangé au restaurant. | ai | étais | suis | "Manger" takes "avoir": j'ai mangé.
+? Tu ___ venu en train ? | es | as | est | "Venir" takes "être": tu es venu.
+? Ma grand-mère est ___ en mai. (mourir) | morte | mort | mouru | The participle is "mort", for a woman "morte".
+? Ils ___ dormi à l'hôtel. | ont | sont | se sont | "Dormir" takes "avoir": ils ont dormi.
+? J'___ sorti la poubelle. | ai | étais | suis | You do it to something, so it takes "avoir": j'ai sorti.
+? Julie, tu es ___ quand ? (rentrer) | rentrée | rentré | rentrer | Julie is a woman: -ée.
+? Elle est ___ médecin. (devenir) | devenue | devenu | devenir | A woman: devenue.
+? Les enfants se ___ amusés. | sont | ont | était | Reflexive verbs take "être": ils se sont amusés.
+? Je ne ___ allé à Rome. (never) | suis jamais | jamais suis | ai jamais | "Ne … jamais" goes around "être".
+? Le train est ___ en retard. (partir) | parti | partie | partis | "Train" is masculine: parti.
+
+## irregular_participles | Fait, pris, vu | Irregular participles
+# Very common ones
+être – été, avoir – eu, faire – fait, dire – dit, écrire – écrit
+- J'ai été malade. = I was ill.
+- Il a eu un accident. = He had an accident.
+- Tu as fait quoi ? = What did you do?
+# In -is
+prendre – pris, mettre – mis, apprendre – appris, comprendre – compris
+- J'ai pris le train. = I took the train.
+# In -u
+voir – vu, lire – lu, boire – bu, savoir – su, pouvoir – pu, vouloir – voulu, devoir – dû, croire – cru, recevoir – reçu, venir – venu
+- J'ai vu Paul. = I saw Paul.
+- Elle a dû partir. = She had to leave.
+# In -ert
+ouvrir – ouvert, offrir – offert, découvrir – découvert
+? J'ai ___ un gâteau. (faire) | fait | faisé | faite | Faire: fait.
+? Il a ___ le train. (prendre) | pris | prendu | prit | Prendre: pris.
+? Tu as ___ ce film ? (voir) | vu | voyu | vi | Voir: vu.
+? Elle a ___ un livre. (lire) | lu | lit | li | Lire: lu.
+? Nous avons ___ du vin. (boire) | bu | boit | buvé | Boire: bu.
+? J'ai ___ une lettre. (écrire) | écrit | écrivé | écri | Écrire: écrit.
+? Il a ___ la porte. (ouvrir) | ouvert | ouvri | ouvré | Ouvrir: ouvert.
+? Qu'est-ce que tu as ___ ? (dire) | dit | disé | dis | Dire: dit.
+? J'ai ___ malade. (être) | été | étais | êtré | Être: été.
+? Ils ont ___ un accident. (avoir) | eu | avu | été | Avoir: eu.
+? Je n'ai pas ___. (comprendre) | compris | comprendu | comprit | Comprendre: compris.
+? Où as-tu ___ mes clés ? (mettre) | mis | mettu | mit | Mettre: mis.
+? Elle a ___ partir. (devoir) | dû | devu | doit | Devoir: dû, with a hat.
+? Je n'ai pas ___ dormir. (pouvoir) | pu | peut | pouvu | Pouvoir: pu.
+? Il a ___ rester. (vouloir) | voulu | veut | voulé | Vouloir: voulu.
+? J'ai ___ ton message. (recevoir) | reçu | recevu | recu | Recevoir: reçu, with a ç.
+? Il m'a ___ des fleurs. (offrir) | offert | offri | offré | Offrir: offert.
+? Tu as ___ le français où ? (apprendre) | appris | apprendu | apprit | Apprendre: appris.
+? Je ne l'ai pas ___. (croire) | cru | croit | croyu | Croire: cru.
+? Ils sont ___ hier. (venir) | venus | venis | vus | Venir: venu, here in the plural.
+
+## imperfect | Je parlais, il était | The past: it used to be so
+# How to make it
+Take the "nous" form without -ons and add: -ais, -ais, -ait, -ions, -iez, -aient.
+- nous parlons: je parlais, tu parlais, il parlait = I used to speak ...
+- nous parlions, vous parliez, ils parlaient = we used to speak ...
+# Only "être" is different
+- j'étais, il était, nous étions = I was, he was, we were
+# What it is for
+How things were, and what somebody used to do.
+- Quand j'étais petit, j'habitais à Lyon. = When I was little, I lived in Lyon.
+- Il faisait beau. = The weather was nice.
+- Le dimanche, on allait à la mer. = On Sundays we used to go to the sea.
+# How about ...?
+- Et si on allait au cinéma ? = How about going to the cinema?
+? Quand j'___ petit, je jouais dehors. (être) | étais | était | suis | Être: j'étais.
+? Il ___ beau hier matin. (faire) | faisait | fait | faisais | Nous faisons, so il faisait.
+? Avant, nous ___ à la campagne. (habiter) | habitions | habitons | habitaient | Nous takes -ions: habitions.
+? Ils ___ toujours ensemble. (jouer) | jouaient | jouait | jouions | They take -aient: jouaient.
+? Tu ___ les cheveux longs. (avoir) | avais | avait | aviez | Nous avons, so tu avais.
+? Avant, vous ___ à Paris ? (travailler) | travailliez | travaillez | travaillaient | Vous takes -iez: travailliez.
+? Elle ___ fatiguée. (être) | était | étais | a | Être: elle était.
+? Tous les étés, on ___ à la mer. (aller) | allait | allaient | allais | "On" has the verb of "he": on allait.
+? Je ___ beaucoup avant. (lire) | lisais | lirais | lisait | Nous lisons, so je lisais.
+? Il y ___ beaucoup de monde. (avoir) | avait | avaient | était | "There was" and "there were" are "il y avait".
+? Mon grand-père ___ de belles histoires. (raconter) | racontait | racontais | racontaient | Il takes -ait: racontait.
+? Je ne ___ pas nager à cinq ans. (savoir) | savais | savait | saurais | Nous savons, so je savais.
+? Les maisons ___ moins chères. (être) | étaient | était | étions | They take -aient: étaient.
+? Et si on ___ une pizza ? (manger) | mangeait | mange | mangera | "How about": et si on, and the imperfect.
+? Nous ___ faim. (avoir) | avions | avez | avaient | Nous takes -ions: avions.
+? Vous ___ quoi, comme sport ? (faire, before) | faisiez | faites | faisaient | Nous faisons, so vous faisiez.
+? Je ___ du lait quand j'étais petit. (boire) | buvais | boivais | buvait | Nous buvons, so je buvais.
+? Il ne ___ jamais. (finir) | finissait | finait | finissais | Nous finissons, so il finissait.
+? Les fleurs ___ magnifiques. (être) | étaient | était | étais | They take -aient: étaient.
+? Avant, nous ___ du vin chaque dimanche. (prendre) | prenions | prenons | prendions | Nous prenons, so nous prenions.
+
+## two_pasts | Je lisais quand tu as appelé | Which past?
+# What happened: passé composé
+Something that took place, once or a number of times, and was over.
+- Hier, j'ai vu Paul. = Yesterday I saw Paul.
+# How it was: imperfect
+The scene, the weather, feelings, habits, what was going on.
+- Il pleuvait et j'étais fatigué. = It was raining and I was tired.
+# Both together
+What was going on is imperfect, what came in between is passé composé.
+- Je lisais quand tu as appelé. = I was reading when you called.
+# Words that help
+Hier, soudain, une fois, puis: passé composé. D'habitude, toujours, tous les jours, avant: often imperfect.
+? Je dormais quand le téléphone ___. | a sonné | sonnait | sonne | It came in between: a sonné.
+? Il ___ quand nous sommes sortis. (rain was going on) | pleuvait | a plu | pleut | It was going on already: pleuvait.
+? Hier, j'___ Paul dans la rue. (once) | ai vu | voyais | verrai | It happened once: ai vu.
+? Quand il était petit, il ___ peur du noir. | avait | a eu | aura | How it was: avait.
+? Soudain, le chien ___. (aboyer) | a aboyé | aboyait | aboie | "Soudain" says it happened: a aboyé.
+? D'habitude, je ___ à sept heures. (used to) | me levais | me suis levé | me lèverai | A habit: me levais.
+? En 2010, ils ___ une maison. | ont acheté | achetaient | achètent | It happened once: ont acheté.
+? La maison ___ grande et vieille. (what it was like) | était | a été | sera | How it was: était.
+? Je mangeais quand tu ___. | es arrivé | arrivais | arrives | It came in between: es arrivé.
+? Nous regardions la télé quand il ___. (partir) | est parti | partait | part | It came in between: est parti.
+? Avant, elle ___ tous les jours. (fumer) | fumait | a fumé | fumera | A habit: fumait.
+? Il ___ froid, alors j'ai mis un manteau. | faisait | a fait | fera | The scene: il faisait froid.
+? J'___ faim, alors j'ai mangé. | avais | ai eu | aurai | How you felt: j'avais faim.
+? Elle ___ trois fois hier. (téléphoner) | a téléphoné | téléphonait | téléphone | A number of times, and over: a téléphoné.
+? Que ___-tu quand je t'ai appelé ? (you were doing) | faisais | as fait | feras | It was going on: faisais.
+? Hier, le film ___ à huit heures. (once) | a commencé | commençait | commence | It happened once: a commencé.
+? Quand nous étions jeunes, nous ___ souvent. (danser) | dansions | avons dansé | danserons | A habit: dansions.
+? Je marchais dans la rue et tout à coup, je ___. | suis tombé | tombais | tomberai | "Tout à coup" says it happened: suis tombé.
+? Il y ___ beaucoup de gens à la fête. (what it was like) | avait | a eu | aura | The scene: il y avait.
+? Puis il ___ la porte et il est sorti. | a ouvert | ouvrait | ouvrira | One thing after the other: a ouvert.
+
+## direct_object | Le, la, les | Him, her, it, them
+# The little words
+me (me), te (you), le (him, it), la (her, it), nous (us), vous (you), les (them). They go in front of the verb.
+- Je le vois. = I see him.
+- Tu la connais ? = Do you know her?
+- Je les achète. = I'm buying them.
+# Before a vowel
+le and la become l', me m', te t'.
+- Je t'aime. = I love you.
+- Je l'attends. = I'm waiting for him, or her.
+# With "not"
+- Je ne le connais pas. = I don't know him.
+# With two verbs
+It goes in front of the verb it belongs to.
+- Je vais l'acheter. = I'm going to buy it.
+# In the past
+It goes in front of "avoir", and then the participle agrees with it.
+- Marie ? Je l'ai vue hier. = Marie? I saw her yesterday.
+- Les clés ? Je les ai trouvées. = The keys? I found them.
+? Tu vois Paul ? – Oui, je ___ vois. | le | la | lui | Paul is "him": le.
+? Tu connais Marie ? – Oui, je ___ connais. | la | le | lui | Marie is "her": la.
+? Tu achètes les pommes ? – Oui, je ___ achète. | les | la | leur | Several apples: les.
+? Tu attends ton frère ? – Oui, je ___ attends. | l' | le | lui | Before a vowel: l'.
+? Je ___ aime. (you, one friend) | t' | te | toi | Before a vowel "te" becomes "t'".
+? Tu ___ entends ? (me) | m' | me | moi | Before a vowel "me" becomes "m'".
+? Ce livre ? ___. (I don't know it) | Je ne le connais pas | Je le ne connais pas | Je ne connais le pas | "Le" stands right before the verb.
+? Cette robe ? ___. (I'm going to buy it) | Je vais l'acheter | Je la vais acheter | Je vais acheter la | It stands before the verb it belongs to: l'acheter.
+? Il ___ regarde. (us) | nous | vous | on | "Us" is "nous".
+? Mes clés ? Je ne ___ trouve pas. | les | la | leur | "Clés" is plural: les.
+? Le gâteau ? Je ___ ai mangé. | l' | le | les | In front of "ai" it is "l'".
+? Marie ? Je l'ai ___ hier. (voir) | vue | vu | vus | The participle agrees with "Marie": vue.
+? Les fleurs ? Je les ai ___. (acheter) | achetées | acheté | achetés | It agrees with "fleurs", feminine plural: achetées.
+? Je peux ___ aider ? (you, politely) | vous | te | le | The polite "you" is "vous".
+? Le journal, tu ___ lis ? | le | la | l' | "Journal" is masculine: le.
+? Tu veux ___ essayer ? (the shirt) | l' | la | le | Before a vowel "la" becomes "l'".
+? Mes parents ? Je ___ appelle le dimanche. | les | leur | l' | You call them: les.
+? Ta voiture est belle. Tu ___ vends ? | la | le | les | "Voiture" is feminine: la.
+? Regarde-___ ! (me) | moi | me | m' | In a command "me" goes behind and becomes "moi".
+? Elle ne ___ écoute pas. (him) | l' | le | lui | Before a vowel "le" becomes "l'".
+
+## indirect_object | Lui, leur | To him, to her, to them
+# To somebody
+Verbs with "à": parler à, dire à, donner à, demander à, téléphoner à, écrire à, répondre à. "To him" and "to her" are both "lui", "to them" is "leur".
+- Je lui parle. = I'm talking to him, or to her.
+- Je leur écris. = I'm writing to them.
+Me, te, nous and vous are the same as always.
+- Il me donne un livre. = He gives me a book.
+# English hides the "to"
+- Je lui téléphone. = I'm phoning him.
+- Tu lui as demandé ? = Did you ask him?
+# Leur has no -s here
+"Leur" before a verb never changes. "Leurs enfants" is "their children".
+# After "with", "for", "at"
+Then it is moi, toi, lui, elle, nous, vous, eux, elles.
+- avec moi, pour lui, chez eux = with me, for him, at their place
+? Je parle à Paul. Je ___ parle. | lui | le | leur | "To him" is "lui".
+? Je parle à Marie. Je ___ parle. | lui | la | elle | "To her" is also "lui".
+? J'écris à mes parents. Je ___ écris. | leur | les | lui | "To them" is "leur".
+? Il ___ donne un cadeau. (to me) | me | moi | m' | "To me" is "me".
+? Je ___ téléphone ce soir. (you, one friend) | te | toi | t' | "To you" is "te".
+? Tu ___ as répondu ? (him) | lui | l' | le | You answer "to" somebody: lui.
+? Je ___ ai dit la vérité. (them) | leur | les | leurs | "To them" is "leur", without an -s.
+? Ce cadeau est pour ___. (me) | moi | me | je | After "pour": moi.
+? Tu viens avec ___ ? (us) | nous | on | notre | After "avec": nous.
+? Je vais chez ___. (them, Paul and Marc) | eux | leur | ils | After "chez": eux.
+? Elle habite avec ___. (him) | lui | le | il | After "avec": lui.
+? Je ___ vois demain. (him) | le | lui | leur | You see somebody, without "à": le.
+? Il ___ demande l'heure. (her) | lui | la | l' | You ask "to" somebody: lui.
+? Nous ___ écoutons. (them) | les | leur | eux | You listen to them, but in French without "à": les.
+? Je ___ explique la règle. (them) | leur | les | leurs | You explain "to" somebody: leur.
+? ___, je suis français. (as for me) | Moi | Me | Mon | To stress it: moi.
+? Paul est plus grand que ___. (you, one friend) | toi | te | tu | After "que": toi.
+? Donne-___ ton numéro. (me) | moi | me | m' | In a command it goes behind: donne-moi.
+? Ça ___ plaît ? (you, politely) | vous | te | votre | "Plaire à": ça vous plaît.
+? C'est à ___, ce sac ? (you, one friend) | toi | te | ton | After "à", for what belongs to you: à toi.
+
+## y_en | J'y vais, j'en veux | Two very short words
+# Y: there
+It replaces a place, or "à" and a thing.
+- Tu vas à Paris ? – Oui, j'y vais. = Are you going to Paris? – Yes, I'm going there.
+- Je pense à mon travail. J'y pense. = I think about my work. I think about it.
+# En: some, of it
+It replaces "du, de la, des, de" and a thing.
+- Tu veux du café ? – Oui, j'en veux. = Do you want coffee? – Yes, I want some.
+- Il a besoin d'aide. Il en a besoin. = He needs help. He needs it.
+# With a number
+The number stays, and "en" can't be left out.
+- Tu as des frères ? – J'en ai deux. = Do you have brothers? – I have two.
+# Where it goes
+In front of the verb, like "le" and "la".
+- Je n'en veux pas. = I don't want any.
+- On y va ! = Let's go!
+? Tu vas à Paris ? – Oui, j'___ vais. | y | en | le | A place: j'y vais.
+? Tu veux du thé ? – Oui, j'___ veux. | en | y | le | "Du thé": j'en veux.
+? Tu as des enfants ? – J'___ ai trois. | en | y | les | With a number: j'en ai trois.
+? On ___ va ? (let's go) | y | en | là | "Let's go" is "on y va".
+? Il a besoin d'argent. Il ___ a besoin. | en | y | l' | "Avoir besoin de": en.
+? Tu manges au restaurant ? – Non, je n'___ mange jamais. | y | en | le | A place: y.
+? Tu veux du sucre ? – Non, je n'___ veux pas. | en | y | le | "Du sucre": je n'en veux pas.
+? Tu penses à ton examen ? – Oui, j'___ pense. | y | en | le | "Penser à" and a thing: y.
+? Il parle de son voyage ? – Oui, il ___ parle. | en | y | le | "Parler de": en.
+? Combien de pommes voulez-vous ? – J'en veux ___. | quatre | des quatre | quatre pommes | "En" stands for the apples, only the number stays.
+? J'habite à Nice. J'___ habite depuis dix ans. | y | en | l' | A place: y.
+? Il y a du pain ? – Oui, il y ___ a. | en | y | le | "Du pain": il y en a.
+? Tu es allé en Italie ? – Oui, j'___ suis allé. | y | en | la | A place: y.
+? Tu as une voiture ? – Oui, j'en ai ___. | une | la | un | "Voiture" is feminine: j'en ai une.
+? Tu connais ce film ? – Oui, je ___ connais. | le | en | y | "This film", all of it: le.
+? Elle revient du marché ? – Oui, elle ___ revient. | en | y | la | "Revenir de": en.
+? Tu bois beaucoup de café ? – Non, j'en bois ___. (a little) | un peu | un peu de | peu du | "En" already says "of it": un peu.
+? Tu vas chez le médecin ? – J'___ vais demain. | y | en | lui | A place: y.
+? Des tomates ? Il n'y en a ___. (no more) | plus | non | rien | "No more" is "ne … plus".
+? Je vais au marché. Tu veux ___ aller aussi ? | y | en | le | It stands before its verb: y aller.
+
+## comparison | Plus grand que | Comparing things
+# More, less, as
+plus … que (more than), moins … que (less than), aussi … que (as ... as)
+- Paul est plus grand que Marc. = Paul is taller than Marc.
+- Le bus est moins cher que le train. = The bus is cheaper than the train.
+- Elle est aussi jeune que toi. = She is as young as you.
+# Good and well
+bon – meilleur, bien – mieux. "Meilleur" goes with a noun and agrees, "mieux" goes with a verb.
+- Ce vin est meilleur. = This wine is better.
+- Elle chante mieux que moi. = She sings better than I do.
+# The most
+le plus, la plus, les plus, and "in" is "de".
+- la plus grande ville du monde = the biggest city in the world
+- le meilleur restaurant de Lyon = the best restaurant in Lyon
+# Amounts
+plus de, moins de, autant de
+- J'ai plus de temps que toi. = I have more time than you.
+? Paul est ___ grand que Marc. (more) | plus | plus de | meilleur | "Taller" is "plus grand".
+? Le bus est moins cher ___ le train. | que | de | comme | "Than" is "que".
+? Elle est ___ jeune que moi. (as) | aussi | autant | comme | "As young as" is "aussi jeune que".
+? Ce vin est ___ que l'autre. (better) | meilleur | mieux | plus bon | "Good" becomes "meilleur".
+? Elle chante ___ que moi. (better) | mieux | meilleure | plus bien | With a verb "better" is "mieux".
+? C'est ___ ville du pays. (the biggest) | la plus grande | la plus grand | le plus grande | "Ville" is feminine: la plus grande.
+? C'est le meilleur restaurant ___ la ville. | de | dans | que | After "the best", "in" is "de".
+? J'ai ___ travail que toi. (more) | plus de | plus | plus du | With a noun: plus de.
+? Il gagne ___ argent que moi. (as much) | autant d' | aussi d' | aussi | "As much" with a noun is "autant de".
+? Ces pommes sont ___. (better) | meilleures | meilleurs | mieux | "Pommes" is feminine plural: meilleures.
+? Ma sœur est plus grande que ___. (me) | moi | je | me | After "que": moi.
+? C'est ___ de la rue. (the most expensive hotel) | l'hôtel le plus cher | l'hôtel plus cher | le plus cher l'hôtel | "Cher" comes after the noun, so there are two articles.
+? Aujourd'hui, il fait ___ chaud qu'hier. (less) | moins | moins de | peu | "Less" is "moins".
+? Je vais ___, merci. (better, after an illness) | mieux | meilleur | bon | With a verb "better" is "mieux".
+? C'est ma ___ amie. (best) | meilleure | mieux | plus bonne | "Best" with a noun is "meilleure".
+? Il y a ___ gens qu'hier. (fewer) | moins de | moins | moins des | With a noun: moins de.
+? Le train est moins rapide ___ avion. | que l' | de l' | comme l' | "Than" is "que".
+? Mon sac est ___ lourd que le tien. (as) | aussi | autant | comme | With an adjective "as" is "aussi".
+? Tu parles ___ vite que moi. (more) | plus | plus de | meilleur | "Faster" is "plus vite".
+? C'est la ___ idée du monde ! (worst) | pire | mauvaise | plus pire | "Worst" is "la pire".
+
+## commands | Parle, viens, attendez | Telling somebody what to do
+# Without the person
+Use the "tu" form to a friend and the "vous" form to others or to several. Verbs in -er lose the -s of "tu".
+- Parle ! = Speak!
+- Attends ! = Wait!
+- Attendez ici, s'il vous plaît. = Wait here, please.
+# Let's
+The "nous" form.
+- Allons au parc ! = Let's go to the park!
+# Different ones
+être: sois, soyez. Avoir: aie, ayez. "Go" is "va".
+- Sois gentil. = Be nice.
+- N'ayez pas peur. = Don't be afraid.
+# With a little word
+It goes behind, with a hyphen. "Me" and "te" become "moi" and "toi".
+- Regarde-moi. = Look at me.
+- Assieds-toi. = Sit down.
+# Don't
+Then it goes back in front.
+- Ne me regarde pas. = Don't look at me.
+? ___ plus lentement, s'il te plaît ! (parler, to a friend) | Parle | Parles | Parlez | Verbs in -er lose the -s: parle.
+? ___ ici, madame. (attendre) | Attendez | Attends | Attendre | To a stranger, the "vous" form: attendez.
+? ___ au cinéma ! (let's go) | Allons | Allez | Aller | "Let's" is the "nous" form: allons.
+? ___ gentil avec ta sœur. (être, to a friend) | Sois | Es | Soyez | Être: sois.
+? N'___ pas peur ! (avoir, to several) | ayez | avez | aie | Avoir: ayez.
+? ___ à la maison ! (aller, to a friend) | Va | Vas | Allez | "Go" is "va", without an -s.
+? Regarde-___ ! (me) | moi | me | mon | Behind the verb "me" becomes "moi".
+? ___ pas ! (don't look at me) | Ne me regarde | Ne regarde-moi | Me ne regarde | With "not" the little word goes in front again.
+? ___ tes devoirs ! (faire, to a friend) | Fais | Fait | Faites | The "tu" form: fais.
+? Les enfants, ___ vos chambres ! (ranger) | rangez | range | ranger | To several: rangez.
+? ___-toi ! (se dépêcher) | Dépêche | Dépêches | Dépêchez | Verbs in -er lose the -s: dépêche-toi.
+? ___ la porte, s'il vous plaît. (fermer) | Fermez | Ferme | Fermer | "S'il vous plaît" goes with the "vous" form.
+? Le gâteau ? Mange-___ ! | le | lui | la | "Gâteau" is masculine: mange-le.
+? Ne ___ pas en retard ! (être, to a friend) | sois | es | être | Être: ne sois pas.
+? ___ tranquilles, les enfants ! (être) | Soyez | Êtes | Sois | Être: soyez.
+? Donne-___ un verre d'eau. (her) | lui | la | elle | "To her" is "lui": donne-lui.
+? ___ ton manteau, il fait froid. (mettre, to a friend) | Mets | Met | Mettez | The "tu" form: mets.
+? N'___ pas ton sac ! (oublier, to a friend) | oublie | oublies | oubliez | Verbs in -er lose the -s: n'oublie pas.
+? ___ un taxi ! (prendre, let's) | Prenons | Prenez | Prends | "Let's" is the "nous" form: prenons.
+? ___ la première rue à gauche, monsieur. (prendre) | Prenez | Prends | Prendre | To a stranger, the "vous" form: prenez.

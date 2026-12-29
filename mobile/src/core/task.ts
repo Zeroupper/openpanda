@@ -49,11 +49,16 @@ export type SayTask = Logged & { kind: "say"; sentence: string };
 /** One question of a practice round. */
 export type Task = ChoiceTask | WordTask | BuildTask | WriteDownTask | SayTask;
 
+/** Its words as shown. A mark that stands alone, as in "« Bonjour ! »", stays with
+ * its word. */
+export const shownWords = (sentence: string): string[] =>
+  sentence.split(/(?<!(?:^|\s)«)\s+(?![.,!?;:"»]+(?:\s|$))/);
+
 /** The words of a sentence without their punctuation. */
 export const sentenceTiles = (sentence: string): string[] =>
   sentence
     .split(/\s+/)
-    .map((t) => t.replace(/[.,!?;:"¿¡]/g, ""))
+    .map((t) => t.replace(/[.,!?;:"¿¡«»]/g, ""))
     .filter(Boolean);
 
 /** Where a built sentence differs from the right one: the places of the words in

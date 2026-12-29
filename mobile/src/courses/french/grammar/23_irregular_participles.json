@@ -1,0 +1,257 @@
+{
+  "id": "irregular_participles",
+  "title": "Fait, pris, vu",
+  "subtitle": "Irregular participles",
+  "level": "a2",
+  "sections": [
+    {
+      "heading": "Very common ones",
+      "body": "être – été, avoir – eu, faire – fait, dire – dit, écrire – écrit",
+      "examples": [
+        {
+          "target": "J'ai été malade.",
+          "known": "I was ill."
+        },
+        {
+          "target": "Il a eu un accident.",
+          "known": "He had an accident."
+        },
+        {
+          "target": "Tu as fait quoi ?",
+          "known": "What did you do?"
+        }
+      ]
+    },
+    {
+      "heading": "In -is",
+      "body": "prendre – pris, mettre – mis, apprendre – appris, comprendre – compris",
+      "examples": [
+        {
+          "target": "J'ai pris le train.",
+          "known": "I took the train."
+        }
+      ]
+    },
+    {
+      "heading": "In -u",
+      "body": "voir – vu, lire – lu, boire – bu, savoir – su, pouvoir – pu, vouloir – voulu, devoir – dû, croire – cru, recevoir – reçu, venir – venu",
+      "examples": [
+        {
+          "target": "J'ai vu Paul.",
+          "known": "I saw Paul."
+        },
+        {
+          "target": "Elle a dû partir.",
+          "known": "She had to leave."
+        }
+      ]
+    },
+    {
+      "heading": "In -ert",
+      "body": "ouvrir – ouvert, offrir – offert, découvrir – découvert",
+      "examples": []
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "J'ai ___ un gâteau. (faire)",
+      "options": [
+        "faite",
+        "faisé",
+        "fait"
+      ],
+      "correct_index": 2,
+      "explanation": "Faire: fait."
+    },
+    {
+      "prompt": "Il a ___ le train. (prendre)",
+      "options": [
+        "prit",
+        "pris",
+        "prendu"
+      ],
+      "correct_index": 1,
+      "explanation": "Prendre: pris."
+    },
+    {
+      "prompt": "Tu as ___ ce film ? (voir)",
+      "options": [
+        "voyu",
+        "vi",
+        "vu"
+      ],
+      "correct_index": 2,
+      "explanation": "Voir: vu."
+    },
+    {
+      "prompt": "Elle a ___ un livre. (lire)",
+      "options": [
+        "lu",
+        "li",
+        "lit"
+      ],
+      "correct_index": 0,
+      "explanation": "Lire: lu."
+    },
+    {
+      "prompt": "Nous avons ___ du vin. (boire)",
+      "options": [
+        "buvé",
+        "bu",
+        "boit"
+      ],
+      "correct_index": 1,
+      "explanation": "Boire: bu."
+    },
+    {
+      "prompt": "J'ai ___ une lettre. (écrire)",
+      "options": [
+        "écri",
+        "écrit",
+        "écrivé"
+      ],
+      "correct_index": 1,
+      "explanation": "Écrire: écrit."
+    },
+    {
+      "prompt": "Il a ___ la porte. (ouvrir)",
+      "options": [
+        "ouvré",
+        "ouvert",
+        "ouvri"
+      ],
+      "correct_index": 1,
+      "explanation": "Ouvrir: ouvert."
+    },
+    {
+      "prompt": "Qu'est-ce que tu as ___ ? (dire)",
+      "options": [
+        "dis",
+        "disé",
+        "dit"
+      ],
+      "correct_index": 2,
+      "explanation": "Dire: dit."
+    },
+    {
+      "prompt": "J'ai ___ malade. (être)",
+      "options": [
+        "été",
+        "êtré",
+        "étais"
+      ],
+      "correct_index": 0,
+      "explanation": "Être: été."
+    },
+    {
+      "prompt": "Ils ont ___ un accident. (avoir)",
+      "options": [
+        "avu",
+        "été",
+        "eu"
+      ],
+      "correct_index": 2,
+      "explanation": "Avoir: eu."
+    },
+    {
+      "prompt": "Je n'ai pas ___. (comprendre)",
+      "options": [
+        "comprit",
+        "compris",
+        "comprendu"
+      ],
+      "correct_index": 1,
+      "explanation": "Comprendre: compris."
+    },
+    {
+      "prompt": "Où as-tu ___ mes clés ? (mettre)",
+      "options": [
+        "mis",
+        "mit",
+        "mettu"
+      ],
+      "correct_index": 0,
+      "explanation": "Mettre: mis."
+    },
+    {
+      "prompt": "Elle a ___ partir. (devoir)",
+      "options": [
+        "dû",
+        "doit",
+        "devu"
+      ],
+      "correct_index": 0,
+      "explanation": "Devoir: dû, with a hat."
+    },
+    {
+      "prompt": "Je n'ai pas ___ dormir. (pouvoir)",
+      "options": [
+        "pouvu",
+        "peut",
+        "pu"
+      ],
+      "correct_index": 2,
+      "explanation": "Pouvoir: pu."
+    },
+    {
+      "prompt": "Il a ___ rester. (vouloir)",
+      "options": [
+        "voulé",
+        "voulu",
+        "veut"
+      ],
+      "correct_index": 1,
+      "explanation": "Vouloir: voulu."
+    },
+    {
+      "prompt": "J'ai ___ ton message. (recevoir)",
+      "options": [
+        "reçu",
+        "recu",
+        "recevu"
+      ],
+      "correct_index": 0,
+      "explanation": "Recevoir: reçu, with a ç."
+    },
+    {
+      "prompt": "Il m'a ___ des fleurs. (offrir)",
+      "options": [
+        "offré",
+        "offri",
+        "offert"
+      ],
+      "correct_index": 2,
+      "explanation": "Offrir: offert."
+    },
+    {
+      "prompt": "Tu as ___ le français où ? (apprendre)",
+      "options": [
+        "apprit",
+        "apprendu",
+        "appris"
+      ],
+      "correct_index": 2,
+      "explanation": "Apprendre: appris."
+    },
+    {
+      "prompt": "Je ne l'ai pas ___. (croire)",
+      "options": [
+        "croyu",
+        "croit",
+        "cru"
+      ],
+      "correct_index": 2,
+      "explanation": "Croire: cru."
+    },
+    {
+      "prompt": "Ils sont ___ hier. (venir)",
+      "options": [
+        "venus",
+        "venis",
+        "vus"
+      ],
+      "correct_index": 0,
+      "explanation": "Venir: venu, here in the plural."
+    }
+  ]
+}

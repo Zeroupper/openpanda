@@ -1,0 +1,261 @@
+{
+  "id": "avoir",
+  "title": "J'ai, tu as",
+  "subtitle": "To have, and to be hungry",
+  "level": "a1",
+  "sections": [
+    {
+      "heading": "The forms",
+      "body": "j'ai, tu as, il/elle/on a, nous avons, vous avez, ils/elles ont",
+      "examples": [
+        {
+          "target": "J'ai deux enfants.",
+          "known": "I have two children."
+        },
+        {
+          "target": "Tu as le temps ?",
+          "known": "Do you have time?"
+        }
+      ]
+    },
+    {
+      "heading": "Age, hunger, thirst",
+      "body": "French \"has\" years, hunger, thirst, cold, heat, fear and sleep.",
+      "examples": [
+        {
+          "target": "J'ai vingt ans.",
+          "known": "I'm twenty."
+        },
+        {
+          "target": "Nous avons faim.",
+          "known": "We're hungry."
+        },
+        {
+          "target": "Tu as froid ?",
+          "known": "Are you cold?"
+        }
+      ]
+    },
+    {
+      "heading": "To need, to feel like",
+      "body": "\"Avoir besoin de\" is to need, \"avoir envie de\" is to feel like.",
+      "examples": [
+        {
+          "target": "J'ai besoin d'aide.",
+          "known": "I need help."
+        },
+        {
+          "target": "J'ai envie d'une glace.",
+          "known": "I feel like an ice cream."
+        }
+      ]
+    },
+    {
+      "heading": "Ont or sont?",
+      "body": "\"Ils ont\" is \"they have\", with a z sound. \"Ils sont\" is \"they are\", with an s.",
+      "examples": []
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "J'___ une voiture rouge.",
+      "options": [
+        "a",
+        "ai",
+        "as"
+      ],
+      "correct_index": 1,
+      "explanation": "J'ai."
+    },
+    {
+      "prompt": "Tu ___ un frère ?",
+      "options": [
+        "a",
+        "ai",
+        "as"
+      ],
+      "correct_index": 2,
+      "explanation": "Tu as."
+    },
+    {
+      "prompt": "Claire ___ les yeux verts.",
+      "options": [
+        "as",
+        "ont",
+        "a"
+      ],
+      "correct_index": 2,
+      "explanation": "Elle a."
+    },
+    {
+      "prompt": "Nous ___ une petite maison.",
+      "options": [
+        "avons",
+        "ont",
+        "avez"
+      ],
+      "correct_index": 0,
+      "explanation": "Nous avons."
+    },
+    {
+      "prompt": "Vous ___ les billets ?",
+      "options": [
+        "avez",
+        "avons",
+        "ont"
+      ],
+      "correct_index": 0,
+      "explanation": "Vous avez."
+    },
+    {
+      "prompt": "Mes parents ___ un chien.",
+      "options": [
+        "sont",
+        "ont",
+        "a"
+      ],
+      "correct_index": 1,
+      "explanation": "They have: ils ont."
+    },
+    {
+      "prompt": "Ma fille ___ six ans.",
+      "options": [
+        "est",
+        "a",
+        "ont"
+      ],
+      "correct_index": 1,
+      "explanation": "French \"has\" years: elle a six ans."
+    },
+    {
+      "prompt": "J'___ faim.",
+      "options": [
+        "ai",
+        "es",
+        "suis"
+      ],
+      "correct_index": 0,
+      "explanation": "Hunger is something you have: j'ai faim."
+    },
+    {
+      "prompt": "Tu ___ soif ?",
+      "options": [
+        "as",
+        "es",
+        "a"
+      ],
+      "correct_index": 0,
+      "explanation": "Thirst is something you have: tu as soif."
+    },
+    {
+      "prompt": "Quel âge ___-tu ?",
+      "options": [
+        "as",
+        "a",
+        "es"
+      ],
+      "correct_index": 0,
+      "explanation": "French \"has\" an age: quel âge as-tu ?"
+    },
+    {
+      "prompt": "Le bébé ___ peur du chien.",
+      "options": [
+        "a",
+        "est",
+        "fait"
+      ],
+      "correct_index": 0,
+      "explanation": "Fear is something you have: il a peur."
+    },
+    {
+      "prompt": "Nous ___ fatigués.",
+      "options": [
+        "sommes",
+        "avons",
+        "êtes"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Tired\" is an adjective, so it is \"to be\": nous sommes."
+    },
+    {
+      "prompt": "Ils ___ froid.",
+      "options": [
+        "ont",
+        "sont",
+        "font"
+      ],
+      "correct_index": 0,
+      "explanation": "People \"have\" cold: ils ont froid."
+    },
+    {
+      "prompt": "J'ai besoin ___ un stylo.",
+      "options": [
+        "d'",
+        "pour",
+        "à"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Avoir besoin\" goes with \"de\", here \"d'\"."
+    },
+    {
+      "prompt": "J'ai envie ___ dormir.",
+      "options": [
+        "de",
+        "pour",
+        "à"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Avoir envie\" goes with \"de\"."
+    },
+    {
+      "prompt": "Paul ___ trente ans.",
+      "options": [
+        "a",
+        "ont",
+        "est"
+      ],
+      "correct_index": 0,
+      "explanation": "French \"has\" years: il a trente ans."
+    },
+    {
+      "prompt": "Tu ___ raison.",
+      "options": [
+        "fais",
+        "as",
+        "es"
+      ],
+      "correct_index": 1,
+      "explanation": "\"To be right\" is \"avoir raison\": tu as raison."
+    },
+    {
+      "prompt": "Julie ___ grande.",
+      "options": [
+        "est",
+        "as",
+        "a"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Tall\" is an adjective, so it is \"to be\": elle est."
+    },
+    {
+      "prompt": "On ___ une idée !",
+      "options": [
+        "ont",
+        "a",
+        "avons"
+      ],
+      "correct_index": 1,
+      "explanation": "\"On\" has the verb of \"he\": on a."
+    },
+    {
+      "prompt": "Les étudiants ___ beaucoup de livres.",
+      "options": [
+        "ont",
+        "sont",
+        "a"
+      ],
+      "correct_index": 0,
+      "explanation": "They have: ils ont."
+    }
+  ]
+}

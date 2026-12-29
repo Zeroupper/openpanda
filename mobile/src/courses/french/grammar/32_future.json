@@ -1,0 +1,253 @@
+{
+  "id": "future",
+  "title": "Je parlerai, il sera",
+  "subtitle": "What will happen",
+  "level": "b1",
+  "sections": [
+    {
+      "heading": "How to make it",
+      "body": "The whole infinitive with -ai, -as, -a, -ons, -ez, -ont. Verbs in -re lose their e.",
+      "examples": [
+        {
+          "target": "je parlerai, tu finiras, il prendra",
+          "known": "I will speak, you will finish, he will take"
+        },
+        {
+          "target": "nous parlerons, vous finirez, ils prendront",
+          "known": "we will speak ..."
+        }
+      ]
+    },
+    {
+      "heading": "The irregular ones",
+      "body": "être – serai, avoir – aurai, aller – irai, faire – ferai, venir – viendrai, voir – verrai, pouvoir – pourrai, vouloir – voudrai, devoir – devrai, savoir – saurai, envoyer – enverrai",
+      "examples": [
+        {
+          "target": "Je serai là à huit heures.",
+          "known": "I'll be there at eight."
+        }
+      ]
+    },
+    {
+      "heading": "When?",
+      "body": "\"Quand\" takes the future where English has the present. \"Si\" never does.",
+      "examples": [
+        {
+          "target": "Quand tu arriveras, appelle-moi.",
+          "known": "When you arrive, call me."
+        },
+        {
+          "target": "S'il pleut, je resterai ici.",
+          "known": "If it rains, I'll stay here."
+        }
+      ]
+    },
+    {
+      "heading": "Or \"aller\"",
+      "body": "For plans in everyday talk you use \"je vais partir\". The future is for promises, forecasts and what is further away.",
+      "examples": []
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "Demain, je ___ avec lui. (parler)",
+      "options": [
+        "parlera",
+        "parleras",
+        "parlerai"
+      ],
+      "correct_index": 2,
+      "explanation": "Je takes -ai: parlerai."
+    },
+    {
+      "prompt": "Tu ___ à quelle heure ? (finir)",
+      "options": [
+        "finira",
+        "finirez",
+        "finiras"
+      ],
+      "correct_index": 2,
+      "explanation": "Tu takes -as: finiras."
+    },
+    {
+      "prompt": "Il ___ le train de neuf heures. (prendre)",
+      "options": [
+        "prendrera",
+        "prendra",
+        "prendras"
+      ],
+      "correct_index": 1,
+      "explanation": "Verbs in -re lose their e: prendra."
+    },
+    {
+      "prompt": "Nous ___ contents de vous voir. (être)",
+      "options": [
+        "êtrons",
+        "serons",
+        "seront"
+      ],
+      "correct_index": 1,
+      "explanation": "Être: nous serons."
+    },
+    {
+      "prompt": "J'___ plus de temps en été. (avoir)",
+      "options": [
+        "aurai",
+        "avoirai",
+        "aura"
+      ],
+      "correct_index": 0,
+      "explanation": "Avoir: j'aurai."
+    },
+    {
+      "prompt": "Ils ___ en Italie cet été. (aller)",
+      "options": [
+        "iront",
+        "irons",
+        "alleront"
+      ],
+      "correct_index": 0,
+      "explanation": "Aller: ils iront."
+    },
+    {
+      "prompt": "Qu'est-ce que tu ___ ? (faire)",
+      "options": [
+        "fera",
+        "feras",
+        "fairas"
+      ],
+      "correct_index": 1,
+      "explanation": "Faire: tu feras."
+    },
+    {
+      "prompt": "Elle ___ demain. (venir)",
+      "options": [
+        "viendras",
+        "venira",
+        "viendra"
+      ],
+      "correct_index": 2,
+      "explanation": "Venir: elle viendra."
+    },
+    {
+      "prompt": "On ___ bien. (voir)",
+      "options": [
+        "voira",
+        "verras",
+        "verra"
+      ],
+      "correct_index": 2,
+      "explanation": "Voir: on verra."
+    },
+    {
+      "prompt": "Vous ___ entrer à dix heures. (pouvoir)",
+      "options": [
+        "pourrez",
+        "pourront",
+        "pouvrez"
+      ],
+      "correct_index": 0,
+      "explanation": "Pouvoir: vous pourrez."
+    },
+    {
+      "prompt": "Quand tu ___, appelle-moi. (arriver)",
+      "options": [
+        "arriveras",
+        "arriverais",
+        "arriver"
+      ],
+      "correct_index": 0,
+      "explanation": "After \"quand\" French has the future too."
+    },
+    {
+      "prompt": "S'il ___ demain, on restera à la maison. (pleuvoir)",
+      "options": [
+        "pleut",
+        "pleuvrait",
+        "pleuvra"
+      ],
+      "correct_index": 0,
+      "explanation": "After \"si\" there is never a future."
+    },
+    {
+      "prompt": "Tu ___ travailler plus. (devoir)",
+      "options": [
+        "devras",
+        "devra",
+        "devoiras"
+      ],
+      "correct_index": 0,
+      "explanation": "Devoir: tu devras."
+    },
+    {
+      "prompt": "Je t'___ un message ce soir. (envoyer)",
+      "options": [
+        "enverra",
+        "envoyerai",
+        "enverrai"
+      ],
+      "correct_index": 2,
+      "explanation": "Envoyer: j'enverrai."
+    },
+    {
+      "prompt": "Si tu viens, je ___ un gâteau. (faire)",
+      "options": [
+        "fera",
+        "ferai",
+        "faisais"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Si\" with the present, then the future: ferai."
+    },
+    {
+      "prompt": "Mes enfants ___ dix langues ! (parler)",
+      "options": [
+        "parlera",
+        "parlerons",
+        "parleront"
+      ],
+      "correct_index": 2,
+      "explanation": "They take -ont: parleront."
+    },
+    {
+      "prompt": "Un jour, tu ___ la vérité. (savoir)",
+      "options": [
+        "savoiras",
+        "sauras",
+        "saura"
+      ],
+      "correct_index": 1,
+      "explanation": "Savoir: tu sauras."
+    },
+    {
+      "prompt": "Nous vous ___ demain. (répondre)",
+      "options": [
+        "répondreons",
+        "répondrons",
+        "répondront"
+      ],
+      "correct_index": 1,
+      "explanation": "Verbs in -re lose their e: répondrons."
+    },
+    {
+      "prompt": "Il ___ froid ce week-end. (faire)",
+      "options": [
+        "feras",
+        "faira",
+        "fera"
+      ],
+      "correct_index": 2,
+      "explanation": "Faire: il fera."
+    },
+    {
+      "prompt": "Je n'___ jamais ce jour. (oublier)",
+      "options": [
+        "oubliera",
+        "oublierai",
+        "oubliai"
+      ],
+      "correct_index": 1,
+      "explanation": "Je takes -ai: oublierai."
+    }
+  ]
+}

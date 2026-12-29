@@ -1,0 +1,266 @@
+{
+  "id": "this_that",
+  "title": "Ce, cette, celui",
+  "subtitle": "This one, that one",
+  "level": "a2",
+  "sections": [
+    {
+      "heading": "This and that",
+      "body": "ce (masculine), cet (masculine before a vowel), cette (feminine), ces (plural). It means both \"this\" and \"that\".",
+      "examples": [
+        {
+          "target": "ce livre, cet homme, cette maison",
+          "known": "this book, this man, this house"
+        },
+        {
+          "target": "ces enfants",
+          "known": "these children"
+        }
+      ]
+    },
+    {
+      "heading": "To tell them apart",
+      "body": "Add -ci for near and -là for far.",
+      "examples": [
+        {
+          "target": "ce livre-ci, ce livre-là",
+          "known": "this book, that book"
+        }
+      ]
+    },
+    {
+      "heading": "Without the noun",
+      "body": "celui, celle, ceux, celles, always with something after it.",
+      "examples": [
+        {
+          "target": "celui-ci, celui-là",
+          "known": "this one, that one"
+        },
+        {
+          "target": "la voiture de Paul et celle de Marie",
+          "known": "Paul's car and Marie's"
+        },
+        {
+          "target": "celui qui parle",
+          "known": "the one who is speaking"
+        }
+      ]
+    },
+    {
+      "heading": "Ça",
+      "body": "For something without a name: \"ça\", in writing also \"cela\".",
+      "examples": [
+        {
+          "target": "Je voudrais ça.",
+          "known": "I'd like that."
+        },
+        {
+          "target": "Ça marche !",
+          "known": "It works!"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "___ livre est intéressant.",
+      "options": [
+        "Cette",
+        "Ce",
+        "Cet"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Livre\" is masculine: ce livre."
+    },
+    {
+      "prompt": "___ maison est vieille.",
+      "options": [
+        "Cet",
+        "Ce",
+        "Cette"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Maison\" is feminine: cette maison."
+    },
+    {
+      "prompt": "___ homme est mon oncle.",
+      "options": [
+        "Ce",
+        "Cet",
+        "Cette"
+      ],
+      "correct_index": 1,
+      "explanation": "Masculine before a silent h: cet homme."
+    },
+    {
+      "prompt": "___ enfants sont gentils.",
+      "options": [
+        "Cet",
+        "Ces",
+        "Ses"
+      ],
+      "correct_index": 1,
+      "explanation": "\"These\" is \"ces\". \"Ses\" means \"his\" or \"her\"."
+    },
+    {
+      "prompt": "___ école est grande.",
+      "options": [
+        "Ce",
+        "Cette",
+        "Cet"
+      ],
+      "correct_index": 1,
+      "explanation": "\"École\" is feminine: cette école."
+    },
+    {
+      "prompt": "___ hôtel est cher.",
+      "options": [
+        "Cet",
+        "Cette",
+        "Ce"
+      ],
+      "correct_index": 0,
+      "explanation": "Masculine before a silent h: cet hôtel."
+    },
+    {
+      "prompt": "___ chaussures sont belles.",
+      "options": [
+        "Cettes",
+        "Ces",
+        "Cette"
+      ],
+      "correct_index": 1,
+      "explanation": "The plural is always \"ces\"."
+    },
+    {
+      "prompt": "Quel gâteau ? – ___-ci.",
+      "options": [
+        "Ce",
+        "Celle",
+        "Celui"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Gâteau\" is masculine: celui-ci."
+    },
+    {
+      "prompt": "Quelle robe ? – ___-là.",
+      "options": [
+        "Cette",
+        "Celui",
+        "Celle"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Robe\" is feminine: celle-là."
+    },
+    {
+      "prompt": "Ma voiture est rouge, ___ de Paul est bleue.",
+      "options": [
+        "cette",
+        "celle",
+        "celui"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Voiture\" is feminine: celle de Paul."
+    },
+    {
+      "prompt": "Mes livres et ___ de Julie",
+      "options": [
+        "celles",
+        "ceux",
+        "ces"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Livres\" is masculine plural: ceux de Julie."
+    },
+    {
+      "prompt": "Qu'est-ce que c'est, ___ ?",
+      "options": [
+        "ce",
+        "cette",
+        "ça"
+      ],
+      "correct_index": 2,
+      "explanation": "For something without a name: ça."
+    },
+    {
+      "prompt": "___ soir, je reste à la maison.",
+      "options": [
+        "Ce",
+        "Cet",
+        "Cette"
+      ],
+      "correct_index": 0,
+      "explanation": "\"This evening\" is \"ce soir\"."
+    },
+    {
+      "prompt": "___ année, on va en Espagne.",
+      "options": [
+        "Ce",
+        "Cette",
+        "Cet"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Année\" is feminine: cette année."
+    },
+    {
+      "prompt": "___ après-midi, je travaille.",
+      "options": [
+        "Cet",
+        "Ces",
+        "Ce"
+      ],
+      "correct_index": 0,
+      "explanation": "Before a vowel: cet après-midi."
+    },
+    {
+      "prompt": "Je préfère cette veste-___. (near me)",
+      "options": [
+        "ci",
+        "ça",
+        "là"
+      ],
+      "correct_index": 0,
+      "explanation": "Near is -ci, far is -là."
+    },
+    {
+      "prompt": "Quelles fleurs ? – ___ qui sont sur la table.",
+      "options": [
+        "Ceux",
+        "Celles",
+        "Ces"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Fleurs\" is feminine plural: celles."
+    },
+    {
+      "prompt": "___ ne fait rien.",
+      "options": [
+        "Celui",
+        "Ça",
+        "Ce"
+      ],
+      "correct_index": 1,
+      "explanation": "\"It doesn't matter\" is \"ça ne fait rien\"."
+    },
+    {
+      "prompt": "___ arbre a cent ans.",
+      "options": [
+        "Ce",
+        "Cet",
+        "Cette"
+      ],
+      "correct_index": 1,
+      "explanation": "Masculine before a vowel: cet arbre."
+    },
+    {
+      "prompt": "Les gens ? ___ qui habitent ici sont gentils.",
+      "options": [
+        "Ces",
+        "Celles",
+        "Ceux"
+      ],
+      "correct_index": 2,
+      "explanation": "The ones who live here, masculine plural: ceux qui."
+    }
+  ]
+}

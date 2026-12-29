@@ -1,0 +1,250 @@
+{
+  "id": "if_sentences",
+  "title": "Si j'avais le temps",
+  "subtitle": "If and would",
+  "level": "b1",
+  "sections": [
+    {
+      "heading": "It may well happen",
+      "body": "\"Si\" with the present, then the present or the future.",
+      "examples": [
+        {
+          "target": "S'il fait beau, on ira à la plage.",
+          "known": "If the weather is nice, we'll go to the beach."
+        }
+      ]
+    },
+    {
+      "heading": "It is only an idea",
+      "body": "\"Si\" with the imperfect, then the conditional.",
+      "examples": [
+        {
+          "target": "Si j'avais le temps, je viendrais.",
+          "known": "If I had time, I would come."
+        }
+      ]
+    },
+    {
+      "heading": "It is too late",
+      "body": "\"Si\" with \"avais\" or \"étais\" and the participle, then \"aurais\" or \"serais\" and the participle.",
+      "examples": [
+        {
+          "target": "Si j'avais su, je serais venu.",
+          "known": "If I had known, I would have come."
+        }
+      ]
+    },
+    {
+      "heading": "The one rule",
+      "body": "Never a future or a conditional right after \"si\".",
+      "examples": []
+    },
+    {
+      "heading": "Si and il",
+      "body": "\"Si il\" and \"si ils\" become \"s'il\", \"s'ils\". \"Si elle\" stays.",
+      "examples": []
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "Si j'___ le temps, je viendrais. (avoir)",
+      "options": [
+        "aurai",
+        "avais",
+        "aurais"
+      ],
+      "correct_index": 1,
+      "explanation": "Never a conditional after \"si\": avais."
+    },
+    {
+      "prompt": "Si tu veux, je t'___. (aider)",
+      "options": [
+        "aiderai",
+        "aidé",
+        "aidais"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Si\" with the present, then the future: aiderai."
+    },
+    {
+      "prompt": "S'il ___ beau demain, on ira à la plage. (faire)",
+      "options": [
+        "fait",
+        "ferait",
+        "fera"
+      ],
+      "correct_index": 0,
+      "explanation": "Never a future after \"si\": fait."
+    },
+    {
+      "prompt": "Si j'étais riche, j'___ une maison. (acheter)",
+      "options": [
+        "achetais",
+        "achèterais",
+        "achèterai"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Si\" with the imperfect, then the conditional: achèterais."
+    },
+    {
+      "prompt": "Si nous ___ à Paris, nous irions au musée. (habiter)",
+      "options": [
+        "habitons",
+        "habitions",
+        "habiterions"
+      ],
+      "correct_index": 1,
+      "explanation": "Never a conditional after \"si\": habitions."
+    },
+    {
+      "prompt": "Qu'est-ce que tu ferais si tu ___ au loto ? (gagner)",
+      "options": [
+        "gagnerais",
+        "gagneras",
+        "gagnais"
+      ],
+      "correct_index": 2,
+      "explanation": "Never a conditional after \"si\": gagnais."
+    },
+    {
+      "prompt": "Si j'avais su, je ___ venu.",
+      "options": [
+        "serai",
+        "serais",
+        "étais"
+      ],
+      "correct_index": 1,
+      "explanation": "It is too late: je serais venu."
+    },
+    {
+      "prompt": "Si tu m'___ appelé, je t'aurais aidé.",
+      "options": [
+        "as",
+        "avais",
+        "aurais"
+      ],
+      "correct_index": 1,
+      "explanation": "After \"si\": tu m'avais appelé."
+    },
+    {
+      "prompt": "___ pleut, je reste à la maison.",
+      "options": [
+        "Si il",
+        "Si",
+        "S'il"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Si\" and \"il\" become \"s'il\"."
+    },
+    {
+      "prompt": "___ elle vient, je serai content.",
+      "options": [
+        "S'",
+        "Que",
+        "Si"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Si elle\" is not shortened."
+    },
+    {
+      "prompt": "Si on ___ plus tôt, on aurait pris le train. (partir)",
+      "options": [
+        "est partis",
+        "était partis",
+        "serait partis"
+      ],
+      "correct_index": 1,
+      "explanation": "After \"si\" it is \"était\" and the participle."
+    },
+    {
+      "prompt": "Si j'étais toi, je ne ___ rien. (dire)",
+      "options": [
+        "dirais",
+        "dirai",
+        "disais"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Si\" with the imperfect, then the conditional: dirais."
+    },
+    {
+      "prompt": "Si tu ___ trop, tu auras mal au ventre. (manger)",
+      "options": [
+        "manges",
+        "mangerais",
+        "mangeras"
+      ],
+      "correct_index": 0,
+      "explanation": "Never a future after \"si\": manges."
+    },
+    {
+      "prompt": "Il viendrait s'il ___. (pouvoir)",
+      "options": [
+        "pourrait",
+        "pourra",
+        "pouvait"
+      ],
+      "correct_index": 2,
+      "explanation": "Never a conditional after \"si\": pouvait."
+    },
+    {
+      "prompt": "Si vous étiez arrivés à l'heure, vous ___ vu le début.",
+      "options": [
+        "aviez",
+        "aurez",
+        "auriez"
+      ],
+      "correct_index": 2,
+      "explanation": "It is too late: vous auriez vu."
+    },
+    {
+      "prompt": "Si elle travaillait moins, elle ___ moins fatiguée. (être)",
+      "options": [
+        "était",
+        "sera",
+        "serait"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Si\" with the imperfect, then the conditional: serait."
+    },
+    {
+      "prompt": "Si vous avez une question, ___-moi. (demander)",
+      "options": [
+        "demandez",
+        "demanderiez",
+        "demander"
+      ],
+      "correct_index": 0,
+      "explanation": "After \"si\" with the present you can also give a command."
+    },
+    {
+      "prompt": "Je serais plus heureux si je ___ près de la mer. (vivre)",
+      "options": [
+        "vivais",
+        "vivrais",
+        "vivrai"
+      ],
+      "correct_index": 0,
+      "explanation": "Never a conditional after \"si\": vivais."
+    },
+    {
+      "prompt": "S'ils ___ étudié, ils auraient réussi.",
+      "options": [
+        "avaient",
+        "auraient",
+        "ont"
+      ],
+      "correct_index": 0,
+      "explanation": "After \"si\": ils avaient étudié."
+    },
+    {
+      "prompt": "Si tu n'___ pas là, je serais perdu. (être)",
+      "options": [
+        "étais",
+        "serais",
+        "seras"
+      ],
+      "correct_index": 0,
+      "explanation": "Never a conditional after \"si\": étais."
+    }
+  ]
+}

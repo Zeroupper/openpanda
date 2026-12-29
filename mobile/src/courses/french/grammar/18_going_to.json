@@ -1,0 +1,258 @@
+{
+  "id": "going_to",
+  "title": "Je vais partir, je viens de partir",
+  "subtitle": "About to, busy, just done",
+  "level": "a2",
+  "sections": [
+    {
+      "heading": "Going to",
+      "body": "\"Aller\" and the infinitive. In everyday French this is the usual way to talk about plans.",
+      "examples": [
+        {
+          "target": "Je vais partir.",
+          "known": "I'm going to leave."
+        },
+        {
+          "target": "Il va pleuvoir.",
+          "known": "It's going to rain."
+        }
+      ]
+    },
+    {
+      "heading": "With \"not\"",
+      "body": "\"Ne … pas\" goes around \"aller\".",
+      "examples": [
+        {
+          "target": "Je ne vais pas venir.",
+          "known": "I'm not going to come."
+        }
+      ]
+    },
+    {
+      "heading": "Just now",
+      "body": "\"Venir de\" and the infinitive.",
+      "examples": [
+        {
+          "target": "Je viens de manger.",
+          "known": "I have just eaten."
+        },
+        {
+          "target": "Elle vient d'arriver.",
+          "known": "She has just arrived."
+        }
+      ]
+    },
+    {
+      "heading": "Doing it right now",
+      "body": "Often the plain present is enough. To stress it: \"être en train de\".",
+      "examples": [
+        {
+          "target": "Je suis en train de cuisiner.",
+          "known": "I'm cooking right now."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "Je ___ partir demain. (going to)",
+      "options": [
+        "suis",
+        "viens",
+        "vais"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Going to\" is \"aller\" and the infinitive: je vais partir."
+    },
+    {
+      "prompt": "Il va ___. (pleuvoir)",
+      "options": [
+        "pleuvoir",
+        "pleut",
+        "plu"
+      ],
+      "correct_index": 0,
+      "explanation": "After \"il va\" the verb stays in the infinitive."
+    },
+    {
+      "prompt": "Nous ___ acheter une voiture. (going to)",
+      "options": [
+        "venons",
+        "allons",
+        "avons"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Going to\": nous allons acheter."
+    },
+    {
+      "prompt": "Je viens ___ manger. (just)",
+      "options": [
+        "à",
+        "pour",
+        "de"
+      ],
+      "correct_index": 2,
+      "explanation": "\"To have just done\" is \"venir de\"."
+    },
+    {
+      "prompt": "Elle ___ d'arriver. (she has just)",
+      "options": [
+        "va",
+        "vient",
+        "est"
+      ],
+      "correct_index": 1,
+      "explanation": "\"To have just done\" is \"venir de\": elle vient d'arriver."
+    },
+    {
+      "prompt": "Je suis en train ___ cuisiner.",
+      "options": [
+        "pour",
+        "de",
+        "à"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Right now\" is \"être en train de\"."
+    },
+    {
+      "prompt": "Je ne ___ venir. (not going to)",
+      "options": [
+        "vais pas",
+        "pas vais",
+        "vais ne pas"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Ne … pas\" goes around \"aller\": je ne vais pas venir."
+    },
+    {
+      "prompt": "Ils ___ se marier en juin. (going to)",
+      "options": [
+        "viennent",
+        "vont",
+        "sont"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Going to\": ils vont se marier."
+    },
+    {
+      "prompt": "Chut ! Le bébé est ___ de dormir.",
+      "options": [
+        "au train",
+        "en train",
+        "en cours"
+      ],
+      "correct_index": 1,
+      "explanation": "\"He's sleeping right now\": il est en train de dormir."
+    },
+    {
+      "prompt": "Qu'est-ce que tu vas ___ ce soir ?",
+      "options": [
+        "fait",
+        "faire",
+        "fais"
+      ],
+      "correct_index": 1,
+      "explanation": "After \"tu vas\" the verb stays in the infinitive."
+    },
+    {
+      "prompt": "Le train vient ___ partir. (just)",
+      "options": [
+        "en",
+        "de",
+        "à"
+      ],
+      "correct_index": 1,
+      "explanation": "\"It has just left\": il vient de partir."
+    },
+    {
+      "prompt": "Attention, tu ___ tomber ! (going to)",
+      "options": [
+        "vas",
+        "es",
+        "viens"
+      ],
+      "correct_index": 0,
+      "explanation": "\"You are going to fall\": tu vas tomber."
+    },
+    {
+      "prompt": "Vous ___ aimer ce film. (going to)",
+      "options": [
+        "venez",
+        "êtes",
+        "allez"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Going to\": vous allez aimer."
+    },
+    {
+      "prompt": "Je n'ai pas faim, je ___ de déjeuner.",
+      "options": [
+        "suis",
+        "vais",
+        "viens"
+      ],
+      "correct_index": 2,
+      "explanation": "You have just eaten: je viens de déjeuner."
+    },
+    {
+      "prompt": "On ___ prendre le bus. (going to)",
+      "options": [
+        "va",
+        "allons",
+        "vont"
+      ],
+      "correct_index": 0,
+      "explanation": "\"On\" has the verb of \"he\": on va prendre."
+    },
+    {
+      "prompt": "Qu'est-ce que tu ___ en train de faire ?",
+      "options": [
+        "as",
+        "vas",
+        "es"
+      ],
+      "correct_index": 2,
+      "explanation": "It is \"être en train de\": tu es."
+    },
+    {
+      "prompt": "Regarde le ciel : il ___ neiger.",
+      "options": [
+        "va",
+        "vient",
+        "est"
+      ],
+      "correct_index": 0,
+      "explanation": "It is about to happen: il va neiger."
+    },
+    {
+      "prompt": "Tu vas te ___ ? (reposer)",
+      "options": [
+        "reposer",
+        "reposes",
+        "reposé"
+      ],
+      "correct_index": 0,
+      "explanation": "After \"tu vas\" the verb stays in the infinitive."
+    },
+    {
+      "prompt": "Mes parents ___ de m'appeler. (they have just)",
+      "options": [
+        "sont",
+        "vont",
+        "viennent"
+      ],
+      "correct_index": 2,
+      "explanation": "\"To have just done\": ils viennent de."
+    },
+    {
+      "prompt": "Ne mange pas la tarte, elle ___ de sortir du four.",
+      "options": [
+        "vient",
+        "va",
+        "est"
+      ],
+      "correct_index": 0,
+      "explanation": "It has just come out: elle vient de sortir."
+    }
+  ]
+}

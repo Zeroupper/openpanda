@@ -100,7 +100,43 @@ class German:
         return [form]
 
 
-language = {'es': Spanish, 'it': Italian, 'de': German}[folder]()
+class French:
+    articles = "le |la |l'|les "
+    letters = 'a-zàâäçéèêëîïôöùûüÿœ-'
+    reflexive = "^(se |s')", ''
+    plural_changes_gender = False
+    skip = SKIP | {'historic', 'multiword-construction', 'error-unknown-tag',
+                   'dated', 'uncommon', 'nonstandard', 'pre-1990', 'post-1990'}
+
+    # Participles that never agree.
+    fixed = {'été', 'pu', 'plu', 'fallu', 'ri', 'souri', 'suffi', 'menti', 'dormi'}
+
+    def article(self, gender, word):
+        """The few with a consonant for an h, like "le haricot", are written out."""
+        if gender[0] not in 'mf':
+            return None
+        if gender.endswith('-p'):
+            return 'les '
+        vowel = re.match('[aeiouhàâéèêëîïôùûœ]', word.lower())
+        return "l'" if vowel else {'m': 'le ', 'f': 'la '}[gender[0]]
+
+    def unwanted(self, tags):
+        return {'subjunctive', 'imperfect'} <= tags
+
+    def spell(self, form, tags):
+        form = re.sub("^((me|te|se|nous|vous) |[mts]')", '', form)
+        if form in self.fixed:
+            return [form]
+        if {'participle', 'past'} <= tags:
+            stem = form.replace('û', 'u') if form.endswith('û') else form
+            return [form, stem + 'e', *([] if form.endswith('s') else [stem + 's']), stem + 'es']
+        # Some forms are only how one sounds: "di" for "dis".
+        conjugated = tags & {'indicative', 'conditional', 'subjunctive', 'imperative'}
+        is_word = (form, 'verb') in entries or (form, 'noun') in entries
+        return [form] if is_word or not conjugated else []
+
+
+language = {'es': Spanish, 'it': Italian, 'de': German, 'fr': French}[folder]()
 
 entries = defaultdict(list)
 for line in open(dictionary):
@@ -133,7 +169,7 @@ def modern(forms):
 
 def forms(entry, word):
     found = []
-    for f in modern(entry['forms']):
+    for f in modern(entry.get('forms', [])):
         tags = set(f.get('tags', []))
         other_word = entry['pos'] == 'noun' and tags & {'masculine', 'feminine'} and not (
             language.plural_changes_gender and 'plural' in tags)

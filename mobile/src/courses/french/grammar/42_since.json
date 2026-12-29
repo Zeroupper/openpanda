@@ -1,0 +1,278 @@
+{
+  "id": "since",
+  "title": "Depuis deux ans",
+  "subtitle": "For how long, how long ago",
+  "level": "b1",
+  "sections": [
+    {
+      "heading": "Still going on: depuis",
+      "body": "Then French has the present, where English has \"have been\".",
+      "examples": [
+        {
+          "target": "J'habite ici depuis deux ans.",
+          "known": "I have lived here for two years."
+        },
+        {
+          "target": "Il pleut depuis ce matin.",
+          "known": "It has been raining since this morning."
+        }
+      ]
+    },
+    {
+      "heading": "Ago: il y a",
+      "body": "",
+      "examples": [
+        {
+          "target": "Je suis arrivé il y a deux ans.",
+          "known": "I came two years ago."
+        }
+      ]
+    },
+    {
+      "heading": "Over: pendant",
+      "body": "",
+      "examples": [
+        {
+          "target": "J'ai habité à Rome pendant un an.",
+          "known": "I lived in Rome for a year."
+        }
+      ]
+    },
+    {
+      "heading": "In the future: dans, pour",
+      "body": "",
+      "examples": [
+        {
+          "target": "Le train part dans dix minutes.",
+          "known": "The train leaves in ten minutes."
+        },
+        {
+          "target": "Je pars pour une semaine.",
+          "known": "I'm leaving for a week."
+        }
+      ]
+    },
+    {
+      "heading": "How long it takes: en",
+      "body": "",
+      "examples": [
+        {
+          "target": "Je l'ai lu en deux jours.",
+          "known": "I read it in two days."
+        }
+      ]
+    },
+    {
+      "heading": "Another way",
+      "body": "",
+      "examples": [
+        {
+          "target": "Ça fait deux ans que j'habite ici.",
+          "known": "I have lived here for two years."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "J'habite ici ___ deux ans. (and I still do)",
+      "options": [
+        "il y a",
+        "pendant",
+        "depuis"
+      ],
+      "correct_index": 2,
+      "explanation": "It is still going on: depuis."
+    },
+    {
+      "prompt": "Je suis arrivé ___ trois jours. (ago)",
+      "options": [
+        "il y a",
+        "depuis",
+        "dans"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Ago\" is \"il y a\", in front of the time."
+    },
+    {
+      "prompt": "J'ai travaillé à Rome ___ un an. (it is over)",
+      "options": [
+        "il y a",
+        "depuis",
+        "pendant"
+      ],
+      "correct_index": 2,
+      "explanation": "It is over: pendant."
+    },
+    {
+      "prompt": "Le train part ___ dix minutes. (from now)",
+      "options": [
+        "en",
+        "il y a",
+        "dans"
+      ],
+      "correct_index": 2,
+      "explanation": "In the future: dans."
+    },
+    {
+      "prompt": "Il ___ depuis ce matin. (pleuvoir)",
+      "options": [
+        "pleut",
+        "plu",
+        "a plu"
+      ],
+      "correct_index": 0,
+      "explanation": "It is still raining, so French has the present: pleut."
+    },
+    {
+      "prompt": "J'ai lu ce livre ___ deux jours. (it took me)",
+      "options": [
+        "dans",
+        "en",
+        "depuis"
+      ],
+      "correct_index": 1,
+      "explanation": "How long it took: en."
+    },
+    {
+      "prompt": "Ça ___ un an que je t'attends.",
+      "options": [
+        "a",
+        "est",
+        "fait"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Ça fait … que\" for how long."
+    },
+    {
+      "prompt": "Nous ___ depuis dix ans. (se connaître)",
+      "options": [
+        "nous connaissons",
+        "nous sommes connus",
+        "nous connaîtrons"
+      ],
+      "correct_index": 0,
+      "explanation": "It is still so, so French has the present."
+    },
+    {
+      "prompt": "Je pars en vacances ___ deux semaines. (planned)",
+      "options": [
+        "pour",
+        "depuis",
+        "il y a"
+      ],
+      "correct_index": 0,
+      "explanation": "For a time you plan: pour."
+    },
+    {
+      "prompt": "___ combien de temps apprenez-vous le français ?",
+      "options": [
+        "En",
+        "Depuis",
+        "Dans"
+      ],
+      "correct_index": 1,
+      "explanation": "You are still learning: depuis combien de temps."
+    },
+    {
+      "prompt": "Il est mort ___ longtemps. (ago)",
+      "options": [
+        "dans",
+        "il y a",
+        "en"
+      ],
+      "correct_index": 1,
+      "explanation": "\"A long time ago\" is \"il y a longtemps\"."
+    },
+    {
+      "prompt": "Hier, on a parlé ___ deux heures.",
+      "options": [
+        "dans",
+        "pendant",
+        "depuis"
+      ],
+      "correct_index": 1,
+      "explanation": "It is over: pendant."
+    },
+    {
+      "prompt": "Je ne fume plus ___ janvier.",
+      "options": [
+        "il y a",
+        "depuis",
+        "pendant"
+      ],
+      "correct_index": 1,
+      "explanation": "Since January, and it is still so: depuis."
+    },
+    {
+      "prompt": "Je reviens ___ cinq minutes !",
+      "options": [
+        "depuis",
+        "il y a",
+        "dans"
+      ],
+      "correct_index": 2,
+      "explanation": "In the future: dans."
+    },
+    {
+      "prompt": "Elle ___ ici depuis 2015. (travailler)",
+      "options": [
+        "travaille",
+        "a travaillé",
+        "travaillera"
+      ],
+      "correct_index": 0,
+      "explanation": "She still works here, so French has the present."
+    },
+    {
+      "prompt": "Paris ne s'est pas fait ___ un jour.",
+      "options": [
+        "en",
+        "pour",
+        "dans"
+      ],
+      "correct_index": 0,
+      "explanation": "How long it took: en un jour."
+    },
+    {
+      "prompt": "On s'est mariés ___ cinq ans. (ago)",
+      "options": [
+        "depuis",
+        "il y a",
+        "pendant"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Ago\" is \"il y a\"."
+    },
+    {
+      "prompt": "Je dors mal depuis ___ j'ai déménagé.",
+      "options": [
+        "que",
+        "quand",
+        "si"
+      ],
+      "correct_index": 0,
+      "explanation": "Before a sentence it is \"depuis que\"."
+    },
+    {
+      "prompt": "J'___ depuis une heure quand le bus est arrivé. (attendre)",
+      "options": [
+        "attendais",
+        "attends",
+        "ai attendu"
+      ],
+      "correct_index": 0,
+      "explanation": "It was still going on in the past, so the imperfect: attendais."
+    },
+    {
+      "prompt": "Ça fait longtemps ___ je ne t'ai pas vu !",
+      "options": [
+        "quand",
+        "que",
+        "depuis"
+      ],
+      "correct_index": 1,
+      "explanation": "It is \"ça fait … que\"."
+    }
+  ]
+}

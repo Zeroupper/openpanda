@@ -1,0 +1,253 @@
+{
+  "id": "etre",
+  "title": "Je suis, tu es",
+  "subtitle": "Who you are: the verb \"être\"",
+  "level": "a1",
+  "sections": [
+    {
+      "heading": "The persons",
+      "body": "je (I), tu (you, one person you know well), il (he), elle (she), on (we, people), nous (we), vous (you, several people, or one person politely), ils and elles (they)",
+      "examples": []
+    },
+    {
+      "heading": "The forms of \"être\"",
+      "body": "je suis, tu es, il/elle/on est, nous sommes, vous êtes, ils/elles sont",
+      "examples": [
+        {
+          "target": "Je suis anglais.",
+          "known": "I'm English."
+        },
+        {
+          "target": "Tu es en retard.",
+          "known": "You're late."
+        },
+        {
+          "target": "Nous sommes prêts.",
+          "known": "We're ready."
+        }
+      ]
+    },
+    {
+      "heading": "On",
+      "body": "In everyday French \"on\" is \"we\". Its verb is the one of \"he\".",
+      "examples": [
+        {
+          "target": "On est fatigués.",
+          "known": "We're tired."
+        }
+      ]
+    },
+    {
+      "heading": "Ils or elles?",
+      "body": "\"Elles\" is only for women or feminine things. With one man among them it is \"ils\".",
+      "examples": [
+        {
+          "target": "Marie et Paul ? Ils sont ici.",
+          "known": "Marie and Paul? They are here."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "Je ___ de Londres.",
+      "options": [
+        "es",
+        "est",
+        "suis"
+      ],
+      "correct_index": 2,
+      "explanation": "Je suis."
+    },
+    {
+      "prompt": "Tu ___ très gentil.",
+      "options": [
+        "est",
+        "es",
+        "suis"
+      ],
+      "correct_index": 1,
+      "explanation": "Tu es."
+    },
+    {
+      "prompt": "Lucie ___ médecin.",
+      "options": [
+        "es",
+        "est",
+        "sont"
+      ],
+      "correct_index": 1,
+      "explanation": "Lucie is \"she\": elle est."
+    },
+    {
+      "prompt": "Nous ___ à la maison.",
+      "options": [
+        "êtes",
+        "sommes",
+        "sont"
+      ],
+      "correct_index": 1,
+      "explanation": "Nous sommes."
+    },
+    {
+      "prompt": "Vous ___ français ?",
+      "options": [
+        "sommes",
+        "est",
+        "êtes"
+      ],
+      "correct_index": 2,
+      "explanation": "Vous êtes."
+    },
+    {
+      "prompt": "Paul et Marie ___ mariés.",
+      "options": [
+        "sont",
+        "est",
+        "sommes"
+      ],
+      "correct_index": 0,
+      "explanation": "Two people are \"they\": ils sont."
+    },
+    {
+      "prompt": "Le café ___ chaud.",
+      "options": [
+        "est",
+        "et",
+        "es"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Is\" is \"est\". \"Et\" means \"and\"."
+    },
+    {
+      "prompt": "Paul ___ Julie sont ici.",
+      "options": [
+        "es",
+        "est",
+        "et"
+      ],
+      "correct_index": 2,
+      "explanation": "\"And\" is \"et\": Paul et Julie."
+    },
+    {
+      "prompt": "Mon frère et moi, nous ___ grands.",
+      "options": [
+        "êtes",
+        "sont",
+        "sommes"
+      ],
+      "correct_index": 2,
+      "explanation": "Nous sommes."
+    },
+    {
+      "prompt": "On ___ en vacances !",
+      "options": [
+        "est",
+        "sont",
+        "sommes"
+      ],
+      "correct_index": 0,
+      "explanation": "\"On\" means \"we\", with the verb of \"he\": on est."
+    },
+    {
+      "prompt": "Les clés ___ sur la table.",
+      "options": [
+        "sont",
+        "est",
+        "êtes"
+      ],
+      "correct_index": 0,
+      "explanation": "The keys are \"they\": elles sont."
+    },
+    {
+      "prompt": "Madame, vous ___ anglaise ?",
+      "options": [
+        "est",
+        "es",
+        "êtes"
+      ],
+      "correct_index": 2,
+      "explanation": "The polite \"you\" is \"vous\": vous êtes."
+    },
+    {
+      "prompt": "Où ___ les toilettes ?",
+      "options": [
+        "sommes",
+        "sont",
+        "est"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Les toilettes\" is plural: sont."
+    },
+    {
+      "prompt": "___ suis fatigué.",
+      "options": [
+        "Il",
+        "Tu",
+        "Je"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Suis\" goes with \"je\"."
+    },
+    {
+      "prompt": "Anna et Julie ? ___ sont à l'école.",
+      "options": [
+        "Elles",
+        "Ils",
+        "Elle"
+      ],
+      "correct_index": 0,
+      "explanation": "Only women: elles."
+    },
+    {
+      "prompt": "Marc et Sophie ? ___ sont au cinéma.",
+      "options": [
+        "Ils",
+        "Il",
+        "Elles"
+      ],
+      "correct_index": 0,
+      "explanation": "With a man among them it is \"ils\"."
+    },
+    {
+      "prompt": "Tu ___ prêt ?",
+      "options": [
+        "êtes",
+        "es",
+        "est"
+      ],
+      "correct_index": 1,
+      "explanation": "Tu es."
+    },
+    {
+      "prompt": "C'___ mon frère.",
+      "options": [
+        "est",
+        "et",
+        "es"
+      ],
+      "correct_index": 0,
+      "explanation": "\"This is\" is \"c'est\"."
+    },
+    {
+      "prompt": "Les enfants ___ contents.",
+      "options": [
+        "sommes",
+        "est",
+        "sont"
+      ],
+      "correct_index": 2,
+      "explanation": "The children are \"they\": ils sont."
+    },
+    {
+      "prompt": "Vous ___ mes amis.",
+      "options": [
+        "es",
+        "sont",
+        "êtes"
+      ],
+      "correct_index": 2,
+      "explanation": "Vous êtes."
+    }
+  ]
+}

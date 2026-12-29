@@ -1,0 +1,273 @@
+{
+  "id": "reflexive",
+  "title": "Je me lève",
+  "subtitle": "Verbs with \"myself\"",
+  "level": "a2",
+  "sections": [
+    {
+      "heading": "The extra word",
+      "body": "me, te, se, nous, vous, se. It says that you do it to yourself, and it goes in front of the verb.\nBefore a vowel: m', t', s'.",
+      "examples": [
+        {
+          "target": "Je me lève à sept heures.",
+          "known": "I get up at seven."
+        },
+        {
+          "target": "Comment tu t'appelles ?",
+          "known": "What's your name?"
+        },
+        {
+          "target": "Il se lave.",
+          "known": "He washes himself."
+        }
+      ]
+    },
+    {
+      "heading": "Everyday verbs",
+      "body": "se lever (get up), se réveiller (wake up), s'habiller (get dressed), s'asseoir (sit down), se coucher (go to bed), s'endormir (fall asleep), se dépêcher (hurry)",
+      "examples": []
+    },
+    {
+      "heading": "With \"not\"",
+      "body": "\"Ne\" comes before the little word, \"pas\" after the verb.",
+      "examples": [
+        {
+          "target": "Je ne me lève pas tôt.",
+          "known": "I don't get up early."
+        }
+      ]
+    },
+    {
+      "heading": "After another verb",
+      "body": "The little word stays in front of its own verb and still agrees.",
+      "examples": [
+        {
+          "target": "Je dois me lever.",
+          "known": "I have to get up."
+        }
+      ]
+    },
+    {
+      "heading": "\"The\" hands, not \"my\" hands",
+      "body": "",
+      "examples": [
+        {
+          "target": "Je me lave les mains.",
+          "known": "I wash my hands."
+        }
+      ]
+    },
+    {
+      "heading": "Each other",
+      "body": "",
+      "examples": [
+        {
+          "target": "On se voit demain.",
+          "known": "We'll see each other tomorrow."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "Je ___ lève à six heures. (se lever)",
+      "options": [
+        "me",
+        "te",
+        "se"
+      ],
+      "correct_index": 0,
+      "explanation": "Je goes with \"me\"."
+    },
+    {
+      "prompt": "Tu ___ réveilles tôt ? (se réveiller)",
+      "options": [
+        "me",
+        "te",
+        "se"
+      ],
+      "correct_index": 1,
+      "explanation": "Tu goes with \"te\"."
+    },
+    {
+      "prompt": "Ma sœur ___ appelle Hélène. (s'appeler)",
+      "options": [
+        "s'",
+        "t'",
+        "se"
+      ],
+      "correct_index": 0,
+      "explanation": "Before a vowel \"se\" becomes \"s'\"."
+    },
+    {
+      "prompt": "Nous ___ habillons. (s'habiller)",
+      "options": [
+        "nous",
+        "vous",
+        "se"
+      ],
+      "correct_index": 0,
+      "explanation": "Nous goes with \"nous\"."
+    },
+    {
+      "prompt": "Vous ___ levez à quelle heure ? (se lever)",
+      "options": [
+        "nous",
+        "vous",
+        "se"
+      ],
+      "correct_index": 1,
+      "explanation": "Vous goes with \"vous\"."
+    },
+    {
+      "prompt": "Les enfants ___ lavent. (se laver)",
+      "options": [
+        "se",
+        "nous",
+        "les"
+      ],
+      "correct_index": 0,
+      "explanation": "They go with \"se\"."
+    },
+    {
+      "prompt": "On ___ voit demain ? (each other)",
+      "options": [
+        "nous",
+        "me",
+        "se"
+      ],
+      "correct_index": 2,
+      "explanation": "\"On\" goes with \"se\"."
+    },
+    {
+      "prompt": "Je ne ___ pas tôt. (se coucher)",
+      "options": [
+        "me couche",
+        "me coucher",
+        "couche me"
+      ],
+      "correct_index": 0,
+      "explanation": "The little word stands right before the verb."
+    },
+    {
+      "prompt": "Je dois ___ lever. (I)",
+      "options": [
+        "se",
+        "le",
+        "me"
+      ],
+      "correct_index": 2,
+      "explanation": "It still agrees with \"je\": me lever."
+    },
+    {
+      "prompt": "Nous allons ___ promener. (we)",
+      "options": [
+        "vous",
+        "nous",
+        "se"
+      ],
+      "correct_index": 1,
+      "explanation": "It still agrees with \"nous\": nous promener."
+    },
+    {
+      "prompt": "Il se lave ___ mains.",
+      "options": [
+        "les",
+        "ses",
+        "des"
+      ],
+      "correct_index": 0,
+      "explanation": "With the body French says \"the\": les mains."
+    },
+    {
+      "prompt": "Tu ___ brosses les dents ?",
+      "options": [
+        "se",
+        "tu",
+        "te"
+      ],
+      "correct_index": 2,
+      "explanation": "Tu goes with \"te\"."
+    },
+    {
+      "prompt": "Dépêche-___ ! (you, one friend)",
+      "options": [
+        "toi",
+        "te",
+        "tu"
+      ],
+      "correct_index": 0,
+      "explanation": "In a command \"te\" becomes \"toi\" and goes behind: dépêche-toi."
+    },
+    {
+      "prompt": "Asseyez-___, madame.",
+      "options": [
+        "nous",
+        "toi",
+        "vous"
+      ],
+      "correct_index": 2,
+      "explanation": "The polite command: asseyez-vous."
+    },
+    {
+      "prompt": "Paul et Julie ___ marient samedi. (se marier)",
+      "options": [
+        "se",
+        "leur",
+        "les"
+      ],
+      "correct_index": 0,
+      "explanation": "They go with \"se\": they marry each other."
+    },
+    {
+      "prompt": "Je ___ endors toujours tard. (s'endormir)",
+      "options": [
+        "m'",
+        "s'",
+        "me"
+      ],
+      "correct_index": 0,
+      "explanation": "Before a vowel \"me\" becomes \"m'\"."
+    },
+    {
+      "prompt": "Elle ne ___ souvient pas de moi.",
+      "options": [
+        "me",
+        "se",
+        "s'"
+      ],
+      "correct_index": 1,
+      "explanation": "Elle goes with \"se\"."
+    },
+    {
+      "prompt": "Tu ___ amuses bien ? (s'amuser)",
+      "options": [
+        "te",
+        "t'",
+        "s'"
+      ],
+      "correct_index": 1,
+      "explanation": "Before a vowel \"te\" becomes \"t'\"."
+    },
+    {
+      "prompt": "Je lave ___. (the car)",
+      "options": [
+        "se la voiture",
+        "me la voiture",
+        "la voiture"
+      ],
+      "correct_index": 2,
+      "explanation": "You wash something else, so there is no \"me\"."
+    },
+    {
+      "prompt": "Vous voulez ___ reposer ?",
+      "options": [
+        "se",
+        "vous",
+        "nous"
+      ],
+      "correct_index": 1,
+      "explanation": "It still agrees with \"vous\": vous reposer."
+    }
+  ]
+}

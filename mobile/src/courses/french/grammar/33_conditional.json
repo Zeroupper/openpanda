@@ -1,0 +1,273 @@
+{
+  "id": "conditional",
+  "title": "Je voudrais, il serait",
+  "subtitle": "What you would do",
+  "level": "b1",
+  "sections": [
+    {
+      "heading": "How to make it",
+      "body": "The stem of the future with the endings of the imperfect: -ais, -ais, -ait, -ions, -iez, -aient.",
+      "examples": [
+        {
+          "target": "je parlerais, tu parlerais, il parlerait",
+          "known": "I would speak ..."
+        },
+        {
+          "target": "je serais, j'aurais, j'irais, je ferais",
+          "known": "I would be, have, go, do"
+        }
+      ]
+    },
+    {
+      "heading": "Polite",
+      "body": "",
+      "examples": [
+        {
+          "target": "Je voudrais un café.",
+          "known": "I'd like a coffee."
+        },
+        {
+          "target": "Pourriez-vous m'aider ?",
+          "known": "Could you help me?"
+        }
+      ]
+    },
+    {
+      "heading": "Advice",
+      "body": "\"Tu devrais\" is \"you should\", \"tu pourrais\" is \"you could\".",
+      "examples": [
+        {
+          "target": "Tu devrais te reposer.",
+          "known": "You should rest."
+        }
+      ]
+    },
+    {
+      "heading": "In your place",
+      "body": "",
+      "examples": [
+        {
+          "target": "À ta place, je dirais non.",
+          "known": "In your place I'd say no."
+        }
+      ]
+    },
+    {
+      "heading": "Would have",
+      "body": "\"Aurais\" or \"serais\" and the participle.",
+      "examples": [
+        {
+          "target": "J'aurais préféré le thé.",
+          "known": "I would have preferred tea."
+        }
+      ]
+    },
+    {
+      "heading": "Je parlerai or parlerais?",
+      "body": "\"Parlerai\" is \"I will\", \"parlerais\" is \"I would\".",
+      "examples": []
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "Je ___ un verre d'eau, s'il vous plaît. (vouloir)",
+      "options": [
+        "voudrais",
+        "voudrai",
+        "voudrait"
+      ],
+      "correct_index": 0,
+      "explanation": "\"I would like\" is \"je voudrais\"."
+    },
+    {
+      "prompt": "___-vous m'aider ? (pouvoir, politely)",
+      "options": [
+        "Pouviez",
+        "Pourrez",
+        "Pourriez"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Could you\" is \"pourriez-vous\"."
+    },
+    {
+      "prompt": "Tu es malade, tu ___ rester au lit. (you should)",
+      "options": [
+        "devrais",
+        "devras",
+        "devais"
+      ],
+      "correct_index": 0,
+      "explanation": "\"You should\" is \"tu devrais\"."
+    },
+    {
+      "prompt": "À ta place, je ___ la vérité. (dire)",
+      "options": [
+        "dirai",
+        "dirais",
+        "disais"
+      ],
+      "correct_index": 1,
+      "explanation": "What I would do: dirais."
+    },
+    {
+      "prompt": "J'___ habiter à la mer. (I would like to)",
+      "options": [
+        "aimerais",
+        "aimais",
+        "aimerai"
+      ],
+      "correct_index": 0,
+      "explanation": "\"I would like to\" is \"j'aimerais\"."
+    },
+    {
+      "prompt": "Nous ___ heureux de vous voir. (être, would)",
+      "options": [
+        "étions",
+        "serions",
+        "serons"
+      ],
+      "correct_index": 1,
+      "explanation": "\"We would be\" is \"nous serions\"."
+    },
+    {
+      "prompt": "Qu'est-ce que tu ___ avec un million d'euros ? (faire, would)",
+      "options": [
+        "feras",
+        "ferais",
+        "faisais"
+      ],
+      "correct_index": 1,
+      "explanation": "What you would do: ferais."
+    },
+    {
+      "prompt": "Ils ___ plus de temps. (avoir, would)",
+      "options": [
+        "auraient",
+        "avaient",
+        "auront"
+      ],
+      "correct_index": 0,
+      "explanation": "\"They would have\" is \"ils auraient\"."
+    },
+    {
+      "prompt": "Paul ___ une voiture, mais il n'a pas d'argent. (acheter, would)",
+      "options": [
+        "achètera",
+        "achetait",
+        "achèterait"
+      ],
+      "correct_index": 2,
+      "explanation": "\"He would buy\" is \"il achèterait\"."
+    },
+    {
+      "prompt": "J'___ préféré rester. (I would have)",
+      "options": [
+        "serais",
+        "aurais",
+        "aurai"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Préférer\" goes with \"avoir\": j'aurais préféré."
+    },
+    {
+      "prompt": "Je ___ venu, mais j'étais malade. (I would have)",
+      "options": [
+        "aurais",
+        "serais",
+        "serai"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Venir\" goes with \"être\": je serais venu."
+    },
+    {
+      "prompt": "Il a dit qu'il ___ demain. (venir, would)",
+      "options": [
+        "viendrais",
+        "venir",
+        "viendrait"
+      ],
+      "correct_index": 2,
+      "explanation": "\"He said he would\" takes the conditional: viendrait."
+    },
+    {
+      "prompt": "Vous ___ fermer la porte ? (vouloir, politely)",
+      "options": [
+        "vouliez",
+        "voudrez",
+        "voudriez"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Would you\" is \"vous voudriez\"."
+    },
+    {
+      "prompt": "On ___ aller au cinéma ! (we could)",
+      "options": [
+        "pourra",
+        "pouvait",
+        "pourrait"
+      ],
+      "correct_index": 2,
+      "explanation": "\"We could\", for an idea, is \"on pourrait\"."
+    },
+    {
+      "prompt": "Sans toi, je ___ perdu. (être, would)",
+      "options": [
+        "serai",
+        "serais",
+        "étais"
+      ],
+      "correct_index": 1,
+      "explanation": "What would be so: serais."
+    },
+    {
+      "prompt": "Tu ___ dû m'appeler ! (you should have)",
+      "options": [
+        "aurais",
+        "serais",
+        "auras"
+      ],
+      "correct_index": 0,
+      "explanation": "\"You should have\" is \"tu aurais dû\"."
+    },
+    {
+      "prompt": "Moi, je n'___ pas dans cette rue la nuit. (aller, would)",
+      "options": [
+        "irais",
+        "allais",
+        "irai"
+      ],
+      "correct_index": 0,
+      "explanation": "\"I wouldn't go\" is \"je n'irais pas\"."
+    },
+    {
+      "prompt": "Elle ___ venir, mais elle travaille. (she would like to)",
+      "options": [
+        "voudrait",
+        "voudra",
+        "veuille"
+      ],
+      "correct_index": 0,
+      "explanation": "\"She would like\" is \"elle voudrait\"."
+    },
+    {
+      "prompt": "Nous ___ le faire ensemble. (we could)",
+      "options": [
+        "pourrions",
+        "pourrons",
+        "pouvions"
+      ],
+      "correct_index": 0,
+      "explanation": "\"We could\" is \"nous pourrions\"."
+    },
+    {
+      "prompt": "Ça te ___ de dîner avec nous ? (plaire, would)",
+      "options": [
+        "plaisait",
+        "plairait",
+        "plaira"
+      ],
+      "correct_index": 1,
+      "explanation": "An invitation: ça te plairait."
+    }
+  ]
+}

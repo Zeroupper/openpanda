@@ -1,0 +1,274 @@
+{
+  "id": "genders",
+  "title": "Le, la, l'",
+  "subtitle": "Every noun has a gender",
+  "level": "a1",
+  "sections": [
+    {
+      "heading": "Masculine and feminine",
+      "body": "Every noun is masculine or feminine, things too. \"The\" is \"le\" for masculine and \"la\" for feminine. Learn each noun together with its article.",
+      "examples": [
+        {
+          "target": "le livre",
+          "known": "the book"
+        },
+        {
+          "target": "la maison",
+          "known": "the house"
+        }
+      ]
+    },
+    {
+      "heading": "L' before a vowel",
+      "body": "Before a vowel \"le\" and \"la\" both become \"l'\". The same goes for most words with an h, because you don't hear it.",
+      "examples": [
+        {
+          "target": "l'ami",
+          "known": "the friend"
+        },
+        {
+          "target": "l'eau",
+          "known": "the water"
+        },
+        {
+          "target": "l'homme",
+          "known": "the man"
+        }
+      ]
+    },
+    {
+      "heading": "Endings that help",
+      "body": "Words in -tion, -té and -ette are nearly always feminine. Words in -age, -ment and -eau are nearly always masculine.",
+      "examples": [
+        {
+          "target": "la question, la liberté",
+          "known": "the question, freedom"
+        },
+        {
+          "target": "le voyage, le gâteau",
+          "known": "the trip, the cake"
+        }
+      ]
+    },
+    {
+      "heading": "A few traps",
+      "body": "",
+      "examples": [
+        {
+          "target": "la main",
+          "known": "the hand"
+        },
+        {
+          "target": "le problème",
+          "known": "the problem"
+        },
+        {
+          "target": "l'eau est froide (feminine)",
+          "known": "the water is cold"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "___ livre est sur la table.",
+      "options": [
+        "L'",
+        "Le",
+        "La"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Livre\" (book) is masculine: le livre."
+    },
+    {
+      "prompt": "___ maison est grande.",
+      "options": [
+        "Le",
+        "L'",
+        "La"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Maison\" is feminine: la maison."
+    },
+    {
+      "prompt": "___ école est fermée.",
+      "options": [
+        "Le",
+        "La",
+        "L'"
+      ],
+      "correct_index": 2,
+      "explanation": "\"École\" starts with a vowel: l'école."
+    },
+    {
+      "prompt": "___ homme est grand.",
+      "options": [
+        "Le",
+        "La",
+        "L'"
+      ],
+      "correct_index": 2,
+      "explanation": "You don't hear the h, so it is l'homme."
+    },
+    {
+      "prompt": "___ voiture est rouge.",
+      "options": [
+        "L'",
+        "Le",
+        "La"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Voiture\" is feminine: la voiture."
+    },
+    {
+      "prompt": "___ problème est simple.",
+      "options": [
+        "Le",
+        "L'",
+        "La"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Problème\" is masculine, even with an e at the end: le problème."
+    },
+    {
+      "prompt": "___ main gauche",
+      "options": [
+        "l'",
+        "le",
+        "la"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Main\" is feminine: la main."
+    },
+    {
+      "prompt": "___ hôtel est près de la gare.",
+      "options": [
+        "La",
+        "L'",
+        "Le"
+      ],
+      "correct_index": 1,
+      "explanation": "You don't hear the h, so it is l'hôtel."
+    },
+    {
+      "prompt": "___ voyage est long.",
+      "options": [
+        "Le",
+        "La",
+        "L'"
+      ],
+      "correct_index": 0,
+      "explanation": "Words in -age are nearly always masculine: le voyage."
+    },
+    {
+      "prompt": "___ question est facile.",
+      "options": [
+        "Le",
+        "La",
+        "L'"
+      ],
+      "correct_index": 1,
+      "explanation": "Words in -tion are feminine: la question."
+    },
+    {
+      "prompt": "___ gâteau est bon.",
+      "options": [
+        "La",
+        "L'",
+        "Le"
+      ],
+      "correct_index": 2,
+      "explanation": "Words in -eau are nearly always masculine: le gâteau."
+    },
+    {
+      "prompt": "___ soleil et la lune",
+      "options": [
+        "le",
+        "la",
+        "l'"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Soleil\" is masculine: le soleil."
+    },
+    {
+      "prompt": "Où est ___ clé ?",
+      "options": [
+        "l'",
+        "le",
+        "la"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Clé\" is feminine: la clé."
+    },
+    {
+      "prompt": "Je cherche ___ gare.",
+      "options": [
+        "le",
+        "l'",
+        "la"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Gare\" is feminine: la gare."
+    },
+    {
+      "prompt": "Je ferme ___ porte.",
+      "options": [
+        "le",
+        "la",
+        "l'"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Porte\" is feminine: la porte."
+    },
+    {
+      "prompt": "Il mange ___ orange.",
+      "options": [
+        "l'",
+        "le",
+        "la"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Orange\" starts with a vowel: l'orange."
+    },
+    {
+      "prompt": "___ appartement est petit.",
+      "options": [
+        "Le",
+        "La",
+        "L'"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Appartement\" starts with a vowel: l'appartement."
+    },
+    {
+      "prompt": "___ chat dort.",
+      "options": [
+        "L'",
+        "Le",
+        "La"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Chat\" is masculine: le chat."
+    },
+    {
+      "prompt": "___ nuit est longue.",
+      "options": [
+        "Le",
+        "L'",
+        "La"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Nuit\" is feminine: la nuit."
+    },
+    {
+      "prompt": "___ université est loin.",
+      "options": [
+        "Le",
+        "L'",
+        "La"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Université\" starts with a vowel: l'université."
+    }
+  ]
+}

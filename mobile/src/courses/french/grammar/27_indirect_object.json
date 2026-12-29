@@ -1,0 +1,257 @@
+{
+  "id": "indirect_object",
+  "title": "Lui, leur",
+  "subtitle": "To him, to her, to them",
+  "level": "a2",
+  "sections": [
+    {
+      "heading": "To somebody",
+      "body": "Verbs with \"à\": parler à, dire à, donner à, demander à, téléphoner à, écrire à, répondre à. \"To him\" and \"to her\" are both \"lui\", \"to them\" is \"leur\".\nMe, te, nous and vous are the same as always.",
+      "examples": [
+        {
+          "target": "Je lui parle.",
+          "known": "I'm talking to him, or to her."
+        },
+        {
+          "target": "Je leur écris.",
+          "known": "I'm writing to them."
+        },
+        {
+          "target": "Il me donne un livre.",
+          "known": "He gives me a book."
+        }
+      ]
+    },
+    {
+      "heading": "English hides the \"to\"",
+      "body": "",
+      "examples": [
+        {
+          "target": "Je lui téléphone.",
+          "known": "I'm phoning him."
+        },
+        {
+          "target": "Tu lui as demandé ?",
+          "known": "Did you ask him?"
+        }
+      ]
+    },
+    {
+      "heading": "Leur has no -s here",
+      "body": "\"Leur\" before a verb never changes. \"Leurs enfants\" is \"their children\".",
+      "examples": []
+    },
+    {
+      "heading": "After \"with\", \"for\", \"at\"",
+      "body": "Then it is moi, toi, lui, elle, nous, vous, eux, elles.",
+      "examples": [
+        {
+          "target": "avec moi, pour lui, chez eux",
+          "known": "with me, for him, at their place"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "Je parle à Paul. Je ___ parle.",
+      "options": [
+        "le",
+        "lui",
+        "leur"
+      ],
+      "correct_index": 1,
+      "explanation": "\"To him\" is \"lui\"."
+    },
+    {
+      "prompt": "Je parle à Marie. Je ___ parle.",
+      "options": [
+        "lui",
+        "elle",
+        "la"
+      ],
+      "correct_index": 0,
+      "explanation": "\"To her\" is also \"lui\"."
+    },
+    {
+      "prompt": "J'écris à mes parents. Je ___ écris.",
+      "options": [
+        "lui",
+        "les",
+        "leur"
+      ],
+      "correct_index": 2,
+      "explanation": "\"To them\" is \"leur\"."
+    },
+    {
+      "prompt": "Il ___ donne un cadeau. (to me)",
+      "options": [
+        "m'",
+        "me",
+        "moi"
+      ],
+      "correct_index": 1,
+      "explanation": "\"To me\" is \"me\"."
+    },
+    {
+      "prompt": "Je ___ téléphone ce soir. (you, one friend)",
+      "options": [
+        "t'",
+        "te",
+        "toi"
+      ],
+      "correct_index": 1,
+      "explanation": "\"To you\" is \"te\"."
+    },
+    {
+      "prompt": "Tu ___ as répondu ? (him)",
+      "options": [
+        "le",
+        "lui",
+        "l'"
+      ],
+      "correct_index": 1,
+      "explanation": "You answer \"to\" somebody: lui."
+    },
+    {
+      "prompt": "Je ___ ai dit la vérité. (them)",
+      "options": [
+        "leur",
+        "les",
+        "leurs"
+      ],
+      "correct_index": 0,
+      "explanation": "\"To them\" is \"leur\", without an -s."
+    },
+    {
+      "prompt": "Ce cadeau est pour ___. (me)",
+      "options": [
+        "moi",
+        "je",
+        "me"
+      ],
+      "correct_index": 0,
+      "explanation": "After \"pour\": moi."
+    },
+    {
+      "prompt": "Tu viens avec ___ ? (us)",
+      "options": [
+        "nous",
+        "on",
+        "notre"
+      ],
+      "correct_index": 0,
+      "explanation": "After \"avec\": nous."
+    },
+    {
+      "prompt": "Je vais chez ___. (them, Paul and Marc)",
+      "options": [
+        "leur",
+        "ils",
+        "eux"
+      ],
+      "correct_index": 2,
+      "explanation": "After \"chez\": eux."
+    },
+    {
+      "prompt": "Elle habite avec ___. (him)",
+      "options": [
+        "lui",
+        "le",
+        "il"
+      ],
+      "correct_index": 0,
+      "explanation": "After \"avec\": lui."
+    },
+    {
+      "prompt": "Je ___ vois demain. (him)",
+      "options": [
+        "leur",
+        "lui",
+        "le"
+      ],
+      "correct_index": 2,
+      "explanation": "You see somebody, without \"à\": le."
+    },
+    {
+      "prompt": "Il ___ demande l'heure. (her)",
+      "options": [
+        "lui",
+        "l'",
+        "la"
+      ],
+      "correct_index": 0,
+      "explanation": "You ask \"to\" somebody: lui."
+    },
+    {
+      "prompt": "Nous ___ écoutons. (them)",
+      "options": [
+        "eux",
+        "les",
+        "leur"
+      ],
+      "correct_index": 1,
+      "explanation": "You listen to them, but in French without \"à\": les."
+    },
+    {
+      "prompt": "Je ___ explique la règle. (them)",
+      "options": [
+        "les",
+        "leur",
+        "leurs"
+      ],
+      "correct_index": 1,
+      "explanation": "You explain \"to\" somebody: leur."
+    },
+    {
+      "prompt": "___, je suis français. (as for me)",
+      "options": [
+        "Me",
+        "Moi",
+        "Mon"
+      ],
+      "correct_index": 1,
+      "explanation": "To stress it: moi."
+    },
+    {
+      "prompt": "Paul est plus grand que ___. (you, one friend)",
+      "options": [
+        "toi",
+        "tu",
+        "te"
+      ],
+      "correct_index": 0,
+      "explanation": "After \"que\": toi."
+    },
+    {
+      "prompt": "Donne-___ ton numéro. (me)",
+      "options": [
+        "m'",
+        "moi",
+        "me"
+      ],
+      "correct_index": 1,
+      "explanation": "In a command it goes behind: donne-moi."
+    },
+    {
+      "prompt": "Ça ___ plaît ? (you, politely)",
+      "options": [
+        "votre",
+        "vous",
+        "te"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Plaire à\": ça vous plaît."
+    },
+    {
+      "prompt": "C'est à ___, ce sac ? (you, one friend)",
+      "options": [
+        "toi",
+        "te",
+        "ton"
+      ],
+      "correct_index": 0,
+      "explanation": "After \"à\", for what belongs to you: à toi."
+    }
+  ]
+}

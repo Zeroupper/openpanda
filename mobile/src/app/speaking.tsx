@@ -16,6 +16,7 @@ import {
   sentencesToPromote,
 } from "../core/speaking";
 import { matchedWords, saidRight } from "../core/spoken";
+import { shownWords } from "../core/task";
 import { courseSetting, setCourseSetting } from "../data/settings";
 import { toast } from "../device/dialogs";
 import { playVerdict } from "../device/sounds";
@@ -151,6 +152,7 @@ export default function Speaking() {
   }
 
   const matched = matchedWords(heard, target);
+  const words = shownWords(target);
   return (
     <View style={{ flex: 1 }}>
       <Stack.Screen options={{ title: tr("Speaking") }} />
@@ -209,7 +211,7 @@ export default function Speaking() {
         <Card>
           <Row>
             <Text size={26} weight={700} style={{ flex: 1 }}>
-              {target.split(/\s+/).map((word, i) => (
+              {words.map((word, i) => (
                 <Text
                   key={i}
                   size={26}
@@ -221,7 +223,7 @@ export default function Speaking() {
                         : undefined
                   }
                   weight={700}
-                  onLongPress={() => showWord({ tokens: target.split(/(?<=\s)/), index: i })}
+                  onLongPress={() => showWord({ tokens: words.map((w) => `${w} `), index: i })}
                 >
                   {word}{" "}
                 </Text>

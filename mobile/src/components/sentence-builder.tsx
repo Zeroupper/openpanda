@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState, type Ref } from "react";
 import { Animated, PanResponder, View, type ViewInstance } from "react-native";
 import { placeAt } from "../core/place-at";
-import { differences, sentenceTiles } from "../core/task";
+import { differences, sentenceTiles, shownWords } from "../core/task";
 import { speak } from "../device/speech";
 import { showWord } from "../state/shown-word";
 import { Row } from "../ui/card";
@@ -253,8 +253,7 @@ function Tile({ ref, text, mark, locked, onTap, onDrop, onDrag }: TileProps) {
  * button that says it. */
 export function Correction({ sentence, built }: { sentence: string; built: string[] }) {
   const { hues } = useTheme();
-  // A mark that stands alone, as in "Bonjour !", stays with its word.
-  const words = sentence.split(/\s+(?![.,!?;:"]+(?:\s|$))/);
+  const words = shownWords(sentence);
   const { missed } = differences(built, sentenceTiles(sentence));
   return (
     <Row gap={4}>

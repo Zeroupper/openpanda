@@ -1,0 +1,278 @@
+{
+  "id": "opinions",
+  "title": "Je pense que, je ne crois pas que",
+  "subtitle": "Opinions, feelings, doubts",
+  "level": "b1",
+  "sections": [
+    {
+      "heading": "Thinking: no subjunctive",
+      "body": "After \"je pense que\", \"je crois que\", \"je trouve que\", \"je suis sûr que\" nothing changes.",
+      "examples": [
+        {
+          "target": "Je pense qu'il a raison.",
+          "known": "I think he's right."
+        }
+      ]
+    },
+    {
+      "heading": "Not thinking: subjunctive",
+      "body": "With a \"not\" there is a doubt, and the verb changes.",
+      "examples": [
+        {
+          "target": "Je ne pense pas qu'il ait raison.",
+          "known": "I don't think he's right."
+        },
+        {
+          "target": "Je doute que ce soit vrai.",
+          "known": "I doubt that it's true."
+        }
+      ]
+    },
+    {
+      "heading": "Feelings",
+      "body": "",
+      "examples": [
+        {
+          "target": "Je suis content que tu sois là.",
+          "known": "I'm glad you're here."
+        },
+        {
+          "target": "J'ai peur qu'il soit trop tard.",
+          "known": "I'm afraid it's too late."
+        }
+      ]
+    },
+    {
+      "heading": "\"It is ... that\"",
+      "body": "\"Il est important, possible, normal, dommage que\" take it. \"Il est vrai, clair, certain que\" don't.",
+      "examples": [
+        {
+          "target": "C'est dommage qu'il ne vienne pas.",
+          "known": "It's a pity he isn't coming."
+        }
+      ]
+    },
+    {
+      "heading": "Same person: de",
+      "body": "",
+      "examples": [
+        {
+          "target": "Je suis content d'être ici.",
+          "known": "I'm glad to be here."
+        }
+      ]
+    },
+    {
+      "heading": "In my opinion",
+      "body": "",
+      "examples": [
+        {
+          "target": "À mon avis, c'est une bonne idée.",
+          "known": "In my opinion it's a good idea."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "Je pense qu'il ___ raison. (avoir)",
+      "options": [
+        "ait",
+        "a",
+        "avoir"
+      ],
+      "correct_index": 1,
+      "explanation": "After \"je pense que\" nothing changes: a."
+    },
+    {
+      "prompt": "Je ne pense pas qu'il ___ raison. (avoir)",
+      "options": [
+        "a",
+        "avoir",
+        "ait"
+      ],
+      "correct_index": 2,
+      "explanation": "With a \"not\" there is a doubt: ait."
+    },
+    {
+      "prompt": "Je suis content que tu ___ là. (être)",
+      "options": [
+        "seras",
+        "sois",
+        "es"
+      ],
+      "correct_index": 1,
+      "explanation": "A feeling takes the subjunctive: sois."
+    },
+    {
+      "prompt": "Je suis sûr qu'elle ___ ce soir. (venir)",
+      "options": [
+        "vienne",
+        "viendra",
+        "venir"
+      ],
+      "correct_index": 1,
+      "explanation": "When you are sure there is no subjunctive: viendra."
+    },
+    {
+      "prompt": "Je doute que ce ___ vrai. (être)",
+      "options": [
+        "sera",
+        "soit",
+        "est"
+      ],
+      "correct_index": 1,
+      "explanation": "A doubt takes the subjunctive: soit."
+    },
+    {
+      "prompt": "J'ai peur qu'il ___ trop tard. (être)",
+      "options": [
+        "soit",
+        "sera",
+        "est"
+      ],
+      "correct_index": 0,
+      "explanation": "A fear takes the subjunctive: soit."
+    },
+    {
+      "prompt": "C'est dommage que vous ne ___ pas venir. (pouvoir)",
+      "options": [
+        "pouvez",
+        "puissiez",
+        "pourrez"
+      ],
+      "correct_index": 1,
+      "explanation": "After \"c'est dommage que\": puissiez."
+    },
+    {
+      "prompt": "Il est important que tu ___ tout. (savoir)",
+      "options": [
+        "saches",
+        "sais",
+        "sauras"
+      ],
+      "correct_index": 0,
+      "explanation": "After \"il est important que\": saches."
+    },
+    {
+      "prompt": "Il est vrai que la vie ___ chère. (être)",
+      "options": [
+        "est",
+        "être",
+        "soit"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Il est vrai que\" is a fact: est."
+    },
+    {
+      "prompt": "Je crois que tu te ___. (tromper)",
+      "options": [
+        "tromper",
+        "trompes",
+        "trompe"
+      ],
+      "correct_index": 1,
+      "explanation": "After \"je crois que\" nothing changes: tu te trompes."
+    },
+    {
+      "prompt": "Il est possible qu'il ___ demain. (pleuvoir)",
+      "options": [
+        "pleut",
+        "pleuve",
+        "pleuvra"
+      ],
+      "correct_index": 1,
+      "explanation": "After \"il est possible que\": pleuve."
+    },
+    {
+      "prompt": "Je suis content ___ ici. (to be, I)",
+      "options": [
+        "être",
+        "d'être",
+        "que je sois"
+      ],
+      "correct_index": 1,
+      "explanation": "The same person, so \"de\" and the infinitive."
+    },
+    {
+      "prompt": "Je suis triste que tu ___. (partir)",
+      "options": [
+        "partes",
+        "pars",
+        "partiras"
+      ],
+      "correct_index": 0,
+      "explanation": "A feeling takes the subjunctive: partes."
+    },
+    {
+      "prompt": "Je trouve que ce film ___ trop long. (être)",
+      "options": [
+        "soit",
+        "est",
+        "être"
+      ],
+      "correct_index": 1,
+      "explanation": "After \"je trouve que\" nothing changes: est."
+    },
+    {
+      "prompt": "Je ne crois pas que ce ___ une bonne idée. (être)",
+      "options": [
+        "est",
+        "soit",
+        "sois"
+      ],
+      "correct_index": 1,
+      "explanation": "With a \"not\" there is a doubt: soit."
+    },
+    {
+      "prompt": "C'est normal que les enfants ___ du bruit. (faire)",
+      "options": [
+        "font",
+        "fassent",
+        "feront"
+      ],
+      "correct_index": 1,
+      "explanation": "After \"c'est normal que\": fassent."
+    },
+    {
+      "prompt": "Il est clair qu'il ne ___ pas. (comprendre)",
+      "options": [
+        "comprenne",
+        "comprend",
+        "comprendre"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Il est clair que\" is a fact: comprend."
+    },
+    {
+      "prompt": "Il vaut mieux que nous ___ maintenant. (partir)",
+      "options": [
+        "partons",
+        "partirons",
+        "partions"
+      ],
+      "correct_index": 2,
+      "explanation": "After \"il vaut mieux que\": partions."
+    },
+    {
+      "prompt": "___, c'est trop cher. (in my opinion)",
+      "options": [
+        "Je pense",
+        "Mon avis",
+        "À mon avis"
+      ],
+      "correct_index": 2,
+      "explanation": "\"In my opinion\" is \"à mon avis\"."
+    },
+    {
+      "prompt": "Je suis surprise qu'il ne ___ rien. (dire)",
+      "options": [
+        "dira",
+        "dise",
+        "dit"
+      ],
+      "correct_index": 1,
+      "explanation": "A feeling takes the subjunctive: dise."
+    }
+  ]
+}

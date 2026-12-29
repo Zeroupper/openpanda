@@ -1,0 +1,267 @@
+{
+  "id": "present_er",
+  "title": "Je parle, tu parles",
+  "subtitle": "Verbs in -er",
+  "level": "a1",
+  "sections": [
+    {
+      "heading": "One ending per person",
+      "body": "Take off -er and add: -e, -es, -e, -ons, -ez, -ent.",
+      "examples": [
+        {
+          "target": "je parle, tu parles, il parle",
+          "known": "I speak, you speak, he speaks"
+        },
+        {
+          "target": "nous parlons, vous parlez, ils parlent",
+          "known": "we speak, you speak, they speak"
+        }
+      ]
+    },
+    {
+      "heading": "Many sound the same",
+      "body": "\"Parle\", \"parles\" and \"parlent\" all sound the same: you never hear -es or -ent.",
+      "examples": []
+    },
+    {
+      "heading": "Also \"am speaking\"",
+      "body": "\"Je parle\" means both \"I speak\" and \"I'm speaking\".",
+      "examples": [
+        {
+          "target": "Je travaille dans une banque.",
+          "known": "I work at a bank."
+        },
+        {
+          "target": "Je cherche mes clés.",
+          "known": "I'm looking for my keys."
+        }
+      ]
+    },
+    {
+      "heading": "Je becomes j'",
+      "body": "",
+      "examples": [
+        {
+          "target": "J'habite à Paris.",
+          "known": "I live in Paris."
+        }
+      ]
+    },
+    {
+      "heading": "Small spelling changes",
+      "body": "Before -ons, \"manger\" keeps its e and \"commencer\" gets a ç. \"Acheter\" gets an accent where the ending is silent.",
+      "examples": [
+        {
+          "target": "nous mangeons, nous commençons",
+          "known": "we eat, we begin"
+        },
+        {
+          "target": "j'achète, nous achetons",
+          "known": "I buy, we buy"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "Je ___ français. (parler)",
+      "options": [
+        "parle",
+        "parles",
+        "parlent"
+      ],
+      "correct_index": 0,
+      "explanation": "Je takes -e: parle."
+    },
+    {
+      "prompt": "Tu ___ bien. (chanter)",
+      "options": [
+        "chante",
+        "chantes",
+        "chantent"
+      ],
+      "correct_index": 1,
+      "explanation": "Tu takes -es: chantes."
+    },
+    {
+      "prompt": "Marie ___ dans un bureau. (travailler)",
+      "options": [
+        "travaillent",
+        "travailles",
+        "travaille"
+      ],
+      "correct_index": 2,
+      "explanation": "Elle takes -e: travaille."
+    },
+    {
+      "prompt": "Nous ___ à Lyon. (habiter)",
+      "options": [
+        "habitons",
+        "habitez",
+        "habitent"
+      ],
+      "correct_index": 0,
+      "explanation": "Nous takes -ons: habitons."
+    },
+    {
+      "prompt": "Vous ___ la télévision ? (regarder)",
+      "options": [
+        "regardons",
+        "regardent",
+        "regardez"
+      ],
+      "correct_index": 2,
+      "explanation": "Vous takes -ez: regardez."
+    },
+    {
+      "prompt": "Les enfants ___ dans le jardin. (jouer)",
+      "options": [
+        "jouent",
+        "joue",
+        "jouons"
+      ],
+      "correct_index": 0,
+      "explanation": "They take -ent: jouent."
+    },
+    {
+      "prompt": "Nous ___ à midi. (manger)",
+      "options": [
+        "mangons",
+        "mangeons",
+        "mangez"
+      ],
+      "correct_index": 1,
+      "explanation": "The e stays to keep the soft sound: mangeons."
+    },
+    {
+      "prompt": "Nous ___ demain. (commencer)",
+      "options": [
+        "commencez",
+        "commençons",
+        "commencons"
+      ],
+      "correct_index": 1,
+      "explanation": "The ç keeps the soft sound: commençons."
+    },
+    {
+      "prompt": "J'___ du pain. (acheter)",
+      "options": [
+        "achete",
+        "achètes",
+        "achète"
+      ],
+      "correct_index": 2,
+      "explanation": "It gets an accent where the ending is silent: j'achète."
+    },
+    {
+      "prompt": "___ habite ici.",
+      "options": [
+        "J'",
+        "Tu",
+        "Je"
+      ],
+      "correct_index": 0,
+      "explanation": "Before a vowel or a silent h \"je\" becomes \"j'\"."
+    },
+    {
+      "prompt": "Ils ___ de la musique. (écouter)",
+      "options": [
+        "écoute",
+        "écoutent",
+        "écoutez"
+      ],
+      "correct_index": 1,
+      "explanation": "They take -ent: écoutent."
+    },
+    {
+      "prompt": "On ___ au tennis. (jouer)",
+      "options": [
+        "joue",
+        "jouent",
+        "jouons"
+      ],
+      "correct_index": 0,
+      "explanation": "\"On\" has the verb of \"he\": on joue."
+    },
+    {
+      "prompt": "Vous ___ anglais ? (parler)",
+      "options": [
+        "parles",
+        "parlez",
+        "parlent"
+      ],
+      "correct_index": 1,
+      "explanation": "Vous takes -ez: parlez."
+    },
+    {
+      "prompt": "Mon père ___ la cuisine. (nettoyer)",
+      "options": [
+        "nettoies",
+        "nettoye",
+        "nettoie"
+      ],
+      "correct_index": 2,
+      "explanation": "The y becomes i where the ending is silent: nettoie."
+    },
+    {
+      "prompt": "Tu ___ tes clés ? (chercher)",
+      "options": [
+        "cherches",
+        "cherchez",
+        "cherche"
+      ],
+      "correct_index": 0,
+      "explanation": "Tu takes -es: cherches."
+    },
+    {
+      "prompt": "Paul et moi, nous ___ ensemble. (étudier)",
+      "options": [
+        "étudions",
+        "étudiez",
+        "étudient"
+      ],
+      "correct_index": 0,
+      "explanation": "Nous takes -ons: étudions."
+    },
+    {
+      "prompt": "Elles ___ au restaurant. (manger)",
+      "options": [
+        "mange",
+        "mangent",
+        "mangeons"
+      ],
+      "correct_index": 1,
+      "explanation": "They take -ent: mangent."
+    },
+    {
+      "prompt": "Je ___ mes amis à la gare. (retrouver)",
+      "options": [
+        "retrouvent",
+        "retrouves",
+        "retrouve"
+      ],
+      "correct_index": 2,
+      "explanation": "Je takes -e: retrouve."
+    },
+    {
+      "prompt": "Le film ___ à huit heures. (commencer)",
+      "options": [
+        "commence",
+        "commencent",
+        "commences"
+      ],
+      "correct_index": 0,
+      "explanation": "One film: commence."
+    },
+    {
+      "prompt": "Nous ___ une maison. (acheter)",
+      "options": [
+        "achètons",
+        "achetez",
+        "achetons"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Nous\" has no accent: achetons."
+    }
+  ]
+}

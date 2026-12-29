@@ -1,0 +1,280 @@
+{
+  "id": "plurals",
+  "title": "Les livres, les maisons",
+  "subtitle": "More than one",
+  "level": "a1",
+  "sections": [
+    {
+      "heading": "Les",
+      "body": "\"The\" is \"les\" for everything in the plural, and the noun gets an -s that you don't hear. You hear the plural in the article.",
+      "examples": [
+        {
+          "target": "le livre, les livres",
+          "known": "the book, the books"
+        },
+        {
+          "target": "la maison, les maisons",
+          "known": "the house, the houses"
+        },
+        {
+          "target": "l'ami, les amis",
+          "known": "the friend, the friends"
+        }
+      ]
+    },
+    {
+      "heading": "Already an -s, -x or -z",
+      "body": "Then nothing changes.",
+      "examples": [
+        {
+          "target": "le fils, les fils",
+          "known": "the son, the sons"
+        },
+        {
+          "target": "le prix, les prix",
+          "known": "the price, the prices"
+        }
+      ]
+    },
+    {
+      "heading": "-eau and -eu get an -x",
+      "body": "",
+      "examples": [
+        {
+          "target": "le gâteau, les gâteaux",
+          "known": "the cake, the cakes"
+        },
+        {
+          "target": "le jeu, les jeux",
+          "known": "the game, the games"
+        }
+      ]
+    },
+    {
+      "heading": "-al becomes -aux",
+      "body": "",
+      "examples": [
+        {
+          "target": "le journal, les journaux",
+          "known": "the newspaper, the newspapers"
+        }
+      ]
+    },
+    {
+      "heading": "Quite different",
+      "body": "",
+      "examples": [
+        {
+          "target": "l'œil, les yeux",
+          "known": "the eye, the eyes"
+        },
+        {
+          "target": "monsieur, messieurs",
+          "known": "sir, gentlemen"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "___ enfants jouent.",
+      "options": [
+        "Les",
+        "L'",
+        "Le"
+      ],
+      "correct_index": 0,
+      "explanation": "In the plural it is always \"les\"."
+    },
+    {
+      "prompt": "___ maisons sont blanches.",
+      "options": [
+        "La",
+        "Le",
+        "Les"
+      ],
+      "correct_index": 2,
+      "explanation": "In the plural it is always \"les\"."
+    },
+    {
+      "prompt": "Les ___ sont ouverts.",
+      "options": [
+        "magasin",
+        "magasins",
+        "magasines"
+      ],
+      "correct_index": 1,
+      "explanation": "One shop, two shops: magasin, magasins."
+    },
+    {
+      "prompt": "J'aime les ___.",
+      "options": [
+        "animales",
+        "animaux",
+        "animals"
+      ],
+      "correct_index": 1,
+      "explanation": "Words in -al change to -aux: animaux."
+    },
+    {
+      "prompt": "Elle lit les ___.",
+      "options": [
+        "journeaux",
+        "journaux",
+        "journals"
+      ],
+      "correct_index": 1,
+      "explanation": "Words in -al change to -aux: journaux."
+    },
+    {
+      "prompt": "Ils ont deux ___.",
+      "options": [
+        "filx",
+        "filses",
+        "fils"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Fils\" already has an -s, so nothing changes."
+    },
+    {
+      "prompt": "Tu as les ___ bleus.",
+      "options": [
+        "œils",
+        "yeuxs",
+        "yeux"
+      ],
+      "correct_index": 2,
+      "explanation": "One eye, two eyes: œil, yeux."
+    },
+    {
+      "prompt": "Les ___ sont dans le four.",
+      "options": [
+        "gâteaux",
+        "gâteaus",
+        "gâteau"
+      ],
+      "correct_index": 0,
+      "explanation": "Words in -eau get an -x: gâteaux."
+    },
+    {
+      "prompt": "Les ___ sont trop hauts.",
+      "options": [
+        "prixes",
+        "pris",
+        "prix"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Prix\" already has an -x, so nothing changes."
+    },
+    {
+      "prompt": "Où sont ___ clés ?",
+      "options": [
+        "les",
+        "la",
+        "le"
+      ],
+      "correct_index": 0,
+      "explanation": "Several keys: les clés."
+    },
+    {
+      "prompt": "Les ___ de Marie sont gentils.",
+      "options": [
+        "amis",
+        "amies",
+        "ami"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Gentils\" is masculine plural: amis."
+    },
+    {
+      "prompt": "Ils ont trois ___.",
+      "options": [
+        "cheveux",
+        "chevaux",
+        "chevals"
+      ],
+      "correct_index": 1,
+      "explanation": "Words in -al change to -aux: chevaux. \"Cheveux\" is hair."
+    },
+    {
+      "prompt": "Elle a les ___ longs.",
+      "options": [
+        "chevaux",
+        "cheveux",
+        "cheveu"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Cheveux\" is hair, \"chevaux\" are horses."
+    },
+    {
+      "prompt": "Les ___ sont verts.",
+      "options": [
+        "buss",
+        "buses",
+        "bus"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Bus\" already has an -s, so nothing changes."
+    },
+    {
+      "prompt": "J'ai deux ___ pour toi.",
+      "options": [
+        "cadeaus",
+        "cadeaux",
+        "cadeau"
+      ],
+      "correct_index": 1,
+      "explanation": "Words in -eau get an -x: cadeaux."
+    },
+    {
+      "prompt": "Les ___ de Paris sont grands.",
+      "options": [
+        "hôpital",
+        "hôpitals",
+        "hôpitaux"
+      ],
+      "correct_index": 2,
+      "explanation": "Words in -al change to -aux: hôpitaux."
+    },
+    {
+      "prompt": "Les ___ sont dans le jardin.",
+      "options": [
+        "oiseaus",
+        "oiseau",
+        "oiseaux"
+      ],
+      "correct_index": 2,
+      "explanation": "Words in -eau get an -x: oiseaux."
+    },
+    {
+      "prompt": "___ ami de Paul est ici.",
+      "options": [
+        "Le",
+        "L'",
+        "Les"
+      ],
+      "correct_index": 1,
+      "explanation": "One friend, and a vowel: l'ami."
+    },
+    {
+      "prompt": "Trois ___, s'il vous plaît.",
+      "options": [
+        "cafés",
+        "café",
+        "cafées"
+      ],
+      "correct_index": 0,
+      "explanation": "Three coffees get an -s: cafés."
+    },
+    {
+      "prompt": "Les enfants aiment les ___.",
+      "options": [
+        "jeus",
+        "jeu",
+        "jeux"
+      ],
+      "correct_index": 2,
+      "explanation": "Words in -eu get an -x: jeux."
+    }
+  ]
+}

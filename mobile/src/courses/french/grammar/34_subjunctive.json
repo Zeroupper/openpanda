@@ -1,0 +1,264 @@
+{
+  "id": "subjunctive",
+  "title": "Je veux que tu viennes",
+  "subtitle": "Wanting somebody to do something",
+  "level": "b1",
+  "sections": [
+    {
+      "heading": "A new mood",
+      "body": "After wanting and needing that somebody else does something, the verb takes the subjunctive.",
+      "examples": [
+        {
+          "target": "Je veux que tu viennes.",
+          "known": "I want you to come."
+        },
+        {
+          "target": "Il faut que je parte.",
+          "known": "I have to leave."
+        }
+      ]
+    },
+    {
+      "heading": "How to make it",
+      "body": "Take the \"ils\" form without -ent and add: -e, -es, -e, -ions, -iez, -ent.\nWith \"nous\" and \"vous\" it looks like the imperfect: que nous venions.",
+      "examples": [
+        {
+          "target": "ils finissent: que je finisse, que tu finisses, qu'il finisse",
+          "known": "that I finish ..."
+        }
+      ]
+    },
+    {
+      "heading": "The irregular ones",
+      "body": "être – sois, soit, soyons, soient; avoir – aie, ait, ayons, aient; aller – aille; faire – fasse; pouvoir – puisse; savoir – sache; vouloir – veuille",
+      "examples": [
+        {
+          "target": "Il faut que tu sois prudent.",
+          "known": "You must be careful."
+        }
+      ]
+    },
+    {
+      "heading": "Same person: infinitive",
+      "body": "",
+      "examples": [
+        {
+          "target": "Je veux partir.",
+          "known": "I want to leave."
+        }
+      ]
+    },
+    {
+      "heading": "Not after \"espérer\"",
+      "body": "",
+      "examples": [
+        {
+          "target": "J'espère que tu vas bien.",
+          "known": "I hope you're well."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "Je veux que tu ___ avec moi. (venir)",
+      "options": [
+        "viennes",
+        "viendras",
+        "viens"
+      ],
+      "correct_index": 0,
+      "explanation": "After \"je veux que\": viennes."
+    },
+    {
+      "prompt": "Il faut que je ___. (partir)",
+      "options": [
+        "pars",
+        "partirai",
+        "parte"
+      ],
+      "correct_index": 2,
+      "explanation": "After \"il faut que\": parte."
+    },
+    {
+      "prompt": "Il faut que tu ___ prudent. (être)",
+      "options": [
+        "es",
+        "seras",
+        "sois"
+      ],
+      "correct_index": 2,
+      "explanation": "After \"il faut que\": sois."
+    },
+    {
+      "prompt": "Elle veut que nous ___ à l'heure. (être)",
+      "options": [
+        "soyons",
+        "sommes",
+        "serons"
+      ],
+      "correct_index": 0,
+      "explanation": "After \"elle veut que\": soyons."
+    },
+    {
+      "prompt": "Je voudrais que vous ___ patience. (avoir)",
+      "options": [
+        "avez",
+        "aurez",
+        "ayez"
+      ],
+      "correct_index": 2,
+      "explanation": "After \"je voudrais que\": ayez."
+    },
+    {
+      "prompt": "Il faut que j'___ à la banque. (aller)",
+      "options": [
+        "irai",
+        "aille",
+        "vais"
+      ],
+      "correct_index": 1,
+      "explanation": "Aller: que j'aille."
+    },
+    {
+      "prompt": "Je veux qu'il ___ ses devoirs. (faire)",
+      "options": [
+        "fera",
+        "fait",
+        "fasse"
+      ],
+      "correct_index": 2,
+      "explanation": "Faire: qu'il fasse."
+    },
+    {
+      "prompt": "Tu veux que je ___ la fenêtre ? (fermer)",
+      "options": [
+        "ferme",
+        "fermes",
+        "fermer"
+      ],
+      "correct_index": 0,
+      "explanation": "The form of \"je\" is \"ferme\"."
+    },
+    {
+      "prompt": "Il faut que vous ___ ce livre. (lire)",
+      "options": [
+        "lirez",
+        "lisiez",
+        "lisez"
+      ],
+      "correct_index": 1,
+      "explanation": "With \"vous\": lisiez."
+    },
+    {
+      "prompt": "Je préfère que tu ___ la vérité. (dire)",
+      "options": [
+        "diras",
+        "dises",
+        "dis"
+      ],
+      "correct_index": 1,
+      "explanation": "After \"je préfère que\": dises."
+    },
+    {
+      "prompt": "Je veux ___ maintenant. (partir, I)",
+      "options": [
+        "que je parte",
+        "partir",
+        "pars"
+      ],
+      "correct_index": 1,
+      "explanation": "The same person wants and leaves, so the infinitive."
+    },
+    {
+      "prompt": "J'espère que tu ___ bien. (aller)",
+      "options": [
+        "vas",
+        "ailles",
+        "aller"
+      ],
+      "correct_index": 0,
+      "explanation": "After \"espérer\" there is no subjunctive: vas."
+    },
+    {
+      "prompt": "Mes parents veulent que je ___ médecin. (devenir)",
+      "options": [
+        "devienne",
+        "deviens",
+        "deviendrai"
+      ],
+      "correct_index": 0,
+      "explanation": "After \"veulent que\": devienne."
+    },
+    {
+      "prompt": "Il faut que nous ___ vite. (finir)",
+      "options": [
+        "finirons",
+        "finissons",
+        "finissions"
+      ],
+      "correct_index": 2,
+      "explanation": "With \"nous\": finissions."
+    },
+    {
+      "prompt": "J'aimerais que tu me ___ aider. (pouvoir)",
+      "options": [
+        "pourras",
+        "puisses",
+        "peux"
+      ],
+      "correct_index": 1,
+      "explanation": "Pouvoir: que tu puisses."
+    },
+    {
+      "prompt": "Il faut que tout le monde le ___. (savoir)",
+      "options": [
+        "sache",
+        "saura",
+        "sait"
+      ],
+      "correct_index": 0,
+      "explanation": "Savoir: que tout le monde sache."
+    },
+    {
+      "prompt": "Il faut ___ attention. (faire)",
+      "options": [
+        "fasse",
+        "faire",
+        "fais"
+      ],
+      "correct_index": 1,
+      "explanation": "Without \"que\" comes the infinitive: faire."
+    },
+    {
+      "prompt": "Le médecin veut que je ___ ce médicament. (prendre)",
+      "options": [
+        "prends",
+        "prenne",
+        "prendrai"
+      ],
+      "correct_index": 1,
+      "explanation": "After \"veut que\": prenne."
+    },
+    {
+      "prompt": "J'attends que le bus ___. (arriver, to come)",
+      "options": [
+        "arrivera",
+        "arrivait",
+        "arrive"
+      ],
+      "correct_index": 2,
+      "explanation": "After \"j'attends que\" comes the subjunctive, which here looks like the present."
+    },
+    {
+      "prompt": "Il ne veut pas que ses enfants ___ tard. (sortir)",
+      "options": [
+        "sortent",
+        "sortiront",
+        "sorte"
+      ],
+      "correct_index": 0,
+      "explanation": "With \"ils\": sortent."
+    }
+  ]
+}

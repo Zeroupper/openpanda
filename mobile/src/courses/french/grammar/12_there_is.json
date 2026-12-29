@@ -1,0 +1,280 @@
+{
+  "id": "there_is",
+  "title": "Il y a, c'est",
+  "subtitle": "There is, it is, he is",
+  "level": "a1",
+  "sections": [
+    {
+      "heading": "Il y a",
+      "body": "\"There is\" and \"there are\" are both \"il y a\".",
+      "examples": [
+        {
+          "target": "Il y a un chat dans le jardin.",
+          "known": "There is a cat in the garden."
+        },
+        {
+          "target": "Il y a trois chambres.",
+          "known": "There are three bedrooms."
+        },
+        {
+          "target": "Il n'y a pas de pain.",
+          "known": "There is no bread."
+        }
+      ]
+    },
+    {
+      "heading": "C'est, ce sont",
+      "body": "To say what or who something is, use \"c'est\" before a noun with its article, a name or \"moi\".",
+      "examples": [
+        {
+          "target": "C'est ma sœur.",
+          "known": "This is my sister."
+        },
+        {
+          "target": "Ce sont mes enfants.",
+          "known": "These are my children."
+        }
+      ]
+    },
+    {
+      "heading": "Il est, elle est",
+      "body": "Use it before an adjective about somebody, or before a job without an article.",
+      "examples": [
+        {
+          "target": "Il est grand.",
+          "known": "He is tall."
+        },
+        {
+          "target": "Elle est médecin.",
+          "known": "She is a doctor."
+        }
+      ]
+    },
+    {
+      "heading": "C'est + adjective",
+      "body": "For something in general, always masculine.",
+      "examples": [
+        {
+          "target": "C'est beau !",
+          "known": "It's beautiful!"
+        }
+      ]
+    },
+    {
+      "heading": "Weather and time",
+      "body": "",
+      "examples": [
+        {
+          "target": "Il fait froid.",
+          "known": "It's cold."
+        },
+        {
+          "target": "Il est trois heures.",
+          "known": "It's three o'clock."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "___ un chat dans le jardin.",
+      "options": [
+        "Il y a",
+        "Il est",
+        "C'est"
+      ],
+      "correct_index": 0,
+      "explanation": "\"There is\" is \"il y a\"."
+    },
+    {
+      "prompt": "___ trois chambres dans la maison.",
+      "options": [
+        "Elles sont",
+        "Il y a",
+        "Il est"
+      ],
+      "correct_index": 1,
+      "explanation": "\"There are\" is also \"il y a\"."
+    },
+    {
+      "prompt": "___ ma sœur.",
+      "options": [
+        "Il y a",
+        "Elle est",
+        "C'est"
+      ],
+      "correct_index": 2,
+      "explanation": "Before a noun with its article or \"my\": c'est."
+    },
+    {
+      "prompt": "___ grande et blonde. (she is)",
+      "options": [
+        "C'est",
+        "Elle est",
+        "Elle a"
+      ],
+      "correct_index": 1,
+      "explanation": "Before an adjective about somebody: elle est."
+    },
+    {
+      "prompt": "___ mes amis.",
+      "options": [
+        "Il y a",
+        "Ce sont",
+        "Ils sont"
+      ],
+      "correct_index": 1,
+      "explanation": "Before a noun in the plural: ce sont."
+    },
+    {
+      "prompt": "Paul ? ___ médecin.",
+      "options": [
+        "Il a",
+        "C'est",
+        "Il est"
+      ],
+      "correct_index": 2,
+      "explanation": "Before a job without an article: il est."
+    },
+    {
+      "prompt": "___ un bon médecin.",
+      "options": [
+        "Il est",
+        "C'est",
+        "Il y a"
+      ],
+      "correct_index": 1,
+      "explanation": "With \"un\" it is \"c'est\"."
+    },
+    {
+      "prompt": "C'est ___ !",
+      "options": [
+        "beaux",
+        "beau",
+        "belle"
+      ],
+      "correct_index": 1,
+      "explanation": "After \"c'est\" the adjective is masculine."
+    },
+    {
+      "prompt": "Il n'y a pas ___ pain.",
+      "options": [
+        "de",
+        "du",
+        "le"
+      ],
+      "correct_index": 0,
+      "explanation": "After \"ne … pas\", \"du\" becomes \"de\"."
+    },
+    {
+      "prompt": "___ froid aujourd'hui. (the weather)",
+      "options": [
+        "Il est",
+        "Il a",
+        "Il fait"
+      ],
+      "correct_index": 2,
+      "explanation": "The weather takes \"faire\": il fait froid."
+    },
+    {
+      "prompt": "___ trois heures.",
+      "options": [
+        "C'est à",
+        "Il est",
+        "Il fait"
+      ],
+      "correct_index": 1,
+      "explanation": "The time is \"il est\"."
+    },
+    {
+      "prompt": "___ une banque près d'ici ?",
+      "options": [
+        "Est-ce que c'est",
+        "Où est",
+        "Est-ce qu'il y a"
+      ],
+      "correct_index": 2,
+      "explanation": "You ask if there is one: est-ce qu'il y a."
+    },
+    {
+      "prompt": "Allô ? – Bonjour, ___ Marie.",
+      "options": [
+        "c'est",
+        "elle est",
+        "il y a"
+      ],
+      "correct_index": 0,
+      "explanation": "On the phone you say \"c'est\" and your name."
+    },
+    {
+      "prompt": "Il ___ chaud en été. (the weather)",
+      "options": [
+        "est",
+        "fait",
+        "a"
+      ],
+      "correct_index": 1,
+      "explanation": "The weather takes \"faire\": il fait chaud."
+    },
+    {
+      "prompt": "Qu'est-ce que ___ ? – C'est un cadeau.",
+      "options": [
+        "il y a",
+        "c'est",
+        "il est"
+      ],
+      "correct_index": 1,
+      "explanation": "\"What is it?\" is \"qu'est-ce que c'est ?\"."
+    },
+    {
+      "prompt": "Qui est-ce ? – ___ mon voisin.",
+      "options": [
+        "C'est",
+        "Il est",
+        "Il y a"
+      ],
+      "correct_index": 0,
+      "explanation": "Before a noun with \"my\": c'est."
+    },
+    {
+      "prompt": "Il ___ a deux problèmes.",
+      "options": [
+        "a",
+        "y",
+        "est"
+      ],
+      "correct_index": 1,
+      "explanation": "\"There are\" is \"il y a\"."
+    },
+    {
+      "prompt": "___ midi, on mange !",
+      "options": [
+        "Il est",
+        "Il fait",
+        "Il y a"
+      ],
+      "correct_index": 0,
+      "explanation": "The time is \"il est\": il est midi."
+    },
+    {
+      "prompt": "Le film ? ___ très bien !",
+      "options": [
+        "C'est",
+        "Il y a",
+        "Il fait"
+      ],
+      "correct_index": 0,
+      "explanation": "What you think of something: c'est très bien."
+    },
+    {
+      "prompt": "___ beaucoup de gens ici.",
+      "options": [
+        "Ils sont",
+        "Il y a",
+        "C'est"
+      ],
+      "correct_index": 1,
+      "explanation": "\"There are\" is \"il y a\"."
+    }
+  ]
+}

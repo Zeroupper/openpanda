@@ -1,6 +1,7 @@
 import { spellNumbers } from "../src/core/numbers";
-import { addHeard, saidRight } from "../src/core/spoken";
-import { danish, english, hungarian } from "../src/languages";
+import { addHeard, saidRight, spokenWords } from "../src/core/spoken";
+import { shownWords } from "../src/core/task";
+import { danish, english, french, hungarian } from "../src/languages";
 
 test("numbers are heard as words", () => {
   expect(spellNumbers("Jeg er 30 år", danish, "Jeg er tredive år.")).toBe("Jeg er tredive år");
@@ -11,6 +12,23 @@ test("numbers are heard as words", () => {
   expect(spellNumbers("at 7:00", english, "at seven o'clock")).toBe("at seven o'clock");
   expect(spellNumbers("my 1st", english, "my first")).toBe("my first");
   expect(spellNumbers("2", hungarian, "két")).toBe("két");
+});
+
+test("French hours, floors and marks that stand alone", () => {
+  const heard = (text: string, target: string) => saidRight(spellNumbers(text, french, target), target);
+  expect(heard("Il est 8h", "Il est huit heures.")).toBe(true);
+  expect(heard("à 6 h", "à six heures")).toBe(true);
+  expect(heard("au 3e étage", "au troisième étage")).toBe(true);
+  expect(heard("1h", "une heure")).toBe(true);
+  expect(heard("21\u00a0h", "vingt et une heures")).toBe(true);
+  expect(heard("tu peux m’aider", "Tu peux m'aider ?")).toBe(true);
+  expect(spellNumbers("in 5 hours", english, "in five hours")).toBe("in five hours");
+});
+
+test("a mark that stands alone is shown with its word", () => {
+  const sentence = "Il dit : « Tu viens ? »";
+  expect(shownWords(sentence)).toEqual(["Il", "dit :", "« Tu", "viens ? »"]);
+  expect(spokenWords(sentence)).toHaveLength(4);
 });
 
 test("words that sound like a number", () => {

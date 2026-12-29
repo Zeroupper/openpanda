@@ -1,0 +1,276 @@
+{
+  "id": "direct_object",
+  "title": "Le, la, les",
+  "subtitle": "Him, her, it, them",
+  "level": "a2",
+  "sections": [
+    {
+      "heading": "The little words",
+      "body": "me (me), te (you), le (him, it), la (her, it), nous (us), vous (you), les (them). They go in front of the verb.",
+      "examples": [
+        {
+          "target": "Je le vois.",
+          "known": "I see him."
+        },
+        {
+          "target": "Tu la connais ?",
+          "known": "Do you know her?"
+        },
+        {
+          "target": "Je les achète.",
+          "known": "I'm buying them."
+        }
+      ]
+    },
+    {
+      "heading": "Before a vowel",
+      "body": "le and la become l', me m', te t'.",
+      "examples": [
+        {
+          "target": "Je t'aime.",
+          "known": "I love you."
+        },
+        {
+          "target": "Je l'attends.",
+          "known": "I'm waiting for him, or her."
+        }
+      ]
+    },
+    {
+      "heading": "With \"not\"",
+      "body": "",
+      "examples": [
+        {
+          "target": "Je ne le connais pas.",
+          "known": "I don't know him."
+        }
+      ]
+    },
+    {
+      "heading": "With two verbs",
+      "body": "It goes in front of the verb it belongs to.",
+      "examples": [
+        {
+          "target": "Je vais l'acheter.",
+          "known": "I'm going to buy it."
+        }
+      ]
+    },
+    {
+      "heading": "In the past",
+      "body": "It goes in front of \"avoir\", and then the participle agrees with it.",
+      "examples": [
+        {
+          "target": "Marie ? Je l'ai vue hier.",
+          "known": "Marie? I saw her yesterday."
+        },
+        {
+          "target": "Les clés ? Je les ai trouvées.",
+          "known": "The keys? I found them."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "Tu vois Paul ? – Oui, je ___ vois.",
+      "options": [
+        "lui",
+        "le",
+        "la"
+      ],
+      "correct_index": 1,
+      "explanation": "Paul is \"him\": le."
+    },
+    {
+      "prompt": "Tu connais Marie ? – Oui, je ___ connais.",
+      "options": [
+        "lui",
+        "le",
+        "la"
+      ],
+      "correct_index": 2,
+      "explanation": "Marie is \"her\": la."
+    },
+    {
+      "prompt": "Tu achètes les pommes ? – Oui, je ___ achète.",
+      "options": [
+        "la",
+        "leur",
+        "les"
+      ],
+      "correct_index": 2,
+      "explanation": "Several apples: les."
+    },
+    {
+      "prompt": "Tu attends ton frère ? – Oui, je ___ attends.",
+      "options": [
+        "le",
+        "lui",
+        "l'"
+      ],
+      "correct_index": 2,
+      "explanation": "Before a vowel: l'."
+    },
+    {
+      "prompt": "Je ___ aime. (you, one friend)",
+      "options": [
+        "toi",
+        "te",
+        "t'"
+      ],
+      "correct_index": 2,
+      "explanation": "Before a vowel \"te\" becomes \"t'\"."
+    },
+    {
+      "prompt": "Tu ___ entends ? (me)",
+      "options": [
+        "me",
+        "moi",
+        "m'"
+      ],
+      "correct_index": 2,
+      "explanation": "Before a vowel \"me\" becomes \"m'\"."
+    },
+    {
+      "prompt": "Ce livre ? ___. (I don't know it)",
+      "options": [
+        "Je le ne connais pas",
+        "Je ne connais le pas",
+        "Je ne le connais pas"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Le\" stands right before the verb."
+    },
+    {
+      "prompt": "Cette robe ? ___. (I'm going to buy it)",
+      "options": [
+        "Je vais l'acheter",
+        "Je vais acheter la",
+        "Je la vais acheter"
+      ],
+      "correct_index": 0,
+      "explanation": "It stands before the verb it belongs to: l'acheter."
+    },
+    {
+      "prompt": "Il ___ regarde. (us)",
+      "options": [
+        "nous",
+        "on",
+        "vous"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Us\" is \"nous\"."
+    },
+    {
+      "prompt": "Mes clés ? Je ne ___ trouve pas.",
+      "options": [
+        "la",
+        "les",
+        "leur"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Clés\" is plural: les."
+    },
+    {
+      "prompt": "Le gâteau ? Je ___ ai mangé.",
+      "options": [
+        "le",
+        "l'",
+        "les"
+      ],
+      "correct_index": 1,
+      "explanation": "In front of \"ai\" it is \"l'\"."
+    },
+    {
+      "prompt": "Marie ? Je l'ai ___ hier. (voir)",
+      "options": [
+        "vus",
+        "vue",
+        "vu"
+      ],
+      "correct_index": 1,
+      "explanation": "The participle agrees with \"Marie\": vue."
+    },
+    {
+      "prompt": "Les fleurs ? Je les ai ___. (acheter)",
+      "options": [
+        "acheté",
+        "achetées",
+        "achetés"
+      ],
+      "correct_index": 1,
+      "explanation": "It agrees with \"fleurs\", feminine plural: achetées."
+    },
+    {
+      "prompt": "Je peux ___ aider ? (you, politely)",
+      "options": [
+        "vous",
+        "te",
+        "le"
+      ],
+      "correct_index": 0,
+      "explanation": "The polite \"you\" is \"vous\"."
+    },
+    {
+      "prompt": "Le journal, tu ___ lis ?",
+      "options": [
+        "l'",
+        "le",
+        "la"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Journal\" is masculine: le."
+    },
+    {
+      "prompt": "Tu veux ___ essayer ? (the shirt)",
+      "options": [
+        "le",
+        "l'",
+        "la"
+      ],
+      "correct_index": 1,
+      "explanation": "Before a vowel \"la\" becomes \"l'\"."
+    },
+    {
+      "prompt": "Mes parents ? Je ___ appelle le dimanche.",
+      "options": [
+        "l'",
+        "leur",
+        "les"
+      ],
+      "correct_index": 2,
+      "explanation": "You call them: les."
+    },
+    {
+      "prompt": "Ta voiture est belle. Tu ___ vends ?",
+      "options": [
+        "le",
+        "la",
+        "les"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Voiture\" is feminine: la."
+    },
+    {
+      "prompt": "Regarde-___ ! (me)",
+      "options": [
+        "moi",
+        "me",
+        "m'"
+      ],
+      "correct_index": 0,
+      "explanation": "In a command \"me\" goes behind and becomes \"moi\"."
+    },
+    {
+      "prompt": "Elle ne ___ écoute pas. (him)",
+      "options": [
+        "le",
+        "l'",
+        "lui"
+      ],
+      "correct_index": 1,
+      "explanation": "Before a vowel \"le\" becomes \"l'\"."
+    }
+  ]
+}

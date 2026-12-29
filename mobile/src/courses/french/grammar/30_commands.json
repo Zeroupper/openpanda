@@ -1,0 +1,276 @@
+{
+  "id": "commands",
+  "title": "Parle, viens, attendez",
+  "subtitle": "Telling somebody what to do",
+  "level": "a2",
+  "sections": [
+    {
+      "heading": "Without the person",
+      "body": "Use the \"tu\" form to a friend and the \"vous\" form to others or to several. Verbs in -er lose the -s of \"tu\".",
+      "examples": [
+        {
+          "target": "Parle !",
+          "known": "Speak!"
+        },
+        {
+          "target": "Attends !",
+          "known": "Wait!"
+        },
+        {
+          "target": "Attendez ici, s'il vous plaît.",
+          "known": "Wait here, please."
+        }
+      ]
+    },
+    {
+      "heading": "Let's",
+      "body": "The \"nous\" form.",
+      "examples": [
+        {
+          "target": "Allons au parc !",
+          "known": "Let's go to the park!"
+        }
+      ]
+    },
+    {
+      "heading": "Different ones",
+      "body": "être: sois, soyez. Avoir: aie, ayez. \"Go\" is \"va\".",
+      "examples": [
+        {
+          "target": "Sois gentil.",
+          "known": "Be nice."
+        },
+        {
+          "target": "N'ayez pas peur.",
+          "known": "Don't be afraid."
+        }
+      ]
+    },
+    {
+      "heading": "With a little word",
+      "body": "It goes behind, with a hyphen. \"Me\" and \"te\" become \"moi\" and \"toi\".",
+      "examples": [
+        {
+          "target": "Regarde-moi.",
+          "known": "Look at me."
+        },
+        {
+          "target": "Assieds-toi.",
+          "known": "Sit down."
+        }
+      ]
+    },
+    {
+      "heading": "Don't",
+      "body": "Then it goes back in front.",
+      "examples": [
+        {
+          "target": "Ne me regarde pas.",
+          "known": "Don't look at me."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "___ plus lentement, s'il te plaît ! (parler, to a friend)",
+      "options": [
+        "Parles",
+        "Parle",
+        "Parlez"
+      ],
+      "correct_index": 1,
+      "explanation": "Verbs in -er lose the -s: parle."
+    },
+    {
+      "prompt": "___ ici, madame. (attendre)",
+      "options": [
+        "Attendre",
+        "Attends",
+        "Attendez"
+      ],
+      "correct_index": 2,
+      "explanation": "To a stranger, the \"vous\" form: attendez."
+    },
+    {
+      "prompt": "___ au cinéma ! (let's go)",
+      "options": [
+        "Allons",
+        "Allez",
+        "Aller"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Let's\" is the \"nous\" form: allons."
+    },
+    {
+      "prompt": "___ gentil avec ta sœur. (être, to a friend)",
+      "options": [
+        "Soyez",
+        "Sois",
+        "Es"
+      ],
+      "correct_index": 1,
+      "explanation": "Être: sois."
+    },
+    {
+      "prompt": "N'___ pas peur ! (avoir, to several)",
+      "options": [
+        "aie",
+        "ayez",
+        "avez"
+      ],
+      "correct_index": 1,
+      "explanation": "Avoir: ayez."
+    },
+    {
+      "prompt": "___ à la maison ! (aller, to a friend)",
+      "options": [
+        "Vas",
+        "Va",
+        "Allez"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Go\" is \"va\", without an -s."
+    },
+    {
+      "prompt": "Regarde-___ ! (me)",
+      "options": [
+        "moi",
+        "me",
+        "mon"
+      ],
+      "correct_index": 0,
+      "explanation": "Behind the verb \"me\" becomes \"moi\"."
+    },
+    {
+      "prompt": "___ pas ! (don't look at me)",
+      "options": [
+        "Ne me regarde",
+        "Me ne regarde",
+        "Ne regarde-moi"
+      ],
+      "correct_index": 0,
+      "explanation": "With \"not\" the little word goes in front again."
+    },
+    {
+      "prompt": "___ tes devoirs ! (faire, to a friend)",
+      "options": [
+        "Fait",
+        "Faites",
+        "Fais"
+      ],
+      "correct_index": 2,
+      "explanation": "The \"tu\" form: fais."
+    },
+    {
+      "prompt": "Les enfants, ___ vos chambres ! (ranger)",
+      "options": [
+        "rangez",
+        "ranger",
+        "range"
+      ],
+      "correct_index": 0,
+      "explanation": "To several: rangez."
+    },
+    {
+      "prompt": "___-toi ! (se dépêcher)",
+      "options": [
+        "Dépêches",
+        "Dépêche",
+        "Dépêchez"
+      ],
+      "correct_index": 1,
+      "explanation": "Verbs in -er lose the -s: dépêche-toi."
+    },
+    {
+      "prompt": "___ la porte, s'il vous plaît. (fermer)",
+      "options": [
+        "Ferme",
+        "Fermer",
+        "Fermez"
+      ],
+      "correct_index": 2,
+      "explanation": "\"S'il vous plaît\" goes with the \"vous\" form."
+    },
+    {
+      "prompt": "Le gâteau ? Mange-___ !",
+      "options": [
+        "le",
+        "lui",
+        "la"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Gâteau\" is masculine: mange-le."
+    },
+    {
+      "prompt": "Ne ___ pas en retard ! (être, to a friend)",
+      "options": [
+        "être",
+        "sois",
+        "es"
+      ],
+      "correct_index": 1,
+      "explanation": "Être: ne sois pas."
+    },
+    {
+      "prompt": "___ tranquilles, les enfants ! (être)",
+      "options": [
+        "Soyez",
+        "Sois",
+        "Êtes"
+      ],
+      "correct_index": 0,
+      "explanation": "Être: soyez."
+    },
+    {
+      "prompt": "Donne-___ un verre d'eau. (her)",
+      "options": [
+        "elle",
+        "lui",
+        "la"
+      ],
+      "correct_index": 1,
+      "explanation": "\"To her\" is \"lui\": donne-lui."
+    },
+    {
+      "prompt": "___ ton manteau, il fait froid. (mettre, to a friend)",
+      "options": [
+        "Mettez",
+        "Met",
+        "Mets"
+      ],
+      "correct_index": 2,
+      "explanation": "The \"tu\" form: mets."
+    },
+    {
+      "prompt": "N'___ pas ton sac ! (oublier, to a friend)",
+      "options": [
+        "oubliez",
+        "oublie",
+        "oublies"
+      ],
+      "correct_index": 1,
+      "explanation": "Verbs in -er lose the -s: n'oublie pas."
+    },
+    {
+      "prompt": "___ un taxi ! (prendre, let's)",
+      "options": [
+        "Prends",
+        "Prenons",
+        "Prenez"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Let's\" is the \"nous\" form: prenons."
+    },
+    {
+      "prompt": "___ la première rue à gauche, monsieur. (prendre)",
+      "options": [
+        "Prendre",
+        "Prends",
+        "Prenez"
+      ],
+      "correct_index": 2,
+      "explanation": "To a stranger, the \"vous\" form: prenez."
+    }
+  ]
+}

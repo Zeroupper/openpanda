@@ -7,6 +7,7 @@ import { shuffle } from "../core/shuffle";
 import { matchedWords, saidRight, writtenMistakes } from "../core/spoken";
 import {
   sentenceTiles,
+  shownWords,
   type BuildTask,
   type ChoiceTask,
   type SayTask,
@@ -401,7 +402,7 @@ function Say({ task: { sentence }, result, onAnswer, onNext }: TaskProps<SayTask
     <>
       <Words variant="large">{tr("Say it out loud:")}</Words>
       <Text isSecret size={26} weight={700}>
-        {sentence.split(/\s+/).map((word, i) => (
+        {shownWords(sentence).map((word, i) => (
           <Text
             key={i}
             isSecret

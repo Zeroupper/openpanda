@@ -1,0 +1,254 @@
+{
+  "id": "perfect",
+  "title": "J'ai mangé",
+  "subtitle": "The past: what you did",
+  "level": "a2",
+  "sections": [
+    {
+      "heading": "How to make it",
+      "body": "The present of \"avoir\" and the participle. Verbs in -er get -é, most in -ir get -i, most in -re get -u.",
+      "examples": [
+        {
+          "target": "parler – parlé, finir – fini, vendre – vendu",
+          "known": "spoken, finished, sold"
+        },
+        {
+          "target": "J'ai mangé une pomme.",
+          "known": "I ate an apple."
+        }
+      ]
+    },
+    {
+      "heading": "Two meanings",
+      "body": "\"J'ai mangé\" is both \"I ate\" and \"I have eaten\". It is the normal past in spoken French.",
+      "examples": [
+        {
+          "target": "Hier, on a regardé un film.",
+          "known": "Yesterday we watched a film."
+        }
+      ]
+    },
+    {
+      "heading": "With \"not\"",
+      "body": "\"Ne … pas\" goes around \"avoir\".",
+      "examples": [
+        {
+          "target": "Je n'ai pas compris.",
+          "known": "I didn't understand."
+        }
+      ]
+    },
+    {
+      "heading": "Small words",
+      "body": "déjà (already), toujours, encore, bien and mal stand before the participle.",
+      "examples": [
+        {
+          "target": "J'ai déjà mangé.",
+          "known": "I have already eaten."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "J'ai ___ une pomme. (manger)",
+      "options": [
+        "mange",
+        "manger",
+        "mangé"
+      ],
+      "correct_index": 2,
+      "explanation": "Verbs in -er get -é: mangé."
+    },
+    {
+      "prompt": "Nous ___ regardé un film.",
+      "options": [
+        "avez",
+        "sommes",
+        "avons"
+      ],
+      "correct_index": 2,
+      "explanation": "It takes the present of \"avoir\": nous avons."
+    },
+    {
+      "prompt": "Elle a ___ son travail. (finir)",
+      "options": [
+        "finie",
+        "fini",
+        "finé"
+      ],
+      "correct_index": 1,
+      "explanation": "Verbs in -ir get -i: fini."
+    },
+    {
+      "prompt": "Ils ont ___ leur maison. (vendre)",
+      "options": [
+        "vendi",
+        "vendé",
+        "vendu"
+      ],
+      "correct_index": 2,
+      "explanation": "Verbs in -re get -u: vendu."
+    },
+    {
+      "prompt": "Tu ___ parlé avec Paul ?",
+      "options": [
+        "es",
+        "as",
+        "a"
+      ],
+      "correct_index": 1,
+      "explanation": "It takes the present of \"avoir\": tu as."
+    },
+    {
+      "prompt": "Je ___ compris. (not)",
+      "options": [
+        "n'ai pas",
+        "ai ne pas",
+        "ne pas ai"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Ne … pas\" goes around \"avoir\"."
+    },
+    {
+      "prompt": "Vous ___ travaillé hier ?",
+      "options": [
+        "avons",
+        "avez",
+        "êtes"
+      ],
+      "correct_index": 1,
+      "explanation": "It takes the present of \"avoir\": vous avez."
+    },
+    {
+      "prompt": "J'ai ___ le bus. (attendre)",
+      "options": [
+        "attendu",
+        "attendé",
+        "attendi"
+      ],
+      "correct_index": 0,
+      "explanation": "Verbs in -re get -u: attendu."
+    },
+    {
+      "prompt": "On a ___ un restaurant. (choisir)",
+      "options": [
+        "choisé",
+        "choisi",
+        "choisu"
+      ],
+      "correct_index": 1,
+      "explanation": "Verbs in -ir get -i: choisi."
+    },
+    {
+      "prompt": "J'ai ___ mangé. (already)",
+      "options": [
+        "encore",
+        "jamais",
+        "déjà"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Already\" stands before the participle: déjà mangé."
+    },
+    {
+      "prompt": "Hier, il ___ cuisiné.",
+      "options": [
+        "est",
+        "a",
+        "va"
+      ],
+      "correct_index": 1,
+      "explanation": "It takes the present of \"avoir\": il a cuisiné."
+    },
+    {
+      "prompt": "Tu n'as pas ___ ? (dormir)",
+      "options": [
+        "dormu",
+        "dormir",
+        "dormi"
+      ],
+      "correct_index": 2,
+      "explanation": "Verbs in -ir get -i: dormi."
+    },
+    {
+      "prompt": "Ils ___ joué au football.",
+      "options": [
+        "vont",
+        "ont",
+        "sont"
+      ],
+      "correct_index": 1,
+      "explanation": "It takes the present of \"avoir\": ils ont joué."
+    },
+    {
+      "prompt": "Elle a ___ ses clés. (perdre)",
+      "options": [
+        "perdu",
+        "perdé",
+        "perdi"
+      ],
+      "correct_index": 0,
+      "explanation": "Verbs in -re get -u: perdu."
+    },
+    {
+      "prompt": "Je n'ai ___ fumé. (never)",
+      "options": [
+        "personne",
+        "jamais",
+        "rien"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Never\" is \"ne … jamais\", around \"avoir\"."
+    },
+    {
+      "prompt": "Qu'est-ce que tu as ___ ? (acheter)",
+      "options": [
+        "acheté",
+        "acheter",
+        "achetée"
+      ],
+      "correct_index": 0,
+      "explanation": "Verbs in -er get -é: acheté."
+    },
+    {
+      "prompt": "J'ai ___ dormi, merci. (well)",
+      "options": [
+        "bon",
+        "bonne",
+        "bien"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Well\" stands before the participle: bien dormi."
+    },
+    {
+      "prompt": "Nous avons ___ à la question. (répondre)",
+      "options": [
+        "répondu",
+        "répondi",
+        "répondé"
+      ],
+      "correct_index": 0,
+      "explanation": "Verbs in -re get -u: répondu."
+    },
+    {
+      "prompt": "Il n'a ___ dit. (nothing)",
+      "options": [
+        "personne",
+        "rien",
+        "pas"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Nothing\" also goes around \"avoir\": il n'a rien dit."
+    },
+    {
+      "prompt": "Hier soir, j'___ écouté la radio.",
+      "options": [
+        "ai",
+        "suis",
+        "étais"
+      ],
+      "correct_index": 0,
+      "explanation": "It takes the present of \"avoir\": j'ai écouté."
+    }
+  ]
+}

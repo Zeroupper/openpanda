@@ -1,0 +1,266 @@
+{
+  "id": "perfect_etre",
+  "title": "Je suis allé",
+  "subtitle": "The past with \"être\"",
+  "level": "a2",
+  "sections": [
+    {
+      "heading": "Coming and going",
+      "body": "A few verbs take \"être\" instead of \"avoir\": aller, venir, arriver, partir, entrer, sortir, monter, descendre, rentrer, retourner, rester, tomber, naître, mourir, devenir.",
+      "examples": [
+        {
+          "target": "Je suis allé au cinéma.",
+          "known": "I went to the cinema."
+        },
+        {
+          "target": "Il est parti.",
+          "known": "He has left."
+        }
+      ]
+    },
+    {
+      "heading": "The participle agrees",
+      "body": "With \"être\" it behaves like an adjective: -e for a woman, -s for several.",
+      "examples": [
+        {
+          "target": "Marie est arrivée.",
+          "known": "Marie has arrived."
+        },
+        {
+          "target": "Ils sont venus.",
+          "known": "They came."
+        },
+        {
+          "target": "Elles sont parties.",
+          "known": "They (women) left."
+        }
+      ]
+    },
+    {
+      "heading": "Reflexive verbs too",
+      "body": "All of them take \"être\".",
+      "examples": [
+        {
+          "target": "Je me suis levé tôt.",
+          "known": "I got up early."
+        },
+        {
+          "target": "Elle s'est couchée.",
+          "known": "She went to bed."
+        }
+      ]
+    },
+    {
+      "heading": "With an object: avoir",
+      "body": "\"Sortir, monter, descendre, passer, rentrer\" take \"avoir\" when you do it to something.",
+      "examples": [
+        {
+          "target": "J'ai sorti le chien.",
+          "known": "I took the dog out."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "Je ___ allé au marché.",
+      "options": [
+        "vais",
+        "suis",
+        "ai"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Aller\" takes \"être\": je suis allé."
+    },
+    {
+      "prompt": "Marie est ___ hier. (arriver)",
+      "options": [
+        "arrivée",
+        "arrivés",
+        "arrivé"
+      ],
+      "correct_index": 0,
+      "explanation": "Marie is a woman, so the participle gets -e."
+    },
+    {
+      "prompt": "Ils ___ partis à midi.",
+      "options": [
+        "vont",
+        "ont",
+        "sont"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Partir\" takes \"être\": ils sont partis."
+    },
+    {
+      "prompt": "Paul et Marc sont ___. (venir)",
+      "options": [
+        "venu",
+        "venues",
+        "venus"
+      ],
+      "correct_index": 2,
+      "explanation": "Two men, so the participle gets -s."
+    },
+    {
+      "prompt": "Mes sœurs sont ___. (sortir)",
+      "options": [
+        "sorties",
+        "sortis",
+        "sortie"
+      ],
+      "correct_index": 0,
+      "explanation": "Several women: -es."
+    },
+    {
+      "prompt": "Il ___ né en 1990.",
+      "options": [
+        "va",
+        "a",
+        "est"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Naître\" takes \"être\": il est né."
+    },
+    {
+      "prompt": "Elle est ___ dans la rue. (tomber)",
+      "options": [
+        "tomber",
+        "tombé",
+        "tombée"
+      ],
+      "correct_index": 2,
+      "explanation": "A woman: -ée."
+    },
+    {
+      "prompt": "Je me ___ levé tôt.",
+      "options": [
+        "es",
+        "ai",
+        "suis"
+      ],
+      "correct_index": 2,
+      "explanation": "Reflexive verbs take \"être\": je me suis levé."
+    },
+    {
+      "prompt": "Elle ___ couchée à dix heures.",
+      "options": [
+        "se",
+        "s'est",
+        "s'a"
+      ],
+      "correct_index": 1,
+      "explanation": "Reflexive verbs take \"être\": elle s'est couchée."
+    },
+    {
+      "prompt": "Nous ___ restés à la maison.",
+      "options": [
+        "êtes",
+        "sommes",
+        "avons"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Rester\" takes \"être\": nous sommes restés."
+    },
+    {
+      "prompt": "J'___ mangé au restaurant.",
+      "options": [
+        "étais",
+        "ai",
+        "suis"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Manger\" takes \"avoir\": j'ai mangé."
+    },
+    {
+      "prompt": "Tu ___ venu en train ?",
+      "options": [
+        "as",
+        "est",
+        "es"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Venir\" takes \"être\": tu es venu."
+    },
+    {
+      "prompt": "Ma grand-mère est ___ en mai. (mourir)",
+      "options": [
+        "mort",
+        "mouru",
+        "morte"
+      ],
+      "correct_index": 2,
+      "explanation": "The participle is \"mort\", for a woman \"morte\"."
+    },
+    {
+      "prompt": "Ils ___ dormi à l'hôtel.",
+      "options": [
+        "ont",
+        "se sont",
+        "sont"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Dormir\" takes \"avoir\": ils ont dormi."
+    },
+    {
+      "prompt": "J'___ sorti la poubelle.",
+      "options": [
+        "ai",
+        "suis",
+        "étais"
+      ],
+      "correct_index": 0,
+      "explanation": "You do it to something, so it takes \"avoir\": j'ai sorti."
+    },
+    {
+      "prompt": "Julie, tu es ___ quand ? (rentrer)",
+      "options": [
+        "rentrer",
+        "rentré",
+        "rentrée"
+      ],
+      "correct_index": 2,
+      "explanation": "Julie is a woman: -ée."
+    },
+    {
+      "prompt": "Elle est ___ médecin. (devenir)",
+      "options": [
+        "devenu",
+        "devenue",
+        "devenir"
+      ],
+      "correct_index": 1,
+      "explanation": "A woman: devenue."
+    },
+    {
+      "prompt": "Les enfants se ___ amusés.",
+      "options": [
+        "sont",
+        "ont",
+        "était"
+      ],
+      "correct_index": 0,
+      "explanation": "Reflexive verbs take \"être\": ils se sont amusés."
+    },
+    {
+      "prompt": "Je ne ___ allé à Rome. (never)",
+      "options": [
+        "ai jamais",
+        "suis jamais",
+        "jamais suis"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Ne … jamais\" goes around \"être\"."
+    },
+    {
+      "prompt": "Le train est ___ en retard. (partir)",
+      "options": [
+        "parti",
+        "partis",
+        "partie"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Train\" is masculine: parti."
+    }
+  ]
+}

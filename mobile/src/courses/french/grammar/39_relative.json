@@ -1,0 +1,278 @@
+{
+  "id": "relative",
+  "title": "Qui, que, dont, où",
+  "subtitle": "Who, which, where",
+  "level": "b1",
+  "sections": [
+    {
+      "heading": "Qui or que?",
+      "body": "\"Qui\" is the one who does it: the verb comes right after it. \"Que\" is the one it is done to: a person comes after it. Both go with people and with things.\nBefore a vowel \"que\" becomes \"qu'\", \"qui\" never changes.",
+      "examples": [
+        {
+          "target": "l'homme qui parle",
+          "known": "the man who is speaking"
+        },
+        {
+          "target": "le livre que je lis",
+          "known": "the book that I'm reading"
+        }
+      ]
+    },
+    {
+      "heading": "You can't leave it out",
+      "body": "",
+      "examples": [
+        {
+          "target": "le film que j'ai vu",
+          "known": "the film I saw"
+        }
+      ]
+    },
+    {
+      "heading": "Où",
+      "body": "For a place, and also for a time.",
+      "examples": [
+        {
+          "target": "la ville où je suis né",
+          "known": "the town where I was born"
+        },
+        {
+          "target": "le jour où je t'ai rencontré",
+          "known": "the day I met you"
+        }
+      ]
+    },
+    {
+      "heading": "Dont",
+      "body": "For \"whose\", \"of which\", and with every verb that takes \"de\".",
+      "examples": [
+        {
+          "target": "le livre dont je parle",
+          "known": "the book I'm talking about"
+        }
+      ]
+    },
+    {
+      "heading": "After a little word",
+      "body": "\"Qui\" for people, \"lequel, laquelle\" for things.",
+      "examples": [
+        {
+          "target": "l'ami avec qui je travaille",
+          "known": "the friend I work with"
+        }
+      ]
+    },
+    {
+      "heading": "Ce qui, ce que",
+      "body": "\"What\", when there is no noun.",
+      "examples": [
+        {
+          "target": "Je ne sais pas ce que tu veux.",
+          "known": "I don't know what you want."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "L'homme ___ parle est mon père.",
+      "options": [
+        "qui",
+        "dont",
+        "que"
+      ],
+      "correct_index": 0,
+      "explanation": "The verb comes right after it: qui."
+    },
+    {
+      "prompt": "Le livre ___ je lis est intéressant.",
+      "options": [
+        "que",
+        "dont",
+        "qui"
+      ],
+      "correct_index": 0,
+      "explanation": "A person comes after it: que."
+    },
+    {
+      "prompt": "La femme ___ habite ici est médecin.",
+      "options": [
+        "que",
+        "où",
+        "qui"
+      ],
+      "correct_index": 2,
+      "explanation": "The verb comes right after it: qui."
+    },
+    {
+      "prompt": "C'est le film ___ j'ai vu hier.",
+      "options": [
+        "qui",
+        "dont",
+        "que"
+      ],
+      "correct_index": 2,
+      "explanation": "A person comes after it: que."
+    },
+    {
+      "prompt": "C'est la ville ___ je suis né.",
+      "options": [
+        "que",
+        "qui",
+        "où"
+      ],
+      "correct_index": 2,
+      "explanation": "A place: où."
+    },
+    {
+      "prompt": "Le jour ___ je t'ai rencontré, il pleuvait.",
+      "options": [
+        "qui",
+        "où",
+        "que"
+      ],
+      "correct_index": 1,
+      "explanation": "Also for a time: où."
+    },
+    {
+      "prompt": "Voilà le livre ___ je t'ai parlé.",
+      "options": [
+        "où",
+        "que",
+        "dont"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Parler de\": dont."
+    },
+    {
+      "prompt": "L'ami avec ___ je travaille s'appelle Marc.",
+      "options": [
+        "qui",
+        "que",
+        "dont"
+      ],
+      "correct_index": 0,
+      "explanation": "A person after \"avec\": qui."
+    },
+    {
+      "prompt": "Je ne comprends pas ___ tu dis.",
+      "options": [
+        "ce qui",
+        "ce que",
+        "que"
+      ],
+      "correct_index": 1,
+      "explanation": "\"What\", and a person after it: ce que."
+    },
+    {
+      "prompt": "___ m'énerve, c'est le bruit.",
+      "options": [
+        "Ce que",
+        "Que",
+        "Ce qui"
+      ],
+      "correct_index": 2,
+      "explanation": "\"What\", and the verb right after it: ce qui."
+    },
+    {
+      "prompt": "C'est exactement ce ___ j'ai besoin.",
+      "options": [
+        "dont",
+        "que",
+        "qui"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Avoir besoin de\": ce dont."
+    },
+    {
+      "prompt": "La chaise sur ___ tu es assis est cassée.",
+      "options": [
+        "que",
+        "lequel",
+        "laquelle"
+      ],
+      "correct_index": 2,
+      "explanation": "A thing after \"sur\", feminine: laquelle."
+    },
+    {
+      "prompt": "Le restaurant ___ nous avons mangé est fermé.",
+      "options": [
+        "où",
+        "qui",
+        "que"
+      ],
+      "correct_index": 0,
+      "explanation": "A place: où."
+    },
+    {
+      "prompt": "Les gens ___ j'aime sont ici.",
+      "options": [
+        "qui",
+        "que",
+        "dont"
+      ],
+      "correct_index": 1,
+      "explanation": "A person comes after it: que."
+    },
+    {
+      "prompt": "J'ai une amie ___ parle cinq langues.",
+      "options": [
+        "que",
+        "qui",
+        "qu'"
+      ],
+      "correct_index": 1,
+      "explanation": "The verb comes right after it, and \"qui\" never changes."
+    },
+    {
+      "prompt": "C'est un acteur ___ le père est célèbre. (whose)",
+      "options": [
+        "qui",
+        "dont",
+        "que"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Whose\" is \"dont\"."
+    },
+    {
+      "prompt": "Les fleurs qu'il m'a ___ sont belles. (offrir)",
+      "options": [
+        "offertes",
+        "offerts",
+        "offert"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Les fleurs\" stands before \"a\", so the participle agrees."
+    },
+    {
+      "prompt": "Le stylo avec ___ j'écris est à toi.",
+      "options": [
+        "laquelle",
+        "lequel",
+        "que"
+      ],
+      "correct_index": 1,
+      "explanation": "A thing after \"avec\", masculine: lequel."
+    },
+    {
+      "prompt": "Dis-moi ___ s'est passé.",
+      "options": [
+        "ce que",
+        "qui",
+        "ce qui"
+      ],
+      "correct_index": 2,
+      "explanation": "\"What\", and the verb right after it: ce qui."
+    },
+    {
+      "prompt": "La maison ___ elle a achetée est vieille.",
+      "options": [
+        "dont",
+        "qui",
+        "qu'"
+      ],
+      "correct_index": 2,
+      "explanation": "A person comes after it, and before a vowel it is \"qu'\"."
+    }
+  ]
+}

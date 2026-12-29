@@ -1,0 +1,274 @@
+{
+  "id": "modals",
+  "title": "Je peux, je veux, je dois",
+  "subtitle": "Can, want, must",
+  "level": "a2",
+  "sections": [
+    {
+      "heading": "Pouvoir: can, may",
+      "body": "je peux, tu peux, il peut, nous pouvons, vous pouvez, ils peuvent",
+      "examples": [
+        {
+          "target": "Je peux entrer ?",
+          "known": "May I come in?"
+        }
+      ]
+    },
+    {
+      "heading": "Vouloir: to want",
+      "body": "je veux, tu veux, il veut, nous voulons, vous voulez, ils veulent",
+      "examples": [
+        {
+          "target": "Tu veux un café ?",
+          "known": "Do you want a coffee?"
+        },
+        {
+          "target": "Je voudrais un thé.",
+          "known": "I'd like a tea."
+        }
+      ]
+    },
+    {
+      "heading": "Devoir: must, to have to",
+      "body": "je dois, tu dois, il doit, nous devons, vous devez, ils doivent",
+      "examples": [
+        {
+          "target": "Je dois travailler.",
+          "known": "I have to work."
+        }
+      ]
+    },
+    {
+      "heading": "The next verb stays in the infinitive",
+      "body": "",
+      "examples": [
+        {
+          "target": "Je ne peux pas venir.",
+          "known": "I can't come."
+        }
+      ]
+    },
+    {
+      "heading": "Can you swim?",
+      "body": "A skill you learned takes \"savoir\", not \"pouvoir\".",
+      "examples": [
+        {
+          "target": "Je sais nager.",
+          "known": "I can swim."
+        }
+      ]
+    },
+    {
+      "heading": "Il faut",
+      "body": "\"You have to\", for everybody. It never changes.",
+      "examples": [
+        {
+          "target": "Il faut manger.",
+          "known": "You have to eat."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "Je ___ entrer ? (pouvoir)",
+      "options": [
+        "peus",
+        "peut",
+        "peux"
+      ],
+      "correct_index": 2,
+      "explanation": "Pouvoir: je peux."
+    },
+    {
+      "prompt": "Tu ___ venir demain ? (pouvoir)",
+      "options": [
+        "pouvez",
+        "peux",
+        "peut"
+      ],
+      "correct_index": 1,
+      "explanation": "Pouvoir: tu peux."
+    },
+    {
+      "prompt": "Marc ne ___ pas sortir. (pouvoir)",
+      "options": [
+        "peut",
+        "peuvent",
+        "peux"
+      ],
+      "correct_index": 0,
+      "explanation": "Pouvoir: il peut."
+    },
+    {
+      "prompt": "Nous ___ manger ici. (pouvoir)",
+      "options": [
+        "peuvons",
+        "pouvons",
+        "pouvez"
+      ],
+      "correct_index": 1,
+      "explanation": "Pouvoir: nous pouvons."
+    },
+    {
+      "prompt": "Ils ne ___ pas dormir. (pouvoir)",
+      "options": [
+        "peuvent",
+        "peut",
+        "pouvent"
+      ],
+      "correct_index": 0,
+      "explanation": "Pouvoir: ils peuvent."
+    },
+    {
+      "prompt": "Je ___ apprendre le français. (vouloir)",
+      "options": [
+        "veux",
+        "voux",
+        "veut"
+      ],
+      "correct_index": 0,
+      "explanation": "Vouloir: je veux."
+    },
+    {
+      "prompt": "Vous ___ une glace ? (vouloir)",
+      "options": [
+        "voulez",
+        "veulez",
+        "veulent"
+      ],
+      "correct_index": 0,
+      "explanation": "Vouloir: vous voulez."
+    },
+    {
+      "prompt": "Elles ___ acheter une maison. (vouloir)",
+      "options": [
+        "voulent",
+        "veulent",
+        "veut"
+      ],
+      "correct_index": 1,
+      "explanation": "Vouloir: elles veulent."
+    },
+    {
+      "prompt": "Je ___ étudier. (devoir)",
+      "options": [
+        "doit",
+        "devois",
+        "dois"
+      ],
+      "correct_index": 2,
+      "explanation": "Devoir: je dois."
+    },
+    {
+      "prompt": "Nous ___ partir tôt. (devoir)",
+      "options": [
+        "devez",
+        "doivons",
+        "devons"
+      ],
+      "correct_index": 2,
+      "explanation": "Devoir: nous devons."
+    },
+    {
+      "prompt": "Les enfants ___ aller au lit. (devoir)",
+      "options": [
+        "doivent",
+        "doit",
+        "devent"
+      ],
+      "correct_index": 0,
+      "explanation": "Devoir: ils doivent."
+    },
+    {
+      "prompt": "Je dois ___ le médecin.",
+      "options": [
+        "appeler",
+        "appelé",
+        "appelle"
+      ],
+      "correct_index": 0,
+      "explanation": "After \"je dois\" the verb stays in the infinitive."
+    },
+    {
+      "prompt": "Tu veux ___ avec moi ?",
+      "options": [
+        "venu",
+        "venir",
+        "viens"
+      ],
+      "correct_index": 1,
+      "explanation": "After \"tu veux\" the verb stays in the infinitive."
+    },
+    {
+      "prompt": "Ma fille ___ nager, elle a appris à l'école. (can)",
+      "options": [
+        "veut",
+        "peut",
+        "sait"
+      ],
+      "correct_index": 2,
+      "explanation": "A skill you learned takes \"savoir\": elle sait nager."
+    },
+    {
+      "prompt": "Je ne ___ pas conduire, je n'ai jamais appris. (can)",
+      "options": [
+        "peux",
+        "dois",
+        "sais"
+      ],
+      "correct_index": 2,
+      "explanation": "A skill you learned takes \"savoir\": je ne sais pas."
+    },
+    {
+      "prompt": "Il est tard, je ___ rentrer. (I must)",
+      "options": [
+        "dois",
+        "veux",
+        "sais"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Must\" is \"devoir\": je dois."
+    },
+    {
+      "prompt": "___ manger pour vivre. (you have to)",
+      "options": [
+        "Il faut",
+        "On veut",
+        "Il doit"
+      ],
+      "correct_index": 0,
+      "explanation": "\"You have to\", for everybody, is \"il faut\"."
+    },
+    {
+      "prompt": "Pardon, je ___ ouvrir la fenêtre ? (may I)",
+      "options": [
+        "sais",
+        "dois",
+        "peux"
+      ],
+      "correct_index": 2,
+      "explanation": "\"May I\" is \"je peux\"."
+    },
+    {
+      "prompt": "Vous ___ parler plus lentement ? (pouvoir)",
+      "options": [
+        "pouvez",
+        "peuvent",
+        "peuvez"
+      ],
+      "correct_index": 0,
+      "explanation": "Pouvoir: vous pouvez."
+    },
+    {
+      "prompt": "Paul ___ partir, mais il reste. (he wants)",
+      "options": [
+        "veut",
+        "doit",
+        "veux"
+      ],
+      "correct_index": 0,
+      "explanation": "Vouloir: il veut."
+    }
+  ]
+}

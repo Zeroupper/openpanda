@@ -1,0 +1,266 @@
+{
+  "id": "comparison",
+  "title": "Plus grand que",
+  "subtitle": "Comparing things",
+  "level": "a2",
+  "sections": [
+    {
+      "heading": "More, less, as",
+      "body": "plus … que (more than), moins … que (less than), aussi … que (as ... as)",
+      "examples": [
+        {
+          "target": "Paul est plus grand que Marc.",
+          "known": "Paul is taller than Marc."
+        },
+        {
+          "target": "Le bus est moins cher que le train.",
+          "known": "The bus is cheaper than the train."
+        },
+        {
+          "target": "Elle est aussi jeune que toi.",
+          "known": "She is as young as you."
+        }
+      ]
+    },
+    {
+      "heading": "Good and well",
+      "body": "bon – meilleur, bien – mieux. \"Meilleur\" goes with a noun and agrees, \"mieux\" goes with a verb.",
+      "examples": [
+        {
+          "target": "Ce vin est meilleur.",
+          "known": "This wine is better."
+        },
+        {
+          "target": "Elle chante mieux que moi.",
+          "known": "She sings better than I do."
+        }
+      ]
+    },
+    {
+      "heading": "The most",
+      "body": "le plus, la plus, les plus, and \"in\" is \"de\".",
+      "examples": [
+        {
+          "target": "la plus grande ville du monde",
+          "known": "the biggest city in the world"
+        },
+        {
+          "target": "le meilleur restaurant de Lyon",
+          "known": "the best restaurant in Lyon"
+        }
+      ]
+    },
+    {
+      "heading": "Amounts",
+      "body": "plus de, moins de, autant de",
+      "examples": [
+        {
+          "target": "J'ai plus de temps que toi.",
+          "known": "I have more time than you."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "Paul est ___ grand que Marc. (more)",
+      "options": [
+        "meilleur",
+        "plus",
+        "plus de"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Taller\" is \"plus grand\"."
+    },
+    {
+      "prompt": "Le bus est moins cher ___ le train.",
+      "options": [
+        "que",
+        "de",
+        "comme"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Than\" is \"que\"."
+    },
+    {
+      "prompt": "Elle est ___ jeune que moi. (as)",
+      "options": [
+        "aussi",
+        "comme",
+        "autant"
+      ],
+      "correct_index": 0,
+      "explanation": "\"As young as\" is \"aussi jeune que\"."
+    },
+    {
+      "prompt": "Ce vin est ___ que l'autre. (better)",
+      "options": [
+        "plus bon",
+        "meilleur",
+        "mieux"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Good\" becomes \"meilleur\"."
+    },
+    {
+      "prompt": "Elle chante ___ que moi. (better)",
+      "options": [
+        "meilleure",
+        "mieux",
+        "plus bien"
+      ],
+      "correct_index": 1,
+      "explanation": "With a verb \"better\" is \"mieux\"."
+    },
+    {
+      "prompt": "C'est ___ ville du pays. (the biggest)",
+      "options": [
+        "la plus grande",
+        "la plus grand",
+        "le plus grande"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Ville\" is feminine: la plus grande."
+    },
+    {
+      "prompt": "C'est le meilleur restaurant ___ la ville.",
+      "options": [
+        "de",
+        "dans",
+        "que"
+      ],
+      "correct_index": 0,
+      "explanation": "After \"the best\", \"in\" is \"de\"."
+    },
+    {
+      "prompt": "J'ai ___ travail que toi. (more)",
+      "options": [
+        "plus du",
+        "plus de",
+        "plus"
+      ],
+      "correct_index": 1,
+      "explanation": "With a noun: plus de."
+    },
+    {
+      "prompt": "Il gagne ___ argent que moi. (as much)",
+      "options": [
+        "autant d'",
+        "aussi d'",
+        "aussi"
+      ],
+      "correct_index": 0,
+      "explanation": "\"As much\" with a noun is \"autant de\"."
+    },
+    {
+      "prompt": "Ces pommes sont ___. (better)",
+      "options": [
+        "mieux",
+        "meilleures",
+        "meilleurs"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Pommes\" is feminine plural: meilleures."
+    },
+    {
+      "prompt": "Ma sœur est plus grande que ___. (me)",
+      "options": [
+        "me",
+        "moi",
+        "je"
+      ],
+      "correct_index": 1,
+      "explanation": "After \"que\": moi."
+    },
+    {
+      "prompt": "C'est ___ de la rue. (the most expensive hotel)",
+      "options": [
+        "le plus cher l'hôtel",
+        "l'hôtel le plus cher",
+        "l'hôtel plus cher"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Cher\" comes after the noun, so there are two articles."
+    },
+    {
+      "prompt": "Aujourd'hui, il fait ___ chaud qu'hier. (less)",
+      "options": [
+        "peu",
+        "moins de",
+        "moins"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Less\" is \"moins\"."
+    },
+    {
+      "prompt": "Je vais ___, merci. (better, after an illness)",
+      "options": [
+        "meilleur",
+        "mieux",
+        "bon"
+      ],
+      "correct_index": 1,
+      "explanation": "With a verb \"better\" is \"mieux\"."
+    },
+    {
+      "prompt": "C'est ma ___ amie. (best)",
+      "options": [
+        "plus bonne",
+        "mieux",
+        "meilleure"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Best\" with a noun is \"meilleure\"."
+    },
+    {
+      "prompt": "Il y a ___ gens qu'hier. (fewer)",
+      "options": [
+        "moins",
+        "moins de",
+        "moins des"
+      ],
+      "correct_index": 1,
+      "explanation": "With a noun: moins de."
+    },
+    {
+      "prompt": "Le train est moins rapide ___ avion.",
+      "options": [
+        "de l'",
+        "comme l'",
+        "que l'"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Than\" is \"que\"."
+    },
+    {
+      "prompt": "Mon sac est ___ lourd que le tien. (as)",
+      "options": [
+        "aussi",
+        "comme",
+        "autant"
+      ],
+      "correct_index": 0,
+      "explanation": "With an adjective \"as\" is \"aussi\"."
+    },
+    {
+      "prompt": "Tu parles ___ vite que moi. (more)",
+      "options": [
+        "plus",
+        "meilleur",
+        "plus de"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Faster\" is \"plus vite\"."
+    },
+    {
+      "prompt": "C'est la ___ idée du monde ! (worst)",
+      "options": [
+        "pire",
+        "plus pire",
+        "mauvaise"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Worst\" is \"la pire\"."
+    }
+  ]
+}

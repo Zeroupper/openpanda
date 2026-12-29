@@ -1,0 +1,262 @@
+{
+  "id": "on_passive",
+  "title": "On parle français",
+  "subtitle": "When it doesn't matter who",
+  "level": "b1",
+  "sections": [
+    {
+      "heading": "On",
+      "body": "\"On\" is \"people\", \"they\", \"somebody\", \"you\". It is by far the most common way to say it.",
+      "examples": [
+        {
+          "target": "On parle français ici.",
+          "known": "French is spoken here."
+        },
+        {
+          "target": "On m'a volé mon vélo.",
+          "known": "My bike has been stolen."
+        }
+      ]
+    },
+    {
+      "heading": "Être and the participle",
+      "body": "As in English. The participle agrees, and \"by\" is \"par\".",
+      "examples": [
+        {
+          "target": "La maison a été construite en 1900.",
+          "known": "The house was built in 1900."
+        },
+        {
+          "target": "Il a été mordu par un chien.",
+          "known": "He was bitten by a dog."
+        }
+      ]
+    },
+    {
+      "heading": "With \"se\"",
+      "body": "For how something is done, said or sold.",
+      "examples": [
+        {
+          "target": "Ça se mange froid.",
+          "known": "You eat it cold."
+        },
+        {
+          "target": "Ce mot ne se dit plus.",
+          "known": "People don't say this word any more."
+        }
+      ]
+    },
+    {
+      "heading": "\"I was told\"",
+      "body": "In French a person can't be \"told\" or \"given\". Use \"on\".",
+      "examples": [
+        {
+          "target": "On m'a dit que tu étais malade.",
+          "known": "I was told that you were ill."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "___ parle français au Québec. (people)",
+      "options": [
+        "Il est",
+        "On",
+        "Ils"
+      ],
+      "correct_index": 1,
+      "explanation": "\"People\" is \"on\"."
+    },
+    {
+      "prompt": "On m'___ volé mon sac.",
+      "options": [
+        "est",
+        "a",
+        "ai"
+      ],
+      "correct_index": 1,
+      "explanation": "\"On\" has the verb of \"he\": on m'a volé."
+    },
+    {
+      "prompt": "La maison a été ___ en 1900. (construire)",
+      "options": [
+        "construite",
+        "construit",
+        "construire"
+      ],
+      "correct_index": 0,
+      "explanation": "It agrees with \"maison\": construite."
+    },
+    {
+      "prompt": "Il a été mordu ___ un chien.",
+      "options": [
+        "de",
+        "par",
+        "avec"
+      ],
+      "correct_index": 1,
+      "explanation": "\"By\" is \"par\"."
+    },
+    {
+      "prompt": "Ça ne ___ dit pas !",
+      "options": [
+        "on",
+        "se",
+        "est"
+      ],
+      "correct_index": 1,
+      "explanation": "\"People don't say that\" is \"ça ne se dit pas\"."
+    },
+    {
+      "prompt": "Ces livres ___ été écrits par un enfant.",
+      "options": [
+        "était",
+        "sont",
+        "ont"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Were written\" is \"ont été écrits\"."
+    },
+    {
+      "prompt": "___ que tu étais malade. (I was told)",
+      "options": [
+        "Je suis dit",
+        "J'ai été dit",
+        "On m'a dit"
+      ],
+      "correct_index": 2,
+      "explanation": "In French you can't \"be told\": on m'a dit."
+    },
+    {
+      "prompt": "Ici, on ___ tard. (dîner)",
+      "options": [
+        "dînons",
+        "dîne",
+        "dînent"
+      ],
+      "correct_index": 1,
+      "explanation": "\"On\" has the verb of \"he\": on dîne."
+    },
+    {
+      "prompt": "Le vin blanc se ___ frais. (boire)",
+      "options": [
+        "bu",
+        "boit",
+        "boivent"
+      ],
+      "correct_index": 1,
+      "explanation": "One wine: se boit."
+    },
+    {
+      "prompt": "Les billets ___ vendus sur Internet. (are sold)",
+      "options": [
+        "se",
+        "sont",
+        "ont"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Are sold\" is \"sont vendus\"."
+    },
+    {
+      "prompt": "La lettre sera ___ demain. (envoyer)",
+      "options": [
+        "envoyer",
+        "envoyé",
+        "envoyée"
+      ],
+      "correct_index": 2,
+      "explanation": "It agrees with \"lettre\": envoyée."
+    },
+    {
+      "prompt": "Comment ça ___ écrit ?",
+      "options": [
+        "s'",
+        "est",
+        "on"
+      ],
+      "correct_index": 0,
+      "explanation": "\"How do you write that?\" is \"comment ça s'écrit ?\"."
+    },
+    {
+      "prompt": "On ___ a donné un prix. (I was given)",
+      "options": [
+        "moi",
+        "me",
+        "m'"
+      ],
+      "correct_index": 2,
+      "explanation": "\"I was given\" is \"on m'a donné\"."
+    },
+    {
+      "prompt": "Les voleurs ont été ___. (arrêter)",
+      "options": [
+        "arrêtés",
+        "arrêtées",
+        "arrêté"
+      ],
+      "correct_index": 0,
+      "explanation": "It agrees with \"voleurs\": arrêtés."
+    },
+    {
+      "prompt": "Cette chanson est ___ dans le monde entier. (connaître)",
+      "options": [
+        "connue",
+        "connaît",
+        "connu"
+      ],
+      "correct_index": 0,
+      "explanation": "It agrees with \"chanson\": connue."
+    },
+    {
+      "prompt": "En France, le fromage se ___ avant le dessert. (manger)",
+      "options": [
+        "mangent",
+        "mange",
+        "mangé"
+      ],
+      "correct_index": 1,
+      "explanation": "One thing: se mange."
+    },
+    {
+      "prompt": "On ___ rien voir d'ici. (you can't)",
+      "options": [
+        "ne peuvent",
+        "n'est pas",
+        "ne peut"
+      ],
+      "correct_index": 2,
+      "explanation": "\"You can't\" is \"on ne peut\"."
+    },
+    {
+      "prompt": "Ces fenêtres ne ___ pas. (s'ouvrir)",
+      "options": [
+        "s'ouvre",
+        "s'ouvrir",
+        "s'ouvrent"
+      ],
+      "correct_index": 2,
+      "explanation": "Several windows: s'ouvrent."
+    },
+    {
+      "prompt": "Le pont est ___ par des ouvriers. (réparer)",
+      "options": [
+        "répare",
+        "réparé",
+        "réparée"
+      ],
+      "correct_index": 1,
+      "explanation": "It agrees with \"pont\": réparé."
+    },
+    {
+      "prompt": "Écoute, ___ frappe à la porte ! (somebody)",
+      "options": [
+        "en",
+        "ils",
+        "on"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Somebody\" is also \"on\"."
+    }
+  ]
+}

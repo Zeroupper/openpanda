@@ -1,0 +1,262 @@
+{
+  "id": "y_en",
+  "title": "J'y vais, j'en veux",
+  "subtitle": "Two very short words",
+  "level": "a2",
+  "sections": [
+    {
+      "heading": "Y: there",
+      "body": "It replaces a place, or \"à\" and a thing.",
+      "examples": [
+        {
+          "target": "Tu vas à Paris ? – Oui, j'y vais.",
+          "known": "Are you going to Paris? – Yes, I'm going there."
+        },
+        {
+          "target": "Je pense à mon travail. J'y pense.",
+          "known": "I think about my work. I think about it."
+        }
+      ]
+    },
+    {
+      "heading": "En: some, of it",
+      "body": "It replaces \"du, de la, des, de\" and a thing.",
+      "examples": [
+        {
+          "target": "Tu veux du café ? – Oui, j'en veux.",
+          "known": "Do you want coffee? – Yes, I want some."
+        },
+        {
+          "target": "Il a besoin d'aide. Il en a besoin.",
+          "known": "He needs help. He needs it."
+        }
+      ]
+    },
+    {
+      "heading": "With a number",
+      "body": "The number stays, and \"en\" can't be left out.",
+      "examples": [
+        {
+          "target": "Tu as des frères ? – J'en ai deux.",
+          "known": "Do you have brothers? – I have two."
+        }
+      ]
+    },
+    {
+      "heading": "Where it goes",
+      "body": "In front of the verb, like \"le\" and \"la\".",
+      "examples": [
+        {
+          "target": "Je n'en veux pas.",
+          "known": "I don't want any."
+        },
+        {
+          "target": "On y va !",
+          "known": "Let's go!"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "Tu vas à Paris ? – Oui, j'___ vais.",
+      "options": [
+        "en",
+        "y",
+        "le"
+      ],
+      "correct_index": 1,
+      "explanation": "A place: j'y vais."
+    },
+    {
+      "prompt": "Tu veux du thé ? – Oui, j'___ veux.",
+      "options": [
+        "le",
+        "y",
+        "en"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Du thé\": j'en veux."
+    },
+    {
+      "prompt": "Tu as des enfants ? – J'___ ai trois.",
+      "options": [
+        "les",
+        "y",
+        "en"
+      ],
+      "correct_index": 2,
+      "explanation": "With a number: j'en ai trois."
+    },
+    {
+      "prompt": "On ___ va ? (let's go)",
+      "options": [
+        "en",
+        "là",
+        "y"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Let's go\" is \"on y va\"."
+    },
+    {
+      "prompt": "Il a besoin d'argent. Il ___ a besoin.",
+      "options": [
+        "y",
+        "l'",
+        "en"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Avoir besoin de\": en."
+    },
+    {
+      "prompt": "Tu manges au restaurant ? – Non, je n'___ mange jamais.",
+      "options": [
+        "le",
+        "y",
+        "en"
+      ],
+      "correct_index": 1,
+      "explanation": "A place: y."
+    },
+    {
+      "prompt": "Tu veux du sucre ? – Non, je n'___ veux pas.",
+      "options": [
+        "y",
+        "en",
+        "le"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Du sucre\": je n'en veux pas."
+    },
+    {
+      "prompt": "Tu penses à ton examen ? – Oui, j'___ pense.",
+      "options": [
+        "le",
+        "y",
+        "en"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Penser à\" and a thing: y."
+    },
+    {
+      "prompt": "Il parle de son voyage ? – Oui, il ___ parle.",
+      "options": [
+        "le",
+        "y",
+        "en"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Parler de\": en."
+    },
+    {
+      "prompt": "Combien de pommes voulez-vous ? – J'en veux ___.",
+      "options": [
+        "quatre",
+        "des quatre",
+        "quatre pommes"
+      ],
+      "correct_index": 0,
+      "explanation": "\"En\" stands for the apples, only the number stays."
+    },
+    {
+      "prompt": "J'habite à Nice. J'___ habite depuis dix ans.",
+      "options": [
+        "en",
+        "y",
+        "l'"
+      ],
+      "correct_index": 1,
+      "explanation": "A place: y."
+    },
+    {
+      "prompt": "Il y a du pain ? – Oui, il y ___ a.",
+      "options": [
+        "le",
+        "y",
+        "en"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Du pain\": il y en a."
+    },
+    {
+      "prompt": "Tu es allé en Italie ? – Oui, j'___ suis allé.",
+      "options": [
+        "en",
+        "la",
+        "y"
+      ],
+      "correct_index": 2,
+      "explanation": "A place: y."
+    },
+    {
+      "prompt": "Tu as une voiture ? – Oui, j'en ai ___.",
+      "options": [
+        "la",
+        "une",
+        "un"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Voiture\" is feminine: j'en ai une."
+    },
+    {
+      "prompt": "Tu connais ce film ? – Oui, je ___ connais.",
+      "options": [
+        "le",
+        "y",
+        "en"
+      ],
+      "correct_index": 0,
+      "explanation": "\"This film\", all of it: le."
+    },
+    {
+      "prompt": "Elle revient du marché ? – Oui, elle ___ revient.",
+      "options": [
+        "la",
+        "en",
+        "y"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Revenir de\": en."
+    },
+    {
+      "prompt": "Tu bois beaucoup de café ? – Non, j'en bois ___. (a little)",
+      "options": [
+        "peu du",
+        "un peu",
+        "un peu de"
+      ],
+      "correct_index": 1,
+      "explanation": "\"En\" already says \"of it\": un peu."
+    },
+    {
+      "prompt": "Tu vas chez le médecin ? – J'___ vais demain.",
+      "options": [
+        "en",
+        "y",
+        "lui"
+      ],
+      "correct_index": 1,
+      "explanation": "A place: y."
+    },
+    {
+      "prompt": "Des tomates ? Il n'y en a ___. (no more)",
+      "options": [
+        "rien",
+        "non",
+        "plus"
+      ],
+      "correct_index": 2,
+      "explanation": "\"No more\" is \"ne … plus\"."
+    },
+    {
+      "prompt": "Je vais au marché. Tu veux ___ aller aussi ?",
+      "options": [
+        "en",
+        "y",
+        "le"
+      ],
+      "correct_index": 1,
+      "explanation": "It stands before its verb: y aller."
+    }
+  ]
+}

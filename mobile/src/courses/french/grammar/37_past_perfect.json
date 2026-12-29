@@ -1,0 +1,258 @@
+{
+  "id": "past_perfect",
+  "title": "J'avais mangé",
+  "subtitle": "Before the past",
+  "level": "b1",
+  "sections": [
+    {
+      "heading": "What had happened earlier",
+      "body": "The imperfect of \"avoir\" or \"être\" and the participle.",
+      "examples": [
+        {
+          "target": "Quand je suis arrivé, le train était parti.",
+          "known": "When I arrived, the train had left."
+        },
+        {
+          "target": "J'avais déjà mangé.",
+          "known": "I had already eaten."
+        }
+      ]
+    },
+    {
+      "heading": "Avoir or être?",
+      "body": "The same as in the passé composé, and with \"être\" the participle agrees again.",
+      "examples": [
+        {
+          "target": "Elle était sortie.",
+          "known": "She had gone out."
+        },
+        {
+          "target": "Ils s'étaient levés tôt.",
+          "known": "They had got up early."
+        }
+      ]
+    },
+    {
+      "heading": "Reported past",
+      "body": "",
+      "examples": [
+        {
+          "target": "Il a dit qu'il avait perdu ses clés.",
+          "known": "He said he had lost his keys."
+        }
+      ]
+    },
+    {
+      "heading": "If only",
+      "body": "",
+      "examples": [
+        {
+          "target": "Si seulement j'avais su !",
+          "known": "If only I had known!"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "Quand je suis arrivé, le train ___ parti.",
+      "options": [
+        "était",
+        "avait",
+        "étaient"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Partir\" goes with \"être\": était parti."
+    },
+    {
+      "prompt": "J'___ déjà mangé.",
+      "options": [
+        "étais",
+        "avait",
+        "avais"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Manger\" goes with \"avoir\": j'avais mangé."
+    },
+    {
+      "prompt": "Elle a dit qu'elle ___ perdu ses clés.",
+      "options": [
+        "était",
+        "avait",
+        "avaient"
+      ],
+      "correct_index": 1,
+      "explanation": "What had happened earlier: avait perdu."
+    },
+    {
+      "prompt": "Ils ___ sortis avant minuit.",
+      "options": [
+        "avaient",
+        "était",
+        "étaient"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Sortir\" goes with \"être\": étaient sortis."
+    },
+    {
+      "prompt": "Nous n'___ jamais vu la mer.",
+      "options": [
+        "étions",
+        "avaient",
+        "avions"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Voir\" goes with \"avoir\": nous n'avions jamais vu."
+    },
+    {
+      "prompt": "Marie était ___ se coucher. (aller)",
+      "options": [
+        "allé",
+        "aller",
+        "allée"
+      ],
+      "correct_index": 2,
+      "explanation": "With \"être\" the participle agrees: allée."
+    },
+    {
+      "prompt": "Il était fatigué parce qu'il ___ mal dormi.",
+      "options": [
+        "avait",
+        "aurait",
+        "était"
+      ],
+      "correct_index": 0,
+      "explanation": "What had happened earlier: avait dormi."
+    },
+    {
+      "prompt": "Tu ___ oublié mon anniversaire !",
+      "options": [
+        "étais",
+        "avais",
+        "aurait"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Oublier\" goes with \"avoir\": tu avais oublié."
+    },
+    {
+      "prompt": "Les enfants s'___ endormis dans la voiture.",
+      "options": [
+        "étaient",
+        "avaient",
+        "était"
+      ],
+      "correct_index": 0,
+      "explanation": "Reflexive verbs go with \"être\": s'étaient endormis."
+    },
+    {
+      "prompt": "J'ai trouvé le livre que tu m'avais ___. (conseiller)",
+      "options": [
+        "conseillais",
+        "conseiller",
+        "conseillé"
+      ],
+      "correct_index": 2,
+      "explanation": "After \"avais\" comes the participle: conseillé."
+    },
+    {
+      "prompt": "Si seulement j'___ su !",
+      "options": [
+        "aurais",
+        "étais",
+        "avais"
+      ],
+      "correct_index": 2,
+      "explanation": "\"If only I had known\": si j'avais su."
+    },
+    {
+      "prompt": "Quand la police est arrivée, le voleur ___ disparu.",
+      "options": [
+        "avait",
+        "a eu",
+        "était"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Disparaître\" goes with \"avoir\": avait disparu."
+    },
+    {
+      "prompt": "Il m'a demandé si j'___ fini.",
+      "options": [
+        "avait",
+        "avais",
+        "étais"
+      ],
+      "correct_index": 1,
+      "explanation": "What had happened earlier: j'avais fini."
+    },
+    {
+      "prompt": "Elle ___ née avant la guerre.",
+      "options": [
+        "a",
+        "avait",
+        "était"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Naître\" goes with \"être\": elle était née."
+    },
+    {
+      "prompt": "Vous ___ déjà réservé quand j'ai appelé ?",
+      "options": [
+        "avait",
+        "étiez",
+        "aviez"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Réserver\" goes with \"avoir\": vous aviez."
+    },
+    {
+      "prompt": "Mes amis étaient déjà ___. (arriver)",
+      "options": [
+        "arriver",
+        "arrivé",
+        "arrivés"
+      ],
+      "correct_index": 2,
+      "explanation": "With \"être\" the participle agrees: arrivés."
+    },
+    {
+      "prompt": "Avant ce voyage, je n'___ jamais pris l'avion.",
+      "options": [
+        "étais",
+        "avais",
+        "aurais"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Prendre\" goes with \"avoir\": je n'avais jamais pris."
+    },
+    {
+      "prompt": "Elle portait la robe qu'elle avait ___ la veille. (acheter)",
+      "options": [
+        "acheté",
+        "achetés",
+        "achetée"
+      ],
+      "correct_index": 2,
+      "explanation": "\"La robe\" stands before \"avait\", so the participle agrees: achetée."
+    },
+    {
+      "prompt": "Il n'y avait plus de gâteau : on ___ tout mangé.",
+      "options": [
+        "avaient",
+        "était",
+        "avait"
+      ],
+      "correct_index": 2,
+      "explanation": "What had happened earlier: on avait tout mangé."
+    },
+    {
+      "prompt": "Je m'___ trompé de rue.",
+      "options": [
+        "était",
+        "étais",
+        "avais"
+      ],
+      "correct_index": 1,
+      "explanation": "Reflexive verbs go with \"être\": je m'étais trompé."
+    }
+  ]
+}

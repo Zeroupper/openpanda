@@ -1,0 +1,245 @@
+{
+  "id": "two_pasts",
+  "title": "Je lisais quand tu as appelé",
+  "subtitle": "Which past?",
+  "level": "a2",
+  "sections": [
+    {
+      "heading": "What happened: passé composé",
+      "body": "Something that took place, once or a number of times, and was over.",
+      "examples": [
+        {
+          "target": "Hier, j'ai vu Paul.",
+          "known": "Yesterday I saw Paul."
+        }
+      ]
+    },
+    {
+      "heading": "How it was: imperfect",
+      "body": "The scene, the weather, feelings, habits, what was going on.",
+      "examples": [
+        {
+          "target": "Il pleuvait et j'étais fatigué.",
+          "known": "It was raining and I was tired."
+        }
+      ]
+    },
+    {
+      "heading": "Both together",
+      "body": "What was going on is imperfect, what came in between is passé composé.",
+      "examples": [
+        {
+          "target": "Je lisais quand tu as appelé.",
+          "known": "I was reading when you called."
+        }
+      ]
+    },
+    {
+      "heading": "Words that help",
+      "body": "Hier, soudain, une fois, puis: passé composé. D'habitude, toujours, tous les jours, avant: often imperfect.",
+      "examples": []
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "Je dormais quand le téléphone ___.",
+      "options": [
+        "a sonné",
+        "sonne",
+        "sonnait"
+      ],
+      "correct_index": 0,
+      "explanation": "It came in between: a sonné."
+    },
+    {
+      "prompt": "Il ___ quand nous sommes sortis. (rain was going on)",
+      "options": [
+        "a plu",
+        "pleut",
+        "pleuvait"
+      ],
+      "correct_index": 2,
+      "explanation": "It was going on already: pleuvait."
+    },
+    {
+      "prompt": "Hier, j'___ Paul dans la rue. (once)",
+      "options": [
+        "verrai",
+        "voyais",
+        "ai vu"
+      ],
+      "correct_index": 2,
+      "explanation": "It happened once: ai vu."
+    },
+    {
+      "prompt": "Quand il était petit, il ___ peur du noir.",
+      "options": [
+        "a eu",
+        "avait",
+        "aura"
+      ],
+      "correct_index": 1,
+      "explanation": "How it was: avait."
+    },
+    {
+      "prompt": "Soudain, le chien ___. (aboyer)",
+      "options": [
+        "aboyait",
+        "a aboyé",
+        "aboie"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Soudain\" says it happened: a aboyé."
+    },
+    {
+      "prompt": "D'habitude, je ___ à sept heures. (used to)",
+      "options": [
+        "me levais",
+        "me lèverai",
+        "me suis levé"
+      ],
+      "correct_index": 0,
+      "explanation": "A habit: me levais."
+    },
+    {
+      "prompt": "En 2010, ils ___ une maison.",
+      "options": [
+        "ont acheté",
+        "achetaient",
+        "achètent"
+      ],
+      "correct_index": 0,
+      "explanation": "It happened once: ont acheté."
+    },
+    {
+      "prompt": "La maison ___ grande et vieille. (what it was like)",
+      "options": [
+        "a été",
+        "sera",
+        "était"
+      ],
+      "correct_index": 2,
+      "explanation": "How it was: était."
+    },
+    {
+      "prompt": "Je mangeais quand tu ___.",
+      "options": [
+        "arrives",
+        "es arrivé",
+        "arrivais"
+      ],
+      "correct_index": 1,
+      "explanation": "It came in between: es arrivé."
+    },
+    {
+      "prompt": "Nous regardions la télé quand il ___. (partir)",
+      "options": [
+        "est parti",
+        "partait",
+        "part"
+      ],
+      "correct_index": 0,
+      "explanation": "It came in between: est parti."
+    },
+    {
+      "prompt": "Avant, elle ___ tous les jours. (fumer)",
+      "options": [
+        "fumera",
+        "fumait",
+        "a fumé"
+      ],
+      "correct_index": 1,
+      "explanation": "A habit: fumait."
+    },
+    {
+      "prompt": "Il ___ froid, alors j'ai mis un manteau.",
+      "options": [
+        "fera",
+        "faisait",
+        "a fait"
+      ],
+      "correct_index": 1,
+      "explanation": "The scene: il faisait froid."
+    },
+    {
+      "prompt": "J'___ faim, alors j'ai mangé.",
+      "options": [
+        "avais",
+        "aurai",
+        "ai eu"
+      ],
+      "correct_index": 0,
+      "explanation": "How you felt: j'avais faim."
+    },
+    {
+      "prompt": "Elle ___ trois fois hier. (téléphoner)",
+      "options": [
+        "téléphonait",
+        "a téléphoné",
+        "téléphone"
+      ],
+      "correct_index": 1,
+      "explanation": "A number of times, and over: a téléphoné."
+    },
+    {
+      "prompt": "Que ___-tu quand je t'ai appelé ? (you were doing)",
+      "options": [
+        "faisais",
+        "as fait",
+        "feras"
+      ],
+      "correct_index": 0,
+      "explanation": "It was going on: faisais."
+    },
+    {
+      "prompt": "Hier, le film ___ à huit heures. (once)",
+      "options": [
+        "commençait",
+        "commence",
+        "a commencé"
+      ],
+      "correct_index": 2,
+      "explanation": "It happened once: a commencé."
+    },
+    {
+      "prompt": "Quand nous étions jeunes, nous ___ souvent. (danser)",
+      "options": [
+        "danserons",
+        "avons dansé",
+        "dansions"
+      ],
+      "correct_index": 2,
+      "explanation": "A habit: dansions."
+    },
+    {
+      "prompt": "Je marchais dans la rue et tout à coup, je ___.",
+      "options": [
+        "tombais",
+        "tomberai",
+        "suis tombé"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Tout à coup\" says it happened: suis tombé."
+    },
+    {
+      "prompt": "Il y ___ beaucoup de gens à la fête. (what it was like)",
+      "options": [
+        "aura",
+        "avait",
+        "a eu"
+      ],
+      "correct_index": 1,
+      "explanation": "The scene: il y avait."
+    },
+    {
+      "prompt": "Puis il ___ la porte et il est sorti.",
+      "options": [
+        "ouvrira",
+        "ouvrait",
+        "a ouvert"
+      ],
+      "correct_index": 2,
+      "explanation": "One thing after the other: a ouvert."
+    }
+  ]
+}

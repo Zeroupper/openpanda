@@ -18,7 +18,7 @@ export const english: Language = {
       100: ["a hundred", "hundred"],
       1000: ["a thousand", "thousand"],
     },
-    hour: "o'clock",
+    hour: () => "o'clock",
   },
   endings: "(s|es|d|ed|ing|ly|r|er|st|est)?",
   teaching,

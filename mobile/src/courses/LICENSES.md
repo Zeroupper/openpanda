@@ -30,9 +30,9 @@ Because CEFR-J, wordfreq and Wiktionary are all CC BY-SA 4.0, the derived
   contributors.
 - **Order**: `wordfreq`, as above.
 
-### Spanish, Italian and German
+### Spanish, Italian, German and French
 
-As Danish, from `tool/es/`, `tool/it/` and `tool/de/`, and the entries of each
+As Danish, from `tool/es/`, `tool/it/`, `tool/de/` and `tool/fr/`, and the entries of each
 language in Wiktionary.
 
 ## Grammar lessons and speaking sentences

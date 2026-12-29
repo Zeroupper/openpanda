@@ -1,0 +1,266 @@
+{
+  "id": "a_an",
+  "title": "Un, une, des",
+  "subtitle": "\"A\" and \"some\"",
+  "level": "a1",
+  "sections": [
+    {
+      "heading": "A",
+      "body": "\"Un\" goes with a masculine noun, \"une\" with a feminine one.",
+      "examples": [
+        {
+          "target": "un chien",
+          "known": "a dog"
+        },
+        {
+          "target": "une chaise",
+          "known": "a chair"
+        }
+      ]
+    },
+    {
+      "heading": "Several: des",
+      "body": "English can leave \"some\" out. French can't: there is nearly always a word in front of the noun.",
+      "examples": [
+        {
+          "target": "des livres",
+          "known": "books, some books"
+        },
+        {
+          "target": "J'ai des amis à Paris.",
+          "known": "I have friends in Paris."
+        }
+      ]
+    },
+    {
+      "heading": "Things you don't count",
+      "body": "Then \"some\" is \"du\" for masculine, \"de la\" for feminine and \"de l'\" before a vowel.",
+      "examples": [
+        {
+          "target": "du pain",
+          "known": "some bread"
+        },
+        {
+          "target": "de la salade",
+          "known": "some salad"
+        },
+        {
+          "target": "de l'eau",
+          "known": "some water"
+        }
+      ]
+    },
+    {
+      "heading": "Jobs",
+      "body": "Leave out \"a\" in front of a job.",
+      "examples": [
+        {
+          "target": "Marie est professeur.",
+          "known": "Marie is a teacher."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "J'ai ___ chien.",
+      "options": [
+        "une",
+        "des",
+        "un"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Chien\" is masculine: un chien."
+    },
+    {
+      "prompt": "J'achète ___ chemise.",
+      "options": [
+        "une",
+        "des",
+        "un"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Chemise\" is feminine: une chemise."
+    },
+    {
+      "prompt": "C'est ___ idée !",
+      "options": [
+        "des",
+        "un",
+        "une"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Idée\" is feminine: une idée."
+    },
+    {
+      "prompt": "Je voudrais ___ café.",
+      "options": [
+        "une",
+        "un",
+        "des"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Café\" is masculine: un café."
+    },
+    {
+      "prompt": "J'ai ___ amis à Lyon.",
+      "options": [
+        "les",
+        "des",
+        "un"
+      ],
+      "correct_index": 1,
+      "explanation": "Friends, not all of them: des amis."
+    },
+    {
+      "prompt": "Il y a ___ chaise libre.",
+      "options": [
+        "des",
+        "un",
+        "une"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Chaise\" is feminine: une chaise."
+    },
+    {
+      "prompt": "Je mange ___ pain.",
+      "options": [
+        "de la",
+        "des",
+        "du"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Pain\" is masculine and you don't count it: du pain."
+    },
+    {
+      "prompt": "Je bois ___ eau.",
+      "options": [
+        "de la",
+        "de l'",
+        "du"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Eau\" starts with a vowel: de l'eau."
+    },
+    {
+      "prompt": "Tu veux ___ salade ?",
+      "options": [
+        "de l'",
+        "de la",
+        "du"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Salade\" is feminine: de la salade."
+    },
+    {
+      "prompt": "Elle est ___. (a doctor)",
+      "options": [
+        "médecin",
+        "la médecin",
+        "une médecin"
+      ],
+      "correct_index": 0,
+      "explanation": "There is no \"a\" in front of a job."
+    },
+    {
+      "prompt": "Il a ___ problème.",
+      "options": [
+        "des",
+        "un",
+        "une"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Problème\" is masculine: un problème."
+    },
+    {
+      "prompt": "Nous avons ___ enfants.",
+      "options": [
+        "des",
+        "un",
+        "une"
+      ],
+      "correct_index": 0,
+      "explanation": "More than one: des enfants."
+    },
+    {
+      "prompt": "Il y a ___ fromage dans le frigo.",
+      "options": [
+        "du",
+        "de la",
+        "des"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Fromage\" is masculine: du fromage."
+    },
+    {
+      "prompt": "C'est ___ grande ville.",
+      "options": [
+        "un",
+        "des",
+        "une"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Ville\" is feminine: une ville."
+    },
+    {
+      "prompt": "Elle porte ___ robe bleue.",
+      "options": [
+        "des",
+        "un",
+        "une"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Robe\" is feminine: une robe."
+    },
+    {
+      "prompt": "J'achète ___ pommes.",
+      "options": [
+        "une",
+        "du",
+        "des"
+      ],
+      "correct_index": 2,
+      "explanation": "You count apples: des pommes."
+    },
+    {
+      "prompt": "Il met ___ huile dans la casserole.",
+      "options": [
+        "de l'",
+        "du",
+        "de la"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Huile\" starts with an h that you don't hear: de l'huile."
+    },
+    {
+      "prompt": "Je cherche ___ hôtel.",
+      "options": [
+        "un",
+        "une",
+        "des"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Hôtel\" is masculine: un hôtel."
+    },
+    {
+      "prompt": "Je mange ___ viande.",
+      "options": [
+        "de l'",
+        "de la",
+        "du"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Viande\" is feminine: de la viande."
+    },
+    {
+      "prompt": "Il y a ___ arbre devant la maison.",
+      "options": [
+        "un",
+        "des",
+        "une"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Arbre\" is masculine: un arbre."
+    }
+  ]
+}

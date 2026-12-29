@@ -1,0 +1,263 @@
+{
+  "id": "likes",
+  "title": "J'aime le café",
+  "subtitle": "Saying what you like",
+  "level": "a1",
+  "sections": [
+    {
+      "heading": "Aimer with an article",
+      "body": "After \"aimer\", \"adorer\", \"détester\" and \"préférer\" French says \"the\", because you mean all of it.",
+      "examples": [
+        {
+          "target": "J'aime le chocolat.",
+          "known": "I like chocolate."
+        },
+        {
+          "target": "Elle déteste les araignées.",
+          "known": "She hates spiders."
+        }
+      ]
+    },
+    {
+      "heading": "Aimer with a verb",
+      "body": "The second verb stays as it is in the dictionary.",
+      "examples": [
+        {
+          "target": "J'aime danser.",
+          "known": "I like dancing."
+        },
+        {
+          "target": "Il préfère rester ici.",
+          "known": "He prefers to stay here."
+        }
+      ]
+    },
+    {
+      "heading": "How much",
+      "body": "J'adore (I love it), j'aime beaucoup (a lot), j'aime bien (I quite like it), je n'aime pas (I don't like it).\nWith a person \"je t'aime\" is \"I love you\", and \"je t'aime bien\" is only \"I like you\".",
+      "examples": []
+    },
+    {
+      "heading": "I would like",
+      "body": "For something you want now: \"je voudrais\" or \"j'aimerais\".",
+      "examples": [
+        {
+          "target": "Je voudrais un thé, s'il vous plaît.",
+          "known": "I'd like a tea, please."
+        }
+      ]
+    },
+    {
+      "heading": "Me too",
+      "body": "\"Moi aussi\" agrees with a yes, \"moi non plus\" with a no.",
+      "examples": [
+        {
+          "target": "Je n'aime pas le lait. – Moi non plus.",
+          "known": "I don't like milk. – Me neither."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "J'aime ___ chocolat.",
+      "options": [
+        "un",
+        "du",
+        "le"
+      ],
+      "correct_index": 2,
+      "explanation": "You mean all chocolate: j'aime le chocolat."
+    },
+    {
+      "prompt": "Elle aime ___ musique.",
+      "options": [
+        "une",
+        "la",
+        "de la"
+      ],
+      "correct_index": 1,
+      "explanation": "You mean music in general: la musique."
+    },
+    {
+      "prompt": "Il déteste ___ chats.",
+      "options": [
+        "des",
+        "les",
+        "de"
+      ],
+      "correct_index": 1,
+      "explanation": "All cats: les chats."
+    },
+    {
+      "prompt": "J'aime ___ à la mer. (aller)",
+      "options": [
+        "à aller",
+        "aller",
+        "vais"
+      ],
+      "correct_index": 1,
+      "explanation": "The second verb stays in the infinitive."
+    },
+    {
+      "prompt": "Tu aimes ___ ? (cuisiner)",
+      "options": [
+        "cuisiner",
+        "cuisines",
+        "de cuisiner"
+      ],
+      "correct_index": 0,
+      "explanation": "The second verb stays in the infinitive, without \"de\"."
+    },
+    {
+      "prompt": "___ un café, s'il vous plaît. (I would like)",
+      "options": [
+        "J'aime",
+        "J'adore",
+        "Je voudrais"
+      ],
+      "correct_index": 2,
+      "explanation": "For something you want now: je voudrais."
+    },
+    {
+      "prompt": "Je n'aime pas ___ poisson.",
+      "options": [
+        "de",
+        "du",
+        "le"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Le\" stays, also after a \"not\"."
+    },
+    {
+      "prompt": "J'aime le thé. – Moi ___. (me too)",
+      "options": [
+        "aussi",
+        "non plus",
+        "pas"
+      ],
+      "correct_index": 0,
+      "explanation": "After a yes: moi aussi."
+    },
+    {
+      "prompt": "Je n'aime pas le froid. – Moi ___. (me neither)",
+      "options": [
+        "non plus",
+        "aussi",
+        "pas aussi"
+      ],
+      "correct_index": 0,
+      "explanation": "After a no: moi non plus."
+    },
+    {
+      "prompt": "Nous ___ les vacances ! (adorer)",
+      "options": [
+        "adorez",
+        "adorons",
+        "adorent"
+      ],
+      "correct_index": 1,
+      "explanation": "Nous takes -ons: adorons."
+    },
+    {
+      "prompt": "Je ___ le train. (préférer)",
+      "options": [
+        "préfére",
+        "préfère",
+        "préfères"
+      ],
+      "correct_index": 1,
+      "explanation": "The accent turns around where the ending is silent: je préfère."
+    },
+    {
+      "prompt": "Je ___ aime. (I love you)",
+      "options": [
+        "t'",
+        "tu",
+        "te"
+      ],
+      "correct_index": 0,
+      "explanation": "Before a vowel \"te\" becomes \"t'\": je t'aime."
+    },
+    {
+      "prompt": "Vous ___ le vin rouge ? (aimer)",
+      "options": [
+        "aimez",
+        "aimer",
+        "aimes"
+      ],
+      "correct_index": 0,
+      "explanation": "Vous takes -ez: aimez."
+    },
+    {
+      "prompt": "J'aime ___ les frites. (a lot)",
+      "options": [
+        "très",
+        "bien sûr",
+        "beaucoup"
+      ],
+      "correct_index": 2,
+      "explanation": "With a verb \"a lot\" is \"beaucoup\"."
+    },
+    {
+      "prompt": "Paul préfère ___ été.",
+      "options": [
+        "l'",
+        "un",
+        "le"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Été\" starts with a vowel: l'été."
+    },
+    {
+      "prompt": "Ils aiment ___ au football. (jouer)",
+      "options": [
+        "jouent",
+        "joué",
+        "jouer"
+      ],
+      "correct_index": 2,
+      "explanation": "The second verb stays in the infinitive."
+    },
+    {
+      "prompt": "Je bois ___ café tous les matins.",
+      "options": [
+        "des",
+        "du",
+        "de"
+      ],
+      "correct_index": 1,
+      "explanation": "You drink some of it, not all coffee: du café."
+    },
+    {
+      "prompt": "J'adore ___ frites.",
+      "options": [
+        "de",
+        "des",
+        "les"
+      ],
+      "correct_index": 2,
+      "explanation": "All of them: les frites."
+    },
+    {
+      "prompt": "Qu'est-ce que vous ___ ? (préférer)",
+      "options": [
+        "préférez",
+        "préfères",
+        "préfèrez"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Vous\" keeps both accents: préférez."
+    },
+    {
+      "prompt": "J'___ visiter Rome. (I would like to)",
+      "options": [
+        "aimerais",
+        "adore",
+        "aime"
+      ],
+      "correct_index": 0,
+      "explanation": "\"I would like\" is \"j'aimerais\" or \"je voudrais\"."
+    }
+  ]
+}

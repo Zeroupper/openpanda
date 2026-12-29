@@ -1,0 +1,257 @@
+{
+  "id": "know",
+  "title": "Savoir ou connaître",
+  "subtitle": "Two words for \"know\"",
+  "level": "b1",
+  "sections": [
+    {
+      "heading": "Savoir: a fact, or how to do something",
+      "body": "je sais, tu sais, il sait, nous savons, vous savez, ils savent",
+      "examples": [
+        {
+          "target": "Je sais où il habite.",
+          "known": "I know where he lives."
+        },
+        {
+          "target": "Elle sait conduire.",
+          "known": "She can drive."
+        },
+        {
+          "target": "Tu sais que je t'aime.",
+          "known": "You know that I love you."
+        }
+      ]
+    },
+    {
+      "heading": "Connaître: a person, a place, a thing",
+      "body": "je connais, tu connais, il connaît, nous connaissons, vous connaissez, ils connaissent",
+      "examples": [
+        {
+          "target": "Je connais Marie.",
+          "known": "I know Marie."
+        },
+        {
+          "target": "Vous connaissez Lyon ?",
+          "known": "Do you know Lyon?"
+        }
+      ]
+    },
+    {
+      "heading": "How to choose",
+      "body": "After \"connaître\" there is always a noun. Before \"que, où, quand, comment, si\" or a verb it is \"savoir\".",
+      "examples": []
+    },
+    {
+      "heading": "In the past",
+      "body": "\"J'ai su\" is \"I found out\", \"j'ai connu\" is often \"I met\".",
+      "examples": [
+        {
+          "target": "Je l'ai connu à l'école.",
+          "known": "I met him at school."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "Je ___ où il habite.",
+      "options": [
+        "sais",
+        "peux",
+        "connais"
+      ],
+      "correct_index": 0,
+      "explanation": "Before \"où\" it is \"savoir\"."
+    },
+    {
+      "prompt": "Tu ___ Marie ?",
+      "options": [
+        "sait",
+        "sais",
+        "connais"
+      ],
+      "correct_index": 2,
+      "explanation": "A person: connaître."
+    },
+    {
+      "prompt": "Vous ___ bien Paris ?",
+      "options": [
+        "connaisez",
+        "savez",
+        "connaissez"
+      ],
+      "correct_index": 2,
+      "explanation": "A place: connaître."
+    },
+    {
+      "prompt": "Elle ___ nager.",
+      "options": [
+        "sait",
+        "connaisse",
+        "connaît"
+      ],
+      "correct_index": 0,
+      "explanation": "A skill: savoir."
+    },
+    {
+      "prompt": "Je ne ___ pas pourquoi il est parti.",
+      "options": [
+        "sait",
+        "connais",
+        "sais"
+      ],
+      "correct_index": 2,
+      "explanation": "Before \"pourquoi\" it is \"savoir\"."
+    },
+    {
+      "prompt": "Nous ___ un bon restaurant.",
+      "options": [
+        "connaissent",
+        "savons",
+        "connaissons"
+      ],
+      "correct_index": 2,
+      "explanation": "Before a noun like this: connaître."
+    },
+    {
+      "prompt": "Est-ce que tu ___ si elle vient ?",
+      "options": [
+        "sait",
+        "sais",
+        "connais"
+      ],
+      "correct_index": 1,
+      "explanation": "Before \"si\" it is \"savoir\"."
+    },
+    {
+      "prompt": "Ils ___ cette chanson.",
+      "options": [
+        "connaissent",
+        "connaît",
+        "connaissons"
+      ],
+      "correct_index": 0,
+      "explanation": "A thing you have heard before: connaître."
+    },
+    {
+      "prompt": "Je ___ qu'il a raison.",
+      "options": [
+        "connais",
+        "sais",
+        "sait"
+      ],
+      "correct_index": 1,
+      "explanation": "Before \"que\" it is \"savoir\"."
+    },
+    {
+      "prompt": "Tu ___ faire du vélo ?",
+      "options": [
+        "connaît",
+        "sais",
+        "connais"
+      ],
+      "correct_index": 1,
+      "explanation": "A skill: savoir."
+    },
+    {
+      "prompt": "Il ne ___ personne ici.",
+      "options": [
+        "sait",
+        "connaît",
+        "connais"
+      ],
+      "correct_index": 1,
+      "explanation": "A person, here nobody: connaître."
+    },
+    {
+      "prompt": "Vous ___ comment ça marche ?",
+      "options": [
+        "savons",
+        "connaissez",
+        "savez"
+      ],
+      "correct_index": 2,
+      "explanation": "Before \"comment\" it is \"savoir\"."
+    },
+    {
+      "prompt": "Je l'ai ___ en vacances. (met)",
+      "options": [
+        "su",
+        "connu",
+        "connaissé"
+      ],
+      "correct_index": 1,
+      "explanation": "Meeting somebody: j'ai connu."
+    },
+    {
+      "prompt": "Hier, j'ai ___ la vérité. (found out)",
+      "options": [
+        "su",
+        "connu",
+        "savu"
+      ],
+      "correct_index": 0,
+      "explanation": "Finding out: j'ai su."
+    },
+    {
+      "prompt": "Mes parents ne ___ pas encore mon ami.",
+      "options": [
+        "connaissent",
+        "connaissons",
+        "savent"
+      ],
+      "correct_index": 0,
+      "explanation": "A person: connaître."
+    },
+    {
+      "prompt": "___-vous à quelle heure part le train ?",
+      "options": [
+        "Savez",
+        "Sachez",
+        "Connaissez"
+      ],
+      "correct_index": 0,
+      "explanation": "Before a question it is \"savoir\"."
+    },
+    {
+      "prompt": "Je ___ ce quartier depuis longtemps.",
+      "options": [
+        "connaît",
+        "sais",
+        "connais"
+      ],
+      "correct_index": 2,
+      "explanation": "A place: connaître."
+    },
+    {
+      "prompt": "Personne ne ___ que je suis ici.",
+      "options": [
+        "savent",
+        "connaît",
+        "sait"
+      ],
+      "correct_index": 2,
+      "explanation": "Before \"que\" it is \"savoir\"."
+    },
+    {
+      "prompt": "Tu ___ l'histoire de ce château ?",
+      "options": [
+        "peux",
+        "connais",
+        "connaît"
+      ],
+      "correct_index": 1,
+      "explanation": "A noun: connaître."
+    },
+    {
+      "prompt": "Nous ne ___ pas quoi faire.",
+      "options": [
+        "savons",
+        "savent",
+        "connaissons"
+      ],
+      "correct_index": 0,
+      "explanation": "Before \"quoi\" it is \"savoir\"."
+    }
+  ]
+}

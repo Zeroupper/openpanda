@@ -1,0 +1,266 @@
+{
+  "id": "double_pronouns",
+  "title": "Tu me le donnes ?",
+  "subtitle": "It to me",
+  "level": "b1",
+  "sections": [
+    {
+      "heading": "Two little words",
+      "body": "First me, te, nous, vous; then le, la, les.",
+      "examples": [
+        {
+          "target": "Tu me le donnes ?",
+          "known": "Will you give it to me?"
+        },
+        {
+          "target": "Je te la montre.",
+          "known": "I'll show it to you."
+        }
+      ]
+    },
+    {
+      "heading": "With \"lui\" and \"leur\" it is the other way round",
+      "body": "First le, la, les; then lui, leur.",
+      "examples": [
+        {
+          "target": "Je le lui donne.",
+          "known": "I give it to him."
+        },
+        {
+          "target": "Je les leur envoie.",
+          "known": "I send them to them."
+        }
+      ]
+    },
+    {
+      "heading": "Y and en come last",
+      "body": "",
+      "examples": [
+        {
+          "target": "Il m'en donne.",
+          "known": "He gives me some."
+        },
+        {
+          "target": "Il y en a.",
+          "known": "There is some."
+        }
+      ]
+    },
+    {
+      "heading": "In a command",
+      "body": "Behind the verb, with hyphens: first the thing, then the person.",
+      "examples": [
+        {
+          "target": "Donne-le-moi !",
+          "known": "Give it to me!"
+        },
+        {
+          "target": "Donne-m'en !",
+          "known": "Give me some!"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "Ce livre, tu ___ donnes ? (to me)",
+      "options": [
+        "moi le",
+        "me le",
+        "le me"
+      ],
+      "correct_index": 1,
+      "explanation": "First \"me\", then \"le\"."
+    },
+    {
+      "prompt": "Cette photo, je ___ montre. (to you)",
+      "options": [
+        "te le",
+        "te la",
+        "la te"
+      ],
+      "correct_index": 1,
+      "explanation": "First \"te\", then \"la\"."
+    },
+    {
+      "prompt": "Ce cadeau, je ___ donne. (to him)",
+      "options": [
+        "me le",
+        "lui le",
+        "le lui"
+      ],
+      "correct_index": 2,
+      "explanation": "With \"lui\" the thing comes first: le lui."
+    },
+    {
+      "prompt": "Ces lettres, je ___ envoie. (to them)",
+      "options": [
+        "leur les",
+        "les leur",
+        "les lui"
+      ],
+      "correct_index": 1,
+      "explanation": "With \"leur\" the thing comes first: les leur."
+    },
+    {
+      "prompt": "Du gâteau ? Il ___ donne. (to me)",
+      "options": [
+        "me l'",
+        "en me",
+        "m'en"
+      ],
+      "correct_index": 2,
+      "explanation": "\"En\" comes last: m'en."
+    },
+    {
+      "prompt": "Donne-___ ! (it to me)",
+      "options": [
+        "moi-le",
+        "me-le",
+        "le-moi"
+      ],
+      "correct_index": 2,
+      "explanation": "In a command the thing comes first: donne-le-moi."
+    },
+    {
+      "prompt": "Mes clés ? Tu ___ rends ? (to me)",
+      "options": [
+        "me les",
+        "les me",
+        "m'en"
+      ],
+      "correct_index": 0,
+      "explanation": "First \"me\", then \"les\"."
+    },
+    {
+      "prompt": "Il y ___ a encore. (some)",
+      "options": [
+        "y",
+        "en",
+        "le"
+      ],
+      "correct_index": 1,
+      "explanation": "\"En\" comes last: il y en a."
+    },
+    {
+      "prompt": "La vérité ? Il ne ___ a pas dite. (to us)",
+      "options": [
+        "nous l'",
+        "l' nous",
+        "nous la"
+      ],
+      "correct_index": 0,
+      "explanation": "First \"nous\", then \"la\", before a vowel \"l'\"."
+    },
+    {
+      "prompt": "Ce secret, je ne ___ dirai pas. (to you, one friend)",
+      "options": [
+        "te le",
+        "le te",
+        "te la"
+      ],
+      "correct_index": 0,
+      "explanation": "First \"te\", then \"le\"."
+    },
+    {
+      "prompt": "Montre-___ ! (them to me)",
+      "options": [
+        "moi-les",
+        "les-moi",
+        "me-les"
+      ],
+      "correct_index": 1,
+      "explanation": "In a command the thing comes first: montre-les-moi."
+    },
+    {
+      "prompt": "Mon vélo ? Je ___ ai prêté. (to her)",
+      "options": [
+        "le lui",
+        "la lui",
+        "lui l'"
+      ],
+      "correct_index": 0,
+      "explanation": "With \"lui\" the thing comes first: je le lui ai prêté."
+    },
+    {
+      "prompt": "Des bonbons ? Je ___ donne à Noël. (to them)",
+      "options": [
+        "leur en",
+        "en leur",
+        "les leur"
+      ],
+      "correct_index": 0,
+      "explanation": "\"En\" comes last: leur en."
+    },
+    {
+      "prompt": "Cette histoire, vous ___ racontez ? (to us)",
+      "options": [
+        "nous la",
+        "nous le",
+        "la nous"
+      ],
+      "correct_index": 0,
+      "explanation": "First \"nous\", then \"la\"."
+    },
+    {
+      "prompt": "Du café ? Donne-___ ! (me some)",
+      "options": [
+        "moi-en",
+        "m'en",
+        "en-moi"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Moi\" and \"en\" become \"m'en\"."
+    },
+    {
+      "prompt": "Les photos ? Elle ___ montre. (to him)",
+      "options": [
+        "lui les",
+        "les lui",
+        "la lui"
+      ],
+      "correct_index": 1,
+      "explanation": "With \"lui\" the thing comes first: les lui."
+    },
+    {
+      "prompt": "Je vais ___ expliquer. (it to you, politely)",
+      "options": [
+        "vous l'",
+        "vous le",
+        "l' vous"
+      ],
+      "correct_index": 0,
+      "explanation": "First \"vous\", then \"l'\" before a vowel."
+    },
+    {
+      "prompt": "Tu as besoin de ma voiture ? Je ___ prête.",
+      "options": [
+        "te le",
+        "te la",
+        "la te"
+      ],
+      "correct_index": 1,
+      "explanation": "First \"te\", then \"la\" for the car."
+    },
+    {
+      "prompt": "Votre passeport ? ___-le-moi, s'il vous plaît.",
+      "options": [
+        "Donnez",
+        "Donner",
+        "Vous donnez"
+      ],
+      "correct_index": 0,
+      "explanation": "A command to a stranger: donnez-le-moi."
+    },
+    {
+      "prompt": "L'addition ? Le serveur ___ apporte. (to us)",
+      "options": [
+        "nous la",
+        "nous l'",
+        "l' nous"
+      ],
+      "correct_index": 1,
+      "explanation": "First \"nous\", then \"l'\" before a vowel."
+    }
+  ]
+}

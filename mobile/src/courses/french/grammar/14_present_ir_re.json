@@ -1,0 +1,254 @@
+{
+  "id": "present_ir_re",
+  "title": "Je finis, je vends",
+  "subtitle": "Verbs in -ir and -re",
+  "level": "a1",
+  "sections": [
+    {
+      "heading": "Verbs in -ir",
+      "body": "Many put -iss- in the plural: je finis, tu finis, il finit, nous finissons, vous finissez, ils finissent. So do choisir, remplir, grandir, réussir.",
+      "examples": [
+        {
+          "target": "Je finis à cinq heures.",
+          "known": "I finish at five."
+        },
+        {
+          "target": "Ils choisissent un film.",
+          "known": "They are choosing a film."
+        }
+      ]
+    },
+    {
+      "heading": "Verbs in -re",
+      "body": "je vends, tu vends, il vend, nous vendons, vous vendez, ils vendent. So do attendre, entendre, perdre, répondre.",
+      "examples": [
+        {
+          "target": "J'attends le train.",
+          "known": "I'm waiting for the train."
+        }
+      ]
+    },
+    {
+      "heading": "Dormir, partir, sortir",
+      "body": "They lose a letter in the singular: je dors, tu dors, il dort, nous dormons, vous dormez, ils dorment.",
+      "examples": [
+        {
+          "target": "Le train part à huit heures.",
+          "known": "The train leaves at eight."
+        }
+      ]
+    },
+    {
+      "heading": "Ouvrir, offrir",
+      "body": "They take the endings of -er: j'ouvre, tu ouvres, il ouvre.",
+      "examples": []
+    },
+    {
+      "heading": "Lire, écrire",
+      "body": "je lis, nous lisons, ils lisent; j'écris, nous écrivons, ils écrivent",
+      "examples": []
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "Je ___ à cinq heures. (finir)",
+      "options": [
+        "fine",
+        "finis",
+        "finit"
+      ],
+      "correct_index": 1,
+      "explanation": "Finir: je finis."
+    },
+    {
+      "prompt": "Nous ___ le travail. (finir)",
+      "options": [
+        "finissent",
+        "finissons",
+        "finons"
+      ],
+      "correct_index": 1,
+      "explanation": "With \"nous\" there is -iss-: finissons."
+    },
+    {
+      "prompt": "Ils ___ un film. (choisir)",
+      "options": [
+        "choisent",
+        "choisissent",
+        "choisit"
+      ],
+      "correct_index": 1,
+      "explanation": "In the plural there is -iss-: choisissent."
+    },
+    {
+      "prompt": "Il ___ sa voiture. (vendre)",
+      "options": [
+        "vends",
+        "vend",
+        "vendt"
+      ],
+      "correct_index": 1,
+      "explanation": "Il has no ending: vend."
+    },
+    {
+      "prompt": "J'___ le bus. (attendre)",
+      "options": [
+        "attende",
+        "attend",
+        "attends"
+      ],
+      "correct_index": 2,
+      "explanation": "Je takes -s: j'attends."
+    },
+    {
+      "prompt": "Vous ___ la musique ? (entendre)",
+      "options": [
+        "entendons",
+        "entendez",
+        "entendent"
+      ],
+      "correct_index": 1,
+      "explanation": "Vous takes -ez: entendez."
+    },
+    {
+      "prompt": "Le bébé ___. (dormir)",
+      "options": [
+        "dorme",
+        "dors",
+        "dort"
+      ],
+      "correct_index": 2,
+      "explanation": "Dormir: il dort."
+    },
+    {
+      "prompt": "Nous ___ bien ici. (dormir)",
+      "options": [
+        "dormissons",
+        "dorons",
+        "dormons"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Dormir\" has no -iss-: dormons."
+    },
+    {
+      "prompt": "Le train ___ à midi. (partir)",
+      "options": [
+        "partit",
+        "parte",
+        "part"
+      ],
+      "correct_index": 2,
+      "explanation": "Partir: il part."
+    },
+    {
+      "prompt": "Je ___ ce soir. (sortir)",
+      "options": [
+        "sortis",
+        "sors",
+        "sort"
+      ],
+      "correct_index": 1,
+      "explanation": "Sortir: je sors."
+    },
+    {
+      "prompt": "Tu ___ la fenêtre ? (ouvrir)",
+      "options": [
+        "ouvris",
+        "ouvrez",
+        "ouvres"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Ouvrir\" takes the endings of -er: tu ouvres."
+    },
+    {
+      "prompt": "Elle ___ un livre. (lire)",
+      "options": [
+        "lit",
+        "lise",
+        "lis"
+      ],
+      "correct_index": 0,
+      "explanation": "Lire: elle lit."
+    },
+    {
+      "prompt": "Nous ___ une lettre. (écrire)",
+      "options": [
+        "écrivons",
+        "écrions",
+        "écrivez"
+      ],
+      "correct_index": 0,
+      "explanation": "Écrire: nous écrivons."
+    },
+    {
+      "prompt": "Ils ne ___ pas. (répondre)",
+      "options": [
+        "répond",
+        "réponsent",
+        "répondent"
+      ],
+      "correct_index": 2,
+      "explanation": "They take -ent: répondent."
+    },
+    {
+      "prompt": "Tu ___ toujours tes clés ! (perdre)",
+      "options": [
+        "perds",
+        "perdes",
+        "perd"
+      ],
+      "correct_index": 0,
+      "explanation": "Tu takes -s: perds."
+    },
+    {
+      "prompt": "Vous ___ la rouge ou la bleue ? (choisir)",
+      "options": [
+        "choisez",
+        "choisissent",
+        "choisissez"
+      ],
+      "correct_index": 2,
+      "explanation": "With \"vous\" there is -iss-: choisissez."
+    },
+    {
+      "prompt": "Mes parents ___ demain. (partir)",
+      "options": [
+        "partissent",
+        "part",
+        "partent"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Partir\" has no -iss-: partent."
+    },
+    {
+      "prompt": "Le magasin ___ à neuf heures. (ouvrir)",
+      "options": [
+        "ouvre",
+        "ouvres",
+        "ouvrit"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Ouvrir\" takes the endings of -er: il ouvre."
+    },
+    {
+      "prompt": "Les enfants ___ vite. (grandir)",
+      "options": [
+        "grandit",
+        "grandissent",
+        "grandent"
+      ],
+      "correct_index": 1,
+      "explanation": "In the plural there is -iss-: grandissent."
+    },
+    {
+      "prompt": "Je ___ le journal. (lire)",
+      "options": [
+        "lit",
+        "lire",
+        "lis"
+      ],
+      "correct_index": 2,
+      "explanation": "Lire: je lis."
+    }
+  ]
+}

@@ -1,0 +1,263 @@
+{
+  "id": "connectors",
+  "title": "Donc, pourtant, d'abord",
+  "subtitle": "Joining your thoughts",
+  "level": "b1",
+  "sections": [
+    {
+      "heading": "But",
+      "body": "mais (but), pourtant or cependant (yet, however), par contre (on the other hand), quand même (all the same)",
+      "examples": [
+        {
+          "target": "Il est tard, pourtant je n'ai pas sommeil.",
+          "known": "It's late, yet I'm not sleepy."
+        },
+        {
+          "target": "J'ai mangé, mais j'ai quand même faim.",
+          "known": "I've eaten, but I'm hungry all the same."
+        }
+      ]
+    },
+    {
+      "heading": "So",
+      "body": "donc, alors, c'est pourquoi (that is why)",
+      "examples": [
+        {
+          "target": "Il pleut, donc on reste ici.",
+          "known": "It's raining, so we're staying here."
+        }
+      ]
+    },
+    {
+      "heading": "Because",
+      "body": "parce que with a sentence, \"à cause de\" with something bad, \"grâce à\" with something good, \"comme\" at the beginning.",
+      "examples": [
+        {
+          "target": "Comme il pleut, on reste ici.",
+          "known": "As it's raining, we're staying here."
+        },
+        {
+          "target": "grâce à toi",
+          "known": "thanks to you"
+        }
+      ]
+    },
+    {
+      "heading": "In order",
+      "body": "d'abord (first), ensuite or puis (then), enfin (finally)",
+      "examples": []
+    },
+    {
+      "heading": "And more",
+      "body": "en plus (what's more), par exemple (for example), sinon (otherwise)",
+      "examples": [
+        {
+          "target": "Dépêche-toi, sinon on sera en retard.",
+          "known": "Hurry up, otherwise we'll be late."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "Il pleut, ___ on reste à la maison.",
+      "options": [
+        "pourtant",
+        "parce que",
+        "donc"
+      ],
+      "correct_index": 2,
+      "explanation": "We stay because of the rain: donc."
+    },
+    {
+      "prompt": "Il est riche, ___ il n'est pas heureux.",
+      "options": [
+        "donc",
+        "pourtant",
+        "parce qu'"
+      ],
+      "correct_index": 1,
+      "explanation": "You wouldn't expect it: pourtant."
+    },
+    {
+      "prompt": "___ il pleut, on reste ici.",
+      "options": [
+        "Donc",
+        "Car",
+        "Comme"
+      ],
+      "correct_index": 2,
+      "explanation": "\"As\", at the beginning, is \"comme\"."
+    },
+    {
+      "prompt": "J'ai réussi ___ toi. (thanks to)",
+      "options": [
+        "parce que",
+        "grâce à",
+        "à cause de"
+      ],
+      "correct_index": 1,
+      "explanation": "Something good: grâce à."
+    },
+    {
+      "prompt": "Le match est annulé ___ de la pluie.",
+      "options": [
+        "parce que",
+        "grâce",
+        "à cause"
+      ],
+      "correct_index": 2,
+      "explanation": "Something bad: à cause de."
+    },
+    {
+      "prompt": "___, on mange ; ensuite, on sort.",
+      "options": [
+        "Enfin",
+        "Sinon",
+        "D'abord"
+      ],
+      "correct_index": 2,
+      "explanation": "\"First\" is \"d'abord\"."
+    },
+    {
+      "prompt": "Dépêche-toi, ___ on sera en retard.",
+      "options": [
+        "donc",
+        "sinon",
+        "grâce à"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Otherwise\" is \"sinon\"."
+    },
+    {
+      "prompt": "Je suis fatigué ___ j'ai mal dormi.",
+      "options": [
+        "à cause de",
+        "donc",
+        "parce que"
+      ],
+      "correct_index": 2,
+      "explanation": "Before a sentence: parce que."
+    },
+    {
+      "prompt": "J'aime les fruits, ___ les pommes.",
+      "options": [
+        "par exemple",
+        "par contre",
+        "donc"
+      ],
+      "correct_index": 0,
+      "explanation": "One of many: par exemple."
+    },
+    {
+      "prompt": "Il fait froid, mais je sors ___.",
+      "options": [
+        "donc",
+        "quand même",
+        "sinon"
+      ],
+      "correct_index": 1,
+      "explanation": "\"All the same\" is \"quand même\"."
+    },
+    {
+      "prompt": "Mon frère est grand ; moi, ___, je suis petit.",
+      "options": [
+        "donc",
+        "par contre",
+        "par exemple"
+      ],
+      "correct_index": 1,
+      "explanation": "The other way round: par contre."
+    },
+    {
+      "prompt": "Le film est long et, ___, il est ennuyeux.",
+      "options": [
+        "sinon",
+        "pourtant",
+        "en plus"
+      ],
+      "correct_index": 2,
+      "explanation": "\"What's more\" is \"en plus\"."
+    },
+    {
+      "prompt": "Elle travaille beaucoup, ___ elle est fatiguée. (that is why)",
+      "options": [
+        "c'est pourquoi",
+        "pourtant",
+        "parce qu'"
+      ],
+      "correct_index": 0,
+      "explanation": "\"That is why\" is \"c'est pourquoi\"."
+    },
+    {
+      "prompt": "On a marché, on a mangé et, ___, on est rentrés.",
+      "options": [
+        "d'abord",
+        "enfin",
+        "par contre"
+      ],
+      "correct_index": 1,
+      "explanation": "The last thing: enfin."
+    },
+    {
+      "prompt": "Tu ne viens pas ? ___, c'est dommage !",
+      "options": [
+        "Parce que",
+        "Car",
+        "Alors"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Then\", as an answer, is \"alors\"."
+    },
+    {
+      "prompt": "Je n'ai pas d'argent, ___ je ne peux pas l'acheter.",
+      "options": [
+        "donc",
+        "pourtant",
+        "car"
+      ],
+      "correct_index": 0,
+      "explanation": "I can't because of that: donc."
+    },
+    {
+      "prompt": "Il a pris un parapluie ___ il pleut.",
+      "options": [
+        "donc",
+        "pourtant",
+        "car"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Because\" is here \"car\"."
+    },
+    {
+      "prompt": "___ de courir, marche ! (instead)",
+      "options": [
+        "Grâce",
+        "Au lieu",
+        "À cause"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Instead of\" is \"au lieu de\"."
+    },
+    {
+      "prompt": "Il est malade, ___ il est allé au travail. (however)",
+      "options": [
+        "car",
+        "donc",
+        "cependant"
+      ],
+      "correct_index": 2,
+      "explanation": "\"However\" is \"cependant\"."
+    },
+    {
+      "prompt": "D'abord on discute, ___ on décide.",
+      "options": [
+        "car",
+        "puis",
+        "sinon"
+      ],
+      "correct_index": 1,
+      "explanation": "One thing after the other: puis."
+    }
+  ]
+}

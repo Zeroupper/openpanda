@@ -1,0 +1,252 @@
+{
+  "id": "before_so_that",
+  "title": "Avant que, pour que",
+  "subtitle": "Little words that want the subjunctive",
+  "level": "b1",
+  "sections": [
+    {
+      "heading": "Always with the subjunctive",
+      "body": "avant que (before), pour que or afin que (so that), sans que (without), bien que (although), à condition que (provided that), à moins que (unless), jusqu'à ce que (until)",
+      "examples": [
+        {
+          "target": "Partons avant qu'il pleuve.",
+          "known": "Let's leave before it rains."
+        },
+        {
+          "target": "Je t'explique pour que tu comprennes.",
+          "known": "I'm explaining it so that you understand."
+        },
+        {
+          "target": "Bien qu'il soit riche, il n'est pas heureux.",
+          "known": "Although he is rich, he isn't happy."
+        }
+      ]
+    },
+    {
+      "heading": "Never with it",
+      "body": "parce que, pendant que, quand, depuis que, après que, dès que",
+      "examples": [
+        {
+          "target": "Je reste parce que je suis fatigué.",
+          "known": "I'm staying because I'm tired."
+        }
+      ]
+    },
+    {
+      "heading": "Same person: infinitive",
+      "body": "avant de, pour, afin de, sans",
+      "examples": [
+        {
+          "target": "Je me lave les mains avant de manger.",
+          "known": "I wash my hands before eating."
+        },
+        {
+          "target": "Il est parti sans dire un mot.",
+          "known": "He left without saying a word."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "Partons avant qu'il ___. (pleuvoir)",
+      "options": [
+        "pleut",
+        "pleuve",
+        "pleuvra"
+      ],
+      "correct_index": 1,
+      "explanation": "After \"avant que\": pleuve."
+    },
+    {
+      "prompt": "Je t'explique pour que tu ___. (comprendre)",
+      "options": [
+        "comprends",
+        "comprennes",
+        "comprendras"
+      ],
+      "correct_index": 1,
+      "explanation": "After \"pour que\": comprennes."
+    },
+    {
+      "prompt": "Bien qu'il ___ riche, il n'est pas heureux. (être)",
+      "options": [
+        "sera",
+        "soit",
+        "est"
+      ],
+      "correct_index": 1,
+      "explanation": "After \"bien que\": soit."
+    },
+    {
+      "prompt": "Je reste parce que je ___ fatigué. (être)",
+      "options": [
+        "sois",
+        "être",
+        "suis"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Parce que\" gives a fact: suis."
+    },
+    {
+      "prompt": "Tu peux sortir à condition que tu ___ tes devoirs. (faire)",
+      "options": [
+        "feras",
+        "fasses",
+        "fais"
+      ],
+      "correct_index": 1,
+      "explanation": "After \"à condition que\": fasses."
+    },
+    {
+      "prompt": "Attends ici jusqu'à ce que je ___. (revenir)",
+      "options": [
+        "reviens",
+        "revienne",
+        "reviendrai"
+      ],
+      "correct_index": 1,
+      "explanation": "After \"jusqu'à ce que\": revienne."
+    },
+    {
+      "prompt": "Il est sorti sans que je le ___. (voir)",
+      "options": [
+        "verrai",
+        "vois",
+        "voie"
+      ],
+      "correct_index": 2,
+      "explanation": "After \"sans que\": voie."
+    },
+    {
+      "prompt": "On ira à la plage à moins qu'il ___ froid. (faire)",
+      "options": [
+        "fera",
+        "fait",
+        "fasse"
+      ],
+      "correct_index": 2,
+      "explanation": "After \"à moins que\": fasse."
+    },
+    {
+      "prompt": "Je me lave les mains avant ___ manger.",
+      "options": [
+        "de",
+        "à",
+        "que"
+      ],
+      "correct_index": 0,
+      "explanation": "The same person, so \"avant de\" and the infinitive."
+    },
+    {
+      "prompt": "Il travaille ___ gagner de l'argent.",
+      "options": [
+        "que",
+        "pour",
+        "pour que"
+      ],
+      "correct_index": 1,
+      "explanation": "The same person, so \"pour\" and the infinitive."
+    },
+    {
+      "prompt": "Elle est partie sans ___ au revoir. (dire)",
+      "options": [
+        "dire",
+        "dit",
+        "dise"
+      ],
+      "correct_index": 0,
+      "explanation": "After \"sans\" comes the infinitive: dire."
+    },
+    {
+      "prompt": "Pendant que tu ___, je cuisine. (dormir)",
+      "options": [
+        "dormir",
+        "dormes",
+        "dors"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Pendant que\" takes no subjunctive: dors."
+    },
+    {
+      "prompt": "Je parle lentement ___ les enfants comprennent.",
+      "options": [
+        "pour que",
+        "parce que",
+        "pour"
+      ],
+      "correct_index": 0,
+      "explanation": "Two different people and a subjunctive: pour que."
+    },
+    {
+      "prompt": "___ il soit tard, je n'ai pas sommeil. (although)",
+      "options": [
+        "Bien qu'",
+        "Parce qu'",
+        "Dès qu'"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Although\" is \"bien que\", here \"bien qu'\"."
+    },
+    {
+      "prompt": "Dès qu'il ___, on mange. (arriver, future)",
+      "options": [
+        "arriver",
+        "arrivera",
+        "arriverait"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Dès que\" takes the future, no subjunctive."
+    },
+    {
+      "prompt": "Range ta chambre avant que ta mère ___. (rentrer)",
+      "options": [
+        "rentrait",
+        "rentrera",
+        "rentre"
+      ],
+      "correct_index": 2,
+      "explanation": "After \"avant que\" comes the subjunctive, which here looks like the present."
+    },
+    {
+      "prompt": "Téléphone-moi pour que je ___ où tu es. (savoir)",
+      "options": [
+        "sache",
+        "sais",
+        "saurai"
+      ],
+      "correct_index": 0,
+      "explanation": "After \"pour que\": sache."
+    },
+    {
+      "prompt": "Je viens ___ ce soit possible. (provided that)",
+      "options": [
+        "jusqu'à ce que",
+        "bien que",
+        "à condition que"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Provided that\" is \"à condition que\"."
+    },
+    {
+      "prompt": "Bien que nous ___ peu d'argent, nous voyageons. (avoir)",
+      "options": [
+        "aurons",
+        "avons",
+        "ayons"
+      ],
+      "correct_index": 2,
+      "explanation": "After \"bien que\": ayons."
+    },
+    {
+      "prompt": "Elle économise afin ___ acheter un vélo.",
+      "options": [
+        "d'",
+        "pour",
+        "qu'"
+      ],
+      "correct_index": 0,
+      "explanation": "The same person, so \"afin de\" and the infinitive."
+    }
+  ]
+}
