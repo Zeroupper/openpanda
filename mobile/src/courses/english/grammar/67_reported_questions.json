@@ -1,0 +1,290 @@
+{
+  "id": "reported_questions",
+  "title": "Függő kérdések és kérések",
+  "subtitle": "She asked where I lived",
+  "level": "b2",
+  "sections": [
+    {
+      "heading": "Nincs kérdő szórend",
+      "body": "Függő kérdésben az alany megelőzi az igét, és nincs do / does / did.",
+      "examples": [
+        {
+          "target": "She asked where I lived.",
+          "known": "Megkérdezte, hol lakom."
+        }
+      ]
+    },
+    {
+      "heading": "Eldöntendő kérdés: if / whether",
+      "body": "A magyar „-e” helyén 'if' vagy 'whether' áll. 'or not' előtt közvetlenül csak 'whether'.",
+      "examples": [
+        {
+          "target": "He asked if I was hungry.",
+          "known": "Megkérdezte, éhes vagyok-e."
+        }
+      ]
+    },
+    {
+      "heading": "Kérés és utasítás",
+      "body": "ask / tell + személy + 'to'. Tagadás: 'not to'.",
+      "examples": [
+        {
+          "target": "She told me not to worry.",
+          "known": "Azt mondta, ne aggódjak."
+        }
+      ]
+    },
+    {
+      "heading": "Udvarias kérdés",
+      "body": "'Could you tell me' és 'Do you know' után is egyenes szórend áll.",
+      "examples": [
+        {
+          "target": "Could you tell me where the bank is?",
+          "known": "Meg tudná mondani, hol van a bank?"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "She asked me where ___.",
+      "options": [
+        "did I live",
+        "I did live",
+        "I lived"
+      ],
+      "correct_index": 2,
+      "explanation": "Függő kérdésben egyenes szórend áll, 'did' nélkül."
+    },
+    {
+      "prompt": "He asked me ___ hungry.",
+      "options": [
+        "if I was",
+        "was I",
+        "that I was"
+      ],
+      "correct_index": 0,
+      "explanation": "Eldöntendő kérdésnél 'if' vagy 'whether' kell, utána egyenes szórend."
+    },
+    {
+      "prompt": "Could you tell me where ___?",
+      "options": [
+        "is the station",
+        "does the station be",
+        "the station is"
+      ],
+      "correct_index": 2,
+      "explanation": "Az udvarias bevezetés után egyenes szórend áll."
+    },
+    {
+      "prompt": "I don't know what time ___.",
+      "options": [
+        "the shop closes",
+        "does the shop close",
+        "closes the shop"
+      ],
+      "correct_index": 0,
+      "explanation": "'I don't know' után nincs kérdő szórend."
+    },
+    {
+      "prompt": "The teacher told us ___ late.",
+      "options": [
+        "to not being",
+        "don't be",
+        "not to be"
+      ],
+      "correct_index": 2,
+      "explanation": "Tagadó utasítás: 'not to' + alapalak."
+    },
+    {
+      "prompt": "She asked me ___ the window.",
+      "options": [
+        "that I open",
+        "opening",
+        "to open"
+      ],
+      "correct_index": 2,
+      "explanation": "Kérés: ask + személy + 'to' + alapalak."
+    },
+    {
+      "prompt": "He wanted to know ___ I had seen his keys.",
+      "options": [
+        "whether",
+        "that",
+        "what"
+      ],
+      "correct_index": 0,
+      "explanation": "Eldöntendő kérdés: 'whether' vagy 'if'."
+    },
+    {
+      "prompt": "I asked him what ___ the night before.",
+      "options": [
+        "had he done",
+        "he had done",
+        "did he do"
+      ],
+      "correct_index": 1,
+      "explanation": "Egyenes szórend, és a korábbi esemény past perfect."
+    },
+    {
+      "prompt": "We asked them when ___.",
+      "options": [
+        "they would arrive",
+        "would they arrive",
+        "they will arrived"
+      ],
+      "correct_index": 0,
+      "explanation": "Egyenes szórend, a 'will' 'would' lesz."
+    },
+    {
+      "prompt": "Do you know how much ___?",
+      "options": [
+        "does this cost",
+        "costs this",
+        "this costs"
+      ],
+      "correct_index": 2,
+      "explanation": "A 'Do you know' után egyenes szórend áll."
+    },
+    {
+      "prompt": "She asked ___ or not I was coming.",
+      "options": [
+        "if",
+        "whether",
+        "that"
+      ],
+      "correct_index": 1,
+      "explanation": "Közvetlenül az 'or not' előtt csak 'whether' állhat."
+    },
+    {
+      "prompt": "The doctor told him ___ smoking.",
+      "options": [
+        "that stop",
+        "stopping",
+        "to stop"
+      ],
+      "correct_index": 2,
+      "explanation": "Utasítás: tell + személy + 'to' + alapalak."
+    },
+    {
+      "prompt": "They asked us how long ___ there.",
+      "options": [
+        "we had been waiting",
+        "had we been waiting",
+        "did we wait"
+      ],
+      "correct_index": 0,
+      "explanation": "Egyenes szórend, segédige-csere nélkül."
+    },
+    {
+      "prompt": "I wonder why ___ so angry.",
+      "options": [
+        "is he",
+        "does he be",
+        "he is"
+      ],
+      "correct_index": 2,
+      "explanation": "Az 'I wonder' után egyenes szórend áll."
+    },
+    {
+      "prompt": "He asked me if I ___ him the next day.",
+      "options": [
+        "can helped",
+        "could help",
+        "to help"
+      ],
+      "correct_index": 1,
+      "explanation": "A 'can' függő beszédben 'could', utána alapalak."
+    },
+    {
+      "prompt": "My mother ___ me to buy some bread.",
+      "options": [
+        "asked",
+        "said",
+        "suggested"
+      ],
+      "correct_index": 0,
+      "explanation": "Személy + 'to' csak az 'ask' után állhat itt; a 'say' és 'suggest' után nem."
+    },
+    {
+      "prompt": "She asked who ___ the vase.",
+      "options": [
+        "had he broken",
+        "had broken",
+        "did break"
+      ],
+      "correct_index": 1,
+      "explanation": "A 'who' itt alany: utána rögtön az ige jön."
+    },
+    {
+      "prompt": "Can you remember where ___ the car?",
+      "options": [
+        "did we park",
+        "parked we",
+        "we parked"
+      ],
+      "correct_index": 2,
+      "explanation": "Beágyazott kérdés: egyenes szórend, 'did' nélkül."
+    },
+    {
+      "prompt": "He told me ___ anyone about it.",
+      "options": [
+        "to don't tell",
+        "not to tell",
+        "that not tell"
+      ],
+      "correct_index": 1,
+      "explanation": "Tagadó utasítás: 'not to' + alapalak."
+    },
+    {
+      "prompt": "They asked me what my name ___.",
+      "options": [
+        "was",
+        "did",
+        "be"
+      ],
+      "correct_index": 0,
+      "explanation": "Egyenes szórend: a 'was' a végére kerül."
+    },
+    {
+      "prompt": "A 'Megkérdezte, beszélek-e angolul' angolul: ___.",
+      "options": [
+        "She asked that I spoke English",
+        "She asked if I spoke English",
+        "She asked did I spoke English"
+      ],
+      "correct_index": 1,
+      "explanation": "A magyar „-e” megfelelője 'if' vagy 'whether'."
+    },
+    {
+      "prompt": "A 'Nem tudom, hol lakik' angolul: ___.",
+      "options": [
+        "I don't know where does he live",
+        "I don't know where he lives",
+        "I don't know where lives he"
+      ],
+      "correct_index": 1,
+      "explanation": "Beágyazott kérdésben nincs 'does'."
+    },
+    {
+      "prompt": "A 'Azt mondta, várjak' angolul: ___.",
+      "options": [
+        "She said me to wait",
+        "She told me to wait",
+        "She told that I wait"
+      ],
+      "correct_index": 1,
+      "explanation": "tell + személy + 'to'. A 'say' után nem állhat így személy."
+    },
+    {
+      "prompt": "A 'Megkérdezte, mit csinálok' angolul: ___.",
+      "options": [
+        "He asked what I was doing",
+        "He asked what was I doing",
+        "He asked what did I do"
+      ],
+      "correct_index": 0,
+      "explanation": "Egyenes szórend, és a folyamatos jelenből folyamatos múlt lesz."
+    }
+  ]
+}

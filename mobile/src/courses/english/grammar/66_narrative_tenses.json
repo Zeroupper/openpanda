@@ -1,0 +1,352 @@
+{
+  "id": "narrative_tenses",
+  "title": "Történetmesélés: melyik múlt idő?",
+  "subtitle": "did / was doing / had done / had been doing",
+  "level": "b2",
+  "sections": [
+    {
+      "heading": "Négy múlt, négy szerep",
+      "body": "A történet eseményei: past simple. A háttér: past continuous. Ami már korábban megtörtént: past perfect. Ami addig egy ideje tartott: past perfect continuous.",
+      "examples": [
+        {
+          "target": "When I got home, Tom cooked dinner.",
+          "known": "Hazaértem, és Tom (utána) vacsorát főzött."
+        },
+        {
+          "target": "When I got home, Tom was cooking dinner.",
+          "known": "Amikor hazaértem, Tom éppen főzött."
+        },
+        {
+          "target": "When I got home, Tom had cooked dinner.",
+          "known": "Mire hazaértem, Tom megfőzte a vacsorát."
+        }
+      ]
+    },
+    {
+      "heading": "Ne használd túl a 'had'-et",
+      "body": "Ha időrendben mesélsz, elég a past simple. A 'had' akkor kell, amikor visszalépsz az időben.",
+      "examples": [
+        {
+          "target": "I got up, washed and went out.",
+          "known": "Felkeltem, megmosakodtam, és elmentem."
+        }
+      ]
+    },
+    {
+      "heading": "A nézőpont számít",
+      "body": "Ha a mához kötöd: have done. Ha egy múltbeli ponthoz: had done.",
+      "examples": [
+        {
+          "target": "I'm tired. I haven't slept.",
+          "known": "Fáradt vagyok. Nem aludtam."
+        },
+        {
+          "target": "I was tired. I hadn't slept.",
+          "known": "Fáradt voltam. Nem aludtam."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "We got to the station at 8:05, but the train ___ at eight.",
+      "options": [
+        "has left",
+        "was leaving",
+        "had left"
+      ],
+      "correct_index": 2,
+      "explanation": "A vonat az érkezésünk ELŐTT ment el: past perfect."
+    },
+    {
+      "prompt": "We got to the station just in time: the train ___ to move.",
+      "options": [
+        "starts",
+        "has started",
+        "was starting"
+      ],
+      "correct_index": 2,
+      "explanation": "Éppen akkor zajlott: past continuous."
+    },
+    {
+      "prompt": "I didn't recognise him because he ___ a lot of weight.",
+      "options": [
+        "had lost",
+        "has lost",
+        "loses"
+      ],
+      "correct_index": 0,
+      "explanation": "A fogyás a találkozás előtt történt: past perfect."
+    },
+    {
+      "prompt": "She sat down, ___ the menu and ordered a soup.",
+      "options": [
+        "opened",
+        "had opened",
+        "was opening"
+      ],
+      "correct_index": 0,
+      "explanation": "Időrendben mesélt események: past simple, 'had' nélkül."
+    },
+    {
+      "prompt": "He was exhausted because he ___ since five that morning.",
+      "options": [
+        "has been driving",
+        "had been driving",
+        "was driving"
+      ],
+      "correct_index": 1,
+      "explanation": "Egy múltbeli pontig tartó tevékenység, 'since'-szel: past perfect continuous."
+    },
+    {
+      "prompt": "I'm exhausted. I ___ since five this morning.",
+      "options": [
+        "had been driving",
+        "have been driving",
+        "was driving"
+      ],
+      "correct_index": 1,
+      "explanation": "A nézőpont a jelen ('I'm'): present perfect continuous."
+    },
+    {
+      "prompt": "When I opened the curtains, I saw that everything was white: it ___ during the night.",
+      "options": [
+        "had snowed",
+        "has snowed",
+        "snows"
+      ],
+      "correct_index": 0,
+      "explanation": "A havazás megelőzte azt, hogy kinézett: past perfect."
+    },
+    {
+      "prompt": "The lights went out while we ___ dinner.",
+      "options": [
+        "had had",
+        "have had",
+        "were having"
+      ],
+      "correct_index": 2,
+      "explanation": "Háttér, amit félbeszakít valami: past continuous."
+    },
+    {
+      "prompt": "I went back to the shop because I ___ my bag there.",
+      "options": [
+        "have left",
+        "had left",
+        "was leaving"
+      ],
+      "correct_index": 1,
+      "explanation": "Visszalépés az időben: a táskát előbb hagyta ott."
+    },
+    {
+      "prompt": "Nobody ___ when I told the joke. They had all heard it before.",
+      "options": [
+        "laughed",
+        "had laughed",
+        "has laughed"
+      ],
+      "correct_index": 0,
+      "explanation": "A nevetés (hiánya) a vicc utáni esemény: past simple."
+    },
+    {
+      "prompt": "She was nervous on the plane because she ___ before.",
+      "options": [
+        "has never flown",
+        "was never flying",
+        "had never flown"
+      ],
+      "correct_index": 2,
+      "explanation": "A múltbeli pontig tartó tapasztalat: past perfect."
+    },
+    {
+      "prompt": "She's nervous. She ___ before.",
+      "options": [
+        "had never flown",
+        "has never flown",
+        "was never flying"
+      ],
+      "correct_index": 1,
+      "explanation": "A nézőpont a jelen ('She's'): present perfect."
+    },
+    {
+      "prompt": "His clothes were dirty because he ___ in the garden all afternoon.",
+      "options": [
+        "has been working",
+        "had been working",
+        "works"
+      ],
+      "correct_index": 1,
+      "explanation": "Egy múltbeli pontban látszó nyom: past perfect continuous."
+    },
+    {
+      "prompt": "As soon as the bell rang, the students ___ their books and ran out.",
+      "options": [
+        "were closing",
+        "closed",
+        "have closed"
+      ],
+      "correct_index": 1,
+      "explanation": "A csengő utáni események láncolata: past simple."
+    },
+    {
+      "prompt": "By the time the ambulance arrived, the man ___ breathing normally again.",
+      "options": [
+        "has started",
+        "had started",
+        "starts"
+      ],
+      "correct_index": 1,
+      "explanation": "A 'by the time' + past simple előtt történt: past perfect."
+    },
+    {
+      "prompt": "I ___ along the beach one evening when I noticed something strange in the sand.",
+      "options": [
+        "was walking",
+        "had walked",
+        "have walked"
+      ],
+      "correct_index": 0,
+      "explanation": "A történet háttere: past continuous."
+    },
+    {
+      "prompt": "The house looked empty. The family ___ away a month earlier.",
+      "options": [
+        "had moved",
+        "has moved",
+        "was moving"
+      ],
+      "correct_index": 0,
+      "explanation": "Az 'a month earlier' a múltbeli ponthoz képest korábbi: past perfect."
+    },
+    {
+      "prompt": "They ___ for ten years when they finally got married.",
+      "options": [
+        "have been living together",
+        "are living together",
+        "had been living together"
+      ],
+      "correct_index": 2,
+      "explanation": "Addig tíz éve tartott: past perfect continuous."
+    },
+    {
+      "prompt": "When he heard the news, he ___ me immediately.",
+      "options": [
+        "called",
+        "had called",
+        "was calling"
+      ],
+      "correct_index": 0,
+      "explanation": "A hír UTÁN telefonált: past simple."
+    },
+    {
+      "prompt": "I had just fallen asleep when the baby ___ crying.",
+      "options": [
+        "had started",
+        "has started",
+        "started"
+      ],
+      "correct_index": 2,
+      "explanation": "A történet következő eseménye: past simple."
+    },
+    {
+      "prompt": "We couldn't get in because Dad ___ the lock the day before.",
+      "options": [
+        "has changed",
+        "was changing",
+        "had changed"
+      ],
+      "correct_index": 2,
+      "explanation": "A 'the day before' korábbi esemény: past perfect."
+    },
+    {
+      "prompt": "The road was wet, although it ___ at the time.",
+      "options": [
+        "hadn't been rained",
+        "hasn't rained",
+        "wasn't raining"
+      ],
+      "correct_index": 2,
+      "explanation": "Az 'at the time' az adott pillanat: past continuous."
+    },
+    {
+      "prompt": "How long ___ when the doctor finally saw you?",
+      "options": [
+        "have you been waiting",
+        "are you waiting",
+        "had you been waiting"
+      ],
+      "correct_index": 2,
+      "explanation": "Egy múltbeli pontig tartó várakozás: past perfect continuous."
+    },
+    {
+      "prompt": "He admitted that he ___ the money the week before.",
+      "options": [
+        "had taken",
+        "has taken",
+        "takes"
+      ],
+      "correct_index": 0,
+      "explanation": "A beismerés előtt történt: past perfect."
+    },
+    {
+      "prompt": "I ___ the film because I had read the book, and it was much better.",
+      "options": [
+        "haven't enjoyed",
+        "didn't enjoy",
+        "hadn't been enjoyed"
+      ],
+      "correct_index": 1,
+      "explanation": "A történet fő szála: past simple. A könyvet olvasta korábban, azért áll ott 'had'."
+    },
+    {
+      "prompt": "It was the second time he ___ his passport that year.",
+      "options": [
+        "has lost",
+        "had lost",
+        "was losing"
+      ],
+      "correct_index": 1,
+      "explanation": "'It was the second time' után past perfect áll ('It is...' után present perfect)."
+    },
+    {
+      "prompt": "I looked out of the window. Two men ___ under a tree, talking quietly.",
+      "options": [
+        "had stood",
+        "were standing",
+        "have stood"
+      ],
+      "correct_index": 1,
+      "explanation": "A jelenet leírása: past continuous."
+    },
+    {
+      "prompt": "A 'Mire odaértünk, elkezdődött a film' angolul: ___.",
+      "options": [
+        "By the time we got there, the film had started",
+        "By the time we got there, the film has started",
+        "By the time we had got there, the film started"
+      ],
+      "correct_index": 0,
+      "explanation": "A film kezdése az előbbi esemény, az kapja a 'had'-et."
+    },
+    {
+      "prompt": "Az 'Éppen vacsoráztak, amikor megérkeztem' angolul: ___.",
+      "options": [
+        "They were having dinner when I arrived",
+        "They had had dinner when I arrived",
+        "They had dinner when I was arriving"
+      ],
+      "correct_index": 0,
+      "explanation": "Zajló háttér: past continuous. A 'had had' azt jelentené, hogy már megvacsoráztak."
+    },
+    {
+      "prompt": "A 'Már két órája vártam, amikor felhívott' angolul: ___.",
+      "options": [
+        "I was waiting since two hours when he called",
+        "I have been waiting for two hours when he called",
+        "I had been waiting for two hours when he called"
+      ],
+      "correct_index": 2,
+      "explanation": "Egy múltbeli pontig tartó tevékenység: past perfect continuous, időtartam előtt 'for'."
+    }
+  ]
+}

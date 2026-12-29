@@ -1,0 +1,348 @@
+{
+  "id": "past_simple_or_continuous",
+  "title": "Melyik múlt? I did vagy I was doing",
+  "subtitle": "I cooked / I was cooking",
+  "level": "a2",
+  "sections": [
+    {
+      "heading": "A magyar nem jelöli",
+      "body": "A „főztem” angolul lehet 'I cooked' és 'I was cooking' is. Kérdezd meg magadtól: kész esemény volt, vagy éppen zajlott?",
+      "examples": [
+        {
+          "target": "I cooked dinner and we ate it.",
+          "known": "Vacsorát főztem, és megettük. (kész)"
+        },
+        {
+          "target": "I was cooking, so I didn't hear you.",
+          "known": "Éppen főztem, ezért nem hallottalak."
+        }
+      ]
+    },
+    {
+      "heading": "Háttér és esemény",
+      "body": "Ami már zajlott: past continuous. Ami közben történt: past simple. Az egymás után történő események mind past simple-ben állnak.",
+      "examples": [
+        {
+          "target": "I was walking home when I saw Tom.",
+          "known": "Hazafelé sétáltam, amikor megláttam Tomot."
+        },
+        {
+          "target": "I got up, had a coffee and left.",
+          "known": "Felkeltem, ittam egy kávét, és elmentem."
+        }
+      ]
+    },
+    {
+      "heading": "Állapotigék",
+      "body": "A know, want, like, believe, need általában nem kap -ing alakot, akkor sem, ha az állapot éppen tartott.",
+      "examples": [
+        {
+          "target": "I knew the answer.",
+          "known": "Tudtam a választ."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "I didn't hear the phone because I ___ a shower.",
+      "options": [
+        "was having",
+        "had",
+        "have"
+      ],
+      "correct_index": 0,
+      "explanation": "Éppen zajlott, ezért nem hallotta: past continuous."
+    },
+    {
+      "prompt": "I was having a shower when somebody ___ on the door.",
+      "options": [
+        "was knocking",
+        "knocked",
+        "knocks"
+      ],
+      "correct_index": 1,
+      "explanation": "A kopogás a rövid esemény, ami félbeszakította a zuhanyzást: past simple."
+    },
+    {
+      "prompt": "He came in, ___ his coat and sat down.",
+      "options": [
+        "was taking off",
+        "took off",
+        "takes off"
+      ],
+      "correct_index": 1,
+      "explanation": "Egymás után történt események: mindegyik past simple."
+    },
+    {
+      "prompt": "What ___ at eight last night? I called, but nobody answered.",
+      "options": [
+        "have you been doing",
+        "do you do",
+        "were you doing"
+      ],
+      "correct_index": 2,
+      "explanation": "Azt kérdezi, mi zajlott éppen nyolckor: past continuous."
+    },
+    {
+      "prompt": "She ___ her leg while she was skiing.",
+      "options": [
+        "broke",
+        "was breaking",
+        "breaks"
+      ],
+      "correct_index": 0,
+      "explanation": "A síelés a háttér, a törés a hirtelen esemény: past simple."
+    },
+    {
+      "prompt": "I ___ the answer, but I didn't say it.",
+      "options": [
+        "knew",
+        "was knowing",
+        "know"
+      ],
+      "correct_index": 0,
+      "explanation": "A 'know' állapotige: nem kap -ing alakot."
+    },
+    {
+      "prompt": "When we left the house, the sun ___, so we didn't take a coat.",
+      "options": [
+        "was shining",
+        "has shone",
+        "shines"
+      ],
+      "correct_index": 0,
+      "explanation": "Háttér: már sütött a nap, amikor elindultunk."
+    },
+    {
+      "prompt": "First I ___ the door, then I turned off the lights.",
+      "options": [
+        "was locking",
+        "lock",
+        "locked"
+      ],
+      "correct_index": 2,
+      "explanation": "'First..., then...': egymás utáni, kész események."
+    },
+    {
+      "prompt": "Be quiet! You woke the baby. She ___ so well!",
+      "options": [
+        "has slept",
+        "sleeps",
+        "was sleeping"
+      ],
+      "correct_index": 2,
+      "explanation": "Éppen aludt, amikor felébresztették: past continuous."
+    },
+    {
+      "prompt": "We ___ to buy that house, but it was too expensive.",
+      "options": [
+        "were wanting",
+        "wanted",
+        "want"
+      ],
+      "correct_index": 1,
+      "explanation": "A 'want' állapotige: past simple."
+    },
+    {
+      "prompt": "Sorry, what did you say? I ___.",
+      "options": [
+        "didn't listened",
+        "wasn't listening",
+        "don't listen"
+      ],
+      "correct_index": 1,
+      "explanation": "Abban a pillanatban éppen nem figyelt. A 'didn't' után nem állhat 'listened'."
+    },
+    {
+      "prompt": "I dropped my phone while I ___ up the stairs.",
+      "options": [
+        "am running",
+        "run",
+        "was running"
+      ],
+      "correct_index": 2,
+      "explanation": "A futás a háttér, ami közben a telefon leesett."
+    },
+    {
+      "prompt": "I ___ the whole book yesterday. The ending was great.",
+      "options": [
+        "read",
+        "was reading",
+        "am reading"
+      ],
+      "correct_index": 0,
+      "explanation": "A végére ért ('the whole book'): kész esemény."
+    },
+    {
+      "prompt": "I ___ a book when the lights went out, so I never finished the page.",
+      "options": [
+        "was reading",
+        "read",
+        "am reading"
+      ],
+      "correct_index": 0,
+      "explanation": "Az olvasás félbeszakadt: past continuous."
+    },
+    {
+      "prompt": "The film was boring, so we ___ home.",
+      "options": [
+        "were going",
+        "went",
+        "go"
+      ],
+      "correct_index": 1,
+      "explanation": "Kész esemény, az előző következménye: past simple."
+    },
+    {
+      "prompt": "We met on the bus. I ___ to work and he sat down next to me.",
+      "options": [
+        "was going",
+        "went",
+        "go"
+      ],
+      "correct_index": 0,
+      "explanation": "Már úton volt, amikor a másik leült: háttér."
+    },
+    {
+      "prompt": "When the fire alarm rang, everybody ___ out of the building.",
+      "options": [
+        "ran",
+        "was running",
+        "runs"
+      ],
+      "correct_index": 0,
+      "explanation": "A riasztó UTÁN történt, válaszként: past simple."
+    },
+    {
+      "prompt": "When the police stopped him, he ___ at 150 km/h.",
+      "options": [
+        "drove",
+        "was driving",
+        "drives"
+      ],
+      "correct_index": 1,
+      "explanation": "Már vezetett, amikor megállították: past continuous."
+    },
+    {
+      "prompt": "How ___ your finger?",
+      "options": [
+        "were you cutting",
+        "do you cut",
+        "did you cut"
+      ],
+      "correct_index": 2,
+      "explanation": "Egyszeri, kész esemény: past simple."
+    },
+    {
+      "prompt": "Tom ___ dinner while I was setting the table, and we talked the whole time.",
+      "options": [
+        "makes",
+        "is making",
+        "was making"
+      ],
+      "correct_index": 2,
+      "explanation": "Két párhuzamos folyamat: mindkettő past continuous."
+    },
+    {
+      "prompt": "She opened the letter, read it and ___ to cry.",
+      "options": [
+        "was starting",
+        "starts",
+        "started"
+      ],
+      "correct_index": 2,
+      "explanation": "Események láncolata: past simple."
+    },
+    {
+      "prompt": "Why ___ when I saw you yesterday? Were you sad?",
+      "options": [
+        "did you cry",
+        "do you cry",
+        "were you crying"
+      ],
+      "correct_index": 2,
+      "explanation": "Abban a pillanatban zajlott, amikor meglátta: past continuous."
+    },
+    {
+      "prompt": "I ___ him at first, but later I saw he was lying.",
+      "options": [
+        "was believing",
+        "believe",
+        "believed"
+      ],
+      "correct_index": 2,
+      "explanation": "A 'believe' állapotige: past simple."
+    },
+    {
+      "prompt": "It ___ when I woke up, so I took an umbrella.",
+      "options": [
+        "rained",
+        "was raining",
+        "rains"
+      ],
+      "correct_index": 1,
+      "explanation": "Az eső már esett ébredéskor: háttér."
+    },
+    {
+      "prompt": "I lived in Pécs as a child. I ___ to school by bus every day.",
+      "options": [
+        "went",
+        "was going",
+        "go"
+      ],
+      "correct_index": 0,
+      "explanation": "Múltbeli, ismétlődő szokás: past simple."
+    },
+    {
+      "prompt": "The teacher came in, and we all ___ up.",
+      "options": [
+        "were standing",
+        "stood",
+        "stand"
+      ],
+      "correct_index": 1,
+      "explanation": "A tanár bejött, és erre felálltak: egymás utáni események."
+    },
+    {
+      "prompt": "You ___ on the phone when I arrived, so I waited outside.",
+      "options": [
+        "were talking",
+        "talked",
+        "talk"
+      ],
+      "correct_index": 0,
+      "explanation": "A beszélgetés már zajlott érkezéskor."
+    },
+    {
+      "prompt": "A 'Mit csináltál, amikor hívtalak?' angolul: ___",
+      "options": [
+        "What did you do when I called?",
+        "What were you doing when I called?",
+        "What were you doing when I was calling?"
+      ],
+      "correct_index": 1,
+      "explanation": "Az éppen zajló dologra kérdez. A 'What did you do' azt jelentené: mit tettél a hívás után."
+    },
+    {
+      "prompt": "A 'Tegnap megnéztem egy filmet' angolul: ___.",
+      "options": [
+        "I was watching a film yesterday",
+        "I have watched a film yesterday",
+        "I watched a film yesterday"
+      ],
+      "correct_index": 2,
+      "explanation": "A „megnéztem” kész esemény: past simple. A 'yesterday' mellett nem állhat present perfect."
+    },
+    {
+      "prompt": "Az 'Éppen indultam, amikor megjöttél' angolul: ___.",
+      "options": [
+        "I left when you were arriving",
+        "I was leaving when you arrived",
+        "I was leaving when you were arriving"
+      ],
+      "correct_index": 1,
+      "explanation": "Az indulás zajlott, a megérkezés a rövid esemény."
+    }
+  ]
+}

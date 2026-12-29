@@ -1,0 +1,284 @@
+{
+  "id": "conditionals_mixed",
+  "title": "Feltételes mondatok vegyesen",
+  "subtitle": "if I do / did / had done",
+  "level": "c1",
+  "sections": [
+    {
+      "heading": "Két kérdés dönt",
+      "body": "Valós vagy elképzelt? Mikorra vonatkozik? Valós jövő: if + jelen, will. Elképzelt jelen: if + múlt, would. Meg nem történt múlt: if + had done, would have done.",
+      "examples": [
+        {
+          "target": "If it rains, we'll stay in.",
+          "known": "Ha esik, itthon maradunk."
+        },
+        {
+          "target": "If it had rained, we would have stayed in.",
+          "known": "Ha esett volna, itthon maradtunk volna."
+        }
+      ]
+    },
+    {
+      "heading": "A két fél ideje eltérhet",
+      "body": "Múltbeli ok, mai eredmény: had done + would do. Állandó ok, múltbeli eredmény: did + would have done.",
+      "examples": [
+        {
+          "target": "If I had slept, I wouldn't be tired.",
+          "known": "Ha aludtam volna, nem lennék fáradt."
+        }
+      ]
+    },
+    {
+      "heading": "will és would az 'if' után",
+      "body": "Időre nem használjuk, de udvarias kérésben vagy makacs ragaszkodásnál igen.",
+      "examples": [
+        {
+          "target": "If you will wait here, I'll call him.",
+          "known": "Ha volna szíves itt várni, felhívom."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "If you ___ water to 100 degrees, it boils.",
+      "options": [
+        "heated",
+        "had heated",
+        "heat"
+      ],
+      "correct_index": 2,
+      "explanation": "Általános igazság: jelen + jelen."
+    },
+    {
+      "prompt": "Take a key. If you ___ home before me, let yourself in.",
+      "options": [
+        "will get",
+        "had got",
+        "get"
+      ],
+      "correct_index": 2,
+      "explanation": "Valós jövő: az 'if' után jelen idő áll."
+    },
+    {
+      "prompt": "I don't have a car. If I ___ one, I'd drive you home.",
+      "options": [
+        "had",
+        "have",
+        "had had"
+      ],
+      "correct_index": 0,
+      "explanation": "Elképzelt jelen: 'if' + past simple."
+    },
+    {
+      "prompt": "We missed the train. If we ___ earlier, we would have caught it.",
+      "options": [
+        "had left",
+        "left",
+        "would leave"
+      ],
+      "correct_index": 0,
+      "explanation": "Meg nem történt múlt: 'if' + past perfect."
+    },
+    {
+      "prompt": "I didn't study medicine. If I had, I ___ a doctor today.",
+      "options": [
+        "would have been",
+        "will be",
+        "would be"
+      ],
+      "correct_index": 2,
+      "explanation": "Múltbeli feltétel, mai eredmény ('today'): 'would' + alapalak."
+    },
+    {
+      "prompt": "She's afraid of flying. If she weren't, she ___ with us last summer.",
+      "options": [
+        "would have come",
+        "would come",
+        "will come"
+      ],
+      "correct_index": 0,
+      "explanation": "Állandó ok, múltbeli eredmény: 'would have' + harmadik alak."
+    },
+    {
+      "prompt": "It's nearly certain: if he ___ the exam, he'll start in September.",
+      "options": [
+        "passes",
+        "had passed",
+        "would pass"
+      ],
+      "correct_index": 0,
+      "explanation": "Valós lehetőség: jelen idő, majd 'will'."
+    },
+    {
+      "prompt": "You're so tired because you went to bed at three. If you had slept, you ___ so tired now.",
+      "options": [
+        "wouldn't be",
+        "wouldn't have been",
+        "won't be"
+      ],
+      "correct_index": 0,
+      "explanation": "Múltbeli ok, mai eredmény ('now')."
+    },
+    {
+      "prompt": "If I ___ you, I'd accept the offer.",
+      "options": [
+        "am",
+        "were",
+        "had been"
+      ],
+      "correct_index": 1,
+      "explanation": "Elképzelt helyzet: 'If I were you'."
+    },
+    {
+      "prompt": "But ___ your help, I would have failed.",
+      "options": [
+        "for",
+        "of",
+        "with"
+      ],
+      "correct_index": 0,
+      "explanation": "but for = ha nem lett volna."
+    },
+    {
+      "prompt": "___ I known you were ill, I would have visited you.",
+      "options": [
+        "If",
+        "Had",
+        "Would"
+      ],
+      "correct_index": 1,
+      "explanation": "Az 'if' elhagyható, ilyenkor a 'had' előre kerül."
+    },
+    {
+      "prompt": "If you ___ to win the lottery, what would you do first?",
+      "options": [
+        "are",
+        "were",
+        "would"
+      ],
+      "correct_index": 1,
+      "explanation": "'were to' + alapalak: valószínűtlen, elképzelt jövő."
+    },
+    {
+      "prompt": "If you ___ kindly take a seat, the doctor will see you soon.",
+      "options": [
+        "would",
+        "had",
+        "did"
+      ],
+      "correct_index": 0,
+      "explanation": "Udvarias kérésben az 'if' után is állhat 'would'."
+    },
+    {
+      "prompt": "I'm glad you called. If you hadn't, I ___ about the meeting.",
+      "options": [
+        "will forget",
+        "had forgotten",
+        "would have forgotten"
+      ],
+      "correct_index": 2,
+      "explanation": "Meg nem történt múltbeli eredmény."
+    },
+    {
+      "prompt": "If it ___ for the traffic, we'd be there by now.",
+      "options": [
+        "weren't",
+        "isn't",
+        "won't be"
+      ],
+      "correct_index": 0,
+      "explanation": "If it weren't for = ha nem lenne."
+    },
+    {
+      "prompt": "He never listens. If he ___, he wouldn't have made that mistake yesterday.",
+      "options": [
+        "listens",
+        "will listen",
+        "listened"
+      ],
+      "correct_index": 2,
+      "explanation": "Állandó tulajdonság: past simple, múltbeli eredmény: 'would have'."
+    },
+    {
+      "prompt": "Should you ___ any problems, call this number.",
+      "options": [
+        "had",
+        "having",
+        "have"
+      ],
+      "correct_index": 2,
+      "explanation": "'Should you' + alapalak = ha esetleg."
+    },
+    {
+      "prompt": "You can go out as long as you ___ back by ten.",
+      "options": [
+        "will be",
+        "are",
+        "would be"
+      ],
+      "correct_index": 1,
+      "explanation": "Az 'as long as' után nincs 'will'."
+    },
+    {
+      "prompt": "I'll lend you the money on ___ that you pay it back.",
+      "options": [
+        "provided",
+        "case",
+        "condition"
+      ],
+      "correct_index": 2,
+      "explanation": "on condition that = azzal a feltétellel, hogy."
+    },
+    {
+      "prompt": "If you ___ have come to the party, why didn't you?",
+      "options": [
+        "had",
+        "could",
+        "did"
+      ],
+      "correct_index": 1,
+      "explanation": "Ha meg tehetted volna: 'could have' + harmadik alak."
+    },
+    {
+      "prompt": "Write it down; ___ you'll forget it.",
+      "options": [
+        "unless",
+        "otherwise",
+        "provided"
+      ],
+      "correct_index": 1,
+      "explanation": "otherwise = különben."
+    },
+    {
+      "prompt": "A 'Ha lett volna időm, segítettem volna' angolul: ___.",
+      "options": [
+        "If I would have had time, I would have helped",
+        "If I had had time, I would have helped",
+        "If I had time, I would help"
+      ],
+      "correct_index": 1,
+      "explanation": "Az 'if' után 'had had', nem 'would have'. A harmadik mondat a jelenről szól."
+    },
+    {
+      "prompt": "A 'Ha több időm lenne, tanulnék olaszul' angolul: ___.",
+      "options": [
+        "If I would have more time, I would learn Italian",
+        "If I had more time, I would learn Italian",
+        "If I had had more time, I would have learnt Italian"
+      ],
+      "correct_index": 1,
+      "explanation": "Elképzelt jelen: 'if' + past simple. A magyar „lenne” miatt se írj 'would'-ot az 'if' után."
+    },
+    {
+      "prompt": "A 'Ha megjön, szólok' angolul: ___.",
+      "options": [
+        "When he will arrive, I'll tell you",
+        "If he would arrive, I'll tell you",
+        "When he arrives, I'll tell you"
+      ],
+      "correct_index": 2,
+      "explanation": "Biztos jövőbeli eseménynél 'when' áll, utána jelen idő, 'will' nélkül."
+    }
+  ]
+}

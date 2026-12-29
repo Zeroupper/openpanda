@@ -1,0 +1,354 @@
+{
+  "id": "past_simple_or_perfect",
+  "title": "Melyik idő? I did vagy I have done",
+  "subtitle": "I lived there / I have lived here",
+  "level": "b1",
+  "sections": [
+    {
+      "heading": "Lezárult vagy még tart?",
+      "body": "Nem csak a 'yesterday' vagy az 'already' dönt. Ha az időszak lezárult: past simple. Ha a mostanáig tart: present perfect.",
+      "examples": [
+        {
+          "target": "I lived in Vienna for two years.",
+          "known": "Két évig Bécsben éltem. (már nem)"
+        },
+        {
+          "target": "I have lived in Vienna for two years.",
+          "known": "Két éve Bécsben élek. (most is)"
+        }
+      ]
+    },
+    {
+      "heading": "Magyar jelen, angol perfect",
+      "body": "Az „ismerem”, „itt lakom” magyarul jelen idő, de ha azt is mondod, mióta, angolul present perfect kell.",
+      "examples": [
+        {
+          "target": "I have known her for ten years.",
+          "known": "Tíz éve ismerem."
+        }
+      ]
+    },
+    {
+      "heading": "Hír, aztán részletek",
+      "body": "A hírt vagy tapasztalatot present perfect vezeti be. Amint a részletekről beszélsz (mikor, hol, hogyan), past simple jön.",
+      "examples": [
+        {
+          "target": "I've been to Rome. I went with my sister.",
+          "known": "Voltam már Rómában. A nővéremmel mentem."
+        }
+      ]
+    },
+    {
+      "heading": "been vagy gone?",
+      "body": "'has been to': járt ott, és visszajött. 'has gone to': elment, és még ott van vagy úton van.",
+      "examples": [
+        {
+          "target": "She has gone to the bank.",
+          "known": "Elment a bankba. (nincs itt)"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "Shakespeare ___ more than thirty plays.",
+      "options": [
+        "wrote",
+        "has written",
+        "has wrote"
+      ],
+      "correct_index": 0,
+      "explanation": "Shakespeare élete lezárult: past simple."
+    },
+    {
+      "prompt": "She is only thirty, and so far she ___ five novels.",
+      "options": [
+        "has written",
+        "wrote",
+        "has wrote"
+      ],
+      "correct_index": 0,
+      "explanation": "A 'so far' mostanáig tartó időszak: present perfect."
+    },
+    {
+      "prompt": "My grandfather died in 2010. He ___ in this house all his life.",
+      "options": [
+        "has lived",
+        "lived",
+        "lives"
+      ],
+      "correct_index": 1,
+      "explanation": "Az élete lezárult: past simple."
+    },
+    {
+      "prompt": "My grandmother is ninety. She ___ in this village all her life.",
+      "options": [
+        "lived",
+        "is living",
+        "has lived"
+      ],
+      "correct_index": 2,
+      "explanation": "Még él, az időszak most is tart: present perfect."
+    },
+    {
+      "prompt": "I've been to Rome. I ___ there with my sister.",
+      "options": [
+        "went",
+        "have gone",
+        "have been"
+      ],
+      "correct_index": 0,
+      "explanation": "A tapasztalat után jön a részlet: past simple."
+    },
+    {
+      "prompt": "How long ___ your best friend? Are you still close?",
+      "options": [
+        "did you know",
+        "have you known",
+        "do you know"
+      ],
+      "correct_index": 1,
+      "explanation": "Az ismeretség most is tart. A magyar „mióta ismered” jelen idő, az angol present perfect."
+    },
+    {
+      "prompt": "When ___ that jacket? It looks new.",
+      "options": [
+        "have you bought",
+        "did you buy",
+        "have you buy"
+      ],
+      "correct_index": 1,
+      "explanation": "A 'when' konkrét időpontra kérdez: past simple."
+    },
+    {
+      "prompt": "I ___ in a bank for six years, but then I became a teacher.",
+      "options": [
+        "worked",
+        "have worked",
+        "have been working"
+      ],
+      "correct_index": 0,
+      "explanation": "Már nem ott dolgozik, lezárult: past simple."
+    },
+    {
+      "prompt": "I ___ in this bank for six years, and I still like it.",
+      "options": [
+        "have worked",
+        "worked",
+        "work"
+      ],
+      "correct_index": 0,
+      "explanation": "Most is ott dolgozik: present perfect. A 'work' magyaros hiba."
+    },
+    {
+      "prompt": "Is Anna here? – No, she ___ to the bank. She'll be back at three.",
+      "options": [
+        "has been",
+        "goes",
+        "has gone"
+      ],
+      "correct_index": 2,
+      "explanation": "Még nincs itt: 'has gone'. A 'has been' azt jelentené, hogy már visszajött."
+    },
+    {
+      "prompt": "You're very brown! ___ on holiday?",
+      "options": [
+        "Have you gone",
+        "Do you be",
+        "Have you been"
+      ],
+      "correct_index": 2,
+      "explanation": "Már visszajött a nyaralásból: 'have been'."
+    },
+    {
+      "prompt": "This is the best pizza I ___.",
+      "options": [
+        "have ever eaten",
+        "ever ate",
+        "had ever eaten"
+      ],
+      "correct_index": 0,
+      "explanation": "'This is the best... ' után az egész eddigi életről van szó: present perfect."
+    },
+    {
+      "prompt": "That was a great party. Who ___ the music?",
+      "options": [
+        "has chosen",
+        "has chose",
+        "chose"
+      ],
+      "correct_index": 2,
+      "explanation": "Lezárult eseményről kérdez részletet: past simple."
+    },
+    {
+      "prompt": "It's the first time I ___ sushi. I like it!",
+      "options": [
+        "eat",
+        "am eating",
+        "have eaten"
+      ],
+      "correct_index": 2,
+      "explanation": "'It's the first time' után present perfect áll, bár magyarul jelen idő."
+    },
+    {
+      "prompt": "We ___ since the summer. We should meet!",
+      "options": [
+        "didn't see each other",
+        "don't see each other",
+        "haven't seen each other"
+      ],
+      "correct_index": 2,
+      "explanation": "A 'since' a nyártól mostanáig tart: present perfect."
+    },
+    {
+      "prompt": "Look at this photo. I ___ it from the plane.",
+      "options": [
+        "have taken",
+        "took",
+        "have took"
+      ],
+      "correct_index": 1,
+      "explanation": "A kép készítésének részletei (honnan): past simple."
+    },
+    {
+      "prompt": "My parents are still together. They ___ for forty years.",
+      "options": [
+        "have been married",
+        "were married",
+        "are married"
+      ],
+      "correct_index": 0,
+      "explanation": "Most is házasok: present perfect."
+    },
+    {
+      "prompt": "My parents divorced in 2015. They ___ for twenty years.",
+      "options": [
+        "have been married",
+        "are married",
+        "were married"
+      ],
+      "correct_index": 2,
+      "explanation": "Lezárult házasság: past simple."
+    },
+    {
+      "prompt": "Someone has broken the window! – I know. Tom ___ it with a ball.",
+      "options": [
+        "has done",
+        "has did",
+        "did"
+      ],
+      "correct_index": 2,
+      "explanation": "A hír után a részlet (ki, hogyan): past simple."
+    },
+    {
+      "prompt": "How many times ___ your driving test so far?",
+      "options": [
+        "have you taken",
+        "did you take",
+        "do you take"
+      ],
+      "correct_index": 0,
+      "explanation": "A 'so far' mostanáig tart: present perfect."
+    },
+    {
+      "prompt": "___ Einstein? – No, he died before I was born.",
+      "options": [
+        "Have you ever met",
+        "Did you ever meet",
+        "Do you ever meet"
+      ],
+      "correct_index": 1,
+      "explanation": "Einstein már nem él, a lehetőség lezárult: past simple."
+    },
+    {
+      "prompt": "I ___ this car since 2018, and it still runs well.",
+      "options": [
+        "have had",
+        "had",
+        "have"
+      ],
+      "correct_index": 0,
+      "explanation": "Most is megvan: present perfect. A 'have' magyaros hiba."
+    },
+    {
+      "prompt": "I ___ a red bike when I was a child.",
+      "options": [
+        "have had",
+        "had",
+        "have"
+      ],
+      "correct_index": 1,
+      "explanation": "A 'when I was a child' lezárult időszak: past simple."
+    },
+    {
+      "prompt": "He's an experienced pilot. He ___ all over the world.",
+      "options": [
+        "was flying",
+        "has flown",
+        "has flew"
+      ],
+      "correct_index": 1,
+      "explanation": "Élettapasztalat, időpont nélkül: present perfect. A 'fly' harmadik alakja 'flown'."
+    },
+    {
+      "prompt": "What time ___ this morning?",
+      "options": [
+        "have you got up",
+        "did you get up",
+        "have you get up"
+      ],
+      "correct_index": 1,
+      "explanation": "A 'what time' konkrét időpont: past simple."
+    },
+    {
+      "prompt": "The match was exciting. We ___ in the last minute.",
+      "options": [
+        "have won",
+        "won",
+        "have win"
+      ],
+      "correct_index": 1,
+      "explanation": "Lezárult meccs részlete: past simple."
+    },
+    {
+      "prompt": "A 'Mióta laksz itt?' angolul: ___",
+      "options": [
+        "How long do you live here?",
+        "Since when do you live here?",
+        "How long have you lived here?"
+      ],
+      "correct_index": 2,
+      "explanation": "Magyarul jelen idő, angolul present perfect, mert a múltban kezdődött és tart."
+    },
+    {
+      "prompt": "Az 'Öt éve ismerem' angolul: ___.",
+      "options": [
+        "I know him for five years",
+        "I have known him for five years",
+        "I knew him since five years"
+      ],
+      "correct_index": 1,
+      "explanation": "A mostanáig tartó állapot present perfect, az időtartam előtt 'for' áll."
+    },
+    {
+      "prompt": "Az 'Öt éve ismertem meg' angolul: ___.",
+      "options": [
+        "I have met him five years ago",
+        "I have known him five years ago",
+        "I met him five years ago"
+      ],
+      "correct_index": 2,
+      "explanation": "Egyszeri esemény, az 'ago' konkrét időpont: past simple."
+    },
+    {
+      "prompt": "A 'Két évig Londonban éltem' (már nem) angolul: ___.",
+      "options": [
+        "I lived in London for two years",
+        "I have lived in London for two years",
+        "I live in London for two years"
+      ],
+      "correct_index": 0,
+      "explanation": "Lezárult időszak: past simple. A present perfect azt jelentené, hogy most is ott él."
+    }
+  ]
+}

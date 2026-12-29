@@ -1,0 +1,344 @@
+{
+  "id": "perfect_simple_or_continuous",
+  "title": "I have done vagy I have been doing",
+  "subtitle": "I've read it / I've been reading",
+  "level": "b1",
+  "sections": [
+    {
+      "heading": "Eredmény vagy tevékenység?",
+      "body": "Kész eredmény, vagy hogy mennyi és hányszor: present perfect simple. Maga a tevékenység, vagy hogy mióta tart: continuous.",
+      "examples": [
+        {
+          "target": "I have written three emails.",
+          "known": "Megírtam három e-mailt."
+        },
+        {
+          "target": "I have been writing emails all morning.",
+          "known": "Egész délelőtt e-maileket írok."
+        }
+      ]
+    },
+    {
+      "heading": "Látszik a nyoma",
+      "body": "Ha egy tevékenység nyoma látszik (fáradt, vizes, koszos), a continuous magyarázza meg.",
+      "examples": [
+        {
+          "target": "You're wet! – I've been swimming.",
+          "known": "Csurom víz vagy! – Úsztam."
+        }
+      ]
+    },
+    {
+      "heading": "Állapotigék",
+      "body": "A know, have (birtokol), be, want, like itt sem kap -ing alakot.",
+      "examples": [
+        {
+          "target": "I have known him since 2015.",
+          "known": "2015 óta ismerem."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "I ___ three emails this morning, and I have two more to write.",
+      "options": [
+        "have been writing",
+        "have written",
+        "am writing"
+      ],
+      "correct_index": 1,
+      "explanation": "Mennyiség ('three emails'): simple."
+    },
+    {
+      "prompt": "My hand hurts. I ___ emails all morning.",
+      "options": [
+        "have written",
+        "have been writing",
+        "am writing"
+      ],
+      "correct_index": 1,
+      "explanation": "A hosszan tartó tevékenység nyoma: continuous."
+    },
+    {
+      "prompt": "You're out of breath! ___?",
+      "options": [
+        "Have you run",
+        "Do you run",
+        "Have you been running"
+      ],
+      "correct_index": 2,
+      "explanation": "Látszik a tevékenység nyoma: continuous."
+    },
+    {
+      "prompt": "I ___ him since we were children.",
+      "options": [
+        "have been knowing",
+        "know",
+        "have known"
+      ],
+      "correct_index": 2,
+      "explanation": "A 'know' állapotige: nem kap -ing alakot."
+    },
+    {
+      "prompt": "We ___ for the bus for forty minutes! Where is it?",
+      "options": [
+        "have been waiting",
+        "are waiting",
+        "wait"
+      ],
+      "correct_index": 0,
+      "explanation": "Mióta tart a tevékenység: continuous. A jelen idő magyaros hiba."
+    },
+    {
+      "prompt": "How many pages ___ so far?",
+      "options": [
+        "have you read",
+        "have you been reading",
+        "are you reading"
+      ],
+      "correct_index": 0,
+      "explanation": "A 'how many' mennyiségre kérdez: simple."
+    },
+    {
+      "prompt": "How long ___ English? – For three years.",
+      "options": [
+        "are you learning",
+        "do you learn",
+        "have you been learning"
+      ],
+      "correct_index": 2,
+      "explanation": "Mostanáig tartó tevékenység: a „mióta tanulsz” angolul present perfect continuous."
+    },
+    {
+      "prompt": "Here is your book. I ___ it, thanks.",
+      "options": [
+        "have finished",
+        "have been finishing",
+        "am finishing"
+      ],
+      "correct_index": 0,
+      "explanation": "Kész eredmény: simple."
+    },
+    {
+      "prompt": "Don't touch the wall! I ___ it, and it's still wet.",
+      "options": [
+        "have just painted",
+        "have just been painted",
+        "am just painting"
+      ],
+      "correct_index": 0,
+      "explanation": "A festés kész, az eredmény számít: simple. A 'been painted' szenvedő alak."
+    },
+    {
+      "prompt": "There is paint in your hair. What ___?",
+      "options": [
+        "have you been doing",
+        "are you done",
+        "do you do"
+      ],
+      "correct_index": 0,
+      "explanation": "A nyomból a tevékenységre kérdez: continuous."
+    },
+    {
+      "prompt": "She ___ her car for ten years. It's very old.",
+      "options": [
+        "has had",
+        "has been having",
+        "has"
+      ],
+      "correct_index": 0,
+      "explanation": "A 'have' itt birtoklás, tehát állapotige: simple."
+    },
+    {
+      "prompt": "He ___ his leg, so he can't play on Sunday.",
+      "options": [
+        "has broken",
+        "has been breaking",
+        "is breaking"
+      ],
+      "correct_index": 0,
+      "explanation": "Egyszeri esemény, eredménnyel: simple."
+    },
+    {
+      "prompt": "It ___ since Monday. When will it stop?",
+      "options": [
+        "is raining",
+        "rains",
+        "has been raining"
+      ],
+      "correct_index": 2,
+      "explanation": "Hétfő óta tart: continuous. A 'since' mellett a jelen idő hibás."
+    },
+    {
+      "prompt": "I ___ to Italy four times.",
+      "options": [
+        "have been going",
+        "have been",
+        "am"
+      ],
+      "correct_index": 1,
+      "explanation": "Hányszor: simple."
+    },
+    {
+      "prompt": "The kitchen smells wonderful! ___?",
+      "options": [
+        "Have you been baked",
+        "Do you bake",
+        "Have you been baking"
+      ],
+      "correct_index": 2,
+      "explanation": "A tevékenység nyoma érződik: continuous."
+    },
+    {
+      "prompt": "They ___ two new schools in the city this year. Both are open.",
+      "options": [
+        "have been building",
+        "are building",
+        "have built"
+      ],
+      "correct_index": 2,
+      "explanation": "Mennyiség és kész eredmény: simple."
+    },
+    {
+      "prompt": "They ___ that bridge for three years, and it still isn't ready.",
+      "options": [
+        "have built",
+        "are building",
+        "have been building"
+      ],
+      "correct_index": 2,
+      "explanation": "Még tart, nincs kész: continuous."
+    },
+    {
+      "prompt": "I ___ my keys. Can you help me find them?",
+      "options": [
+        "have been losing",
+        "have lost",
+        "am losing"
+      ],
+      "correct_index": 1,
+      "explanation": "Egyszeri esemény, az eredménye most számít: simple."
+    },
+    {
+      "prompt": "I ___ for my keys for an hour. Can you help me?",
+      "options": [
+        "am looking",
+        "have been looking",
+        "look"
+      ],
+      "correct_index": 1,
+      "explanation": "Egy órája tart: continuous. A jelen idő magyaros hiba."
+    },
+    {
+      "prompt": "She ___ ill since Friday.",
+      "options": [
+        "has been being",
+        "is",
+        "has been"
+      ],
+      "correct_index": 2,
+      "explanation": "A 'be' állapotige: simple. A 'since' miatt nem lehet 'is'."
+    },
+    {
+      "prompt": "Sorry I'm late. ___ long?",
+      "options": [
+        "Have you been waiting",
+        "Are you waiting",
+        "Do you wait"
+      ],
+      "correct_index": 0,
+      "explanation": "A várakozás mostanáig tartott: continuous."
+    },
+    {
+      "prompt": "I ___ ten kilometres today!",
+      "options": [
+        "have run",
+        "have been running",
+        "have ran"
+      ],
+      "correct_index": 0,
+      "explanation": "Mennyiség ('ten kilometres'): simple."
+    },
+    {
+      "prompt": "Your eyes are red. ___?",
+      "options": [
+        "Have you been cried",
+        "Have you been crying",
+        "Do you cry"
+      ],
+      "correct_index": 1,
+      "explanation": "Látszik a tevékenység nyoma: continuous."
+    },
+    {
+      "prompt": "I ___ this film twice, so I know how it ends.",
+      "options": [
+        "have been seeing",
+        "have seen",
+        "am seeing"
+      ],
+      "correct_index": 1,
+      "explanation": "Hányszor: simple."
+    },
+    {
+      "prompt": "We ___ about you all evening! Come and sit down.",
+      "options": [
+        "are talking",
+        "talk",
+        "have been talking"
+      ],
+      "correct_index": 2,
+      "explanation": "Az egész estét kitöltő tevékenység: continuous."
+    },
+    {
+      "prompt": "He ___ to be a doctor since he was five.",
+      "options": [
+        "has always wanted",
+        "has always been wanting",
+        "always wants"
+      ],
+      "correct_index": 0,
+      "explanation": "A 'want' állapotige: simple."
+    },
+    {
+      "prompt": "Good news! I ___ a new job.",
+      "options": [
+        "have been finding",
+        "have found",
+        "am finding"
+      ],
+      "correct_index": 1,
+      "explanation": "Kész eredmény, hír: simple."
+    },
+    {
+      "prompt": "Az 'Egy órája várok' angolul: ___.",
+      "options": [
+        "I am waiting for an hour",
+        "I have been waiting for an hour",
+        "I am waiting since an hour"
+      ],
+      "correct_index": 1,
+      "explanation": "Magyarul jelen idő, angolul present perfect continuous. Időtartam előtt 'for' áll."
+    },
+    {
+      "prompt": "A 'Mióta tanulsz angolul?' angolul: ___",
+      "options": [
+        "How long are you learning English?",
+        "Since when do you learn English?",
+        "How long have you been learning English?"
+      ],
+      "correct_index": 2,
+      "explanation": "A múltban kezdődött és most is tart: present perfect continuous."
+    },
+    {
+      "prompt": "A 'Már kiolvastam a könyvet' angolul: ___.",
+      "options": [
+        "I have already been reading the book",
+        "I have already read the book",
+        "I am already reading the book"
+      ],
+      "correct_index": 1,
+      "explanation": "A „ki-” kész eredményt jelez: simple."
+    }
+  ]
+}

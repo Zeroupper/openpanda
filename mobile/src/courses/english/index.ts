@@ -61,6 +61,13 @@ import futureInPastLesson from "./grammar/59_future_in_past.json";
 import ellipsisLesson from "./grammar/60_ellipsis.json";
 import modalsNuanceLesson from "./grammar/61_modals_nuance.json";
 import whoeverLesson from "./grammar/62_whoever.json";
+import pastSimpleOrContinuousLesson from "./grammar/63_past_simple_or_continuous.json";
+import pastSimpleOrPerfectLesson from "./grammar/64_past_simple_or_perfect.json";
+import perfectSimpleOrContinuousLesson from "./grammar/65_perfect_simple_or_continuous.json";
+import narrativeTensesLesson from "./grammar/66_narrative_tenses.json";
+import reportedQuestionsLesson from "./grammar/67_reported_questions.json";
+import reportedSpeechAdvancedLesson from "./grammar/68_reported_speech_advanced.json";
+import conditionalsMixedLesson from "./grammar/69_conditionals_mixed.json";
 import examples from "./examples.json";
 import speakingSentences from "./speaking_sentences.json";
 import vocabulary from "./vocabulary.json";
@@ -91,12 +98,15 @@ export default {
     countableUncountableLesson,
     comparativesLesson,
     pastContinuousLesson,
+    pastSimpleOrContinuousLesson,
     haveToShouldLesson,
     adverbsLesson,
     gerundInfinitiveIntroLesson,
     futureLesson,
     modalsConditionalLesson,
+    pastSimpleOrPerfectLesson,
     presentPerfectContinuousLesson,
+    perfectSimpleOrContinuousLesson,
     pastPerfectLesson,
     usedToLesson,
     passiveLesson,
@@ -107,6 +117,7 @@ export default {
     gerundInfinitiveLesson,
     questionTagsLesson,
     pastPerfectContinuousLesson,
+    narrativeTensesLesson,
     futureContinuousPerfectLesson,
     thirdConditionalLesson,
     mixedConditionalsLesson,
@@ -115,6 +126,7 @@ export default {
     passiveAllFormsLesson,
     causativeLesson,
     reportingVerbsLesson,
+    reportedQuestionsLesson,
     relativeClauses2Lesson,
     verbPatternsMeaningLesson,
     beUsedToLesson,
@@ -124,9 +136,11 @@ export default {
     dependentPrepositionsLesson,
     inversionLesson,
     conditionalInversionLesson,
+    conditionalsMixedLesson,
     cleftLesson,
     participleClausesLesson,
     reportingPassiveLesson,
+    reportedSpeechAdvancedLesson,
     subjunctiveLesson,
     unrealPastLesson,
     futureInPastLesson,

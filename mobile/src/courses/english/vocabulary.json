@@ -20261,5 +20261,9106 @@
     ],
     "level": "b1",
     "pos": "adverb"
+  },
+  {
+    "id": 2001,
+    "target": "means",
+    "known": [
+      "eszköz",
+      "mód"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2002,
+    "target": "community",
+    "known": [
+      "közösség"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2003,
+    "target": "data",
+    "known": [
+      "adat",
+      "adatok"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2004,
+    "target": "media",
+    "known": [
+      "média"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2005,
+    "target": "energy",
+    "known": [
+      "energia"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2006,
+    "target": "federal",
+    "known": [
+      "szövetségi"
+    ],
+    "level": "b2",
+    "pos": "adjective"
+  },
+  {
+    "id": 2007,
+    "target": "version",
+    "known": [
+      "változat",
+      "verzió"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2008,
+    "target": "minister",
+    "known": [
+      "miniszter"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2009,
+    "target": "conference",
+    "known": [
+      "konferencia"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2010,
+    "target": "western",
+    "known": [
+      "nyugati"
+    ],
+    "level": "b2",
+    "pos": "adjective"
+  },
+  {
+    "id": 2011,
+    "target": "campaign",
+    "known": [
+      "kampány"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2012,
+    "target": "particular",
+    "known": [
+      "bizonyos",
+      "különös"
+    ],
+    "level": "b2",
+    "pos": "adjective"
+  },
+  {
+    "id": 2013,
+    "target": "expected",
+    "known": [
+      "várt",
+      "várható"
+    ],
+    "level": "b2",
+    "pos": "adjective"
+  },
+  {
+    "id": 2014,
+    "target": "contract",
+    "known": [
+      "szerződés"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2015,
+    "target": "growing",
+    "known": [
+      "növekvő"
+    ],
+    "level": "b2",
+    "pos": "adjective"
+  },
+  {
+    "id": 2016,
+    "target": "stock",
+    "known": [
+      "készlet",
+      "részvény"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2017,
+    "target": "multiple",
+    "known": [
+      "többszörös",
+      "több"
+    ],
+    "level": "b2",
+    "pos": "adjective"
+  },
+  {
+    "id": 2018,
+    "target": "commission",
+    "known": [
+      "bizottság",
+      "jutalék"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2019,
+    "target": "literally",
+    "known": [
+      "szó szerint"
+    ],
+    "level": "b2",
+    "pos": "adverb"
+  },
+  {
+    "id": 2020,
+    "target": "overall",
+    "known": [
+      "összesített",
+      "általános"
+    ],
+    "level": "b2",
+    "pos": "adjective"
+  },
+  {
+    "id": 2021,
+    "target": "planning",
+    "known": [
+      "tervezés"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2022,
+    "target": "primary",
+    "known": [
+      "elsődleges"
+    ],
+    "level": "b2",
+    "pos": "adjective"
+  },
+  {
+    "id": 2023,
+    "target": "environment",
+    "known": [
+      "környezet"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2024,
+    "target": "executive",
+    "known": [
+      "végrehajtó",
+      "vezetői"
+    ],
+    "level": "b2",
+    "pos": "adjective"
+  },
+  {
+    "id": 2025,
+    "target": "trial",
+    "known": [
+      "tárgyalás",
+      "próba"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2026,
+    "target": "division",
+    "known": [
+      "részleg",
+      "osztás"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2027,
+    "target": "actual",
+    "known": [
+      "tényleges",
+      "valódi"
+    ],
+    "level": "b2",
+    "pos": "adjective"
+  },
+  {
+    "id": 2028,
+    "target": "prior",
+    "known": [
+      "előzetes",
+      "korábbi"
+    ],
+    "level": "b2",
+    "pos": "adjective"
+  },
+  {
+    "id": 2029,
+    "target": "species",
+    "known": [
+      "faj"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2030,
+    "target": "investment",
+    "known": [
+      "befektetés"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2031,
+    "target": "previously",
+    "known": [
+      "korábban",
+      "azelőtt"
+    ],
+    "level": "b2",
+    "pos": "adverb"
+  },
+  {
+    "id": 2032,
+    "target": "estate",
+    "known": [
+      "birtok",
+      "hagyaték"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2033,
+    "target": "faith",
+    "known": [
+      "hit"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2034,
+    "target": "sexual",
+    "known": [
+      "szexuális"
+    ],
+    "level": "b2",
+    "pos": "adjective"
+  },
+  {
+    "id": 2035,
+    "target": "prime",
+    "known": [
+      "legfőbb",
+      "elsőrendű"
+    ],
+    "level": "b2",
+    "pos": "adjective"
+  },
+  {
+    "id": 2036,
+    "target": "remains",
+    "known": [
+      "maradványok"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2037,
+    "target": "cast",
+    "known": [
+      "szereplőgárda",
+      "gipsz"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2038,
+    "target": "tough",
+    "known": [
+      "kemény",
+      "nehéz"
+    ],
+    "level": "b2",
+    "pos": "adjective"
+  },
+  {
+    "id": 2039,
+    "target": "existing",
+    "known": [
+      "meglévő",
+      "létező"
+    ],
+    "level": "b2",
+    "pos": "adjective"
+  },
+  {
+    "id": 2040,
+    "target": "evil",
+    "known": [
+      "gonosz"
+    ],
+    "level": "b2",
+    "pos": "adjective"
+  },
+  {
+    "id": 2041,
+    "target": "parliament",
+    "known": [
+      "parlament",
+      "országgyűlés"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2042,
+    "target": "reference",
+    "known": [
+      "hivatkozás",
+      "referencia"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2043,
+    "target": "core",
+    "known": [
+      "mag",
+      "lényeg"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2044,
+    "target": "reaction",
+    "known": [
+      "reakció"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2045,
+    "target": "willing",
+    "known": [
+      "hajlandó"
+    ],
+    "level": "b2",
+    "pos": "adjective"
+  },
+  {
+    "id": 2046,
+    "target": "proposed",
+    "known": [
+      "javasolt"
+    ],
+    "level": "b2",
+    "pos": "adjective"
+  },
+  {
+    "id": 2047,
+    "target": "crew",
+    "known": [
+      "legénység",
+      "stáb"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2048,
+    "target": "fixed",
+    "known": [
+      "rögzített",
+      "állandó"
+    ],
+    "level": "b2",
+    "pos": "adjective"
+  },
+  {
+    "id": 2049,
+    "target": "profit",
+    "known": [
+      "haszon",
+      "nyereség"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2050,
+    "target": "domestic",
+    "known": [
+      "belföldi",
+      "háztartási"
+    ],
+    "level": "b2",
+    "pos": "adjective"
+  },
+  {
+    "id": 2051,
+    "target": "originally",
+    "known": [
+      "eredetileg"
+    ],
+    "level": "b2",
+    "pos": "adverb"
+  },
+  {
+    "id": 2052,
+    "target": "user",
+    "known": [
+      "felhasználó"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2053,
+    "target": "loan",
+    "known": [
+      "kölcsön",
+      "hitel"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2054,
+    "target": "factor",
+    "known": [
+      "tényező"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2055,
+    "target": "route",
+    "known": [
+      "útvonal"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2056,
+    "target": "squad",
+    "known": [
+      "osztag",
+      "keret"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2057,
+    "target": "abuse",
+    "known": [
+      "bántalmazás",
+      "visszaélés"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2058,
+    "target": "candidate",
+    "known": [
+      "jelölt"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2059,
+    "target": "developing",
+    "known": [
+      "fejlődő"
+    ],
+    "level": "b2",
+    "pos": "adjective"
+  },
+  {
+    "id": 2060,
+    "target": "facilities",
+    "known": [
+      "létesítmények"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2061,
+    "target": "liberal",
+    "known": [
+      "liberális",
+      "szabadelvű"
+    ],
+    "level": "b2",
+    "pos": "adjective"
+  },
+  {
+    "id": 2062,
+    "target": "payment",
+    "known": [
+      "fizetés",
+      "kifizetés"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2063,
+    "target": "sector",
+    "known": [
+      "ágazat",
+      "szektor"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2064,
+    "target": "specifically",
+    "known": [
+      "kifejezetten",
+      "konkrétan"
+    ],
+    "level": "b2",
+    "pos": "adverb"
+  },
+  {
+    "id": 2065,
+    "target": "urban",
+    "known": [
+      "városi"
+    ],
+    "level": "b2",
+    "pos": "adjective"
+  },
+  {
+    "id": 2066,
+    "target": "aircraft",
+    "known": [
+      "repülőgép",
+      "légi jármű"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2067,
+    "target": "corporate",
+    "known": [
+      "vállalati"
+    ],
+    "level": "b2",
+    "pos": "adjective"
+  },
+  {
+    "id": 2068,
+    "target": "determined",
+    "known": [
+      "elszánt",
+      "eltökélt"
+    ],
+    "level": "b2",
+    "pos": "adjective"
+  },
+  {
+    "id": 2069,
+    "target": "phase",
+    "known": [
+      "szakasz",
+      "fázis"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2070,
+    "target": "revenue",
+    "known": [
+      "bevétel"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2071,
+    "target": "remaining",
+    "known": [
+      "maradék",
+      "hátralévő"
+    ],
+    "level": "b2",
+    "pos": "adjective"
+  },
+  {
+    "id": 2072,
+    "target": "estimated",
+    "known": [
+      "becsült"
+    ],
+    "level": "b2",
+    "pos": "adjective"
+  },
+  {
+    "id": 2073,
+    "target": "assembly",
+    "known": [
+      "gyűlés",
+      "összeszerelés"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2074,
+    "target": "improved",
+    "known": [
+      "javított",
+      "továbbfejlesztett"
+    ],
+    "level": "b2",
+    "pos": "adjective"
+  },
+  {
+    "id": 2075,
+    "target": "relevant",
+    "known": [
+      "lényeges",
+      "releváns"
+    ],
+    "level": "b2",
+    "pos": "adjective"
+  },
+  {
+    "id": 2076,
+    "target": "statistics",
+    "known": [
+      "statisztika"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2077,
+    "target": "territory",
+    "known": [
+      "terület"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2078,
+    "target": "corporation",
+    "known": [
+      "nagyvállalat",
+      "részvénytársaság"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2079,
+    "target": "motion",
+    "known": [
+      "mozgás",
+      "indítvány"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2080,
+    "target": "resolution",
+    "known": [
+      "határozat",
+      "felbontás"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2081,
+    "target": "rural",
+    "known": [
+      "vidéki"
+    ],
+    "level": "b2",
+    "pos": "adjective"
+  },
+  {
+    "id": 2082,
+    "target": "plot",
+    "known": [
+      "cselekmény",
+      "telek"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2083,
+    "target": "senator",
+    "known": [
+      "szenátor"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2084,
+    "target": "navy",
+    "known": [
+      "haditengerészet"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2085,
+    "target": "ultimately",
+    "known": [
+      "végső soron",
+      "végül"
+    ],
+    "level": "b2",
+    "pos": "adverb"
+  },
+  {
+    "id": 2086,
+    "target": "creation",
+    "known": [
+      "teremtés",
+      "létrehozás"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2087,
+    "target": "identify",
+    "known": [
+      "azonosítani"
+    ],
+    "level": "b2",
+    "pos": "verb"
+  },
+  {
+    "id": 2088,
+    "target": "manufacturing",
+    "known": [
+      "gyártás"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2089,
+    "target": "personnel",
+    "known": [
+      "személyzet"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2090,
+    "target": "perspective",
+    "known": [
+      "nézőpont",
+      "távlat"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2091,
+    "target": "revolution",
+    "known": [
+      "forradalom"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2092,
+    "target": "ban",
+    "known": [
+      "tilalom"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2093,
+    "target": "carbon",
+    "known": [
+      "szén"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2094,
+    "target": "deputy",
+    "known": [
+      "helyettes"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2095,
+    "target": "interior",
+    "known": [
+      "belső tér"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2096,
+    "target": "legislation",
+    "known": [
+      "jogszabályok",
+      "törvényhozás"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2097,
+    "target": "relief",
+    "known": [
+      "megkönnyebbülés",
+      "enyhülés"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2098,
+    "target": "resistance",
+    "known": [
+      "ellenállás"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2099,
+    "target": "somewhat",
+    "known": [
+      "némileg",
+      "valamelyest"
+    ],
+    "level": "b2",
+    "pos": "adverb"
+  },
+  {
+    "id": 2100,
+    "target": "cable",
+    "known": [
+      "kábel"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2101,
+    "target": "client",
+    "known": [
+      "ügyfél"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2102,
+    "target": "constant",
+    "known": [
+      "állandó",
+      "folytonos"
+    ],
+    "level": "b2",
+    "pos": "adjective"
+  },
+  {
+    "id": 2103,
+    "target": "expansion",
+    "known": [
+      "bővülés",
+      "terjeszkedés"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2104,
+    "target": "significantly",
+    "known": [
+      "jelentősen"
+    ],
+    "level": "b2",
+    "pos": "adverb"
+  },
+  {
+    "id": 2105,
+    "target": "peak",
+    "known": [
+      "csúcs"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2106,
+    "target": "portion",
+    "known": [
+      "adag",
+      "rész"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2107,
+    "target": "reform",
+    "known": [
+      "reform"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2108,
+    "target": "retirement",
+    "known": [
+      "nyugdíjba vonulás",
+      "nyugdíj"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2109,
+    "target": "secondary",
+    "known": [
+      "másodlagos"
+    ],
+    "level": "b2",
+    "pos": "adjective"
+  },
+  {
+    "id": 2110,
+    "target": "suffering",
+    "known": [
+      "szenvedés"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2111,
+    "target": "ultimate",
+    "known": [
+      "végső"
+    ],
+    "level": "b2",
+    "pos": "adjective"
+  },
+  {
+    "id": 2112,
+    "target": "attached",
+    "known": [
+      "csatolt",
+      "mellékelt"
+    ],
+    "level": "b2",
+    "pos": "adjective"
+  },
+  {
+    "id": 2113,
+    "target": "decade",
+    "known": [
+      "évtized"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2114,
+    "target": "external",
+    "known": [
+      "külső"
+    ],
+    "level": "b2",
+    "pos": "adjective"
+  },
+  {
+    "id": 2115,
+    "target": "presidential",
+    "known": [
+      "elnöki"
+    ],
+    "level": "b2",
+    "pos": "adjective"
+  },
+  {
+    "id": 2116,
+    "target": "shipping",
+    "known": [
+      "szállítás"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2117,
+    "target": "therapy",
+    "known": [
+      "terápia"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2118,
+    "target": "commander",
+    "known": [
+      "parancsnok"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2119,
+    "target": "detailed",
+    "known": [
+      "részletes"
+    ],
+    "level": "b2",
+    "pos": "adjective"
+  },
+  {
+    "id": 2120,
+    "target": "injured",
+    "known": [
+      "sérült"
+    ],
+    "level": "b2",
+    "pos": "adjective"
+  },
+  {
+    "id": 2121,
+    "target": "quote",
+    "known": [
+      "idézet"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2122,
+    "target": "convention",
+    "known": [
+      "egyezmény",
+      "konvenció"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2123,
+    "target": "employee",
+    "known": [
+      "alkalmazott",
+      "munkavállaló"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2124,
+    "target": "gang",
+    "known": [
+      "banda"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2125,
+    "target": "contemporary",
+    "known": [
+      "kortárs"
+    ],
+    "level": "b2",
+    "pos": "adjective"
+  },
+  {
+    "id": 2126,
+    "target": "criticism",
+    "known": [
+      "kritika",
+      "bírálat"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2127,
+    "target": "effectively",
+    "known": [
+      "hatékonyan"
+    ],
+    "level": "b2",
+    "pos": "adverb"
+  },
+  {
+    "id": 2128,
+    "target": "extensive",
+    "known": [
+      "kiterjedt"
+    ],
+    "level": "b2",
+    "pos": "adjective"
+  },
+  {
+    "id": 2129,
+    "target": "formation",
+    "known": [
+      "kialakulás",
+      "alakzat"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2130,
+    "target": "jury",
+    "known": [
+      "esküdtszék",
+      "zsűri"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2131,
+    "target": "universal",
+    "known": [
+      "egyetemes"
+    ],
+    "level": "b2",
+    "pos": "adjective"
+  },
+  {
+    "id": 2132,
+    "target": "consistent",
+    "known": [
+      "következetes"
+    ],
+    "level": "b2",
+    "pos": "adjective"
+  },
+  {
+    "id": 2133,
+    "target": "necessarily",
+    "known": [
+      "szükségszerűen",
+      "feltétlenül"
+    ],
+    "level": "b2",
+    "pos": "adverb"
+  },
+  {
+    "id": 2134,
+    "target": "partnership",
+    "known": [
+      "partnerség"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2135,
+    "target": "percentage",
+    "known": [
+      "százalék",
+      "százalékarány"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2136,
+    "target": "regardless",
+    "known": [
+      "tekintet nélkül"
+    ],
+    "level": "b2",
+    "pos": "adverb"
+  },
+  {
+    "id": 2137,
+    "target": "circuit",
+    "known": [
+      "áramkör"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2138,
+    "target": "clothing",
+    "known": [
+      "ruházat"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2139,
+    "target": "divided",
+    "known": [
+      "megosztott"
+    ],
+    "level": "b2",
+    "pos": "adjective"
+  },
+  {
+    "id": 2140,
+    "target": "province",
+    "known": [
+      "tartomány"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2141,
+    "target": "recognition",
+    "known": [
+      "elismerés",
+      "felismerés"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2142,
+    "target": "assessment",
+    "known": [
+      "értékelés",
+      "felmérés"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2143,
+    "target": "extension",
+    "known": [
+      "hosszabbítás",
+      "bővítmény"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2144,
+    "target": "gear",
+    "known": [
+      "felszerelés",
+      "sebességfokozat"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2145,
+    "target": "sensitive",
+    "known": [
+      "érzékeny"
+    ],
+    "level": "b2",
+    "pos": "adjective"
+  },
+  {
+    "id": 2146,
+    "target": "transition",
+    "known": [
+      "átmenet"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2147,
+    "target": "acid",
+    "known": [
+      "sav"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2148,
+    "target": "administrative",
+    "known": [
+      "közigazgatási",
+      "adminisztratív"
+    ],
+    "level": "b2",
+    "pos": "adjective"
+  },
+  {
+    "id": 2149,
+    "target": "penalty",
+    "known": [
+      "büntetés"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2150,
+    "target": "publication",
+    "known": [
+      "kiadvány",
+      "közzététel"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2151,
+    "target": "scheduled",
+    "known": [
+      "betervezett",
+      "menetrend szerinti"
+    ],
+    "level": "b2",
+    "pos": "adjective"
+  },
+  {
+    "id": 2152,
+    "target": "assault",
+    "known": [
+      "támadás",
+      "testi sértés"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2153,
+    "target": "concrete",
+    "known": [
+      "konkrét",
+      "beton"
+    ],
+    "level": "b2",
+    "pos": "adjective"
+  },
+  {
+    "id": 2154,
+    "target": "legend",
+    "known": [
+      "legenda"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2155,
+    "target": "procedure",
+    "known": [
+      "eljárás"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2156,
+    "target": "replacement",
+    "known": [
+      "csere",
+      "pótlás"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2157,
+    "target": "thread",
+    "known": [
+      "fonál",
+      "szál"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2158,
+    "target": "wage",
+    "known": [
+      "bér",
+      "munkabér"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2159,
+    "target": "label",
+    "known": [
+      "címke"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2160,
+    "target": "pitch",
+    "known": [
+      "hangmagasság",
+      "játéktér"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2161,
+    "target": "rear",
+    "known": [
+      "hátsó"
+    ],
+    "level": "b2",
+    "pos": "adjective"
+  },
+  {
+    "id": 2162,
+    "target": "welfare",
+    "known": [
+      "jólét",
+      "szociális ellátás"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2163,
+    "target": "essentially",
+    "known": [
+      "lényegében"
+    ],
+    "level": "b2",
+    "pos": "adverb"
+  },
+  {
+    "id": 2164,
+    "target": "hunting",
+    "known": [
+      "vadászat"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2165,
+    "target": "odd",
+    "known": [
+      "furcsa",
+      "páratlan"
+    ],
+    "level": "b2",
+    "pos": "adjective"
+  },
+  {
+    "id": 2166,
+    "target": "racist",
+    "known": [
+      "rasszista"
+    ],
+    "level": "b2",
+    "pos": "adjective"
+  },
+  {
+    "id": 2167,
+    "target": "boost",
+    "known": [
+      "lendület",
+      "fellendítés"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2168,
+    "target": "crack",
+    "known": [
+      "repedés"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2169,
+    "target": "deck",
+    "known": [
+      "fedélzet"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2170,
+    "target": "evolution",
+    "known": [
+      "evolúció",
+      "fejlődés"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2171,
+    "target": "institution",
+    "known": [
+      "intézmény"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2172,
+    "target": "memorial",
+    "known": [
+      "emlékmű"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2173,
+    "target": "priority",
+    "known": [
+      "elsőbbség",
+      "prioritás"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2174,
+    "target": "abandoned",
+    "known": [
+      "elhagyott"
+    ],
+    "level": "b2",
+    "pos": "adjective"
+  },
+  {
+    "id": 2175,
+    "target": "alliance",
+    "known": [
+      "szövetség"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2176,
+    "target": "bid",
+    "known": [
+      "licitálni",
+      "ajánlatot tenni"
+    ],
+    "level": "b2",
+    "pos": "verb"
+  },
+  {
+    "id": 2177,
+    "target": "convinced",
+    "known": [
+      "meggyőződött"
+    ],
+    "level": "b2",
+    "pos": "adjective"
+  },
+  {
+    "id": 2178,
+    "target": "decent",
+    "known": [
+      "tisztességes",
+      "rendes"
+    ],
+    "level": "b2",
+    "pos": "adjective"
+  },
+  {
+    "id": 2179,
+    "target": "elite",
+    "known": [
+      "elit"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2180,
+    "target": "landing",
+    "known": [
+      "leszállás"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2181,
+    "target": "mortgage",
+    "known": [
+      "jelzáloghitel",
+      "jelzálog"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2182,
+    "target": "potentially",
+    "known": [
+      "potenciálisan"
+    ],
+    "level": "b2",
+    "pos": "adverb"
+  },
+  {
+    "id": 2183,
+    "target": "translation",
+    "known": [
+      "fordítás"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2184,
+    "target": "enterprise",
+    "known": [
+      "vállalkozás"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2185,
+    "target": "mill",
+    "known": [
+      "malom"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2186,
+    "target": "spin",
+    "known": [
+      "pörögni",
+      "pörgetni"
+    ],
+    "level": "b2",
+    "pos": "verb"
+  },
+  {
+    "id": 2187,
+    "target": "valid",
+    "known": [
+      "érvényes"
+    ],
+    "level": "b2",
+    "pos": "adjective"
+  },
+  {
+    "id": 2188,
+    "target": "vital",
+    "known": [
+      "létfontosságú"
+    ],
+    "level": "b2",
+    "pos": "adjective"
+  },
+  {
+    "id": 2189,
+    "target": "commerce",
+    "known": [
+      "kereskedelem"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2190,
+    "target": "creek",
+    "known": [
+      "patak"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2191,
+    "target": "fraud",
+    "known": [
+      "csalás"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2192,
+    "target": "genuine",
+    "known": [
+      "valódi",
+      "őszinte"
+    ],
+    "level": "b2",
+    "pos": "adjective"
+  },
+  {
+    "id": 2193,
+    "target": "hook",
+    "known": [
+      "horog",
+      "kampó"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2194,
+    "target": "reverse",
+    "known": [
+      "megfordítani",
+      "tolatni"
+    ],
+    "level": "b2",
+    "pos": "verb"
+  },
+  {
+    "id": 2195,
+    "target": "comprehensive",
+    "known": [
+      "átfogó"
+    ],
+    "level": "b2",
+    "pos": "adjective"
+  },
+  {
+    "id": 2196,
+    "target": "consent",
+    "known": [
+      "beleegyezés",
+      "hozzájárulás"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2197,
+    "target": "divorce",
+    "known": [
+      "válás"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2198,
+    "target": "fate",
+    "known": [
+      "sors",
+      "végzet"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2199,
+    "target": "headquarters",
+    "known": [
+      "székház",
+      "főhadiszállás"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2200,
+    "target": "heritage",
+    "known": [
+      "örökség"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2201,
+    "target": "initiative",
+    "known": [
+      "kezdeményezés"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2202,
+    "target": "residence",
+    "known": [
+      "lakóhely"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2203,
+    "target": "salary",
+    "known": [
+      "fizetés"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2204,
+    "target": "ambassador",
+    "known": [
+      "nagykövet"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2205,
+    "target": "corruption",
+    "known": [
+      "korrupció"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2206,
+    "target": "exception",
+    "known": [
+      "kivétel"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2207,
+    "target": "lyrics",
+    "known": [
+      "dalszöveg"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2208,
+    "target": "outcome",
+    "known": [
+      "végeredmény",
+      "kimenetel"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2209,
+    "target": "wolf",
+    "known": [
+      "farkas"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2210,
+    "target": "ease",
+    "known": [
+      "könnyedség"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2211,
+    "target": "fame",
+    "known": [
+      "hírnév"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2212,
+    "target": "impressed",
+    "known": [
+      "lenyűgözött"
+    ],
+    "level": "b2",
+    "pos": "adjective"
+  },
+  {
+    "id": 2213,
+    "target": "rally",
+    "known": [
+      "nagygyűlés"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2214,
+    "target": "swing",
+    "known": [
+      "hinta",
+      "lengés"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2215,
+    "target": "tail",
+    "known": [
+      "farok"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2216,
+    "target": "arena",
+    "known": [
+      "aréna"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2217,
+    "target": "compensation",
+    "known": [
+      "kártérítés",
+      "kárpótlás"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2218,
+    "target": "ethnic",
+    "known": [
+      "etnikai"
+    ],
+    "level": "b2",
+    "pos": "adjective"
+  },
+  {
+    "id": 2219,
+    "target": "fleet",
+    "known": [
+      "flotta"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2220,
+    "target": "fundamental",
+    "known": [
+      "alapvető"
+    ],
+    "level": "b2",
+    "pos": "adjective"
+  },
+  {
+    "id": 2221,
+    "target": "genius",
+    "known": [
+      "lángész",
+      "zseni"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2222,
+    "target": "participation",
+    "known": [
+      "részvétel"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2223,
+    "target": "proven",
+    "known": [
+      "bizonyított"
+    ],
+    "level": "b2",
+    "pos": "adjective"
+  },
+  {
+    "id": 2224,
+    "target": "radical",
+    "known": [
+      "radikális",
+      "gyökeres"
+    ],
+    "level": "b2",
+    "pos": "adjective"
+  },
+  {
+    "id": 2225,
+    "target": "transmission",
+    "known": [
+      "átvitel",
+      "közvetítés"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2226,
+    "target": "blast",
+    "known": [
+      "robbanás"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2227,
+    "target": "component",
+    "known": [
+      "alkotóelem",
+      "alkatrész"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2228,
+    "target": "faculty",
+    "known": [
+      "kar",
+      "tanári kar"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2229,
+    "target": "feedback",
+    "known": [
+      "visszajelzés"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2230,
+    "target": "innovation",
+    "known": [
+      "újítás",
+      "innováció"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2231,
+    "target": "manual",
+    "known": [
+      "kézi"
+    ],
+    "level": "b2",
+    "pos": "adjective"
+  },
+  {
+    "id": 2232,
+    "target": "operator",
+    "known": [
+      "kezelő"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2233,
+    "target": "punch",
+    "known": [
+      "ütés",
+      "ökölcsapás"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2234,
+    "target": "trailer",
+    "known": [
+      "utánfutó",
+      "előzetes"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2235,
+    "target": "underground",
+    "known": [
+      "föld alatti"
+    ],
+    "level": "b2",
+    "pos": "adjective"
+  },
+  {
+    "id": 2236,
+    "target": "biological",
+    "known": [
+      "biológiai"
+    ],
+    "level": "b2",
+    "pos": "adjective"
+  },
+  {
+    "id": 2237,
+    "target": "database",
+    "known": [
+      "adatbázis"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2238,
+    "target": "disorder",
+    "known": [
+      "rendellenesség",
+      "zűrzavar"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2239,
+    "target": "engagement",
+    "known": [
+      "eljegyzés"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2240,
+    "target": "investigate",
+    "known": [
+      "nyomozni",
+      "kivizsgálni"
+    ],
+    "level": "b2",
+    "pos": "verb"
+  },
+  {
+    "id": 2241,
+    "target": "mask",
+    "known": [
+      "maszk",
+      "álarc"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2242,
+    "target": "packed",
+    "known": [
+      "zsúfolt"
+    ],
+    "level": "b2",
+    "pos": "adjective"
+  },
+  {
+    "id": 2243,
+    "target": "psychology",
+    "known": [
+      "pszichológia",
+      "lélektan"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2244,
+    "target": "rocket",
+    "known": [
+      "rakéta"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2245,
+    "target": "stability",
+    "known": [
+      "stabilitás"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2246,
+    "target": "treaty",
+    "known": [
+      "államközi szerződés",
+      "egyezmény"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2247,
+    "target": "cooperation",
+    "known": [
+      "együttműködés"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2248,
+    "target": "devil",
+    "known": [
+      "ördög"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2249,
+    "target": "intellectual",
+    "known": [
+      "értelmi",
+      "szellemi"
+    ],
+    "level": "b2",
+    "pos": "adjective"
+  },
+  {
+    "id": 2250,
+    "target": "involvement",
+    "known": [
+      "részvétel",
+      "érintettség"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2251,
+    "target": "regime",
+    "known": [
+      "rezsim",
+      "rendszer"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2252,
+    "target": "seal",
+    "known": [
+      "pecsét",
+      "fóka"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2253,
+    "target": "shield",
+    "known": [
+      "pajzs"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2254,
+    "target": "throat",
+    "known": [
+      "torok"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2255,
+    "target": "certificate",
+    "known": [
+      "bizonyítvány",
+      "tanúsítvány"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2256,
+    "target": "educated",
+    "known": [
+      "művelt",
+      "tanult"
+    ],
+    "level": "b2",
+    "pos": "adjective"
+  },
+  {
+    "id": 2257,
+    "target": "eligible",
+    "known": [
+      "jogosult"
+    ],
+    "level": "b2",
+    "pos": "adjective"
+  },
+  {
+    "id": 2258,
+    "target": "execution",
+    "known": [
+      "kivégzés",
+      "végrehajtás"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2259,
+    "target": "lighting",
+    "known": [
+      "világítás"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2260,
+    "target": "timing",
+    "known": [
+      "időzítés"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2261,
+    "target": "bloody",
+    "known": [
+      "véres"
+    ],
+    "level": "b2",
+    "pos": "adjective"
+  },
+  {
+    "id": 2262,
+    "target": "crucial",
+    "known": [
+      "döntő",
+      "kulcsfontosságú"
+    ],
+    "level": "b2",
+    "pos": "adjective"
+  },
+  {
+    "id": 2263,
+    "target": "mature",
+    "known": [
+      "érett"
+    ],
+    "level": "b2",
+    "pos": "adjective"
+  },
+  {
+    "id": 2264,
+    "target": "prevention",
+    "known": [
+      "megelőzés"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2265,
+    "target": "revenge",
+    "known": [
+      "bosszú"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2266,
+    "target": "spare",
+    "known": [
+      "tartalék",
+      "pót-"
+    ],
+    "level": "b2",
+    "pos": "adjective"
+  },
+  {
+    "id": 2267,
+    "target": "submit",
+    "known": [
+      "benyújtani",
+      "beadni"
+    ],
+    "level": "b2",
+    "pos": "verb"
+  },
+  {
+    "id": 2268,
+    "target": "copper",
+    "known": [
+      "réz"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2269,
+    "target": "dawn",
+    "known": [
+      "hajnal"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2270,
+    "target": "dispute",
+    "known": [
+      "vita"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2271,
+    "target": "earnings",
+    "known": [
+      "kereset",
+      "jövedelem"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2272,
+    "target": "hilarious",
+    "known": [
+      "nagyon vicces"
+    ],
+    "level": "b2",
+    "pos": "adjective"
+  },
+  {
+    "id": 2273,
+    "target": "margin",
+    "known": [
+      "margó",
+      "különbség"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2274,
+    "target": "stroke",
+    "known": [
+      "szélütés",
+      "csapás"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2275,
+    "target": "weed",
+    "known": [
+      "gyom",
+      "gaz"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2276,
+    "target": "acquisition",
+    "known": [
+      "felvásárlás",
+      "megszerzés"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2277,
+    "target": "controversy",
+    "known": [
+      "vita",
+      "nézeteltérés"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2278,
+    "target": "rip",
+    "known": [
+      "szakítani",
+      "tépni"
+    ],
+    "level": "b2",
+    "pos": "verb"
+  },
+  {
+    "id": 2279,
+    "target": "segment",
+    "known": [
+      "szelet",
+      "szegmens"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2280,
+    "target": "venture",
+    "known": [
+      "vállalkozás"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2281,
+    "target": "virtually",
+    "known": [
+      "gyakorlatilag",
+      "szinte"
+    ],
+    "level": "b2",
+    "pos": "adverb"
+  },
+  {
+    "id": 2282,
+    "target": "conventional",
+    "known": [
+      "hagyományos",
+      "szokványos"
+    ],
+    "level": "b2",
+    "pos": "adjective"
+  },
+  {
+    "id": 2283,
+    "target": "inspector",
+    "known": [
+      "felügyelő",
+      "ellenőr"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2284,
+    "target": "mercy",
+    "known": [
+      "irgalom",
+      "kegyelem"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2285,
+    "target": "racism",
+    "known": [
+      "rasszizmus"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2286,
+    "target": "venue",
+    "known": [
+      "helyszín"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2287,
+    "target": "conversion",
+    "known": [
+      "átalakítás",
+      "átváltás"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2288,
+    "target": "exclusively",
+    "known": [
+      "kizárólag"
+    ],
+    "level": "b2",
+    "pos": "adverb"
+  },
+  {
+    "id": 2289,
+    "target": "export",
+    "known": [
+      "kivitel",
+      "export"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2290,
+    "target": "formerly",
+    "known": [
+      "korábban",
+      "egykor"
+    ],
+    "level": "b2",
+    "pos": "adverb"
+  },
+  {
+    "id": 2291,
+    "target": "noble",
+    "known": [
+      "nemes"
+    ],
+    "level": "b2",
+    "pos": "adjective"
+  },
+  {
+    "id": 2292,
+    "target": "popularity",
+    "known": [
+      "népszerűség"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2293,
+    "target": "toxic",
+    "known": [
+      "mérgező"
+    ],
+    "level": "b2",
+    "pos": "adjective"
+  },
+  {
+    "id": 2294,
+    "target": "tunnel",
+    "known": [
+      "alagút"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2295,
+    "target": "actively",
+    "known": [
+      "tevékenyen",
+      "aktívan"
+    ],
+    "level": "b2",
+    "pos": "adverb"
+  },
+  {
+    "id": 2296,
+    "target": "discipline",
+    "known": [
+      "fegyelem"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2297,
+    "target": "instantly",
+    "known": [
+      "azonnal"
+    ],
+    "level": "b2",
+    "pos": "adverb"
+  },
+  {
+    "id": 2298,
+    "target": "legendary",
+    "known": [
+      "legendás"
+    ],
+    "level": "b2",
+    "pos": "adjective"
+  },
+  {
+    "id": 2299,
+    "target": "shed",
+    "known": [
+      "fészer"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2300,
+    "target": "substance",
+    "known": [
+      "anyag"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2301,
+    "target": "affordable",
+    "known": [
+      "megfizethető"
+    ],
+    "level": "b2",
+    "pos": "adjective"
+  },
+  {
+    "id": 2302,
+    "target": "completion",
+    "known": [
+      "befejezés"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2303,
+    "target": "employer",
+    "known": [
+      "munkáltató",
+      "munkaadó"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2304,
+    "target": "interpretation",
+    "known": [
+      "értelmezés"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2305,
+    "target": "legitimate",
+    "known": [
+      "törvényes",
+      "jogos"
+    ],
+    "level": "b2",
+    "pos": "adjective"
+  },
+  {
+    "id": 2306,
+    "target": "outfit",
+    "known": [
+      "öltözék"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2307,
+    "target": "pension",
+    "known": [
+      "nyugdíj"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2308,
+    "target": "sue",
+    "known": [
+      "beperelni",
+      "perelni"
+    ],
+    "level": "b2",
+    "pos": "verb"
+  },
+  {
+    "id": 2309,
+    "target": "evaluation",
+    "known": [
+      "értékelés"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2310,
+    "target": "hood",
+    "known": [
+      "csuklya",
+      "kapucni"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2311,
+    "target": "identical",
+    "known": [
+      "azonos",
+      "egyforma"
+    ],
+    "level": "b2",
+    "pos": "adjective"
+  },
+  {
+    "id": 2312,
+    "target": "manufacturer",
+    "known": [
+      "gyártó"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2313,
+    "target": "skip",
+    "known": [
+      "kihagyni",
+      "átugrani"
+    ],
+    "level": "b2",
+    "pos": "verb"
+  },
+  {
+    "id": 2314,
+    "target": "snap",
+    "known": [
+      "elpattanni",
+      "csettinteni"
+    ],
+    "level": "b2",
+    "pos": "verb"
+  },
+  {
+    "id": 2315,
+    "target": "wealthy",
+    "known": [
+      "gazdag",
+      "vagyonos"
+    ],
+    "level": "b2",
+    "pos": "adjective"
+  },
+  {
+    "id": 2316,
+    "target": "additionally",
+    "known": [
+      "ezenkívül",
+      "továbbá"
+    ],
+    "level": "b2",
+    "pos": "adverb"
+  },
+  {
+    "id": 2317,
+    "target": "caring",
+    "known": [
+      "gondoskodó",
+      "törődő"
+    ],
+    "level": "b2",
+    "pos": "adjective"
+  },
+  {
+    "id": 2318,
+    "target": "distinguished",
+    "known": [
+      "kiváló",
+      "előkelő"
+    ],
+    "level": "b2",
+    "pos": "adjective"
+  },
+  {
+    "id": 2319,
+    "target": "dose",
+    "known": [
+      "adag",
+      "dózis"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2320,
+    "target": "flesh",
+    "known": [
+      "hús"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2321,
+    "target": "flip",
+    "known": [
+      "megfordítani",
+      "átfordítani"
+    ],
+    "level": "b2",
+    "pos": "verb"
+  },
+  {
+    "id": 2322,
+    "target": "implement",
+    "known": [
+      "megvalósítani",
+      "végrehajtani"
+    ],
+    "level": "b2",
+    "pos": "verb"
+  },
+  {
+    "id": 2323,
+    "target": "opponent",
+    "known": [
+      "ellenfél"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2324,
+    "target": "patch",
+    "known": [
+      "folt"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2325,
+    "target": "precisely",
+    "known": [
+      "pontosan"
+    ],
+    "level": "b2",
+    "pos": "adverb"
+  },
+  {
+    "id": 2326,
+    "target": "privilege",
+    "known": [
+      "kiváltság"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2327,
+    "target": "striking",
+    "known": [
+      "feltűnő"
+    ],
+    "level": "b2",
+    "pos": "adjective"
+  },
+  {
+    "id": 2328,
+    "target": "blade",
+    "known": [
+      "penge"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2329,
+    "target": "destiny",
+    "known": [
+      "sors",
+      "végzet"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2330,
+    "target": "nerve",
+    "known": [
+      "ideg"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2331,
+    "target": "nightmare",
+    "known": [
+      "rémálom"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2332,
+    "target": "practically",
+    "known": [
+      "gyakorlatilag"
+    ],
+    "level": "b2",
+    "pos": "adverb"
+  },
+  {
+    "id": 2333,
+    "target": "balanced",
+    "known": [
+      "kiegyensúlyozott"
+    ],
+    "level": "b2",
+    "pos": "adjective"
+  },
+  {
+    "id": 2334,
+    "target": "ceiling",
+    "known": [
+      "plafon",
+      "mennyezet"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2335,
+    "target": "cherry",
+    "known": [
+      "cseresznye"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2336,
+    "target": "costume",
+    "known": [
+      "jelmez"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2337,
+    "target": "devoted",
+    "known": [
+      "odaadó"
+    ],
+    "level": "b2",
+    "pos": "adjective"
+  },
+  {
+    "id": 2338,
+    "target": "grain",
+    "known": [
+      "gabona",
+      "szemcse"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2339,
+    "target": "identification",
+    "known": [
+      "azonosítás"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2340,
+    "target": "lap",
+    "known": [
+      "öl",
+      "kör"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2341,
+    "target": "mixture",
+    "known": [
+      "keverék"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2342,
+    "target": "perception",
+    "known": [
+      "érzékelés",
+      "észlelés"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2343,
+    "target": "physician",
+    "known": [
+      "orvos"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2344,
+    "target": "rival",
+    "known": [
+      "vetélytárs",
+      "rivális"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2345,
+    "target": "verse",
+    "known": [
+      "versszak",
+      "vers"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2346,
+    "target": "adoption",
+    "known": [
+      "örökbefogadás"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2347,
+    "target": "anonymous",
+    "known": [
+      "névtelen"
+    ],
+    "level": "b2",
+    "pos": "adjective"
+  },
+  {
+    "id": 2348,
+    "target": "attendance",
+    "known": [
+      "részvétel",
+      "jelenlét"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2349,
+    "target": "colonial",
+    "known": [
+      "gyarmati"
+    ],
+    "level": "b2",
+    "pos": "adjective"
+  },
+  {
+    "id": 2350,
+    "target": "genre",
+    "known": [
+      "műfaj"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2351,
+    "target": "lease",
+    "known": [
+      "bérleti szerződés"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2352,
+    "target": "revolutionary",
+    "known": [
+      "forradalmi"
+    ],
+    "level": "b2",
+    "pos": "adjective"
+  },
+  {
+    "id": 2353,
+    "target": "scandal",
+    "known": [
+      "botrány"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2354,
+    "target": "surveillance",
+    "known": [
+      "megfigyelés"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2355,
+    "target": "testimony",
+    "known": [
+      "tanúvallomás"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2356,
+    "target": "ash",
+    "known": [
+      "hamu"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2357,
+    "target": "embrace",
+    "known": [
+      "átölelni",
+      "felkarolni"
+    ],
+    "level": "b2",
+    "pos": "verb"
+  },
+  {
+    "id": 2358,
+    "target": "exhibit",
+    "known": [
+      "kiállítani"
+    ],
+    "level": "b2",
+    "pos": "verb"
+  },
+  {
+    "id": 2359,
+    "target": "parade",
+    "known": [
+      "felvonulás"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2360,
+    "target": "preliminary",
+    "known": [
+      "előzetes"
+    ],
+    "level": "b2",
+    "pos": "adjective"
+  },
+  {
+    "id": 2361,
+    "target": "rocky",
+    "known": [
+      "sziklás"
+    ],
+    "level": "b2",
+    "pos": "adjective"
+  },
+  {
+    "id": 2362,
+    "target": "strictly",
+    "known": [
+      "szigorúan"
+    ],
+    "level": "b2",
+    "pos": "adverb"
+  },
+  {
+    "id": 2363,
+    "target": "yield",
+    "known": [
+      "hozni",
+      "engedni"
+    ],
+    "level": "b2",
+    "pos": "verb"
+  },
+  {
+    "id": 2364,
+    "target": "barrier",
+    "known": [
+      "akadály",
+      "korlát"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2365,
+    "target": "medication",
+    "known": [
+      "gyógyszer"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2366,
+    "target": "stake",
+    "known": [
+      "tét",
+      "karó"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2367,
+    "target": "swift",
+    "known": [
+      "gyors"
+    ],
+    "level": "b2",
+    "pos": "adjective"
+  },
+  {
+    "id": 2368,
+    "target": "tackle",
+    "known": [
+      "megbirkózni",
+      "szerelni"
+    ],
+    "level": "b2",
+    "pos": "verb"
+  },
+  {
+    "id": 2369,
+    "target": "torture",
+    "known": [
+      "kínozni"
+    ],
+    "level": "b2",
+    "pos": "verb"
+  },
+  {
+    "id": 2370,
+    "target": "addiction",
+    "known": [
+      "függőség"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2371,
+    "target": "beam",
+    "known": [
+      "gerenda",
+      "sugár"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2372,
+    "target": "corrupt",
+    "known": [
+      "korrupt"
+    ],
+    "level": "b2",
+    "pos": "adjective"
+  },
+  {
+    "id": 2373,
+    "target": "inflation",
+    "known": [
+      "infláció"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2374,
+    "target": "justify",
+    "known": [
+      "igazolni",
+      "indokolni"
+    ],
+    "level": "b2",
+    "pos": "verb"
+  },
+  {
+    "id": 2375,
+    "target": "migration",
+    "known": [
+      "vándorlás"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2376,
+    "target": "motivated",
+    "known": [
+      "motivált"
+    ],
+    "level": "b2",
+    "pos": "adjective"
+  },
+  {
+    "id": 2377,
+    "target": "pearl",
+    "known": [
+      "gyöngy"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2378,
+    "target": "peer",
+    "known": [
+      "kortárs"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2379,
+    "target": "tattoo",
+    "known": [
+      "tetoválás"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2380,
+    "target": "availability",
+    "known": [
+      "elérhetőség"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2381,
+    "target": "chancellor",
+    "known": [
+      "kancellár"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2382,
+    "target": "consciousness",
+    "known": [
+      "tudat",
+      "eszmélet"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2383,
+    "target": "consultant",
+    "known": [
+      "tanácsadó"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2384,
+    "target": "corresponding",
+    "known": [
+      "megfelelő"
+    ],
+    "level": "b2",
+    "pos": "adjective"
+  },
+  {
+    "id": 2385,
+    "target": "courtesy",
+    "known": [
+      "udvariasság"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2386,
+    "target": "demanding",
+    "known": [
+      "megterhelő",
+      "igényes"
+    ],
+    "level": "b2",
+    "pos": "adjective"
+  },
+  {
+    "id": 2387,
+    "target": "eagle",
+    "known": [
+      "sas"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2388,
+    "target": "embassy",
+    "known": [
+      "nagykövetség"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2389,
+    "target": "flexible",
+    "known": [
+      "rugalmas"
+    ],
+    "level": "b2",
+    "pos": "adjective"
+  },
+  {
+    "id": 2390,
+    "target": "infected",
+    "known": [
+      "fertőzött"
+    ],
+    "level": "b2",
+    "pos": "adjective"
+  },
+  {
+    "id": 2391,
+    "target": "keen",
+    "known": [
+      "lelkes"
+    ],
+    "level": "b2",
+    "pos": "adjective"
+  },
+  {
+    "id": 2392,
+    "target": "prospect",
+    "known": [
+      "kilátás"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2393,
+    "target": "retreat",
+    "known": [
+      "visszavonulás"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2394,
+    "target": "skilled",
+    "known": [
+      "szakképzett",
+      "ügyes"
+    ],
+    "level": "b2",
+    "pos": "adjective"
+  },
+  {
+    "id": 2395,
+    "target": "deer",
+    "known": [
+      "szarvas",
+      "őz"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2396,
+    "target": "excessive",
+    "known": [
+      "túlzott"
+    ],
+    "level": "b2",
+    "pos": "adjective"
+  },
+  {
+    "id": 2397,
+    "target": "pursuit",
+    "known": [
+      "üldözés",
+      "törekvés"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2398,
+    "target": "reminder",
+    "known": [
+      "emlékeztető"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2399,
+    "target": "resume",
+    "known": [
+      "folytatni"
+    ],
+    "level": "b2",
+    "pos": "verb"
+  },
+  {
+    "id": 2400,
+    "target": "ridge",
+    "known": [
+      "hegygerinc"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2401,
+    "target": "tribe",
+    "known": [
+      "törzs"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2402,
+    "target": "worrying",
+    "known": [
+      "aggasztó"
+    ],
+    "level": "b2",
+    "pos": "adjective"
+  },
+  {
+    "id": 2403,
+    "target": "bankruptcy",
+    "known": [
+      "csőd"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2404,
+    "target": "closure",
+    "known": [
+      "bezárás",
+      "lezárás"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2405,
+    "target": "convert",
+    "known": [
+      "átalakítani",
+      "átváltani"
+    ],
+    "level": "b2",
+    "pos": "verb"
+  },
+  {
+    "id": 2406,
+    "target": "dental",
+    "known": [
+      "fogászati"
+    ],
+    "level": "b2",
+    "pos": "adjective"
+  },
+  {
+    "id": 2407,
+    "target": "entertaining",
+    "known": [
+      "szórakoztató"
+    ],
+    "level": "b2",
+    "pos": "adjective"
+  },
+  {
+    "id": 2408,
+    "target": "grip",
+    "known": [
+      "fogás",
+      "szorítás"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2409,
+    "target": "humble",
+    "known": [
+      "alázatos",
+      "szerény"
+    ],
+    "level": "b2",
+    "pos": "adjective"
+  },
+  {
+    "id": 2410,
+    "target": "openly",
+    "known": [
+      "nyíltan"
+    ],
+    "level": "b2",
+    "pos": "adverb"
+  },
+  {
+    "id": 2411,
+    "target": "respected",
+    "known": [
+      "tisztelt",
+      "elismert"
+    ],
+    "level": "b2",
+    "pos": "adjective"
+  },
+  {
+    "id": 2412,
+    "target": "voter",
+    "known": [
+      "szavazó"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2413,
+    "target": "ally",
+    "known": [
+      "szövetséges"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2414,
+    "target": "booth",
+    "known": [
+      "fülke",
+      "bódé"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2415,
+    "target": "breakdown",
+    "known": [
+      "összeomlás",
+      "lerobbanás"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2416,
+    "target": "consensus",
+    "known": [
+      "közmegegyezés",
+      "konszenzus"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2417,
+    "target": "fatal",
+    "known": [
+      "halálos",
+      "végzetes"
+    ],
+    "level": "b2",
+    "pos": "adjective"
+  },
+  {
+    "id": 2418,
+    "target": "genuinely",
+    "known": [
+      "őszintén",
+      "valóban"
+    ],
+    "level": "b2",
+    "pos": "adverb"
+  },
+  {
+    "id": 2419,
+    "target": "innovative",
+    "known": [
+      "újító",
+      "innovatív"
+    ],
+    "level": "b2",
+    "pos": "adjective"
+  },
+  {
+    "id": 2420,
+    "target": "mighty",
+    "known": [
+      "hatalmas"
+    ],
+    "level": "b2",
+    "pos": "adjective"
+  },
+  {
+    "id": 2421,
+    "target": "rental",
+    "known": [
+      "bérlés",
+      "kölcsönzés"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2422,
+    "target": "unlimited",
+    "known": [
+      "korlátlan"
+    ],
+    "level": "b2",
+    "pos": "adjective"
+  },
+  {
+    "id": 2423,
+    "target": "influential",
+    "known": [
+      "befolyásos"
+    ],
+    "level": "b2",
+    "pos": "adjective"
+  },
+  {
+    "id": 2424,
+    "target": "invisible",
+    "known": [
+      "láthatatlan"
+    ],
+    "level": "b2",
+    "pos": "adjective"
+  },
+  {
+    "id": 2425,
+    "target": "lawsuit",
+    "known": [
+      "per"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2426,
+    "target": "leak",
+    "known": [
+      "szivárgás"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2427,
+    "target": "passionate",
+    "known": [
+      "szenvedélyes"
+    ],
+    "level": "b2",
+    "pos": "adjective"
+  },
+  {
+    "id": 2428,
+    "target": "recommendation",
+    "known": [
+      "ajánlás"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2429,
+    "target": "servant",
+    "known": [
+      "szolga"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2430,
+    "target": "smash",
+    "known": [
+      "összetörni",
+      "szétzúzni"
+    ],
+    "level": "b2",
+    "pos": "verb"
+  },
+  {
+    "id": 2431,
+    "target": "surrender",
+    "known": [
+      "megadni magát"
+    ],
+    "level": "b2",
+    "pos": "verb"
+  },
+  {
+    "id": 2432,
+    "target": "suspicious",
+    "known": [
+      "gyanús",
+      "gyanakvó"
+    ],
+    "level": "b2",
+    "pos": "adjective"
+  },
+  {
+    "id": 2433,
+    "target": "tender",
+    "known": [
+      "gyengéd",
+      "puha"
+    ],
+    "level": "b2",
+    "pos": "adjective"
+  },
+  {
+    "id": 2434,
+    "target": "thoroughly",
+    "known": [
+      "alaposan"
+    ],
+    "level": "b2",
+    "pos": "adverb"
+  },
+  {
+    "id": 2435,
+    "target": "beneficial",
+    "known": [
+      "előnyös",
+      "hasznos"
+    ],
+    "level": "b2",
+    "pos": "adjective"
+  },
+  {
+    "id": 2436,
+    "target": "bud",
+    "known": [
+      "rügy",
+      "bimbó"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2437,
+    "target": "fabric",
+    "known": [
+      "szövet",
+      "anyag"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2438,
+    "target": "fabulous",
+    "known": [
+      "mesés",
+      "csodás"
+    ],
+    "level": "b2",
+    "pos": "adjective"
+  },
+  {
+    "id": 2439,
+    "target": "gambling",
+    "known": [
+      "szerencsejáték"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2440,
+    "target": "gently",
+    "known": [
+      "gyengéden",
+      "finoman"
+    ],
+    "level": "b2",
+    "pos": "adverb"
+  },
+  {
+    "id": 2441,
+    "target": "grief",
+    "known": [
+      "gyász",
+      "bánat"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2442,
+    "target": "rebel",
+    "known": [
+      "lázadó"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2443,
+    "target": "separately",
+    "known": [
+      "külön"
+    ],
+    "level": "b2",
+    "pos": "adverb"
+  },
+  {
+    "id": 2444,
+    "target": "subtle",
+    "known": [
+      "finom",
+      "árnyalatnyi"
+    ],
+    "level": "b2",
+    "pos": "adjective"
+  },
+  {
+    "id": 2445,
+    "target": "variation",
+    "known": [
+      "változatosság",
+      "eltérés"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2446,
+    "target": "widow",
+    "known": [
+      "özvegy"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2447,
+    "target": "assess",
+    "known": [
+      "felmérni",
+      "értékelni"
+    ],
+    "level": "b2",
+    "pos": "verb"
+  },
+  {
+    "id": 2448,
+    "target": "assumption",
+    "known": [
+      "feltételezés"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2449,
+    "target": "capability",
+    "known": [
+      "képesség"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2450,
+    "target": "charming",
+    "known": [
+      "elbűvölő",
+      "bájos"
+    ],
+    "level": "b2",
+    "pos": "adjective"
+  },
+  {
+    "id": 2451,
+    "target": "drain",
+    "known": [
+      "lefolyó"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2452,
+    "target": "flame",
+    "known": [
+      "láng"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2453,
+    "target": "hint",
+    "known": [
+      "célzás",
+      "tipp"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2454,
+    "target": "nationwide",
+    "known": [
+      "országos"
+    ],
+    "level": "b2",
+    "pos": "adjective"
+  },
+  {
+    "id": 2455,
+    "target": "nomination",
+    "known": [
+      "jelölés"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2456,
+    "target": "obligation",
+    "known": [
+      "kötelezettség"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2457,
+    "target": "petty",
+    "known": [
+      "kicsinyes",
+      "jelentéktelen"
+    ],
+    "level": "b2",
+    "pos": "adjective"
+  },
+  {
+    "id": 2458,
+    "target": "rainbow",
+    "known": [
+      "szivárvány"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2459,
+    "target": "reed",
+    "known": [
+      "nád"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2460,
+    "target": "accommodation",
+    "known": [
+      "szállás"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2461,
+    "target": "assure",
+    "known": [
+      "biztosítani"
+    ],
+    "level": "b2",
+    "pos": "verb"
+  },
+  {
+    "id": 2462,
+    "target": "ballot",
+    "known": [
+      "szavazólap",
+      "szavazás"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2463,
+    "target": "cemetery",
+    "known": [
+      "temető"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2464,
+    "target": "cheat",
+    "known": [
+      "csalni",
+      "megcsalni"
+    ],
+    "level": "b2",
+    "pos": "verb"
+  },
+  {
+    "id": 2465,
+    "target": "deficit",
+    "known": [
+      "hiány"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2466,
+    "target": "independently",
+    "known": [
+      "önállóan",
+      "függetlenül"
+    ],
+    "level": "b2",
+    "pos": "adverb"
+  },
+  {
+    "id": 2467,
+    "target": "interactive",
+    "known": [
+      "interaktív"
+    ],
+    "level": "b2",
+    "pos": "adjective"
+  },
+  {
+    "id": 2468,
+    "target": "intimate",
+    "known": [
+      "bensőséges",
+      "meghitt"
+    ],
+    "level": "b2",
+    "pos": "adjective"
+  },
+  {
+    "id": 2469,
+    "target": "laundry",
+    "known": [
+      "szennyes",
+      "mosás"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2470,
+    "target": "presumably",
+    "known": [
+      "feltehetően",
+      "vélhetően"
+    ],
+    "level": "b2",
+    "pos": "adverb"
+  },
+  {
+    "id": 2471,
+    "target": "pulse",
+    "known": [
+      "pulzus"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2472,
+    "target": "temporarily",
+    "known": [
+      "átmenetileg",
+      "ideiglenesen"
+    ],
+    "level": "b2",
+    "pos": "adverb"
+  },
+  {
+    "id": 2473,
+    "target": "adequate",
+    "known": [
+      "megfelelő",
+      "elegendő"
+    ],
+    "level": "b2",
+    "pos": "adjective"
+  },
+  {
+    "id": 2474,
+    "target": "alter",
+    "known": [
+      "megváltoztatni",
+      "módosítani"
+    ],
+    "level": "b2",
+    "pos": "verb"
+  },
+  {
+    "id": 2475,
+    "target": "detect",
+    "known": [
+      "észlelni",
+      "kimutatni"
+    ],
+    "level": "b2",
+    "pos": "verb"
+  },
+  {
+    "id": 2476,
+    "target": "dip",
+    "known": [
+      "mártani",
+      "belemártani"
+    ],
+    "level": "b2",
+    "pos": "verb"
+  },
+  {
+    "id": 2477,
+    "target": "effectiveness",
+    "known": [
+      "hatékonyság"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2478,
+    "target": "exceptional",
+    "known": [
+      "kivételes"
+    ],
+    "level": "b2",
+    "pos": "adjective"
+  },
+  {
+    "id": 2479,
+    "target": "foul",
+    "known": [
+      "undorító"
+    ],
+    "level": "b2",
+    "pos": "adjective"
+  },
+  {
+    "id": 2480,
+    "target": "frankly",
+    "known": [
+      "őszintén szólva"
+    ],
+    "level": "b2",
+    "pos": "adverb"
+  },
+  {
+    "id": 2481,
+    "target": "ignorant",
+    "known": [
+      "tudatlan"
+    ],
+    "level": "b2",
+    "pos": "adjective"
+  },
+  {
+    "id": 2482,
+    "target": "mobility",
+    "known": [
+      "mozgékonyság"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2483,
+    "target": "sophisticated",
+    "known": [
+      "kifinomult"
+    ],
+    "level": "b2",
+    "pos": "adjective"
+  },
+  {
+    "id": 2484,
+    "target": "stack",
+    "known": [
+      "halom",
+      "rakás"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2485,
+    "target": "thesis",
+    "known": [
+      "szakdolgozat",
+      "tézis"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2486,
+    "target": "withdraw",
+    "known": [
+      "visszavonni",
+      "kivenni"
+    ],
+    "level": "b2",
+    "pos": "verb"
+  },
+  {
+    "id": 2487,
+    "target": "cope",
+    "known": [
+      "megbirkózni"
+    ],
+    "level": "b2",
+    "pos": "verb"
+  },
+  {
+    "id": 2488,
+    "target": "creepy",
+    "known": [
+      "hátborzongató"
+    ],
+    "level": "b2",
+    "pos": "adjective"
+  },
+  {
+    "id": 2489,
+    "target": "donate",
+    "known": [
+      "adományozni"
+    ],
+    "level": "b2",
+    "pos": "verb"
+  },
+  {
+    "id": 2490,
+    "target": "enhance",
+    "known": [
+      "javítani",
+      "fokozni"
+    ],
+    "level": "b2",
+    "pos": "verb"
+  },
+  {
+    "id": 2491,
+    "target": "ignorance",
+    "known": [
+      "tudatlanság"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2492,
+    "target": "immigrant",
+    "known": [
+      "bevándorló"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2493,
+    "target": "likewise",
+    "known": [
+      "hasonlóképpen"
+    ],
+    "level": "b2",
+    "pos": "adverb"
+  },
+  {
+    "id": 2494,
+    "target": "mathematical",
+    "known": [
+      "matematikai"
+    ],
+    "level": "b2",
+    "pos": "adjective"
+  },
+  {
+    "id": 2495,
+    "target": "recreation",
+    "known": [
+      "kikapcsolódás"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2496,
+    "target": "sketch",
+    "known": [
+      "felvázolni",
+      "vázolni"
+    ],
+    "level": "b2",
+    "pos": "verb"
+  },
+  {
+    "id": 2497,
+    "target": "analyst",
+    "known": [
+      "elemző"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2498,
+    "target": "cease",
+    "known": [
+      "megszűnni",
+      "abbahagyni"
+    ],
+    "level": "b2",
+    "pos": "verb"
+  },
+  {
+    "id": 2499,
+    "target": "elect",
+    "known": [
+      "megválasztani"
+    ],
+    "level": "b2",
+    "pos": "verb"
+  },
+  {
+    "id": 2500,
+    "target": "modest",
+    "known": [
+      "szerény"
+    ],
+    "level": "b2",
+    "pos": "adjective"
+  },
+  {
+    "id": 2501,
+    "target": "profitable",
+    "known": [
+      "nyereséges",
+      "jövedelmező"
+    ],
+    "level": "b2",
+    "pos": "adjective"
+  },
+  {
+    "id": 2502,
+    "target": "reasonably",
+    "known": [
+      "ésszerűen",
+      "meglehetősen"
+    ],
+    "level": "b2",
+    "pos": "adverb"
+  },
+  {
+    "id": 2503,
+    "target": "supplement",
+    "known": [
+      "kiegészítő"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2504,
+    "target": "trunk",
+    "known": [
+      "fatörzs",
+      "csomagtartó"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2505,
+    "target": "varied",
+    "known": [
+      "változatos"
+    ],
+    "level": "b2",
+    "pos": "adjective"
+  },
+  {
+    "id": 2506,
+    "target": "accordingly",
+    "known": [
+      "ennek megfelelően"
+    ],
+    "level": "b2",
+    "pos": "adverb"
+  },
+  {
+    "id": 2507,
+    "target": "anchor",
+    "known": [
+      "horgony"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2508,
+    "target": "arch",
+    "known": [
+      "boltív"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2509,
+    "target": "badge",
+    "known": [
+      "jelvény"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2510,
+    "target": "bizarre",
+    "known": [
+      "bizarr",
+      "különös"
+    ],
+    "level": "b2",
+    "pos": "adjective"
+  },
+  {
+    "id": 2511,
+    "target": "complexity",
+    "known": [
+      "összetettség",
+      "bonyolultság"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2512,
+    "target": "deliberately",
+    "known": [
+      "szándékosan"
+    ],
+    "level": "b2",
+    "pos": "adverb"
+  },
+  {
+    "id": 2513,
+    "target": "dignity",
+    "known": [
+      "méltóság"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2514,
+    "target": "dimension",
+    "known": [
+      "dimenzió",
+      "kiterjedés"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2515,
+    "target": "equation",
+    "known": [
+      "egyenlet"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2516,
+    "target": "extract",
+    "known": [
+      "kivonat",
+      "részlet"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2517,
+    "target": "flexibility",
+    "known": [
+      "rugalmasság"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2518,
+    "target": "goat",
+    "known": [
+      "kecske"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2519,
+    "target": "mansion",
+    "known": [
+      "kastély",
+      "kúria"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2520,
+    "target": "resignation",
+    "known": [
+      "lemondás",
+      "felmondás"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2521,
+    "target": "ritual",
+    "known": [
+      "szertartás",
+      "rituálé"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2522,
+    "target": "slam",
+    "known": [
+      "becsapni"
+    ],
+    "level": "b2",
+    "pos": "verb"
+  },
+  {
+    "id": 2523,
+    "target": "utterly",
+    "known": [
+      "teljesen"
+    ],
+    "level": "b2",
+    "pos": "adverb"
+  },
+  {
+    "id": 2524,
+    "target": "width",
+    "known": [
+      "szélesség"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2525,
+    "target": "evaluate",
+    "known": [
+      "kiértékelni",
+      "értékelni"
+    ],
+    "level": "b2",
+    "pos": "verb"
+  },
+  {
+    "id": 2526,
+    "target": "seller",
+    "known": [
+      "eladó"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2527,
+    "target": "transparent",
+    "known": [
+      "átlátszó",
+      "átlátható"
+    ],
+    "level": "b2",
+    "pos": "adjective"
+  },
+  {
+    "id": 2528,
+    "target": "wheat",
+    "known": [
+      "búza"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2529,
+    "target": "whip",
+    "known": [
+      "ostorozni",
+      "felverni"
+    ],
+    "level": "b2",
+    "pos": "verb"
+  },
+  {
+    "id": 2530,
+    "target": "wipe",
+    "known": [
+      "letörölni",
+      "törölni"
+    ],
+    "level": "b2",
+    "pos": "verb"
+  },
+  {
+    "id": 2531,
+    "target": "acute",
+    "known": [
+      "heveny",
+      "éles"
+    ],
+    "level": "b2",
+    "pos": "adjective"
+  },
+  {
+    "id": 2532,
+    "target": "considerably",
+    "known": [
+      "jelentősen",
+      "számottevően"
+    ],
+    "level": "b2",
+    "pos": "adverb"
+  },
+  {
+    "id": 2533,
+    "target": "cottage",
+    "known": [
+      "nyaraló",
+      "házikó"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2534,
+    "target": "disposal",
+    "known": [
+      "ártalmatlanítás",
+      "eltávolítás"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2535,
+    "target": "donation",
+    "known": [
+      "adomány"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2536,
+    "target": "publicity",
+    "known": [
+      "nyilvánosság",
+      "reklám"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2537,
+    "target": "vaccine",
+    "known": [
+      "oltóanyag",
+      "vakcina"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2538,
+    "target": "barn",
+    "known": [
+      "pajta",
+      "csűr"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2539,
+    "target": "cathedral",
+    "known": [
+      "székesegyház",
+      "katedrális"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2540,
+    "target": "clause",
+    "known": [
+      "záradék",
+      "mellékmondat"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2541,
+    "target": "entrepreneur",
+    "known": [
+      "vállalkozó"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2542,
+    "target": "expectation",
+    "known": [
+      "elvárás",
+      "várakozás"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2543,
+    "target": "expedition",
+    "known": [
+      "expedíció"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2544,
+    "target": "facilitate",
+    "known": [
+      "megkönnyíteni",
+      "elősegíteni"
+    ],
+    "level": "b2",
+    "pos": "verb"
+  },
+  {
+    "id": 2545,
+    "target": "infant",
+    "known": [
+      "csecsemő"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2546,
+    "target": "injection",
+    "known": [
+      "injekció"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2547,
+    "target": "insult",
+    "known": [
+      "sértés"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2548,
+    "target": "neat",
+    "known": [
+      "rendes",
+      "takaros"
+    ],
+    "level": "b2",
+    "pos": "adjective"
+  },
+  {
+    "id": 2549,
+    "target": "outbreak",
+    "known": [
+      "kitörés",
+      "járvány"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2550,
+    "target": "sneak",
+    "known": [
+      "osonni",
+      "lopakodni"
+    ],
+    "level": "b2",
+    "pos": "verb"
+  },
+  {
+    "id": 2551,
+    "target": "spark",
+    "known": [
+      "szikra"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2552,
+    "target": "colleague",
+    "known": [
+      "kolléga",
+      "munkatárs"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2553,
+    "target": "dense",
+    "known": [
+      "sűrű"
+    ],
+    "level": "b2",
+    "pos": "adjective"
+  },
+  {
+    "id": 2554,
+    "target": "desperately",
+    "known": [
+      "kétségbeesetten"
+    ],
+    "level": "b2",
+    "pos": "adverb"
+  },
+  {
+    "id": 2555,
+    "target": "financially",
+    "known": [
+      "anyagilag",
+      "pénzügyileg"
+    ],
+    "level": "b2",
+    "pos": "adverb"
+  },
+  {
+    "id": 2556,
+    "target": "furious",
+    "known": [
+      "dühös",
+      "dühöngő"
+    ],
+    "level": "b2",
+    "pos": "adjective"
+  },
+  {
+    "id": 2557,
+    "target": "jaw",
+    "known": [
+      "állkapocs"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2558,
+    "target": "lawn",
+    "known": [
+      "gyep",
+      "pázsit"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2559,
+    "target": "refugee",
+    "known": [
+      "menekült"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2560,
+    "target": "seasonal",
+    "known": [
+      "idény-",
+      "szezonális"
+    ],
+    "level": "b2",
+    "pos": "adjective"
+  },
+  {
+    "id": 2561,
+    "target": "sensible",
+    "known": [
+      "józan",
+      "értelmes"
+    ],
+    "level": "b2",
+    "pos": "adjective"
+  },
+  {
+    "id": 2562,
+    "target": "twisted",
+    "known": [
+      "kicsavart",
+      "eltorzult"
+    ],
+    "level": "b2",
+    "pos": "adjective"
+  },
+  {
+    "id": 2563,
+    "target": "berry",
+    "known": [
+      "bogyó"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2564,
+    "target": "compatible",
+    "known": [
+      "összeegyeztethető",
+      "kompatibilis"
+    ],
+    "level": "b2",
+    "pos": "adjective"
+  },
+  {
+    "id": 2565,
+    "target": "explosive",
+    "known": [
+      "robbanó"
+    ],
+    "level": "b2",
+    "pos": "adjective"
+  },
+  {
+    "id": 2566,
+    "target": "frontier",
+    "known": [
+      "határ",
+      "határvidék"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2567,
+    "target": "incentive",
+    "known": [
+      "ösztönzés",
+      "ösztönző"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2568,
+    "target": "madness",
+    "known": [
+      "őrület"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2569,
+    "target": "resign",
+    "known": [
+      "lemondani",
+      "felmondani"
+    ],
+    "level": "b2",
+    "pos": "verb"
+  },
+  {
+    "id": 2570,
+    "target": "rub",
+    "known": [
+      "dörzsölni"
+    ],
+    "level": "b2",
+    "pos": "verb"
+  },
+  {
+    "id": 2571,
+    "target": "slap",
+    "known": [
+      "pofon"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2572,
+    "target": "sweep",
+    "known": [
+      "söpörni",
+      "seperni"
+    ],
+    "level": "b2",
+    "pos": "verb"
+  },
+  {
+    "id": 2573,
+    "target": "therapist",
+    "known": [
+      "terapeuta"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2574,
+    "target": "thereafter",
+    "known": [
+      "azután",
+      "azt követően"
+    ],
+    "level": "b2",
+    "pos": "adverb"
+  },
+  {
+    "id": 2575,
+    "target": "tuition",
+    "known": [
+      "tandíj",
+      "oktatás"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2576,
+    "target": "coincidence",
+    "known": [
+      "véletlen egybeesés",
+      "véletlen"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2577,
+    "target": "conscience",
+    "known": [
+      "lelkiismeret"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2578,
+    "target": "dedication",
+    "known": [
+      "elhivatottság"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2579,
+    "target": "employ",
+    "known": [
+      "alkalmazni",
+      "foglalkoztatni"
+    ],
+    "level": "b2",
+    "pos": "verb"
+  },
+  {
+    "id": 2580,
+    "target": "enforce",
+    "known": [
+      "betartatni",
+      "érvényesíteni"
+    ],
+    "level": "b2",
+    "pos": "verb"
+  },
+  {
+    "id": 2581,
+    "target": "investor",
+    "known": [
+      "befektető"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2582,
+    "target": "oath",
+    "known": [
+      "eskü"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2583,
+    "target": "pirate",
+    "known": [
+      "kalóz"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2584,
+    "target": "revelation",
+    "known": [
+      "kinyilatkoztatás",
+      "leleplezés"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2585,
+    "target": "superb",
+    "known": [
+      "pompás",
+      "nagyszerű"
+    ],
+    "level": "b2",
+    "pos": "adjective"
+  },
+  {
+    "id": 2586,
+    "target": "tricky",
+    "known": [
+      "trükkös",
+      "ravasz"
+    ],
+    "level": "b2",
+    "pos": "adjective"
+  },
+  {
+    "id": 2587,
+    "target": "underwear",
+    "known": [
+      "fehérnemű",
+      "alsónemű"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2588,
+    "target": "waist",
+    "known": [
+      "derék"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2589,
+    "target": "wreck",
+    "known": [
+      "roncs"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2590,
+    "target": "absurd",
+    "known": [
+      "képtelen",
+      "abszurd"
+    ],
+    "level": "b2",
+    "pos": "adjective"
+  },
+  {
+    "id": 2591,
+    "target": "compassion",
+    "known": [
+      "együttérzés",
+      "könyörület"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2592,
+    "target": "dramatically",
+    "known": [
+      "drámaian"
+    ],
+    "level": "b2",
+    "pos": "adverb"
+  },
+  {
+    "id": 2593,
+    "target": "elegant",
+    "known": [
+      "elegáns"
+    ],
+    "level": "b2",
+    "pos": "adjective"
+  },
+  {
+    "id": 2594,
+    "target": "hollow",
+    "known": [
+      "üreges"
+    ],
+    "level": "b2",
+    "pos": "adjective"
+  },
+  {
+    "id": 2595,
+    "target": "messenger",
+    "known": [
+      "hírnök",
+      "hírvivő"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2596,
+    "target": "relieved",
+    "known": [
+      "megkönnyebbült"
+    ],
+    "level": "b2",
+    "pos": "adjective"
+  },
+  {
+    "id": 2597,
+    "target": "supervisor",
+    "known": [
+      "felettes",
+      "témavezető"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2598,
+    "target": "terrifying",
+    "known": [
+      "rémisztő",
+      "félelmetes"
+    ],
+    "level": "b2",
+    "pos": "adjective"
+  },
+  {
+    "id": 2599,
+    "target": "wilderness",
+    "known": [
+      "vadon"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2600,
+    "target": "risky",
+    "known": [
+      "kockázatos"
+    ],
+    "level": "b2",
+    "pos": "adjective"
+  },
+  {
+    "id": 2601,
+    "target": "squeeze",
+    "known": [
+      "megszorítani",
+      "kifacsarni"
+    ],
+    "level": "b2",
+    "pos": "verb"
+  },
+  {
+    "id": 2602,
+    "target": "supervision",
+    "known": [
+      "felügyelet"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2603,
+    "target": "threaten",
+    "known": [
+      "fenyegetni",
+      "megfenyegetni"
+    ],
+    "level": "b2",
+    "pos": "verb"
+  },
+  {
+    "id": 2604,
+    "target": "thrilled",
+    "known": [
+      "izgatottan boldog"
+    ],
+    "level": "b2",
+    "pos": "adjective"
+  },
+  {
+    "id": 2605,
+    "target": "unconscious",
+    "known": [
+      "eszméletlen",
+      "öntudatlan"
+    ],
+    "level": "b2",
+    "pos": "adjective"
+  },
+  {
+    "id": 2606,
+    "target": "virtue",
+    "known": [
+      "erény"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2607,
+    "target": "costly",
+    "known": [
+      "költséges",
+      "drága"
+    ],
+    "level": "b2",
+    "pos": "adjective"
+  },
+  {
+    "id": 2608,
+    "target": "readily",
+    "known": [
+      "készségesen",
+      "könnyen"
+    ],
+    "level": "b2",
+    "pos": "adverb"
+  },
+  {
+    "id": 2609,
+    "target": "revival",
+    "known": [
+      "újjáéledés",
+      "felélesztés"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2610,
+    "target": "sustain",
+    "known": [
+      "fenntartani"
+    ],
+    "level": "b2",
+    "pos": "verb"
+  },
+  {
+    "id": 2611,
+    "target": "triangle",
+    "known": [
+      "háromszög"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2612,
+    "target": "altitude",
+    "known": [
+      "tengerszint feletti magasság"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2613,
+    "target": "competent",
+    "known": [
+      "hozzáértő",
+      "kompetens"
+    ],
+    "level": "b2",
+    "pos": "adjective"
+  },
+  {
+    "id": 2614,
+    "target": "exceed",
+    "known": [
+      "meghaladni",
+      "túllépni"
+    ],
+    "level": "b2",
+    "pos": "verb"
+  },
+  {
+    "id": 2615,
+    "target": "fierce",
+    "known": [
+      "ádáz",
+      "heves"
+    ],
+    "level": "b2",
+    "pos": "adjective"
+  },
+  {
+    "id": 2616,
+    "target": "illustration",
+    "known": [
+      "illusztráció",
+      "ábra"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2617,
+    "target": "impose",
+    "known": [
+      "kiszabni",
+      "ráerőltetni"
+    ],
+    "level": "b2",
+    "pos": "verb"
+  },
+  {
+    "id": 2618,
+    "target": "necessity",
+    "known": [
+      "szükségesség",
+      "szükséglet"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2619,
+    "target": "observer",
+    "known": [
+      "megfigyelő"
+    ],
+    "level": "b2",
+    "pos": "noun"
+  },
+  {
+    "id": 2620,
+    "target": "optional",
+    "known": [
+      "választható",
+      "nem kötelező"
+    ],
+    "level": "b2",
+    "pos": "adjective"
+  },
+  {
+    "id": 2621,
+    "target": "trying",
+    "known": [
+      "megerőltető",
+      "fárasztó"
+    ],
+    "level": "c1",
+    "pos": "adjective"
+  },
+  {
+    "id": 2622,
+    "target": "coverage",
+    "known": [
+      "tudósítás",
+      "lefedettség"
+    ],
+    "level": "c1",
+    "pos": "noun"
+  },
+  {
+    "id": 2623,
+    "target": "debut",
+    "known": [
+      "bemutatkozás",
+      "debütálás"
+    ],
+    "level": "c1",
+    "pos": "noun"
+  },
+  {
+    "id": 2624,
+    "target": "clinical",
+    "known": [
+      "klinikai"
+    ],
+    "level": "c1",
+    "pos": "adjective"
+  },
+  {
+    "id": 2625,
+    "target": "hence",
+    "known": [
+      "ennélfogva",
+      "ezért"
+    ],
+    "level": "c1",
+    "pos": "adverb"
+  },
+  {
+    "id": 2626,
+    "target": "legacy",
+    "known": [
+      "örökség",
+      "hagyaték"
+    ],
+    "level": "c1",
+    "pos": "noun"
+  },
+  {
+    "id": 2627,
+    "target": "diversity",
+    "known": [
+      "sokféleség",
+      "sokszínűség"
+    ],
+    "level": "c1",
+    "pos": "noun"
+  },
+  {
+    "id": 2628,
+    "target": "sacrifice",
+    "known": [
+      "áldozat"
+    ],
+    "level": "c1",
+    "pos": "noun"
+  },
+  {
+    "id": 2629,
+    "target": "carrier",
+    "known": [
+      "hordozó",
+      "fuvarozó"
+    ],
+    "level": "c1",
+    "pos": "noun"
+  },
+  {
+    "id": 2630,
+    "target": "collaboration",
+    "known": [
+      "együttműködés"
+    ],
+    "level": "c1",
+    "pos": "noun"
+  },
+  {
+    "id": 2631,
+    "target": "mechanism",
+    "known": [
+      "mechanizmus",
+      "szerkezet"
+    ],
+    "level": "c1",
+    "pos": "noun"
+  },
+  {
+    "id": 2632,
+    "target": "quest",
+    "known": [
+      "keresés",
+      "küldetés"
+    ],
+    "level": "c1",
+    "pos": "noun"
+  },
+  {
+    "id": 2633,
+    "target": "isolated",
+    "known": [
+      "elszigetelt"
+    ],
+    "level": "c1",
+    "pos": "adjective"
+  },
+  {
+    "id": 2634,
+    "target": "suspension",
+    "known": [
+      "felfüggesztés"
+    ],
+    "level": "c1",
+    "pos": "noun"
+  },
+  {
+    "id": 2635,
+    "target": "dominant",
+    "known": [
+      "uralkodó",
+      "domináns"
+    ],
+    "level": "c1",
+    "pos": "adjective"
+  },
+  {
+    "id": 2636,
+    "target": "amateur",
+    "known": [
+      "műkedvelő",
+      "amatőr"
+    ],
+    "level": "c1",
+    "pos": "noun"
+  },
+  {
+    "id": 2637,
+    "target": "criteria",
+    "known": [
+      "kritériumok",
+      "feltételek"
+    ],
+    "level": "c1",
+    "pos": "noun"
+  },
+  {
+    "id": 2638,
+    "target": "scenario",
+    "known": [
+      "forgatókönyv"
+    ],
+    "level": "c1",
+    "pos": "noun"
+  },
+  {
+    "id": 2639,
+    "target": "sustainable",
+    "known": [
+      "fenntartható"
+    ],
+    "level": "c1",
+    "pos": "adjective"
+  },
+  {
+    "id": 2640,
+    "target": "bulk",
+    "known": [
+      "nagyja",
+      "zöme"
+    ],
+    "level": "c1",
+    "pos": "noun"
+  },
+  {
+    "id": 2641,
+    "target": "advisory",
+    "known": [
+      "tanácsadó"
+    ],
+    "level": "c1",
+    "pos": "adjective"
+  },
+  {
+    "id": 2642,
+    "target": "structural",
+    "known": [
+      "szerkezeti"
+    ],
+    "level": "c1",
+    "pos": "adjective"
+  },
+  {
+    "id": 2643,
+    "target": "compliance",
+    "known": [
+      "megfelelés",
+      "betartás"
+    ],
+    "level": "c1",
+    "pos": "noun"
+  },
+  {
+    "id": 2644,
+    "target": "magnetic",
+    "known": [
+      "mágneses"
+    ],
+    "level": "c1",
+    "pos": "adjective"
+  },
+  {
+    "id": 2645,
+    "target": "marvel",
+    "known": [
+      "ámulni",
+      "csodálkozni"
+    ],
+    "level": "c1",
+    "pos": "verb"
+  },
+  {
+    "id": 2646,
+    "target": "vertical",
+    "known": [
+      "függőleges"
+    ],
+    "level": "c1",
+    "pos": "adjective"
+  },
+  {
+    "id": 2647,
+    "target": "trauma",
+    "known": [
+      "trauma"
+    ],
+    "level": "c1",
+    "pos": "noun"
+  },
+  {
+    "id": 2648,
+    "target": "conviction",
+    "known": [
+      "meggyőződés",
+      "elítélés"
+    ],
+    "level": "c1",
+    "pos": "noun"
+  },
+  {
+    "id": 2649,
+    "target": "duration",
+    "known": [
+      "időtartam"
+    ],
+    "level": "c1",
+    "pos": "noun"
+  },
+  {
+    "id": 2650,
+    "target": "restoration",
+    "known": [
+      "helyreállítás",
+      "felújítás"
+    ],
+    "level": "c1",
+    "pos": "noun"
+  },
+  {
+    "id": 2651,
+    "target": "jurisdiction",
+    "known": [
+      "joghatóság",
+      "illetékesség"
+    ],
+    "level": "c1",
+    "pos": "noun"
+  },
+  {
+    "id": 2652,
+    "target": "contractor",
+    "known": [
+      "kivitelező",
+      "vállalkozó"
+    ],
+    "level": "c1",
+    "pos": "noun"
+  },
+  {
+    "id": 2653,
+    "target": "notable",
+    "known": [
+      "figyelemre méltó",
+      "nevezetes"
+    ],
+    "level": "c1",
+    "pos": "adjective"
+  },
+  {
+    "id": 2654,
+    "target": "hostile",
+    "known": [
+      "ellenséges"
+    ],
+    "level": "c1",
+    "pos": "adjective"
+  },
+  {
+    "id": 2655,
+    "target": "ethical",
+    "known": [
+      "etikus",
+      "erkölcsi"
+    ],
+    "level": "c1",
+    "pos": "adjective"
+  },
+  {
+    "id": 2656,
+    "target": "testament",
+    "known": [
+      "végrendelet",
+      "bizonyság"
+    ],
+    "level": "c1",
+    "pos": "noun"
+  },
+  {
+    "id": 2657,
+    "target": "elaborate",
+    "known": [
+      "kidolgozott",
+      "bonyolult"
+    ],
+    "level": "c1",
+    "pos": "adjective"
+  },
+  {
+    "id": 2658,
+    "target": "comply",
+    "known": [
+      "eleget tenni",
+      "betartani"
+    ],
+    "level": "c1",
+    "pos": "verb"
+  },
+  {
+    "id": 2659,
+    "target": "thereby",
+    "known": [
+      "ezáltal"
+    ],
+    "level": "c1",
+    "pos": "adverb"
+  },
+  {
+    "id": 2660,
+    "target": "sentiment",
+    "known": [
+      "érzelem",
+      "vélemény"
+    ],
+    "level": "c1",
+    "pos": "noun"
+  },
+  {
+    "id": 2661,
+    "target": "verdict",
+    "known": [
+      "ítélet",
+      "döntés"
+    ],
+    "level": "c1",
+    "pos": "noun"
+  },
+  {
+    "id": 2662,
+    "target": "peninsula",
+    "known": [
+      "félsziget"
+    ],
+    "level": "c1",
+    "pos": "noun"
+  },
+  {
+    "id": 2663,
+    "target": "aesthetic",
+    "known": [
+      "esztétikai"
+    ],
+    "level": "c1",
+    "pos": "adjective"
+  },
+  {
+    "id": 2664,
+    "target": "consultation",
+    "known": [
+      "konzultáció",
+      "megbeszélés"
+    ],
+    "level": "c1",
+    "pos": "noun"
+  },
+  {
+    "id": 2665,
+    "target": "harassment",
+    "known": [
+      "zaklatás"
+    ],
+    "level": "c1",
+    "pos": "noun"
+  },
+  {
+    "id": 2666,
+    "target": "precision",
+    "known": [
+      "pontosság",
+      "precizitás"
+    ],
+    "level": "c1",
+    "pos": "noun"
+  },
+  {
+    "id": 2667,
+    "target": "voluntary",
+    "known": [
+      "önkéntes"
+    ],
+    "level": "c1",
+    "pos": "adjective"
+  },
+  {
+    "id": 2668,
+    "target": "crude",
+    "known": [
+      "nyers",
+      "durva"
+    ],
+    "level": "c1",
+    "pos": "adjective"
+  },
+  {
+    "id": 2669,
+    "target": "fossil",
+    "known": [
+      "kövület"
+    ],
+    "level": "c1",
+    "pos": "noun"
+  },
+  {
+    "id": 2670,
+    "target": "speculation",
+    "known": [
+      "találgatás",
+      "spekuláció"
+    ],
+    "level": "c1",
+    "pos": "noun"
+  },
+  {
+    "id": 2671,
+    "target": "wicked",
+    "known": [
+      "gonosz"
+    ],
+    "level": "c1",
+    "pos": "adjective"
+  },
+  {
+    "id": 2672,
+    "target": "sequel",
+    "known": [
+      "folytatás"
+    ],
+    "level": "c1",
+    "pos": "noun"
+  },
+  {
+    "id": 2673,
+    "target": "prophet",
+    "known": [
+      "próféta"
+    ],
+    "level": "c1",
+    "pos": "noun"
+  },
+  {
+    "id": 2674,
+    "target": "portable",
+    "known": [
+      "hordozható"
+    ],
+    "level": "c1",
+    "pos": "adjective"
+  },
+  {
+    "id": 2675,
+    "target": "succession",
+    "known": [
+      "utódlás",
+      "sorozat"
+    ],
+    "level": "c1",
+    "pos": "noun"
+  },
+  {
+    "id": 2676,
+    "target": "substantially",
+    "known": [
+      "lényegesen",
+      "jelentősen"
+    ],
+    "level": "c1",
+    "pos": "adverb"
+  },
+  {
+    "id": 2677,
+    "target": "fraction",
+    "known": [
+      "törtrész",
+      "tört"
+    ],
+    "level": "c1",
+    "pos": "noun"
+  },
+  {
+    "id": 2678,
+    "target": "circulation",
+    "known": [
+      "keringés",
+      "forgalom"
+    ],
+    "level": "c1",
+    "pos": "noun"
+  },
+  {
+    "id": 2679,
+    "target": "integral",
+    "known": [
+      "szerves",
+      "elválaszthatatlan"
+    ],
+    "level": "c1",
+    "pos": "adjective"
+  },
+  {
+    "id": 2680,
+    "target": "salvation",
+    "known": [
+      "megváltás",
+      "üdvösség"
+    ],
+    "level": "c1",
+    "pos": "noun"
+  },
+  {
+    "id": 2681,
+    "target": "synthetic",
+    "known": [
+      "mesterséges",
+      "szintetikus"
+    ],
+    "level": "c1",
+    "pos": "adjective"
+  },
+  {
+    "id": 2682,
+    "target": "robust",
+    "known": [
+      "erős",
+      "masszív"
+    ],
+    "level": "c1",
+    "pos": "adjective"
+  },
+  {
+    "id": 2683,
+    "target": "swap",
+    "known": [
+      "elcserélni",
+      "cserélni"
+    ],
+    "level": "c1",
+    "pos": "verb"
+  },
+  {
+    "id": 2684,
+    "target": "profound",
+    "known": [
+      "mélyreható",
+      "mély"
+    ],
+    "level": "c1",
+    "pos": "adjective"
+  },
+  {
+    "id": 2685,
+    "target": "terrain",
+    "known": [
+      "terep"
+    ],
+    "level": "c1",
+    "pos": "noun"
+  },
+  {
+    "id": 2686,
+    "target": "descent",
+    "known": [
+      "származás",
+      "ereszkedés"
+    ],
+    "level": "c1",
+    "pos": "noun"
+  },
+  {
+    "id": 2687,
+    "target": "exterior",
+    "known": [
+      "külső"
+    ],
+    "level": "c1",
+    "pos": "noun"
+  },
+  {
+    "id": 2688,
+    "target": "likelihood",
+    "known": [
+      "valószínűség"
+    ],
+    "level": "c1",
+    "pos": "noun"
+  },
+  {
+    "id": 2689,
+    "target": "suburban",
+    "known": [
+      "kertvárosi",
+      "külvárosi"
+    ],
+    "level": "c1",
+    "pos": "adjective"
+  },
+  {
+    "id": 2690,
+    "target": "withdrawn",
+    "known": [
+      "zárkózott"
+    ],
+    "level": "c1",
+    "pos": "adjective"
+  },
+  {
+    "id": 2691,
+    "target": "juvenile",
+    "known": [
+      "fiatalkorú"
+    ],
+    "level": "c1",
+    "pos": "adjective"
+  },
+  {
+    "id": 2692,
+    "target": "immense",
+    "known": [
+      "óriási",
+      "roppant"
+    ],
+    "level": "c1",
+    "pos": "adjective"
+  },
+  {
+    "id": 2693,
+    "target": "clutch",
+    "known": [
+      "megmarkolni",
+      "szorongatni"
+    ],
+    "level": "c1",
+    "pos": "verb"
+  },
+  {
+    "id": 2694,
+    "target": "credibility",
+    "known": [
+      "hitelesség",
+      "szavahihetőség"
+    ],
+    "level": "c1",
+    "pos": "noun"
+  },
+  {
+    "id": 2695,
+    "target": "prospective",
+    "known": [
+      "leendő",
+      "várható"
+    ],
+    "level": "c1",
+    "pos": "adjective"
+  },
+  {
+    "id": 2696,
+    "target": "irony",
+    "known": [
+      "irónia"
+    ],
+    "level": "c1",
+    "pos": "noun"
+  },
+  {
+    "id": 2697,
+    "target": "fatigue",
+    "known": [
+      "fáradtság",
+      "kimerültség"
+    ],
+    "level": "c1",
+    "pos": "noun"
+  },
+  {
+    "id": 2698,
+    "target": "manipulation",
+    "known": [
+      "manipuláció"
+    ],
+    "level": "c1",
+    "pos": "noun"
+  },
+  {
+    "id": 2699,
+    "target": "obscure",
+    "known": [
+      "homályos",
+      "ismeretlen"
+    ],
+    "level": "c1",
+    "pos": "adjective"
+  },
+  {
+    "id": 2700,
+    "target": "niche",
+    "known": [
+      "piaci rés",
+      "fülke"
+    ],
+    "level": "c1",
+    "pos": "noun"
+  },
+  {
+    "id": 2701,
+    "target": "exploitation",
+    "known": [
+      "kizsákmányolás",
+      "kiaknázás"
+    ],
+    "level": "c1",
+    "pos": "noun"
+  },
+  {
+    "id": 2702,
+    "target": "atmospheric",
+    "known": [
+      "légköri",
+      "hangulatos"
+    ],
+    "level": "c1",
+    "pos": "adjective"
+  },
+  {
+    "id": 2703,
+    "target": "goose",
+    "known": [
+      "liba"
+    ],
+    "level": "c1",
+    "pos": "noun"
+  },
+  {
+    "id": 2704,
+    "target": "vicious",
+    "known": [
+      "kegyetlen",
+      "vad"
+    ],
+    "level": "c1",
+    "pos": "adjective"
+  },
+  {
+    "id": 2705,
+    "target": "inherent",
+    "known": [
+      "benne rejlő",
+      "eredendő"
+    ],
+    "level": "c1",
+    "pos": "adjective"
+  },
+  {
+    "id": 2706,
+    "target": "refreshing",
+    "known": [
+      "üdítő",
+      "frissítő"
+    ],
+    "level": "c1",
+    "pos": "adjective"
+  },
+  {
+    "id": 2707,
+    "target": "premise",
+    "known": [
+      "előfeltevés",
+      "kiindulópont"
+    ],
+    "level": "c1",
+    "pos": "noun"
+  },
+  {
+    "id": 2708,
+    "target": "predecessor",
+    "known": [
+      "előd"
+    ],
+    "level": "c1",
+    "pos": "noun"
+  },
+  {
+    "id": 2709,
+    "target": "privileged",
+    "known": [
+      "kiváltságos"
+    ],
+    "level": "c1",
+    "pos": "adjective"
+  },
+  {
+    "id": 2710,
+    "target": "retention",
+    "known": [
+      "megtartás",
+      "megőrzés"
+    ],
+    "level": "c1",
+    "pos": "noun"
+  },
+  {
+    "id": 2711,
+    "target": "injustice",
+    "known": [
+      "igazságtalanság"
+    ],
+    "level": "c1",
+    "pos": "noun"
+  },
+  {
+    "id": 2712,
+    "target": "carpenter",
+    "known": [
+      "ács",
+      "asztalos"
+    ],
+    "level": "c1",
+    "pos": "noun"
+  },
+  {
+    "id": 2713,
+    "target": "inheritance",
+    "known": [
+      "örökség"
+    ],
+    "level": "c1",
+    "pos": "noun"
+  },
+  {
+    "id": 2714,
+    "target": "faction",
+    "known": [
+      "frakció",
+      "csoportosulás"
+    ],
+    "level": "c1",
+    "pos": "noun"
+  },
+  {
+    "id": 2715,
+    "target": "strap",
+    "known": [
+      "pánt",
+      "szíj"
+    ],
+    "level": "c1",
+    "pos": "noun"
+  },
+  {
+    "id": 2716,
+    "target": "bliss",
+    "known": [
+      "boldogság",
+      "gyönyör"
+    ],
+    "level": "c1",
+    "pos": "noun"
+  },
+  {
+    "id": 2717,
+    "target": "vegetation",
+    "known": [
+      "növényzet"
+    ],
+    "level": "c1",
+    "pos": "noun"
+  },
+  {
+    "id": 2718,
+    "target": "continuity",
+    "known": [
+      "folytonosság",
+      "folyamatosság"
+    ],
+    "level": "c1",
+    "pos": "noun"
+  },
+  {
+    "id": 2719,
+    "target": "offspring",
+    "known": [
+      "utód",
+      "ivadék"
+    ],
+    "level": "c1",
+    "pos": "noun"
+  },
+  {
+    "id": 2720,
+    "target": "simplicity",
+    "known": [
+      "egyszerűség"
+    ],
+    "level": "c1",
+    "pos": "noun"
+  },
+  {
+    "id": 2721,
+    "target": "maternal",
+    "known": [
+      "anyai"
+    ],
+    "level": "c1",
+    "pos": "adjective"
+  },
+  {
+    "id": 2722,
+    "target": "credible",
+    "known": [
+      "hihető",
+      "hiteles"
+    ],
+    "level": "c1",
+    "pos": "adjective"
+  },
+  {
+    "id": 2723,
+    "target": "norms",
+    "known": [
+      "normák"
+    ],
+    "level": "c1",
+    "pos": "noun"
+  },
+  {
+    "id": 2724,
+    "target": "bypass",
+    "known": [
+      "megkerülni"
+    ],
+    "level": "c1",
+    "pos": "verb"
+  },
+  {
+    "id": 2725,
+    "target": "phenomenal",
+    "known": [
+      "rendkívüli",
+      "fenomenális"
+    ],
+    "level": "c1",
+    "pos": "adjective"
+  },
+  {
+    "id": 2726,
+    "target": "naive",
+    "known": [
+      "naiv"
+    ],
+    "level": "c1",
+    "pos": "adjective"
+  },
+  {
+    "id": 2727,
+    "target": "scrutiny",
+    "known": [
+      "alapos vizsgálat"
+    ],
+    "level": "c1",
+    "pos": "noun"
+  },
+  {
+    "id": 2728,
+    "target": "specimen",
+    "known": [
+      "példány",
+      "minta"
+    ],
+    "level": "c1",
+    "pos": "noun"
+  },
+  {
+    "id": 2729,
+    "target": "persecution",
+    "known": [
+      "üldöztetés",
+      "üldözés"
+    ],
+    "level": "c1",
+    "pos": "noun"
+  },
+  {
+    "id": 2730,
+    "target": "insecure",
+    "known": [
+      "bizonytalan"
+    ],
+    "level": "c1",
+    "pos": "adjective"
+  },
+  {
+    "id": 2731,
+    "target": "voluntarily",
+    "known": [
+      "önként"
+    ],
+    "level": "c1",
+    "pos": "adverb"
+  },
+  {
+    "id": 2732,
+    "target": "occupational",
+    "known": [
+      "foglalkozási",
+      "munkahelyi"
+    ],
+    "level": "c1",
+    "pos": "adjective"
+  },
+  {
+    "id": 2733,
+    "target": "spontaneous",
+    "known": [
+      "spontán",
+      "ösztönös"
+    ],
+    "level": "c1",
+    "pos": "adjective"
+  },
+  {
+    "id": 2734,
+    "target": "marginal",
+    "known": [
+      "csekély",
+      "peremre szorult"
+    ],
+    "level": "c1",
+    "pos": "adjective"
+  },
+  {
+    "id": 2735,
+    "target": "psychiatrist",
+    "known": [
+      "pszichiáter"
+    ],
+    "level": "c1",
+    "pos": "noun"
+  },
+  {
+    "id": 2736,
+    "target": "meaningless",
+    "known": [
+      "értelmetlen"
+    ],
+    "level": "c1",
+    "pos": "adjective"
+  },
+  {
+    "id": 2737,
+    "target": "domination",
+    "known": [
+      "uralom",
+      "uralkodás"
+    ],
+    "level": "c1",
+    "pos": "noun"
+  },
+  {
+    "id": 2738,
+    "target": "apprentice",
+    "known": [
+      "inas",
+      "tanonc"
+    ],
+    "level": "c1",
+    "pos": "noun"
+  },
+  {
+    "id": 2739,
+    "target": "purity",
+    "known": [
+      "tisztaság"
+    ],
+    "level": "c1",
+    "pos": "noun"
+  },
+  {
+    "id": 2740,
+    "target": "preach",
+    "known": [
+      "prédikálni"
+    ],
+    "level": "c1",
+    "pos": "verb"
+  },
+  {
+    "id": 2741,
+    "target": "durable",
+    "known": [
+      "tartós"
+    ],
+    "level": "c1",
+    "pos": "adjective"
+  },
+  {
+    "id": 2742,
+    "target": "mutually",
+    "known": [
+      "kölcsönösen"
+    ],
+    "level": "c1",
+    "pos": "adverb"
+  },
+  {
+    "id": 2743,
+    "target": "staple",
+    "known": [
+      "alapélelmiszer",
+      "tűzőkapocs"
+    ],
+    "level": "c1",
+    "pos": "noun"
+  },
+  {
+    "id": 2744,
+    "target": "protagonist",
+    "known": [
+      "főszereplő"
+    ],
+    "level": "c1",
+    "pos": "noun"
+  },
+  {
+    "id": 2745,
+    "target": "cite",
+    "known": [
+      "idézni",
+      "hivatkozni"
+    ],
+    "level": "c1",
+    "pos": "verb"
+  },
+  {
+    "id": 2746,
+    "target": "snail",
+    "known": [
+      "csiga"
+    ],
+    "level": "c1",
+    "pos": "noun"
+  },
+  {
+    "id": 2747,
+    "target": "muscular",
+    "known": [
+      "izmos"
+    ],
+    "level": "c1",
+    "pos": "adjective"
+  },
+  {
+    "id": 2748,
+    "target": "demise",
+    "known": [
+      "bukás",
+      "elhalálozás"
+    ],
+    "level": "c1",
+    "pos": "noun"
+  },
+  {
+    "id": 2749,
+    "target": "versatile",
+    "known": [
+      "sokoldalú"
+    ],
+    "level": "c1",
+    "pos": "adjective"
+  },
+  {
+    "id": 2750,
+    "target": "ruthless",
+    "known": [
+      "könyörtelen"
+    ],
+    "level": "c1",
+    "pos": "adjective"
+  },
+  {
+    "id": 2751,
+    "target": "indefinitely",
+    "known": [
+      "határozatlan ideig"
+    ],
+    "level": "c1",
+    "pos": "adverb"
+  },
+  {
+    "id": 2752,
+    "target": "posture",
+    "known": [
+      "testtartás"
+    ],
+    "level": "c1",
+    "pos": "noun"
+  },
+  {
+    "id": 2753,
+    "target": "salvage",
+    "known": [
+      "megmenteni"
+    ],
+    "level": "c1",
+    "pos": "verb"
+  },
+  {
+    "id": 2754,
+    "target": "hypocrisy",
+    "known": [
+      "képmutatás"
+    ],
+    "level": "c1",
+    "pos": "noun"
+  },
+  {
+    "id": 2755,
+    "target": "accustomed",
+    "known": [
+      "hozzászokott"
+    ],
+    "level": "c1",
+    "pos": "adjective"
+  },
+  {
+    "id": 2756,
+    "target": "plausible",
+    "known": [
+      "hihető",
+      "elfogadható"
+    ],
+    "level": "c1",
+    "pos": "adjective"
+  },
+  {
+    "id": 2757,
+    "target": "mythology",
+    "known": [
+      "mitológia"
+    ],
+    "level": "c1",
+    "pos": "noun"
+  },
+  {
+    "id": 2758,
+    "target": "assertion",
+    "known": [
+      "állítás",
+      "kijelentés"
+    ],
+    "level": "c1",
+    "pos": "noun"
+  },
+  {
+    "id": 2759,
+    "target": "align",
+    "known": [
+      "összehangolni",
+      "egy vonalba állítani"
+    ],
+    "level": "c1",
+    "pos": "verb"
+  },
+  {
+    "id": 2760,
+    "target": "portray",
+    "known": [
+      "ábrázolni",
+      "megformálni"
+    ],
+    "level": "c1",
+    "pos": "verb"
+  },
+  {
+    "id": 2761,
+    "target": "comprise",
+    "known": [
+      "magában foglalni"
+    ],
+    "level": "c1",
+    "pos": "verb"
+  },
+  {
+    "id": 2762,
+    "target": "beforehand",
+    "known": [
+      "előzőleg",
+      "előre"
+    ],
+    "level": "c1",
+    "pos": "adverb"
+  },
+  {
+    "id": 2763,
+    "target": "peasant",
+    "known": [
+      "paraszt"
+    ],
+    "level": "c1",
+    "pos": "noun"
+  },
+  {
+    "id": 2764,
+    "target": "sarcasm",
+    "known": [
+      "gúny",
+      "szarkazmus"
+    ],
+    "level": "c1",
+    "pos": "noun"
+  },
+  {
+    "id": 2765,
+    "target": "demolition",
+    "known": [
+      "bontás",
+      "lebontás"
+    ],
+    "level": "c1",
+    "pos": "noun"
+  },
+  {
+    "id": 2766,
+    "target": "pigeon",
+    "known": [
+      "galamb"
+    ],
+    "level": "c1",
+    "pos": "noun"
+  },
+  {
+    "id": 2767,
+    "target": "hostility",
+    "known": [
+      "ellenségesség"
+    ],
+    "level": "c1",
+    "pos": "noun"
+  },
+  {
+    "id": 2768,
+    "target": "tailor",
+    "known": [
+      "szabó"
+    ],
+    "level": "c1",
+    "pos": "noun"
+  },
+  {
+    "id": 2769,
+    "target": "cavity",
+    "known": [
+      "üreg",
+      "lyuk"
+    ],
+    "level": "c1",
+    "pos": "noun"
+  },
+  {
+    "id": 2770,
+    "target": "isolate",
+    "known": [
+      "elkülöníteni",
+      "elszigetelni"
+    ],
+    "level": "c1",
+    "pos": "verb"
+  },
+  {
+    "id": 2771,
+    "target": "climax",
+    "known": [
+      "tetőpont",
+      "csúcspont"
+    ],
+    "level": "c1",
+    "pos": "noun"
+  },
+  {
+    "id": 2772,
+    "target": "sarcastic",
+    "known": [
+      "gúnyos",
+      "szarkasztikus"
+    ],
+    "level": "c1",
+    "pos": "adjective"
+  },
+  {
+    "id": 2773,
+    "target": "degradation",
+    "known": [
+      "leromlás",
+      "lealacsonyítás"
+    ],
+    "level": "c1",
+    "pos": "noun"
+  },
+  {
+    "id": 2774,
+    "target": "prolific",
+    "known": [
+      "termékeny"
+    ],
+    "level": "c1",
+    "pos": "adjective"
+  },
+  {
+    "id": 2775,
+    "target": "ventilation",
+    "known": [
+      "szellőzés"
+    ],
+    "level": "c1",
+    "pos": "noun"
+  },
+  {
+    "id": 2776,
+    "target": "adjustable",
+    "known": [
+      "állítható"
+    ],
+    "level": "c1",
+    "pos": "adjective"
+  },
+  {
+    "id": 2777,
+    "target": "inherently",
+    "known": [
+      "eredendően"
+    ],
+    "level": "c1",
+    "pos": "adverb"
+  },
+  {
+    "id": 2778,
+    "target": "plumbing",
+    "known": [
+      "vízvezeték-szerelés"
+    ],
+    "level": "c1",
+    "pos": "noun"
+  },
+  {
+    "id": 2779,
+    "target": "conditional",
+    "known": [
+      "feltételes"
+    ],
+    "level": "c1",
+    "pos": "adjective"
+  },
+  {
+    "id": 2780,
+    "target": "cynical",
+    "known": [
+      "cinikus"
+    ],
+    "level": "c1",
+    "pos": "adjective"
+  },
+  {
+    "id": 2781,
+    "target": "eccentric",
+    "known": [
+      "különc"
+    ],
+    "level": "c1",
+    "pos": "adjective"
+  },
+  {
+    "id": 2782,
+    "target": "rotate",
+    "known": [
+      "forogni",
+      "forgatni"
+    ],
+    "level": "c1",
+    "pos": "verb"
+  },
+  {
+    "id": 2783,
+    "target": "resilience",
+    "known": [
+      "ellenálló képesség"
+    ],
+    "level": "c1",
+    "pos": "noun"
+  },
+  {
+    "id": 2784,
+    "target": "cloak",
+    "known": [
+      "köpeny"
+    ],
+    "level": "c1",
+    "pos": "noun"
+  },
+  {
+    "id": 2785,
+    "target": "wary",
+    "known": [
+      "óvatos",
+      "bizalmatlan"
+    ],
+    "level": "c1",
+    "pos": "adjective"
+  },
+  {
+    "id": 2786,
+    "target": "victorious",
+    "known": [
+      "győztes"
+    ],
+    "level": "c1",
+    "pos": "adjective"
+  },
+  {
+    "id": 2787,
+    "target": "immensely",
+    "known": [
+      "rendkívül",
+      "roppantul"
+    ],
+    "level": "c1",
+    "pos": "adverb"
+  },
+  {
+    "id": 2788,
+    "target": "intuitive",
+    "known": [
+      "ösztönös",
+      "intuitív"
+    ],
+    "level": "c1",
+    "pos": "adjective"
+  },
+  {
+    "id": 2789,
+    "target": "orchard",
+    "known": [
+      "gyümölcsös"
+    ],
+    "level": "c1",
+    "pos": "noun"
+  },
+  {
+    "id": 2790,
+    "target": "craving",
+    "known": [
+      "sóvárgás"
+    ],
+    "level": "c1",
+    "pos": "noun"
+  },
+  {
+    "id": 2791,
+    "target": "superficial",
+    "known": [
+      "felületes",
+      "felszínes"
+    ],
+    "level": "c1",
+    "pos": "adjective"
+  },
+  {
+    "id": 2792,
+    "target": "convict",
+    "known": [
+      "elítélni",
+      "bűnösnek nyilvánítani"
+    ],
+    "level": "c1",
+    "pos": "verb"
+  },
+  {
+    "id": 2793,
+    "target": "complementary",
+    "known": [
+      "kiegészítő"
+    ],
+    "level": "c1",
+    "pos": "adjective"
+  },
+  {
+    "id": 2794,
+    "target": "detrimental",
+    "known": [
+      "káros",
+      "ártalmas"
+    ],
+    "level": "c1",
+    "pos": "adjective"
+  },
+  {
+    "id": 2795,
+    "target": "portrayal",
+    "known": [
+      "ábrázolás"
+    ],
+    "level": "c1",
+    "pos": "noun"
+  },
+  {
+    "id": 2796,
+    "target": "expire",
+    "known": [
+      "lejárni"
+    ],
+    "level": "c1",
+    "pos": "verb"
+  },
+  {
+    "id": 2797,
+    "target": "intuition",
+    "known": [
+      "megérzés",
+      "intuíció"
+    ],
+    "level": "c1",
+    "pos": "noun"
+  },
+  {
+    "id": 2798,
+    "target": "conform",
+    "known": [
+      "alkalmazkodni",
+      "igazodni"
+    ],
+    "level": "c1",
+    "pos": "verb"
+  },
+  {
+    "id": 2799,
+    "target": "plaster",
+    "known": [
+      "vakolat",
+      "ragtapasz"
+    ],
+    "level": "c1",
+    "pos": "noun"
+  },
+  {
+    "id": 2800,
+    "target": "knowledgeable",
+    "known": [
+      "tájékozott",
+      "hozzáértő"
+    ],
+    "level": "c1",
+    "pos": "adjective"
+  },
+  {
+    "id": 2801,
+    "target": "customary",
+    "known": [
+      "szokásos"
+    ],
+    "level": "c1",
+    "pos": "adjective"
+  },
+  {
+    "id": 2802,
+    "target": "heroine",
+    "known": [
+      "hősnő"
+    ],
+    "level": "c1",
+    "pos": "noun"
+  },
+  {
+    "id": 2803,
+    "target": "sentimental",
+    "known": [
+      "érzelgős",
+      "szentimentális"
+    ],
+    "level": "c1",
+    "pos": "adjective"
+  },
+  {
+    "id": 2804,
+    "target": "reap",
+    "known": [
+      "learatni",
+      "aratni"
+    ],
+    "level": "c1",
+    "pos": "verb"
+  },
+  {
+    "id": 2805,
+    "target": "recess",
+    "known": [
+      "szünet",
+      "mélyedés"
+    ],
+    "level": "c1",
+    "pos": "noun"
+  },
+  {
+    "id": 2806,
+    "target": "numb",
+    "known": [
+      "zsibbadt"
+    ],
+    "level": "c1",
+    "pos": "adjective"
+  },
+  {
+    "id": 2807,
+    "target": "quirky",
+    "known": [
+      "hóbortos"
+    ],
+    "level": "c1",
+    "pos": "adjective"
+  },
+  {
+    "id": 2808,
+    "target": "alleviate",
+    "known": [
+      "enyhíteni"
+    ],
+    "level": "c1",
+    "pos": "verb"
+  },
+  {
+    "id": 2809,
+    "target": "turmoil",
+    "known": [
+      "zűrzavar",
+      "felfordulás"
+    ],
+    "level": "c1",
+    "pos": "noun"
+  },
+  {
+    "id": 2810,
+    "target": "collaborate",
+    "known": [
+      "együttműködni"
+    ],
+    "level": "c1",
+    "pos": "verb"
+  },
+  {
+    "id": 2811,
+    "target": "parasite",
+    "known": [
+      "élősködő",
+      "parazita"
+    ],
+    "level": "c1",
+    "pos": "noun"
+  },
+  {
+    "id": 2812,
+    "target": "profoundly",
+    "known": [
+      "mélységesen"
+    ],
+    "level": "c1",
+    "pos": "adverb"
+  },
+  {
+    "id": 2813,
+    "target": "oversee",
+    "known": [
+      "felügyelni"
+    ],
+    "level": "c1",
+    "pos": "verb"
+  },
+  {
+    "id": 2814,
+    "target": "benign",
+    "known": [
+      "jóindulatú"
+    ],
+    "level": "c1",
+    "pos": "adjective"
+  },
+  {
+    "id": 2815,
+    "target": "avid",
+    "known": [
+      "szenvedélyes",
+      "lelkes"
+    ],
+    "level": "c1",
+    "pos": "adjective"
+  },
+  {
+    "id": 2816,
+    "target": "tedious",
+    "known": [
+      "unalmas",
+      "fárasztó"
+    ],
+    "level": "c1",
+    "pos": "adjective"
+  },
+  {
+    "id": 2817,
+    "target": "provoke",
+    "known": [
+      "kiváltani",
+      "provokálni"
+    ],
+    "level": "c1",
+    "pos": "verb"
+  },
+  {
+    "id": 2818,
+    "target": "chilly",
+    "known": [
+      "hűvös"
+    ],
+    "level": "c1",
+    "pos": "adjective"
+  },
+  {
+    "id": 2819,
+    "target": "bribe",
+    "known": [
+      "megvesztegetni"
+    ],
+    "level": "c1",
+    "pos": "verb"
+  },
+  {
+    "id": 2820,
+    "target": "staggering",
+    "known": [
+      "megdöbbentő"
+    ],
+    "level": "c1",
+    "pos": "adjective"
+  },
+  {
+    "id": 2821,
+    "target": "resilient",
+    "known": [
+      "ellenálló",
+      "szívós"
+    ],
+    "level": "c1",
+    "pos": "adjective"
+  },
+  {
+    "id": 2822,
+    "target": "adjoining",
+    "known": [
+      "szomszédos"
+    ],
+    "level": "c1",
+    "pos": "adjective"
+  },
+  {
+    "id": 2823,
+    "target": "lapse",
+    "known": [
+      "kihagyás",
+      "mulasztás"
+    ],
+    "level": "c1",
+    "pos": "noun"
+  },
+  {
+    "id": 2824,
+    "target": "intellect",
+    "known": [
+      "értelem",
+      "ész"
+    ],
+    "level": "c1",
+    "pos": "noun"
+  },
+  {
+    "id": 2825,
+    "target": "plunge",
+    "known": [
+      "zuhanni",
+      "belevetni magát"
+    ],
+    "level": "c1",
+    "pos": "verb"
+  },
+  {
+    "id": 2826,
+    "target": "remorse",
+    "known": [
+      "bűntudat",
+      "megbánás"
+    ],
+    "level": "c1",
+    "pos": "noun"
+  },
+  {
+    "id": 2827,
+    "target": "speculate",
+    "known": [
+      "találgatni",
+      "spekulálni"
+    ],
+    "level": "c1",
+    "pos": "verb"
+  },
+  {
+    "id": 2828,
+    "target": "crave",
+    "known": [
+      "sóvárogni",
+      "áhítozni"
+    ],
+    "level": "c1",
+    "pos": "verb"
+  },
+  {
+    "id": 2829,
+    "target": "apprenticeship",
+    "known": [
+      "tanoncidő",
+      "gyakornokság"
+    ],
+    "level": "c1",
+    "pos": "noun"
+  },
+  {
+    "id": 2830,
+    "target": "elusive",
+    "known": [
+      "nehezen megfogható"
+    ],
+    "level": "c1",
+    "pos": "adjective"
+  },
+  {
+    "id": 2831,
+    "target": "suffice",
+    "known": [
+      "elegendőnek lenni"
+    ],
+    "level": "c1",
+    "pos": "verb"
+  },
+  {
+    "id": 2832,
+    "target": "confinement",
+    "known": [
+      "bezártság",
+      "elzárás"
+    ],
+    "level": "c1",
+    "pos": "noun"
+  },
+  {
+    "id": 2833,
+    "target": "appalling",
+    "known": [
+      "megdöbbentő",
+      "borzalmas"
+    ],
+    "level": "c1",
+    "pos": "adjective"
+  },
+  {
+    "id": 2834,
+    "target": "reluctantly",
+    "known": [
+      "vonakodva",
+      "kelletlenül"
+    ],
+    "level": "c1",
+    "pos": "adverb"
+  },
+  {
+    "id": 2835,
+    "target": "gadget",
+    "known": [
+      "kütyü"
+    ],
+    "level": "c1",
+    "pos": "noun"
+  },
+  {
+    "id": 2836,
+    "target": "depiction",
+    "known": [
+      "ábrázolás"
+    ],
+    "level": "c1",
+    "pos": "noun"
+  },
+  {
+    "id": 2837,
+    "target": "candid",
+    "known": [
+      "őszinte",
+      "nyílt"
+    ],
+    "level": "c1",
+    "pos": "adjective"
+  },
+  {
+    "id": 2838,
+    "target": "pinnacle",
+    "known": [
+      "csúcspont",
+      "csúcs"
+    ],
+    "level": "c1",
+    "pos": "noun"
+  },
+  {
+    "id": 2839,
+    "target": "insensitive",
+    "known": [
+      "érzéketlen"
+    ],
+    "level": "c1",
+    "pos": "adjective"
+  },
+  {
+    "id": 2840,
+    "target": "subordinate",
+    "known": [
+      "beosztott"
+    ],
+    "level": "c1",
+    "pos": "noun"
+  },
+  {
+    "id": 2841,
+    "target": "provocative",
+    "known": [
+      "kihívó",
+      "provokatív"
+    ],
+    "level": "c1",
+    "pos": "adjective"
+  },
+  {
+    "id": 2842,
+    "target": "outset",
+    "known": [
+      "kezdet"
+    ],
+    "level": "c1",
+    "pos": "noun"
+  },
+  {
+    "id": 2843,
+    "target": "deprivation",
+    "known": [
+      "nélkülözés",
+      "megfosztás"
+    ],
+    "level": "c1",
+    "pos": "noun"
+  },
+  {
+    "id": 2844,
+    "target": "antiquity",
+    "known": [
+      "ókor"
+    ],
+    "level": "c1",
+    "pos": "noun"
+  },
+  {
+    "id": 2845,
+    "target": "unconventional",
+    "known": [
+      "szokatlan",
+      "rendhagyó"
+    ],
+    "level": "c1",
+    "pos": "adjective"
+  },
+  {
+    "id": 2846,
+    "target": "insightful",
+    "known": [
+      "éleslátó"
+    ],
+    "level": "c1",
+    "pos": "adjective"
+  },
+  {
+    "id": 2847,
+    "target": "depict",
+    "known": [
+      "ábrázolni"
+    ],
+    "level": "c1",
+    "pos": "verb"
+  },
+  {
+    "id": 2848,
+    "target": "indefinite",
+    "known": [
+      "határozatlan"
+    ],
+    "level": "c1",
+    "pos": "adjective"
+  },
+  {
+    "id": 2849,
+    "target": "vitality",
+    "known": [
+      "életerő"
+    ],
+    "level": "c1",
+    "pos": "noun"
+  },
+  {
+    "id": 2850,
+    "target": "bouquet",
+    "known": [
+      "csokor"
+    ],
+    "level": "c1",
+    "pos": "noun"
+  },
+  {
+    "id": 2851,
+    "target": "spacious",
+    "known": [
+      "tágas"
+    ],
+    "level": "c1",
+    "pos": "adjective"
+  },
+  {
+    "id": 2852,
+    "target": "battered",
+    "known": [
+      "ütött-kopott",
+      "megtépázott"
+    ],
+    "level": "c1",
+    "pos": "adjective"
+  },
+  {
+    "id": 2853,
+    "target": "bribery",
+    "known": [
+      "vesztegetés"
+    ],
+    "level": "c1",
+    "pos": "noun"
+  },
+  {
+    "id": 2854,
+    "target": "recharge",
+    "known": [
+      "újratölteni",
+      "feltölteni"
+    ],
+    "level": "c1",
+    "pos": "verb"
+  },
+  {
+    "id": 2855,
+    "target": "startling",
+    "known": [
+      "meghökkentő"
+    ],
+    "level": "c1",
+    "pos": "adjective"
+  },
+  {
+    "id": 2856,
+    "target": "daunting",
+    "known": [
+      "ijesztő",
+      "elrettentő"
+    ],
+    "level": "c1",
+    "pos": "adjective"
+  },
+  {
+    "id": 2857,
+    "target": "hypocrite",
+    "known": [
+      "képmutató"
+    ],
+    "level": "c1",
+    "pos": "noun"
+  },
+  {
+    "id": 2858,
+    "target": "embark",
+    "known": [
+      "belefogni",
+      "hajóra szállni"
+    ],
+    "level": "c1",
+    "pos": "verb"
+  },
+  {
+    "id": 2859,
+    "target": "stamina",
+    "known": [
+      "állóképesség"
+    ],
+    "level": "c1",
+    "pos": "noun"
+  },
+  {
+    "id": 2860,
+    "target": "negligible",
+    "known": [
+      "elhanyagolható"
+    ],
+    "level": "c1",
+    "pos": "adjective"
+  },
+  {
+    "id": 2861,
+    "target": "resent",
+    "known": [
+      "neheztelni"
+    ],
+    "level": "c1",
+    "pos": "verb"
+  },
+  {
+    "id": 2862,
+    "target": "elevate",
+    "known": [
+      "felemelni",
+      "emelni"
+    ],
+    "level": "c1",
+    "pos": "verb"
+  },
+  {
+    "id": 2863,
+    "target": "antics",
+    "known": [
+      "bohóckodás"
+    ],
+    "level": "c1",
+    "pos": "noun"
+  },
+  {
+    "id": 2864,
+    "target": "discard",
+    "known": [
+      "eldobni",
+      "kidobni"
+    ],
+    "level": "c1",
+    "pos": "verb"
+  },
+  {
+    "id": 2865,
+    "target": "conserve",
+    "known": [
+      "megőrizni",
+      "takarékoskodni"
+    ],
+    "level": "c1",
+    "pos": "verb"
+  },
+  {
+    "id": 2866,
+    "target": "exert",
+    "known": [
+      "kifejteni",
+      "gyakorolni"
+    ],
+    "level": "c1",
+    "pos": "verb"
+  },
+  {
+    "id": 2867,
+    "target": "torment",
+    "known": [
+      "gyötörni",
+      "kínozni"
+    ],
+    "level": "c1",
+    "pos": "verb"
+  },
+  {
+    "id": 2868,
+    "target": "pertinent",
+    "known": [
+      "tárgyhoz tartozó",
+      "idevágó"
+    ],
+    "level": "c1",
+    "pos": "adjective"
+  },
+  {
+    "id": 2869,
+    "target": "rarity",
+    "known": [
+      "ritkaság"
+    ],
+    "level": "c1",
+    "pos": "noun"
+  },
+  {
+    "id": 2870,
+    "target": "temperament",
+    "known": [
+      "vérmérséklet",
+      "temperamentum"
+    ],
+    "level": "c1",
+    "pos": "noun"
+  },
+  {
+    "id": 2871,
+    "target": "appliance",
+    "known": [
+      "háztartási gép",
+      "készülék"
+    ],
+    "level": "c1",
+    "pos": "noun"
+  },
+  {
+    "id": 2872,
+    "target": "fiercely",
+    "known": [
+      "hevesen",
+      "ádázul"
+    ],
+    "level": "c1",
+    "pos": "adverb"
+  },
+  {
+    "id": 2873,
+    "target": "impoverished",
+    "known": [
+      "elszegényedett"
+    ],
+    "level": "c1",
+    "pos": "adjective"
+  },
+  {
+    "id": 2874,
+    "target": "degrading",
+    "known": [
+      "megalázó"
+    ],
+    "level": "c1",
+    "pos": "adjective"
+  },
+  {
+    "id": 2875,
+    "target": "ingenious",
+    "known": [
+      "leleményes",
+      "ötletes"
+    ],
+    "level": "c1",
+    "pos": "adjective"
+  },
+  {
+    "id": 2876,
+    "target": "complimentary",
+    "known": [
+      "ingyenes",
+      "elismerő"
+    ],
+    "level": "c1",
+    "pos": "adjective"
+  },
+  {
+    "id": 2877,
+    "target": "loom",
+    "known": [
+      "fenyegetően közeledni"
+    ],
+    "level": "c1",
+    "pos": "verb"
+  },
+  {
+    "id": 2878,
+    "target": "ludicrous",
+    "known": [
+      "nevetséges"
+    ],
+    "level": "c1",
+    "pos": "adjective"
+  },
+  {
+    "id": 2879,
+    "target": "radiator",
+    "known": [
+      "fűtőtest",
+      "radiátor"
+    ],
+    "level": "c1",
+    "pos": "noun"
+  },
+  {
+    "id": 2880,
+    "target": "disdain",
+    "known": [
+      "megvetés",
+      "lenézés"
+    ],
+    "level": "c1",
+    "pos": "noun"
+  },
+  {
+    "id": 2881,
+    "target": "advantageous",
+    "known": [
+      "előnyös"
+    ],
+    "level": "c1",
+    "pos": "adjective"
+  },
+  {
+    "id": 2882,
+    "target": "negligent",
+    "known": [
+      "gondatlan",
+      "hanyag"
+    ],
+    "level": "c1",
+    "pos": "adjective"
+  },
+  {
+    "id": 2883,
+    "target": "forfeit",
+    "known": [
+      "elveszíteni",
+      "elveszteni"
+    ],
+    "level": "c1",
+    "pos": "verb"
+  },
+  {
+    "id": 2884,
+    "target": "versatility",
+    "known": [
+      "sokoldalúság"
+    ],
+    "level": "c1",
+    "pos": "noun"
+  },
+  {
+    "id": 2885,
+    "target": "smug",
+    "known": [
+      "önelégült"
+    ],
+    "level": "c1",
+    "pos": "adjective"
+  },
+  {
+    "id": 2886,
+    "target": "reassure",
+    "known": [
+      "megnyugtatni"
+    ],
+    "level": "c1",
+    "pos": "verb"
+  },
+  {
+    "id": 2887,
+    "target": "bulky",
+    "known": [
+      "terjedelmes",
+      "nagy méretű"
+    ],
+    "level": "c1",
+    "pos": "adjective"
+  },
+  {
+    "id": 2888,
+    "target": "extortion",
+    "known": [
+      "zsarolás"
+    ],
+    "level": "c1",
+    "pos": "noun"
+  },
+  {
+    "id": 2889,
+    "target": "readable",
+    "known": [
+      "olvasmányos",
+      "olvasható"
+    ],
+    "level": "c1",
+    "pos": "adjective"
+  },
+  {
+    "id": 2890,
+    "target": "crumble",
+    "known": [
+      "szétmorzsolódni",
+      "omladozni"
+    ],
+    "level": "c1",
+    "pos": "verb"
+  },
+  {
+    "id": 2891,
+    "target": "adversary",
+    "known": [
+      "ellenfél",
+      "ellenség"
+    ],
+    "level": "c1",
+    "pos": "noun"
+  },
+  {
+    "id": 2892,
+    "target": "physique",
+    "known": [
+      "testalkat"
+    ],
+    "level": "c1",
+    "pos": "noun"
+  },
+  {
+    "id": 2893,
+    "target": "unsettling",
+    "known": [
+      "nyugtalanító"
+    ],
+    "level": "c1",
+    "pos": "adjective"
+  },
+  {
+    "id": 2894,
+    "target": "constraint",
+    "known": [
+      "korlátozás",
+      "megkötés"
+    ],
+    "level": "c1",
+    "pos": "noun"
+  },
+  {
+    "id": 2895,
+    "target": "compel",
+    "known": [
+      "kényszeríteni",
+      "rákényszeríteni"
+    ],
+    "level": "c1",
+    "pos": "verb"
+  },
+  {
+    "id": 2896,
+    "target": "harass",
+    "known": [
+      "zaklatni"
+    ],
+    "level": "c1",
+    "pos": "verb"
+  },
+  {
+    "id": 2897,
+    "target": "degrade",
+    "known": [
+      "lealacsonyítani",
+      "lebomlani"
+    ],
+    "level": "c1",
+    "pos": "verb"
+  },
+  {
+    "id": 2898,
+    "target": "evoke",
+    "known": [
+      "felidézni"
+    ],
+    "level": "c1",
+    "pos": "verb"
+  },
+  {
+    "id": 2899,
+    "target": "flatter",
+    "known": [
+      "hízelegni"
+    ],
+    "level": "c1",
+    "pos": "verb"
+  },
+  {
+    "id": 2900,
+    "target": "reassurance",
+    "known": [
+      "megnyugtatás"
+    ],
+    "level": "c1",
+    "pos": "noun"
+  },
+  {
+    "id": 2901,
+    "target": "latent",
+    "known": [
+      "lappangó",
+      "rejtett"
+    ],
+    "level": "c1",
+    "pos": "adjective"
+  },
+  {
+    "id": 2902,
+    "target": "gruesome",
+    "known": [
+      "hátborzongató",
+      "iszonyatos"
+    ],
+    "level": "c1",
+    "pos": "adjective"
+  },
+  {
+    "id": 2903,
+    "target": "invoice",
+    "known": [
+      "számla"
+    ],
+    "level": "c1",
+    "pos": "noun"
+  },
+  {
+    "id": 2904,
+    "target": "midwife",
+    "known": [
+      "szülésznő",
+      "bába"
+    ],
+    "level": "c1",
+    "pos": "noun"
+  },
+  {
+    "id": 2905,
+    "target": "abound",
+    "known": [
+      "bővelkedni",
+      "hemzsegni"
+    ],
+    "level": "c1",
+    "pos": "verb"
+  },
+  {
+    "id": 2906,
+    "target": "dismal",
+    "known": [
+      "lehangoló",
+      "siralmas"
+    ],
+    "level": "c1",
+    "pos": "adjective"
+  },
+  {
+    "id": 2907,
+    "target": "detriment",
+    "known": [
+      "kár",
+      "hátrány"
+    ],
+    "level": "c1",
+    "pos": "noun"
+  },
+  {
+    "id": 2908,
+    "target": "paternal",
+    "known": [
+      "apai"
+    ],
+    "level": "c1",
+    "pos": "adjective"
+  },
+  {
+    "id": 2909,
+    "target": "timid",
+    "known": [
+      "félénk",
+      "bátortalan"
+    ],
+    "level": "c1",
+    "pos": "adjective"
+  },
+  {
+    "id": 2910,
+    "target": "commend",
+    "known": [
+      "megdicsérni"
+    ],
+    "level": "c1",
+    "pos": "verb"
+  },
+  {
+    "id": 2911,
+    "target": "hedgehog",
+    "known": [
+      "sündisznó",
+      "sün"
+    ],
+    "level": "c1",
+    "pos": "noun"
+  },
+  {
+    "id": 2912,
+    "target": "deceit",
+    "known": [
+      "megtévesztés",
+      "csalás"
+    ],
+    "level": "c1",
+    "pos": "noun"
+  },
+  {
+    "id": 2913,
+    "target": "conscientious",
+    "known": [
+      "lelkiismeretes"
+    ],
+    "level": "c1",
+    "pos": "adjective"
+  },
+  {
+    "id": 2914,
+    "target": "nocturnal",
+    "known": [
+      "éjszakai"
+    ],
+    "level": "c1",
+    "pos": "adjective"
+  },
+  {
+    "id": 2915,
+    "target": "formulate",
+    "known": [
+      "megfogalmazni"
+    ],
+    "level": "c1",
+    "pos": "verb"
+  },
+  {
+    "id": 2916,
+    "target": "ingenuity",
+    "known": [
+      "leleményesség",
+      "találékonyság"
+    ],
+    "level": "c1",
+    "pos": "noun"
+  },
+  {
+    "id": 2917,
+    "target": "ploy",
+    "known": [
+      "csel",
+      "trükk"
+    ],
+    "level": "c1",
+    "pos": "noun"
+  },
+  {
+    "id": 2918,
+    "target": "ferocious",
+    "known": [
+      "vad",
+      "kegyetlen"
+    ],
+    "level": "c1",
+    "pos": "adjective"
+  },
+  {
+    "id": 2919,
+    "target": "drawback",
+    "known": [
+      "hátrány"
+    ],
+    "level": "c1",
+    "pos": "noun"
+  },
+  {
+    "id": 2920,
+    "target": "mingle",
+    "known": [
+      "elvegyülni",
+      "keveredni"
+    ],
+    "level": "c1",
+    "pos": "verb"
+  },
+  {
+    "id": 2921,
+    "target": "clutter",
+    "known": [
+      "rendetlenség"
+    ],
+    "level": "c1",
+    "pos": "noun"
+  },
+  {
+    "id": 2922,
+    "target": "conformity",
+    "known": [
+      "igazodás",
+      "megfelelés"
+    ],
+    "level": "c1",
+    "pos": "noun"
+  },
+  {
+    "id": 2923,
+    "target": "repel",
+    "known": [
+      "visszaverni",
+      "taszítani"
+    ],
+    "level": "c1",
+    "pos": "verb"
+  },
+  {
+    "id": 2924,
+    "target": "perpetuate",
+    "known": [
+      "fenntartani",
+      "állandósítani"
+    ],
+    "level": "c1",
+    "pos": "verb"
+  },
+  {
+    "id": 2925,
+    "target": "agreeable",
+    "known": [
+      "kellemes"
+    ],
+    "level": "c1",
+    "pos": "adjective"
+  },
+  {
+    "id": 2926,
+    "target": "resonate",
+    "known": [
+      "visszhangozni",
+      "rezonálni"
+    ],
+    "level": "c1",
+    "pos": "verb"
+  },
+  {
+    "id": 2927,
+    "target": "respite",
+    "known": [
+      "haladék",
+      "pihenő"
+    ],
+    "level": "c1",
+    "pos": "noun"
+  },
+  {
+    "id": 2928,
+    "target": "allege",
+    "known": [
+      "állítani"
+    ],
+    "level": "c1",
+    "pos": "verb"
+  },
+  {
+    "id": 2929,
+    "target": "rudimentary",
+    "known": [
+      "kezdetleges",
+      "alapfokú"
+    ],
+    "level": "c1",
+    "pos": "adjective"
+  },
+  {
+    "id": 2930,
+    "target": "rapport",
+    "known": [
+      "jó viszony",
+      "összhang"
+    ],
+    "level": "c1",
+    "pos": "noun"
+  },
+  {
+    "id": 2931,
+    "target": "circulate",
+    "known": [
+      "keringeni",
+      "terjeszteni"
+    ],
+    "level": "c1",
+    "pos": "verb"
+  },
+  {
+    "id": 2932,
+    "target": "fatality",
+    "known": [
+      "haláleset",
+      "halálos áldozat"
+    ],
+    "level": "c1",
+    "pos": "noun"
+  },
+  {
+    "id": 2933,
+    "target": "formality",
+    "known": [
+      "formalitás"
+    ],
+    "level": "c1",
+    "pos": "noun"
+  },
+  {
+    "id": 2934,
+    "target": "effortless",
+    "known": [
+      "könnyed",
+      "erőfeszítés nélküli"
+    ],
+    "level": "c1",
+    "pos": "adjective"
+  },
+  {
+    "id": 2935,
+    "target": "sedentary",
+    "known": [
+      "ülő"
+    ],
+    "level": "c1",
+    "pos": "adjective"
+  },
+  {
+    "id": 2936,
+    "target": "impede",
+    "known": [
+      "akadályozni",
+      "hátráltatni"
+    ],
+    "level": "c1",
+    "pos": "verb"
+  },
+  {
+    "id": 2937,
+    "target": "tranquil",
+    "known": [
+      "nyugodt",
+      "békés"
+    ],
+    "level": "c1",
+    "pos": "adjective"
+  },
+  {
+    "id": 2938,
+    "target": "upheaval",
+    "known": [
+      "felfordulás",
+      "megrázkódtatás"
+    ],
+    "level": "c1",
+    "pos": "noun"
+  },
+  {
+    "id": 2939,
+    "target": "inexplicable",
+    "known": [
+      "megmagyarázhatatlan"
+    ],
+    "level": "c1",
+    "pos": "adjective"
+  },
+  {
+    "id": 2940,
+    "target": "tantrum",
+    "known": [
+      "hiszti",
+      "dühroham"
+    ],
+    "level": "c1",
+    "pos": "noun"
+  },
+  {
+    "id": 2941,
+    "target": "scorn",
+    "known": [
+      "megvetés"
+    ],
+    "level": "c1",
+    "pos": "noun"
+  },
+  {
+    "id": 2942,
+    "target": "cynicism",
+    "known": [
+      "cinizmus"
+    ],
+    "level": "c1",
+    "pos": "noun"
+  },
+  {
+    "id": 2943,
+    "target": "relinquish",
+    "known": [
+      "lemondani",
+      "feladni"
+    ],
+    "level": "c1",
+    "pos": "verb"
+  },
+  {
+    "id": 2944,
+    "target": "exhilarating",
+    "known": [
+      "felvillanyozó"
+    ],
+    "level": "c1",
+    "pos": "adjective"
+  },
+  {
+    "id": 2945,
+    "target": "dispense",
+    "known": [
+      "kiosztani",
+      "adagolni"
+    ],
+    "level": "c1",
+    "pos": "verb"
+  },
+  {
+    "id": 2946,
+    "target": "occupant",
+    "known": [
+      "lakó",
+      "bent lakó"
+    ],
+    "level": "c1",
+    "pos": "noun"
+  },
+  {
+    "id": 2947,
+    "target": "sprout",
+    "known": [
+      "kihajtani",
+      "csírázni"
+    ],
+    "level": "c1",
+    "pos": "verb"
+  },
+  {
+    "id": 2948,
+    "target": "compulsion",
+    "known": [
+      "kényszer"
+    ],
+    "level": "c1",
+    "pos": "noun"
+  },
+  {
+    "id": 2949,
+    "target": "flicker",
+    "known": [
+      "pislákolás",
+      "felvillanás"
+    ],
+    "level": "c1",
+    "pos": "noun"
+  },
+  {
+    "id": 2950,
+    "target": "revere",
+    "known": [
+      "mélyen tisztelni"
+    ],
+    "level": "c1",
+    "pos": "verb"
+  },
+  {
+    "id": 2951,
+    "target": "tact",
+    "known": [
+      "tapintat"
+    ],
+    "level": "c1",
+    "pos": "noun"
+  },
+  {
+    "id": 2952,
+    "target": "impediment",
+    "known": [
+      "akadály"
+    ],
+    "level": "c1",
+    "pos": "noun"
+  },
+  {
+    "id": 2953,
+    "target": "expedite",
+    "known": [
+      "felgyorsítani",
+      "meggyorsítani"
+    ],
+    "level": "c1",
+    "pos": "verb"
+  },
+  {
+    "id": 2954,
+    "target": "convoluted",
+    "known": [
+      "túlbonyolított"
+    ],
+    "level": "c1",
+    "pos": "adjective"
+  },
+  {
+    "id": 2955,
+    "target": "alienate",
+    "known": [
+      "elidegeníteni"
+    ],
+    "level": "c1",
+    "pos": "verb"
+  },
+  {
+    "id": 2956,
+    "target": "apprehensive",
+    "known": [
+      "aggódó",
+      "szorongó"
+    ],
+    "level": "c1",
+    "pos": "adjective"
+  },
+  {
+    "id": 2957,
+    "target": "stuffy",
+    "known": [
+      "fülledt",
+      "áporodott"
+    ],
+    "level": "c1",
+    "pos": "adjective"
+  },
+  {
+    "id": 2958,
+    "target": "methodical",
+    "known": [
+      "módszeres"
+    ],
+    "level": "c1",
+    "pos": "adjective"
+  },
+  {
+    "id": 2959,
+    "target": "unwavering",
+    "known": [
+      "rendíthetetlen"
+    ],
+    "level": "c1",
+    "pos": "adjective"
+  },
+  {
+    "id": 2960,
+    "target": "blister",
+    "known": [
+      "hólyag",
+      "vízhólyag"
+    ],
+    "level": "c1",
+    "pos": "noun"
   }
 ]

@@ -1,0 +1,290 @@
+{
+  "id": "reported_speech_advanced",
+  "title": "Függő beszéd haladóknak",
+  "subtitle": "She said the Earth is round",
+  "level": "c1",
+  "sections": [
+    {
+      "heading": "Mikor nem kell igeidő-eltolás?",
+      "body": "Ha most is igaz, maradhat a jelen. Ha a bevezető ige jelen idejű ('says'), az igeidő nem változik.",
+      "examples": [
+        {
+          "target": "He says he is tired.",
+          "known": "Azt mondja, fáradt."
+        }
+      ]
+    },
+    {
+      "heading": "Módbeli segédigék",
+      "body": "will → would, can → could, may → might, must (kötelezettség) → had to. A would, could, might, should, ought to nem változik.",
+      "examples": [
+        {
+          "target": "She said I had to leave.",
+          "known": "Azt mondta, el kell mennem."
+        }
+      ]
+    },
+    {
+      "heading": "Ami már nem tolható",
+      "body": "A past perfect nem változik. A második és harmadik feltételes sem.",
+      "examples": [
+        {
+          "target": "He said he would buy it if he had the money.",
+          "known": "Azt mondta, megvenné, ha lenne pénze."
+        }
+      ]
+    },
+    {
+      "heading": "Pontos bevezető ige",
+      "body": "claim = állít, admit = beismer, deny = tagad, point out = rámutat, assure sb = biztosít valakit.",
+      "examples": [
+        {
+          "target": "She assured me that it was safe.",
+          "known": "Biztosított róla, hogy biztonságos."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "Anna says she ___ tired now, so she isn't coming tonight.",
+      "options": [
+        "had been",
+        "would be",
+        "is"
+      ],
+      "correct_index": 2,
+      "explanation": "A 'says' jelen idejű: nincs igeidő-eltolás."
+    },
+    {
+      "prompt": "\"You must finish today.\" The boss said that day we ___ finish before we left.",
+      "options": [
+        "must have",
+        "have",
+        "had to"
+      ],
+      "correct_index": 2,
+      "explanation": "A kötelezettséget jelentő 'must' múltja 'had to'."
+    },
+    {
+      "prompt": "\"I may be late.\" She said she ___ be late.",
+      "options": [
+        "may have",
+        "must have",
+        "might"
+      ],
+      "correct_index": 2,
+      "explanation": "A 'may' függő beszédben 'might'."
+    },
+    {
+      "prompt": "\"You should see a doctor.\" He told me I ___ see a doctor.",
+      "options": [
+        "should",
+        "should have",
+        "had should"
+      ],
+      "correct_index": 0,
+      "explanation": "A 'should' nem változik."
+    },
+    {
+      "prompt": "\"I'd buy it if I had the money.\" He said he ___ it if he had the money.",
+      "options": [
+        "would buy",
+        "will buy",
+        "would bought"
+      ],
+      "correct_index": 0,
+      "explanation": "A második feltételes nem változik."
+    },
+    {
+      "prompt": "\"If I had known, I would have come.\" She said that if she ___, she would have come.",
+      "options": [
+        "had known",
+        "has known",
+        "would know"
+      ],
+      "correct_index": 0,
+      "explanation": "A harmadik feltételes nem változik."
+    },
+    {
+      "prompt": "The sales assistant ___ me that the phone was new.",
+      "options": [
+        "claimed",
+        "pointed out",
+        "assured"
+      ],
+      "correct_index": 2,
+      "explanation": "Az 'assure' után közvetlenül személy áll; a 'claim' és 'point out' után nem."
+    },
+    {
+      "prompt": "He ___ to have met the president, but nobody believes him.",
+      "options": [
+        "assures",
+        "claims",
+        "denies"
+      ],
+      "correct_index": 1,
+      "explanation": "claim + 'to' = azt állítja magáról. A 'deny' után -ing áll."
+    },
+    {
+      "prompt": "She ___ out that we had forgotten the tickets.",
+      "options": [
+        "said",
+        "pointed",
+        "told"
+      ],
+      "correct_index": 1,
+      "explanation": "point out = rámutat, felhívja a figyelmet."
+    },
+    {
+      "prompt": "He ___ having taken the money. \"It wasn't me,\" he said.",
+      "options": [
+        "denied",
+        "refused",
+        "claimed"
+      ],
+      "correct_index": 0,
+      "explanation": "deny + -ing = tagadja, hogy megtette. A 'refuse' után 'to' áll."
+    },
+    {
+      "prompt": "She ___ to answer. She just walked away.",
+      "options": [
+        "refused",
+        "denied",
+        "admitted"
+      ],
+      "correct_index": 0,
+      "explanation": "refuse + 'to' = nem hajlandó. A 'deny' és 'admit' után -ing áll."
+    },
+    {
+      "prompt": "\"I had already left.\" He said he ___ already left.",
+      "options": [
+        "had",
+        "has",
+        "would"
+      ],
+      "correct_index": 0,
+      "explanation": "A past perfect nem tolható tovább."
+    },
+    {
+      "prompt": "The guide explained ___ the castle was closed.",
+      "options": [
+        "to us that",
+        "us that",
+        "us to"
+      ],
+      "correct_index": 0,
+      "explanation": "explain + 'to' + személy + 'that'."
+    },
+    {
+      "prompt": "It ___ to me that I had left the door open. (eszembe jutott)",
+      "options": [
+        "thought",
+        "reminded",
+        "occurred"
+      ],
+      "correct_index": 2,
+      "explanation": "It occurred to me = eszembe jutott."
+    },
+    {
+      "prompt": "She demanded ___ the manager.",
+      "options": [
+        "seeing",
+        "me to see",
+        "to see"
+      ],
+      "correct_index": 2,
+      "explanation": "demand + 'to' + alapalak; személy nem állhat közte."
+    },
+    {
+      "prompt": "He reminded me ___ the meeting was at nine.",
+      "options": [
+        "to",
+        "about",
+        "that"
+      ],
+      "correct_index": 2,
+      "explanation": "Teljes mondat előtt 'that' áll."
+    },
+    {
+      "prompt": "The minister was quoted as ___ that taxes would fall.",
+      "options": [
+        "to say",
+        "saying",
+        "said"
+      ],
+      "correct_index": 1,
+      "explanation": "be quoted as + -ing."
+    },
+    {
+      "prompt": "She threatened ___ the police if we didn't leave.",
+      "options": [
+        "calling",
+        "us to call",
+        "to call"
+      ],
+      "correct_index": 2,
+      "explanation": "threaten + 'to' + alapalak."
+    },
+    {
+      "prompt": "\"Let's take a taxi.\" He suggested ___ a taxi.",
+      "options": [
+        "to take",
+        "taking",
+        "us to take"
+      ],
+      "correct_index": 1,
+      "explanation": "suggest + -ing, soha nem 'to'."
+    },
+    {
+      "prompt": "\"Don't touch it!\" She warned me ___ it.",
+      "options": [
+        "to not touching",
+        "not to touch",
+        "don't touch"
+      ],
+      "correct_index": 1,
+      "explanation": "warn + személy + 'not to'."
+    },
+    {
+      "prompt": "There were claims ___ the vote had been unfair.",
+      "options": [
+        "of that",
+        "that",
+        "what"
+      ],
+      "correct_index": 1,
+      "explanation": "Főnév (claim, statement, promise) után 'that' vezeti be a tartalmat."
+    },
+    {
+      "prompt": "A 'Beismerte, hogy hazudott' angolul: ___.",
+      "options": [
+        "She admitted to have lied",
+        "She admitted having lied",
+        "She admitted have lied"
+      ],
+      "correct_index": 1,
+      "explanation": "admit + -ing, korábbi eseményre 'having' + harmadik alak."
+    },
+    {
+      "prompt": "A 'Azt állítja, hogy gazdag' angolul: ___.",
+      "options": [
+        "He claims to be rich",
+        "He claims being rich",
+        "He claims him rich"
+      ],
+      "correct_index": 0,
+      "explanation": "claim + 'to' + alapalak, vagy 'claim that'."
+    },
+    {
+      "prompt": "A 'Biztosított, hogy minden rendben' angolul: ___.",
+      "options": [
+        "He assured that everything was fine",
+        "He assured me that everything was fine",
+        "He assured to me everything was fine"
+      ],
+      "correct_index": 1,
+      "explanation": "Az 'assure' után kötelező a személy, elöljáró nélkül."
+    }
+  ]
+}
