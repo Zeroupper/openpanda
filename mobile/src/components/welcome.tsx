@@ -11,6 +11,7 @@ import { Text } from "../ui/text";
 import { useTheme } from "../ui/theme";
 import { Flag } from "./flags";
 import { Mascot } from "./mascot";
+import { RequestLanguage } from "./request-language";
 
 const spoken = [...new Set(courses.map((c) => c.known))];
 
@@ -63,6 +64,11 @@ export function Welcome() {
           </Group>
         </>
       )}
+      <RequestLanguage
+        label={(known ? [known] : spoken)
+          .map((language) => menuText(language, "Request a language"))
+          .join(" / ")}
+      />
     </ScrollView>
   );
 }

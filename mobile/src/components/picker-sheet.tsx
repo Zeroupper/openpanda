@@ -10,11 +10,13 @@ type Props<T> = {
   selected: T;
   onPick: (value: T) => void;
   onClose: () => void;
+  /** Below the list. */
+  children?: ReactNode;
 };
 
 /** A list to pick one from. */
 export function PickerSheet<T extends string | number>(props: Props<T>) {
-  const { title, about, options, selected, onPick, onClose } = props;
+  const { title, about, options, selected, onPick, onClose, children } = props;
   return (
     <Sheet onClose={onClose}>
       <Text variant="heading">{title}</Text>
@@ -32,6 +34,7 @@ export function PickerSheet<T extends string | number>(props: Props<T>) {
           />
         ))}
       </Group>
+      {children}
     </Sheet>
   );
 }

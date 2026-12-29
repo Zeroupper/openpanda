@@ -1,0 +1,28 @@
+name: Request a language
+description: Ask for a language to learn, or to learn from
+title: "Language: "
+labels: [language]
+body:
+  - type: markdown
+    attributes:
+      value: Is it [already requested](https://github.com/Zeroupper/openpanda/issues?q=is%3Aissue+label%3Alanguage)? Then give that one a 👍 instead.
+  - type: input
+    id: target
+    attributes:
+      label: Which language do you want to learn?
+    validations:
+      required: true
+  - type: input
+    id: known
+    attributes:
+      label: Which language do you speak?
+      description: The app and its explanations will be in this one.
+    validations:
+      required: true
+  - type: checkboxes
+    id: help
+    attributes:
+      label: Can you help?
+      options:
+        - label: I can check the words and sentences as a native speaker
+        - label: I can add the course myself

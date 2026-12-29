@@ -57,8 +57,9 @@ Flashcards and grammar also work offline.
 
 Never change the id of a course, word or lesson: progress is stored under it.
 
-`npm test` checks the content of every course. Open an issue to say which
-language you want, or send a pull request.
+`npm test` checks the content of every course. [Request a
+language](https://github.com/Zeroupper/openpanda/issues/new?template=language.yml),
+or send a pull request.
 
 ## What it costs
 
