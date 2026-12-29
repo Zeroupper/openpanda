@@ -17,6 +17,6 @@ You can also add friends and challenge them: you both get the same questions at 
 
 The AI tutor needs a key from OpenRouter, a separate service. You pay them for what you use, and we take nothing. Everything else works without a key.
 
-Your progress stays on your phone. If you turn on Friends, a copy locked with your own recovery code is kept on our server. What you write or say to the AI tutor is sent to OpenRouter, and only if you add a key.
+Your progress stays on your phone. If you turn on Friends, a copy locked with your own recovery code is kept on our server. What you write or say to the AI tutor is sent to OpenRouter, and only if you add a key. We keep your email address only if you request a language.
 
 The code is on GitHub: github.com/Zeroupper/openpanda

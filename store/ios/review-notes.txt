@@ -1,6 +1,8 @@
 OpenPanda needs no account.
 
-The app opens in the course "English for Hungarian speakers": the menus are in English, the explanations in Hungarian. The other courses (Danish, Spanish, Italian and German, from English) open from the flags at the top of the home screen or under Profile > Language. There the menus are in the language being learnt, and explanations are in English.
+The first start asks which language you speak and which one you want to learn. Pick English, then for example Spanish. The AI tutor step can be skipped with "Start without it". The course can be changed with the flags at the top of the home screen.
+
+"Request a language" asks for an email address, only to tell the person when the language is ready. The box for news and offers is off by default, and nothing in the app depends on it.
 
 Works without a key: flashcards, grammar lessons, speaking, level check.
 
