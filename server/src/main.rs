@@ -24,7 +24,7 @@ use std::{
     sync::{Arc, Mutex, MutexGuard, mpsc},
     time::{Duration, Instant},
 };
-use store::{NewChallenge, No, Phone, Progress, Push, Score, Store, View, read_tag};
+use store::{LanguageRequest, NewChallenge, No, Phone, Progress, Push, Score, Store, View, read_tag};
 use tokio::{
     sync::{Notify, Semaphore},
     time::{interval, timeout},
@@ -135,6 +135,7 @@ impl IntoResponse for No {
         let (status, why) = match self {
             No::Auth => (StatusCode::UNAUTHORIZED, "auth"),
             No::BadName => (StatusCode::BAD_REQUEST, "name"),
+            No::BadEmail => (StatusCode::BAD_REQUEST, "email"),
             No::NoSuchTag => (StatusCode::NOT_FOUND, "tag"),
             No::Yourself => (StatusCode::BAD_REQUEST, "yourself"),
             No::TooMany => (StatusCode::TOO_MANY_REQUESTS, "many"),
@@ -445,6 +446,28 @@ async fn invite(Path(tag): Path<String>) -> Result<Html<String>, No> {
     Ok(Html(page.replace("{name}", name).replace("{digits}", &format!("{digits:04}"))))
 }
 
+async fn request_language(
+    State(app): App,
+    headers: HeaderMap,
+    Json(r): Json<LanguageRequest>,
+) -> Result<StatusCode, No> {
+    if !app.logins.allows(address(&headers)) {
+        return Err(No::TooMany);
+    }
+    app.store().request_language(&r)?;
+    Ok(StatusCode::NO_CONTENT)
+}
+
+/// Mail programs open links by themselves, so only the button on it unsubscribes.
+async fn unsubscribe_page() -> Html<&'static str> {
+    Html(include_str!("unsubscribe.html"))
+}
+
+async fn unsubscribe(State(app): App, Path(token): Path<String>) -> Result<&'static str, No> {
+    app.store().unsubscribe(&token)?;
+    Ok("Done. Your email address is deleted.")
+}
+
 fn number(name: &str, default: u32) -> u32 {
     env::var(name).ok().and_then(|v| v.parse().ok()).unwrap_or(default)
 }
@@ -508,6 +531,8 @@ async fn main() -> Result<(), Box<dyn std::error::Error>> {
         .route("/live", get(live))
         .route("/progress", get(saved_courses))
         .route("/progress/{course}", put(save_progress).get(progress))
+        .route("/languages", post(request_language))
+        .route("/unsubscribe/{token}", get(unsubscribe_page).post(unsubscribe))
         .route("/add/{tag}", get(invite))
         // OpenRouter only returns to web pages. The code it adds is of no use here:
         // the app has the secret that goes with it.

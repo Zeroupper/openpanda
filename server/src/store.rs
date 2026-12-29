@@ -129,6 +129,24 @@ const BY_RIGHT: &str = "
   COMMIT;
 ";
 
+/// Who wants which language, and where to tell them it is there.
+const LANGUAGES: &str = "
+  BEGIN;
+  CREATE TABLE languages (
+    email TEXT NOT NULL,
+    known TEXT NOT NULL,
+    target TEXT NOT NULL,
+    -- When they agreed to news about the app, or 0.
+    news INTEGER NOT NULL,
+    -- For the link to unsubscribe, in every email.
+    token TEXT NOT NULL UNIQUE,
+    at INTEGER NOT NULL,
+    PRIMARY KEY (email, known, target)
+  );
+  PRAGMA user_version = 6;
+  COMMIT;
+";
+
 /// Time for 3, 2, 1.
 const COUNTDOWN: i64 = 4000;
 
@@ -138,6 +156,7 @@ pub enum No {
     /// Not a profile, or one that has moved to another phone.
     Auth,
     BadName,
+    BadEmail,
     NoSuchTag,
     Yourself,
     TooMany,
@@ -250,6 +269,15 @@ pub struct Progress {
     pub run: Option<String>,
 }
 
+#[derive(Deserialize)]
+pub struct LanguageRequest {
+    pub email: String,
+    pub known: String,
+    pub target: String,
+    /// Whether they agreed to news about the app.
+    pub news: bool,
+}
+
 pub type Words = HashMap<String, (String, String)>;
 
 /// Without a token when the phone allows no notifications.
@@ -298,6 +326,19 @@ fn valid_look(look: &str) -> bool {
     look.len() <= 300 && look.bytes().all(|b| b.is_ascii_alphanumeric() || b":,".contains(&b))
 }
 
+fn valid_email(email: &str) -> bool {
+    let has_domain = email.split_once('@').is_some_and(|(name, domain)| {
+        !name.is_empty()
+            && domain.contains('.')
+            && domain.split('.').all(|part| !part.is_empty() && part.chars().all(|c| c.is_alphanumeric() || c == '-'))
+    });
+    has_domain && email.len() <= 254 && !email.contains(|c: char| c.is_whitespace() || c.is_control())
+}
+
+fn valid_language(language: &str) -> bool {
+    (2..=40).contains(&language.chars().count()) && !language.contains(char::is_control)
+}
+
 fn valid_date(date: &str) -> bool {
     date.len() == 10 && date.bytes().all(|b| b.is_ascii_digit() || b == b'-')
 }
@@ -326,7 +367,7 @@ impl Store {
         db.set_prepared_statement_cache_capacity(64);
         db.execute_batch(TABLES)?;
         let version: usize = db.query_row("PRAGMA user_version", [], |r| r.get(0))?;
-        for step in [LIVE_CHALLENGES, LOOKS, RACES, PHONES, BY_RIGHT].iter().skip(version) {
+        for step in [LIVE_CHALLENGES, LOOKS, RACES, PHONES, BY_RIGHT, LANGUAGES].iter().skip(version) {
             db.execute_batch(step)?;
         }
         // From the time, so that it also goes up over a restart.
@@ -746,6 +787,34 @@ impl Store {
     }
 }
 
+impl Store {
+    pub fn request_language(&self, r: &LanguageRequest) -> Answer<()> {
+        let [email, known, target] = [&r.email, &r.known, &r.target].map(|text| text.trim());
+        if !valid_email(email) {
+            return Err(No::BadEmail);
+        }
+        if !valid_language(known) || !valid_language(target) {
+            return Err(No::BadRequest);
+        }
+        let at = now();
+        self.db.execute(
+            "INSERT INTO languages (email, known, target, news, token, at) VALUES (?, ?, ?, ?, ?, ?)
+             ON CONFLICT DO UPDATE SET news = MAX(news, excluded.news)",
+            params![email.to_lowercase(), known, target, if r.news { at } else { 0 }, new_token(), at],
+        )?;
+        Ok(())
+    }
+
+    /// Forgets the address, with all it asked for.
+    pub fn unsubscribe(&self, token: &str) -> Answer<()> {
+        self.db.execute(
+            "DELETE FROM languages WHERE email = (SELECT email FROM languages WHERE token = ?)",
+            [token],
+        )?;
+        Ok(())
+    }
+}
+
 #[cfg(test)]
 mod tests {
     use super::*;
@@ -772,6 +841,34 @@ mod tests {
         total: 10,
         by_right: false,
     };
+
+    #[test]
+    fn a_language_is_asked_for_with_an_email_until_unsubscribed() {
+        let store = Store::open(":memory:").unwrap();
+        let ask = |email: &str, target: &str, news| {
+            let [email, known, target] = [email, "Polish", target].map(String::from);
+            store.request_language(&LanguageRequest { email, known, target, news })
+        };
+        for email in ["", "anna", "anna@", "@b.eu", "anna@home", "a@b@c.eu", "an na@b.eu", "a@b.eu.", "a@b..eu", "a@b.eu,"] {
+            assert_eq!(ask(email, "French", true), Err(No::BadEmail), "{email}");
+        }
+        assert_eq!(ask("anna@b.eu", " ", true), Err(No::BadRequest));
+        ask("anna@b.eu", "French", true).unwrap();
+        ask(" Anna@B.eu ", "French", false).unwrap(); // Asked again: still wants the news.
+        ask("anna@b.eu", "Dutch", false).unwrap();
+        ask("bo@b.eu", "French", false).unwrap();
+        let count = |which: &str| -> i64 {
+            store.db.query_row(&format!("SELECT COUNT(*) FROM languages {which}"), [], |r| r.get(0)).unwrap()
+        };
+        assert_eq!((count(""), count("WHERE news > 0")), (3, 1));
+        let token: String = store
+            .db
+            .query_row("SELECT token FROM languages WHERE target = 'Dutch'", [], |r| r.get(0))
+            .unwrap();
+        store.unsubscribe("unknown").unwrap();
+        store.unsubscribe(&token).unwrap();
+        assert_eq!((count(""), count("WHERE email = 'bo@b.eu'")), (1, 1));
+    }
 
     #[test]
     fn friends_only_after_both_said_yes() {
