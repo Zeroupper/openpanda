@@ -63,7 +63,7 @@ export function ListRow(props: Props) {
         )}
       </Fill>
       {selected === undefined ? (
-        (end ?? <Icon name="chevron-right" />)
+        (end ?? (onPress && <Icon name="chevron-right" />))
       ) : selected ? (
         <Icon name="check-circle" size={28} color={accent} />
       ) : (

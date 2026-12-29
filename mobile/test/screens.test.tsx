@@ -173,6 +173,7 @@ const routes = [
   "/profile",
   "/api-key",
   "/advanced",
+  "/request-language",
   "/about",
   "/streak",
   "/week",
@@ -181,15 +182,46 @@ const routes = [
   "/talk",
 ];
 
-test("the first start asks for a language and a course", async () => {
-  await open("/");
-  expect(screen.getAllByText("Which language do you speak?")).toHaveLength(2);
-  expect(screen.queryByText("Danish")).toBeNull();
-  await act(async () => fireEvent.press(screen.getByText("English")));
-  expect(screen.getByText("Hungarian")).toBeTruthy(); // Can still be changed.
-  await act(async () => fireEvent.press(screen.getByText("Danish")));
-  expect(screen.getByText(tr("Today’s lesson"))).toBeTruthy();
-  expect(useApp.getState()).toMatchObject({ isNew: false, course: { id: "danish" } });
+describe("the first start", () => {
+  const press = (label: string) =>
+    act(async () => fireEvent.press(screen.getAllByText(label).at(-1)!));
+
+  test("a language that is missing can be asked for", async () => {
+    const asked = jest
+      .spyOn(globalThis, "fetch")
+      .mockImplementation(async () => new Response(null, { status: 204 }));
+    await open("/");
+    await press("My language is not here");
+    const [target, known, email] = screen.getAllByDisplayValue("");
+    await act(async () => fireEvent.changeText(target, "French"));
+    await act(async () => fireEvent.changeText(known, "Polish"));
+    await press("Send request"); // Not without an address.
+    expect(asked).not.toHaveBeenCalled();
+    await act(async () => fireEvent.changeText(email, "anna@example.com"));
+    await press("Send request");
+    expect(JSON.parse(String(asked.mock.lastCall![1]!.body))).toEqual({
+      email: "anna@example.com",
+      known: "Polish",
+      target: "French",
+      news: false,
+    });
+    asked.mockRestore();
+    await press("Back");
+    expect(screen.getAllByText("Which language do you speak?")).toHaveLength(2);
+  });
+
+  test("says what the app is, and leads to a course and the tutor", async () => {
+    await open("/");
+    await press("English");
+    expect(screen.getByText("Learn languages for real")).toBeTruthy();
+    await press("Next");
+    expect(screen.queryByText("English")).toBeNull(); // Not from English.
+    await press("Danish");
+    expect(useApp.getState().isNew).toBe(true);
+    await press("Set up my tutor");
+    expect(useApp.getState()).toMatchObject({ isNew: false, course: { id: "danish" } });
+    expect(screen).toHavePathname("/api-key");
+  });
 });
 
 describe.each(courses.map((c) => c.id))("%s", (id) => {

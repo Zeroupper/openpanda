@@ -2,10 +2,10 @@ import { Nunito_500Medium } from "@expo-google-fonts/nunito/500Medium";
 import { Nunito_700Bold } from "@expo-google-fonts/nunito/700Bold";
 import { Nunito_800ExtraBold } from "@expo-google-fonts/nunito/800ExtraBold";
 import { useFonts } from "expo-font";
-import { DarkTheme, DefaultTheme, Stack, ThemeProvider } from "expo-router";
+import { DarkTheme, DefaultTheme, router, Stack, ThemeProvider } from "expo-router";
 import { StatusBar } from "expo-status-bar";
 import { reloadAsync } from "expo-updates";
-import { useEffect } from "react";
+import { useEffect, useRef } from "react";
 import { ConfirmSheet } from "../components/confirm";
 import { LiveCard } from "../components/live-card";
 import { UpdateSheet } from "../components/update-sheet";
@@ -45,6 +45,11 @@ export default function App() {
     prepare([]); // the first speech would wait for the voice to open
   }, [opened, isNew]);
 
+  const wantsTutor = useRef(false);
+  useEffect(() => {
+    if (!isNew && wantsTutor.current) router.push("/api-key");
+  }, [isNew]);
+
   useFreshStart();
   useLive();
 
@@ -65,7 +70,7 @@ export default function App() {
       <StatusBar style={theme.dark ? "light" : "dark"} />
       {/* Another course has other menus, so every screen is built again. */}
       {isNew ? (
-        <Welcome />
+        <Welcome onSetUpTutor={() => (wantsTutor.current = true)} />
       ) : (
         <Stack key={opened} screenOptions={{ ...header, title: "" }}>
           <Stack.Screen name="(tabs)" options={{ headerShown: false }} />

@@ -121,6 +121,9 @@ export const useApp = create<App>()(() => {
   };
 });
 
+/** Shows the menus of a course that is not picked yet. */
+export const previewCourse = (course: Course) => useApp.setState(load(course));
+
 export function switchCourse(course: Course) {
   setAppSetting("course", course.id);
   useApp.setState((s) => ({ ...load(course), ...savedSettings(), isNew: false, opened: s.opened + 1 }));

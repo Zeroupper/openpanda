@@ -1,10 +1,11 @@
 # OpenPanda privacy policy
 
-Last changed: 27 December 2026
+Last changed: 29 December 2026
 
 OpenPanda has no ads and no tracking, and works without an account. The
-developer does not receive anything you write, say or answer in the app. Only if
-you turn on Friends does a server of ours keep something about you: see below.
+developer does not receive anything you write, say or answer in the app. A server
+of ours only keeps something about you if you turn on Friends or request a
+language: see below.
 
 ## What stays on your phone
 
@@ -37,6 +38,16 @@ and does not store it.
 
 "Delete my friends profile" in the app deletes all of this from the server at
 once.
+
+## Requesting a language, only if you do
+
+If you ask for a language that is not in the app, our server (the same one as for
+Friends) keeps your email address, the language you want, the one you speak and
+when you asked. We use the address to tell you when the language is ready. Only
+if you also tick the box for it do we send you news and offers about OpenPanda.
+
+Every email has a link that deletes your address from the server. You can also
+write to the address below. We do not give your address to anyone else to use.
 
 ## What is sent, and to whom
 

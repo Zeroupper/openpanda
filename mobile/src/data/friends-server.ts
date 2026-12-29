@@ -73,6 +73,8 @@ function errorFor(status: number, why?: string): ShownError {
   switch (why) {
     case "name":
       return new ShownError(tr("Choose another name: 2 to 16 letters or numbers, no spaces."));
+    case "email":
+      return new ShownError(tr("Check your email address."));
     case "tag":
       return new ShownError(tr("Nobody has this tag. It looks like Anna#1234."));
     case "yourself":
@@ -120,6 +122,16 @@ export type Phone = {
   token: string;
   words: Partial<Record<"challenge" | "ready" | "asking", [title: string, body: string]>>;
 };
+
+export type LanguageRequest = {
+  email: string;
+  known: string;
+  target: string;
+  /** Whether they agreed to news about the app. */
+  news: boolean;
+};
+
+export const requestLanguage = (request: LanguageRequest) => call("/languages", { json: request });
 
 type Opened = { token: string; view: View };
 

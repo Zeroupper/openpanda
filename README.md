@@ -75,7 +75,8 @@ device's encrypted storage and is never built into the app.
 
 No login, no ads and no tracking. Your progress stays on your phone. Only if you
 turn on Friends does our server keep your nickname, scores and a copy of your
-progress that only you can open. What is sent to OpenRouter, Google, Apple and Expo, and when, is in
+progress that only you can open, and your email address only if you request a
+language. What is sent to OpenRouter, Google, Apple and Expo, and when, is in
 the [privacy policy](PRIVACY.md).
 
 ## Install

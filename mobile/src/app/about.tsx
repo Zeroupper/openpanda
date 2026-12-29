@@ -1,5 +1,6 @@
 import { Stack } from "expo-router";
 import { Linking, View } from "react-native";
+import { privacyPolicy } from "../components/links";
 import { hasNaturalVoices } from "../device/natural-voice";
 import { tr } from "../languages/tr";
 import { useApp } from "../state/app";
@@ -9,7 +10,6 @@ import { Screen } from "../ui/screen";
 import { Text } from "../ui/text";
 
 const voiceLicence = "https://huggingface.co/Supertone/supertonic-3/blob/main/LICENSE";
-export const privacyPolicy = "https://github.com/Zeroupper/openpanda/blob/main/PRIVACY.md";
 
 export default function About() {
   const course = useApp((s) => s.course);

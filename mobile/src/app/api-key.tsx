@@ -1,11 +1,13 @@
-import { Stack } from "expo-router";
+import { router, Stack } from "expo-router";
 import { useState } from "react";
 import { Linking } from "react-native";
 import { evaluateWriting } from "../ai/writing";
+import { privacyPolicy } from "../components/links";
 import { errorMessage } from "../components/use-request";
 import { toast } from "../device/dialogs";
 import { tr, trKnown } from "../languages/tr";
 import { removeApiKey, setApiKey, useApp } from "../state/app";
+import { goals } from "../state/goals";
 import { startLogin } from "../state/openrouter-login";
 import { Button } from "../ui/button";
 import { Card, Row } from "../ui/card";
@@ -13,7 +15,6 @@ import { Icon } from "../ui/icon";
 import { Bottom, Screen } from "../ui/screen";
 import { Input, Text } from "../ui/text";
 import { useTheme } from "../ui/theme";
-import { privacyPolicy } from "./about";
 
 const test = () => evaluateWriting({ topic: "test", level: "a1" }, "", "This is a test.");
 
@@ -77,6 +78,14 @@ export default function ApiKey() {
             disabled={busy}
             onPress={() => run(removeApiKey, tr("Saved API key deleted."))}
           />
+          {!goals() && (
+            <Bottom>
+              <Button
+                label={tr("Next")}
+                onPress={() => router.replace({ pathname: "/goals", params: { setup: "1" } })}
+              />
+            </Bottom>
+          )}
         </>
       ) : (
         <>

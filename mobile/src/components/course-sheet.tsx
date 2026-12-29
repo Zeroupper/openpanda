@@ -1,9 +1,10 @@
+import { router } from "expo-router";
 import { courses } from "../courses";
 import { tr } from "../languages/tr";
 import { switchCourse, useApp } from "../state/app";
+import { Button } from "../ui/button";
 import { Flags } from "./flags";
 import { PickerSheet } from "./picker-sheet";
-import { RequestLanguage } from "./request-language";
 
 /** To switch to another course. */
 export function CourseSheet({ onClose }: { onClose: () => void }) {
@@ -17,7 +18,14 @@ export function CourseSheet({ onClose }: { onClose: () => void }) {
       onPick={(id) => switchCourse(courses.find((c) => c.id === id)!)}
       onClose={onClose}
     >
-      <RequestLanguage label={tr("Request a language")} />
+      <Button
+        kind="text"
+        label={tr("Request a language")}
+        onPress={() => {
+          onClose();
+          router.push("/request-language");
+        }}
+      />
     </PickerSheet>
   );
 }

@@ -27,7 +27,7 @@ import { Group, ListRow } from "../../ui/list";
 import { Screen } from "../../ui/screen";
 import { Input, Text } from "../../ui/text";
 import { useTheme } from "../../ui/theme";
-import { privacyPolicy } from "../about";
+import { privacyPolicy } from "../../components/links";
 
 export default function Friends() {
   const hasProfile = useFriends((s) => s.profile !== undefined);
