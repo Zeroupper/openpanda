@@ -257,10 +257,12 @@ describe.each(courses.map((c) => c.id))("%s", (id) => {
     for (const { title } of courses) expect(screen.getByText(title)).toBeTruthy();
   });
 
-  test("the study buddy likes to be petted", async () => {
+  test("the teacher says something wise when tapped", async () => {
+    const random = jest.spyOn(Math, "random").mockReturnValue(0);
     await open("/");
-    await act(async () => fireEvent.press(screen.getByLabelText(tr("Study buddy"))));
-    expect(screen.getByText(tr("Hihi, that tickles!"))).toBeTruthy();
+    await act(async () => fireEvent.press(screen.getByLabelText(tr("Your teacher"))));
+    expect(screen.getByText(tr("Hmm. From small words grow big conversations."))).toBeTruthy();
+    random.mockRestore();
   });
 
   test("home shows what to practise again, and a tap practises that", async () => {

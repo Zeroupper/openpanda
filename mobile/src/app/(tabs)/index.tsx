@@ -2,8 +2,8 @@ import { router, useFocusEffect } from "expo-router";
 import { useCallback, useRef, useState } from "react";
 import { AppState } from "react-native";
 import { AddKey } from "../../components/add-key";
-import { Buddy } from "../../components/buddy";
 import { skillLabel } from "../../components/skills";
+import { Teacher } from "../../components/teacher";
 import { TroubleCard } from "../../components/trouble-card";
 import { minutesToday, plannedLabel, startPlanned, WeekCard } from "../../components/week-card";
 import { mistakeWindow } from "../../core/days";
@@ -71,7 +71,7 @@ export default function Home() {
   const needsPlan = plan !== undefined && !plan.week.seen;
   return (
     <Screen>
-      <Buddy
+      <Teacher
         news={
           !isDone && areas.length > 0
             ? tr("Let’s work on this today: {0}", skillLabel(areas[0].skill))

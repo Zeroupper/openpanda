@@ -1,6 +1,6 @@
 import * as Haptics from "expo-haptics";
-import { useIsFocused } from "expo-router";
-import { useEffect, useState } from "react";
+import { useFocusEffect, useIsFocused } from "expo-router";
+import { useCallback, useState } from "react";
 import { View } from "react-native";
 import { dayOf } from "../core/days";
 import { daysAway, moodOf, type Mood } from "../core/mascot";
@@ -9,7 +9,7 @@ import { tr } from "../languages/tr";
 import { useApp } from "../state/app";
 import { Pressable } from "../ui/pressable";
 import { useTheme } from "../ui/theme";
-import { Mascot } from "./mascot";
+import { masterPoses, PandaMaster } from "./panda-master";
 import { Words } from "./words";
 
 function words(mood: Mood, { activeDays, streak }: Stats, now: number): string {
@@ -17,7 +17,7 @@ function words(mood: Mood, { activeDays, streak }: Stats, now: number): string {
   switch (mood) {
     case "waving":
       return activeDays.length === 0
-        ? tr("Hi! I’m your study buddy. Shall we start?")
+        ? tr("Hi! I’m your teacher. Shall we start?")
         : tr("Ready for day {0}?", streak + 1);
     case "excited":
       return streak > 1
@@ -36,39 +36,65 @@ function words(mood: Mood, { activeDays, streak }: Stats, now: number): string {
   }
 }
 
-const size = 144;
-const pettedMs = 3000;
+const wisdoms = () => [
+  tr("Hmm. From small words grow big conversations."),
+  tr("Fear no mistake. It may be your best teacher."),
+  tr("Slowly grows the bamboo. But it grows."),
+  tr("Speak first. Perfect comes later."),
+  tr("Forgot a word? Good. Now you learn it twice."),
+  tr("Fall off the stick seven times. Climb up eight."),
+  tr("Quiet the mind. Then open the mouth."),
+  tr("One lesson today is worth ten tomorrow."),
+  tr("Strong is the one who comes back every day."),
+  tr("Two ears you have, and one mouth. Listen twice."),
+  tr("Even a master was once a beginner. And hungry."),
+  tr("The hardest step is the first. You just took it."),
+  tr("Breathe in. Breathe out. Learn a word."),
+  tr("Hmm. Patience you need. And snacks."),
+];
 
-/** The mascot, standing on the card below. Petting it cheers it up. `news`
- * is about that card, and replaces its everyday greeting. */
-export function Buddy({ news }: { news?: string }) {
+const size = 144;
+const any = (count: number) => Math.floor(Math.random() * count);
+
+/** The old master, standing on the card below. He starts with `news` about that
+ * card or how the work is going. When tapped, and sometimes on coming back, he
+ * says something wise. */
+export function Teacher({ news }: { news?: string }) {
   const { card } = useTheme();
   const stats = useApp((s) => s.stats);
   const playing = useIsFocused();
-  const [pets, setPets] = useState(0);
-  useEffect(() => {
-    if (pets === 0) return;
-    const timer = setTimeout(() => setPets(0), pettedMs);
-    return () => clearTimeout(timer);
-  }, [pets]);
+  const [wisdom, setWisdom] = useState<number>();
+  const [pose, setPose] = useState(0);
+  const speakWisely = () => {
+    const { length } = wisdoms();
+    // Never the same twice in a row.
+    setWisdom((last) =>
+      last === undefined ? any(length) : (last + 1 + any(length - 1)) % length,
+    );
+    setPose((last) => (last + 1) % masterPoses.length);
+  };
+  useFocusEffect(
+    useCallback(
+      () => () => {
+        if (any(2)) speakWisely();
+        else setWisdom(undefined);
+      },
+      [],
+    ),
+  );
 
   const now = Date.now();
-  const mood = moodOf(stats, now);
   return (
     <View style={{ flexDirection: "row", alignItems: "center", marginBottom: -31, zIndex: 1 }}>
       <Pressable
         accessibilityRole="button"
-        accessibilityLabel={tr("Study buddy")}
+        accessibilityLabel={tr("Your teacher")}
         onPress={() => {
           Haptics.impactAsync(Haptics.ImpactFeedbackStyle.Light);
-          setPets(pets + 1);
+          speakWisely();
         }}
       >
-        <Mascot
-          pose={pets > 0 ? "excited" : news ? "pointing" : mood}
-          size={size}
-          playing={playing}
-        />
+        <PandaMaster pose={masterPoses[pose]} size={size} playing={playing} />
       </Pressable>
       <View style={{ flex: 1, flexDirection: "row", alignItems: "center", marginBottom: 31 }}>
         <View
@@ -84,7 +110,7 @@ export function Buddy({ news }: { news?: string }) {
         />
         <View style={{ flexShrink: 1, backgroundColor: card, borderRadius: 22, padding: 14 }}>
           <Words weight={700}>
-            {pets > 0 ? tr("Hihi, that tickles!") : news || words(mood, stats, now)}
+            {wisdom === undefined ? news || words(moodOf(stats, now), stats, now) : wisdoms()[wisdom]}
           </Words>
         </View>
       </View>

@@ -15,7 +15,7 @@ export const canvas = 200;
 export const headShape =
   "M100 34C130 34 150 50 157 76C166 108 146 142 100 142C54 142 34 108 43 76C50 50 70 34 100 34Z";
 /** Fits it on the neck. */
-const onNeck = "translate(100 134) scale(0.94) translate(-100 -142)";
+export const onNeck = "translate(100 134) scale(0.94) translate(-100 -142)";
 
 const pale = "#d3d6dd";
 const ink = "#33364a";

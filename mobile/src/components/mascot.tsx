@@ -27,9 +27,9 @@ const ground = 185;
 
 /** Where something is at a moment of the cycle, from 0 to 1. A cycle ends as it
  * starts. */
-type Motion = (t: number) => number;
+export type Motion = (t: number) => number;
 
-const wave =
+export const wave =
   (times: number, size: number, middle = 0): Motion =>
   (t) =>
     middle + size * Math.sin(2 * Math.PI * times * t);
@@ -45,7 +45,7 @@ const landing: Motion = (t) => {
   const p = ((t * hops) % 1) - 0.7;
   return p > 0 ? Math.sin((p / 0.3) * Math.PI) : 0;
 };
-const blink: Motion = (t) => 1 - 0.9 * Math.max(0, 1 - Math.abs(t - 0.9) / 0.025);
+export const blink: Motion = (t) => 1 - 0.9 * Math.max(0, 1 - Math.abs(t - 0.9) / 0.025);
 
 type Moves = {
   y: Motion;
@@ -125,12 +125,12 @@ type Clock = Animated.AnimatedInterpolation<number>;
 
 /** The native side only knows straight lines, so a motion becomes many short
  * ones. */
-const along = (clock: Clock, motion: Motion) =>
+export const along = (clock: Clock, motion: Motion) =>
   clock.interpolate({ inputRange: samples, outputRange: samples.map(motion) });
-const turning = (clock: Clock, motion: Motion) =>
+export const turning = (clock: Clock, motion: Motion) =>
   clock.interpolate({ inputRange: samples, outputRange: samples.map((t) => `${motion(t)}deg`) });
 
-function useClock(pose: Pose, playing: boolean) {
+export function useClock(pose: string, playing: boolean) {
   const [clock] = useState(() => new Animated.Value(0));
   // Before it is drawn, or a new pose flashes where the last one stopped.
   useLayoutEffect(() => {
