@@ -37,8 +37,10 @@ export const cannotListen = () =>
         "Speech recognition is unavailable. Allow microphone access and install Google speech recognition.",
       );
 
-/** The recognizer ends by itself too, at a moment that cannot be shown. */
+/** Android ends by itself too, at a moment that cannot be shown. */
 const recognizerWaitsMs = 1500;
+/** An iPhone listens until it is told to stop, even when nobody speaks. */
+const iphoneWaitsMs = 5000;
 
 type Options = {
   /** The silence that ends it, once something was heard. By default learners get
@@ -81,6 +83,7 @@ export function listen(locale: string, { expected, onHeard, onEnd, pauseMs = 250
     recognizer.addListener("start", () => {
       started = true;
       startedAt = performance.now();
+      if (Platform.OS === "ios") timer = setTimeout(stop, iphoneWaitsMs);
     }),
     recognizer.addListener("result", (e) => {
       const guesses = e.results.map((r) => r.transcript).filter(Boolean);
@@ -100,8 +103,9 @@ export function listen(locale: string, { expected, onHeard, onEnd, pauseMs = 250
       if (!["no-speech", "speech-timeout", "aborted"].includes(e.error)) error = e.error;
     }),
     recognizer.addListener("end", () => {
-      // Without a start it is the end of the previous round.
-      if (!started && !error) return;
+      // Without a start it is the end of the previous round, unless this one was
+      // stopped before it began.
+      if (!started && !error && !isStopping) return;
       release();
       onEnd(error);
     }),
@@ -113,6 +117,8 @@ export function listen(locale: string, { expected, onHeard, onEnd, pauseMs = 250
   recognizer.start({
     lang: locale,
     interimResults: true,
+    // Otherwise an iPhone may end in the middle of a sentence.
+    continuous: Platform.OS === "ios",
     maxAlternatives: 5,
     contextualStrings: expected,
     // The default mode leaves everything played afterwards quiet.

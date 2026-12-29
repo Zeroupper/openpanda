@@ -1,1 +1,1 @@
-spanish,english,danish,español,inglés,angol,dansk,free,open source,no subscription,vocabulary
+spanish,english,danish,italian,german,español,inglés,angol,open source,no subscription,vocabulary

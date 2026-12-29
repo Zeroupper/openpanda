@@ -1,3 +1,4 @@
+import { Platform } from "react-native";
 import { ExpoSpeechRecognitionModule as recognizer } from "expo-speech-recognition";
 import { listen } from "../src/device/microphone";
 import { usePause } from "../src/device/pause";
@@ -18,11 +19,16 @@ jest.mock("expo-speech-recognition", () => ({
 const hear = (transcript: string) => mockHandlers.result({ results: [{ transcript }] });
 const pause = () => usePause.getState().pause;
 
+const { OS } = Platform;
 beforeEach(() => {
+  Platform.OS = "android";
   jest.useFakeTimers();
   jest.clearAllMocks();
 });
-afterEach(() => jest.useRealTimers());
+afterEach(() => {
+  Platform.OS = OS;
+  jest.useRealTimers();
+});
 
 test("the pause starts at the first word, again at every new one, and ends the round", () => {
   const onEnd = jest.fn();
@@ -64,4 +70,32 @@ test("a round that is cancelled or ends by itself leaves no countdown", () => {
     jest.advanceTimersByTime(5000);
     expect(recognizer.stop).not.toHaveBeenCalled();
   }
+});
+
+test("a tap on stop before it began ends the round", () => {
+  const onEnd = jest.fn();
+  const round = listen("en-US", { onHeard: () => {}, onEnd });
+  mockHandlers.end(); // Of the previous round.
+  expect(onEnd).not.toHaveBeenCalled();
+  round.stop();
+  mockHandlers.end();
+  expect(onEnd).toHaveBeenCalledTimes(1);
+});
+
+test("an iPhone listens on until the pause, but not for ever when nobody speaks", () => {
+  Platform.OS = "ios";
+  listen("en-US", { onHeard: () => {}, onEnd: () => {} });
+  expect(jest.mocked(recognizer.start).mock.lastCall![0].continuous).toBe(true);
+  mockHandlers.start();
+  jest.advanceTimersByTime(4000);
+  hear("hello");
+  jest.advanceTimersByTime(2499);
+  expect(recognizer.stop).not.toHaveBeenCalled();
+  jest.advanceTimersByTime(1);
+  expect(recognizer.stop).toHaveBeenCalledTimes(1);
+
+  listen("en-US", { onHeard: () => {}, onEnd: () => {} });
+  mockHandlers.start();
+  jest.advanceTimersByTime(5000);
+  expect(recognizer.stop).toHaveBeenCalledTimes(2);
 });
