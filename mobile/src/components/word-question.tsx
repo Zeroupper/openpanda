@@ -5,6 +5,7 @@ import { spellNumbers } from "../core/numbers";
 import { recognize, type Prompt } from "../core/prompt";
 import { speak } from "../device/speech";
 import { tr } from "../languages/tr";
+import { useApp } from "../state/app";
 import { Button } from "../ui/button";
 import { Row } from "../ui/card";
 import { FeedbackCard } from "../ui/feedback";
@@ -13,6 +14,7 @@ import { Bottom } from "../ui/screen";
 import { Input, Text } from "../ui/text";
 import { Example } from "./example";
 import { DictationButton, type Dictation } from "./dictation";
+import { Flag } from "./flags";
 import { Words } from "./words";
 
 /** Whether the last word was spoken, so that the next one starts the same way. */
@@ -35,7 +37,8 @@ export function WordQuestion({ prompt, onSubmit, isTyped = false, feedback }: Pr
   const input = useRef<ComponentRef<typeof TextInput>>(null);
   const mic = useRef<Dictation>(null);
   const answered = useRef(false);
-  const inTarget = prompt.question === prompt.word.target;
+  const target = useApp((s) => s.course.target);
+  const inTarget = prompt.questionLanguage === target;
   // Holding it before the answer would give that away.
   const Question = inTarget && feedback ? Words : Text;
 
@@ -69,7 +72,8 @@ export function WordQuestion({ prompt, onSubmit, isTyped = false, feedback }: Pr
 
   return (
     <>
-      <Row gap={4} style={{ justifyContent: "center" }}>
+      <Row gap={8} style={{ justifyContent: "center" }}>
+        <Flag emoji={prompt.questionLanguage.flag} size={28} />
         <Question isSecret variant="word" center style={{ flexShrink: 1 }}>
           {prompt.question}
         </Question>
@@ -130,7 +134,8 @@ type FeedbackProps = { prompt: Prompt; given: string; grade: Grade; onNext: () =
  * for wrong. */
 export function WordFeedback({ prompt, given, grade, onNext }: FeedbackProps) {
   const wrong = grade === "wrong";
-  const inTarget = prompt.answer === prompt.word.target;
+  const target = useApp((s) => s.course.target);
+  const inTarget = prompt.answerLanguage === target;
   const Answer = inTarget ? Words : Text;
   const title = {
     correct: tr("Correct!"),

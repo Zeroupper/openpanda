@@ -6,7 +6,7 @@ import { promptFor } from "../core/prompt";
 import { shuffle } from "../core/shuffle";
 import type { ChoiceTask, WordTask } from "../core/task";
 import { buildSession, cardKey, type Card } from "../core/session";
-import { applyReview, directionOf, newState, quality, type Direction } from "../core/srs";
+import { applyReview, directionCode, directionOf, newState, quality, type Direction } from "../core/srs";
 import { reviewState, reviewStates, saveReview } from "../data/reviews";
 import { appSetting, courseSetting, setCourseSetting } from "../data/settings";
 import { toast } from "../device/dialogs";
@@ -68,6 +68,13 @@ export const wordTask = (card: Card): WordTask => ({
   item: "",
   prompt: promptOf(card),
 });
+
+/** What the word of a task is asked in, if it asks one. */
+export function wordLanguage({ topic }: { topic: string }) {
+  const { known, target } = useApp.getState().course;
+  if (!topic.startsWith(topics.word)) return undefined;
+  return topic.endsWith(directionCode.toKnown) ? target : known;
+}
 
 /** Its meaning to pick out of three. */
 export function wordChoice(card: Card): ChoiceTask {

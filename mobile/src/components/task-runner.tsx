@@ -17,7 +17,7 @@ import { wrongByEar, wrongByMeaning } from "../core/wrong-words";
 import { praise, prepare, speak, stopSpeaking } from "../device/speech";
 import { tr } from "../languages/tr";
 import { logAnswer, useApp } from "../state/app";
-import { saveFirstTry } from "../state/cards";
+import { saveFirstTry, wordLanguage } from "../state/cards";
 import { Button } from "../ui/button";
 import { Card, Fill, Row } from "../ui/card";
 import { FeedbackCard } from "../ui/feedback";
@@ -177,6 +177,8 @@ type TaskProps<T> = {
 function Choice({ task, result, isTest, onAnswer, onNext }: TaskProps<ChoiceTask>) {
   const [chosen, setChosen] = useState<number>();
   const { question, options, correctIndex, explanation, passage, word } = task;
+  const language = wordLanguage(task);
+  const target = useApp((s) => s.course.target);
   const choose = (i: number) => {
     setChosen(i);
     onAnswer({
@@ -201,7 +203,8 @@ function Choice({ task, result, isTest, onAnswer, onNext }: TaskProps<ChoiceTask
         chosen={chosen}
         onChoose={choose}
         isWord={word !== undefined}
-        isSpoken={word?.target === question}
+        language={language}
+        isSpoken={language === target}
         isSecret={isTest || task.topic.startsWith(topics.word)}
       />
       {isTest && !result && <Pass onPress={() => choose(unknown)} />}

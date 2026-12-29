@@ -1,9 +1,11 @@
 import { View } from "react-native";
+import type { Language } from "../languages";
 import { Row } from "../ui/card";
 import { Icon, SpeakButton } from "../ui/icon";
 import { Pressable } from "../ui/pressable";
 import { Text } from "../ui/text";
 import { raised, useTheme } from "../ui/theme";
+import { Flag } from "./flags";
 import { Words } from "./words";
 
 type Props = {
@@ -15,6 +17,8 @@ type Props = {
   onChoose: (option: number) => void;
   /** One word, asked as large as on a card. */
   isWord?: boolean;
+  /** Shown as a flag, where the question could be in either. */
+  language?: Language;
   /** Whether the question is said out loud on a tap. */
   isSpoken?: boolean;
   /** Holding a word would give the answer away. */
@@ -24,13 +28,15 @@ type Props = {
 /** A question with large options. Once answered, the right one gets a tick and
  * a wrong choice a cross, not just a colour. */
 export function ChoiceQuestion(props: Props) {
-  const { question, options, correctIndex, chosen, onChoose, isWord, isSpoken, isSecret } = props;
+  const { question, options, correctIndex, chosen, onChoose } = props;
+  const { isWord, language, isSpoken, isSecret } = props;
   const theme = useTheme();
   const answered = chosen !== undefined;
   const Question = isSecret && !answered ? Text : Words;
   return (
     <View style={{ gap: 10 }}>
-      <Row gap={4} style={{ justifyContent: "center", marginVertical: 12 }}>
+      <Row gap={8} style={{ justifyContent: "center", marginVertical: 12 }}>
+        {language && <Flag emoji={language.flag} size={28} />}
         <Question
           isSecret
           variant={isWord ? "word" : "headline"}

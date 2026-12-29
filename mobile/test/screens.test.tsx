@@ -27,7 +27,7 @@ import {
   allAnswers, fixMistakes, logAnswer, refreshIfNeeded, restoreProgress, setLevel,
   setMenuLanguage, switchCourse, useApp,
 } from "../src/state/app";
-import { cardChoice, saveFirstTry, sessionCards, writeCards } from "../src/state/cards";
+import { cardChoice, saveFirstTry, sessionCards, wordChoice, wordTask, writeCards } from "../src/state/cards";
 import { allChecks, saveLevelCheck, saveWeekly } from "../src/state/checks";
 import { goals, saveGoals } from "../src/state/goals";
 import { startLogin } from "../src/state/openrouter-login";
@@ -898,6 +898,19 @@ describe("someone new", () => {
     };
     // The example always has one.
     expect((await speakers("toTarget")) - (await speakers("toKnown"))).toBe(1);
+  });
+
+  test.each(["toTarget", "toKnown"] as const)("a word has the flag of its language, %s", async (direction) => {
+    const { known, target } = useApp.getState().course;
+    const [card] = sessionCards({ answerIn: direction, levels: ["a1"] });
+    const { flag } = direction === "toKnown" ? target : known;
+    for (const task of [wordTask(card), wordChoice(card)]) {
+      await renderRouter({
+        _layout: () => <Stack />,
+        index: () => <TaskRunner skill="words" tasks={[task]} onDone={() => {}} />,
+      });
+      expect(screen.getByText(flag)).toBeTruthy();
+    }
   });
 
   test("the flame is only lit after an exercise today", async () => {

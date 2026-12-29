@@ -4,6 +4,7 @@ import type { ChoiceTask } from "../core/task";
 import { playVerdict } from "../device/sounds";
 import { tr } from "../languages/tr";
 import { logAnswer } from "../state/app";
+import { wordLanguage } from "../state/cards";
 import { Text } from "../ui/text";
 import { ChoiceQuestion } from "./choice-question";
 
@@ -72,6 +73,7 @@ export function RaceQuestions({ tasks, onAnswered, onEnd }: Props) {
       <ChoiceQuestion
         key={index}
         question={question}
+        language={wordLanguage(task)}
         options={options}
         correctIndex={correctIndex}
         chosen={chosen}

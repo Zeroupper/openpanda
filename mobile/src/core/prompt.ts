@@ -10,6 +10,7 @@ export type Prompt = {
   question: string;
   answer: string;
   accepted: string[];
+  questionLanguage: Language;
   answerLanguage: Language;
 };
 
@@ -24,6 +25,7 @@ export function promptFor(
         question: word.target,
         answer: word.known.join(", "),
         accepted: word.known,
+        questionLanguage: course.target,
         answerLanguage: course.known,
       }
     : {
@@ -31,6 +33,7 @@ export function promptFor(
         question: word.known[0],
         answer: word.target,
         accepted: book.synonyms(word),
+        questionLanguage: course.known,
         answerLanguage: course.target,
       };
 }
