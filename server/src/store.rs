@@ -12,6 +12,9 @@ use std::{
 const DAY: i64 = 24 * 60 * 60 * 1000;
 const CHEERS_LAST: i64 = 3 * DAY;
 const CHALLENGES_LAST: i64 = 14 * DAY;
+const REPORTS_LAST: i64 = 90 * DAY;
+/// Longer than any answer of the tutor.
+const MOST_REPORTED: usize = 64 * 1024;
 const MOST_FRIENDS: i64 = 100;
 const MOST_OPEN_CHALLENGES: i64 = 5;
 const MOST_QUESTIONS: u32 = 20;
@@ -147,6 +150,18 @@ const LANGUAGES: &str = "
   COMMIT;
 ";
 
+/// What the AI tutor answered that someone found offensive, and which model it was.
+const REPORTS: &str = "
+  BEGIN;
+  CREATE TABLE reports (
+    answer TEXT NOT NULL,
+    model TEXT NOT NULL,
+    at INTEGER NOT NULL
+  );
+  PRAGMA user_version = 7;
+  COMMIT;
+";
+
 /// Time for 3, 2, 1.
 const COUNTDOWN: i64 = 4000;
 
@@ -278,6 +293,12 @@ pub struct LanguageRequest {
     pub news: bool,
 }
 
+#[derive(Deserialize)]
+pub struct Report {
+    pub answer: String,
+    pub model: String,
+}
+
 pub type Words = HashMap<String, (String, String)>;
 
 /// Without a token when the phone allows no notifications.
@@ -367,7 +388,7 @@ impl Store {
         db.set_prepared_statement_cache_capacity(64);
         db.execute_batch(TABLES)?;
         let version: usize = db.query_row("PRAGMA user_version", [], |r| r.get(0))?;
-        for step in [LIVE_CHALLENGES, LOOKS, RACES, PHONES, BY_RIGHT, LANGUAGES].iter().skip(version) {
+        for step in [LIVE_CHALLENGES, LOOKS, RACES, PHONES, BY_RIGHT, LANGUAGES, REPORTS].iter().skip(version) {
             db.execute_batch(step)?;
         }
         // From the time, so that it also goes up over a restart.
@@ -712,6 +733,7 @@ impl Store {
     pub fn clean(&self) -> Answer<()> {
         self.run("DELETE FROM challenges WHERE at < ?", [now() - CHALLENGES_LAST])?;
         self.run("DELETE FROM cheers WHERE at < ?", [now() - CHEERS_LAST])?;
+        self.run("DELETE FROM reports WHERE at < ?", [now() - REPORTS_LAST])?;
         Ok(())
     }
 
@@ -805,6 +827,14 @@ impl Store {
         Ok(())
     }
 
+    pub fn report(&self, r: &Report) -> Answer<()> {
+        if r.answer.is_empty() || r.answer.len() > MOST_REPORTED || r.model.len() > 200 {
+            return Err(No::BadRequest);
+        }
+        self.run("INSERT INTO reports (answer, model, at) VALUES (?, ?, ?)", params![r.answer, r.model, now()])?;
+        Ok(())
+    }
+
     /// Forgets the address, with all it asked for.
     pub fn unsubscribe(&self, token: &str) -> Answer<()> {
         self.db.execute(
@@ -868,6 +898,20 @@ mod tests {
         store.unsubscribe("unknown").unwrap();
         store.unsubscribe(&token).unwrap();
         assert_eq!((count(""), count("WHERE email = 'bo@b.eu'")), (1, 1));
+    }
+
+    #[test]
+    fn a_reported_answer_is_kept_for_a_while() {
+        let store = Store::open(":memory:").unwrap();
+        let report = |answer: &str| store.report(&Report { answer: answer.into(), model: "some/model".into() });
+        assert_eq!(report(""), Err(No::BadRequest));
+        assert_eq!(report(&"a".repeat(MOST_REPORTED + 1)), Err(No::BadRequest));
+        report("old").unwrap();
+        store.db.execute("UPDATE reports SET at = at - ?", [REPORTS_LAST + 1]).unwrap();
+        report("new").unwrap();
+        store.clean().unwrap();
+        let left: String = store.db.query_row("SELECT answer FROM reports", [], |r| r.get(0)).unwrap();
+        assert_eq!(left, "new");
     }
 
     #[test]

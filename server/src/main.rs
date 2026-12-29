@@ -24,7 +24,7 @@ use std::{
     sync::{Arc, Mutex, MutexGuard, mpsc},
     time::{Duration, Instant},
 };
-use store::{LanguageRequest, NewChallenge, No, Phone, Progress, Push, Score, Store, View, read_tag};
+use store::{LanguageRequest, NewChallenge, No, Phone, Progress, Push, Report, Score, Store, View, read_tag};
 use tokio::{
     sync::{Notify, Semaphore},
     time::{interval, timeout},
@@ -458,6 +458,14 @@ async fn request_language(
     Ok(StatusCode::NO_CONTENT)
 }
 
+async fn report(State(app): App, headers: HeaderMap, Json(r): Json<Report>) -> Result<StatusCode, No> {
+    if !app.logins.allows(address(&headers)) {
+        return Err(No::TooMany);
+    }
+    app.store().report(&r)?;
+    Ok(StatusCode::NO_CONTENT)
+}
+
 /// Mail programs open links by themselves, so only the button on it unsubscribes.
 async fn unsubscribe_page() -> Html<&'static str> {
     Html(include_str!("unsubscribe.html"))
@@ -532,6 +540,7 @@ async fn main() -> Result<(), Box<dyn std::error::Error>> {
         .route("/progress", get(saved_courses))
         .route("/progress/{course}", put(save_progress).get(progress))
         .route("/languages", post(request_language))
+        .route("/reports", post(report))
         .route("/unsubscribe/{token}", get(unsubscribe_page).post(unsubscribe))
         .route("/add/{tag}", get(invite))
         // OpenRouter only returns to web pages. The code it adds is of no use here:

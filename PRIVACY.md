@@ -3,9 +3,9 @@
 Last changed: 29 December 2026
 
 OpenPanda has no ads and no tracking, and works without an account. The
-developer does not receive anything you write, say or answer in the app. A server
-of ours only keeps something about you if you turn on Friends or request a
-language: see below.
+developer does not receive anything you write, say or answer in the app, unless
+you report an AI answer. A server of ours only keeps something about you if you
+turn on Friends or request a language: see below.
 
 ## What stays on your phone
 
@@ -48,6 +48,23 @@ if you also tick the box for it do we send you news and offers about OpenPanda.
 
 Every email has a link that deletes your address from the server. You can also
 write to the address below. We do not give your address to anyone else to use.
+
+## Reporting an AI answer, only if you do
+
+The flag at the top of a screen with an AI answer sends that answer, and which AI
+model wrote it, to our server. The answer can repeat what you wrote. It is kept
+without your name or profile and deleted after 90 days.
+
+## Deleting your OpenPanda account and data
+
+- In the app: Friends, your profile, "Delete my friends profile". It deletes the
+  profile, your friends, challenges and the locked copy of your progress at once.
+- Without the app: write to mikloshavlik@todofor.ai with your OpenPanda nickname
+  and tag. We delete the same data within 30 days.
+- For a language request, use the link in our emails, or write to the same
+  address.
+
+Nothing is kept after that.
 
 ## What is sent, and to whom
 

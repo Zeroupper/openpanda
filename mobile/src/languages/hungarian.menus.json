@@ -630,5 +630,9 @@
   "Do you want an AI tutor?": "Szeretnél AI-tanárt?",
   "It plans your week, talks with you and corrects your writing.": "Megtervezi a hetedet, beszélget veled, és kijavítja az írásaidat.",
   "Everything else is free, and you can add it later.": "Minden más ingyenes, és a tanárt később is beállíthatod.",
-  "Start without it": "Kezdés nélküle"
+  "Start without it": "Kezdés nélküle",
+  "Report this AI answer?": "Jelented ezt az AI-választ?",
+  "If it is offensive or harmful, send it to us. We get the last answer of the AI, which can repeat what you wrote, but not who you are.": "Ha sértő vagy káros, küldd el nekünk. Az AI legutóbbi válaszát kapjuk meg, amelyben benne lehet, amit írtál, de azt nem, hogy ki vagy.",
+  "Report": "Jelentés",
+  "Thanks! We’ll look at it.": "Köszönjük! Megnézzük."
 }

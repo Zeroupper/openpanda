@@ -7,6 +7,7 @@ import { createHash } from "node:crypto";
 import { readFileSync } from "node:fs";
 import { Linking, StyleSheet } from "react-native";
 import { courses } from "../src/courses";
+import { useLastAnswer } from "../src/ai/chat";
 import { markExam, writeExam } from "../src/ai/exam";
 import { tutorLesson, type TutorLesson } from "../src/ai/tutor";
 import { answerTalk, markTalk } from "../src/ai/talk";
@@ -452,6 +453,26 @@ describe.each(courses.map((c) => c.id))("%s", (id) => {
     // What they agree to and what is said out loud do not follow it.
     expect(trTarget("Practice")).toBe(menus?.Practice ?? "Practice");
     expect(trKnown("Practice")).toBe(tr("Practice"));
+  });
+
+  test("an AI answer can be reported on the screen that got it", async () => {
+    const sent = jest
+      .spyOn(globalThis, "fetch")
+      .mockImplementation(async () => new Response(null, { status: 204 }));
+    const flag = trKnown("Report this AI answer?");
+    useLastAnswer.setState({ last: { answer: "from another screen", model: "some/model" } });
+    await open("/writing");
+    expect(screen.queryByLabelText(flag)).toBeNull();
+    const last = { answer: '{"prompt":"Something rude"}', model: "some/model" };
+    await act(async () => useLastAnswer.setState({ last }));
+    // Its handler only ends once the question is answered.
+    await act(async () => void fireEvent.press(screen.getByLabelText(flag)));
+    expect(sent).not.toHaveBeenCalled(); // Only after a yes.
+    await act(async () => fireEvent.press(screen.getByText(trKnown("Report"))));
+    const [url, request] = sent.mock.lastCall!;
+    expect(url).toMatch(/\/reports$/);
+    expect(JSON.parse(String(request!.body))).toEqual(last);
+    sent.mockRestore();
   });
 
   test("without a key an exercise shows what the AI does in it", async () => {

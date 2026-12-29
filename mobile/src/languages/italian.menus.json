@@ -629,5 +629,9 @@
   "Do you want an AI tutor?": "Vuoi un tutor IA?",
   "It plans your week, talks with you and corrects your writing.": "Pianifica la tua settimana, parla con te e corregge ciò che scrivi.",
   "Everything else is free, and you can add it later.": "Tutto il resto è gratis, e puoi aggiungerlo più tardi.",
-  "Start without it": "Inizia senza"
+  "Start without it": "Inizia senza",
+  "Report this AI answer?": "Segnalare questa risposta dell’IA?",
+  "If it is offensive or harmful, send it to us. We get the last answer of the AI, which can repeat what you wrote, but not who you are.": "Se è offensiva o dannosa, inviacela. Riceviamo l’ultima risposta dell’IA, che può ripetere ciò che hai scritto, ma non chi sei.",
+  "Report": "Segnala",
+  "Thanks! We’ll look at it.": "Grazie! La esamineremo."
 }

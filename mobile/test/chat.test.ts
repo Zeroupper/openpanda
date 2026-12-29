@@ -1,4 +1,4 @@
-import { chat } from "../src/ai/chat";
+import { chat, useLastAnswer } from "../src/ai/chat";
 
 jest.mock("../src/data/api-key", () => ({ loadApiKey: () => "test" }));
 
@@ -29,4 +29,13 @@ test("cancelling during backoff stops the next paid attempt", async () => {
   controller.abort();
   await expect(response).rejects.toBe(controller.signal.reason);
   expect(post).toHaveBeenCalledTimes(1);
+});
+
+test("the last answer is kept, so that it can be reported", async () => {
+  const content = '```json\n{"say":"Hi"}\n```';
+  jest
+    .spyOn(globalThis, "fetch")
+    .mockResolvedValue(Response.json({ choices: [{ message: { content } }] }));
+  expect(await chat(request)).toEqual({ say: "Hi" });
+  expect(useLastAnswer.getState().last?.answer.trim()).toBe('{"say":"Hi"}');
 });

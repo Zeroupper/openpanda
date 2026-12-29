@@ -133,6 +133,11 @@ export type LanguageRequest = {
 
 export const requestLanguage = (request: LanguageRequest) => call("/languages", { json: request });
 
+/** An answer of the AI that is offensive, and the model it came from. */
+export type Report = { answer: string; model: string };
+
+export const sendReport = (report: Report) => call("/reports", { json: report });
+
 type Opened = { token: string; view: View };
 
 export const createProfile = async (name: string, recovery: string): Promise<Opened> =>

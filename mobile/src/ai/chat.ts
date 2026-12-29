@@ -1,7 +1,11 @@
+import { create } from "zustand";
 import { aiModel, defaultModel } from "../data/settings";
 import { loadApiKey } from "../data/api-key";
 import { ShownError } from "../core/shown-error";
 import { tr } from "../languages/tr";
+
+/** The last answer of the AI, which can be reported. */
+export const useLastAnswer = create<{ last?: { answer: string; model: string } }>()(() => ({}));
 
 export class AiError extends ShownError {}
 
@@ -67,7 +71,12 @@ export async function chat<T>(request: Request): Promise<T> {
     signal?.throwIfAborted();
     const { status, retryAfter, answer } = await post(key, body, request.timeoutMs ?? 25_000, signal);
     signal?.throwIfAborted();
-    if (status === 200) return parse<T>(answer);
+    if (status === 200) {
+      const content = readContent(answer);
+      const parsed = parseJson<T>(content);
+      useLastAnswer.setState({ last: { answer: content, model } });
+      return parsed;
+    }
     if (status === 401) throw new AiError(tr("Invalid API key. Check it in Profile."));
     if (status === 402) throw new AiError(tr("Not enough OpenRouter credit in your account."));
     if (status === 429 && attempt <= 2) {
@@ -107,16 +116,18 @@ async function post(key: string, body: string, timeoutMs: number, signal?: Abort
   }
 }
 
-function parse<T>(answer: string): T {
-  const json = <R>(source: string): R => {
-    try {
-      return JSON.parse(source);
-    } catch {
-      throw new AiError(tr("Could not read the response, try again."));
-    }
-  };
+function parseJson<T>(source: string): T {
+  try {
+    return JSON.parse(source);
+  } catch {
+    throw new AiError(tr("Could not read the response, try again."));
+  }
+}
+
+/** The JSON the model wrote. */
+function readContent(answer: string): string {
   type Reply = { choices?: { finish_reason?: string; message?: { content?: string | null } }[] };
-  const choice = json<Reply>(answer).choices?.[0];
+  const choice = parseJson<Reply>(answer).choices?.[0];
   if (!choice) throw new AiError(tr("Got an empty response, try again."));
   if (choice.finish_reason === "length") {
     throw new AiError(tr("The response was too long. Try again."));
@@ -124,5 +135,5 @@ function parse<T>(answer: string): T {
   const content = choice.message?.content?.trim();
   if (!content) throw new AiError(tr("The model gave no answer, try again."));
   // Some models put it in a ```json fence.
-  return json<T>(content.replace(/^```[a-zA-Z]*\s*/, "").replace(/```$/, ""));
+  return content.replace(/^```[a-zA-Z]*\s*/, "").replace(/```$/, "");
 }

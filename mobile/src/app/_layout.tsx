@@ -8,6 +8,7 @@ import { reloadAsync } from "expo-updates";
 import { useEffect, useRef } from "react";
 import { ConfirmSheet } from "../components/confirm";
 import { LiveCard } from "../components/live-card";
+import { ReportButton } from "../components/report-button";
 import { UpdateSheet } from "../components/update-sheet";
 import { useLive } from "../components/use-live";
 import { Welcome } from "../components/welcome";
@@ -72,7 +73,7 @@ export default function App() {
       {isNew ? (
         <Welcome onSetUpTutor={() => (wantsTutor.current = true)} />
       ) : (
-        <Stack key={opened} screenOptions={{ ...header, title: "" }}>
+        <Stack key={opened} screenOptions={{ ...header, title: "", headerRight: ReportButton }}>
           <Stack.Screen name="(tabs)" options={{ headerShown: false }} />
           <Stack.Screen name="streak" options={{ headerShown: false, animation: "fade" }} />
         </Stack>
