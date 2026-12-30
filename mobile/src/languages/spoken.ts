@@ -39,6 +39,7 @@ export const spokenLanguages: Spoken[] = [
   spoken("Dutch", "Nederlands", "nl-NL", () => require("./menus/nl-NL.json")),
   spoken("Turkish", "Türkçe", "tr-TR", () => require("./menus/tr-TR.json")),
   spoken("Indonesian", "Bahasa Indonesia", "id-ID", () => require("./menus/id-ID.json")),
+  spoken("Ukrainian", "Українська", "uk-UA", () => require("./menus/uk-UA.json")),
 ];
 
 export const ownName = (language: Spoken) =>
