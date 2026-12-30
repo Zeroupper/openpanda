@@ -15,21 +15,23 @@ import { SentenceBuilder } from "../src/components/sentence-builder";
 import { TaskRunner } from "../src/components/task-runner";
 import { WordFeedback } from "../src/components/word-question";
 import { bare } from "../src/core/check-answer";
+import { addDays } from "../src/core/days";
 import { promptFor } from "../src/core/prompt";
+import { newState } from "../src/core/srs";
 import { placeAt } from "../src/core/place-at";
 import { grammarRoundSize, sentenceTiles, type Task } from "../src/core/task";
 import { database } from "../src/data/database";
-import { reviewStates } from "../src/data/reviews";
+import { reviewStates, saveReview } from "../src/data/reviews";
 import { courseSetting, saveExam } from "../src/data/settings";
 import { playVerdict } from "../src/device/sounds";
 import { canListen, listen } from "../src/device/microphone";
 import { speak } from "../src/device/speech";
 import { tr, trKnown, trTarget } from "../src/languages/tr";
 import {
-  allAnswers, fixMistakes, logAnswer, refreshIfNeeded, restoreProgress, setLevel,
+  allAnswers, fixMistakes, logAnswer, refreshIfNeeded, refreshProgress, restoreProgress, setLevel,
   setMenuLanguage, switchCourse, useApp,
 } from "../src/state/app";
-import { cardChoice, saveFirstTry, sessionCards, wordChoice, wordTask, writeCards } from "../src/state/cards";
+import { cardChoice, readCards, saveFirstTry, sessionCards, wordChoice, wordTask, writeCards } from "../src/state/cards";
 import { allChecks, saveLevelCheck, saveWeekly } from "../src/state/checks";
 import { goals, saveGoals } from "../src/state/goals";
 import { startLogin } from "../src/state/openrouter-login";
@@ -152,9 +154,7 @@ jest.mock("expo-secure-store", () => {
   };
 });
 
-const open = async (initialUrl: string) => {
-  await renderRouter("src/app", { initialUrl });
-};
+const open = (initialUrl: string) => renderRouter("src/app", { initialUrl });
 
 const routes = [
   "/",
@@ -938,6 +938,33 @@ describe("someone new", () => {
       });
       expect(screen.getByText(flag)).toBeTruthy();
     }
+  });
+
+  test("missed days are named, and new words win the hearts back", async () => {
+    const { book, db } = useApp.getState();
+    jest.useFakeTimers({ now: new Date(2027, 0, 5, 12) }); // At night the panda is asleep.
+    const now = Date.now();
+    db.runSync("INSERT INTO settings (key, value) VALUES (?, ?)", [
+      "session_done:1", new Date(addDays(now, -3)).toISOString(),
+    ]);
+    const [known, missed] = book.words.filter((w) => w.level === "a1");
+    const review = (wordId: number, quality: number) =>
+      saveReview(db, { ...newState(wordId, "toKnown"), dueAt: 1, lastReviewedAt: now }, quality);
+    review(known.id, 5);
+    review(missed.id, 1);
+    refreshProgress();
+    expect(useApp.getState().stats).toMatchObject({ streak: 1, hearts: 1, wordsToNextHeart: 19 });
+    const router = await open("/");
+    expect(
+      screen.getByText("You missed 2 days. It cost 2 hearts, but your streak is safe."),
+    ).toBeTruthy();
+    await press("Win back your hearts");
+    expect(screen).toHavePathname("/study");
+    const params = new URLSearchParams(router.getPathnameWithParams().split("?")[1]);
+    const ids = readCards(params.get("cards")!).map((c) => c.wordId);
+    expect(ids).toHaveLength(20);
+    expect(ids).toContain(missed.id);
+    expect(ids).not.toContain(known.id);
   });
 
   test("the flame is only lit after an exercise today", async () => {

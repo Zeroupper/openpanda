@@ -7,7 +7,8 @@ import { shuffle } from "../core/shuffle";
 import type { ChoiceTask, WordTask } from "../core/task";
 import { buildSession, cardKey, type Card } from "../core/session";
 import { applyReview, directionCode, directionOf, newState, quality, type Direction } from "../core/srs";
-import { reviewState, reviewStates, saveReview } from "../data/reviews";
+import type { Word } from "../courses";
+import { correctAnswers, reviewState, reviewStates, saveReview } from "../data/reviews";
 import { appSetting, courseSetting, setCourseSetting } from "../data/settings";
 import { toast } from "../device/dialogs";
 import { tr } from "../languages/tr";
@@ -121,8 +122,27 @@ export function saveFirstTry(card: Card, grade: Grade) {
   if (useApp.getState().reviews) useApp.setState({ reviews: null });
 }
 
-export function startCards(choice: CardChoice) {
-  const cards = sessionCards(choice);
+export const startCards = (choice: CardChoice) => study(sessionCards(choice));
+
+/** Words never right so far, those of the chosen levels first. */
+export function startNewWords() {
+  const { book, db } = useApp.getState();
+  const { answerIn, levels } = cardChoice();
+  const learned = new Set(correctAnswers(db).map((c) => c.wordId));
+  const isChosen = (w: Word) => levels.includes(w.level);
+  const words = book.words.filter((w) => !learned.has(w.id));
+  study(
+    buildSession({
+      words: [...words.filter(isChosen), ...words.filter((w) => !isChosen(w))],
+      directions: directions[answerIn],
+      states: [],
+      size: sessionSize(),
+      now: Date.now(),
+    }),
+  );
+}
+
+function study(cards: Card[]) {
   if (cards.length === 0) toast(tr("No cards to practise with these settings."));
   else router.push({ pathname: "/study", params: { cards: writeCards(cards) } });
 }

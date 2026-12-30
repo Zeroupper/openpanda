@@ -2,6 +2,7 @@ import { router, useFocusEffect } from "expo-router";
 import { useCallback, useRef, useState } from "react";
 import { AppState } from "react-native";
 import { AddKey } from "../../components/add-key";
+import { HeartsCard } from "../../components/hearts-card";
 import { skillLabel } from "../../components/skills";
 import { Teacher } from "../../components/teacher";
 import { TroubleCard } from "../../components/trouble-card";
@@ -86,6 +87,7 @@ export default function Home() {
           <Text>{minutesToday()}</Text>
         </Card>
       )}
+      <HeartsCard />
       <Group>
         <ListRow
           icon="insights"

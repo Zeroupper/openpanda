@@ -1,11 +1,12 @@
 import { router } from "expo-router";
 import { Tabs } from "expo-router/js-tabs";
 import { useEffect, useState } from "react";
-import { AppState } from "react-native";
+import { Animated, AppState } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { CourseSheet } from "../../components/course-sheet";
 import { Flags } from "../../components/flags";
 import { skillIcons } from "../../components/skills";
+import { daysAway } from "../../core/mascot";
 import { toast } from "../../device/dialogs";
 import { isFixedInKnown, tr } from "../../languages/tr";
 import { refreshIfNeeded, useApp } from "../../state/app";
@@ -62,7 +63,9 @@ const bright = { orange: "#ff9f1c", coral: "#ff5d73" };
 
 function Header() {
   const { surface, dark, hues, outline } = useTheme();
-  const { streak, exercisesToday, hearts, wordsToNextHeart } = useApp((s) => s.stats);
+  const { streak, exercisesToday, hearts, wordsToNextHeart, activeDays } = useApp((s) => s.stats);
+  // Until the next exercise.
+  const isBroken = daysAway(activeDays, Date.now()) > 0;
   const course = useApp((s) => s.course);
   const [picking, setPicking] = useState(false);
   const insets = useSafeAreaInsets();
@@ -94,7 +97,8 @@ function Header() {
           label={tr("Streak (days)")}
         />
         <Counter
-          icon="favorite"
+          icon={isBroken ? "heart-broken" : "favorite"}
+          shakes={isBroken}
           color={hearts > 0 ? colors.coral : outline}
           value={hearts}
           label={
@@ -117,22 +121,48 @@ function Header() {
   );
 }
 
-type CounterProps = { icon: IconName; color: string; value: number; label: string };
+type CounterProps = {
+  icon: IconName;
+  color: string;
+  value: number;
+  label: string;
+  /** Once, when it starts. */
+  shakes?: boolean;
+};
 
 /** Says what it counts when tapped. */
-const Counter = ({ icon, color, value, label }: CounterProps) => (
-  <Pressable
-    accessibilityRole="button"
-    accessibilityLabel={`${label}: ${value}`}
-    hitSlop={10}
-    onPress={() => toast(label)}
-  >
-    <Row gap={5}>
-      <Icon name={icon} size={26} color={color} />
-      {/* At one size, so that the row always fits. */}
-      <Text weight={800} color={color} style={{ fontSize: 24, lineHeight: 32 }}>
-        {value}
-      </Text>
-    </Row>
-  </Pressable>
-);
+function Counter({ icon, color, value, label, shakes = false }: CounterProps) {
+  const [turn] = useState(() => new Animated.Value(0));
+  useEffect(() => {
+    if (!shakes) return;
+    const shake = Animated.sequence(
+      [1, -1, 1, -1, 0].map((toValue) =>
+        Animated.timing(turn, { toValue, duration: 110, useNativeDriver: true }),
+      ),
+    );
+    const start = setTimeout(() => shake.start(), 600);
+    return () => {
+      clearTimeout(start);
+      shake.stop();
+    };
+  }, [shakes, turn]);
+  const rotate = turn.interpolate({ inputRange: [-1, 1], outputRange: ["-20deg", "20deg"] });
+  return (
+    <Pressable
+      accessibilityRole="button"
+      accessibilityLabel={`${label}: ${value}`}
+      hitSlop={10}
+      onPress={() => toast(label)}
+    >
+      <Row gap={5}>
+        <Animated.View style={{ transform: [{ rotate }] }}>
+          <Icon name={icon} size={26} color={color} />
+        </Animated.View>
+        {/* At one size, so that the row always fits. */}
+        <Text weight={800} color={color} style={{ fontSize: 24, lineHeight: 32 }}>
+          {value}
+        </Text>
+      </Row>
+    </Pressable>
+  );
+}

@@ -3,9 +3,18 @@ import { addDays, dayOf } from "./days";
 import { grammarLevels, type GrammarLevel } from "./level";
 import type { ReviewState } from "./srs";
 
-export const wordsPerHeart = 50;
-export const maxHearts = 5;
-const startingHearts = 3;
+const wordsPerHeart = 50;
+const maxHearts = 5;
+/** New words that win back the first heart, the second and the third. */
+const refill = [35, 20, 15];
+/** Everyone starts with these. */
+export const refillHearts = refill.length;
+/** Days before it keep the old price, so that no streak changes. */
+const refillSince = new Date(2026, 11, 30).getTime();
+
+export const wordsForHeart = (hearts: number, day: number) =>
+  (day >= refillSince ? refill[hearts] : undefined) ?? wordsPerHeart;
+
 const answersToMaster = 3;
 
 /** How well a word is known: missed last time, right since then, or right three
@@ -78,7 +87,7 @@ export function computeStats(h: History, now: number): Stats {
   const learned = perLevel.reduce((sum, l) => sum + l.learned, 0);
   const known = new Set(h.words.map((w) => w.id));
   const today = dayOf(now);
-  const { streak, hearts } = streakAndHearts(h.exerciseTimes, h.learnedTimes, now);
+  const { streak, hearts, wordsToNextHeart } = streakAndHearts(h.exerciseTimes, h.learnedTimes, now);
   return {
     words: h.words.length,
     learned,
@@ -89,8 +98,7 @@ export function computeStats(h: History, now: number): Stats {
     activeDays: [...new Set(h.exerciseTimes.map(dayOf))],
     streak,
     hearts,
-    wordsToNextHeart:
-      hearts >= maxHearts ? 0 : wordsPerHeart - (h.learnedTimes.length % wordsPerHeart),
+    wordsToNextHeart,
     learnedAt: h.correct.filter((c) => known.has(c.wordId)).map((c) => c.firstAt),
     levels: perLevel,
   };
@@ -101,28 +109,31 @@ export function computeStats(h: History, now: number): Stats {
  * never charged: it is not over yet. */
 export function streakAndHearts(exerciseTimes: number[], learnedTimes: number[], now: number) {
   let streak = 0;
-  let hearts = startingHearts;
-  if (exerciseTimes.length === 0) return { streak, hearts };
+  let hearts = refillHearts;
+  if (exerciseTimes.length === 0) return { streak, hearts, wordsToNextHeart: wordsPerHeart };
 
   const active = new Set(exerciseTimes.map(dayOf));
   const learnedOn = new Map<number, number>();
   for (const t of learnedTimes) learnedOn.set(dayOf(t), (learnedOn.get(dayOf(t)) ?? 0) + 1);
 
   const today = dayOf(now);
+  /** Since the last heart. */
   let learned = 0;
-  let earned = 0;
   for (let day = Math.min(...active); day <= today; day = addDays(day, 1)) {
     if (active.has(day)) streak++;
     else if (day !== today) {
       if (hearts > 0) hearts--;
       else streak = 0;
+      // Or words from before would win the heart straight back.
+      if (day >= refillSince) learned = 0;
     }
     // Earned on the day itself, so a backlog of words cannot make up for a long
     // absence afterwards.
     learned += learnedOn.get(day) ?? 0;
-    const total = Math.floor(learned / wordsPerHeart);
-    hearts = Math.min(maxHearts, hearts + total - earned);
-    earned = total;
+    for (let price; learned >= (price = wordsForHeart(hearts, day)); learned -= price) {
+      hearts = Math.min(maxHearts, hearts + 1);
+    }
   }
-  return { streak, hearts };
+  const wordsToNextHeart = hearts >= maxHearts ? 0 : wordsForHeart(hearts, today) - learned;
+  return { streak, hearts, wordsToNextHeart };
 }

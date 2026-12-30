@@ -26,9 +26,10 @@ function words(mood: Mood, { activeDays, streak }: Stats, now: number): string {
     case "worried":
       return tr("The day is almost over. One quick round?");
     case "sad":
+      if (streak === 0) return tr("Your streak is gone. Today we start a new one!");
       return away === 1
-        ? tr("I missed you yesterday…")
-        : tr("{0} days without you. I missed you!", away);
+        ? tr("You missed yesterday. It cost a heart, but your streak is safe.")
+        : tr("You missed {0} days. It cost {0} hearts, but your streak is safe.", away);
     case "sleepy":
       return activeDays.includes(dayOf(now))
         ? tr("Good night! See you tomorrow.")
@@ -84,6 +85,9 @@ export function Teacher({ news }: { news?: string }) {
   );
 
   const now = Date.now();
+  const mood = moodOf(stats, now);
+  // What missed days have cost goes before the news.
+  const greeting = (mood !== "sad" && news) || words(mood, stats, now);
   return (
     <View style={{ flexDirection: "row", alignItems: "center", marginBottom: -31, zIndex: 1 }}>
       <Pressable
@@ -110,7 +114,7 @@ export function Teacher({ news }: { news?: string }) {
         />
         <View style={{ flexShrink: 1, backgroundColor: card, borderRadius: 22, padding: 14 }}>
           <Words weight={700}>
-            {wisdom === undefined ? news || words(moodOf(stats, now), stats, now) : wisdoms()[wisdom]}
+            {wisdom === undefined ? greeting : wisdoms()[wisdom]}
           </Words>
         </View>
       </View>

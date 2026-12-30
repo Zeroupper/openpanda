@@ -100,6 +100,37 @@ describe("streak and hearts", () => {
     ["not earned after the fact", run([1, 8], 8, 500), [1, 0]],
     ["nothing done", run([], 20), [0, 3]],
   ])("%s", (_, actual, expected) => expect(actual).toEqual(expected));
+
+  /** Three days missed, then back with `learned` new words. */
+  const back = (learned: number) => {
+    const at = (d: number) => new Date(2027, 0, d, 12).getTime();
+    const { hearts, wordsToNextHeart } = streakAndHearts(
+      [at(1), at(5)],
+      Array(learned).fill(at(5)),
+      at(5),
+    );
+    return [hearts, wordsToNextHeart];
+  };
+  test.each([
+    [0, [0, 35]],
+    [34, [0, 1]],
+    [35, [1, 20]],
+    [55, [2, 15]],
+    [70, [3, 50]],
+    [120, [4, 50]],
+    [170, [5, 0]],
+  ])("%i new words win back hearts", (learned, expected) =>
+    expect(back(learned)).toEqual(expected),
+  );
+
+  test("words from before a missed day do not win its heart back", () => {
+    const at = (d: number) => new Date(2027, 0, d, 12).getTime();
+    expect(streakAndHearts([at(1), at(3)], Array(40).fill(at(1)), at(3))).toEqual({
+      streak: 2,
+      hearts: 2,
+      wordsToNextHeart: 15,
+    });
+  });
 });
 
 test("learned after one right answer, mastered after three", () => {
