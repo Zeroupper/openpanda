@@ -23,10 +23,11 @@ import { placeAt } from "../src/core/place-at";
 import { grammarRoundSize, sentenceTiles, type Task } from "../src/core/task";
 import { database } from "../src/data/database";
 import { reviewStates, saveReview } from "../src/data/reviews";
-import { courseSetting, saveExam } from "../src/data/settings";
+import { courseSetting, saveExam, setCourseSetting } from "../src/data/settings";
 import { playVerdict } from "../src/device/sounds";
 import { canListen, listen } from "../src/device/microphone";
 import { speak } from "../src/device/speech";
+import { spokenLanguages } from "../src/languages/spoken";
 import { menuText, tr, trKnown, trTarget } from "../src/languages/tr";
 import {
   allAnswers, fixMistakes, logAnswer, refreshIfNeeded, refreshProgress, restoreProgress, setLevel,
@@ -41,7 +42,7 @@ import { goals, saveGoals } from "../src/state/goals";
 import { startLogin } from "../src/state/openrouter-login";
 import { useShown } from "../src/state/shown-word";
 import { hues, palettes } from "../src/ui/palettes";
-import { currentWeek, writeReview } from "../src/state/week";
+import { currentWeek, weekPlan, writeReview } from "../src/state/week";
 import { finishLesson, todayLesson, writeLesson } from "../src/state/today";
 
 // English menus in the course from Hungarian, to find things by.
@@ -1244,6 +1245,20 @@ describe("someone new", () => {
     useApp.getState().db.runSync("DELETE FROM settings");
     await review;
     expect(currentWeek().review).toBeUndefined();
+  });
+
+  test("a review in another language is written again, an old one is in the course's", async () => {
+    const { course } = useApp.getState();
+    await writeReview();
+    expect(weekPlan().week.review).toBeDefined();
+    setSpoken(spokenLanguages.find((l) => l.name === "Polish")!);
+    expect(weekPlan().week.review).toBeUndefined();
+    await writeReview();
+    expect(weekPlan().week.review?.language).toBe("Polish");
+    setSpoken(course.known);
+    const { language: _, ...old } = currentWeek().review!;
+    setCourseSetting(useApp.getState().db, "week", JSON.stringify({ ...currentWeek(), review: old }));
+    expect(weekPlan().week.review).toEqual(old);
   });
 
   test("a level check done again soon replaces the last one", () => {

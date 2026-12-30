@@ -9,6 +9,8 @@ export type Review = {
   missing: string;
   plan: string;
   tip: string;
+  /** Missing in those from before it could be picked: the course's own. */
+  language?: string;
 };
 
 export type Week = {

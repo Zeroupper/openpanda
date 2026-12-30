@@ -3,7 +3,7 @@ import type { Skill } from "../core/answers";
 import { checksRecord, planSkills, weakestFirst } from "../core/check";
 import { weekStart } from "../core/days";
 import { openMistakes, studentRecord } from "../core/record";
-import { daysOf, nextWeek, plannedFor, refocus, type Week } from "../core/week";
+import { daysOf, nextWeek, plannedFor, refocus, type Review, type Week } from "../core/week";
 import { courseSetting, setCourseSetting } from "../data/settings";
 import { micWorks } from "../device/microphone";
 import { allAnswers, useApp } from "./app";
@@ -38,10 +38,17 @@ export function currentWeek(now = Date.now(), checks?: ReturnType<typeof allChec
   return week;
 }
 
+/** Whether the tutor wrote it in the language the learner has now. */
+function isReadable(review?: Review) {
+  const { course, spoken } = useApp.getState();
+  return (review?.language ?? course.known.name) === spoken.name;
+}
+
 /** This week with what each day is about and what to do now. A lesson stands in
  * for what this phone cannot do at the moment. */
 export function weekPlan(now = Date.now(), checks = allChecks()) {
-  const week = currentWeek(now, checks);
+  const saved = currentWeek(now, checks);
+  const week = isReadable(saved.review) ? saved : { ...saved, review: undefined };
   const days = daysOf(week, checks.at(-1)).map((skill) => (canDo(skill) ? skill : "lesson"));
   const planned = plannedFor(week, days, now);
   return { week, days, planned, isDone: week.done.includes(planned.day) };
@@ -78,11 +85,11 @@ export function learnerRecord(now = Date.now()): string {
 
 /** Has the tutor look back and plan the week. */
 export async function writeReview(signal?: AbortSignal) {
-  const { db } = useApp.getState();
+  const { db, spoken } = useApp.getState();
   const { start } = currentWeek();
   const { focus, ...review } = await weekReview(learnerRecord(), signal);
   const week = currentWeek();
   // Meanwhile it can be another course, or another week.
   if (useApp.getState().db !== db || week.start !== start) return;
-  save({ ...week, review, focus: refocus(week, focus.filter(canDo), Date.now()) });
+  save({ ...week, review: { ...review, language: spoken.name }, focus: refocus(week, focus.filter(canDo), Date.now()) });
 }
