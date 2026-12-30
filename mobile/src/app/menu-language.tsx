@@ -29,6 +29,7 @@ export default function MenuLanguage() {
       </Group>
       <LanguageList
         search={tr("Search")}
+        without={course.target.name}
         selected={menusInTarget ? "" : spoken.name}
         onPick={(language) => pick(() => setSpoken(language))}
       />

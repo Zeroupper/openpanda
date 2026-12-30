@@ -10,16 +10,20 @@ const byName = [...spokenLanguages].sort((a, b) => ownName(a).localeCompare(ownN
 type Props = {
   search: string;
   selected?: string;
+  /** Not in the list. */
+  without?: string;
   onPick: (language: Spoken) => void;
 };
 
 /** Every language the menus can be in, by its own name. That of the phone is first. */
-export function LanguageList({ search, selected, onPick }: Props) {
+export function LanguageList({ search, selected, without, onPick }: Props) {
   const [query, setQuery] = useState("");
   const [first] = useState(phoneLanguage);
   const wanted = fold(query.trim().toLowerCase());
-  const found = [...new Set([...(first ? [first] : []), ...byName])].filter((l) =>
-    [ownName(l), l.name].some((name) => fold(name.toLowerCase()).includes(wanted)),
+  const found = [...new Set([...(first ? [first] : []), ...byName])].filter(
+    (l) =>
+      l.name !== without &&
+      [ownName(l), l.name].some((name) => fold(name.toLowerCase()).includes(wanted)),
   );
   return (
     <>

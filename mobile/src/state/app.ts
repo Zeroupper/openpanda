@@ -85,9 +85,10 @@ function progress(db: SQLiteDatabase, book: WordBook) {
   };
 }
 
-/** Until one is picked, the one the course is explained in. */
-const savedSpoken = (course: Course) =>
-  spokenLanguages.find((l) => l.name === appSetting("spoken")) ?? course.known;
+/** The one the course is explained in, until another is picked. Nobody learns what
+ * they speak: that course is for someone else on this phone. */
+const savedSpoken = ({ known, target }: Course) =>
+  spokenLanguages.find((l) => l.name === appSetting("spoken") && l.name !== target.name) ?? known;
 
 function load(course: Course, spoken = savedSpoken(course)) {
   setCurrentCourse(course);
@@ -140,7 +141,7 @@ export function switchCourse(course: Course) {
 export function setSpoken(language: Spoken) {
   setAppSetting("spoken", language.name);
   // Before a course is picked there is none to come back to.
-  if (useApp.getState().isNew) useApp.setState((s) => load(s.course));
+  if (useApp.getState().isNew) useApp.setState((s) => load(s.course, language));
   else setMenusInTarget(false);
 }
 

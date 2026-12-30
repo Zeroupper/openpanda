@@ -19,10 +19,10 @@ import { LanguageRequest } from "./language-request";
 import { Mascot } from "./mascot";
 
 /** In their own language first. English is what most others can follow. */
-const coursesFor = (spoken: Spoken) => [
-  ...courses.filter((c) => c.known.name === spoken.name),
-  ...courses.filter((c) => c.known.name !== spoken.name && c.known.name === "English"),
-];
+const coursesFor = ({ name }: Spoken) =>
+  [name, "English"]
+    .flatMap((known) => courses.filter((c) => c.known.name === known && c.target.name !== name))
+    .filter((c, i, all) => all.findIndex((o) => o.target === c.target) === i);
 
 type Step = "speak" | "about" | "learn" | "tutor" | "request";
 

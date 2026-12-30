@@ -176,11 +176,14 @@ function resume(draft: Draft): WrittenLesson | undefined {
 
 /** A paid lesson survives leaving halfway through, even across a restart. */
 export async function writeLesson(signal?: AbortSignal): Promise<WrittenLesson> {
-  const { db, level } = useApp.getState();
+  const { course, db, level, spoken } = useApp.getState();
   const now = Date.now();
   const goals = goalsRecord();
   // The weekly review can arrive while a paid lesson is already under way.
-  const key = JSON.stringify([dayOf(now), level, goals, aiModel(), cardChoice(), sessionSize()]);
+  const key = JSON.stringify([
+    ...[dayOf(now), level, goals, aiModel(), cardChoice(), sessionSize()],
+    ...(spoken.name === course.known.name ? [] : [spoken.name]),
+  ]);
   const saved = courseSetting(db, "pending_lesson");
   if (saved) {
     const draft = JSON.parse(saved) as Draft;

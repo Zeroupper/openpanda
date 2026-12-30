@@ -1272,3 +1272,14 @@ test("an unknown address is not mistaken for a screen", async () => {
   await open("/nowhere");
   expect(screen.getByText(/Unmatched/)).toBeTruthy();
 });
+
+test("nobody is offered the language they speak", async () => {
+  useApp.setState({ isNew: true });
+  await open("/");
+  await act(async () => fireEvent.press(screen.getByText("Français")));
+  await act(async () => fireEvent.press(screen.getByText(tr("Next"))));
+  expect(screen.queryByText("Français")).toBeNull();
+  expect(screen.getByText("Danois")).toBeTruthy();
+  switchCourse(courses.find((c) => c.id === "french")!);
+  expect(useApp.getState().spoken.name).toBe("English");
+});
