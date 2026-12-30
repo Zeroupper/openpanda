@@ -1,36 +1,38 @@
+import { formats } from "../core/exam";
 import type { Level } from "../core/level";
 import { gapRules } from "./check-questions";
 import { names } from "./names";
 
-/** Questions in each part. Sections weigh equally in the final score, so these
- * only affect how granular each percentage is. */
-const sizes = { grammar: 20, vocabulary: 20, reading: 5, listening: 5, writing: 2 };
+/** Questions on each text. */
+const perText = 5;
 
-/** Reading and listening are sat on two unrelated texts, so a single unlucky
- * topic cannot sink the whole section. */
-const textCount = 2;
+/** The checker drops some. */
+const spare = 3;
 
-type Length = { reading: string; listening: string; writing: string; speaking: string };
-const length: Record<Level, Length> = {
+type Task = { reading: string; listening: string; writing: string[]; speaking: string };
+const tasks: Record<Level, Task> = {
   a1: {
-    reading: "70-100",
+    reading: "70-100 words. The first is three short notices or messages, the second a simple personal text",
     listening: "50-70",
-    writing: "each answerable in 2-3 very simple sentences",
+    writing: ["a short message to a friend", "a few lines about themselves, their home or their day"],
     speaking: "1-2 very simple sentences",
   },
   a2: {
-    reading: "110-150",
+    reading: "110-150 words. The first is a few messages or notices, the second a short email or article",
     listening: "80-110",
-    writing: "each answerable in 4-6 connected sentences",
+    writing: ["a message that answers, asks or invites", "a short story about something that happened"],
     speaking: "2-3 sentences",
   },
   b1: {
-    reading: "160-220",
+    reading: "160-220 words. The first is an email or a letter, the second a story or an article",
     listening: "120-160",
-    writing: "each answerable in a short paragraph of 6-10 sentences",
+    writing: ["an email or a story, with three points it has to cover"],
     speaking: "3-5 sentences",
   },
 };
+
+/** The language of "instructions". */
+const instructed = (level: Level) => (formats[level].isAdvanced ? names().target : names().known);
 
 /** Deliberately generous: this is a progress check, and a learner who is
  * understood has succeeded at their level. */
@@ -60,7 +62,7 @@ understand, not whether the sentence is polished.
 - Full marks (100) for a coherent paragraph with appropriate tense choice,
   linking, and reasonable word choice; small slips are fine.
 - 70-90 for a good answer with a noticeable error in tense/aspect, article use,
-  or collocation, or one that is thinner than the task asked for.
+  or collocation.
 - 40-60 when errors interrupt the reading, or the answer does not develop the
   point at all.
 - 0-30 for off-topic, empty, or unintelligible answers.
@@ -74,12 +76,12 @@ export function weeklyPrompt(level: Level, canSpeak: boolean): string {
   const parts = [
     ...(canSpeak
       ? [
-          `"speaking"  — 1 question the student answers OUT LOUD, in ${length[level].speaking}. "prompt": one concrete, personal question in ${target}, easy to understand. "passage" and "passage_title" are empty.`,
+          `"speaking"  — 1 question the student answers OUT LOUD, in ${tasks[level].speaking}. "prompt": one concrete, personal question in ${target}, easy to understand. "passage" and "passage_title" are empty.`,
         ]
       : []),
-    `"reading"   — a passage + ${sizes.reading} multiple-choice questions. "passage": a ${target} text of ${length[level].reading} words, "passage_title": its short title.`,
-    `"listening" — a script + ${sizes.listening} multiple-choice questions. "passage": a natural spoken script of ${length[level].listening} words, READ ALOUD to the student, who never sees it: short sentences, no unusual names. "passage_title": a short title.`,
-    `"writing"   — 1 task with a concrete, personal subject, ${length[level].writing}. "passage" and "passage_title" are empty.`,
+    `"reading"   — a passage + ${perText} multiple-choice questions. "passage": one ${target} text of ${tasks[level].reading.split(".")[0]}, "passage_title": its short title.`,
+    `"listening" — a script + ${perText} multiple-choice questions. "passage": a natural spoken script of ${tasks[level].listening} words, READ ALOUD to the student, who never sees it: short sentences, no unusual names. "passage_title": a short title.`,
+    `"writing"   — 1 task with a concrete, personal subject, to answer in at least ${formats[level].shortText} words. "passage" and "passage_title" are empty.`,
   ];
   return `You are the personal ${target} tutor of a ${known} speaker and write their short test for the end of the week, at CEFR ${lv} level.
 
@@ -89,73 +91,78 @@ Build exactly ${parts.length} entries in "parts", in this order:
 ${parts.map((part, i) => `${i + 1}. ${part}`).join("\n")}
 
 You get the student's record. Let what they got wrong lately come up again in the texts and tasks, in new sentences, so the test shows whether it is learned. Do not mention the record. The two texts are about unrelated subjects.
-- "instructions" is the only field in ${known}: what to do in that part, in one short sentence. Everything else is in ${target}.
+- "instructions" is in ${instructed(level)}: what to do in that part, in one short sentence. Everything else is in ${target}.
 - Multiple choice: four options, exactly one correct by the text. The questions test what the text says, not general knowledge; the wrong options are plausible for someone who misunderstood it. Vary the position of the correct option.
 - Speaking and writing: "options" is an empty array and "correct_index" is -1.
 - Give every question a unique "id". Set "level" to "${level}".
 Never go above ${lv}. Return JSON only, matching the schema exactly.`;
 }
 
-export function examPrompt(level: Level): string {
+export function examPrompt(level: Level, canSpeak: boolean): string {
   const { target, known, teaching } = names();
   const lv = level.toUpperCase();
-  return `You are an experienced ${target} examiner writing a complete CEFR ${lv} placement
-exam for a ${known} speaker. Produce the whole exam in a single JSON object.
+  const { choices, words, spoken } = formats[level];
+  const { reading, listening, writing, speaking } = tasks[level];
+  const parts = [
+    `"grammar"    — ${choices + spare} multiple-choice questions`,
+    `"vocabulary" — ${choices + spare} multiple-choice questions`,
+    `"reading"    — text 1 + ${perText} multiple-choice questions`,
+    `"reading"    — text 2 + ${perText} multiple-choice questions`,
+    `"listening"  — script 1 + ${perText} multiple-choice questions`,
+    `"listening"  — script 2 + ${perText} multiple-choice questions`,
+    `"writing"    — ${words.length} free-text questions`,
+    ...(canSpeak ? [`"speaking"   — ${spoken} questions the student answers OUT LOUD`] : []),
+  ];
+  return `You are an experienced ${target} examiner writing a complete CEFR ${lv} exam
+for a ${known} speaker, as hard as the official exams at that level. Produce the
+whole exam in a single JSON object.
 
 ${teaching.syllabus[level]}
 
-Build exactly 7 entries in "parts", in this order:
-1. "grammar"    — ${sizes.grammar} multiple-choice questions
-2. "vocabulary" — ${sizes.vocabulary} multiple-choice questions
-3. "reading"    — passage 1 + ${sizes.reading} multiple-choice questions
-4. "reading"    — passage 2 + ${sizes.reading} multiple-choice questions
-5. "listening"  — script 1 + ${sizes.listening} multiple-choice questions
-6. "listening"  — script 2 + ${sizes.listening} multiple-choice questions
-7. "writing"    — ${sizes.writing} free-text questions
+Build exactly ${parts.length} entries in "parts", in this order:
+${parts.map((part, i) => `${i + 1}. ${part}`).join("\n")}
 
 Reading and listening therefore appear TWICE each, as separate parts with their
-own text. The two reading passages must be about unrelated subjects, and so
+own text. The two reading texts must be about unrelated subjects, and so
 must the two listening scripts.
 
 LANGUAGE RULES — these matter, do not mix them up:
 - Every question prompt, every answer option, every passage and every writing
   task is written in ${target}. This is a ${target} exam; the student must read
   ${target} to answer.
-- "instructions" is the ONLY field written in ${known}. It tells the
-  student what to do in that part, in one or two short sentences.
-- Never put a word of ${known} inside a prompt or an option, with one exception:
-  a vocabulary question may ask for the ${target} translation of a ${known}
-  word, in which case the ${known} word appears in the prompt and all four
-  options are ${target}.
+- "instructions" is written in ${instructed(level)}. It tells the student what to
+  do in that part, in one or two short sentences.
+- Never put a word of ${known} inside a prompt or an option.
 
 PART DETAILS:
 - grammar: gap-fill or choose-the-correct-form sentences testing the ${lv}
   grammar listed above. Write the sentence with a "___" where the gap is.
   Four options each, exactly one correct. ${gapRules}
-- vocabulary: test ${lv} words from the areas listed above — meaning in context,
-  the odd one out, or a ${target} translation of a ${known} word. Four options
-  each, exactly one correct.
+- vocabulary: test ${lv} words from the areas listed above — meaning in context
+  or the odd one out. Four options each, exactly one correct.
 - reading (both parts): "passage_title" is a short ${target} title, "passage" is
-  a ${target} text of ${length[level].reading} words at ${lv} level. The questions test
+  a ${target} text at ${lv} level, of ${reading}. The questions test
   comprehension of that text, not general knowledge. Four options each.
 - listening (both parts): "passage" is a natural spoken script of
-  ${length[level].listening} words that will be READ ALOUD to the student by
+  ${listening} words that will be READ ALOUD to the student by
   text-to-speech — the student never sees it. Write it to be understood by ear:
   short sentences, no spelling-dependent jokes, no unusual names.
   "passage_title" is a short ${target} title. The questions test what was said.
   Four options each.
-- writing: ${length[level].writing}. Set "options" to an empty array and "correct_index" to -1.
-  Give tasks with a concrete, personal subject a learner can actually answer
-  (their family, their day, their town), not abstract essay topics.
+- writing: ${writing.map((task, i) => `task ${i + 1} is ${task}, in at least ${words[i]} words`).join("; ")}.
+  Say in the prompt how many words to write. Give a concrete, personal subject a
+  learner can actually answer, not an abstract essay topic.${
+    canSpeak
+      ? `
+- speaking: concrete, personal questions, each answered in ${speaking}.
+  They get a little harder.`
+      : ""
+  }
+- Without options to choose from, "options" is an empty array and
+  "correct_index" is -1.
 
 OTHER RULES:
-- Give every question a unique "id", numbered straight through each section:
-  g1..g${sizes.grammar}, v1..v${sizes.vocabulary},
-  r1..r${sizes.reading} for the first passage and
-  r${sizes.reading + 1}..r${sizes.reading * textCount} for the second,
-  l1..l${sizes.listening} for the first script and
-  l${sizes.listening + 1}..l${sizes.listening * textCount} for the second,
-  w1..w${sizes.writing}. No id may repeat.
+- Give every question a unique "id".
 - For multiple choice, "correct_index" is the 0-based index of the right
   option. Vary which position is correct; do not make it mostly the same index.
 - Wrong options must be plausible — a distractor should reflect a mistake a
@@ -184,6 +191,7 @@ MULTIPLE CHOICE:
 
 WRITING:
 - Use the scale above. Judge only against ${lv} expectations.
+- Never take marks off for how short a text is: the words are counted separately.
 
 SPEAKING:
 - The answer is what a speech recognizer wrote down. Use the same scale for

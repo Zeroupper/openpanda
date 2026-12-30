@@ -1,8 +1,17 @@
 import { router, Stack, useFocusEffect } from "expo-router";
 import { useCallback, useState } from "react";
+import { View } from "react-native";
 import { AddKey } from "../components/add-key";
+import { sectionLabel } from "../components/exam-result";
 import { Words } from "../components/words";
-import { examResult, minimumPercent, passAveragePercent, passedLevels } from "../core/exam";
+import {
+  examResult,
+  formats,
+  minimumPercent,
+  papers,
+  passAveragePercent,
+  passedLevels,
+} from "../core/exam";
 import { shortDate } from "../core/lesson";
 import { levels, type Level } from "../core/level";
 import { tr } from "../languages/tr";
@@ -17,6 +26,50 @@ import { Bottom, Screen } from "../ui/screen";
 import { Text } from "../ui/text";
 import { useTheme } from "../ui/theme";
 
+/** What is expected at each level. */
+const abilities: Record<Level, string> = {
+  a1: "You understand everyday words and can say who you are, what you like and what you do.",
+  a2: "You manage everyday situations and can talk about your past, your plans and your town.",
+  b1: "You manage most situations, can tell a story, and can say what you think and why.",
+};
+
+/** What the exam consists of, and how it works. */
+function FormatCard({ level }: { level: Level }) {
+  const { minutes, choices, words, spoken, isAdvanced } = formats[level];
+  const contents = [
+    tr("{0} grammar questions, {0} vocabulary questions and two texts", choices),
+    tr("Two recordings. You can hear each one twice."),
+    tr("At least {0} words", words.join(" + ")),
+    tr("{0} questions to answer out loud", spoken),
+  ];
+  return (
+    <Card style={{ gap: 12 }}>
+      <Text variant="title">
+        {tr("{0} exam", level.toUpperCase())}: {tr("{0} minutes", minutes.reduce((a, b) => a + b))}
+      </Text>
+      {papers.map((sections, i) => (
+        <View key={i}>
+          <Row>
+            <Fill>
+              <Text variant="label">{sections.map((s) => sectionLabel(s)).join(", ")}</Text>
+            </Fill>
+            <Text>{tr("{0} min", minutes[i])}</Text>
+          </Row>
+          <Text variant="small">{contents[i]}</Text>
+        </View>
+      ))}
+      <Divider />
+      <Words>{tr("When the time is up, the part closes. You can’t go back to it.")}</Words>
+      <Words>{tr("You can take a break between the parts.")}</Words>
+      <Words>
+        {isAdvanced
+          ? tr("The instructions are in the language you are learning. You can use the dictionary only while writing.")
+          : tr("You can’t use a dictionary.")}
+      </Words>
+    </Card>
+  );
+}
+
 /** Pick a level, or look back at an exam. */
 export default function Exams() {
   const { verdicts } = useTheme();
@@ -29,13 +82,9 @@ export default function Exams() {
   return (
     <Screen>
       <Stack.Screen options={{ title: tr("Level exam") }} />
-      <Words variant="large">
-        {tr(
-          "Five parts, each on its own screen: 20 grammar, 20 vocabulary, two reading texts, two recordings and two writing tasks. You can move back and forth between screens and submit everything at the end. The AI marks it and explains every mistake.",
-        )}
-      </Words>
-      <Text variant="title">{tr("Level")}</Text>
       <Chips options={levelOptions} selected={[level]} onPress={setPicked} />
+      <Words variant="large">{tr(abilities[level])}</Words>
+      <FormatCard level={level} />
       {levels.map((l) => {
         const done = passed.includes(l);
         return (

@@ -56,8 +56,12 @@ type Options = {
   onEnd: (error?: string) => void;
 };
 
+/** Ends the round that is on. There is one microphone. */
+let endCurrent: (() => void) | undefined;
+
 /** Listens until the speaker falls silent. */
 export function listen(locale: string, { expected, onHeard, onEnd, pauseMs = 2500 }: Options) {
+  endCurrent?.();
   let started = false;
   let startedAt = 0;
   let error: string | undefined;
@@ -113,7 +117,14 @@ export function listen(locale: string, { expected, onHeard, onEnd, pauseMs = 250
   const release = () => {
     endPause();
     subscriptions.forEach((s) => s.remove());
+    if (endCurrent === giveWay) endCurrent = undefined;
   };
+  const giveWay = () => {
+    release();
+    recognizer.abort();
+    onEnd();
+  };
+  endCurrent = giveWay;
   recognizer.start({
     lang: locale,
     interimResults: true,

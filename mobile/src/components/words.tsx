@@ -137,8 +137,8 @@ function useOnline<T>(ask: () => Promise<T | null>) {
   return found;
 }
 
-/** What the tutor says, in the language being learnt. */
-function InTarget({ phrase }: { phrase: string }) {
+/** What is known, in the language being learnt. */
+export function InTarget({ phrase }: { phrase: string }) {
   const course = useApp((s) => s.course);
   const found = useOnline(() => translateKnown(phrase, course));
   return (

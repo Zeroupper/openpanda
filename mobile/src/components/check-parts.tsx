@@ -76,7 +76,7 @@ export function WritingPart({ level, onMarked, onNext }: Props) {
     >
       {(question) => (
         <Screen>
-          <Words variant="large">{tr("Write a few sentences. Show what you can do.")}</Words>
+          <Words variant="large">{tr("Write a short text. Show what you can do.")}</Words>
           <WritingTask task={task} question={question} test={{ onMarked, onNext }} />
         </Screen>
       )}

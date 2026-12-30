@@ -31,6 +31,8 @@ import {
   allAnswers, fixMistakes, logAnswer, refreshIfNeeded, refreshProgress, restoreProgress, setLevel,
   setMenuLanguage, switchCourse, useApp,
 } from "../src/state/app";
+import { formats, type Exam } from "../src/core/exam";
+import { ExamPaper } from "../src/components/exam-paper";
 import { wordBook } from "../src/core/word-book";
 import { cardChoice, readCards, saveFirstTry, sessionCards, wordChoice, wordTask, writeCards } from "../src/state/cards";
 import { allChecks, saveLevelCheck, saveWeekly } from "../src/state/checks";
@@ -355,11 +357,11 @@ describe.each(courses.map((c) => c.id))("%s", (id) => {
     const asked = jest.spyOn(globalThis, "fetch").mockImplementation(async () => Response.json(["…"]));
     await open("/exam");
     const sentence = tr(
-      "Five parts, each on its own screen: 20 grammar, 20 vocabulary, two reading texts, two recordings and two writing tasks. You can move back and forth between screens and submit everything at the end. The AI marks it and explains every mistake.",
+      "You can’t use a dictionary.",
     ).split(/(?<=\.)\s/)[0];
     const [first, second] = sentence.split(/(?<=\s)/);
     const last = () => decodeURIComponent(String(asked.mock.lastCall![0]).split("&q=")[1]);
-    await act(async () => fireEvent(screen.getAllByText(first)[0], "longPress"));
+    await act(async () => fireEvent(screen.getAllByText(first).at(-1)!, "longPress"));
     await act(async () => fireEvent.press(screen.getAllByText(second).at(-1)!));
     expect(last()).toBe((first + second).trim());
     await act(async () => fireEvent.press(screen.getByText(tr("Whole sentence"))));
@@ -568,6 +570,7 @@ describe.each(courses.map((c) => c.id))("%s", (id) => {
     expect(screen.getByText(tr("Leave practice?"))).toBeTruthy();
     await press("Cancel");
     expect(screen.queryByText(tr("Leave practice?"))).toBeNull();
+    await press("Start");
     await press("yes");
     await press("Submit");
     act(() => {
@@ -578,6 +581,52 @@ describe.each(courses.map((c) => c.id))("%s", (id) => {
     await press("Try again");
     expect(jest.mocked(writeExam).mock.lastCall![0]).toBe("a1");
     expect(screen.getByText(tr("Something went wrong, try again."))).toBeTruthy();
+  });
+
+  test("each part of an exam has its own time, and closes when it is over", async () => {
+    const part = { instructions: "", passage: "", passage_title: "" };
+    const exam: Exam = {
+      level: "b1",
+      parts: [
+        {
+          ...part,
+          section: "grammar",
+          questions: [{ id: "1", prompt: "Pick one", options: ["yes", "no"], correct_index: 0 }],
+        },
+        {
+          ...part,
+          section: "writing",
+          questions: [{ id: "2", prompt: "Who are you?", options: [], correct_index: -1, min_words: 100 }],
+        },
+      ],
+    };
+    const onSubmit = jest.fn();
+    const onAnswer = jest.fn();
+    const paper = { exam, answers: {}, onAnswer, plays: {}, onPlay: () => {}, onSubmit };
+    jest.useFakeTimers();
+    try {
+      await renderRouter({ _layout: () => <Stack />, index: () => <ExamPaper {...paper} /> });
+      const press = (label: string) =>
+        act(async () => fireEvent.press(screen.getAllByText(trTarget(label)).at(-1)!));
+      const wait = (minutes: number) =>
+        act(async () => jest.advanceTimersByTime(minutes * 60_000 + 1000));
+      await wait(formats.b1.minutes[0]); // The clock waits for the start.
+      await press("Start");
+      expect(screen.getByText("Pick one", { exact: false })).toBeTruthy();
+      expect(screen.queryByText(trTarget("Dictionary"))).toBeNull();
+      await wait(formats.b1.minutes[0]);
+      expect(screen.queryByText("Pick one", { exact: false })).toBeNull();
+      expect(onSubmit).not.toHaveBeenCalled();
+      await press("Start");
+      expect(screen.getByText(trTarget("Dictionary"))).toBeTruthy();
+      expect(screen.getByText(trTarget("Words: {0} / {1}", 0, 100))).toBeTruthy();
+      await wait(formats.b1.minutes[2] - 1);
+      expect(onSubmit).not.toHaveBeenCalled();
+      await wait(1);
+      expect(onSubmit).toHaveBeenCalledTimes(1);
+    } finally {
+      jest.useRealTimers();
+    }
   });
 
   test("a link can't start an exam", async () => {
@@ -669,7 +718,7 @@ describe.each(courses.map((c) => c.id))("%s", (id) => {
     expect(onDone.mock.lastCall![0]).toHaveLength(1);
   });
 
-  test("a sentence is written down after three plays at most", async () => {
+  test("a sentence is written down after two plays at most", async () => {
     jest.mocked(speak).mockClear();
     const tasks = ["I have a black cat.", "Where is it?"].map(
       (sentence): Task => ({ kind: "writeDown", topic: `say:${sentence}`, item: "", sentence }),
@@ -685,12 +734,12 @@ describe.each(courses.map((c) => c.id))("%s", (id) => {
       act(async () =>
         fireEvent.changeText(screen.getByPlaceholderText(tr("Write the whole sentence")), text),
       );
-    for (const left of [3, 2, 1]) {
+    for (const left of [2, 1]) {
       await press(tr("Play ({0} left)", left));
       await act(() => jest.advanceTimersByTimeAsync(1500));
     }
     await press(tr("No plays left"));
-    expect(speak).toHaveBeenCalledTimes(3);
+    expect(speak).toHaveBeenCalledTimes(2);
     await write("i have a blak cat");
     await press(tr("Check"));
     expect(screen.getByText(tr("Almost! Look closely"))).toBeTruthy();
@@ -764,7 +813,7 @@ describe("someone new", () => {
     const input = screen.getByPlaceholderText(tr("Write your answer in {0}", tr("English")));
     for (const [text, words] of [["I went home.", 3], ["", 0], ["I went home.", 3]] as const) {
       await act(async () => fireEvent.changeText(input, text));
-      expect(screen.getByText(tr("Words: {0}", words))).toBeTruthy();
+      expect(screen.getByText(tr("Words: {0} / {1}", words, formats.a1.shortText))).toBeTruthy();
     }
     await press("Check my writing");
     expect(allChecks().at(-1)?.scores).toEqual({ writing: 90 }); // Before going on.

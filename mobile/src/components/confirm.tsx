@@ -19,6 +19,9 @@ export const confirm = (question: Question): Promise<boolean> =>
     useAsked.setState({ asked: { ...question, answer } });
   });
 
+/** When there is nothing left to ask about. */
+export const closeConfirm = () => useAsked.getState().asked?.answer(false);
+
 /** Shows what `confirm` asks. Once in the app. */
 export function ConfirmSheet() {
   const asked = useAsked((s) => s.asked);

@@ -99,3 +99,15 @@ test("an iPhone listens on until the pause, but not for ever when nobody speaks"
   jest.advanceTimersByTime(5000);
   expect(recognizer.stop).toHaveBeenCalledTimes(2);
 });
+
+test("a new round ends the one that is on, keeping what was said", () => {
+  const onEnd = jest.fn();
+  listen("en-US", { onHeard: () => {}, onEnd });
+  mockHandlers.start();
+  hear("i want");
+  const second = listen("en-US", { onHeard: () => {}, onEnd: () => {} });
+  expect(onEnd).toHaveBeenCalledTimes(1);
+  expect(pause()).toBeUndefined();
+  second.cancel();
+  expect(onEnd).toHaveBeenCalledTimes(1);
+});

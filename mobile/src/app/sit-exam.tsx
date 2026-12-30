@@ -2,13 +2,13 @@ import { Redirect, Stack, useLocalSearchParams } from "expo-router";
 import { useEffect, useState } from "react";
 import { ActivityIndicator, View } from "react-native";
 import { markExam, writeExam } from "../ai/exam";
-import { confirm, useConfirmLeave } from "../components/confirm";
+import { useConfirmLeave } from "../components/confirm";
 import { ExamPaper } from "../components/exam-paper";
 import { ExamResult } from "../components/exam-result";
 import { useRequest } from "../components/use-request";
 import { isRight, type Exam, type ExamAttempt } from "../core/exam";
 import { saveExam } from "../data/settings";
-import { mayListen } from "../device/microphone";
+import { canListen, mayListen } from "../device/microphone";
 import { stopSpeaking } from "../device/speech";
 import { tr } from "../languages/tr";
 import { logAnswer, useApp } from "../state/app";
@@ -39,10 +39,14 @@ export default function SitExam() {
 
   const write = ({ level, isWeekly }: ExamChoice) =>
     request.run(
-      async (signal) => {
-        const weekly = isWeekly ? { record: learnerRecord(), canSpeak: await mayListen() } : undefined;
-        return writeExam(level, weekly, signal);
-      },
+      async (signal) =>
+        writeExam(
+          level,
+          isWeekly
+            ? { canSpeak: await mayListen(), weeklyRecord: learnerRecord() }
+            : { canSpeak: await canListen() },
+          signal,
+        ),
       setExam,
     );
   useEffect(() => {
@@ -62,20 +66,7 @@ export default function SitExam() {
     write({ level, isWeekly });
   }
 
-  async function submit(paper: Exam) {
-    const blank = paper.parts
-      .flatMap((p) => p.questions)
-      .filter((q) => !answers[q.id]?.trim()).length;
-    const sure =
-      blank === 0 ||
-      (await confirm({
-        title: tr("Submit anyway?"),
-        message: tr("Unanswered questions: {0}. Blank answers score 0.", blank),
-        yes: tr("Submit"),
-        no: tr("Back"),
-      }));
-    if (!sure) return;
-    stopSpeaking();
+  function submit(paper: Exam) {
     request.run(
       (signal) => markExam(paper, answers, signal),
       ({ marks, feedback }) => {
@@ -109,21 +100,20 @@ export default function SitExam() {
       <Stack.Screen options={{ title }} />
       {attempt ? (
         <ExamResult attempt={attempt} onAgain={() => again(attempt.exam)} />
-      ) : exam && !request.busy ? (
+      ) : exam && !request.busy && !request.error ? (
         <ExamPaper
           exam={exam}
           answers={answers}
           onAnswer={(id, answer) => setAnswers({ ...answers, [id]: answer })}
           plays={plays}
           onPlay={(passage) => setPlays({ ...plays, [passage]: (plays[passage] ?? 0) + 1 })}
-          error={request.error}
           onSubmit={() => submit(exam)}
         />
       ) : request.error ? (
         <Screen>
           <ErrorBox message={request.error} />
           <Bottom>
-            <Button label={tr("Try again")} onPress={() => write(choice!)} />
+            <Button label={tr("Try again")} onPress={() => (exam ? submit(exam) : write(choice!))} />
           </Bottom>
         </Screen>
       ) : exam ? (

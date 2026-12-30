@@ -2,12 +2,12 @@ import { levels, type Level } from "./level";
 
 /** In the order they are sat. */
 export const sections = [
-  "speaking",
   "grammar",
   "vocabulary",
   "reading",
   "listening",
   "writing",
+  "speaking",
 ] as const;
 export type Section = (typeof sections)[number];
 
@@ -16,8 +16,45 @@ export const minimumPercent = 50;
 /** The average across sections must reach this. */
 export const passAveragePercent = 70;
 
+type Format = {
+  /** For each of the `papers`. */
+  minutes: [number, number, number, number];
+  /** Grammar questions, and as many on vocabulary. */
+  choices: number;
+  /** The least to write, for each writing task. */
+  words: number[];
+  /** The same for a single short text. */
+  shortText: number;
+  /** Questions to answer out loud. */
+  spoken: number;
+  /** How fast the recordings are. */
+  rate: number;
+  /** Instructions in the language being learnt, and a dictionary for writing. */
+  isAdvanced: boolean;
+};
+
+export const formats: Record<Level, Format> = {
+  a1: { minutes: [15, 10, 10, 5], choices: 10, words: [20, 30], shortText: 20, spoken: 3, rate: 0.75, isAdvanced: false },
+  a2: { minutes: [20, 15, 15, 5], choices: 12, words: [25, 35], shortText: 25, spoken: 3, rate: 0.8, isAdvanced: false },
+  b1: { minutes: [30, 15, 25, 10], choices: 15, words: [100], shortText: 50, spoken: 4, rate: 0.9, isAdvanced: true },
+};
+
+/** Sections that share a clock. */
+export const papers: Section[][] = [
+  ["grammar", "vocabulary", "reading"],
+  ["listening"],
+  ["writing"],
+  ["speaking"],
+];
+
 /** Without options it is answered in the learner's own words. */
-export type ExamQuestion = { id: string; prompt: string; options: string[]; correct_index: number };
+export type ExamQuestion = {
+  id: string;
+  prompt: string;
+  options: string[];
+  correct_index: number;
+  min_words?: number;
+};
 
 export type ExamPart = {
   section: Section;
@@ -34,6 +71,17 @@ export type Exam = {
   /** The short one that ends the week. It does not complete a level. */
   isWeekly?: boolean;
 };
+
+export type Paper = { sections: Section[]; minutes?: number };
+
+/** The short test is one paper, without a clock. */
+export function papersOf({ level, parts, isWeekly }: Exam): Paper[] {
+  const isAsked = (section: Section) => parts.some((p) => p.section === section);
+  if (isWeekly) return [{ sections: sections.filter(isAsked) }];
+  return papers
+    .map((paper, i) => ({ sections: paper.filter(isAsked), minutes: formats[level].minutes[i] }))
+    .filter((paper) => paper.sections.length > 0);
+}
 
 export type Mark = {
   id: string;

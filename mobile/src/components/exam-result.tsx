@@ -27,7 +27,7 @@ const labels: Record<Section, string> = {
   listening: "Listening",
   writing: "Writing",
 };
-export const sectionLabel = (section: Section) => tr(labels[section]);
+export const sectionLabel = (section: Section, say = tr) => say(labels[section]);
 
 /** A marked exam. */
 export function ExamResult({ attempt, onAgain }: { attempt: ExamAttempt; onAgain: () => void }) {
@@ -85,7 +85,7 @@ export function ExamResult({ attempt, onAgain }: { attempt: ExamAttempt; onAgain
             : tr(
                 "You scored below {0}% in: {1}.",
                 minimumPercent,
-                failed.map(sectionLabel).join(", "),
+                failed.map((s) => sectionLabel(s)).join(", "),
               )}
         </Text>
       )}

@@ -1,23 +1,42 @@
-import { sections, type Exam, type ExamPart, type ExamQuestion, type Mark } from "../core/exam";
+import {
+  formats,
+  papers,
+  sections,
+  type Exam,
+  type ExamPart,
+  type ExamQuestion,
+  type Mark,
+  type Section,
+} from "../core/exam";
 import type { Level } from "../core/level";
 import { tr } from "../languages/tr";
 import { checkQuestions } from "./check-questions";
 import { AiError, chat, integer, list, object, oneOf, text } from "./chat";
 import { examPrompt, markingPrompt, weeklyPrompt } from "./exam-prompts";
+import { forLength } from "./writing";
 
 // About sixty questions, or as many explanations, in a single answer.
 const wholePaper = { maxTokens: 16384, timeoutMs: 180_000 };
 
-/** What the test at the end of a week is made for. */
-export type Weekly = { record: string; canSpeak: boolean };
+type Options = {
+  canSpeak: boolean;
+  /** What the test at the end of a week is made for. */
+  weeklyRecord?: string;
+};
 
-export async function writeExam(level: Level, weekly?: Weekly, signal?: AbortSignal): Promise<Exam> {
+export async function writeExam(
+  level: Level,
+  { canSpeak, weeklyRecord }: Options,
+  signal?: AbortSignal,
+): Promise<Exam> {
+  const isWeekly = weeklyRecord !== undefined;
+  const { choices, words, shortText } = formats[level];
   const { parts } = await chat<Exam>({
     ...wholePaper,
     name: "exam",
     signal,
-    system: weekly ? weeklyPrompt(level, weekly.canSpeak) : examPrompt(level),
-    user: weekly?.record ?? `Write the complete ${level.toUpperCase()} exam now.`,
+    system: isWeekly ? weeklyPrompt(level, canSpeak) : examPrompt(level, canSpeak),
+    user: weeklyRecord ?? `Write the complete ${level.toUpperCase()} exam now.`,
     schema: object({
       level: text,
       parts: list(
@@ -36,17 +55,40 @@ export async function writeExam(level: Level, weekly?: Weekly, signal?: AbortSig
   const checked = await Promise.all(parts.map((part) => fair(part, signal)));
   const written = checked.filter((p) => p.questions.length > 0);
   if (written.length === 0) throw new AiError(tr("The exam came back empty. Try again."));
+  if (!isWeekly && !isComplete(written, canSpeak)) {
+    throw new AiError(tr("Something went wrong, try again."));
+  }
   // Numbered here: the AI sometimes uses an id twice.
   let id = 0;
+  const minimums = isWeekly ? [shortText] : [...words];
+  const atMost: Partial<Record<Section, number>> = {
+    grammar: choices,
+    vocabulary: choices,
+    writing: minimums.length,
+  };
   return {
     level,
-    ...(weekly && { isWeekly: true }),
+    ...(isWeekly && { isWeekly }),
     parts: written.map((part) => ({
       ...part,
-      questions: part.questions.map((q) => ({ ...q, id: String(++id) })),
+      questions: part.questions
+        .slice(0, atMost[part.section])
+        .map((q) => ({
+          ...q,
+          id: String(++id),
+          ...(part.section === "writing" && { min_words: minimums.shift() }),
+        })),
     })),
   };
 }
+
+/** A missing section would count as passed. */
+const isComplete = (parts: ExamPart[], canSpeak: boolean) =>
+  papers.flat().every((section) => {
+    const count = parts.filter((p) => p.section === section).length;
+    if (section === "speaking") return !canSpeak || count > 0;
+    return count >= (section === "reading" || section === "listening" ? 2 : 1);
+  });
 
 /** Without the questions that have no single right answer. */
 async function fair(part: ExamPart, signal?: AbortSignal): Promise<ExamPart> {
@@ -106,8 +148,11 @@ export async function markExam(exam: Exam, answers: Record<string, string>, sign
 }
 
 /** What was chosen is right or wrong, whatever the AI makes of it. */
-function finalMark({ id, options, correct_index }: ExamQuestion, answer: string, mark?: Mark) {
-  if (options.length === 0) return mark;
+function finalMark(question: ExamQuestion, answer = "", mark?: Mark) {
+  const { id, options, correct_index, min_words = 0 } = question;
+  if (options.length === 0) {
+    return mark && (answer.trim() ? forLength(mark, answer, min_words) : { ...mark, score: 0 });
+  }
   const expected = options[correct_index];
   const right = answer === expected;
   return { id, expected, score: right ? 100 : 0, explanation: (!right && mark?.explanation) || "" };

@@ -2,6 +2,7 @@ import { useState } from "react";
 import { Keyboard } from "react-native";
 import { evaluateWriting, type Evaluation } from "../ai/writing";
 import type { Answer } from "../core/answers";
+import { formats } from "../core/exam";
 import { tr } from "../languages/tr";
 import { logAnswer, useApp } from "../state/app";
 import { finishExercise } from "../state/exercise";
@@ -98,7 +99,7 @@ export function WritingTask({ task, question, test }: TaskProps) {
         placeholder={tr("Write your answer in {0}", language)}
         style={{ minHeight: 120, textAlignVertical: "top" }}
       />
-      <WordCounter text={text} />
+      <WordCounter text={text} minimum={formats[task.level].shortText} />
       {result ? (
         <>
           <Feedback {...result} />
