@@ -42,6 +42,8 @@ export const spokenLanguages: Spoken[] = [
   spoken("Ukrainian", "Українська", "uk-UA", () => require("./menus/uk-UA.json")),
   spoken("Chinese (Simplified)", "简体中文", "zh-CN", () => require("./menus/zh-CN.json")),
   spoken("Chinese (Traditional)", "繁體中文", "zh-TW", () => require("./menus/zh-TW.json")),
+  spoken("Swedish", "Svenska", "sv-SE", () => require("./menus/sv-SE.json")),
+  spoken("Norwegian", "Norsk", "nb-NO", () => require("./menus/nb-NO.json")),
 ];
 
 export const ownName = (language: Spoken) =>
