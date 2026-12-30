@@ -86,12 +86,12 @@ export const spokenLanguages: Spoken[] = [
   spoken("Lao", "ລາວ", "lo-LA", () => require("./menus/lo-LA.json")),
   spoken("Mongolian", "Монгол", "mn-MN", () => require("./menus/mn-MN.json")),
   spoken("Kazakh", "Қазақ тілі", "kk-KZ", () => require("./menus/kk-KZ.json")),
-  spoken("Uzbek", "O‘zbek", "uz-UZ", () => require("./menus/uz-UZ.json")),
+  spoken("Uzbek", "O‘zbekcha", "uz-UZ", () => require("./menus/uz-UZ.json")),
   spoken("Azerbaijani", "Azərbaycan", "az-AZ", () => require("./menus/az-AZ.json")),
   spoken("Georgian", "ქართული", "ka-GE", () => require("./menus/ka-GE.json")),
   spoken("Armenian", "Հայերեն", "hy-AM", () => require("./menus/hy-AM.json")),
   spoken("Afrikaans", "Afrikaans", "af-ZA", () => require("./menus/af-ZA.json")),
-  spoken("Zulu", "IsiZulu", "zu-ZA", () => require("./menus/zu-ZA.json")),
+  spoken("Zulu", "isiZulu", "zu-ZA", () => require("./menus/zu-ZA.json")),
   spoken("Amharic", "አማርኛ", "am-ET", () => require("./menus/am-ET.json")),
   spoken("Hausa", "Hausa", "ha-NG", () => require("./menus/ha-NG.json")),
   spoken("Yoruba", "Èdè Yorùbá", "yo-NG", () => require("./menus/yo-NG.json")),
@@ -114,6 +114,9 @@ export const ownName = (language: Spoken) =>
   language.ownName ?? capital(language.menus?.[language.name] ?? language.name);
 
 export const languageCode = ({ locale }: Pick<Spoken, "locale">) => locale.split("-")[0];
+
+export const isRightToLeft = (language: Pick<Spoken, "locale">) =>
+  ["ar", "fa", "he", "ps", "ur"].includes(languageCode(language));
 
 /** The one of the phone, if the app has it. */
 export function phoneLanguage(

@@ -1,6 +1,6 @@
 import { readdirSync } from "node:fs";
 import { hungarian } from "../src/languages";
-import { ownName, phoneLanguage, spokenLanguages } from "../src/languages/spoken";
+import { isRightToLeft, ownName, phoneLanguage, spokenLanguages } from "../src/languages/spoken";
 
 const keys = Object.keys(hungarian.menus!);
 const marks = (text: string) => [...new Set(text.match(/\{\d\}|\n/g))].sort();
@@ -26,4 +26,9 @@ test("the language of the phone is found, also from another country", () => {
   expect(phoneLanguage("zh-Hans-SG")?.locale).toBe("zh-CN");
   expect(phoneLanguage("zh-Hant-HK")?.locale).toBe("zh-TW");
   expect(phoneLanguage("tlh")).toBeUndefined();
+});
+
+test("the languages read from right to left are the ones in such a script", () => {
+  const isRightToLeftScript = (l: (typeof translated)[0]) => /[\u0590-\u07ff]/.test(l.menus!["Home"]);
+  expect(translated.filter(isRightToLeft)).toEqual(translated.filter(isRightToLeftScript));
 });

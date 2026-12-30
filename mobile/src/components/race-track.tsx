@@ -178,7 +178,7 @@ function Lane(props: LaneProps) {
         </Text>
         {startAt !== undefined && <Badge right={right}>{badge}</Badge>}
       </View>
-      <View style={{ height: laneHeight, backgroundColor: "#e98a5b" }}>
+      <View style={{ height: laneHeight, backgroundColor: "#e98a5b", direction: "ltr" }}>
         <Animated.View
           style={{
             position: "absolute",

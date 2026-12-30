@@ -3,6 +3,7 @@ import type { ComponentProps } from "react";
 import { View } from "react-native";
 import { speak } from "../device/speech";
 import { tr } from "../languages/tr";
+import { useRightToLeft } from "../state/app";
 import type { Hue } from "./palettes";
 import { Pressable } from "./pressable";
 import { useTheme } from "./theme";
@@ -13,7 +14,14 @@ type IconProps = { name: IconName; size?: number; color?: string };
 
 export function Icon({ name, size = 24, color }: IconProps) {
   const { onSurfaceVariant } = useTheme();
-  return <MaterialIcons name={name} size={size} color={color ?? onSurfaceVariant} />;
+  const isMirrored = useRightToLeft() && name === "chevron-right";
+  return (
+    <MaterialIcons
+      name={isMirrored ? "chevron-left" : name}
+      size={size}
+      color={color ?? onSurfaceVariant}
+    />
+  );
 }
 
 export function IconButton({

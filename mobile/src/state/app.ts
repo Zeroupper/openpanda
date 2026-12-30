@@ -11,7 +11,7 @@ import { computeStats, type Stats } from "../core/stats";
 import { wordBook, type WordBook } from "../core/word-book";
 import { courses, setCurrentCourse, type Course, type GrammarLesson } from "../courses";
 import { answerHistory, saveAnswer, saveFixed } from "../data/answers";
-import { spokenLanguages } from "../languages/spoken";
+import { isRightToLeft, spokenLanguages } from "../languages/spoken";
 import { setMenus } from "../languages/tr";
 import type { Spoken } from "../languages/types";
 import { deleteApiKey, loadApiKey, saveApiKey } from "../data/api-key";
@@ -132,6 +132,9 @@ export const useApp = create<App>()(() => {
   };
 });
 
+
+/** Whether the menus are read from right to left. */
+export const useRightToLeft = () => useApp((s) => !s.menusInTarget && isRightToLeft(s.spoken));
 
 export function switchCourse(course: Course) {
   setAppSetting("course", course.id);

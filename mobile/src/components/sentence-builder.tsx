@@ -91,7 +91,7 @@ export function SentenceBuilder({ tiles, picked, onChange, answer }: Props) {
   }
 
   return (
-    <View ref={whole} style={{ gap: 16 }}>
+    <View ref={whole} style={{ gap: 16, direction: "ltr" }}>
       <View
         ref={sentence}
         style={{
@@ -257,7 +257,7 @@ export function Correction({ sentence, built }: { sentence: string; built: strin
   const { missed } = differences(built, sentenceTiles(sentence));
   return (
     <Row gap={4}>
-      <View style={{ flexDirection: "row", flexWrap: "wrap", gap: 6, flexShrink: 1 }}>
+      <View style={{ flexDirection: "row", flexWrap: "wrap", gap: 6, flexShrink: 1, direction: "ltr" }}>
         {words.map((word, i) => (
           <Words
             key={i}

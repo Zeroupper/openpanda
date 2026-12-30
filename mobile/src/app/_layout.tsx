@@ -6,6 +6,7 @@ import { DarkTheme, DefaultTheme, router, Stack, ThemeProvider } from "expo-rout
 import { StatusBar } from "expo-status-bar";
 import { reloadAsync } from "expo-updates";
 import { useEffect, useRef } from "react";
+import { View } from "react-native";
 import { ConfirmSheet } from "../components/confirm";
 import { LiveCard } from "../components/live-card";
 import { ReportButton } from "../components/report-button";
@@ -15,7 +16,7 @@ import { Welcome } from "../components/welcome";
 import { WordSheet } from "../components/words";
 import { scheduleReminders } from "../device/reminders";
 import { prepare } from "../device/speech";
-import { useApp } from "../state/app";
+import { useApp, useRightToLeft } from "../state/app";
 import { useHeaderStyle } from "../ui/navigation";
 import { useTheme } from "../ui/theme";
 
@@ -39,6 +40,7 @@ export default function App() {
   const header = useHeaderStyle();
   const opened = useApp((s) => s.opened);
   const isNew = useApp((s) => s.isNew);
+  const direction = useRightToLeft() ? "rtl" : "ltr";
 
   useEffect(() => {
     if (isNew) return;
@@ -68,20 +70,22 @@ export default function App() {
   };
   return (
     <ThemeProvider value={{ ...base, colors }}>
-      <StatusBar style={theme.dark ? "light" : "dark"} />
-      {/* Another course has other menus, so every screen is built again. */}
-      {isNew ? (
-        <Welcome onSetUpTutor={() => (wantsTutor.current = true)} />
-      ) : (
-        <Stack key={opened} screenOptions={{ ...header, title: "", headerRight: ReportButton }}>
-          <Stack.Screen name="(tabs)" options={{ headerShown: false }} />
-          <Stack.Screen name="streak" options={{ headerShown: false, animation: "fade" }} />
-        </Stack>
-      )}
-      <LiveCard />
-      <WordSheet />
-      <ConfirmSheet />
-      <UpdateSheet />
+      <View style={{ flex: 1, direction }}>
+        <StatusBar style={theme.dark ? "light" : "dark"} />
+        {/* Another course has other menus, so every screen is built again. */}
+        {isNew ? (
+          <Welcome onSetUpTutor={() => (wantsTutor.current = true)} />
+        ) : (
+          <Stack key={opened} screenOptions={{ ...header, title: "", headerRight: ReportButton }}>
+            <Stack.Screen name="(tabs)" options={{ headerShown: false }} />
+            <Stack.Screen name="streak" options={{ headerShown: false, animation: "fade" }} />
+          </Stack>
+        )}
+        <LiveCard />
+        <WordSheet />
+        <ConfirmSheet />
+        <UpdateSheet />
+      </View>
     </ThemeProvider>
   );
 }
