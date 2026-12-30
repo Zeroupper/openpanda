@@ -3,6 +3,7 @@ import { Nunito_700Bold } from "@expo-google-fonts/nunito/700Bold";
 import { Nunito_800ExtraBold } from "@expo-google-fonts/nunito/800ExtraBold";
 import { useFonts } from "expo-font";
 import { DarkTheme, DefaultTheme, router, Stack, ThemeProvider } from "expo-router";
+import { LocaleDirContext } from "expo-router/react-navigation";
 import { StatusBar } from "expo-status-bar";
 import { reloadAsync } from "expo-updates";
 import { useEffect, useRef } from "react";
@@ -70,22 +71,25 @@ export default function App() {
   };
   return (
     <ThemeProvider value={{ ...base, colors }}>
-      <View style={{ flex: 1, direction }}>
-        <StatusBar style={theme.dark ? "light" : "dark"} />
-        {/* Another course has other menus, so every screen is built again. */}
-        {isNew ? (
-          <Welcome onSetUpTutor={() => (wantsTutor.current = true)} />
-        ) : (
-          <Stack key={opened} screenOptions={{ ...header, title: "", headerRight: ReportButton }}>
-            <Stack.Screen name="(tabs)" options={{ headerShown: false }} />
-            <Stack.Screen name="streak" options={{ headerShown: false, animation: "fade" }} />
-          </Stack>
-        )}
-        <LiveCard />
-        <WordSheet />
-        <ConfirmSheet />
-        <UpdateSheet />
-      </View>
+      {/* The phone's own headers do not follow the View. */}
+      <LocaleDirContext value={direction}>
+        <View style={{ flex: 1, direction }}>
+          <StatusBar style={theme.dark ? "light" : "dark"} />
+          {/* Another course has other menus, so every screen is built again. */}
+          {isNew ? (
+            <Welcome onSetUpTutor={() => (wantsTutor.current = true)} />
+          ) : (
+            <Stack key={opened} screenOptions={{ ...header, title: "", headerRight: ReportButton }}>
+              <Stack.Screen name="(tabs)" options={{ headerShown: false }} />
+              <Stack.Screen name="streak" options={{ headerShown: false, animation: "fade" }} />
+            </Stack>
+          )}
+          <LiveCard />
+          <WordSheet />
+          <ConfirmSheet />
+          <UpdateSheet />
+        </View>
+      </LocaleDirContext>
     </ThemeProvider>
   );
 }

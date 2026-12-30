@@ -4,7 +4,7 @@ import { View } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { capital } from "../core/wrong-words";
 import { courses, type Course } from "../courses";
-import { ownName, phoneLanguage } from "../languages/spoken";
+import { isRightToLeft, ownName, phoneLanguage } from "../languages/spoken";
 import { menuText, tr } from "../languages/tr";
 import type { Spoken } from "../languages/types";
 import { setSpoken, switchCourse, useApp } from "../state/app";
@@ -37,6 +37,9 @@ export function Welcome({ onSetUpTutor }: { onSetUpTutor: () => void }) {
   const [step, setStep] = useState<Step>("speak");
   const [before, setBefore] = useState<Step>("speak");
   const [course, setCourse] = useState<Course>();
+
+  const read = step === "speak" ? first : spoken;
+  const direction = isRightToLeft(read) ? "rtl" : "ltr";
 
   const request = () => {
     setBefore(step);
@@ -172,7 +175,7 @@ export function Welcome({ onSetUpTutor }: { onSetUpTutor: () => void }) {
 
   return (
     <HeaderHeightContext value={0}>
-      <View style={{ flex: 1, paddingTop: top, backgroundColor: surface }}>
+      <View style={{ flex: 1, paddingTop: top, backgroundColor: surface, direction }}>
         <Screen scrollKey={step}>{steps[step]()}</Screen>
       </View>
     </HeaderHeightContext>

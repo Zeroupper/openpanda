@@ -135,7 +135,8 @@ export function HistoryChart() {
           </Svg>
         )}
       </View>
-      <Row style={{ justifyContent: "space-between", paddingLeft: left - margin }}>
+      {/* As the graph, whichever way the menus are read. */}
+      <Row style={{ direction: "ltr", justifyContent: "space-between", paddingLeft: left - margin }}>
         <Text variant="small">{shortDate(days[0].day)}</Text>
         <Text variant="small">{tr("Today")}</Text>
       </Row>

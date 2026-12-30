@@ -4,7 +4,7 @@ import { Text } from "../ui/text";
 
 /** The language learnt, on top of the one it is explained in. */
 export const Flags = ({ course }: { course: Course }) => (
-  <View style={{ width: 46, height: 40 }}>
+  <View style={{ width: 46, height: 40, direction: "ltr" }}>
     <Flag emoji={course.known.flag} size={20} style={{ position: "absolute" }} />
     <Flag emoji={course.target.flag} size={26} style={{ position: "absolute", left: 12, top: 6 }} />
   </View>

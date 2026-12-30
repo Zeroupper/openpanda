@@ -216,7 +216,7 @@ function Lines({ lines, onReplay, onLookUp }: LinesProps) {
     <View style={{ gap: 12 }} onLayout={scrollToEnd}>
       {lines.map(({ by, text }, i) =>
         by === "partner" ? (
-          <Card key={i} style={{ marginRight: 32 }}>
+          <Card key={i} style={{ marginEnd: 32 }}>
             <Row>
               <Words variant="title" style={{ flex: 1 }} onLongPress={onLookUp}>
                 {text}
@@ -227,7 +227,7 @@ function Lines({ lines, onReplay, onLookUp }: LinesProps) {
             </Row>
           </Card>
         ) : (
-          <Card key={i} color={field} style={{ marginLeft: 32 }}>
+          <Card key={i} color={field} style={{ marginStart: 32 }}>
             <Words variant="title" onLongPress={onLookUp}>
               {text}
             </Words>

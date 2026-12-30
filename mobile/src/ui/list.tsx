@@ -13,7 +13,7 @@ export function Group({ title, children }: { title?: string; children: ReactNode
   return (
     <View style={{ gap: 6 }}>
       {title && (
-        <Text variant="small" weight={700} color={onSurfaceVariant} style={{ marginLeft: 6 }}>
+        <Text variant="small" weight={700} color={onSurfaceVariant} style={{ marginStart: 6 }}>
           {title}
         </Text>
       )}

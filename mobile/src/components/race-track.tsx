@@ -44,7 +44,9 @@ type TrackProps = {
 
 /** The whole way to the finish, with a lane for each. */
 export const RaceTrack = ({ runners, jumps }: TrackProps) => (
-  <View style={{ backgroundColor: "#4f9a35", paddingBottom: 8, overflow: "hidden" }}>
+  <View
+    style={{ backgroundColor: "#4f9a35", paddingBottom: 8, overflow: "hidden", direction: "ltr" }}
+  >
     {runners.map((runner, i) =>
       jumps ? <Jumping key={i} {...runner} jumps={jumps} /> : <Running key={i} {...runner} />,
     )}
@@ -178,7 +180,7 @@ function Lane(props: LaneProps) {
         </Text>
         {startAt !== undefined && <Badge right={right}>{badge}</Badge>}
       </View>
-      <View style={{ height: laneHeight, backgroundColor: "#e98a5b", direction: "ltr" }}>
+      <View style={{ height: laneHeight, backgroundColor: "#e98a5b" }}>
         <Animated.View
           style={{
             position: "absolute",

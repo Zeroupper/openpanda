@@ -105,8 +105,8 @@ export function Teacher({ news }: { news?: string }) {
           style={{
             width: 16,
             height: 16,
-            marginLeft: 6,
-            marginRight: -10,
+            marginStart: 6,
+            marginEnd: -10,
             borderRadius: 3,
             backgroundColor: card,
             transform: [{ rotate: "45deg" }],
