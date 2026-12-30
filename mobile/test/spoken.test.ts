@@ -23,5 +23,7 @@ test("every language can be found once", () => {
 test("the language of the phone is found, also from another country", () => {
   expect(phoneLanguage("pl-PL")?.name).toBe("Polish");
   expect(phoneLanguage("de-AT")?.name).toBe("German");
+  expect(phoneLanguage("zh-Hans-SG")?.locale).toBe("zh-CN");
+  expect(phoneLanguage("zh-Hant-HK")?.locale).toBe("zh-TW");
   expect(phoneLanguage("tlh")).toBeUndefined();
 });
