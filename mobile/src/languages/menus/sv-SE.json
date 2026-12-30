@@ -667,5 +667,12 @@
   "Italian": "italienska",
   "Spanish": "spanska",
   "Explanations: {0}": "Förklaringar: {0}",
-  "Search": "Sök"
+  "Search": "Sök",
+  "Fast, works without internet": "Snabb, fungerar utan internet",
+  "Natural voices": "Naturliga röster",
+  "Sound better, but are a little slower. {0} MB": "Låter bättre men är lite långsammare. {0} MB",
+  "You can change this later in the profile.": "Du kan ändra det senare i profilen.",
+  "Help each other learn": "Hjälp varandra att lära",
+  "That makes the app better and cheaper for everyone.": "Det gör appen bättre och billigare för alla.",
+  "Do not share": "Dela inte"
 }

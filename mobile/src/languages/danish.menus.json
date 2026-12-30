@@ -667,5 +667,12 @@
   "Spanish": "spansk",
   "Hungarian": "ungarsk",
   "Explanations: {0}": "Forklaringer: {0}",
-  "Search": "Søg"
+  "Search": "Søg",
+  "Fast, works without internet": "Hurtig, virker uden internet",
+  "Natural voices": "Naturlige stemmer",
+  "Sound better, but are a little slower. {0} MB": "Lyder bedre, men er lidt langsommere. {0} MB",
+  "You can change this later in the profile.": "Du kan ændre det senere i profilen.",
+  "Help each other learn": "Hjælp hinanden med at lære",
+  "That makes the app better and cheaper for everyone.": "Det gør appen bedre og billigere for alle.",
+  "Do not share": "Del ikke"
 }

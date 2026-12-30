@@ -667,5 +667,12 @@
   "Italian": "இத்தாலியன்",
   "Spanish": "ஸ்பானிஷ்",
   "Explanations: {0}": "விளக்கங்கள்: {0}",
-  "Search": "தேடு"
+  "Search": "தேடு",
+  "Fast, works without internet": "வேகமானது, இணையம் இல்லாமலும் இயங்கும்",
+  "Natural voices": "இயல்பான குரல்கள்",
+  "Sound better, but are a little slower. {0} MB": "கேட்க நன்றாக இருக்கும், ஆனால் சற்று மெதுவானவை. {0} MB",
+  "You can change this later in the profile.": "இதைப் பிறகு சுயவிவரத்தில் மாற்றலாம்.",
+  "Help each other learn": "கற்க ஒருவருக்கொருவர் உதவுவோம்",
+  "That makes the app better and cheaper for everyone.": "இது செயலியை அனைவருக்கும் சிறந்ததாகவும் மலிவானதாகவும் ஆக்குகிறது.",
+  "Do not share": "பகிர வேண்டாம்"
 }

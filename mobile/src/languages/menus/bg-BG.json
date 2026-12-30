@@ -667,5 +667,12 @@
   "Italian": "италиански",
   "Spanish": "испански",
   "Explanations: {0}": "Обяснения: {0}",
-  "Search": "Търси"
+  "Search": "Търси",
+  "Fast, works without internet": "Бърз, работи без интернет",
+  "Natural voices": "Естествени гласове",
+  "Sound better, but are a little slower. {0} MB": "Звучат по-добре, но са малко по-бавни. {0} MB",
+  "You can change this later in the profile.": "Можеш да промениш това по-късно в профила.",
+  "Help each other learn": "Да си помагаме в ученето",
+  "That makes the app better and cheaper for everyone.": "Така приложението става по-добро и по-евтино за всички.",
+  "Do not share": "Не споделяй"
 }

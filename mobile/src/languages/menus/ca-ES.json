@@ -667,5 +667,12 @@
   "Italian": "italià",
   "Spanish": "espanyol",
   "Explanations: {0}": "Explicacions: {0}",
-  "Search": "Cerca"
+  "Search": "Cerca",
+  "Fast, works without internet": "Ràpida, funciona sense internet",
+  "Natural voices": "Veus naturals",
+  "Sound better, but are a little slower. {0} MB": "Sonen millor, però són una mica més lentes. {0} MB",
+  "You can change this later in the profile.": "Ho pots canviar més tard al perfil.",
+  "Help each other learn": "Ajudem-nos a aprendre",
+  "That makes the app better and cheaper for everyone.": "Així l’aplicació és millor i més barata per a tothom.",
+  "Do not share": "No comparteixis"
 }

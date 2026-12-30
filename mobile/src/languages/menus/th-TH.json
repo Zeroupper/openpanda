@@ -667,5 +667,12 @@
   "Italian": "ภาษาอิตาลี",
   "Spanish": "ภาษาสเปน",
   "Explanations: {0}": "คำอธิบาย: {0}",
-  "Search": "ค้นหา"
+  "Search": "ค้นหา",
+  "Fast, works without internet": "เร็ว ใช้ได้โดยไม่ต้องมีอินเทอร์เน็ต",
+  "Natural voices": "เสียงธรรมชาติ",
+  "Sound better, but are a little slower. {0} MB": "ฟังดีกว่า แต่ช้ากว่าเล็กน้อย {0} MB",
+  "You can change this later in the profile.": "คุณเปลี่ยนได้ภายหลังในโปรไฟล์",
+  "Help each other learn": "ช่วยกันเรียนรู้",
+  "That makes the app better and cheaper for everyone.": "ทำให้แอปดีขึ้นและถูกลงสำหรับทุกคน",
+  "Do not share": "ไม่แชร์"
 }

@@ -667,5 +667,12 @@
   "Italian": "italyancha",
   "Spanish": "ispancha",
   "Explanations: {0}": "Tushuntirishlar: {0}",
-  "Search": "Qidirish"
+  "Search": "Qidirish",
+  "Fast, works without internet": "Tez, internetsiz ishlaydi",
+  "Natural voices": "Tabiiy ovozlar",
+  "Sound better, but are a little slower. {0} MB": "Yaxshiroq eshitiladi, lekin biroz sekinroq. {0} MB",
+  "You can change this later in the profile.": "Buni keyinroq profilda o‘zgartirish mumkin.",
+  "Help each other learn": "O‘rganishda bir-birimizga yordam beraylik",
+  "That makes the app better and cheaper for everyone.": "Shunda ilova hamma uchun yaxshiroq va arzonroq bo‘ladi.",
+  "Do not share": "Ulashmaslik"
 }

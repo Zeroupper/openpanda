@@ -23,7 +23,7 @@ import { placeAt } from "../src/core/place-at";
 import { grammarRoundSize, sentenceTiles, type Task } from "../src/core/task";
 import { database } from "../src/data/database";
 import { reviewStates, saveReview } from "../src/data/reviews";
-import { courseSetting, saveExam, setCourseSetting } from "../src/data/settings";
+import { courseSetting, isSharing, saveExam, setCourseSetting } from "../src/data/settings";
 import { playVerdict } from "../src/device/sounds";
 import { canListen, listen } from "../src/device/microphone";
 import { speak } from "../src/device/speech";
@@ -233,6 +233,8 @@ describe("the first start", () => {
     await press("Danish");
     expect(useApp.getState().isNew).toBe(true);
     await press("Set up my tutor");
+    await press("Do not share");
+    expect(isSharing()).toBe(false);
     expect(useApp.getState()).toMatchObject({ isNew: false, course: { id: "danish" } });
     expect(screen).toHavePathname("/api-key");
   });
@@ -249,6 +251,8 @@ describe("the first start", () => {
     expect(screen.getAllByText(/^Wyjaśnienia: angielski$/)).toHaveLength(courses.length - 1);
     await press("Duński");
     await press(menuText(polish, "Start without it"));
+    await press(menuText(polish, "Share exercises"));
+    expect(isSharing()).toBe(true);
     expect(useApp.getState()).toMatchObject({ course: { id: "danish" }, spoken: { name: "Polish" } });
     expect(tr("Next")).toBe("Dalej");
     expect(names()).toMatchObject({ target: "DANISH", known: "POLISH" });

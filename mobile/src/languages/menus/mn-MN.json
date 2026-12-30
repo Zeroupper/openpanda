@@ -667,5 +667,12 @@
   "Italian": "итали",
   "Spanish": "испани",
   "Explanations: {0}": "Тайлбар: {0} хэлээр",
-  "Search": "Хайлт"
+  "Search": "Хайлт",
+  "Fast, works without internet": "Хурдан, интернэтгүй ажилладаг",
+  "Natural voices": "Байгалийн хоолой",
+  "Sound better, but are a little slower. {0} MB": "Илүү сайхан сонсогддог ч арай удаан. {0} МБ",
+  "You can change this later in the profile.": "Үүнийг дараа профайлаас өөрчилж болно.",
+  "Help each other learn": "Бие биедээ сурахад нь тусалцгаая",
+  "That makes the app better and cheaper for everyone.": "Ингэснээр апп хүн бүрт илүү сайн, хямд болно.",
+  "Do not share": "Хуваалцахгүй"
 }

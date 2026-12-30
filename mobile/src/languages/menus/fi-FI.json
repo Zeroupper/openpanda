@@ -667,5 +667,12 @@
   "Italian": "italia",
   "Spanish": "espanja",
   "Explanations: {0}": "Selitykset: {0}",
-  "Search": "Haku"
+  "Search": "Haku",
+  "Fast, works without internet": "Nopea, toimii ilman internetiä",
+  "Natural voices": "Luonnolliset äänet",
+  "Sound better, but are a little slower. {0} MB": "Kuulostavat paremmilta, mutta ovat hieman hitaampia. {0} Mt",
+  "You can change this later in the profile.": "Voit muuttaa tätä myöhemmin profiilissa.",
+  "Help each other learn": "Autetaan toisiamme oppimaan",
+  "That makes the app better and cheaper for everyone.": "Näin sovelluksesta tulee kaikille parempi ja halvempi.",
+  "Do not share": "Älä jaa"
 }

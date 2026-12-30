@@ -667,5 +667,12 @@
   "Italian": "Kiitaliano",
   "Spanish": "Kihispania",
   "Explanations: {0}": "Maelezo: {0}",
-  "Search": "Tafuta"
+  "Search": "Tafuta",
+  "Fast, works without internet": "Ya haraka, inafanya kazi bila intaneti",
+  "Natural voices": "Sauti za asili",
+  "Sound better, but are a little slower. {0} MB": "Zinasikika vizuri zaidi, lakini ni za polepole kidogo. MB {0}",
+  "You can change this later in the profile.": "Unaweza kubadilisha hili baadaye kwenye wasifu.",
+  "Help each other learn": "Tusaidiane kujifunza",
+  "That makes the app better and cheaper for everyone.": "Hilo hufanya programu kuwa bora na nafuu zaidi kwa wote.",
+  "Do not share": "Usishiriki"
 }

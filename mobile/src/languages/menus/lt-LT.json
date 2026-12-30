@@ -667,5 +667,12 @@
   "Italian": "italų",
   "Spanish": "ispanų",
   "Explanations: {0}": "Paaiškinimai: {0}",
-  "Search": "Ieškoti"
+  "Search": "Ieškoti",
+  "Fast, works without internet": "Greitas, veikia be interneto",
+  "Natural voices": "Natūralūs balsai",
+  "Sound better, but are a little slower. {0} MB": "Skamba geriau, bet yra šiek tiek lėtesni. {0} MB",
+  "You can change this later in the profile.": "Vėliau tai gali pakeisti profilyje.",
+  "Help each other learn": "Padėkime vieni kitiems mokytis",
+  "That makes the app better and cheaper for everyone.": "Taip programėlė tampa geresnė ir pigesnė visiems.",
+  "Do not share": "Nesidalyti"
 }

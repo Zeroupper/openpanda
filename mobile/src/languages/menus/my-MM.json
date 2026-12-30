@@ -667,5 +667,12 @@
   "Italian": "အီတလီဘာသာ",
   "Spanish": "စပိန်ဘာသာ",
   "Explanations: {0}": "ရှင်းလင်းချက်- {0}",
-  "Search": "ရှာရန်"
+  "Search": "ရှာရန်",
+  "Fast, works without internet": "မြန်ပြီး အင်တာနက်မလိုပါ",
+  "Natural voices": "သဘာဝကျသော အသံများ",
+  "Sound better, but are a little slower. {0} MB": "နားထောင်ရ ပိုကောင်းသော်လည်း အနည်းငယ် ပိုနှေးသည်။ {0} MB",
+  "You can change this later in the profile.": "ဒါကို နောက်မှ ပရိုဖိုင်တွင် ပြောင်းနိုင်သည်။",
+  "Help each other learn": "သင်ယူရာတွင် အချင်းချင်း ကူညီကြပါစို့",
+  "That makes the app better and cheaper for everyone.": "ဒါက အက်ပ်ကို လူတိုင်းအတွက် ပိုကောင်းပြီး ပိုသက်သာစေသည်။",
+  "Do not share": "မမျှဝေပါ"
 }

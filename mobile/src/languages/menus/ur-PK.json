@@ -667,5 +667,12 @@
   "Italian": "اطالوی",
   "Spanish": "ہسپانوی",
   "Explanations: {0}": "وضاحت کی زبان: {0}",
-  "Search": "تلاش کریں"
+  "Search": "تلاش کریں",
+  "Fast, works without internet": "تیز، انٹرنیٹ کے بغیر کام کرتی ہے",
+  "Natural voices": "قدرتی آوازیں",
+  "Sound better, but are a little slower. {0} MB": "سننے میں بہتر، لیکن تھوڑی سست۔ {0} MB",
+  "You can change this later in the profile.": "آپ اسے بعد میں پروفائل میں بدل سکتے ہیں۔",
+  "Help each other learn": "سیکھنے میں ایک دوسرے کی مدد کریں",
+  "That makes the app better and cheaper for everyone.": "اس سے ایپ سب کے لیے بہتر اور سستی بنتی ہے۔",
+  "Do not share": "شیئر نہ کریں"
 }

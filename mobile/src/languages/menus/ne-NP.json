@@ -667,5 +667,12 @@
   "Italian": "इटालियन",
   "Spanish": "स्पेनिस",
   "Explanations: {0}": "व्याख्याको भाषा: {0}",
-  "Search": "खोज्नुहोस्"
+  "Search": "खोज्नुहोस्",
+  "Fast, works without internet": "छिटो, इन्टरनेट बिना चल्छ",
+  "Natural voices": "स्वाभाविक आवाजहरू",
+  "Sound better, but are a little slower. {0} MB": "सुन्नमा राम्रो, तर अलि ढिलो। {0} MB",
+  "You can change this later in the profile.": "यसलाई पछि प्रोफाइलमा बदल्न सक्नुहुन्छ।",
+  "Help each other learn": "सिक्न एक-अर्कालाई मद्दत गरौँ",
+  "That makes the app better and cheaper for everyone.": "यसले एप सबैका लागि राम्रो र सस्तो बनाउँछ।",
+  "Do not share": "साझा नगर्नुहोस्"
 }

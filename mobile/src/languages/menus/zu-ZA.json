@@ -667,5 +667,12 @@
   "Italian": "isiNtaliyane",
   "Spanish": "iSpanishi",
   "Explanations: {0}": "Izincazelo: {0}",
-  "Search": "Sesha"
+  "Search": "Sesha",
+  "Fast, works without internet": "Liyashesha, lisebenza ngaphandle kwe-inthanethi",
+  "Natural voices": "Amazwi emvelo",
+  "Sound better, but are a little slower. {0} MB": "Azwakala kangcono, kodwa ahamba kancane. {0} MB",
+  "You can change this later in the profile.": "Ungakushintsha lokhu kamuva kuphrofayela.",
+  "Help each other learn": "Masisizane sifunde",
+  "That makes the app better and cheaper for everyone.": "Lokho kwenza uhlelo lube ngcono futhi lushibhe kuwo wonke umuntu.",
+  "Do not share": "Ungabelani"
 }

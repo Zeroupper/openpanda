@@ -667,5 +667,12 @@
   "Italian": "италиявӣ",
   "Spanish": "испанӣ",
   "Explanations: {0}": "Шарҳҳо: {0}",
-  "Search": "Ҷустуҷӯ"
+  "Search": "Ҷустуҷӯ",
+  "Fast, works without internet": "Тез, бе интернет кор мекунад",
+  "Natural voices": "Овозҳои табиӣ",
+  "Sound better, but are a little slower. {0} MB": "Беҳтар садо медиҳанд, аммо каме сусттаранд. {0} МБ",
+  "You can change this later in the profile.": "Инро баъдтар дар профил иваз карда метавонед.",
+  "Help each other learn": "Дар омӯзиш ба ҳамдигар ёрӣ диҳем",
+  "That makes the app better and cheaper for everyone.": "Ин барномаро барои ҳама беҳтар ва арзонтар мекунад.",
+  "Do not share": "Мубодила накардан"
 }

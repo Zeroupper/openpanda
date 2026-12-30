@@ -667,5 +667,12 @@
   "Italian": "Italian",
   "Spanish": "Spanish",
   "Explanations: {0}": "Paliwanag: {0}",
-  "Search": "Maghanap"
+  "Search": "Maghanap",
+  "Fast, works without internet": "Mabilis, gumagana nang walang internet",
+  "Natural voices": "Mga natural na boses",
+  "Sound better, but are a little slower. {0} MB": "Mas maganda ang tunog, pero medyo mas mabagal. {0} MB",
+  "You can change this later in the profile.": "Puwede mo itong baguhin sa Profile sa ibang pagkakataon.",
+  "Help each other learn": "Magtulungan tayong matuto",
+  "That makes the app better and cheaper for everyone.": "Mas humuhusay at mas nagiging mura ang app para sa lahat.",
+  "Do not share": "Huwag ibahagi"
 }

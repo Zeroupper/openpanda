@@ -667,5 +667,12 @@
   "Italian": "itaalia",
   "Spanish": "hispaania",
   "Explanations: {0}": "Selgitused: {0}",
-  "Search": "Otsi"
+  "Search": "Otsi",
+  "Fast, works without internet": "Kiire, töötab ilma internetita",
+  "Natural voices": "Loomulikud hääled",
+  "Sound better, but are a little slower. {0} MB": "Kõlavad paremini, aga on veidi aeglasemad. {0} MB",
+  "You can change this later in the profile.": "Saad seda hiljem profiilis muuta.",
+  "Help each other learn": "Aitame üksteisel õppida",
+  "That makes the app better and cheaper for everyone.": "Nii saab rakendus kõigi jaoks paremaks ja odavamaks.",
+  "Do not share": "Ära jaga"
 }

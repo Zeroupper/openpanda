@@ -667,5 +667,12 @@
   "Italian": "意大利语",
   "Spanish": "西班牙语",
   "Explanations: {0}": "讲解语言：{0}",
-  "Search": "搜索"
+  "Search": "搜索",
+  "Fast, works without internet": "速度快，没有网络也能用",
+  "Natural voices": "自然的声音",
+  "Sound better, but are a little slower. {0} MB": "更好听，但稍慢一些。{0} MB",
+  "You can change this later in the profile.": "你可以以后在个人资料中更改。",
+  "Help each other learn": "互相帮助，一起学习",
+  "That makes the app better and cheaper for everyone.": "这样应用对每个人都会更好、更便宜。",
+  "Do not share": "不分享"
 }

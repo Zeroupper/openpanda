@@ -667,5 +667,12 @@
   "Italian": "իտալերեն",
   "Spanish": "իսպաներեն",
   "Explanations: {0}": "Բացատրություններ՝ {0}",
-  "Search": "Որոնում"
+  "Search": "Որոնում",
+  "Fast, works without internet": "Արագ է, աշխատում է առանց ինտերնետի",
+  "Natural voices": "Բնական ձայներ",
+  "Sound better, but are a little slower. {0} MB": "Ավելի լավ են հնչում, բայց մի փոքր դանդաղ են։ {0} ՄԲ",
+  "You can change this later in the profile.": "Սա կարող ես ավելի ուշ փոխել պրոֆիլում։",
+  "Help each other learn": "Օգնենք իրար սովորել",
+  "That makes the app better and cheaper for everyone.": "Դա հավելվածը դարձնում է ավելի լավ և էժան բոլորի համար։",
+  "Do not share": "Չկիսվել"
 }

@@ -667,5 +667,12 @@
   "Italian": "Italiaans",
   "Spanish": "Spaans",
   "Explanations: {0}": "Uitleg: {0}",
-  "Search": "Zoeken"
+  "Search": "Zoeken",
+  "Fast, works without internet": "Snel, werkt zonder internet",
+  "Natural voices": "Natuurlijke stemmen",
+  "Sound better, but are a little slower. {0} MB": "Klinken beter, maar zijn iets trager. {0} MB",
+  "You can change this later in the profile.": "Je kunt dit later in het profiel wijzigen.",
+  "Help each other learn": "Help elkaar leren",
+  "That makes the app better and cheaper for everyone.": "Zo wordt de app voor iedereen beter en goedkoper.",
+  "Do not share": "Niet delen"
 }

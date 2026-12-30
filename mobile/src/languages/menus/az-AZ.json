@@ -667,5 +667,12 @@
   "Italian": "italyan",
   "Spanish": "ispan",
   "Explanations: {0}": "İzahlar: {0}",
-  "Search": "Axtar"
+  "Search": "Axtar",
+  "Fast, works without internet": "Sürətli, internetsiz işləyir",
+  "Natural voices": "Təbii səslər",
+  "Sound better, but are a little slower. {0} MB": "Daha yaxşı səslənir, amma bir az yavaşdır. {0} MB",
+  "You can change this later in the profile.": "Bunu sonra profildə dəyişə bilərsən.",
+  "Help each other learn": "Öyrənməkdə bir-birimizə kömək edək",
+  "That makes the app better and cheaper for everyone.": "Bu, tətbiqi hamı üçün daha yaxşı və daha ucuz edir.",
+  "Do not share": "Paylaşma"
 }

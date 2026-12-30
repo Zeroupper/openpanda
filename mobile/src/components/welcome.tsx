@@ -4,6 +4,9 @@ import { View } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { capital } from "../core/wrong-words";
 import { courses, type Course } from "../courses";
+import { setSharing } from "../data/settings";
+import { toast } from "../device/dialogs";
+import { downloadMb, downloadVoices, hasNaturalVoices } from "../device/natural-voice";
 import { isRightToLeft, ownName, phoneLanguage } from "../languages/spoken";
 import { menuText, tr } from "../languages/tr";
 import type { Spoken } from "../languages/types";
@@ -24,7 +27,7 @@ const coursesFor = ({ name }: Spoken) =>
     .flatMap((known) => courses.filter((c) => c.known.name === known && c.target.name !== name))
     .filter((c, i, all) => all.findIndex((o) => o.target === c.target) === i);
 
-type Step = "speak" | "about" | "learn" | "tutor" | "request";
+type Step = "speak" | "about" | "learn" | "voice" | "tutor" | "share" | "request";
 
 /** Instead of the app until a course is picked: what it is, in the language
  * already known, and which one to learn. */
@@ -37,6 +40,8 @@ export function Welcome({ onSetUpTutor }: { onSetUpTutor: () => void }) {
   const [step, setStep] = useState<Step>("speak");
   const [before, setBefore] = useState<Step>("speak");
   const [course, setCourse] = useState<Course>();
+  const [isNatural, setNatural] = useState(false);
+  const [wantsTutor, setWantsTutor] = useState(false);
 
   const read = step === "speak" ? first : spoken;
   const direction = isRightToLeft(read) ? "rtl" : "ltr";
@@ -44,6 +49,23 @@ export function Welcome({ onSetUpTutor }: { onSetUpTutor: () => void }) {
   const request = () => {
     setBefore(step);
     setStep("request");
+  };
+
+  const afterTutor = (wants: boolean) => {
+    setWantsTutor(wants);
+    setStep("share");
+  };
+
+  const finish = (shares: boolean) => {
+    setSharing(shares);
+    if (wantsTutor) onSetUpTutor();
+    switchCourse(course!);
+    if (!isNatural) return;
+    toast(tr("Downloading… keep the app open."));
+    downloadVoices().catch((e) => {
+      console.warn("Voices:", e);
+      toast(`${tr("Natural voices")}: ${tr("Something went wrong, try again.")}`);
+    });
   };
 
   const steps: Record<Step, () => React.ReactNode> = {
@@ -128,7 +150,7 @@ export function Welcome({ onSetUpTutor }: { onSetUpTutor: () => void }) {
               }
               onPress={() => {
                 setCourse(c);
-                setStep("tutor");
+                setStep(hasNaturalVoices ? "voice" : "tutor");
               }}
               />
           ))}
@@ -136,6 +158,35 @@ export function Welcome({ onSetUpTutor }: { onSetUpTutor: () => void }) {
         <Button kind="text" label={tr("Request a language")} onPress={request} />
         <Bottom>
           <Button kind="text" label={tr("Back")} onPress={() => setStep("about")} />
+        </Bottom>
+      </>
+    ),
+    voice: () => (
+      <>
+        <Panda />
+        <Text variant="headline" center>
+          {tr("Voice")}
+        </Text>
+        <Group>
+          <ListRow
+            title={tr("Your phone's voice")}
+            about={tr("Fast, works without internet")}
+            selected={!isNatural}
+            onPress={() => setNatural(false)}
+          />
+          <ListRow
+            title={tr("Natural voices")}
+            about={tr("Sound better, but are a little slower. {0} MB", downloadMb)}
+            selected={isNatural}
+            onPress={() => setNatural(true)}
+          />
+        </Group>
+        <Text variant="small" center>
+          {tr("You can change this later in the profile.")}
+        </Text>
+        <Bottom>
+          <Button label={tr("Next")} onPress={() => setStep("tutor")} />
+          <Button kind="text" label={tr("Back")} onPress={() => setStep("learn")} />
         </Bottom>
       </>
     ),
@@ -153,14 +204,37 @@ export function Welcome({ onSetUpTutor }: { onSetUpTutor: () => void }) {
         </Text>
         <Text center>{tr("Everything else is free, and you can add it later.")}</Text>
         <Bottom>
+          <Button label={tr("Set up my tutor")} onPress={() => afterTutor(true)} />
+          <Button kind="outlined" label={tr("Start without it")} onPress={() => afterTutor(false)} />
           <Button
-            label={tr("Set up my tutor")}
-            onPress={() => {
-              onSetUpTutor();
-              switchCourse(course!);
-            }}
+            kind="text"
+            label={tr("Back")}
+            onPress={() => setStep(hasNaturalVoices ? "voice" : "learn")}
           />
-          <Button kind="outlined" label={tr("Start without it")} onPress={() => switchCourse(course!)} />
+        </Bottom>
+      </>
+    ),
+    share: () => (
+      <>
+        <Panda />
+        <Text variant="headline" center>
+          {tr("Help each other learn")}
+        </Text>
+        <Text center>
+          {tr(
+            "Others can use the texts and exams the AI writes for you, and you theirs. Never your answers or your name.",
+          )}
+        </Text>
+        <Text center>
+          {tr("That makes the app better and cheaper for everyone.")}
+        </Text>
+        <Text variant="small" center>
+          {tr("You can change this later in the profile.")}
+        </Text>
+        <Bottom>
+          <Button label={tr("Share exercises")} onPress={() => finish(true)} />
+          <Button kind="outlined" label={tr("Do not share")} onPress={() => finish(false)} />
+          <Button kind="text" label={tr("Back")} onPress={() => setStep("tutor")} />
         </Bottom>
       </>
     ),

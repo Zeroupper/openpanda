@@ -667,5 +667,12 @@
   "Italian": "イタリア語",
   "Spanish": "スペイン語",
   "Explanations: {0}": "説明：{0}",
-  "Search": "検索"
+  "Search": "検索",
+  "Fast, works without internet": "速く、インターネットなしでも使えます",
+  "Natural voices": "自然な声",
+  "Sound better, but are a little slower. {0} MB": "音はより自然ですが、少し遅くなります。{0} MB",
+  "You can change this later in the profile.": "あとからプロフィールで変更できます。",
+  "Help each other learn": "みんなで助け合って学ぼう",
+  "That makes the app better and cheaper for everyone.": "アプリがみんなにとってより良く、より安くなります。",
+  "Do not share": "共有しない"
 }

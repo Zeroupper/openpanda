@@ -667,5 +667,12 @@
   "Hungarian": "ungherese",
   "Danish": "danese",
   "Explanations: {0}": "Spiegazioni: {0}",
-  "Search": "Cerca"
+  "Search": "Cerca",
+  "Fast, works without internet": "Veloce, funziona senza internet",
+  "Natural voices": "Voci naturali",
+  "Sound better, but are a little slower. {0} MB": "Suonano meglio, ma sono un po’ più lente. {0} MB",
+  "You can change this later in the profile.": "Puoi cambiarlo più tardi nel profilo.",
+  "Help each other learn": "Aiutiamoci a imparare",
+  "That makes the app better and cheaper for everyone.": "Così l’app diventa migliore e più economica per tutti.",
+  "Do not share": "Non condividere"
 }

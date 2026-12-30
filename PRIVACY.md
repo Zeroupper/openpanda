@@ -1,6 +1,6 @@
 # OpenPanda privacy policy
 
-Last changed: 29 December 2026
+Last changed: 30 December 2026
 
 OpenPanda has no ads and no tracking, and works without an account. The
 developer does not receive anything you write, say or answer in the app, unless
@@ -66,8 +66,9 @@ are the weekly tests, which are made from your mistakes. We count how often an
 exercise is used and reported, but not by whom. The server uses your IP address
 for a moment to stop abuse and does not store it.
 
-Turn it off under Profile, Advanced, "Share exercises". Nothing is then sent or
-fetched. As nothing links an exercise to you, one that was already shared stays.
+The app asks you about it at the start. Turn it off under Profile, Advanced,
+"Share exercises". Nothing is then sent or fetched. As nothing links an exercise
+to you, one that was already shared stays.
 
 ## Deleting your OpenPanda account and data
 
@@ -94,7 +95,7 @@ Nothing is kept after that.
   your voice goes to the speech recognition of your phone, from Apple or Google.
   It may process the recording on its servers. OpenPanda does not keep
   recordings.
-- **Natural voices: Hugging Face.** Only if you download them in the profile. The
+- **Natural voices: Hugging Face.** Only if you choose to download them. The
   file comes from [Hugging Face](https://huggingface.co/privacy), which sees your IP
   address. The voices then run on your phone: what they say is not sent anywhere.
 - **Notifications from friends: Expo, and Google or Apple.** Only with Friends and

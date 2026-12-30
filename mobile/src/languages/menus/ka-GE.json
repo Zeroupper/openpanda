@@ -667,5 +667,12 @@
   "Italian": "იტალიური",
   "Spanish": "ესპანური",
   "Explanations: {0}": "განმარტებები: {0}",
-  "Search": "ძიება"
+  "Search": "ძიება",
+  "Fast, works without internet": "სწრაფია, მუშაობს ინტერნეტის გარეშე",
+  "Natural voices": "ბუნებრივი ხმები",
+  "Sound better, but are a little slower. {0} MB": "უკეთ ჟღერს, მაგრამ ცოტა ნელია. {0} მბ",
+  "You can change this later in the profile.": "ამის შეცვლა მოგვიანებით პროფილში შეგიძლია.",
+  "Help each other learn": "დავეხმაროთ ერთმანეთს სწავლაში",
+  "That makes the app better and cheaper for everyone.": "ასე აპი ყველასთვის უკეთესი და იაფი ხდება.",
+  "Do not share": "არ გაზიარება"
 }
