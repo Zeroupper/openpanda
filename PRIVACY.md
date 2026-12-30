@@ -66,9 +66,9 @@ are the weekly tests, which are made from your mistakes. We count how often an
 exercise is used and reported, but not by whom. The server uses your IP address
 for a moment to stop abuse and does not store it.
 
-The app asks you about it at the start. Turn it off under Profile, Advanced,
-"Share exercises". Nothing is then sent or fetched. As nothing links an exercise
-to you, one that was already shared stays.
+New users are asked at the start. Turn it off under Profile, Advanced, "Share
+exercises". Nothing is then sent or fetched. As nothing links an exercise to you,
+one that was already shared stays.
 
 ## Deleting your OpenPanda account and data
 
