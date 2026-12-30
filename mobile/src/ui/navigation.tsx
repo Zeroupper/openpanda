@@ -14,5 +14,8 @@ export function useHeaderStyle() {
     ),
     headerShadowVisible: false,
     headerBackButtonDisplayMode: "minimal",
+    /** Asking before leaving turns this off. Turning it back on while the screen
+     * closes crashes Android, so it is always off. */
+    headerBackButtonMenuEnabled: false,
   } as const;
 }
