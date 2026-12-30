@@ -80,7 +80,8 @@
       "options": [
         "jo",
         "da",
-        "nok"
+        "nok",
+        "ikke"
       ],
       "correct_index": 2,
       "explanation": "\"Probably\" is \"nok\"."
@@ -90,7 +91,8 @@
       "options": [
         "jo",
         "vist",
-        "nok"
+        "nok",
+        "vel"
       ],
       "correct_index": 0,
       "explanation": "What both know: jo."
@@ -100,7 +102,8 @@
       "options": [
         "jo",
         "da",
-        "vist"
+        "vist",
+        "gerne"
       ],
       "correct_index": 2,
       "explanation": "You are not sure: vist."
@@ -110,7 +113,8 @@
       "options": [
         "da",
         "nok",
-        "vist"
+        "vist",
+        "gerne"
       ],
       "correct_index": 0,
       "explanation": "A mild protest: da."
@@ -120,7 +124,8 @@
       "options": [
         "vel",
         "jo",
-        "ikke"
+        "ikke",
+        "nok"
       ],
       "correct_index": 0,
       "explanation": "After a no sentence: vel."
@@ -130,7 +135,8 @@
       "options": [
         "da",
         "vel",
-        "ikke"
+        "ikke",
+        "nok"
       ],
       "correct_index": 2,
       "explanation": "After a yes sentence: ikke."
@@ -140,7 +146,8 @@
       "options": [
         "vel",
         "ikke",
-        "jo"
+        "jo",
+        "gerne"
       ],
       "correct_index": 0,
       "explanation": "Hoping for a yes: vel."
@@ -150,7 +157,8 @@
       "options": [
         "jo",
         "vist",
-        "vel"
+        "vel",
+        "gerne"
       ],
       "correct_index": 0,
       "explanation": "What both know: jo."
@@ -160,7 +168,8 @@
       "options": [
         "da",
         "jo",
-        "vist"
+        "vist",
+        "gerne"
       ],
       "correct_index": 2,
       "explanation": "You have only heard it: vist."
@@ -170,7 +179,8 @@
       "options": [
         "Han sover nok",
         "Han nok sover",
-        "Nok sover han vel"
+        "Nok sover han vel",
+        "Han er sover nok"
       ],
       "correct_index": 0,
       "explanation": "\"Nok\" stands after the verb."
@@ -180,7 +190,8 @@
       "options": [
         "da",
         "vist",
-        "jo"
+        "jo",
+        "vel"
       ],
       "correct_index": 0,
       "explanation": "\"Do come in\": kom da."
@@ -189,7 +200,9 @@
       "prompt": "Jeg tror, at han ___ kommer.",
       "options": [
         "nok",
-        "kommer nok"
+        "kommer nok",
+        "kommer vist",
+        "nok at"
       ],
       "correct_index": 0,
       "explanation": "After \"at\" it stands before the verb, like \"ikke\"."
@@ -199,7 +212,8 @@
       "options": [
         "nok",
         "ikke",
-        "vel"
+        "vel",
+        "jo"
       ],
       "correct_index": 2,
       "explanation": "After a no sentence: vel."
@@ -209,7 +223,8 @@
       "options": [
         "vel",
         "jo",
-        "gerne"
+        "gerne",
+        "meget"
       ],
       "correct_index": 0,
       "explanation": "\"I suppose\" is \"vel\"."
@@ -219,7 +234,8 @@
       "options": [
         "vel",
         "ikke",
-        "jo"
+        "jo",
+        "nok"
       ],
       "correct_index": 1,
       "explanation": "After a yes sentence: ikke."
@@ -229,7 +245,8 @@
       "options": [
         "vist",
         "nok",
-        "jo"
+        "jo",
+        "vel"
       ],
       "correct_index": 2,
       "explanation": "A plain fact both know: jo."
@@ -239,7 +256,8 @@
       "options": [
         "jo",
         "vist",
-        "nok"
+        "nok",
+        "ikke"
       ],
       "correct_index": 0,
       "explanation": "What both know takes \"jo\"."
@@ -249,7 +267,8 @@
       "options": [
         "jo",
         "nok",
-        "da"
+        "da",
+        "gerne"
       ],
       "correct_index": 1,
       "explanation": "Probably is \"nok\"."
@@ -259,7 +278,8 @@
       "options": [
         "ikke",
         "jo",
-        "vel"
+        "vel",
+        "nok"
       ],
       "correct_index": 0,
       "explanation": "After a sentence without \"ikke\" the tag is \"ikke\"."
@@ -269,7 +289,8 @@
       "options": [
         "da",
         "vist",
-        "vel"
+        "vel",
+        "gerne"
       ],
       "correct_index": 1,
       "explanation": "What you have heard but don't know for sure takes \"vist\"."

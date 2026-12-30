@@ -49,7 +49,8 @@
       "options": [
         "cut",
         "cutting",
-        "to cut"
+        "to cut",
+        "cuts"
       ],
       "correct_index": 0,
       "explanation": "'have' + tárgy + harmadik alak: 'cut'."
@@ -59,7 +60,8 @@
       "options": [
         "paint",
         "painted",
-        "to paint"
+        "to paint",
+        "painting"
       ],
       "correct_index": 1,
       "explanation": "'have' + tárgy + harmadik alak."
@@ -69,7 +71,8 @@
       "options": [
         "repairing",
         "repair",
-        "repaired"
+        "repaired",
+        "to repair"
       ],
       "correct_index": 2,
       "explanation": "'get' + tárgy + harmadik alak."
@@ -79,7 +82,8 @@
       "options": [
         "to wait",
         "wait",
-        "waiting"
+        "waiting",
+        "waited"
       ],
       "correct_index": 1,
       "explanation": "'make' + személy + alapalak, 'to' nélkül."
@@ -89,7 +93,8 @@
       "options": [
         "help",
         "to help",
-        "helped"
+        "helped",
+        "helps"
       ],
       "correct_index": 1,
       "explanation": "'get' + személy + 'to' + alapalak."
@@ -99,7 +104,8 @@
       "options": [
         "going",
         "to go",
-        "go"
+        "go",
+        "went"
       ],
       "correct_index": 2,
       "explanation": "'let' + személy + alapalak."
@@ -109,7 +115,8 @@
       "options": [
         "go",
         "to go",
-        "going"
+        "going",
+        "went"
       ],
       "correct_index": 1,
       "explanation": "'allow' + személy + 'to' + alapalak."
@@ -119,7 +126,8 @@
       "options": [
         "took",
         "taken",
-        "take"
+        "take",
+        "taking"
       ],
       "correct_index": 1,
       "explanation": "Harmadik alak: 'taken'."
@@ -129,7 +137,8 @@
       "options": [
         "steal",
         "stole",
-        "stolen"
+        "stolen",
+        "stealing"
       ],
       "correct_index": 2,
       "explanation": "Rossz tapasztalatra is: 'have' + tárgy + harmadik alak."
@@ -139,7 +148,8 @@
       "options": [
         "call",
         "called",
-        "to call"
+        "to call",
+        "calls"
       ],
       "correct_index": 0,
       "explanation": "'have' + személy + alapalak."
@@ -149,7 +159,8 @@
       "options": [
         "test",
         "tested",
-        "testing"
+        "testing",
+        "to test"
       ],
       "correct_index": 1,
       "explanation": "'get' + tárgy + harmadik alak."
@@ -159,7 +170,8 @@
       "options": [
         "have the windows clean",
         "have cleaned the windows",
-        "have the windows cleaned"
+        "have the windows cleaned",
+        "have the windows cleaning"
       ],
       "correct_index": 2,
       "explanation": "Mással végeztetjük: a tárgy a két ige között áll."
@@ -169,7 +181,8 @@
       "options": [
         "clean",
         "to clean",
-        "cleaning"
+        "cleaning",
+        "cleaned"
       ],
       "correct_index": 1,
       "explanation": "Szenvedőben a 'make' után 'to' kell."
@@ -179,7 +192,8 @@
       "options": [
         "cry",
         "crying",
-        "to cry"
+        "to cry",
+        "cried"
       ],
       "correct_index": 0,
       "explanation": "'make' + személy + alapalak."
@@ -189,7 +203,8 @@
       "options": [
         "have your car washed",
         "have your car wash",
-        "have washed your car"
+        "have washed your car",
+        "have your car washing"
       ],
       "correct_index": 0,
       "explanation": "'have' + tárgy + harmadik alak."
@@ -199,7 +214,8 @@
       "options": [
         "to work",
         "working it",
-        "work"
+        "work",
+        "worked"
       ],
       "correct_index": 0,
       "explanation": "'get' + valami + 'to' + alapalak = működésre bír."
@@ -209,7 +225,8 @@
       "options": [
         "staying up",
         "to stay up",
-        "stay up"
+        "stay up",
+        "stayed up"
       ],
       "correct_index": 2,
       "explanation": "'let' + személy + alapalak."
@@ -219,7 +236,8 @@
       "options": [
         "making",
         "make",
-        "made"
+        "made",
+        "to make"
       ],
       "correct_index": 2,
       "explanation": "Csináltatott: harmadik alak."
@@ -229,7 +247,8 @@
       "options": [
         "I had the room painted",
         "I painted the room by a painter",
-        "I had painted the room"
+        "I had painted the room",
+        "I had the room paint"
       ],
       "correct_index": 0,
       "explanation": "Elvégeztetés: 'have' + tárgy + harmadik alak."
@@ -239,7 +258,8 @@
       "options": [
         "renewed",
         "renewing",
-        "renew"
+        "renew",
+        "to renew"
       ],
       "correct_index": 0,
       "explanation": "'have' + tárgy + harmadik alak."

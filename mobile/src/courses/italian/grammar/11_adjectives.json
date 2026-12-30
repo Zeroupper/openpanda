@@ -77,7 +77,8 @@
       "options": [
         "nera",
         "neri",
-        "nero"
+        "nero",
+        "nere"
       ],
       "correct_index": 0,
       "explanation": "\"Borsa\" is feminine: nera."
@@ -87,7 +88,8 @@
       "options": [
         "nero",
         "nera",
-        "nere"
+        "nere",
+        "neri"
       ],
       "correct_index": 0,
       "explanation": "\"Gatto\" is masculine: nero."
@@ -97,7 +99,8 @@
       "options": [
         "rossa",
         "rossi",
-        "rosse"
+        "rosse",
+        "rosso"
       ],
       "correct_index": 2,
       "explanation": "Feminine plural: rosse."
@@ -107,7 +110,8 @@
       "options": [
         "nuovi",
         "nuovo",
-        "nuove"
+        "nuove",
+        "nuova"
       ],
       "correct_index": 0,
       "explanation": "Masculine plural: nuovi."
@@ -117,7 +121,8 @@
       "options": [
         "gentile",
         "gentila",
-        "gentili"
+        "gentili",
+        "gentilo"
       ],
       "correct_index": 0,
       "explanation": "Adjectives in -e are the same for both: gentile."
@@ -127,7 +132,8 @@
       "options": [
         "gentile",
         "gentilie",
-        "gentili"
+        "gentili",
+        "gentila"
       ],
       "correct_index": 2,
       "explanation": "Several people: gentili."
@@ -137,7 +143,8 @@
       "options": [
         "piccolo",
         "piccola",
-        "piccole"
+        "piccole",
+        "piccoli"
       ],
       "correct_index": 1,
       "explanation": "\"Casa\" is feminine: piccola."
@@ -147,7 +154,8 @@
       "options": [
         "stanci",
         "stanchi",
-        "stanche"
+        "stanche",
+        "stanco"
       ],
       "correct_index": 1,
       "explanation": "Masculine plural with h to keep the hard sound: stanchi."
@@ -157,7 +165,8 @@
       "options": [
         "italiani",
         "italiane",
-        "italiana"
+        "italiana",
+        "italiano"
       ],
       "correct_index": 1,
       "explanation": "Feminine plural: italiane."
@@ -167,7 +176,8 @@
       "options": [
         "blu",
         "blue",
-        "bli"
+        "bli",
+        "blui"
       ],
       "correct_index": 0,
       "explanation": "\"Blu\" never changes."
@@ -177,7 +187,8 @@
       "options": [
         "alto",
         "alte",
-        "alta"
+        "alta",
+        "alti"
       ],
       "correct_index": 2,
       "explanation": "Marta is a woman: alta."
@@ -187,7 +198,8 @@
       "options": [
         "facile",
         "facili",
-        "facila"
+        "facila",
+        "facilo"
       ],
       "correct_index": 1,
       "explanation": "Plural of an adjective in -e: facili."
@@ -197,7 +209,8 @@
       "options": [
         "macchina rossa",
         "rossa macchina",
-        "macchina rosso"
+        "macchina rosso",
+        "rosso macchina"
       ],
       "correct_index": 0,
       "explanation": "Colors come after the noun and agree."
@@ -207,7 +220,8 @@
       "options": [
         "buono",
         "buon",
-        "buona"
+        "buona",
+        "buoni"
       ],
       "correct_index": 1,
       "explanation": "Before the noun \"buono\" is short, like \"un\": un buon vino."
@@ -217,7 +231,8 @@
       "options": [
         "fredde",
         "freddo",
-        "fredda"
+        "fredda",
+        "freddi"
       ],
       "correct_index": 2,
       "explanation": "\"Acqua\" is feminine: fredda."
@@ -227,7 +242,8 @@
       "options": [
         "cineso",
         "cinese",
-        "cinesi"
+        "cinesi",
+        "cinesa"
       ],
       "correct_index": 1,
       "explanation": "\"Cinese\" ends in -e: one restaurant, cinese."
@@ -237,7 +253,8 @@
       "options": [
         "lunghe",
         "lunge",
-        "lunghi"
+        "lunghi",
+        "lunga"
       ],
       "correct_index": 0,
       "explanation": "Feminine plural with h to keep the hard sound: lunghe."
@@ -247,7 +264,8 @@
       "options": [
         "interessanti",
         "interessante",
-        "interessanto"
+        "interessanto",
+        "interessanta"
       ],
       "correct_index": 1,
       "explanation": "\"Interessante\" ends in -e: one film, interessante."
@@ -257,7 +275,8 @@
       "options": [
         "sposate",
         "sposato",
-        "sposati"
+        "sposati",
+        "sposata"
       ],
       "correct_index": 2,
       "explanation": "A man and a woman together are masculine plural: sposati."
@@ -267,7 +286,8 @@
       "options": [
         "difficili",
         "difficila",
-        "difficile"
+        "difficile",
+        "difficilo"
       ],
       "correct_index": 2,
       "explanation": "\"Difficile\" ends in -e: one lesson, difficile."
@@ -277,7 +297,8 @@
       "options": [
         "bello",
         "bel",
-        "bella"
+        "bella",
+        "belli"
       ],
       "correct_index": 1,
       "explanation": "Before the noun \"bello\" is short, like \"il\": un bel giorno."

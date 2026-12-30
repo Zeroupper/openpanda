@@ -61,7 +61,8 @@
       "options": [
         "is",
         "am",
-        "are"
+        "are",
+        "be"
       ],
       "correct_index": 1,
       "explanation": "Az 'I' személyes névmás után az 'am' alakot használjuk."
@@ -71,7 +72,8 @@
       "options": [
         "are",
         "am",
-        "is"
+        "is",
+        "be"
       ],
       "correct_index": 2,
       "explanation": "A he/she/it után az 'is' alakot használjuk."
@@ -81,7 +83,8 @@
       "options": [
         "is",
         "am",
-        "are"
+        "are",
+        "be"
       ],
       "correct_index": 2,
       "explanation": "A többes szám 3. személyhez az 'are' tartozik."
@@ -91,7 +94,8 @@
       "options": [
         "is",
         "are",
-        "am"
+        "am",
+        "be"
       ],
       "correct_index": 0,
       "explanation": "A she után az 'is' alakot használjuk."
@@ -101,7 +105,8 @@
       "options": [
         "are",
         "am",
-        "is"
+        "is",
+        "be"
       ],
       "correct_index": 2,
       "explanation": "Az it után az 'is' alakot használjuk."
@@ -111,7 +116,8 @@
       "options": [
         "is",
         "am",
-        "are"
+        "are",
+        "be"
       ],
       "correct_index": 2,
       "explanation": "A we után az 'are' alakot használjuk."
@@ -121,7 +127,8 @@
       "options": [
         "is",
         "am",
-        "are"
+        "are",
+        "be"
       ],
       "correct_index": 2,
       "explanation": "A you után az 'are' alakot használjuk."
@@ -131,7 +138,8 @@
       "options": [
         "are",
         "is",
-        "am"
+        "am",
+        "be"
       ],
       "correct_index": 2,
       "explanation": "Tagadásnál is az 'am' használható az 'I' után."
@@ -141,7 +149,8 @@
       "options": [
         "are",
         "am",
-        "is"
+        "is",
+        "be"
       ],
       "correct_index": 2,
       "explanation": "Tagadásnál is az 'is' használható a he után."
@@ -151,7 +160,8 @@
       "options": [
         "is",
         "am",
-        "are"
+        "are",
+        "be"
       ],
       "correct_index": 2,
       "explanation": "Tagadásnál is az 'are' használható a they után."
@@ -161,7 +171,8 @@
       "options": [
         "Am",
         "Are",
-        "Is"
+        "Is",
+        "Be"
       ],
       "correct_index": 1,
       "explanation": "Kérdésben az igét előrehozzuk; you után az 'are' alakot használjuk."
@@ -171,7 +182,8 @@
       "options": [
         "Are",
         "Is",
-        "Am"
+        "Am",
+        "Be"
       ],
       "correct_index": 1,
       "explanation": "Kérdésben az igét előrehozzuk; he után az 'is' alakot használjuk."
@@ -181,7 +193,8 @@
       "options": [
         "Is",
         "Are",
-        "Am"
+        "Am",
+        "Be"
       ],
       "correct_index": 1,
       "explanation": "Kérdésben az igét előrehozzuk; they után az 'are' alakot használjuk."
@@ -191,7 +204,8 @@
       "options": [
         "Are",
         "Is",
-        "Am"
+        "Am",
+        "Be"
       ],
       "correct_index": 2,
       "explanation": "Kérdésben az igét előrehozzuk; I után az 'am' alakot használjuk."
@@ -201,7 +215,8 @@
       "options": [
         "a",
         "an",
-        "–"
+        "–",
+        "any"
       ],
       "correct_index": 1,
       "explanation": "Magánhangzó-hanggal kezdődő szó előtt 'an' szükséges."
@@ -211,7 +226,8 @@
       "options": [
         "an",
         "a",
-        "–"
+        "–",
+        "any"
       ],
       "correct_index": 1,
       "explanation": "Mássalhangzó-hanggal kezdődő szó előtt 'a' szükséges."
@@ -221,7 +237,8 @@
       "options": [
         "a",
         "the",
-        "–"
+        "–",
+        "an"
       ],
       "correct_index": 2,
       "explanation": "Ha a melléknév után nem áll főnév, nem kell névelő."
@@ -231,7 +248,8 @@
       "options": [
         "the",
         "a",
-        "–"
+        "–",
+        "an"
       ],
       "correct_index": 2,
       "explanation": "Ha a melléknév után nem áll főnév, nem kell névelő."
@@ -241,7 +259,8 @@
       "options": [
         "a",
         "an",
-        "–"
+        "–",
+        "any"
       ],
       "correct_index": 0,
       "explanation": "Mássalhangzó-hanggal kezdődő szó előtt 'a' szükséges."
@@ -251,7 +270,8 @@
       "options": [
         "a",
         "an",
-        "–"
+        "–",
+        "many"
       ],
       "correct_index": 0,
       "explanation": "Mássalhangzó-hanggal kezdődő szó előtt 'a' szükséges."
@@ -261,7 +281,8 @@
       "options": [
         "Is",
         "Are",
-        "Am"
+        "Am",
+        "Be"
       ],
       "correct_index": 0,
       "explanation": "Egyes szám 3. személyű alany ('my name'), ezért 'Is'."
@@ -271,7 +292,8 @@
       "options": [
         "am / is",
         "are / is",
-        "is / am"
+        "is / am",
+        "am / are"
       ],
       "correct_index": 0,
       "explanation": "I után 'am', she után 'is' szükséges."
@@ -281,7 +303,8 @@
       "options": [
         "am",
         "are",
-        "is"
+        "is",
+        "be"
       ],
       "correct_index": 2,
       "explanation": "He után az 'is' alakot használjuk tagadásban is."
@@ -291,7 +314,8 @@
       "options": [
         "am",
         "is",
-        "are"
+        "are",
+        "be"
       ],
       "correct_index": 2,
       "explanation": "You után az 'are' alakot használjuk."
@@ -301,7 +325,8 @@
       "options": [
         "Am",
         "Are",
-        "Is"
+        "Is",
+        "Be"
       ],
       "correct_index": 2,
       "explanation": "Kérdésben az igét előrehozzuk; she után az 'is' alakot használjuk."
@@ -311,7 +336,8 @@
       "options": [
         "are",
         "am",
-        "is"
+        "is",
+        "be"
       ],
       "correct_index": 2,
       "explanation": "It után az 'is' alakot használjuk."
@@ -321,7 +347,8 @@
       "options": [
         "is",
         "am",
-        "are"
+        "are",
+        "be"
       ],
       "correct_index": 2,
       "explanation": "We után az 'are' alakot használjuk."
@@ -331,7 +358,8 @@
       "options": [
         "is",
         "am",
-        "are"
+        "are",
+        "be"
       ],
       "correct_index": 2,
       "explanation": "Az alany többes számú ('She and I' = we), ezért 'are'."
@@ -341,7 +369,8 @@
       "options": [
         "is",
         "am",
-        "are"
+        "are",
+        "be"
       ],
       "correct_index": 2,
       "explanation": "They után az 'are' alakot használjuk."
@@ -351,7 +380,8 @@
       "options": [
         "are",
         "is",
-        "am"
+        "am",
+        "be"
       ],
       "correct_index": 1,
       "explanation": "She után az 'is' alakot használjuk."
@@ -361,7 +391,8 @@
       "options": [
         "Is",
         "Am",
-        "Are"
+        "Are",
+        "Be"
       ],
       "correct_index": 2,
       "explanation": "Kérdésben az igét előrehozzuk; you után az 'are' alakot használjuk."
@@ -371,7 +402,8 @@
       "options": [
         "a",
         "an",
-        "–"
+        "–",
+        "many"
       ],
       "correct_index": 0,
       "explanation": "A 'pianist' mássalhangzó-hanggal kezdődik, ezért 'a'."
@@ -381,7 +413,8 @@
       "options": [
         "is",
         "are",
-        "am"
+        "am",
+        "be"
       ],
       "correct_index": 2,
       "explanation": "I után az 'am' alakot használjuk."
@@ -391,7 +424,8 @@
       "options": [
         "the",
         "a",
-        "–"
+        "–",
+        "an"
       ],
       "correct_index": 2,
       "explanation": "Ha a melléknév után nem áll főnév, nem kell névelő."
@@ -401,7 +435,8 @@
       "options": [
         "a",
         "an",
-        "–"
+        "–",
+        "any"
       ],
       "correct_index": 2,
       "explanation": "Főnév többesszámában nem szükséges a névelő."
@@ -411,7 +446,8 @@
       "options": [
         "is",
         "are",
-        "am"
+        "am",
+        "be"
       ],
       "correct_index": 1,
       "explanation": "They után az 'are' alakot használjuk."
@@ -421,7 +457,8 @@
       "options": [
         "Are",
         "Am",
-        "Is"
+        "Is",
+        "Be"
       ],
       "correct_index": 2,
       "explanation": "Kérdésben az igét előrehozzuk; it után az 'is' alakot használjuk."
@@ -431,7 +468,8 @@
       "options": [
         "a",
         "an",
-        "–"
+        "–",
+        "any"
       ],
       "correct_index": 1,
       "explanation": "Magánhangzó-hanggal kezdődő szó előtt 'an' szükséges."
@@ -441,7 +479,8 @@
       "options": [
         "a",
         "an",
-        "–"
+        "–",
+        "many"
       ],
       "correct_index": 0,
       "explanation": "A 'doctor' mássalhangzó-hanggal kezdődik, ezért 'a'."
@@ -451,7 +490,8 @@
       "options": [
         "is",
         "am",
-        "are"
+        "are",
+        "be"
       ],
       "correct_index": 2,
       "explanation": "You után az 'are' alakot használjuk."
@@ -461,7 +501,8 @@
       "options": [
         "is / a",
         "is / an",
-        "are / a"
+        "are / a",
+        "am / a"
       ],
       "correct_index": 0,
       "explanation": "He után 'is' szükséges, 'teacher' előtt 'a' szükséges."
@@ -471,7 +512,8 @@
       "options": [
         "is",
         "am",
-        "are"
+        "are",
+        "be"
       ],
       "correct_index": 2,
       "explanation": "We után az 'are' alakot használjuk."
@@ -481,7 +523,8 @@
       "options": [
         "is / a",
         "is / an",
-        "are / a"
+        "are / a",
+        "am / a"
       ],
       "correct_index": 0,
       "explanation": "It után 'is' szükséges, 'problem' előtt 'a' szükséges."
@@ -491,7 +534,8 @@
       "options": [
         "Is",
         "Am",
-        "Are"
+        "Are",
+        "Be"
       ],
       "correct_index": 2,
       "explanation": "Kérdésben az igét előrehozzuk; they után az 'are' alakot használjuk."
@@ -501,7 +545,8 @@
       "options": [
         "are",
         "am",
-        "is"
+        "is",
+        "be"
       ],
       "correct_index": 2,
       "explanation": "She után az 'is' alakot használjuk."
@@ -511,7 +556,8 @@
       "options": [
         "–",
         "an",
-        "a"
+        "a",
+        "any"
       ],
       "correct_index": 2,
       "explanation": "A 'student' mássalhangzó-hanggal kezdődik, ezért 'a'."
@@ -521,7 +567,8 @@
       "options": [
         "a",
         "the",
-        "–"
+        "–",
+        "an"
       ],
       "correct_index": 2,
       "explanation": "Ha a melléknév után nem áll főnév, nem kell névelő."
@@ -531,7 +578,8 @@
       "options": [
         "is",
         "am",
-        "are"
+        "are",
+        "be"
       ],
       "correct_index": 2,
       "explanation": "You után az 'are' alakot használjuk."
@@ -541,7 +589,8 @@
       "options": [
         "is",
         "are",
-        "am"
+        "am",
+        "be"
       ],
       "correct_index": 1,
       "explanation": "A 'we' többes szám 1. személy, ezért 'are'."
@@ -551,7 +600,8 @@
       "options": [
         "Is",
         "Are",
-        "Am"
+        "Am",
+        "Be"
       ],
       "correct_index": 1,
       "explanation": "Kérdésben az igét előrehozzuk, és 'you' többes számhoz 'Are' kell."

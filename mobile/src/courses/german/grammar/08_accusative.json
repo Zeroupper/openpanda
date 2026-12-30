@@ -73,7 +73,8 @@
       "options": [
         "den",
         "dem",
-        "der"
+        "der",
+        "das"
       ],
       "correct_index": 0,
       "explanation": "\"Der Hund\" is the object here: den Hund."
@@ -83,7 +84,8 @@
       "options": [
         "Dem",
         "Der",
-        "Den"
+        "Den",
+        "Das"
       ],
       "correct_index": 1,
       "explanation": "The dog is the one who sleeps, not the object: der Hund."
@@ -93,7 +95,8 @@
       "options": [
         "ein",
         "einen",
-        "eine"
+        "eine",
+        "einer"
       ],
       "correct_index": 1,
       "explanation": "\"Der Kaffee\" is the object: einen Kaffee."
@@ -103,7 +106,8 @@
       "options": [
         "einen",
         "eine",
-        "ein"
+        "ein",
+        "einem"
       ],
       "correct_index": 2,
       "explanation": "\"Das Auto\" stays the same: ein Auto."
@@ -113,7 +117,8 @@
       "options": [
         "der",
         "die",
-        "den"
+        "den",
+        "dem"
       ],
       "correct_index": 1,
       "explanation": "\"Die Zeitung\" stays the same: die Zeitung."
@@ -123,7 +128,8 @@
       "options": [
         "einen",
         "eine",
-        "ein"
+        "ein",
+        "einem"
       ],
       "correct_index": 0,
       "explanation": "\"Der Bruder\" is the object: einen Bruder."
@@ -133,7 +139,8 @@
       "options": [
         "eine",
         "ein",
-        "einen"
+        "einen",
+        "einer"
       ],
       "correct_index": 0,
       "explanation": "\"Die Schwester\" stays the same: eine Schwester."
@@ -143,7 +150,8 @@
       "options": [
         "eine",
         "ein",
-        "einen"
+        "einen",
+        "einem"
       ],
       "correct_index": 1,
       "explanation": "After \"sein\" there is no object: ein Schrank."
@@ -153,7 +161,8 @@
       "options": [
         "eine",
         "einen",
-        "ein"
+        "ein",
+        "einem"
       ],
       "correct_index": 1,
       "explanation": "\"Der Tisch\" is the object: einen Tisch."
@@ -163,7 +172,8 @@
       "options": [
         "kein",
         "keine",
-        "keinen"
+        "keinen",
+        "keiner"
       ],
       "correct_index": 2,
       "explanation": "\"Der Hunger\" is the object: keinen Hunger."
@@ -173,7 +183,8 @@
       "options": [
         "kein",
         "keinen",
-        "keine"
+        "keine",
+        "keiner"
       ],
       "correct_index": 2,
       "explanation": "\"Die Zeit\" stays the same: keine Zeit."
@@ -183,7 +194,8 @@
       "options": [
         "sein",
         "seine",
-        "seinen"
+        "seinen",
+        "seinem"
       ],
       "correct_index": 2,
       "explanation": "One key, \"der Schlüssel\", is the object: seinen Schlüssel."
@@ -193,7 +205,8 @@
       "options": [
         "einen",
         "eine",
-        "ein"
+        "ein",
+        "einem"
       ],
       "correct_index": 0,
       "explanation": "\"Es gibt\" takes the accusative: einen Supermarkt."
@@ -203,7 +216,8 @@
       "options": [
         "einen",
         "ein",
-        "eine"
+        "eine",
+        "einer"
       ],
       "correct_index": 2,
       "explanation": "\"Die Apotheke\" stays the same: eine Apotheke."
@@ -213,7 +227,8 @@
       "options": [
         "meinen",
         "meine",
-        "mein"
+        "mein",
+        "meinem"
       ],
       "correct_index": 0,
       "explanation": "\"Für\" takes the accusative: für meinen Vater."
@@ -223,7 +238,8 @@
       "options": [
         "der",
         "dem",
-        "den"
+        "den",
+        "das"
       ],
       "correct_index": 2,
       "explanation": "\"Ohne\" takes the accusative: ohne den Hund."
@@ -233,7 +249,8 @@
       "options": [
         "den",
         "dem",
-        "der"
+        "der",
+        "das"
       ],
       "correct_index": 0,
       "explanation": "\"Der Mann\" is the object: den Mann."
@@ -243,7 +260,8 @@
       "options": [
         "ein",
         "einen",
-        "eine"
+        "eine",
+        "einem"
       ],
       "correct_index": 1,
       "explanation": "\"Der Apfel\" is the object: einen Apfel."
@@ -253,7 +271,8 @@
       "options": [
         "ein",
         "eine",
-        "einen"
+        "einen",
+        "einem"
       ],
       "correct_index": 0,
       "explanation": "\"Das Brötchen\" stays the same: ein Brötchen."
@@ -263,7 +282,8 @@
       "options": [
         "den",
         "der",
-        "dem"
+        "dem",
+        "das"
       ],
       "correct_index": 0,
       "explanation": "\"Der Film\" is the object: den Film."
@@ -273,7 +293,8 @@
       "options": [
         "Dem",
         "Der",
-        "Den"
+        "Den",
+        "Das"
       ],
       "correct_index": 1,
       "explanation": "The film is what the sentence is about, not the object: der Film."

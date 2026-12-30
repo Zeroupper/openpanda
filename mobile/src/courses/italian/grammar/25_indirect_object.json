@@ -69,7 +69,8 @@
       "options": [
         "gli",
         "lo",
-        "le"
+        "le",
+        "la"
       ],
       "correct_index": 0,
       "explanation": "\"To him\" is \"gli\"."
@@ -79,7 +80,8 @@
       "options": [
         "la",
         "le",
-        "gli"
+        "gli",
+        "lo"
       ],
       "correct_index": 1,
       "explanation": "\"To her\" is \"le\"."
@@ -89,7 +91,8 @@
       "options": [
         "Mi",
         "Io",
-        "Ci"
+        "Ci",
+        "Me"
       ],
       "correct_index": 0,
       "explanation": "\"To me\" is \"mi\"."
@@ -99,7 +102,8 @@
       "options": [
         "Te",
         "Ti",
-        "Tu"
+        "Tu",
+        "Tuo"
       ],
       "correct_index": 1,
       "explanation": "\"To you\" is \"ti\"."
@@ -109,7 +113,8 @@
       "options": [
         "noi",
         "ci",
-        "vi"
+        "vi",
+        "ne"
       ],
       "correct_index": 1,
       "explanation": "\"To us\" is \"ci\"."
@@ -119,7 +124,8 @@
       "options": [
         "gli",
         "li",
-        "le"
+        "le",
+        "la"
       ],
       "correct_index": 0,
       "explanation": "\"To them\" is \"gli\"."
@@ -129,7 +135,8 @@
       "options": [
         "Le",
         "La",
-        "L'"
+        "L'",
+        "Gli"
       ],
       "correct_index": 0,
       "explanation": "\"To her\" is \"le\", and it is never shortened."
@@ -139,7 +146,8 @@
       "options": [
         "ti dire",
         "dirti",
-        "direti"
+        "direti",
+        "dirte"
       ],
       "correct_index": 1,
       "explanation": "It hangs on to the infinitive: dirti."
@@ -149,7 +157,8 @@
       "options": [
         "Lo",
         "Gli",
-        "Le"
+        "Le",
+        "La"
       ],
       "correct_index": 1,
       "explanation": "\"To him\" is \"gli\"."
@@ -159,7 +168,8 @@
       "options": [
         "La",
         "Le",
-        "Ti"
+        "Ti",
+        "Gli"
       ],
       "correct_index": 1,
       "explanation": "The polite \"to you\" is \"Le\"."
@@ -169,7 +179,8 @@
       "options": [
         "gli",
         "lo",
-        "le"
+        "le",
+        "ne"
       ],
       "correct_index": 1,
       "explanation": "You see somebody, not \"to\" somebody: lo."
@@ -179,7 +190,8 @@
       "options": [
         "ci",
         "ti",
-        "vi"
+        "vi",
+        "voi"
       ],
       "correct_index": 2,
       "explanation": "Several people: vi."
@@ -189,7 +201,8 @@
       "options": [
         "la",
         "le",
-        "l'"
+        "l'",
+        "lo"
       ],
       "correct_index": 1,
       "explanation": "You answer \"to\" her: le."
@@ -199,7 +212,8 @@
       "options": [
         "la",
         "gli",
-        "le"
+        "le",
+        "lo"
       ],
       "correct_index": 2,
       "explanation": "\"Piacere\" pleases \"to\" her: le."
@@ -209,7 +223,8 @@
       "options": [
         "darmi",
         "daremi",
-        "mi dare"
+        "mi dare",
+        "darme"
       ],
       "correct_index": 0,
       "explanation": "It hangs on to the infinitive: darmi."
@@ -219,7 +234,8 @@
       "options": [
         "regalato",
         "regalata",
-        "regalati"
+        "regalati",
+        "regalate"
       ],
       "correct_index": 0,
       "explanation": "With \"gli\" nothing agrees: regalato."
@@ -229,7 +245,8 @@
       "options": [
         "Gli",
         "Le",
-        "La"
+        "La",
+        "Lo"
       ],
       "correct_index": 1,
       "explanation": "\"For her\" is \"le\"."
@@ -239,7 +256,8 @@
       "options": [
         "me",
         "mi",
-        "io"
+        "io",
+        "mio"
       ],
       "correct_index": 1,
       "explanation": "\"Me\" in front of the verb is \"mi\"."
@@ -249,7 +267,8 @@
       "options": [
         "le",
         "l'ho",
-        "la"
+        "la",
+        "lo"
       ],
       "correct_index": 0,
       "explanation": "\"To her\" is \"le\"."
@@ -259,7 +278,8 @@
       "options": [
         "Le",
         "Li",
-        "Gli"
+        "Gli",
+        "Lo"
       ],
       "correct_index": 2,
       "explanation": "\"To them\" is \"gli\"."
@@ -269,7 +289,8 @@
       "options": [
         "La",
         "Gli",
-        "Le"
+        "Le",
+        "Lo"
       ],
       "correct_index": 0,
       "explanation": "You wait for somebody without \"to\": la."

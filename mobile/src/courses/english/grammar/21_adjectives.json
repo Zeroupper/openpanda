@@ -39,7 +39,8 @@
       "options": [
         "big",
         "bigs",
-        "big's"
+        "big's",
+        "bigness"
       ],
       "correct_index": 0,
       "explanation": "A melléknév nem kap többes -s-t."
@@ -49,7 +50,8 @@
       "options": [
         "beauty",
         "beautiful",
-        "beautifully"
+        "beautifully",
+        "beautify"
       ],
       "correct_index": 1,
       "explanation": "'be' után melléknév: 'beautiful'."
@@ -59,7 +61,8 @@
       "options": [
         "good",
         "goods",
-        "well"
+        "well",
+        "goodly"
       ],
       "correct_index": 0,
       "explanation": "Melléknév főnév előtt, -s nélkül."
@@ -69,7 +72,8 @@
       "options": [
         "red",
         "reds",
-        "redly"
+        "redly",
+        "redness"
       ],
       "correct_index": 0,
       "explanation": "A melléknév a főnév előtt nem kap -s végzést."
@@ -79,7 +83,8 @@
       "options": [
         "blue",
         "blues",
-        "bluely"
+        "bluely",
+        "blueness"
       ],
       "correct_index": 0,
       "explanation": "A melléknév a főnév előtt álló alakban nem változik meg."
@@ -89,7 +94,8 @@
       "options": [
         "interesting",
         "interestingly",
-        "interesteds"
+        "interesteds",
+        "interest"
       ],
       "correct_index": 0,
       "explanation": "A 'be' ige után állítmányként a melléknév áll."
@@ -99,7 +105,8 @@
       "options": [
         "sweet",
         "sweetly",
-        "sweets"
+        "sweets",
+        "sweeten"
       ],
       "correct_index": 0,
       "explanation": "A 'be' ige után melléknév használatos."
@@ -109,7 +116,8 @@
       "options": [
         "hot",
         "hots",
-        "hotly"
+        "hotly",
+        "hotness"
       ],
       "correct_index": 0,
       "explanation": "A melléknév a főnév előtt áll és nem változik."
@@ -119,7 +127,8 @@
       "options": [
         "cold",
         "colds",
-        "coldly"
+        "coldly",
+        "coldness"
       ],
       "correct_index": 0,
       "explanation": "A 'be' ige után álló melléknév nem kap -s-t."
@@ -129,7 +138,8 @@
       "options": [
         "green",
         "greens",
-        "greenly"
+        "greenly",
+        "greenness"
       ],
       "correct_index": 0,
       "explanation": "A melléknév a főnév előtt nem flektálódik."
@@ -139,7 +149,8 @@
       "options": [
         "good",
         "goods",
-        "goodly"
+        "goodly",
+        "well"
       ],
       "correct_index": 0,
       "explanation": "A melléknév a főnév előtt álló pozícióban nem változik."
@@ -149,7 +160,8 @@
       "options": [
         "boring",
         "boringly",
-        "borings"
+        "borings",
+        "bored"
       ],
       "correct_index": 0,
       "explanation": "A 'be' ige után melléknév áll."
@@ -159,7 +171,8 @@
       "options": [
         "expensive",
         "expensives",
-        "expensively"
+        "expensively",
+        "expense"
       ],
       "correct_index": 0,
       "explanation": "A melléknév a főnév előtt nem kap többes -s-t."
@@ -169,7 +182,8 @@
       "options": [
         "clear",
         "clearlys",
-        "clears"
+        "clears",
+        "clearly"
       ],
       "correct_index": 0,
       "explanation": "A 'be' ige után álló melléknév nem változik."
@@ -179,7 +193,8 @@
       "options": [
         "beautiful",
         "beautifuls",
-        "beautifulys"
+        "beautifulys",
+        "beauty"
       ],
       "correct_index": 0,
       "explanation": "A melléknév a főnév előtt áll és nem flektálódik."
@@ -189,7 +204,8 @@
       "options": [
         "dirty",
         "dirtys",
-        "dirtily"
+        "dirtily",
+        "dirt"
       ],
       "correct_index": 0,
       "explanation": "A 'be' ige után melléknév használatos."
@@ -199,7 +215,8 @@
       "options": [
         "bright",
         "brights",
-        "brightly"
+        "brightly",
+        "brightness"
       ],
       "correct_index": 0,
       "explanation": "A melléknév a főnév előtt nem kap -s végzést."
@@ -209,7 +226,8 @@
       "options": [
         "long",
         "longs",
-        "longly"
+        "longly",
+        "length"
       ],
       "correct_index": 0,
       "explanation": "A 'be' ige után áll az állítmányi melléknév."
@@ -219,7 +237,8 @@
       "options": [
         "white",
         "whites",
-        "whitey"
+        "whitey",
+        "whiteness"
       ],
       "correct_index": 0,
       "explanation": "A melléknév a főnév előtt nem változik."
@@ -229,7 +248,8 @@
       "options": [
         "loud",
         "louds",
-        "loudly"
+        "loudly",
+        "loudness"
       ],
       "correct_index": 0,
       "explanation": "A 'be' ige után melléknév áll."
@@ -239,7 +259,8 @@
       "options": [
         "cold",
         "colds",
-        "coldness"
+        "coldness",
+        "coldly"
       ],
       "correct_index": 0,
       "explanation": "A melléknév a főnév előtt álló helyzetben nem flektálódik."
@@ -249,7 +270,8 @@
       "options": [
         "small",
         "smalls",
-        "smally"
+        "smally",
+        "smallness"
       ],
       "correct_index": 0,
       "explanation": "A 'be' ige után az állítmány melléknév."
@@ -259,7 +281,8 @@
       "options": [
         "three",
         "threes",
-        "threely"
+        "threely",
+        "third"
       ],
       "correct_index": 0,
       "explanation": "A számnév (számlálójellegű melléknév) a főnév előtt áll és nem változik."
@@ -269,7 +292,8 @@
       "options": [
         "talls",
         "tallness",
-        "tall"
+        "tall",
+        "height"
       ],
       "correct_index": 2,
       "explanation": "A 'be' ige után melléknév használatos, nem fokozás."
@@ -279,7 +303,8 @@
       "options": [
         "long",
         "longs",
-        "longness"
+        "longness",
+        "length"
       ],
       "correct_index": 0,
       "explanation": "A melléknév a főnév előtt nem kap -s-t."
@@ -289,7 +314,8 @@
       "options": [
         "bright",
         "brights",
-        "brightness"
+        "brightness",
+        "brightly"
       ],
       "correct_index": 0,
       "explanation": "A 'be' ige után álló melléknév nem kap végzést."
@@ -299,7 +325,8 @@
       "options": [
         "interesting",
         "interestings",
-        "interestedly"
+        "interestedly",
+        "interest"
       ],
       "correct_index": 0,
       "explanation": "A melléknév a főnév előtt nem flektálódik."
@@ -309,7 +336,8 @@
       "options": [
         "round",
         "rounds",
-        "roundly"
+        "roundly",
+        "roundness"
       ],
       "correct_index": 0,
       "explanation": "A 'be' ige után melléknév áll."
@@ -319,7 +347,8 @@
       "options": [
         "warm",
         "warms",
-        "warmly"
+        "warmly",
+        "warmth"
       ],
       "correct_index": 0,
       "explanation": "A melléknév a főnév előtt nem kap végzést."
@@ -329,7 +358,8 @@
       "options": [
         "black",
         "blacks",
-        "blackly"
+        "blackly",
+        "blackness"
       ],
       "correct_index": 0,
       "explanation": "A 'be' ige után az állítmányi melléknév."
@@ -339,7 +369,8 @@
       "options": [
         "soft",
         "softs",
-        "softly"
+        "softly",
+        "softness"
       ],
       "correct_index": 0,
       "explanation": "A melléknév a főnév előtt nem flektálódik."
@@ -349,7 +380,8 @@
       "options": [
         "warm",
         "warms",
-        "warmness"
+        "warmness",
+        "warmly"
       ],
       "correct_index": 0,
       "explanation": "A 'feel' ige után melléknév áll, nem határozó."
@@ -359,7 +391,8 @@
       "options": [
         "dark",
         "darks",
-        "darkly"
+        "darkly",
+        "darkness"
       ],
       "correct_index": 0,
       "explanation": "A melléknév a főnév előtt áll és nem kap -s-t."
@@ -369,7 +402,8 @@
       "options": [
         "deep",
         "deeps",
-        "deeply"
+        "deeply",
+        "depth"
       ],
       "correct_index": 0,
       "explanation": "A 'be' ige után álló melléknév nem változik."
@@ -379,7 +413,8 @@
       "options": [
         "warms",
         "warm",
-        "warmly"
+        "warmly",
+        "warmth"
       ],
       "correct_index": 1,
       "explanation": "A melléknév a főnév előtt nem flektálódik."
@@ -389,7 +424,8 @@
       "options": [
         "heavy",
         "heavys",
-        "heavily"
+        "heavily",
+        "heaviness"
       ],
       "correct_index": 0,
       "explanation": "A 'be' ige után melléknév áll."
@@ -399,7 +435,8 @@
       "options": [
         "happy",
         "happys",
-        "happily"
+        "happily",
+        "happiness"
       ],
       "correct_index": 0,
       "explanation": "A melléknév a főnév előtt nem kap -s végzést."
@@ -409,7 +446,8 @@
       "options": [
         "bitter",
         "bitters",
-        "bitterly"
+        "bitterly",
+        "bitterness"
       ],
       "correct_index": 0,
       "explanation": "A 'taste' ige után melléknév áll, nem határozó."
@@ -419,7 +457,8 @@
       "options": [
         "clean",
         "cleans",
-        "cleanly"
+        "cleanly",
+        "cleanness"
       ],
       "correct_index": 0,
       "explanation": "A melléknév a főnév előtt nem flektálódik."
@@ -429,7 +468,8 @@
       "options": [
         "fresh",
         "freshs",
-        "freshly"
+        "freshly",
+        "freshness"
       ],
       "correct_index": 0,
       "explanation": "A 'be' ige után melléknév használatos."
@@ -439,7 +479,8 @@
       "options": [
         "modern",
         "moderns",
-        "modernly"
+        "modernly",
+        "modernise"
       ],
       "correct_index": 0,
       "explanation": "A melléknév a főnév előtt áll és nem kap végzést."
@@ -449,7 +490,8 @@
       "options": [
         "hot",
         "hots",
-        "hotness"
+        "hotness",
+        "hotly"
       ],
       "correct_index": 0,
       "explanation": "A 'be' ige után melléknév áll."
@@ -459,7 +501,8 @@
       "options": [
         "comfortable",
         "comfortables",
-        "comfortably"
+        "comfortably",
+        "comforts"
       ],
       "correct_index": 0,
       "explanation": "A melléknév a főnév előtt nem flektálódik."
@@ -469,7 +512,8 @@
       "options": [
         "open",
         "opens",
-        "openly"
+        "openly",
+        "openness"
       ],
       "correct_index": 0,
       "explanation": "A 'be' ige után az állítmányi melléknév."
@@ -479,7 +523,8 @@
       "options": [
         "daily",
         "dailys",
-        "dailily"
+        "dailily",
+        "day"
       ],
       "correct_index": 0,
       "explanation": "A melléknév a főnév előtt nem kap -s-t."
@@ -489,7 +534,8 @@
       "options": [
         "clean",
         "cleans",
-        "cleanness"
+        "cleanness",
+        "cleanly"
       ],
       "correct_index": 0,
       "explanation": "A 'be' ige után melléknév használatos."
@@ -499,7 +545,8 @@
       "options": [
         "friendly",
         "friendlys",
-        "friendlily"
+        "friendlily",
+        "friendship"
       ],
       "correct_index": 0,
       "explanation": "A melléknév a főnév előtt áll és nem flektálódik."
@@ -509,7 +556,8 @@
       "options": [
         "wonderful",
         "wonderfuls",
-        "wonderfully"
+        "wonderfully",
+        "wonder"
       ],
       "correct_index": 0,
       "explanation": "A 'be' ige után melléknév áll."
@@ -519,7 +567,8 @@
       "options": [
         "sweet",
         "sweetly",
-        "sweeten"
+        "sweeten",
+        "sweetness"
       ],
       "correct_index": 0,
       "explanation": "A 'taste' ige után melléknév áll, nem határozó."
@@ -529,7 +578,8 @@
       "options": [
         "good",
         "goods",
-        "goodly"
+        "goodly",
+        "well"
       ],
       "correct_index": 0,
       "explanation": "A melléknév a főnév előtt áll és nem kap -s-t."

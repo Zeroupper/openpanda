@@ -63,7 +63,8 @@
       "options": [
         "Skam",
         "Mon",
-        "Vel"
+        "Vel",
+        "Jo"
       ],
       "correct_index": 1,
       "explanation": "I wonder is \"mon\"."
@@ -73,7 +74,8 @@
       "options": [
         "skam",
         "mon",
-        "jo"
+        "jo",
+        "vel"
       ],
       "correct_index": 1,
       "explanation": "I wonder is \"mon\", also after a question word."
@@ -83,7 +85,8 @@
       "options": [
         "Mon hvor er hun?",
         "Hvor mon er hun?",
-        "Hvor mon hun er?"
+        "Hvor mon hun er?",
+        "Mon hvor hun er?"
       ],
       "correct_index": 2,
       "explanation": "The question word, \"mon\", the person, then the verb."
@@ -93,7 +96,8 @@
       "options": [
         "skam",
         "vel",
-        "mon"
+        "mon",
+        "næppe"
       ],
       "correct_index": 0,
       "explanation": "To assure somebody you say \"skam\"."
@@ -103,7 +107,8 @@
       "options": [
         "lige",
         "jo",
-        "skam"
+        "skam",
+        "vist"
       ],
       "correct_index": 0,
       "explanation": "\"Lige\" makes a request smaller."
@@ -113,7 +118,8 @@
       "options": [
         "jo",
         "skam",
-        "egentlig"
+        "egentlig",
+        "vist"
       ],
       "correct_index": 2,
       "explanation": "Actually, in a question, is \"egentlig\"."
@@ -123,7 +129,8 @@
       "options": [
         "vist",
         "jo",
-        "bare"
+        "bare",
+        "mon"
       ],
       "correct_index": 2,
       "explanation": "To encourage somebody you say \"bare\"."
@@ -133,7 +140,8 @@
       "options": [
         "alt andet",
         "mon",
-        "trods alt"
+        "trods alt",
+        "ellers"
       ],
       "correct_index": 2,
       "explanation": "After all is \"trods alt\"."
@@ -143,7 +151,8 @@
       "options": [
         "lige",
         "mon",
-        "nu"
+        "nu",
+        "bare"
       ],
       "correct_index": 2,
       "explanation": "A gentle correction is \"nu\"."
@@ -153,7 +162,8 @@
       "options": [
         "mon",
         "jo",
-        "lige"
+        "lige",
+        "næppe"
       ],
       "correct_index": 1,
       "explanation": "What both know takes \"jo\"."
@@ -163,7 +173,8 @@
       "options": [
         "mon",
         "vel",
-        "bare"
+        "bare",
+        "trods"
       ],
       "correct_index": 2,
       "explanation": "\"Just\" with feeling is \"bare\"."
@@ -173,7 +184,8 @@
       "options": [
         "mon",
         "heller",
-        "ellers"
+        "ellers",
+        "bare"
       ],
       "correct_index": 2,
       "explanation": "A plan that came to nothing takes \"ellers\"."
@@ -183,7 +195,8 @@
       "options": [
         "nu",
         "vist",
-        "vel"
+        "vel",
+        "mon"
       ],
       "correct_index": 0,
       "explanation": "To hurry somebody you say \"nu\"."
@@ -193,7 +206,8 @@
       "options": [
         "jo nok",
         "mon jo",
-        "nok jo"
+        "nok jo",
+        "nok mon"
       ],
       "correct_index": 0,
       "explanation": "\"Jo\" comes first in a row of small words."
@@ -203,7 +217,8 @@
       "options": [
         "lige",
         "mon",
-        "da"
+        "da",
+        "egentlig"
       ],
       "correct_index": 2,
       "explanation": "A feeling that you expect others to share takes \"da\"."
@@ -213,7 +228,8 @@
       "options": [
         "vel",
         "lige",
-        "skam"
+        "skam",
+        "ellers"
       ],
       "correct_index": 0,
       "explanation": "A guess that you want confirmed takes \"vel\"."
@@ -223,7 +239,8 @@
       "options": [
         "at det regner",
         "regner det",
-        "det regner"
+        "det regner",
+        "regnede det"
       ],
       "correct_index": 2,
       "explanation": "After \"mon\" the person or thing comes before the verb."
@@ -233,7 +250,8 @@
       "options": [
         "mon",
         "altså",
-        "lige"
+        "lige",
+        "vel"
       ],
       "correct_index": 1,
       "explanation": "To insist you say \"altså\"."
@@ -243,7 +261,8 @@
       "options": [
         "jo",
         "lige",
-        "vel"
+        "vel",
+        "mon"
       ],
       "correct_index": 1,
       "explanation": "\"Lige\" makes a request smaller."
@@ -253,7 +272,8 @@
       "options": [
         "skam",
         "vel",
-        "mon"
+        "mon",
+        "lige"
       ],
       "correct_index": 0,
       "explanation": "To assure somebody you say \"skam\"."

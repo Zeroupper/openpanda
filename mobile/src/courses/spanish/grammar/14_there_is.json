@@ -53,7 +53,8 @@
       "options": [
         "Hay",
         "Es",
-        "Está"
+        "Está",
+        "Son"
       ],
       "correct_index": 0,
       "explanation": "Something new with \"un\": hay."
@@ -63,7 +64,8 @@
       "options": [
         "hay",
         "es",
-        "está"
+        "está",
+        "son"
       ],
       "correct_index": 2,
       "explanation": "A known cat with \"el\": está."
@@ -73,7 +75,8 @@
       "options": [
         "Son",
         "Hay",
-        "Están"
+        "Están",
+        "Es"
       ],
       "correct_index": 1,
       "explanation": "A number of things that exist somewhere: hay."
@@ -83,7 +86,8 @@
       "options": [
         "son",
         "están",
-        "hay"
+        "hay",
+        "es"
       ],
       "correct_index": 1,
       "explanation": "Known chairs with \"las\", and several: están."
@@ -93,7 +97,8 @@
       "options": [
         "Hay",
         "Es",
-        "Está"
+        "Está",
+        "Son"
       ],
       "correct_index": 0,
       "explanation": "You ask if one exists: hay."
@@ -103,7 +108,8 @@
       "options": [
         "es",
         "está",
-        "hay"
+        "hay",
+        "son"
       ],
       "correct_index": 1,
       "explanation": "You ask where a known one is: está."
@@ -113,7 +119,8 @@
       "options": [
         "hay",
         "está",
-        "son"
+        "son",
+        "es"
       ],
       "correct_index": 0,
       "explanation": "Milk without an article: no hay leche."
@@ -123,7 +130,8 @@
       "options": [
         "sobre",
         "debajo",
-        "entre"
+        "entre",
+        "detrás"
       ],
       "correct_index": 1,
       "explanation": "\"Under\" is \"debajo de\"; the others do not take \"de\"."
@@ -133,7 +141,8 @@
       "options": [
         "de",
         "del",
-        "de la"
+        "de la",
+        "al"
       ],
       "correct_index": 1,
       "explanation": "\"Hotel\" is masculine: de + el = del."
@@ -143,7 +152,8 @@
       "options": [
         "debajo",
         "detrás",
-        "entre"
+        "entre",
+        "dentro"
       ],
       "correct_index": 2,
       "explanation": "Between two things is \"entre\"."
@@ -153,7 +163,8 @@
       "options": [
         "Son",
         "Hay",
-        "Está"
+        "Está",
+        "Es"
       ],
       "correct_index": 1,
       "explanation": "With \"mucho\" you say \"hay\"."
@@ -163,7 +174,8 @@
       "options": [
         "hay",
         "es",
-        "está"
+        "está",
+        "están"
       ],
       "correct_index": 2,
       "explanation": "\"Mi casa\" is known, and it is a place: está."
@@ -173,7 +185,8 @@
       "options": [
         "son dos hoteles",
         "hay dos hoteles",
-        "hayn dos hoteles"
+        "hayn dos hoteles",
+        "están dos hoteles"
       ],
       "correct_index": 1,
       "explanation": "\"Hay\" never changes, also not for several things."
@@ -183,7 +196,8 @@
       "options": [
         "entre",
         "en",
-        "a"
+        "a",
+        "debajo"
       ],
       "correct_index": 1,
       "explanation": "\"On\" is \"en\" here."
@@ -193,7 +207,8 @@
       "options": [
         "está",
         "hay",
-        "son"
+        "son",
+        "hayan"
       ],
       "correct_index": 1,
       "explanation": "How many there are is \"hay\"."
@@ -203,7 +218,8 @@
       "options": [
         "es",
         "hay",
-        "está"
+        "está",
+        "son"
       ],
       "correct_index": 2,
       "explanation": "A known thing in a place takes \"estar\"."
@@ -213,7 +229,8 @@
       "options": [
         "están",
         "hay",
-        "es"
+        "es",
+        "son"
       ],
       "correct_index": 1,
       "explanation": "There is nobody: \"no hay nadie\"."
@@ -223,7 +240,8 @@
       "options": [
         "dentro",
         "entre",
-        "en"
+        "en",
+        "debajo"
       ],
       "correct_index": 0,
       "explanation": "\"Dentro de\" is inside. \"En\" takes no \"de\"."
@@ -233,7 +251,8 @@
       "options": [
         "entre",
         "delante",
-        "debajo"
+        "debajo",
+        "detrás"
       ],
       "correct_index": 1,
       "explanation": "In front of is \"delante de\"."
@@ -243,7 +262,8 @@
       "options": [
         "están",
         "hay",
-        "tiene"
+        "tiene",
+        "es"
       ],
       "correct_index": 1,
       "explanation": "There is one, not known before: \"hay\"."

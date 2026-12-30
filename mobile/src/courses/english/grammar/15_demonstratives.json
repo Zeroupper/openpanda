@@ -39,7 +39,8 @@
       "options": [
         "This",
         "These",
-        "Those"
+        "Those",
+        "They"
       ],
       "correct_index": 0,
       "explanation": "Egyes szám, közeli: 'This'."
@@ -49,7 +50,8 @@
       "options": [
         "This",
         "That",
-        "Those"
+        "Those",
+        "These"
       ],
       "correct_index": 2,
       "explanation": "Többes szám, távoli: 'Those'."
@@ -59,7 +61,8 @@
       "options": [
         "that",
         "those",
-        "these"
+        "these",
+        "them"
       ],
       "correct_index": 0,
       "explanation": "Egyes szám, távoli: 'that'."
@@ -69,7 +72,8 @@
       "options": [
         "That",
         "This",
-        "Those"
+        "Those",
+        "These"
       ],
       "correct_index": 1,
       "explanation": "A közel lévő macska miatt 'this' egyes számú."
@@ -79,7 +83,8 @@
       "options": [
         "This",
         "That",
-        "These"
+        "These",
+        "They"
       ],
       "correct_index": 2,
       "explanation": "Többes számú főnév előtt 'these' használandó."
@@ -89,7 +94,8 @@
       "options": [
         "these",
         "those",
-        "this"
+        "this",
+        "they"
       ],
       "correct_index": 2,
       "explanation": "Közeli tárgy önálló használata: 'this'."
@@ -99,7 +105,8 @@
       "options": [
         "Those",
         "These",
-        "That"
+        "That",
+        "This"
       ],
       "correct_index": 0,
       "explanation": "Távoli ('over there') többes számú főnév, ezért 'those'."
@@ -109,7 +116,8 @@
       "options": [
         "that",
         "this",
-        "these"
+        "these",
+        "those"
       ],
       "correct_index": 0,
       "explanation": "Távolabbi tárgy önálló használata: 'that'."
@@ -119,7 +127,8 @@
       "options": [
         "This",
         "That",
-        "Those"
+        "Those",
+        "These"
       ],
       "correct_index": 2,
       "explanation": "Távolabbi, többes számú főnév: 'those'."
@@ -129,7 +138,8 @@
       "options": [
         "This",
         "That",
-        "These"
+        "These",
+        "Those"
       ],
       "correct_index": 0,
       "explanation": "Közeli, egyes számú tárgy: 'this'."
@@ -139,7 +149,8 @@
       "options": [
         "this",
         "that",
-        "these"
+        "these",
+        "those"
       ],
       "correct_index": 0,
       "explanation": "Közeli, egyes számú dolog: 'this one'."
@@ -149,7 +160,8 @@
       "options": [
         "That",
         "This",
-        "These"
+        "These",
+        "They"
       ],
       "correct_index": 2,
       "explanation": "Közeli, többes számú főnév: 'these'."
@@ -159,7 +171,8 @@
       "options": [
         "those",
         "this",
-        "that"
+        "that",
+        "these"
       ],
       "correct_index": 0,
       "explanation": "Távoli ('over there') többes számú főnév, ezért 'those'."
@@ -169,7 +182,8 @@
       "options": [
         "These",
         "This",
-        "Those"
+        "Those",
+        "They"
       ],
       "correct_index": 1,
       "explanation": "Közeli, egyes számú tárgy: 'this'."
@@ -179,7 +193,8 @@
       "options": [
         "this",
         "that",
-        "these"
+        "these",
+        "it"
       ],
       "correct_index": 2,
       "explanation": "Közeli, többes számú tárgy többes számú igével: 'these'."
@@ -189,7 +204,8 @@
       "options": [
         "This",
         "These",
-        "Those"
+        "Those",
+        "Them"
       ],
       "correct_index": 0,
       "explanation": "Közeli, egyes számú főnév: 'this'."
@@ -199,7 +215,8 @@
       "options": [
         "these",
         "this",
-        "those"
+        "those",
+        "they"
       ],
       "correct_index": 1,
       "explanation": "Közeli, egyes számú tárgy önálló használata: 'this'."
@@ -209,7 +226,8 @@
       "options": [
         "That",
         "This",
-        "These"
+        "These",
+        "They"
       ],
       "correct_index": 2,
       "explanation": "Közeli, többes számú főnév: 'these'."
@@ -219,7 +237,8 @@
       "options": [
         "this",
         "these",
-        "those"
+        "those",
+        "they"
       ],
       "correct_index": 0,
       "explanation": "Közeli, egyes számú tárgy önálló használata: 'this'."
@@ -229,7 +248,8 @@
       "options": [
         "That",
         "This",
-        "Those"
+        "Those",
+        "These"
       ],
       "correct_index": 0,
       "explanation": "Távoli ('at the end of the street'), egyes számú főnév: 'that'."
@@ -239,7 +259,8 @@
       "options": [
         "this",
         "that",
-        "these"
+        "these",
+        "it"
       ],
       "correct_index": 2,
       "explanation": "Közeli, többes számú tárgy: 'these'."
@@ -249,7 +270,8 @@
       "options": [
         "This",
         "That",
-        "Those"
+        "Those",
+        "These"
       ],
       "correct_index": 2,
       "explanation": "Távolabbi, többes számú főnév: 'those'."
@@ -259,7 +281,8 @@
       "options": [
         "these",
         "this",
-        "those"
+        "those",
+        "they"
       ],
       "correct_index": 1,
       "explanation": "Közeli, egyes számú tárgy önálló használata: 'this'."
@@ -269,7 +292,8 @@
       "options": [
         "That",
         "This",
-        "These"
+        "These",
+        "Those"
       ],
       "correct_index": 1,
       "explanation": "Közeli, egyes számú főnév: 'this'."
@@ -279,7 +303,8 @@
       "options": [
         "this",
         "these",
-        "those"
+        "those",
+        "they"
       ],
       "correct_index": 0,
       "explanation": "Közeli, egyes számú tárgy kérdésben: 'this'."
@@ -289,7 +314,8 @@
       "options": [
         "This",
         "That",
-        "These"
+        "These",
+        "They"
       ],
       "correct_index": 2,
       "explanation": "Közeli, többes számú főnév: 'these'."
@@ -299,7 +325,8 @@
       "options": [
         "these",
         "those",
-        "this"
+        "this",
+        "they"
       ],
       "correct_index": 2,
       "explanation": "Közeli, egyes számú tárgy: 'this'."
@@ -309,7 +336,8 @@
       "options": [
         "That",
         "This",
-        "These"
+        "These",
+        "They"
       ],
       "correct_index": 2,
       "explanation": "Közeli, többes számú főnév: 'these'."
@@ -319,7 +347,8 @@
       "options": [
         "These",
         "This",
-        "Those"
+        "Those",
+        "Them"
       ],
       "correct_index": 1,
       "explanation": "Közeli, egyes számú főnév: 'this'."
@@ -329,7 +358,8 @@
       "options": [
         "this",
         "that",
-        "these"
+        "these",
+        "those"
       ],
       "correct_index": 1,
       "explanation": "Múltban történt esemény: 'that'."
@@ -339,7 +369,8 @@
       "options": [
         "This",
         "That",
-        "These"
+        "These",
+        "They"
       ],
       "correct_index": 2,
       "explanation": "Közeli, többes számú főnév: 'these'."
@@ -349,7 +380,8 @@
       "options": [
         "these",
         "this",
-        "those"
+        "those",
+        "they"
       ],
       "correct_index": 1,
       "explanation": "Közeli, egyes számú tárgy: 'this'."
@@ -359,7 +391,8 @@
       "options": [
         "These",
         "Those",
-        "This"
+        "This",
+        "They"
       ],
       "correct_index": 2,
       "explanation": "Közeli, egyes számú főnév: 'this'."
@@ -369,7 +402,8 @@
       "options": [
         "this",
         "that",
-        "these"
+        "these",
+        "those"
       ],
       "correct_index": 0,
       "explanation": "Közeli tárgy az összehasonlításban: 'this'."
@@ -379,7 +413,8 @@
       "options": [
         "That",
         "This",
-        "These"
+        "These",
+        "They"
       ],
       "correct_index": 2,
       "explanation": "Közeli, többes számú főnév: 'these'."
@@ -389,7 +424,8 @@
       "options": [
         "these",
         "those",
-        "this"
+        "this",
+        "they"
       ],
       "correct_index": 2,
       "explanation": "Közeli, egyes számú tárgy: 'this'."
@@ -399,7 +435,8 @@
       "options": [
         "This",
         "That",
-        "Those"
+        "Those",
+        "They"
       ],
       "correct_index": 2,
       "explanation": "Távolabbi, többes számú főnév: 'those'."
@@ -409,7 +446,8 @@
       "options": [
         "These",
         "This",
-        "Those"
+        "Those",
+        "Them"
       ],
       "correct_index": 1,
       "explanation": "Közeli, egyes számú főnév: 'this'."
@@ -419,7 +457,8 @@
       "options": [
         "these",
         "those",
-        "this"
+        "this",
+        "them"
       ],
       "correct_index": 2,
       "explanation": "Közeli esemény: 'this'."
@@ -429,7 +468,8 @@
       "options": [
         "That",
         "This",
-        "These"
+        "These",
+        "They"
       ],
       "correct_index": 2,
       "explanation": "Közeli, többes számú főnév: 'these'."
@@ -439,7 +479,8 @@
       "options": [
         "these",
         "this",
-        "those"
+        "those",
+        "they"
       ],
       "correct_index": 1,
       "explanation": "Közeli, egyes számú tárgy: 'this'."
@@ -449,7 +490,8 @@
       "options": [
         "These",
         "Those",
-        "That"
+        "That",
+        "They"
       ],
       "correct_index": 2,
       "explanation": "Egyes számú főnév előtt 'that' áll; a 'these' és a 'those' többes számú."
@@ -459,7 +501,8 @@
       "options": [
         "this",
         "these",
-        "those"
+        "those",
+        "they"
       ],
       "correct_index": 0,
       "explanation": "Közeli, egyes számú tárgy: 'this'."
@@ -469,7 +512,8 @@
       "options": [
         "This",
         "That",
-        "These"
+        "These",
+        "They"
       ],
       "correct_index": 2,
       "explanation": "Közeli, többes számú főnév: 'these'."
@@ -479,7 +523,8 @@
       "options": [
         "These",
         "Those",
-        "That"
+        "That",
+        "They"
       ],
       "correct_index": 2,
       "explanation": "Egyes számú főnév előtt 'that' áll; a 'these' és a 'those' többes számú."
@@ -489,7 +534,8 @@
       "options": [
         "this",
         "these",
-        "those"
+        "those",
+        "they"
       ],
       "correct_index": 0,
       "explanation": "Közeli, egyes számú tárgy: 'this'."
@@ -499,7 +545,8 @@
       "options": [
         "That",
         "This",
-        "These"
+        "These",
+        "They"
       ],
       "correct_index": 2,
       "explanation": "Közeli, többes számú főnév: 'these'."
@@ -509,7 +556,8 @@
       "options": [
         "These",
         "Those",
-        "That"
+        "That",
+        "They"
       ],
       "correct_index": 2,
       "explanation": "Egyes számú főnév előtt 'that' áll; a 'these' és a 'those' többes számú."
@@ -519,7 +567,8 @@
       "options": [
         "This",
         "That",
-        "These"
+        "These",
+        "Those"
       ],
       "correct_index": 1,
       "explanation": "'That' a távoli házra utal, ezért használjuk."
@@ -527,9 +576,10 @@
     {
       "prompt": "___ keys in your hand are mine, aren't they?",
       "options": [
-        "Those",
+        "Them",
         "These",
-        "That"
+        "That",
+        "This"
       ],
       "correct_index": 1,
       "explanation": "'These' többes szám, és a közeli (a kezedben lévő) tárgyakra utal."

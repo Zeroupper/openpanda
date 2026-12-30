@@ -71,7 +71,8 @@
       "options": [
         "blanca",
         "blanco",
-        "blancas"
+        "blancas",
+        "blancos"
       ],
       "correct_index": 0,
       "explanation": "\"Casa\" is feminine singular: blanca."
@@ -81,7 +82,8 @@
       "options": [
         "negros",
         "negro",
-        "negras"
+        "negras",
+        "negra"
       ],
       "correct_index": 0,
       "explanation": "\"Zapatos\" is masculine plural: negros."
@@ -91,7 +93,8 @@
       "options": [
         "altos",
         "alta",
-        "altas"
+        "altas",
+        "alto"
       ],
       "correct_index": 2,
       "explanation": "\"Hermanas\" is feminine plural: altas."
@@ -101,7 +104,8 @@
       "options": [
         "pequeño",
         "pequeña",
-        "pequeños"
+        "pequeños",
+        "pequeñas"
       ],
       "correct_index": 0,
       "explanation": "\"Problema\" is masculine in spite of the -a: pequeño."
@@ -111,7 +115,8 @@
       "options": [
         "azules",
         "azul",
-        "azulas"
+        "azulas",
+        "azulos"
       ],
       "correct_index": 0,
       "explanation": "\"Azul\" only changes in the plural: azules."
@@ -121,7 +126,8 @@
       "options": [
         "grande",
         "granda",
-        "grandes"
+        "grandes",
+        "grando"
       ],
       "correct_index": 0,
       "explanation": "\"Grande\" is the same for both genders."
@@ -131,7 +137,8 @@
       "options": [
         "un rojo carro",
         "un carro rojo",
-        "un carro roja"
+        "un carro roja",
+        "una carro rojo"
       ],
       "correct_index": 1,
       "explanation": "Colours come after the noun and agree with it."
@@ -141,7 +148,8 @@
       "options": [
         "bueno",
         "buena",
-        "buen"
+        "buen",
+        "buenos"
       ],
       "correct_index": 2,
       "explanation": "In front of a masculine noun \"bueno\" is cut to \"buen\"."
@@ -151,7 +159,8 @@
       "options": [
         "mal",
         "malo",
-        "mala"
+        "mala",
+        "malos"
       ],
       "correct_index": 0,
       "explanation": "In front of a masculine noun \"malo\" is cut to \"mal\"."
@@ -161,7 +170,8 @@
       "options": [
         "muchos",
         "mucha",
-        "muchas"
+        "muchas",
+        "mucho"
       ],
       "correct_index": 2,
       "explanation": "\"Amigas\" is feminine plural: muchas."
@@ -171,7 +181,8 @@
       "options": [
         "caliente",
         "calienta",
-        "calientes"
+        "calientes",
+        "caliento"
       ],
       "correct_index": 0,
       "explanation": "\"Caliente\" ends in -e and has one form for both genders."
@@ -181,7 +192,8 @@
       "options": [
         "grandes",
         "grande",
-        "gran"
+        "gran",
+        "grandas"
       ],
       "correct_index": 2,
       "explanation": "In front of a noun \"grande\" is cut to \"gran\"."
@@ -191,7 +203,8 @@
       "options": [
         "un otro",
         "otra",
-        "otro"
+        "otro",
+        "una otro"
       ],
       "correct_index": 2,
       "explanation": "\"Otro\" never takes \"un\", and \"café\" is masculine."
@@ -201,7 +214,8 @@
       "options": [
         "cansada",
         "cansadas",
-        "cansado"
+        "cansado",
+        "cansados"
       ],
       "correct_index": 0,
       "explanation": "One woman: cansada."
@@ -211,7 +225,8 @@
       "options": [
         "nuevo",
         "nuevos",
-        "nueva"
+        "nueva",
+        "nuevas"
       ],
       "correct_index": 0,
       "explanation": "One, and \"coche\" is masculine."
@@ -221,7 +236,8 @@
       "options": [
         "abiertas",
         "abierta",
-        "abiertos"
+        "abiertos",
+        "abierto"
       ],
       "correct_index": 0,
       "explanation": "Several, and \"ventanas\" is feminine."
@@ -231,7 +247,8 @@
       "options": [
         "inteligente",
         "inteligentes",
-        "inteligenta"
+        "inteligenta",
+        "inteligento"
       ],
       "correct_index": 0,
       "explanation": "\"Inteligente\" is the same for both."
@@ -241,7 +258,8 @@
       "options": [
         "verdes",
         "verdas",
-        "verde"
+        "verde",
+        "verdos"
       ],
       "correct_index": 0,
       "explanation": "Several: add -s."
@@ -251,7 +269,8 @@
       "options": [
         "española",
         "español",
-        "españoles"
+        "españoles",
+        "españolas"
       ],
       "correct_index": 1,
       "explanation": "One man: \"español\"."
@@ -261,7 +280,8 @@
       "options": [
         "buenos",
         "buenas",
-        "buen"
+        "buen",
+        "bueno"
       ],
       "correct_index": 0,
       "explanation": "Several, and masculine: \"buenos\". \"Buen\" is for one."

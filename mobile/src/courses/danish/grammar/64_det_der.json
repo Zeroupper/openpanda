@@ -52,8 +52,9 @@
       "prompt": "___ er en kat i haven.",
       "options": [
         "Der",
-        "Det",
-        "Den"
+        "Dem",
+        "Den",
+        "De"
       ],
       "correct_index": 0,
       "explanation": "Something new is somewhere: \"der er\"."
@@ -61,9 +62,10 @@
     {
       "prompt": "___ er min søster.",
       "options": [
-        "Der",
+        "Dem",
         "Det",
-        "Den"
+        "Den",
+        "Han"
       ],
       "correct_index": 1,
       "explanation": "Saying who it is: \"det er\"."
@@ -73,7 +75,8 @@
       "options": [
         "Der",
         "Den",
-        "Det"
+        "Det",
+        "De"
       ],
       "correct_index": 2,
       "explanation": "The weather takes \"det\"."
@@ -83,7 +86,8 @@
       "options": [
         "Den",
         "Der",
-        "Det"
+        "Det",
+        "De"
       ],
       "correct_index": 0,
       "explanation": "\"Cykel\" is an en-word."
@@ -93,7 +97,8 @@
       "options": [
         "Den",
         "Det",
-        "Der"
+        "Der",
+        "De"
       ],
       "correct_index": 1,
       "explanation": "\"Bord\" is an et-word."
@@ -103,7 +108,8 @@
       "options": [
         "Det",
         "Den",
-        "Der"
+        "Der",
+        "Hun"
       ],
       "correct_index": 2,
       "explanation": "\"There are\" is \"der er\"."
@@ -112,8 +118,9 @@
       "prompt": "___ er koldt udenfor.",
       "options": [
         "Det",
-        "Der",
-        "Den"
+        "Dem",
+        "Den",
+        "De"
       ],
       "correct_index": 0,
       "explanation": "The weather takes \"det\"."
@@ -121,9 +128,10 @@
     {
       "prompt": "Er ___ mælk i køleskabet?",
       "options": [
-        "det",
+        "dem",
         "der",
-        "den"
+        "den",
+        "de"
       ],
       "correct_index": 1,
       "explanation": "\"Is there\" is \"er der\"."
@@ -133,7 +141,8 @@
       "options": [
         "Det",
         "Der",
-        "Den"
+        "Den",
+        "De"
       ],
       "correct_index": 2,
       "explanation": "\"Bogen\" is an en-word."
@@ -143,7 +152,8 @@
       "options": [
         "Det",
         "Den",
-        "Der"
+        "Der",
+        "De"
       ],
       "correct_index": 0,
       "explanation": "\"Brevet\" is an et-word."
@@ -153,7 +163,8 @@
       "options": [
         "Der",
         "Det",
-        "Den"
+        "Den",
+        "De"
       ],
       "correct_index": 1,
       "explanation": "\"It is hard to ...\" is \"det er svært at\"."
@@ -163,7 +174,8 @@
       "options": [
         "Det",
         "Den",
-        "Der"
+        "Der",
+        "De"
       ],
       "correct_index": 2,
       "explanation": "Something new is somewhere, also with \"bor\"."
@@ -173,7 +185,8 @@
       "options": [
         "Det",
         "Der",
-        "Den"
+        "Den",
+        "De"
       ],
       "correct_index": 0,
       "explanation": "Days and time take \"det\"."
@@ -183,7 +196,8 @@
       "options": [
         "der",
         "det",
-        "den"
+        "den",
+        "de"
       ],
       "correct_index": 1,
       "explanation": "Asking who it is: \"er det\"."
@@ -193,7 +207,8 @@
       "options": [
         "Det er",
         "Den",
-        "Der"
+        "Der",
+        "De"
       ],
       "correct_index": 2,
       "explanation": "\"There is no\" is \"der er ikke noget\"."
@@ -203,7 +218,8 @@
       "options": [
         "det",
         "der er",
-        "den der er"
+        "den der er",
+        "der det"
       ],
       "correct_index": 0,
       "explanation": "\"Who is it?\" is \"hvem er det?\""
@@ -213,7 +229,8 @@
       "options": [
         "Det",
         "Der",
-        "Den"
+        "Den",
+        "De"
       ],
       "correct_index": 1,
       "explanation": "Something new stands there: \"der står\"."
@@ -223,7 +240,8 @@
       "options": [
         "det",
         "der",
-        "den"
+        "den",
+        "de"
       ],
       "correct_index": 2,
       "explanation": "\"Kaffen\" is an en-word."
@@ -233,7 +251,8 @@
       "options": [
         "Der er en bank her",
         "Det er en bank her",
-        "Den er en bank her"
+        "Den er en bank her",
+        "De er en bank her"
       ],
       "correct_index": 0,
       "explanation": "\"There is\" is \"der er\"."
@@ -243,7 +262,8 @@
       "options": [
         "Der er en god bog",
         "Det er en god bog",
-        "Den er god bog"
+        "Den er god bog",
+        "De er en god bog"
       ],
       "correct_index": 1,
       "explanation": "Saying what it is: \"det er\"."

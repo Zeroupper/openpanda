@@ -65,7 +65,8 @@
       "options": [
         "se",
         "me",
-        "mi"
+        "mi",
+        "te"
       ],
       "correct_index": 1,
       "explanation": "\"Yo\" goes with \"me\"."
@@ -75,7 +76,8 @@
       "options": [
         "la",
         "le",
-        "se"
+        "se",
+        "me"
       ],
       "correct_index": 2,
       "explanation": "\"Ella\" goes with \"se\"."
@@ -85,7 +87,8 @@
       "options": [
         "tú",
         "te",
-        "se"
+        "se",
+        "ti"
       ],
       "correct_index": 1,
       "explanation": "\"Tú\" goes with \"te\"."
@@ -95,7 +98,8 @@
       "options": [
         "se",
         "nos",
-        "nosotros"
+        "nosotros",
+        "me"
       ],
       "correct_index": 1,
       "explanation": "\"Nosotros\" goes with \"nos\"."
@@ -105,7 +109,8 @@
       "options": [
         "les",
         "se",
-        "los"
+        "los",
+        "nos"
       ],
       "correct_index": 1,
       "explanation": "\"They\" goes with \"se\"."
@@ -115,7 +120,8 @@
       "options": [
         "lavarse",
         "lavarme",
-        "me lavar"
+        "me lavar",
+        "me lavo"
       ],
       "correct_index": 1,
       "explanation": "With \"yo\" it is \"me\", and it hangs on to the end of the infinitive."
@@ -125,7 +131,8 @@
       "options": [
         "mis",
         "los",
-        "las"
+        "las",
+        "la"
       ],
       "correct_index": 2,
       "explanation": "With your own body Spanish says \"the\": las manos."
@@ -135,7 +142,8 @@
       "options": [
         "llama",
         "llamo",
-        "llamas"
+        "llamas",
+        "llamar"
       ],
       "correct_index": 2,
       "explanation": "\"Tú\" ends in -as: te llamas."
@@ -145,7 +153,8 @@
       "options": [
         "Mi",
         "Me",
-        "Yo"
+        "Yo",
+        "Se"
       ],
       "correct_index": 1,
       "explanation": "\"To leave\" is \"irse\": me voy."
@@ -155,7 +164,8 @@
       "options": [
         "afeita se",
         "le afeita",
-        "se afeita"
+        "se afeita",
+        "se afeitar"
       ],
       "correct_index": 2,
       "explanation": "\"Se\" goes in front of the verb with its ending."
@@ -165,7 +175,8 @@
       "options": [
         "no me levanto temprano",
         "me no levanto temprano",
-        "no levanto me temprano"
+        "no levanto me temprano",
+        "no me levantar temprano"
       ],
       "correct_index": 0,
       "explanation": "\"No\" comes first, then \"me\", then the verb."
@@ -175,7 +186,8 @@
       "options": [
         "se",
         "te",
-        "les"
+        "les",
+        "los"
       ],
       "correct_index": 0,
       "explanation": "\"Ustedes\" goes with \"se\"."
@@ -185,7 +197,8 @@
       "options": [
         "duermo me",
         "me duermo",
-        "se duerme"
+        "se duerme",
+        "me dormir"
       ],
       "correct_index": 1,
       "explanation": "\"To fall asleep\" is \"dormirse\": me duermo."
@@ -195,7 +208,8 @@
       "options": [
         "irnos",
         "nos ir",
-        "irse"
+        "irse",
+        "irme"
       ],
       "correct_index": 0,
       "explanation": "With \"nosotros\" it is \"nos\", at the end of the infinitive."
@@ -205,7 +219,8 @@
       "options": [
         "nos",
         "me",
-        "se"
+        "se",
+        "nosotros"
       ],
       "correct_index": 0,
       "explanation": "\"Nosotros\" takes \"nos\"."
@@ -215,7 +230,8 @@
       "options": [
         "se",
         "me",
-        "mi"
+        "mi",
+        "yo"
       ],
       "correct_index": 1,
       "explanation": "\"Yo\" takes \"me\"."
@@ -225,7 +241,8 @@
       "options": [
         "se quedar",
         "quedar se",
-        "quedarse"
+        "quedarse",
+        "quedarme"
       ],
       "correct_index": 2,
       "explanation": "After an infinitive the word hangs on to it."
@@ -235,7 +252,8 @@
       "options": [
         "te",
         "se",
-        "tu"
+        "tu",
+        "tú"
       ],
       "correct_index": 0,
       "explanation": "\"Tú\" takes \"te\"."
@@ -245,7 +263,8 @@
       "options": [
         "les",
         "se",
-        "los"
+        "los",
+        "nos"
       ],
       "correct_index": 1,
       "explanation": "They takes \"se\"."
@@ -255,7 +274,8 @@
       "options": [
         "se viste",
         "se vestir",
-        "viste"
+        "viste",
+        "le viste"
       ],
       "correct_index": 0,
       "explanation": "Dressing yourself needs \"se\" and the form of \"ella\"."

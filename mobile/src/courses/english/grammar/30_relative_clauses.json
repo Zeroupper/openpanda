@@ -39,7 +39,8 @@
       "options": [
         "who",
         "which",
-        "where"
+        "where",
+        "whose"
       ],
       "correct_index": 0,
       "explanation": "Emberre vonatkozik: 'who'."
@@ -49,7 +50,8 @@
       "options": [
         "who",
         "which",
-        "whose"
+        "whose",
+        "what"
       ],
       "correct_index": 1,
       "explanation": "Dologra vonatkozik: 'which'."
@@ -59,7 +61,8 @@
       "options": [
         "which",
         "who",
-        "where"
+        "where",
+        "what"
       ],
       "correct_index": 2,
       "explanation": "Helyre vonatkozik: 'where'."
@@ -69,7 +72,8 @@
       "options": [
         "who",
         "which",
-        "where"
+        "where",
+        "whom"
       ],
       "correct_index": 0,
       "explanation": "Emberre vonatkozik, ezért 'who' a helyes."
@@ -79,7 +83,8 @@
       "options": [
         "who",
         "that",
-        "where"
+        "where",
+        "what"
       ],
       "correct_index": 1,
       "explanation": "Tárgyra vonatkozik, 'that' vagy 'which' lehet, itt 'that' a válasz."
@@ -89,7 +94,8 @@
       "options": [
         "which",
         "where",
-        "who"
+        "who",
+        "whose"
       ],
       "correct_index": 2,
       "explanation": "Emberre vonatkozik, 'who' szükséges."
@@ -99,7 +105,8 @@
       "options": [
         "that",
         "who",
-        "where"
+        "where",
+        "what"
       ],
       "correct_index": 0,
       "explanation": "Tárgyra vonatkozik, 'that' a helyes választás."
@@ -109,7 +116,8 @@
       "options": [
         "where",
         "which",
-        "who"
+        "who",
+        "what"
       ],
       "correct_index": 0,
       "explanation": "Helyre vonatkozik, 'where' a megfelelő vonatkozó névmás."
@@ -119,7 +127,8 @@
       "options": [
         "which",
         "where",
-        "who"
+        "who",
+        "whom"
       ],
       "correct_index": 2,
       "explanation": "Emberre vonatkozik, 'who' használandó."
@@ -129,7 +138,8 @@
       "options": [
         "that",
         "who",
-        "where"
+        "where",
+        "whose"
       ],
       "correct_index": 0,
       "explanation": "Tárgyra vonatkozik, 'that' helyes."
@@ -139,7 +149,8 @@
       "options": [
         "where",
         "who",
-        "that"
+        "that",
+        "which"
       ],
       "correct_index": 0,
       "explanation": "Helyre vonatkozik, 'where' a megfelelő."
@@ -149,7 +160,8 @@
       "options": [
         "which",
         "where",
-        "who"
+        "who",
+        "what"
       ],
       "correct_index": 2,
       "explanation": "Emberre vonatkozik, 'who' szükséges."
@@ -159,7 +171,8 @@
       "options": [
         "that",
         "who",
-        "where"
+        "where",
+        "what"
       ],
       "correct_index": 0,
       "explanation": "Tárgyra vonatkozik, 'that' vagy 'which' lehet, itt 'that' helyes."
@@ -169,7 +182,8 @@
       "options": [
         "where",
         "which",
-        "whose"
+        "whose",
+        "who"
       ],
       "correct_index": 0,
       "explanation": "Helyre vonatkozik, 'where' a megfelelő vonatkozó névmás."
@@ -179,7 +193,8 @@
       "options": [
         "which",
         "where",
-        "who"
+        "who",
+        "whose"
       ],
       "correct_index": 2,
       "explanation": "Emberre vonatkozik, 'who' használandó."
@@ -189,7 +204,8 @@
       "options": [
         "that",
         "who",
-        "where"
+        "where",
+        "what"
       ],
       "correct_index": 0,
       "explanation": "Tárgyra vonatkozik, 'that' helyes."
@@ -199,7 +215,8 @@
       "options": [
         "which",
         "who",
-        "where"
+        "where",
+        "whom"
       ],
       "correct_index": 1,
       "explanation": "Emberre vonatkozik, 'who' a megfelelő."
@@ -209,7 +226,8 @@
       "options": [
         "who",
         "where",
-        "that"
+        "that",
+        "what"
       ],
       "correct_index": 2,
       "explanation": "Tárgyra vonatkozik (a 'visited' tárgya), ezért 'that', nem 'where'."
@@ -219,7 +237,8 @@
       "options": [
         "which",
         "who",
-        "where"
+        "where",
+        "whose"
       ],
       "correct_index": 0,
       "explanation": "Tárgyra vonatkozik, 'which' a helyes válasz."
@@ -229,7 +248,8 @@
       "options": [
         "which",
         "who",
-        "where"
+        "where",
+        "what"
       ],
       "correct_index": 1,
       "explanation": "Emberre vonatkozik, 'who' szükséges."
@@ -239,7 +259,8 @@
       "options": [
         "who",
         "where",
-        "that"
+        "that",
+        "what"
       ],
       "correct_index": 2,
       "explanation": "Tárgyra vonatkozik, 'that' helyes."
@@ -249,7 +270,8 @@
       "options": [
         "who",
         "which",
-        "where"
+        "where",
+        "whose"
       ],
       "correct_index": 0,
       "explanation": "Emberre vonatkozik, 'who' a megfelelő."
@@ -259,7 +281,8 @@
       "options": [
         "where",
         "which",
-        "who"
+        "who",
+        "what"
       ],
       "correct_index": 0,
       "explanation": "Helyre vonatkozik, 'where' használandó."
@@ -269,7 +292,8 @@
       "options": [
         "who",
         "where",
-        "that"
+        "that",
+        "what"
       ],
       "correct_index": 2,
       "explanation": "Tárgyra vonatkozik, 'that' a helyes választás."
@@ -279,7 +303,8 @@
       "options": [
         "who",
         "which",
-        "where"
+        "where",
+        "whom"
       ],
       "correct_index": 0,
       "explanation": "Emberre vonatkozik, 'who' szükséges."
@@ -289,7 +314,8 @@
       "options": [
         "who",
         "which",
-        "where"
+        "where",
+        "what"
       ],
       "correct_index": 1,
       "explanation": "Tárgyra vonatkozik, 'which' a helyes."
@@ -299,7 +325,8 @@
       "options": [
         "who",
         "where",
-        "that"
+        "that",
+        "what"
       ],
       "correct_index": 2,
       "explanation": "Az 'attended' tárgya, ezért 'that', nem 'where'."
@@ -309,7 +336,8 @@
       "options": [
         "who",
         "which",
-        "where"
+        "where",
+        "whose"
       ],
       "correct_index": 0,
       "explanation": "Emberre vonatkozik, 'who' a megfelelő."
@@ -319,7 +347,8 @@
       "options": [
         "who",
         "that",
-        "where"
+        "where",
+        "what"
       ],
       "correct_index": 1,
       "explanation": "Tárgyra vonatkozik, 'that' vagy 'which' lehet, itt 'that' helyes."
@@ -329,7 +358,8 @@
       "options": [
         "who",
         "where",
-        "that"
+        "that",
+        "what"
       ],
       "correct_index": 2,
       "explanation": "Tárgyra vonatkozik, 'that' helyes."
@@ -339,7 +369,8 @@
       "options": [
         "who",
         "which",
-        "where"
+        "where",
+        "whom"
       ],
       "correct_index": 0,
       "explanation": "Emberre vonatkozik, 'who' szükséges."
@@ -349,7 +380,8 @@
       "options": [
         "who",
         "that",
-        "where"
+        "where",
+        "whose"
       ],
       "correct_index": 1,
       "explanation": "Tárgyra vonatkozik, 'that' vagy 'which' lehet, itt 'that' helyes."
@@ -359,7 +391,8 @@
       "options": [
         "who",
         "where",
-        "which"
+        "which",
+        "what"
       ],
       "correct_index": 2,
       "explanation": "Tárgyra vonatkozik, 'which' a helyes válasz."
@@ -369,7 +402,8 @@
       "options": [
         "who",
         "which",
-        "where"
+        "where",
+        "whose"
       ],
       "correct_index": 0,
       "explanation": "Emberre vonatkozik, 'who' a megfelelő."
@@ -379,7 +413,8 @@
       "options": [
         "who",
         "that",
-        "where"
+        "where",
+        "what"
       ],
       "correct_index": 1,
       "explanation": "Tárgyra vonatkozik, 'that' helyes."
@@ -389,7 +424,8 @@
       "options": [
         "where",
         "which",
-        "who"
+        "who",
+        "what"
       ],
       "correct_index": 0,
       "explanation": "Helyre vonatkozik, 'where' használandó."
@@ -399,7 +435,8 @@
       "options": [
         "who",
         "which",
-        "where"
+        "where",
+        "whom"
       ],
       "correct_index": 0,
       "explanation": "Emberre vonatkozik, 'who' szükséges."
@@ -409,7 +446,8 @@
       "options": [
         "who",
         "which",
-        "where"
+        "where",
+        "what"
       ],
       "correct_index": 1,
       "explanation": "Tárgyra vonatkozik, 'which' a helyes válasz."
@@ -419,7 +457,8 @@
       "options": [
         "which",
         "where",
-        "who"
+        "who",
+        "whose"
       ],
       "correct_index": 2,
       "explanation": "Emberre vonatkozik, 'who' a megfelelő."
@@ -429,7 +468,8 @@
       "options": [
         "that",
         "who",
-        "where"
+        "where",
+        "what"
       ],
       "correct_index": 0,
       "explanation": "Tárgyra vonatkozik, 'that' helyes."
@@ -439,7 +479,8 @@
       "options": [
         "who",
         "that",
-        "where"
+        "where",
+        "what"
       ],
       "correct_index": 1,
       "explanation": "A 'moved to' elöljárója miatt 'that' kell, nem 'where'."
@@ -449,7 +490,8 @@
       "options": [
         "which",
         "where",
-        "who"
+        "who",
+        "whom"
       ],
       "correct_index": 2,
       "explanation": "Emberre vonatkozik, 'who' szükséges."
@@ -459,7 +501,8 @@
       "options": [
         "that",
         "who",
-        "where"
+        "where",
+        "what"
       ],
       "correct_index": 0,
       "explanation": "Tárgyra vonatkozik, 'that' vagy 'which' lehet, itt 'that' helyes."
@@ -469,7 +512,8 @@
       "options": [
         "who",
         "which",
-        "where"
+        "where",
+        "what"
       ],
       "correct_index": 1,
       "explanation": "Tárgyra vonatkozik, 'which' a helyes válasz."
@@ -479,7 +523,8 @@
       "options": [
         "which",
         "where",
-        "who"
+        "who",
+        "whose"
       ],
       "correct_index": 2,
       "explanation": "Emberre vonatkozik, 'who' a megfelelő."
@@ -489,7 +534,8 @@
       "options": [
         "that",
         "who",
-        "where"
+        "where",
+        "what"
       ],
       "correct_index": 0,
       "explanation": "Tárgyra vonatkozik, 'that' helyes."
@@ -499,7 +545,8 @@
       "options": [
         "where",
         "which",
-        "who"
+        "who",
+        "what"
       ],
       "correct_index": 0,
       "explanation": "Helyre vonatkozik, 'where' használandó."
@@ -509,7 +556,8 @@
       "options": [
         "which",
         "where",
-        "who"
+        "who",
+        "whom"
       ],
       "correct_index": 2,
       "explanation": "Emberre vonatkozik, 'who' szükséges."
@@ -519,7 +567,8 @@
       "options": [
         "that",
         "who",
-        "where"
+        "where",
+        "what"
       ],
       "correct_index": 0,
       "explanation": "Tárgyra vonatkozik, 'that' helyes."
@@ -529,7 +578,8 @@
       "options": [
         "who",
         "whose",
-        "which"
+        "which",
+        "that"
       ],
       "correct_index": 1,
       "explanation": "'whose' használunk, mert a kollégának van egy asztala (birtoklás)."

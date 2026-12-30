@@ -67,7 +67,8 @@
       "options": [
         "mine",
         "mit",
-        "min"
+        "min",
+        "mig"
       ],
       "correct_index": 2,
       "explanation": "\"En bil\" takes \"min\"."
@@ -77,7 +78,8 @@
       "options": [
         "mine",
         "mit",
-        "min"
+        "min",
+        "mig"
       ],
       "correct_index": 1,
       "explanation": "\"Et hus\" takes \"mit\"."
@@ -87,7 +89,8 @@
       "options": [
         "mit",
         "min",
-        "mine"
+        "mine",
+        "mig"
       ],
       "correct_index": 2,
       "explanation": "Several things take \"mine\"."
@@ -97,7 +100,8 @@
       "options": [
         "dit",
         "din",
-        "dine"
+        "dine",
+        "dig"
       ],
       "correct_index": 1,
       "explanation": "\"En taske\" takes \"din\"."
@@ -107,7 +111,8 @@
       "options": [
         "dit",
         "dine",
-        "din"
+        "din",
+        "dig"
       ],
       "correct_index": 0,
       "explanation": "\"Et navn\" takes \"dit\"."
@@ -117,7 +122,8 @@
       "options": [
         "dine",
         "dit",
-        "din"
+        "din",
+        "dig"
       ],
       "correct_index": 0,
       "explanation": "Several people take \"dine\"."
@@ -127,7 +133,8 @@
       "options": [
         "Hans",
         "Ham",
-        "Han"
+        "Han",
+        "Hendes"
       ],
       "correct_index": 0,
       "explanation": "\"His\" is \"hans\"."
@@ -137,7 +144,8 @@
       "options": [
         "Hendes",
         "Hun",
-        "Hende"
+        "Hende",
+        "Hans"
       ],
       "correct_index": 0,
       "explanation": "\"Her\" with a noun is \"hendes\"."
@@ -147,7 +155,8 @@
       "options": [
         "Os",
         "Vores",
-        "Vi"
+        "Vi",
+        "Vore"
       ],
       "correct_index": 1,
       "explanation": "\"Our\" is \"vores\"."
@@ -157,7 +166,8 @@
       "options": [
         "De",
         "Dem",
-        "Deres"
+        "Deres",
+        "Der"
       ],
       "correct_index": 2,
       "explanation": "\"Their\" is \"deres\"."
@@ -167,7 +177,8 @@
       "options": [
         "jeres",
         "jer",
-        "I"
+        "I",
+        "din"
       ],
       "correct_index": 0,
       "explanation": "Several people's is \"jeres\"."
@@ -177,7 +188,8 @@
       "options": [
         "Annas cykel",
         "Anna's cykel",
-        "cykel Anna"
+        "cykel Anna",
+        "Anna cykel"
       ],
       "correct_index": 0,
       "explanation": "Add -s without an apostrophe."
@@ -187,7 +199,8 @@
       "options": [
         "bog",
         "en bog",
-        "bogen"
+        "bogen",
+        "bøger"
       ],
       "correct_index": 0,
       "explanation": "After \"min\" the noun has no \"the\"."
@@ -197,7 +210,8 @@
       "options": [
         "Min",
         "Mine",
-        "Mit"
+        "Mit",
+        "Mig"
       ],
       "correct_index": 2,
       "explanation": "\"Et værelse\" takes \"mit\"."
@@ -207,7 +221,8 @@
       "options": [
         "mit",
         "mine",
-        "min"
+        "min",
+        "mig"
       ],
       "correct_index": 2,
       "explanation": "\"En kat\" takes \"min\"."
@@ -217,7 +232,8 @@
       "options": [
         "din",
         "dine",
-        "dit"
+        "dit",
+        "dig"
       ],
       "correct_index": 0,
       "explanation": "\"En blyant\" takes \"din\"."
@@ -227,7 +243,8 @@
       "options": [
         "os",
         "vores",
-        "vi"
+        "vi",
+        "vor"
       ],
       "correct_index": 1,
       "explanation": "\"Our\" never changes: vores."
@@ -237,7 +254,8 @@
       "options": [
         "mine",
         "mit",
-        "min"
+        "min",
+        "mig"
       ],
       "correct_index": 2,
       "explanation": "En jakke, so \"min\"."
@@ -247,7 +265,8 @@
       "options": [
         "dere",
         "sin",
-        "deres"
+        "deres",
+        "dem"
       ],
       "correct_index": 2,
       "explanation": "Their is \"deres\" and never changes."
@@ -257,7 +276,8 @@
       "options": [
         "min brors bil",
         "bil af min bror",
-        "min bror's bil"
+        "min bror's bil",
+        "min bror bil"
       ],
       "correct_index": 0,
       "explanation": "Danish adds -s without the little mark."

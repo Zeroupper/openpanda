@@ -69,7 +69,8 @@
       "options": [
         "viví",
         "vivo",
-        "viviré"
+        "viviré",
+        "vivir"
       ],
       "correct_index": 1,
       "explanation": "It is still going on: the present."
@@ -79,7 +80,8 @@
       "options": [
         "desde",
         "hace",
-        "por"
+        "por",
+        "que"
       ],
       "correct_index": 1,
       "explanation": "\"A week ago\" is \"hace una semana\"."
@@ -89,7 +91,8 @@
       "options": [
         "desde",
         "hace",
-        "para"
+        "para",
+        "por"
       ],
       "correct_index": 0,
       "explanation": "A point in time takes \"desde\"."
@@ -99,7 +102,8 @@
       "options": [
         "Soy",
         "Estoy",
-        "Llevo"
+        "Llevo",
+        "Voy"
       ],
       "correct_index": 2,
       "explanation": "\"Llevar\", the time and -ndo."
@@ -109,7 +113,8 @@
       "options": [
         "desde hace",
         "desde",
-        "hace que"
+        "hace que",
+        "para"
       ],
       "correct_index": 0,
       "explanation": "A length of time takes \"desde hace\"."
@@ -119,7 +124,8 @@
       "options": [
         "de",
         "a",
-        "que"
+        "que",
+        "en"
       ],
       "correct_index": 0,
       "explanation": "\"Have just\" is \"acabar de\"."
@@ -129,7 +135,8 @@
       "options": [
         "de",
         "a",
-        "en"
+        "en",
+        "que"
       ],
       "correct_index": 1,
       "explanation": "\"To do again\" is \"volver a\"."
@@ -139,7 +146,8 @@
       "options": [
         "de",
         "que",
-        "a"
+        "a",
+        "en"
       ],
       "correct_index": 0,
       "explanation": "\"To stop doing\" is \"dejar de\"."
@@ -149,7 +157,8 @@
       "options": [
         "es",
         "desde",
-        "hace"
+        "hace",
+        "está"
       ],
       "correct_index": 2,
       "explanation": "\"How long\" is \"¿cuánto tiempo hace que ...?\""
@@ -159,7 +168,8 @@
       "options": [
         "trabajando",
         "trabajar",
-        "trabajado"
+        "trabajado",
+        "trabajo"
       ],
       "correct_index": 0,
       "explanation": "\"Still doing\" is \"seguir\" and -ndo."
@@ -169,7 +179,8 @@
       "options": [
         "esperar",
         "esperado",
-        "esperando"
+        "esperando",
+        "esperamos"
       ],
       "correct_index": 2,
       "explanation": "\"Llevar\", the time and -ndo."
@@ -179,7 +190,8 @@
       "options": [
         "desde hace",
         "desde",
-        "hace"
+        "hace",
+        "por"
       ],
       "correct_index": 2,
       "explanation": "\"Ago\" is \"hace\", with the past."
@@ -189,7 +201,8 @@
       "options": [
         "desde hace",
         "desde",
-        "hace"
+        "hace",
+        "por"
       ],
       "correct_index": 1,
       "explanation": "Monday is a point in time: desde."
@@ -199,7 +212,8 @@
       "options": [
         "acaba",
         "deja",
-        "vuelve"
+        "vuelve",
+        "va"
       ],
       "correct_index": 0,
       "explanation": "\"Has just\" is the present of \"acabar de\"."
@@ -209,7 +223,8 @@
       "options": [
         "desde",
         "hace",
-        "desde hace"
+        "desde hace",
+        "por"
       ],
       "correct_index": 0,
       "explanation": "From a point in time is \"desde\"."
@@ -219,7 +234,8 @@
       "options": [
         "hace",
         "por",
-        "hacen"
+        "hacen",
+        "hay"
       ],
       "correct_index": 0,
       "explanation": "For a time until now is \"desde hace\"."
@@ -229,7 +245,8 @@
       "options": [
         "Hacen",
         "Hace",
-        "Desde"
+        "Desde",
+        "Por"
       ],
       "correct_index": 1,
       "explanation": "It is always \"hace\", also with several months."
@@ -239,7 +256,8 @@
       "options": [
         "hace",
         "lleva",
-        "está"
+        "está",
+        "va"
       ],
       "correct_index": 1,
       "explanation": "\"Llevar\" + time + -ndo."
@@ -249,7 +267,8 @@
       "options": [
         "a",
         "de",
-        "que"
+        "que",
+        "en"
       ],
       "correct_index": 1,
       "explanation": "Just done is \"acabar de\"."
@@ -259,7 +278,8 @@
       "options": [
         "comer",
         "come",
-        "comiendo"
+        "comiendo",
+        "comido"
       ],
       "correct_index": 0,
       "explanation": "After \"de\" comes the infinitive."

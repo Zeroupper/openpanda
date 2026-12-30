@@ -63,7 +63,8 @@
       "options": [
         "krank ist",
         "krank bin",
-        "bin krank"
+        "bin krank",
+        "krank sein"
       ],
       "correct_index": 1,
       "explanation": "After \"weil\" the verb goes to the end: ich bin."
@@ -73,7 +74,8 @@
       "options": [
         "recht hat",
         "hat recht",
-        "recht haben"
+        "recht haben",
+        "haben recht"
       ],
       "correct_index": 0,
       "explanation": "After \"dass\" the verb goes to the end: er hat."
@@ -83,7 +85,8 @@
       "options": [
         "bleibt wir",
         "bleiben wir",
-        "wir bleiben"
+        "wir bleiben",
+        "wir bleibt"
       ],
       "correct_index": 1,
       "explanation": "The main verb follows right after the comma."
@@ -93,7 +96,8 @@
       "options": [
         "wenn",
         "ob",
-        "weil"
+        "weil",
+        "dass"
       ],
       "correct_index": 1,
       "explanation": "\"Whether\" is \"ob\"."
@@ -103,7 +107,8 @@
       "options": [
         "weil",
         "dass",
-        "ob"
+        "ob",
+        "denn"
       ],
       "correct_index": 0,
       "explanation": "\"Because\" with the verb at the end is \"weil\"."
@@ -113,7 +118,8 @@
       "options": [
         "das",
         "dass",
-        "weil"
+        "weil",
+        "ob"
       ],
       "correct_index": 1,
       "explanation": "\"That\" between two parts is \"dass\", with ss."
@@ -123,7 +129,8 @@
       "options": [
         "aufstehen will",
         "will aufstehen",
-        "aufstehen wollen"
+        "aufstehen wollen",
+        "wollen aufstehen"
       ],
       "correct_index": 0,
       "explanation": "With two verbs the one that changes is last: sie will."
@@ -133,7 +140,8 @@
       "options": [
         "bist gekommen",
         "gekommen bist",
-        "gekommen hast"
+        "gekommen hast",
+        "kommen bist"
       ],
       "correct_index": 1,
       "explanation": "With two verbs the one that changes is last: du bist."
@@ -143,7 +151,8 @@
       "options": [
         "ankommt",
         "kommt an",
-        "ankommst"
+        "ankommst",
+        "ankommen"
       ],
       "correct_index": 0,
       "explanation": "At the end the two parts join up: ankommt."
@@ -153,7 +162,8 @@
       "options": [
         "obwohl",
         "ob",
-        "weil"
+        "weil",
+        "dass"
       ],
       "correct_index": 0,
       "explanation": "\"Although\" is \"obwohl\"."
@@ -163,7 +173,8 @@
       "options": [
         "dass",
         "bevor",
-        "obwohl"
+        "obwohl",
+        "ob"
       ],
       "correct_index": 1,
       "explanation": "\"Before\" with a verb is \"bevor\"."
@@ -173,7 +184,8 @@
       "options": [
         "Dass",
         "Wenn",
-        "Ob"
+        "Ob",
+        "Wann"
       ],
       "correct_index": 1,
       "explanation": "\"When\" for things that happen again and again is \"wenn\"."
@@ -183,7 +195,8 @@
       "options": [
         "geschlafen habe",
         "habe geschlafen",
-        "geschlafen bin"
+        "geschlafen bin",
+        "geschlafen hat"
       ],
       "correct_index": 0,
       "explanation": "With two verbs the one that changes is last: ich habe."
@@ -193,7 +206,8 @@
       "options": [
         "offen sind",
         "offen ist",
-        "ist offen"
+        "ist offen",
+        "offen sein"
       ],
       "correct_index": 1,
       "explanation": "After \"ob\" the verb goes to the end."
@@ -203,7 +217,8 @@
       "options": [
         "dass wohnt",
         "wohnen",
-        "wohnt"
+        "wohnt",
+        "wohnst"
       ],
       "correct_index": 2,
       "explanation": "Without \"dass\" the order stays normal: er wohnt."
@@ -213,7 +228,8 @@
       "options": [
         "ich fahre",
         "fahre ich",
-        "fährt ich"
+        "fährt ich",
+        "fahren ich"
       ],
       "correct_index": 1,
       "explanation": "The main verb follows right after the comma."
@@ -223,7 +239,8 @@
       "options": [
         "könnt kommen",
         "kommen könnt",
-        "kommen können"
+        "kommen können",
+        "können kommen"
       ],
       "correct_index": 1,
       "explanation": "With two verbs the one that changes is last: ihr könnt."
@@ -233,7 +250,8 @@
       "options": [
         "das",
         "dass",
-        "ob"
+        "ob",
+        "weil"
       ],
       "correct_index": 1,
       "explanation": "\"That\" between two parts is \"dass\", with ss."
@@ -243,7 +261,8 @@
       "options": [
         "isst",
         "essen",
-        "iss"
+        "iss",
+        "zu essen"
       ],
       "correct_index": 2,
       "explanation": "It is a command to a friend: iss!"
@@ -253,7 +272,8 @@
       "options": [
         "zu kommen",
         "kommt",
-        "kommen"
+        "kommen",
+        "kommst"
       ],
       "correct_index": 1,
       "explanation": "After \"weil\" the verb goes to the end: sie kommt."
@@ -263,7 +283,8 @@
       "options": [
         "helfen können",
         "kann helfen",
-        "helfen kann"
+        "helfen kann",
+        "können helfen"
       ],
       "correct_index": 2,
       "explanation": "With two verbs the one that changes is last: sie kann."

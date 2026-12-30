@@ -73,7 +73,8 @@
       "options": [
         "zu kochen",
         "um kochen",
-        "kochen"
+        "kochen",
+        "gekocht"
       ],
       "correct_index": 0,
       "explanation": "After \"Lust haben\" you need \"zu\"."
@@ -83,7 +84,8 @@
       "options": [
         "schlafen",
         "zu schlafen",
-        "um zu schlafen"
+        "um zu schlafen",
+        "geschlafen"
       ],
       "correct_index": 0,
       "explanation": "After a modal verb there is no \"zu\"."
@@ -93,7 +95,8 @@
       "options": [
         "zu anrufen",
         "anrufen zu",
-        "anzurufen"
+        "anzurufen",
+        "anrufen"
       ],
       "correct_index": 2,
       "explanation": "In a verb with two parts \"zu\" goes in the middle: anzurufen."
@@ -103,7 +106,8 @@
       "options": [
         "für",
         "um",
-        "damit"
+        "damit",
+        "weil"
       ],
       "correct_index": 1,
       "explanation": "\"In order to\" is \"um ... zu\"."
@@ -113,7 +117,8 @@
       "options": [
         "nicht",
         "außer",
-        "ohne"
+        "ohne",
+        "damit"
       ],
       "correct_index": 2,
       "explanation": "\"Without saying\" is \"ohne ... zu sagen\"."
@@ -123,7 +128,8 @@
       "options": [
         "um",
         "damit",
-        "ohne"
+        "ohne",
+        "für"
       ],
       "correct_index": 1,
       "explanation": "Two different people, so it is \"damit\"."
@@ -133,7 +139,8 @@
       "options": [
         "um schwimmen",
         "zu schwimmen",
-        "schwimmen"
+        "schwimmen",
+        "geschwommen"
       ],
       "correct_index": 2,
       "explanation": "After \"gehen\" there is no \"zu\"."
@@ -143,7 +150,8 @@
       "options": [
         "schlafen zu",
         "geschlafen",
-        "zu schlafen"
+        "zu schlafen",
+        "schläft"
       ],
       "correct_index": 2,
       "explanation": "After \"es ist wichtig\" you need \"zu\"."
@@ -153,7 +161,8 @@
       "options": [
         "repariert zu",
         "reparieren",
-        "zu reparieren"
+        "zu reparieren",
+        "repariert"
       ],
       "correct_index": 1,
       "explanation": "After \"lassen\" there is no \"zu\"."
@@ -163,7 +172,8 @@
       "options": [
         "abzuschließen",
         "zu abschließen",
-        "abschließen"
+        "abschließen",
+        "abgeschlossen"
       ],
       "correct_index": 0,
       "explanation": "In a verb with two parts \"zu\" goes in the middle: abzuschließen."
@@ -173,7 +183,8 @@
       "options": [
         "Statt",
         "Ohne",
-        "Um"
+        "Um",
+        "Damit"
       ],
       "correct_index": 0,
       "explanation": "\"Instead of watching\" is \"statt fernzusehen\"."
@@ -183,7 +194,8 @@
       "options": [
         "zu wiedersehen",
         "wiedersehen",
-        "wiederzusehen"
+        "wiederzusehen",
+        "wiedersehen zu"
       ],
       "correct_index": 2,
       "explanation": "In a verb with two parts \"zu\" goes in the middle: wiederzusehen."
@@ -193,7 +205,8 @@
       "options": [
         "zu rauchen",
         "rauchen zu",
-        "geraucht"
+        "geraucht",
+        "raucht"
       ],
       "correct_index": 0,
       "explanation": "After \"versuchen\" you need \"zu\"."
@@ -203,7 +216,8 @@
       "options": [
         "zu lachen",
         "lachen",
-        "um zu lachen"
+        "um zu lachen",
+        "gelacht"
       ],
       "correct_index": 1,
       "explanation": "After \"hören\" there is no \"zu\"."
@@ -213,7 +227,8 @@
       "options": [
         "regnen",
         "zu regnen",
-        "geregnet"
+        "geregnet",
+        "regnet"
       ],
       "correct_index": 1,
       "explanation": "After \"aufhören\" you need \"zu\"."
@@ -223,7 +238,8 @@
       "options": [
         "gewartet",
         "warten",
-        "zu warten"
+        "zu warten",
+        "wartest"
       ],
       "correct_index": 1,
       "explanation": "After a modal verb there is no \"zu\"."
@@ -233,7 +249,8 @@
       "options": [
         "zu kaufen",
         "kaufen",
-        "gekauft"
+        "gekauft",
+        "kaufe"
       ],
       "correct_index": 0,
       "explanation": "After \"um\" you need \"zu\" before the verb."
@@ -243,7 +260,8 @@
       "options": [
         "kommst",
         "kommen",
-        "zu kommen"
+        "zu kommen",
+        "kommt"
       ],
       "correct_index": 0,
       "explanation": "After \"damit\" the verb goes to the end and agrees: du kommst."
@@ -253,7 +271,8 @@
       "options": [
         "geholfen",
         "zu helfen",
-        "helfen"
+        "helfen",
+        "hilfst"
       ],
       "correct_index": 1,
       "explanation": "After \"Zeit haben\" you need \"zu\"."
@@ -263,7 +282,8 @@
       "options": [
         "kennenzulernen",
         "kennenlernen zu",
-        "zu kennenlernen"
+        "zu kennenlernen",
+        "kennengelernt"
       ],
       "correct_index": 0,
       "explanation": "In a verb with two parts \"zu\" goes in the middle: kennenzulernen."
@@ -273,7 +293,8 @@
       "options": [
         "umzuziehen",
         "umziehen zu",
-        "zu umziehen"
+        "zu umziehen",
+        "umgezogen"
       ],
       "correct_index": 0,
       "explanation": "In a verb with two parts \"zu\" goes in the middle: umzuziehen."

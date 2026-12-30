@@ -53,7 +53,8 @@
       "options": [
         "llover",
         "llueve",
-        "llueva"
+        "llueva",
+        "llovía"
       ],
       "correct_index": 2,
       "explanation": "You doubt it: subjunctive."
@@ -63,7 +64,8 @@
       "options": [
         "tiene",
         "tenga",
-        "tener"
+        "tener",
+        "tengan"
       ],
       "correct_index": 0,
       "explanation": "You believe it, so the normal form."
@@ -73,7 +75,8 @@
       "options": [
         "bebas",
         "bebes",
-        "beber"
+        "beber",
+        "beberás"
       ],
       "correct_index": 0,
       "explanation": "\"Es importante que\" takes the subjunctive."
@@ -83,7 +86,8 @@
       "options": [
         "es",
         "ser",
-        "sea"
+        "sea",
+        "sean"
       ],
       "correct_index": 0,
       "explanation": "You state a fact, so the normal form."
@@ -93,7 +97,8 @@
       "options": [
         "están",
         "estar",
-        "estén"
+        "estén",
+        "estarán"
       ],
       "correct_index": 2,
       "explanation": "A feeling about something: subjunctive."
@@ -103,7 +108,8 @@
       "options": [
         "saber",
         "sepa",
-        "sabe"
+        "sabe",
+        "sabrá"
       ],
       "correct_index": 1,
       "explanation": "\"Dudar\" is a doubt: subjunctive."
@@ -113,7 +119,8 @@
       "options": [
         "llegamos",
         "lleguemos",
-        "llegar"
+        "llegar",
+        "llegaremos"
       ],
       "correct_index": 1,
       "explanation": "\"Es posible que\" takes the subjunctive."
@@ -123,7 +130,8 @@
       "options": [
         "salir",
         "salimos",
-        "sale"
+        "sale",
+        "salga"
       ],
       "correct_index": 0,
       "explanation": "Nobody in particular does it, so the infinitive."
@@ -133,7 +141,8 @@
       "options": [
         "esté",
         "estoy",
-        "estar"
+        "estar",
+        "estaré"
       ],
       "correct_index": 0,
       "explanation": "You deny it: subjunctive."
@@ -143,7 +152,8 @@
       "options": [
         "ser",
         "es",
-        "sea"
+        "sea",
+        "sean"
       ],
       "correct_index": 1,
       "explanation": "You think it is so: the normal form."
@@ -153,7 +163,8 @@
       "options": [
         "estar",
         "esté",
-        "está"
+        "está",
+        "estará"
       ],
       "correct_index": 1,
       "explanation": "A feeling about something: subjunctive."
@@ -163,7 +174,8 @@
       "options": [
         "puedas",
         "puedes",
-        "poder"
+        "poder",
+        "podrás"
       ],
       "correct_index": 0,
       "explanation": "\"Es una lástima que\" takes the subjunctive."
@@ -173,7 +185,8 @@
       "options": [
         "llegan",
         "lleguen",
-        "llegar"
+        "llegar",
+        "lleguemos"
       ],
       "correct_index": 0,
       "explanation": "You are sure of it, so the normal form."
@@ -183,7 +196,8 @@
       "options": [
         "sea",
         "ser",
-        "es"
+        "es",
+        "será"
       ],
       "correct_index": 0,
       "explanation": "\"No pienso que\" is a doubt: subjunctive."
@@ -193,7 +207,8 @@
       "options": [
         "estés",
         "estar",
-        "estás"
+        "estás",
+        "estarás"
       ],
       "correct_index": 0,
       "explanation": "A feeling about somebody else: the subjunctive."
@@ -203,7 +218,8 @@
       "options": [
         "estar",
         "esté",
-        "está"
+        "está",
+        "estén"
       ],
       "correct_index": 2,
       "explanation": "\"Creo que\" takes the normal form."
@@ -213,7 +229,8 @@
       "options": [
         "esté",
         "estar",
-        "están"
+        "están",
+        "está"
       ],
       "correct_index": 0,
       "explanation": "\"No creo que\" is doubt: the subjunctive."
@@ -223,7 +240,8 @@
       "options": [
         "digan",
         "decir",
-        "dicen"
+        "dicen",
+        "dirán"
       ],
       "correct_index": 0,
       "explanation": "\"Es necesario que\": the subjunctive."
@@ -233,7 +251,8 @@
       "options": [
         "viene",
         "venir",
-        "venga"
+        "venga",
+        "vengan"
       ],
       "correct_index": 0,
       "explanation": "Sure facts take the normal form."
@@ -243,7 +262,8 @@
       "options": [
         "conteste",
         "contestar",
-        "contesta"
+        "contesta",
+        "contestará"
       ],
       "correct_index": 0,
       "explanation": "Something is odd, a feeling: the subjunctive."

@@ -49,7 +49,8 @@
       "options": [
         "to meet",
         "meeting",
-        "meet"
+        "meet",
+        "met"
       ],
       "correct_index": 1,
       "explanation": "Visszaemlékezés: 'remember' + -ing."
@@ -59,7 +60,8 @@
       "options": [
         "turning",
         "to turn",
-        "turn"
+        "turn",
+        "turned"
       ],
       "correct_index": 1,
       "explanation": "Előttünk álló teendő: 'remember to'."
@@ -69,7 +71,8 @@
       "options": [
         "to smoke",
         "smoking",
-        "smoke"
+        "smoke",
+        "smoked"
       ],
       "correct_index": 1,
       "explanation": "Abbahagyta: 'stop' + -ing."
@@ -79,7 +82,8 @@
       "options": [
         "buy",
         "buying",
-        "to buy"
+        "to buy",
+        "bought"
       ],
       "correct_index": 2,
       "explanation": "Megálltunk, hogy vegyünk: 'stop to'."
@@ -89,7 +93,8 @@
       "options": [
         "seeing",
         "see",
-        "to see"
+        "to see",
+        "saw"
       ],
       "correct_index": 0,
       "explanation": "Emlék: 'forget' + -ing."
@@ -99,7 +104,8 @@
       "options": [
         "calling",
         "to call",
-        "call"
+        "call",
+        "called"
       ],
       "correct_index": 1,
       "explanation": "Teendő: 'forget to'."
@@ -109,7 +115,8 @@
       "options": [
         "say",
         "to say",
-        "saying"
+        "saying",
+        "said"
       ],
       "correct_index": 2,
       "explanation": "Már megtörtént, megbántam: 'regret' + -ing."
@@ -119,7 +126,8 @@
       "options": [
         "informing",
         "to inform",
-        "inform"
+        "inform",
+        "informed"
       ],
       "correct_index": 1,
       "explanation": "Hivatalos rossz hír most: 'regret to'."
@@ -129,7 +137,8 @@
       "options": [
         "lifting it",
         "to lift",
-        "lift"
+        "lift",
+        "lifted"
       ],
       "correct_index": 1,
       "explanation": "Igyekeztem, nem sikerült: 'try to'."
@@ -139,7 +148,8 @@
       "options": [
         "to drinking",
         "drink to",
-        "drinking"
+        "drinking",
+        "drunk"
       ],
       "correct_index": 2,
       "explanation": "Próbálj ki egy megoldást: 'try' + -ing."
@@ -149,7 +159,8 @@
       "options": [
         "to hurt",
         "hurt",
-        "hurting"
+        "hurting",
+        "hurts"
       ],
       "correct_index": 0,
       "explanation": "Szándék: 'mean to'."
@@ -159,7 +170,8 @@
       "options": [
         "to move",
         "moving",
-        "move"
+        "move",
+        "moved"
       ],
       "correct_index": 1,
       "explanation": "Azzal jár: 'mean' + -ing."
@@ -169,7 +181,8 @@
       "options": [
         "washing",
         "to wash",
-        "wash"
+        "wash",
+        "washes"
       ],
       "correct_index": 0,
       "explanation": "Szenvedő értelem: 'needs' + -ing."
@@ -179,7 +192,8 @@
       "options": [
         "to read",
         "reading",
-        "read"
+        "read",
+        "reads"
       ],
       "correct_index": 1,
       "explanation": "Ugyanazt folytatta: 'go on' + -ing."
@@ -189,7 +203,8 @@
       "options": [
         "become",
         "becoming",
-        "to become"
+        "to become",
+        "became"
       ],
       "correct_index": 2,
       "explanation": "Utána valami új jött: 'go on to'."
@@ -199,7 +214,8 @@
       "options": [
         "to cross",
         "cross",
-        "crosses"
+        "crosses",
+        "crossed"
       ],
       "correct_index": 1,
       "explanation": "Érzékelés + alapalak: a teljes cselekvést láttuk."
@@ -209,7 +225,8 @@
       "options": [
         "burns",
         "to burn",
-        "burning"
+        "burning",
+        "burn"
       ],
       "correct_index": 2,
       "explanation": "Éppen zajlik: érzékelés + -ing."
@@ -219,7 +236,8 @@
       "options": [
         "She stopped talk",
         "She stopped to talk",
-        "She stopped talking"
+        "She stopped talking",
+        "She stopped to talking"
       ],
       "correct_index": 2,
       "explanation": "Abbahagyás: 'stop' + -ing."
@@ -229,7 +247,8 @@
       "options": [
         "I stopped to rest",
         "I stopped rest",
-        "I stopped resting"
+        "I stopped resting",
+        "I stopped to resting"
       ],
       "correct_index": 0,
       "explanation": "Cél: 'stop to'."
@@ -239,7 +258,8 @@
       "options": [
         "buying",
         "to buy",
-        "buy"
+        "buy",
+        "bought"
       ],
       "correct_index": 1,
       "explanation": "Teendő volt: 'remember to'."

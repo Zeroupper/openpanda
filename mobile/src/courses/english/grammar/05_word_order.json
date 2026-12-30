@@ -43,7 +43,8 @@
       "options": [
         "eats",
         "eat",
-        "eating"
+        "eating",
+        "eaten"
       ],
       "correct_index": 0,
       "explanation": "Harmadik személyű egyes számban az ige -s végződést kap: 'eats'."
@@ -53,7 +54,8 @@
       "options": [
         "chase",
         "chases",
-        "chasing"
+        "chasing",
+        "are chasing"
       ],
       "correct_index": 1,
       "explanation": "Present simple harmadik személyű egyes számban 's' végződés."
@@ -63,7 +65,8 @@
       "options": [
         "do",
         "does",
-        "doing"
+        "doing",
+        "done"
       ],
       "correct_index": 0,
       "explanation": "Többes számban 'do' használunk."
@@ -73,7 +76,8 @@
       "options": [
         "writes",
         "wrote",
-        "write"
+        "write",
+        "written"
       ],
       "correct_index": 1,
       "explanation": "'Yesterday' (tegnap) múlt időt jelent, így 'wrote'."
@@ -83,7 +87,8 @@
       "options": [
         "plays",
         "play",
-        "playing"
+        "playing",
+        "is playing"
       ],
       "correct_index": 1,
       "explanation": "Többes szám 'play' (nem 'plays')."
@@ -93,7 +98,8 @@
       "options": [
         "fetch",
         "fetches",
-        "fetching"
+        "fetching",
+        "are fetching"
       ],
       "correct_index": 1,
       "explanation": "Harmadik személyű egyes számban 'fetches'."
@@ -103,7 +109,8 @@
       "options": [
         "reads",
         "read",
-        "reading"
+        "reading",
+        "are reading"
       ],
       "correct_index": 0,
       "explanation": "Present simple harmadik személyű egyes számban 'reads'."
@@ -113,7 +120,8 @@
       "options": [
         "leaves",
         "leave",
-        "leaving"
+        "leaving",
+        "is leaving"
       ],
       "correct_index": 1,
       "explanation": "'You' után 'leave' (nincs 's')."
@@ -123,7 +131,8 @@
       "options": [
         "takes",
         "take",
-        "taking"
+        "taking",
+        "taken"
       ],
       "correct_index": 1,
       "explanation": "Többes szám 'take' (nem 'takes')."
@@ -133,7 +142,8 @@
       "options": [
         "listens",
         "listen",
-        "listening"
+        "listening",
+        "to listen"
       ],
       "correct_index": 0,
       "explanation": "Harmadik személyű egyes számban 'listens'."
@@ -143,7 +153,8 @@
       "options": [
         "eat",
         "eats",
-        "eating"
+        "eating",
+        "eaten"
       ],
       "correct_index": 1,
       "explanation": "Harmadik személyű egyes szám 'eats'."
@@ -153,7 +164,8 @@
       "options": [
         "meets",
         "meet",
-        "meeting"
+        "meeting",
+        "is meeting"
       ],
       "correct_index": 1,
       "explanation": "Többes szám 'meet' (nem 'meets')."
@@ -163,7 +175,8 @@
       "options": [
         "explains",
         "explain",
-        "explaining"
+        "explaining",
+        "are explaining"
       ],
       "correct_index": 0,
       "explanation": "Harmadik személyű egyes szám 'explains'."
@@ -173,7 +186,8 @@
       "options": [
         "park",
         "parks",
-        "parking"
+        "parking",
+        "to park"
       ],
       "correct_index": 1,
       "explanation": "Harmadik személyű egyes szám 'parks'."
@@ -183,7 +197,8 @@
       "options": [
         "meets",
         "meet",
-        "meeting"
+        "meeting",
+        "is meeting"
       ],
       "correct_index": 1,
       "explanation": "Első személyű egyes szám 'meet' (nincs 's')."
@@ -193,7 +208,8 @@
       "options": [
         "paint",
         "painted",
-        "painting"
+        "painting",
+        "to paint"
       ],
       "correct_index": 1,
       "explanation": "'Yesterday' múlt időt jelent, így 'painted'."
@@ -203,7 +219,8 @@
       "options": [
         "plays",
         "play",
-        "playing"
+        "playing",
+        "is playing"
       ],
       "correct_index": 1,
       "explanation": "Többes szám present simple 'play'."
@@ -213,7 +230,8 @@
       "options": [
         "prepares",
         "prepare",
-        "preparing"
+        "preparing",
+        "are preparing"
       ],
       "correct_index": 0,
       "explanation": "Harmadik személyű egyes szám 'prepares'."
@@ -223,7 +241,8 @@
       "options": [
         "uses",
         "use",
-        "using"
+        "using",
+        "is using"
       ],
       "correct_index": 1,
       "explanation": "'You' után 'use' (nincs 's')."
@@ -233,7 +252,8 @@
       "options": [
         "waters",
         "water",
-        "watering"
+        "watering",
+        "to water"
       ],
       "correct_index": 0,
       "explanation": "Harmadik személyű egyes szám 'waters'."
@@ -243,7 +263,8 @@
       "options": [
         "draws",
         "drew",
-        "drawing"
+        "drawing",
+        "drawn"
       ],
       "correct_index": 1,
       "explanation": "'Last week' múlt időt jelent, így 'drew'."
@@ -253,7 +274,8 @@
       "options": [
         "rides",
         "ride",
-        "riding"
+        "riding",
+        "ridden"
       ],
       "correct_index": 1,
       "explanation": "Többes szám 'ride' (nem 'rides')."
@@ -263,7 +285,8 @@
       "options": [
         "brushes",
         "brush",
-        "brushing"
+        "brushing",
+        "to brush"
       ],
       "correct_index": 0,
       "explanation": "Harmadik személyű egyes szám 'brushes'."
@@ -273,7 +296,8 @@
       "options": [
         "wash",
         "washes",
-        "washing"
+        "washing",
+        "is washing"
       ],
       "correct_index": 0,
       "explanation": "Első személyű egyes szám 'wash' (nincs 's')."
@@ -283,7 +307,8 @@
       "options": [
         "build",
         "builds",
-        "building"
+        "building",
+        "are building"
       ],
       "correct_index": 1,
       "explanation": "Harmadik személyű egyes szám 'builds'."
@@ -293,7 +318,8 @@
       "options": [
         "complete",
         "completes",
-        "completing"
+        "completing",
+        "is completing"
       ],
       "correct_index": 0,
       "explanation": "Többes szám 'complete' (nem 'completes')."
@@ -303,7 +329,8 @@
       "options": [
         "start",
         "started",
-        "starting"
+        "starting",
+        "to start"
       ],
       "correct_index": 1,
       "explanation": "'Last month' múlt időt jelent, így 'started'."
@@ -313,7 +340,8 @@
       "options": [
         "forgets",
         "forget",
-        "forgetting"
+        "forgetting",
+        "forgotten"
       ],
       "correct_index": 1,
       "explanation": "'You' után 'forget' (nincs 's')."
@@ -323,7 +351,8 @@
       "options": [
         "grows",
         "grow",
-        "growing"
+        "growing",
+        "grown"
       ],
       "correct_index": 1,
       "explanation": "Többes szám 'grow' (nem 'grows')."
@@ -333,7 +362,8 @@
       "options": [
         "visits",
         "visit",
-        "visited"
+        "visited",
+        "to visit"
       ],
       "correct_index": 2,
       "explanation": "'Yesterday' múlt időt jelent, így 'visited'."
@@ -343,7 +373,8 @@
       "options": [
         "watches",
         "watch",
-        "watching"
+        "watching",
+        "are watching"
       ],
       "correct_index": 0,
       "explanation": "Harmadik személyű egyes szám 'watches'."
@@ -353,7 +384,8 @@
       "options": [
         "finds",
         "found",
-        "finding"
+        "finding",
+        "to find"
       ],
       "correct_index": 1,
       "explanation": "A 'yesterday' múlt idő: find → found. Sorrend: alany + ige + tárgy + hely + idő."
@@ -363,7 +395,8 @@
       "options": [
         "plays",
         "play",
-        "playing"
+        "playing",
+        "is playing"
       ],
       "correct_index": 1,
       "explanation": "Többes szám 'play' (nem 'plays')."
@@ -373,7 +406,8 @@
       "options": [
         "to read",
         "reads",
-        "reading"
+        "reading",
+        "are reading"
       ],
       "correct_index": 1,
       "explanation": "Harmadik személyű egyes szám 'reads'."
@@ -383,7 +417,8 @@
       "options": [
         "watched",
         "watch",
-        "watching"
+        "watching",
+        "watches"
       ],
       "correct_index": 0,
       "explanation": "'Last night' múlt időt jelent, így 'watched'."
@@ -393,7 +428,8 @@
       "options": [
         "meet",
         "meets",
-        "meeting"
+        "meeting",
+        "is meeting"
       ],
       "correct_index": 0,
       "explanation": "'You' után 'meet' (nincs 's')."
@@ -403,7 +439,8 @@
       "options": [
         "catches",
         "catch",
-        "catching"
+        "catching",
+        "are catching"
       ],
       "correct_index": 0,
       "explanation": "Harmadik személyű egyes szám 'catches'."
@@ -413,7 +450,8 @@
       "options": [
         "put",
         "puts",
-        "putting"
+        "putting",
+        "is putting"
       ],
       "correct_index": 0,
       "explanation": "Többes szám 'put' (nem 'puts')."
@@ -423,7 +461,8 @@
       "options": [
         "buy",
         "bought",
-        "buying"
+        "buying",
+        "to buy"
       ],
       "correct_index": 1,
       "explanation": "'On Saturday' (múlt időről beszélünk) 'bought'."
@@ -433,7 +472,8 @@
       "options": [
         "does",
         "do",
-        "doing"
+        "doing",
+        "done"
       ],
       "correct_index": 1,
       "explanation": "Első személyű egyes szám 'do' (nincs 's')."
@@ -443,7 +483,8 @@
       "options": [
         "swims",
         "swim",
-        "swimming"
+        "swimming",
+        "swum"
       ],
       "correct_index": 0,
       "explanation": "Harmadik személyű egyes szám 'swims'."
@@ -453,7 +494,8 @@
       "options": [
         "eat",
         "eats",
-        "eating"
+        "eating",
+        "eaten"
       ],
       "correct_index": 0,
       "explanation": "Többes szám 'eat' (nem 'eats')."
@@ -463,7 +505,8 @@
       "options": [
         "clean",
         "cleans",
-        "cleaning"
+        "cleaning",
+        "are cleaning"
       ],
       "correct_index": 1,
       "explanation": "Harmadik személyű egyes szám 'cleans'."
@@ -473,7 +516,8 @@
       "options": [
         "wear",
         "wears",
-        "wearing"
+        "wearing",
+        "worn"
       ],
       "correct_index": 0,
       "explanation": "'You' után 'wear' (nincs 's')."
@@ -483,7 +527,8 @@
       "options": [
         "complete",
         "completed",
-        "completing"
+        "completing",
+        "to complete"
       ],
       "correct_index": 1,
       "explanation": "'Yesterday' múlt időt jelent, így 'completed'."
@@ -493,7 +538,8 @@
       "options": [
         "make",
         "makes",
-        "making"
+        "making",
+        "are making"
       ],
       "correct_index": 1,
       "explanation": "Harmadik személyű egyes szám 'makes'."
@@ -503,7 +549,8 @@
       "options": [
         "put",
         "puts",
-        "putting"
+        "putting",
+        "is putting"
       ],
       "correct_index": 0,
       "explanation": "A többes szám 3. személyhez 'put' alapalak szükséges, nem 'puts'."
@@ -513,7 +560,8 @@
       "options": [
         "eat",
         "eats",
-        "eating"
+        "eating",
+        "eaten"
       ],
       "correct_index": 0,
       "explanation": "Az 1. személy egyes számhoz 'eat' alapalak szükséges, nem 'eats'."
@@ -523,7 +571,8 @@
       "options": [
         "find",
         "finding",
-        "found"
+        "found",
+        "to find"
       ],
       "correct_index": 2,
       "explanation": "A 'yesterday' múlt időt jelent, ezért past tense 'found' szükséges."
@@ -533,7 +582,8 @@
       "options": [
         "pack",
         "packs",
-        "packing"
+        "packing",
+        "is packing"
       ],
       "correct_index": 0,
       "explanation": "Többes számú alany ('they') egyszerű jelenben alapalakot kap: 'pack'."

@@ -39,7 +39,8 @@
       "options": [
         "have",
         "has",
-        "should"
+        "should",
+        "must"
       ],
       "correct_index": 0,
       "explanation": "'I' után 'have to'."
@@ -49,7 +50,8 @@
       "options": [
         "have",
         "has",
-        "should"
+        "should",
+        "must"
       ],
       "correct_index": 1,
       "explanation": "he/she/it után 'has to'."
@@ -59,7 +61,8 @@
       "options": [
         "should to",
         "has to",
-        "should"
+        "should",
+        "ought"
       ],
       "correct_index": 2,
       "explanation": "'Should' után alapalak 'to' nélkül."
@@ -69,7 +72,8 @@
       "options": [
         "has to",
         "have to",
-        "should to"
+        "should to",
+        "must to"
       ],
       "correct_index": 0,
       "explanation": "Külső szabály: nemzetközi utazáshoz szükséges az útlevél."
@@ -79,7 +83,8 @@
       "options": [
         "should to",
         "should",
-        "has to"
+        "has to",
+        "must to"
       ],
       "correct_index": 1,
       "explanation": "Tanács: a 'should' ajánlást ad."
@@ -89,7 +94,8 @@
       "options": [
         "has to",
         "should to",
-        "have to"
+        "have to",
+        "must to"
       ],
       "correct_index": 2,
       "explanation": "Kötelezettség: az iskolában ez a szabály."
@@ -99,7 +105,8 @@
       "options": [
         "should",
         "should to",
-        "has to"
+        "has to",
+        "ought"
       ],
       "correct_index": 0,
       "explanation": "Tanács: udvarias ajánlás."
@@ -109,7 +116,8 @@
       "options": [
         "should to",
         "should",
-        "have to"
+        "have to",
+        "must to"
       ],
       "correct_index": 1,
       "explanation": "Tanács az egészségről."
@@ -119,7 +127,8 @@
       "options": [
         "has to",
         "should to",
-        "have to"
+        "have to",
+        "must to"
       ],
       "correct_index": 2,
       "explanation": "Kötelezettség: szerződéses szabály."
@@ -129,7 +138,8 @@
       "options": [
         "should",
         "should to",
-        "has to"
+        "has to",
+        "ought"
       ],
       "correct_index": 0,
       "explanation": "Tanács az egészséghez."
@@ -139,7 +149,8 @@
       "options": [
         "has to",
         "have to",
-        "should to"
+        "should to",
+        "must to"
       ],
       "correct_index": 1,
       "explanation": "Kötelezettség: munkarend."
@@ -149,7 +160,8 @@
       "options": [
         "should to",
         "have to",
-        "should"
+        "should",
+        "ought"
       ],
       "correct_index": 2,
       "explanation": "Tanács a viselkedésről."
@@ -159,7 +171,8 @@
       "options": [
         "have to",
         "has to",
-        "should to"
+        "should to",
+        "must to"
       ],
       "correct_index": 0,
       "explanation": "Iskolai szabály: kötelezettség."
@@ -169,7 +182,8 @@
       "options": [
         "should to",
         "should",
-        "have to"
+        "have to",
+        "must to"
       ],
       "correct_index": 1,
       "explanation": "Tanács: 'shouldn't' = nem kellene."
@@ -179,7 +193,8 @@
       "options": [
         "should to",
         "has to",
-        "should"
+        "should",
+        "ought"
       ],
       "correct_index": 2,
       "explanation": "Tanács az egészséghez és higiéniához."
@@ -189,7 +204,8 @@
       "options": [
         "should",
         "should to",
-        "has to"
+        "has to",
+        "must to"
       ],
       "correct_index": 0,
       "explanation": "Tanács a családi kapcsolatok fenntartásáról."
@@ -199,7 +215,8 @@
       "options": [
         "should to",
         "should",
-        "has to"
+        "has to",
+        "must to"
       ],
       "correct_index": 1,
       "explanation": "Tanács a gyerekeknek: 'shouldn't'."
@@ -209,7 +226,8 @@
       "options": [
         "has to",
         "should to",
-        "have to"
+        "have to",
+        "must to"
       ],
       "correct_index": 2,
       "explanation": "Kötelezettség: munkahelyi szabály."
@@ -219,7 +237,8 @@
       "options": [
         "should",
         "should to",
-        "has to"
+        "has to",
+        "ought"
       ],
       "correct_index": 0,
       "explanation": "Tanács a gyakorlati felkészüléshez."
@@ -229,7 +248,8 @@
       "options": [
         "should to",
         "should",
-        "have to"
+        "have to",
+        "must to"
       ],
       "correct_index": 1,
       "explanation": "Tanács: a 'should' szuggesztív."
@@ -239,7 +259,8 @@
       "options": [
         "has to",
         "should to",
-        "have to"
+        "have to",
+        "must to"
       ],
       "correct_index": 2,
       "explanation": "Kötelezettség: törvényi szabály."
@@ -249,7 +270,8 @@
       "options": [
         "should",
         "should to",
-        "have to"
+        "have to",
+        "ought"
       ],
       "correct_index": 0,
       "explanation": "Tanács az egészség megőrzéséhez."
@@ -259,7 +281,8 @@
       "options": [
         "should to",
         "should",
-        "has to"
+        "has to",
+        "must to"
       ],
       "correct_index": 1,
       "explanation": "Tanács: 'shouldn't' = nem kellene."
@@ -269,7 +292,8 @@
       "options": [
         "should to",
         "has to",
-        "should"
+        "should",
+        "ought"
       ],
       "correct_index": 2,
       "explanation": "Tanács a repülőtérre érkezésről."
@@ -279,7 +303,8 @@
       "options": [
         "have to",
         "has to",
-        "should to"
+        "should to",
+        "must to"
       ],
       "correct_index": 0,
       "explanation": "Kötelezettség: határidő."
@@ -289,7 +314,8 @@
       "options": [
         "should to",
         "should",
-        "have to"
+        "have to",
+        "ought"
       ],
       "correct_index": 1,
       "explanation": "Tanács az egészségről."
@@ -299,7 +325,8 @@
       "options": [
         "should to",
         "has to",
-        "should"
+        "should",
+        "must to"
       ],
       "correct_index": 2,
       "explanation": "Tanács: 'shouldn't' = nem kellene."
@@ -309,7 +336,8 @@
       "options": [
         "have to",
         "has to",
-        "should to"
+        "should to",
+        "must to"
       ],
       "correct_index": 0,
       "explanation": "Kötelezettség: közlekedési szabály."
@@ -319,7 +347,8 @@
       "options": [
         "should to",
         "should",
-        "have to"
+        "have to",
+        "ought"
       ],
       "correct_index": 1,
       "explanation": "Tanács az őszinte viselkedésről."
@@ -329,7 +358,8 @@
       "options": [
         "should to",
         "has to",
-        "should"
+        "should",
+        "must to"
       ],
       "correct_index": 2,
       "explanation": "Tanács a gyakorlati felkészüléshez."
@@ -339,7 +369,8 @@
       "options": [
         "should",
         "should to",
-        "has to"
+        "has to",
+        "must to"
       ],
       "correct_index": 0,
       "explanation": "Tanács: 'shouldn't' = nem kellene."
@@ -349,7 +380,8 @@
       "options": [
         "have to",
         "has to",
-        "should to"
+        "should to",
+        "must to"
       ],
       "correct_index": 1,
       "explanation": "Kötelezettség: jogszabály."
@@ -359,7 +391,8 @@
       "options": [
         "should to",
         "have to",
-        "should"
+        "should",
+        "ought"
       ],
       "correct_index": 2,
       "explanation": "Tanács a karrierről."
@@ -369,7 +402,8 @@
       "options": [
         "should",
         "should to",
-        "has to"
+        "has to",
+        "must to"
       ],
       "correct_index": 0,
       "explanation": "Tanács a pénzügyi tervezésről."
@@ -379,7 +413,8 @@
       "options": [
         "should to",
         "should",
-        "has to"
+        "has to",
+        "must to"
       ],
       "correct_index": 1,
       "explanation": "Tanács: 'shouldn't' = nem kellene."
@@ -389,7 +424,8 @@
       "options": [
         "should to",
         "has to",
-        "should"
+        "should",
+        "ought"
       ],
       "correct_index": 2,
       "explanation": "Tanács az egészségről."
@@ -399,7 +435,8 @@
       "options": [
         "should",
         "should to",
-        "has to"
+        "has to",
+        "must to"
       ],
       "correct_index": 0,
       "explanation": "Tanács a biztonságról."
@@ -409,7 +446,8 @@
       "options": [
         "should to",
         "should",
-        "has to"
+        "has to",
+        "must to"
       ],
       "correct_index": 1,
       "explanation": "Tanács: 'shouldn't' = nem kellene."
@@ -419,7 +457,8 @@
       "options": [
         "should to",
         "have to",
-        "should"
+        "should",
+        "ought"
       ],
       "correct_index": 2,
       "explanation": "Tanács a zenei fejlődésről."
@@ -429,7 +468,8 @@
       "options": [
         "should",
         "should to",
-        "has to"
+        "has to",
+        "must to"
       ],
       "correct_index": 0,
       "explanation": "Tanács a biztonságról."
@@ -439,7 +479,8 @@
       "options": [
         "should to",
         "should",
-        "have to"
+        "have to",
+        "must to"
       ],
       "correct_index": 1,
       "explanation": "Tanács: 'shouldn't' = nem kellene."
@@ -449,7 +490,8 @@
       "options": [
         "has to",
         "should to",
-        "have to"
+        "have to",
+        "must to"
       ],
       "correct_index": 2,
       "explanation": "Kötelezettség, többes számú alannyal ('athletes'): 'have to'."
@@ -459,7 +501,8 @@
       "options": [
         "should",
         "should to",
-        "has to"
+        "has to",
+        "ought"
       ],
       "correct_index": 0,
       "explanation": "Tanács a helyes viselkedésről."
@@ -469,7 +512,8 @@
       "options": [
         "should to",
         "should",
-        "has to"
+        "has to",
+        "must to"
       ],
       "correct_index": 1,
       "explanation": "Tanács a munkavégzésről."
@@ -479,7 +523,8 @@
       "options": [
         "should to",
         "have to",
-        "should"
+        "should",
+        "must to"
       ],
       "correct_index": 2,
       "explanation": "Tanács: 'shouldn't' = nem kellene."
@@ -489,7 +534,8 @@
       "options": [
         "should",
         "should to",
-        "has to"
+        "has to",
+        "ought"
       ],
       "correct_index": 0,
       "explanation": "Tanács a szülői szerepről."
@@ -499,7 +545,8 @@
       "options": [
         "should to",
         "should",
-        "has to"
+        "has to",
+        "must to"
       ],
       "correct_index": 1,
       "explanation": "Tanács a környezetvédelemről."
@@ -509,7 +556,8 @@
       "options": [
         "should to",
         "has to",
-        "should"
+        "should",
+        "must to"
       ],
       "correct_index": 2,
       "explanation": "Tanács: 'shouldn't' = nem kellene."
@@ -519,7 +567,8 @@
       "options": [
         "have to",
         "has to",
-        "should to"
+        "should to",
+        "must to"
       ],
       "correct_index": 0,
       "explanation": "Kötelezettség, 'I' mellett 'have to' (a 'has to' csak he/she/it mellett áll)."
@@ -529,7 +578,8 @@
       "options": [
         "has to",
         "have to",
-        "should to"
+        "should to",
+        "must to"
       ],
       "correct_index": 1,
       "explanation": "A munkahely biztonsági szabályai külső kötelezettség, ezért 'have to' kell."

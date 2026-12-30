@@ -41,7 +41,8 @@
       "options": [
         "knew",
         "would have known",
-        "had known"
+        "had known",
+        "have known"
       ],
       "correct_index": 2,
       "explanation": "Az 'if' után 'had' + harmadik alak áll, itt nem 'would'."
@@ -51,7 +52,8 @@
       "options": [
         "had helped",
         "would help",
-        "would have helped"
+        "would have helped",
+        "will have helped"
       ],
       "correct_index": 2,
       "explanation": "A múltbeli, meg nem történt eredmény: 'would have' + harmadik alak."
@@ -61,7 +63,8 @@
       "options": [
         "had studied",
         "has studied",
-        "would have studied"
+        "would have studied",
+        "had study"
       ],
       "correct_index": 0,
       "explanation": "Az 'if' után 'had' + harmadik alak áll."
@@ -71,7 +74,8 @@
       "options": [
         "didn't rained",
         "wouldn't have rained",
-        "hadn't rained"
+        "hadn't rained",
+        "hasn't rained"
       ],
       "correct_index": 2,
       "explanation": "Tagadás az 'if' után: 'hadn't' + harmadik alak."
@@ -81,7 +85,8 @@
       "options": [
         "have taken",
         "would have taken",
-        "had taken"
+        "had taken",
+        "had took"
       ],
       "correct_index": 2,
       "explanation": "Az 'if' után 'had' + harmadik alak áll."
@@ -91,7 +96,8 @@
       "options": [
         "hadn't happened",
         "wouldn't happened",
-        "wouldn't have happened"
+        "wouldn't have happened",
+        "won't have happened"
       ],
       "correct_index": 2,
       "explanation": "A másik részben 'would have' + harmadik alak áll."
@@ -101,7 +107,8 @@
       "options": [
         "would you have done",
         "had you done",
-        "would you do have"
+        "would you do have",
+        "would have you done"
       ],
       "correct_index": 0,
       "explanation": "Kérdés: 'would' + alany + 'have' + harmadik alak."
@@ -111,7 +118,8 @@
       "options": [
         "would have visited",
         "had visited",
-        "will have visited"
+        "will have visited",
+        "would have visit"
       ],
       "correct_index": 0,
       "explanation": "Meg nem történt eredmény: 'would have' + harmadik alak."
@@ -121,7 +129,8 @@
       "options": [
         "won",
         "had won",
-        "have won"
+        "have won",
+        "have win"
       ],
       "correct_index": 2,
       "explanation": "A 'might' után 'have' + harmadik alak áll."
@@ -131,7 +140,8 @@
       "options": [
         "meet",
         "met",
-        "meeting"
+        "meeting",
+        "to meet"
       ],
       "correct_index": 1,
       "explanation": "A 'could have' után harmadik alak áll."
@@ -141,7 +151,8 @@
       "options": [
         "had received",
         "receives",
-        "would receive"
+        "would receive",
+        "has received"
       ],
       "correct_index": 0,
       "explanation": "Az 'if' után 'had' + harmadik alak áll."
@@ -151,7 +162,8 @@
       "options": [
         "would have been",
         "had been",
-        "has been"
+        "has been",
+        "have been"
       ],
       "correct_index": 1,
       "explanation": "Az 'if' után 'had been', nem 'would'."
@@ -161,7 +173,8 @@
       "options": [
         "had caught",
         "would catch have",
-        "would have caught"
+        "would have caught",
+        "will have caught"
       ],
       "correct_index": 2,
       "explanation": "'would have' + a 'catch' harmadik alakja."
@@ -171,7 +184,8 @@
       "options": [
         "wouldn't have been",
         "hadn't been",
-        "wouldn't been"
+        "wouldn't been",
+        "won't have been"
       ],
       "correct_index": 0,
       "explanation": "'wouldn't have been': a 'have' nem maradhat el."
@@ -181,7 +195,8 @@
       "options": [
         "had woken",
         "has woken",
-        "would have woken"
+        "would have woken",
+        "had wake"
       ],
       "correct_index": 0,
       "explanation": "Az 'if' után 'had' + harmadik alak áll."
@@ -191,7 +206,8 @@
       "options": [
         "have invited",
         "would have invited",
-        "had invited"
+        "had invited",
+        "had invite"
       ],
       "correct_index": 2,
       "explanation": "Az 'if' után 'had' + harmadik alak áll."
@@ -201,7 +217,8 @@
       "options": [
         "If I had seen it, I would have told you",
         "If I saw it, I had told you",
-        "If I would have seen it, I would have told you"
+        "If I would have seen it, I would have told you",
+        "If I had seen it, I had told you"
       ],
       "correct_index": 0,
       "explanation": "Az 'if' mellett 'had', a másik részben 'would have'."
@@ -211,7 +228,8 @@
       "options": [
         "had forgiven",
         "would forgave",
-        "would have forgiven"
+        "would have forgiven",
+        "will have forgiven"
       ],
       "correct_index": 2,
       "explanation": "'would have' + harmadik alak: forgiven."
@@ -221,7 +239,8 @@
       "options": [
         "had said",
         "will have said",
-        "would have said"
+        "would have said",
+        "would have say"
       ],
       "correct_index": 2,
       "explanation": "'would have' + harmadik alak."
@@ -231,7 +250,8 @@
       "options": [
         "wouldn't have come",
         "hadn't come",
-        "hasn't come"
+        "hasn't come",
+        "hadn't came"
       ],
       "correct_index": 1,
       "explanation": "Az 'if' után 'hadn't' + harmadik alak áll."

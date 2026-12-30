@@ -72,7 +72,8 @@
       "options": [
         "der",
         "den",
-        "dem"
+        "dem",
+        "das"
       ],
       "correct_index": 2,
       "explanation": "Where? Dative. Der Tisch: auf dem Tisch."
@@ -82,7 +83,8 @@
       "options": [
         "dem",
         "der",
-        "den"
+        "den",
+        "das"
       ],
       "correct_index": 2,
       "explanation": "Where to? Accusative. Der Tisch: auf den Tisch."
@@ -92,7 +94,8 @@
       "options": [
         "ins",
         "in der",
-        "im"
+        "im",
+        "in den"
       ],
       "correct_index": 0,
       "explanation": "Where to? In + das is \"ins\"."
@@ -102,7 +105,8 @@
       "options": [
         "ins",
         "im",
-        "in den"
+        "in den",
+        "in die"
       ],
       "correct_index": 1,
       "explanation": "Where? In + dem is \"im\"."
@@ -112,7 +116,8 @@
       "options": [
         "das",
         "den",
-        "dem"
+        "dem",
+        "der"
       ],
       "correct_index": 2,
       "explanation": "Where? Dative. Das Bett: unter dem Bett."
@@ -122,7 +127,8 @@
       "options": [
         "den",
         "der",
-        "das"
+        "das",
+        "die"
       ],
       "correct_index": 2,
       "explanation": "Where to? Accusative. Das Bett: unter das Bett."
@@ -132,7 +138,8 @@
       "options": [
         "der",
         "dem",
-        "die"
+        "die",
+        "den"
       ],
       "correct_index": 0,
       "explanation": "Where? Dative. Die Wand: an der Wand."
@@ -142,7 +149,8 @@
       "options": [
         "der",
         "die",
-        "den"
+        "den",
+        "dem"
       ],
       "correct_index": 1,
       "explanation": "Where to? Accusative. Die Wand: an die Wand."
@@ -152,7 +160,8 @@
       "options": [
         "der",
         "dem",
-        "die"
+        "die",
+        "den"
       ],
       "correct_index": 0,
       "explanation": "Where? Dative. Die Tür: vor der Tür."
@@ -162,7 +171,8 @@
       "options": [
         "am",
         "an der",
-        "ans"
+        "ans",
+        "an den"
       ],
       "correct_index": 2,
       "explanation": "Where to? An + das is \"ans\"."
@@ -172,7 +182,8 @@
       "options": [
         "am",
         "ans",
-        "an das"
+        "an das",
+        "an die"
       ],
       "correct_index": 0,
       "explanation": "Where? An + dem is \"am\"."
@@ -182,7 +193,8 @@
       "options": [
         "das",
         "dem",
-        "den"
+        "den",
+        "der"
       ],
       "correct_index": 2,
       "explanation": "Where to? Accusative. Der Kühlschrank: in den Kühlschrank."
@@ -192,7 +204,8 @@
       "options": [
         "den",
         "der",
-        "dem"
+        "dem",
+        "das"
       ],
       "correct_index": 2,
       "explanation": "Where? Dative. Der Kühlschrank: in dem Kühlschrank."
@@ -202,7 +215,8 @@
       "options": [
         "liege",
         "stehe",
-        "stelle"
+        "stelle",
+        "steht"
       ],
       "correct_index": 2,
       "explanation": "You move it there: stellen."
@@ -212,7 +226,8 @@
       "options": [
         "steht",
         "legt",
-        "stellt"
+        "stellt",
+        "stehen"
       ],
       "correct_index": 0,
       "explanation": "It is there already: stehen."
@@ -222,7 +237,8 @@
       "options": [
         "setzt",
         "liegt",
-        "legt"
+        "legt",
+        "liegen"
       ],
       "correct_index": 1,
       "explanation": "It is there already: liegen."
@@ -232,7 +248,8 @@
       "options": [
         "der",
         "die",
-        "dem"
+        "dem",
+        "den"
       ],
       "correct_index": 0,
       "explanation": "Where? Dative. Die Kirche: hinter der Kirche."
@@ -242,7 +259,8 @@
       "options": [
         "den",
         "dem",
-        "der"
+        "der",
+        "das"
       ],
       "correct_index": 0,
       "explanation": "Where to? Accusative. Der Garten: in den Garten."
@@ -252,7 +270,8 @@
       "options": [
         "die",
         "dem",
-        "der"
+        "der",
+        "den"
       ],
       "correct_index": 2,
       "explanation": "Where? Dative. Die Bank: zwischen der Bank."
@@ -262,7 +281,8 @@
       "options": [
         "das",
         "den",
-        "dem"
+        "dem",
+        "der"
       ],
       "correct_index": 2,
       "explanation": "Where? Dative. Das Sofa: auf dem Sofa."
@@ -272,7 +292,8 @@
       "options": [
         "das",
         "dem",
-        "den"
+        "den",
+        "der"
       ],
       "correct_index": 2,
       "explanation": "Where to? Accusative. Der Stuhl: auf den Stuhl."

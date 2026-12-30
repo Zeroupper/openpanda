@@ -49,7 +49,8 @@
       "options": [
         "gør",
         "bor",
-        "er"
+        "er",
+        "har"
       ],
       "correct_index": 0,
       "explanation": "Most verbs are answered with \"gør\"."
@@ -59,7 +60,8 @@
       "options": [
         "gør",
         "er",
-        "har"
+        "har",
+        "kan"
       ],
       "correct_index": 1,
       "explanation": "\"Er\" comes back in the answer."
@@ -69,7 +71,8 @@
       "options": [
         "gør",
         "er",
-        "kan"
+        "kan",
+        "har"
       ],
       "correct_index": 2,
       "explanation": "\"Kan\" comes back in the answer."
@@ -79,7 +82,8 @@
       "options": [
         "har",
         "gør",
-        "er"
+        "er",
+        "kan"
       ],
       "correct_index": 0,
       "explanation": "\"Har\" comes back in the answer."
@@ -89,7 +93,8 @@
       "options": [
         "er",
         "gør",
-        "arbejde"
+        "arbejde",
+        "har"
       ],
       "correct_index": 1,
       "explanation": "Most verbs are answered with \"gør\"."
@@ -99,7 +104,8 @@
       "options": [
         "gør",
         "er",
-        "skal"
+        "skal",
+        "har"
       ],
       "correct_index": 2,
       "explanation": "\"Skal\" comes back in the answer."
@@ -109,7 +115,8 @@
       "options": [
         "det gør jeg",
         "jeg gør det er",
-        "det jeg gør"
+        "det jeg gør",
+        "det er jeg"
       ],
       "correct_index": 0,
       "explanation": "The order is det, verb, person."
@@ -119,7 +126,8 @@
       "options": [
         "det gør han ikke",
         "det er han ikke",
-        "han ikke er"
+        "han ikke er",
+        "det har han ikke"
       ],
       "correct_index": 1,
       "explanation": "\"Er\" comes back, and \"ikke\" stands last."
@@ -129,7 +137,8 @@
       "options": [
         "gør",
         "er",
-        "vil"
+        "vil",
+        "har"
       ],
       "correct_index": 2,
       "explanation": "\"Vil\" comes back in the answer."
@@ -139,7 +148,8 @@
       "options": [
         "er",
         "gør",
-        "har"
+        "har",
+        "kan"
       ],
       "correct_index": 0,
       "explanation": "\"Me too\" uses the same verb."
@@ -149,7 +159,8 @@
       "options": [
         "også ikke",
         "heller ikke",
-        "ikke også"
+        "ikke også",
+        "ikke heller"
       ],
       "correct_index": 1,
       "explanation": "\"Neither\" is \"heller ikke\"."
@@ -159,7 +170,8 @@
       "options": [
         "er",
         "har",
-        "gør"
+        "gør",
+        "kan"
       ],
       "correct_index": 2,
       "explanation": "Most verbs are answered with \"gør\"."
@@ -169,7 +181,8 @@
       "options": [
         "Jo",
         "Ja",
-        "Nej"
+        "Nej",
+        "Ikke"
       ],
       "correct_index": 0,
       "explanation": "Yes to a question with \"ikke\" is \"jo\"."
@@ -179,7 +192,8 @@
       "options": [
         "dem",
         "de",
-        "der"
+        "der",
+        "det"
       ],
       "correct_index": 1,
       "explanation": "The person is the subject: \"de\"."
@@ -189,7 +203,8 @@
       "options": [
         "gør",
         "er",
-        "må"
+        "må",
+        "har"
       ],
       "correct_index": 2,
       "explanation": "\"Må\" comes back in the answer."
@@ -199,7 +214,8 @@
       "options": [
         "er",
         "gør",
-        "har"
+        "har",
+        "kan"
       ],
       "correct_index": 0,
       "explanation": "\"Er\" comes back in the answer."
@@ -209,7 +225,8 @@
       "options": [
         "er",
         "gør",
-        "har"
+        "har",
+        "kan"
       ],
       "correct_index": 1,
       "explanation": "\"Regner\" is answered with \"gør\"."
@@ -219,7 +236,8 @@
       "options": [
         "Ja, jeg er",
         "Ja, det ryger",
-        "Ja, det gør jeg"
+        "Ja, det gør jeg",
+        "Ja, det har jeg"
       ],
       "correct_index": 2,
       "explanation": "Det, verb, person."
@@ -229,7 +247,8 @@
       "options": [
         "Nej, det kan hun ikke",
         "Nej, hun ikke kan",
-        "Nej, det gør hun ikke"
+        "Nej, det gør hun ikke",
+        "Nej, det er hun ikke"
       ],
       "correct_index": 0,
       "explanation": "\"Kan\" comes back."
@@ -239,7 +258,8 @@
       "options": [
         "Så gør jeg",
         "Det gør jeg også",
-        "Det er jeg også"
+        "Det er jeg også",
+        "Det har jeg også"
       ],
       "correct_index": 1,
       "explanation": "\"Bor\" is answered with \"gør\"."

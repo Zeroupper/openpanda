@@ -53,7 +53,8 @@
       "options": [
         "reder",
         "redder",
-        "reddest"
+        "reddest",
+        "more redder"
       ],
       "correct_index": 1,
       "explanation": "Rövid, egy szótagú melléknév: 'red' → 'redder'."
@@ -63,7 +64,8 @@
       "options": [
         "the most intelligent",
         "more intelligent",
-        "intelligenter"
+        "intelligenter",
+        "the intelligentest"
       ],
       "correct_index": 0,
       "explanation": "Hosszú melléknév felsőfoka: 'the most intelligent'."
@@ -73,7 +75,8 @@
       "options": [
         "hotter",
         "more hot",
-        "hottest"
+        "hottest",
+        "more hotter"
       ],
       "correct_index": 0,
       "explanation": "'Hot' egy szótagú, rövid magánhangzó + mássalhangzó: 't' duplázzuk."
@@ -83,7 +86,8 @@
       "options": [
         "more tall",
         "taller",
-        "tallest"
+        "tallest",
+        "more taller"
       ],
       "correct_index": 1,
       "explanation": "'Tall' egy szótagú: középfok 'taller'."
@@ -93,7 +97,8 @@
       "options": [
         "the worst",
         "worse",
-        "most worst"
+        "most worst",
+        "the baddest"
       ],
       "correct_index": 0,
       "explanation": "Rendhagyó: bad → worse → the worst; felsőfok 'the worst'."
@@ -103,7 +108,8 @@
       "options": [
         "more better",
         "better",
-        "gooder"
+        "gooder",
+        "best"
       ],
       "correct_index": 1,
       "explanation": "Rendhagyó: good → better; középfok 'better'."
@@ -113,7 +119,8 @@
       "options": [
         "more modern",
         "moderner",
-        "most modern"
+        "most modern",
+        "modern"
       ],
       "correct_index": 0,
       "explanation": "'Modern' kétszótagú: 'more modern'."
@@ -123,7 +130,8 @@
       "options": [
         "more kind",
         "kindest",
-        "most kindly"
+        "most kindly",
+        "kinder"
       ],
       "correct_index": 1,
       "explanation": "'Kind' egy szótagú: felsőfok 'kindest'."
@@ -133,7 +141,8 @@
       "options": [
         "more difficult",
         "difficultier",
-        "difficultestest"
+        "difficultestest",
+        "most difficult"
       ],
       "correct_index": 0,
       "explanation": "'Difficult' hosszú melléknév: 'more difficult'."
@@ -143,7 +152,8 @@
       "options": [
         "more fast",
         "faster",
-        "fastest"
+        "fastest",
+        "more faster"
       ],
       "correct_index": 1,
       "explanation": "'Fast' egy szótagú: középfok 'faster'."
@@ -153,7 +163,8 @@
       "options": [
         "most expensive",
         "more expensive",
-        "expensivest"
+        "expensivest",
+        "expensiver"
       ],
       "correct_index": 0,
       "explanation": "'Expensive' hosszú melléknév: felsőfok 'the most expensive'."
@@ -163,7 +174,8 @@
       "options": [
         "more big",
         "bigger",
-        "bigg"
+        "bigg",
+        "biggest"
       ],
       "correct_index": 1,
       "explanation": "'Big' egy szótagú: végén rövid magánhangzó + 'g', duplázzuk: 'bigger'."
@@ -173,7 +185,8 @@
       "options": [
         "more serious",
         "seriousier",
-        "seriouser"
+        "seriouser",
+        "most serious"
       ],
       "correct_index": 0,
       "explanation": "'Serious' hosszú melléknév: 'more serious'."
@@ -183,7 +196,8 @@
       "options": [
         "more clever",
         "cleverest",
-        "cleverer"
+        "cleverer",
+        "most cleverest"
       ],
       "correct_index": 1,
       "explanation": "'Clever' kétszótagú, rövid magánhangzó: 'cleverest'."
@@ -193,7 +207,8 @@
       "options": [
         "more interesting",
         "interestinger",
-        "interestingest"
+        "interestingest",
+        "most interesting"
       ],
       "correct_index": 0,
       "explanation": "'Interesting' hosszú melléknév: 'more interesting'."
@@ -203,7 +218,8 @@
       "options": [
         "better than",
         "more better than",
-        "bestest than"
+        "bestest than",
+        "better as"
       ],
       "correct_index": 0,
       "explanation": "Rendhagyó: good → better; középfok 'better than'."
@@ -213,7 +229,8 @@
       "options": [
         "more easy",
         "easier",
-        "easiest"
+        "easiest",
+        "more easier"
       ],
       "correct_index": 1,
       "explanation": "'Easy' kétszótagú: végén 'y': 'y' → 'i' + 'er': 'easier'."
@@ -223,7 +240,8 @@
       "options": [
         "more beautiful",
         "beautifulest",
-        "most beautiful"
+        "most beautiful",
+        "beautifuller"
       ],
       "correct_index": 2,
       "explanation": "'Beautiful' hosszú melléknév: felsőfok 'the most beautiful'."
@@ -233,7 +251,8 @@
       "options": [
         "more cheap",
         "cheaper",
-        "cheapest"
+        "cheapest",
+        "more cheaper"
       ],
       "correct_index": 1,
       "explanation": "'Cheap' egy szótagú: középfok 'cheaper'."
@@ -243,7 +262,8 @@
       "options": [
         "more intelligent",
         "intelligenter",
-        "intelligentter"
+        "intelligentter",
+        "most intelligent"
       ],
       "correct_index": 0,
       "explanation": "'Intelligent' hosszú melléknév: 'more intelligent'."
@@ -253,7 +273,8 @@
       "options": [
         "worst",
         "more bad",
-        "badest"
+        "badest",
+        "worse"
       ],
       "correct_index": 0,
       "explanation": "Rendhagyó: bad → worse → the worst; felsőfok 'the worst'."
@@ -263,7 +284,8 @@
       "options": [
         "narrower",
         "narrow",
-        "narrowest"
+        "narrowest",
+        "more narrower"
       ],
       "correct_index": 0,
       "explanation": "'Narrow' kétszótagú: 'narrower'."
@@ -273,7 +295,8 @@
       "options": [
         "busiest",
         "more busy",
-        "busyest"
+        "busyest",
+        "busier"
       ],
       "correct_index": 0,
       "explanation": "'Busy' kétszótagú: 'y' → 'i' + 'est': 'busiest'."
@@ -283,7 +306,8 @@
       "options": [
         "more strong",
         "stronger",
-        "stronggest"
+        "stronggest",
+        "more stronger"
       ],
       "correct_index": 1,
       "explanation": "'Strong' egy szótagú: középfok 'stronger'."
@@ -293,7 +317,8 @@
       "options": [
         "more stupid",
         "stupidest",
-        "stupider"
+        "stupider",
+        "most stupidest"
       ],
       "correct_index": 1,
       "explanation": "'Stupid' kétszótagú, -est végződéssel: 'stupidest'."
@@ -303,7 +328,8 @@
       "options": [
         "more cold",
         "colder",
-        "coldest"
+        "coldest",
+        "more colder"
       ],
       "correct_index": 1,
       "explanation": "'Cold' egy szótagú: középfok 'colder'."
@@ -313,7 +339,8 @@
       "options": [
         "more interesting",
         "most interesting",
-        "interestingestest"
+        "interestingestest",
+        "interestinger"
       ],
       "correct_index": 1,
       "explanation": "'Interesting' hosszú melléknév: felsőfok 'the most interesting'."
@@ -323,7 +350,8 @@
       "options": [
         "more old",
         "older",
-        "olddest"
+        "olddest",
+        "oldest"
       ],
       "correct_index": 1,
       "explanation": "'Old' egy szótagú: középfok 'older'."
@@ -333,7 +361,8 @@
       "options": [
         "more stressful",
         "stressfuller",
-        "stressfulest"
+        "stressfulest",
+        "most stressful"
       ],
       "correct_index": 0,
       "explanation": "'Stressful' hosszú melléknév: 'more stressful'."
@@ -343,7 +372,8 @@
       "options": [
         "prettier",
         "most pretty",
-        "prettiest"
+        "prettiest",
+        "more pretty"
       ],
       "correct_index": 2,
       "explanation": "'Pretty' kétszótagú: 'y' → 'i' + 'est': 'prettiest'."
@@ -353,7 +383,8 @@
       "options": [
         "worse",
         "more bad",
-        "badder"
+        "badder",
+        "worst"
       ],
       "correct_index": 0,
       "explanation": "Rendhagyó: bad → worse; középfok 'worse'."
@@ -363,7 +394,8 @@
       "options": [
         "further",
         "farthest",
-        "more far"
+        "more far",
+        "far"
       ],
       "correct_index": 0,
       "explanation": "A 'far' rendhagyó: far → further → furthest."
@@ -373,7 +405,8 @@
       "options": [
         "more beautiful",
         "beautifulest",
-        "most beautiful"
+        "most beautiful",
+        "beautifuller"
       ],
       "correct_index": 2,
       "explanation": "'Beautiful' hosszú melléknév: felsőfok 'the most beautiful'."
@@ -383,7 +416,8 @@
       "options": [
         "more pretty",
         "prettier",
-        "prettyest"
+        "prettyest",
+        "prettiest"
       ],
       "correct_index": 1,
       "explanation": "'Pretty' kétszótagú: 'y' → 'i' + 'er': 'prettier'."
@@ -393,7 +427,8 @@
       "options": [
         "most popular",
         "more popular",
-        "popularest"
+        "popularest",
+        "popularer"
       ],
       "correct_index": 0,
       "explanation": "'Popular' hosszú melléknév: felsőfok 'the most popular'."
@@ -403,7 +438,8 @@
       "options": [
         "tidier",
         "more tidier",
-        "tidyest"
+        "tidyest",
+        "tidiest"
       ],
       "correct_index": 0,
       "explanation": "'Tidy' kétszótagú: 'y' → 'i' + 'er': 'tidier'."
@@ -413,7 +449,8 @@
       "options": [
         "more thick",
         "thicker",
-        "thickest"
+        "thickest",
+        "more thicker"
       ],
       "correct_index": 1,
       "explanation": "'Thick' egy szótagú: középfok 'thicker'."
@@ -423,7 +460,8 @@
       "options": [
         "most hard-working",
         "more hard-working",
-        "harder-working"
+        "harder-working",
+        "hard-workingest"
       ],
       "correct_index": 0,
       "explanation": "Összetett hosszú melléknév: felsőfok 'the most hard-working'."
@@ -433,7 +471,8 @@
       "options": [
         "more light",
         "lighter",
-        "lightest"
+        "lightest",
+        "more lighter"
       ],
       "correct_index": 1,
       "explanation": "'Light' egy szótagú: középfok 'lighter'."
@@ -443,7 +482,8 @@
       "options": [
         "most boring",
         "more boring",
-        "boringest"
+        "boringest",
+        "boringer"
       ],
       "correct_index": 0,
       "explanation": "'Boring' hosszú melléknév: felsőfok 'the most boring'."
@@ -453,7 +493,8 @@
       "options": [
         "hotter",
         "most hot",
-        "more hot"
+        "more hot",
+        "hottest"
       ],
       "correct_index": 0,
       "explanation": "'Hot' egy szótagú: végén 't', duplázzuk + 'er': 'hotter'."
@@ -463,7 +504,8 @@
       "options": [
         "most hot",
         "hottest",
-        "more hot"
+        "more hot",
+        "hotter"
       ],
       "correct_index": 1,
       "explanation": "'Hot' egy szótagú: felsőfok 't' duplázzuk + 'est': 'hottest'."
@@ -473,7 +515,8 @@
       "options": [
         "more smart",
         "smarter",
-        "smartest"
+        "smartest",
+        "more smarter"
       ],
       "correct_index": 1,
       "explanation": "'Smart' egy szótagú: középfok 'smarter'."
@@ -483,7 +526,8 @@
       "options": [
         "more heavy",
         "heaviest",
-        "heavyer"
+        "heavyer",
+        "most heaviest"
       ],
       "correct_index": 1,
       "explanation": "'Heavy' kétszótagú: 'y' → 'i' + 'est': 'heaviest'."
@@ -493,7 +537,8 @@
       "options": [
         "more practical",
         "practicalest",
-        "practicalier"
+        "practicalier",
+        "most practical"
       ],
       "correct_index": 0,
       "explanation": "'Practical' hosszú melléknév: 'more practical'."
@@ -503,7 +548,8 @@
       "options": [
         "sadder",
         "most sad",
-        "sader"
+        "sader",
+        "saddest"
       ],
       "correct_index": 0,
       "explanation": "'Sad' egy szótagú: végén 'd', duplázzuk + 'er': 'sadder'."
@@ -513,7 +559,8 @@
       "options": [
         "most productive",
         "more productive",
-        "productivest"
+        "productivest",
+        "productiver"
       ],
       "correct_index": 0,
       "explanation": "'Productive' hosszú melléknév: felsőfok 'the most productive'."
@@ -523,7 +570,8 @@
       "options": [
         "difficult",
         "more difficult",
-        "the most difficult"
+        "the most difficult",
+        "difficulter"
       ],
       "correct_index": 1,
       "explanation": "'Difficult' hosszú melléknév: 'more difficult' + than."
@@ -533,7 +581,8 @@
       "options": [
         "worse",
         "worst",
-        "bad"
+        "bad",
+        "baddest"
       ],
       "correct_index": 1,
       "explanation": "'Bad' rendhagyó alakban felsőfok: 'the worst'."
@@ -543,7 +592,8 @@
       "options": [
         "smaller",
         "small",
-        "the smallest"
+        "the smallest",
+        "more small"
       ],
       "correct_index": 0,
       "explanation": "Egy szótagú melléknév középfokú formája -er + than: 'smaller'."

@@ -55,7 +55,8 @@
       "options": [
         "escribir",
         "escribiendo",
-        "escribando"
+        "escribando",
+        "escribo"
       ],
       "correct_index": 1,
       "explanation": "-ir verbs take -iendo."
@@ -65,7 +66,8 @@
       "options": [
         "hablando",
         "hablar",
-        "habliendo"
+        "habliendo",
+        "habla"
       ],
       "correct_index": 0,
       "explanation": "-ar verbs take -ando."
@@ -75,7 +77,8 @@
       "options": [
         "estás",
         "eres",
-        "está"
+        "está",
+        "es"
       ],
       "correct_index": 0,
       "explanation": "This form is made with \"estar\", and \"tú\" takes \"estás\"."
@@ -85,7 +88,8 @@
       "options": [
         "durmiendo",
         "dormir",
-        "dormiendo"
+        "dormiendo",
+        "duermen"
       ],
       "correct_index": 0,
       "explanation": "\"Dormir\" changes o to u: durmiendo."
@@ -95,7 +99,8 @@
       "options": [
         "leyendo",
         "leer",
-        "leiendo"
+        "leiendo",
+        "leo"
       ],
       "correct_index": 0,
       "explanation": "Between two vowels the i becomes y: leyendo."
@@ -105,7 +110,8 @@
       "options": [
         "estamos",
         "están",
-        "somos"
+        "somos",
+        "estar"
       ],
       "correct_index": 0,
       "explanation": "\"Estar\", and \"we\" takes \"estamos\"."
@@ -115,7 +121,8 @@
       "options": [
         "mañana trabajo",
         "mañana soy trabajando",
-        "mañana estoy trabajar"
+        "mañana estoy trabajar",
+        "mañana estoy trabajo"
       ],
       "correct_index": 0,
       "explanation": "For a plan Spanish uses the plain present."
@@ -125,7 +132,8 @@
       "options": [
         "escribiendo",
         "escribiéndo",
-        "escribo"
+        "escribo",
+        "escribir"
       ],
       "correct_index": 0,
       "explanation": "\"Lo\" stands in front already, and the plain form has no accent."
@@ -135,7 +143,8 @@
       "options": [
         "prepara",
         "preparando",
-        "prepariendo"
+        "prepariendo",
+        "preparar"
       ],
       "correct_index": 1,
       "explanation": "-ar verbs take -ando."
@@ -145,7 +154,8 @@
       "options": [
         "bebando",
         "bebiendo",
-        "beber"
+        "beber",
+        "beben"
       ],
       "correct_index": 1,
       "explanation": "-er verbs take -iendo."
@@ -155,7 +165,8 @@
       "options": [
         "decir",
         "deciendo",
-        "diciendo"
+        "diciendo",
+        "dices"
       ],
       "correct_index": 2,
       "explanation": "\"Decir\" changes e to i: diciendo."
@@ -165,7 +176,8 @@
       "options": [
         "está",
         "es",
-        "hay"
+        "hay",
+        "son"
       ],
       "correct_index": 0,
       "explanation": "\"Estar\" for what is going on: está lloviendo."
@@ -175,7 +187,8 @@
       "options": [
         "sirviendo",
         "servir",
-        "serviendo"
+        "serviendo",
+        "sirve"
       ],
       "correct_index": 0,
       "explanation": "\"Servir\" changes e to i: sirviendo."
@@ -185,7 +198,8 @@
       "options": [
         "estás",
         "son",
-        "están"
+        "están",
+        "está"
       ],
       "correct_index": 2,
       "explanation": "\"Ustedes\" takes \"están\"."
@@ -195,7 +209,8 @@
       "options": [
         "jugado",
         "jugar",
-        "jugando"
+        "jugando",
+        "juega"
       ],
       "correct_index": 2,
       "explanation": "Estar + -ando."
@@ -205,7 +220,8 @@
       "options": [
         "estar",
         "son",
-        "están"
+        "están",
+        "estamos"
       ],
       "correct_index": 2,
       "explanation": "The verb is \"estar\", and they takes \"están\"."
@@ -215,7 +231,8 @@
       "options": [
         "deciendo",
         "diciendo",
-        "decir"
+        "decir",
+        "dices"
       ],
       "correct_index": 1,
       "explanation": "Decir: e becomes i, \"diciendo\"."
@@ -225,7 +242,8 @@
       "options": [
         "escuchar",
         "escuchiendo",
-        "escuchando"
+        "escuchando",
+        "escuchamos"
       ],
       "correct_index": 2,
       "explanation": "Verbs on -ar take -ando."
@@ -235,7 +253,8 @@
       "options": [
         "dormiendo",
         "durmiendo",
-        "dormir"
+        "dormir",
+        "duerme"
       ],
       "correct_index": 1,
       "explanation": "Dormir: o becomes u, \"durmiendo\"."
@@ -245,7 +264,8 @@
       "options": [
         "estoy leyendo lo",
         "estoy lo leyendo",
-        "lo estoy leyendo"
+        "lo estoy leyendo",
+        "leyendo lo estoy"
       ],
       "correct_index": 2,
       "explanation": "\"Lo\" goes in front of \"estoy\", or hangs on to \"leyendo\" in one word."

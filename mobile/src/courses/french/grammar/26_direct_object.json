@@ -77,7 +77,8 @@
       "options": [
         "lui",
         "le",
-        "la"
+        "la",
+        "les"
       ],
       "correct_index": 1,
       "explanation": "Paul is \"him\": le."
@@ -87,7 +88,8 @@
       "options": [
         "lui",
         "le",
-        "la"
+        "la",
+        "les"
       ],
       "correct_index": 2,
       "explanation": "Marie is \"her\": la."
@@ -97,7 +99,8 @@
       "options": [
         "la",
         "leur",
-        "les"
+        "les",
+        "le"
       ],
       "correct_index": 2,
       "explanation": "Several apples: les."
@@ -107,7 +110,8 @@
       "options": [
         "le",
         "lui",
-        "l'"
+        "l'",
+        "la"
       ],
       "correct_index": 2,
       "explanation": "Before a vowel: l'."
@@ -117,7 +121,8 @@
       "options": [
         "toi",
         "te",
-        "t'"
+        "t'",
+        "tu"
       ],
       "correct_index": 2,
       "explanation": "Before a vowel \"te\" becomes \"t'\"."
@@ -127,7 +132,8 @@
       "options": [
         "me",
         "moi",
-        "m'"
+        "m'",
+        "je"
       ],
       "correct_index": 2,
       "explanation": "Before a vowel \"me\" becomes \"m'\"."
@@ -137,7 +143,8 @@
       "options": [
         "Je le ne connais pas",
         "Je ne connais le pas",
-        "Je ne le connais pas"
+        "Je ne le connais pas",
+        "Je ne connais pas le"
       ],
       "correct_index": 2,
       "explanation": "\"Le\" stands right before the verb."
@@ -147,7 +154,8 @@
       "options": [
         "Je vais l'acheter",
         "Je vais acheter la",
-        "Je la vais acheter"
+        "Je la vais acheter",
+        "Je vais la acheter"
       ],
       "correct_index": 0,
       "explanation": "It stands before the verb it belongs to: l'acheter."
@@ -157,7 +165,8 @@
       "options": [
         "nous",
         "on",
-        "vous"
+        "vous",
+        "notre"
       ],
       "correct_index": 0,
       "explanation": "\"Us\" is \"nous\"."
@@ -167,7 +176,8 @@
       "options": [
         "la",
         "les",
-        "leur"
+        "leur",
+        "l'"
       ],
       "correct_index": 1,
       "explanation": "\"Clés\" is plural: les."
@@ -177,7 +187,8 @@
       "options": [
         "le",
         "l'",
-        "les"
+        "les",
+        "lui"
       ],
       "correct_index": 1,
       "explanation": "In front of \"ai\" it is \"l'\"."
@@ -187,7 +198,8 @@
       "options": [
         "vus",
         "vue",
-        "vu"
+        "vu",
+        "voir"
       ],
       "correct_index": 1,
       "explanation": "The participle agrees with \"Marie\": vue."
@@ -197,7 +209,8 @@
       "options": [
         "acheté",
         "achetées",
-        "achetés"
+        "achetés",
+        "achetée"
       ],
       "correct_index": 1,
       "explanation": "It agrees with \"fleurs\", feminine plural: achetées."
@@ -207,7 +220,8 @@
       "options": [
         "vous",
         "te",
-        "le"
+        "le",
+        "votre"
       ],
       "correct_index": 0,
       "explanation": "The polite \"you\" is \"vous\"."
@@ -217,7 +231,8 @@
       "options": [
         "l'",
         "le",
-        "la"
+        "la",
+        "lui"
       ],
       "correct_index": 1,
       "explanation": "\"Journal\" is masculine: le."
@@ -227,7 +242,8 @@
       "options": [
         "le",
         "l'",
-        "la"
+        "la",
+        "lui"
       ],
       "correct_index": 1,
       "explanation": "Before a vowel \"la\" becomes \"l'\"."
@@ -237,7 +253,8 @@
       "options": [
         "l'",
         "leur",
-        "les"
+        "les",
+        "lui"
       ],
       "correct_index": 2,
       "explanation": "You call them: les."
@@ -247,7 +264,8 @@
       "options": [
         "le",
         "la",
-        "les"
+        "les",
+        "l'"
       ],
       "correct_index": 1,
       "explanation": "\"Voiture\" is feminine: la."
@@ -257,7 +275,8 @@
       "options": [
         "moi",
         "me",
-        "m'"
+        "m'",
+        "je"
       ],
       "correct_index": 0,
       "explanation": "In a command \"me\" goes behind and becomes \"moi\"."
@@ -267,7 +286,8 @@
       "options": [
         "le",
         "l'",
-        "lui"
+        "lui",
+        "la"
       ],
       "correct_index": 1,
       "explanation": "Before a vowel \"le\" becomes \"l'\"."

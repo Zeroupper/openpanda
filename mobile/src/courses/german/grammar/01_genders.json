@@ -83,7 +83,8 @@
       "options": [
         "Das",
         "Die",
-        "Der"
+        "Der",
+        "Den"
       ],
       "correct_index": 2,
       "explanation": "\"Tisch\" is masculine: der Tisch."
@@ -93,7 +94,8 @@
       "options": [
         "Die",
         "Der",
-        "Das"
+        "Das",
+        "Den"
       ],
       "correct_index": 0,
       "explanation": "Most nouns in -e are feminine: die Lampe."
@@ -103,7 +105,8 @@
       "options": [
         "Der",
         "Das",
-        "Die"
+        "Die",
+        "Dem"
       ],
       "correct_index": 1,
       "explanation": "\"Buch\" is neuter: das Buch."
@@ -113,7 +116,8 @@
       "options": [
         "Das",
         "Der",
-        "Die"
+        "Die",
+        "Dem"
       ],
       "correct_index": 0,
       "explanation": "\"Kind\" is neuter: das Kind."
@@ -123,7 +127,8 @@
       "options": [
         "Die",
         "Das",
-        "Der"
+        "Der",
+        "Dem"
       ],
       "correct_index": 1,
       "explanation": "Nouns in -chen are neuter: das Mädchen."
@@ -133,7 +138,8 @@
       "options": [
         "Die",
         "Der",
-        "Das"
+        "Das",
+        "Den"
       ],
       "correct_index": 1,
       "explanation": "Men are \"der\": der Mann."
@@ -143,7 +149,8 @@
       "options": [
         "Das",
         "Der",
-        "Die"
+        "Die",
+        "Den"
       ],
       "correct_index": 2,
       "explanation": "Nouns in -ung are feminine: die Wohnung."
@@ -153,7 +160,8 @@
       "options": [
         "Das",
         "Die",
-        "Der"
+        "Der",
+        "Den"
       ],
       "correct_index": 2,
       "explanation": "Days are masculine: der Montag."
@@ -163,7 +171,8 @@
       "options": [
         "Die",
         "Das",
-        "Der"
+        "Der",
+        "Den"
       ],
       "correct_index": 0,
       "explanation": "Nouns in -in are women: die Lehrerin."
@@ -173,7 +182,8 @@
       "options": [
         "Die",
         "Der",
-        "Das"
+        "Das",
+        "Dem"
       ],
       "correct_index": 2,
       "explanation": "Nouns in -chen are neuter: das Brötchen."
@@ -183,7 +193,8 @@
       "options": [
         "Die",
         "Das",
-        "Der"
+        "Der",
+        "Den"
       ],
       "correct_index": 0,
       "explanation": "Most nouns in -e are feminine: die Schule."
@@ -193,7 +204,8 @@
       "options": [
         "Die",
         "Der",
-        "Das"
+        "Das",
+        "Den"
       ],
       "correct_index": 1,
       "explanation": "Seasons are masculine: der Sommer."
@@ -203,7 +215,8 @@
       "options": [
         "Das",
         "Die",
-        "Der"
+        "Der",
+        "Dem"
       ],
       "correct_index": 0,
       "explanation": "\"Haus\" is neuter: das Haus."
@@ -213,7 +226,8 @@
       "options": [
         "Der",
         "Die",
-        "Das"
+        "Das",
+        "Den"
       ],
       "correct_index": 0,
       "explanation": "\"Hund\" is masculine: der Hund."
@@ -223,7 +237,8 @@
       "options": [
         "Die",
         "Das",
-        "Der"
+        "Der",
+        "Dem"
       ],
       "correct_index": 1,
       "explanation": "\"Auto\" is neuter: das Auto."
@@ -233,7 +248,8 @@
       "options": [
         "Die",
         "Das",
-        "Der"
+        "Der",
+        "Den"
       ],
       "correct_index": 0,
       "explanation": "Nouns in -ung are feminine: die Zeitung."
@@ -243,7 +259,8 @@
       "options": [
         "Die",
         "Der",
-        "Das"
+        "Das",
+        "Den"
       ],
       "correct_index": 0,
       "explanation": "The last part decides: die Tür, so die Haustür."
@@ -253,7 +270,8 @@
       "options": [
         "Das",
         "Die",
-        "Der"
+        "Der",
+        "Dem"
       ],
       "correct_index": 0,
       "explanation": "The last part decides: das Haus, so das Krankenhaus."
@@ -263,7 +281,8 @@
       "options": [
         "Das",
         "Der",
-        "Die"
+        "Die",
+        "Den"
       ],
       "correct_index": 1,
       "explanation": "\"Kaffee\" is masculine: der Kaffee."
@@ -273,7 +292,8 @@
       "options": [
         "Das",
         "Der",
-        "Die"
+        "Die",
+        "Den"
       ],
       "correct_index": 2,
       "explanation": "Nouns in -ion are feminine: die Information."
@@ -283,7 +303,8 @@
       "options": [
         "Der",
         "Das",
-        "Die"
+        "Die",
+        "Dem"
       ],
       "correct_index": 1,
       "explanation": "\"Wasser\" is neuter: das Wasser."

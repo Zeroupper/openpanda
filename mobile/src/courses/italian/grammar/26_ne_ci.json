@@ -69,7 +69,8 @@
       "options": [
         "ne",
         "ci",
-        "lo"
+        "lo",
+        "la"
       ],
       "correct_index": 1,
       "explanation": "A place with \"a\": ci."
@@ -79,7 +80,8 @@
       "options": [
         "Li",
         "Ci",
-        "Ne"
+        "Ne",
+        "Le"
       ],
       "correct_index": 2,
       "explanation": "With a number: ne ho tre."
@@ -89,7 +91,8 @@
       "options": [
         "la",
         "ci",
-        "ne"
+        "ne",
+        "lo"
       ],
       "correct_index": 1,
       "explanation": "A place with \"a\": ci."
@@ -99,7 +102,8 @@
       "options": [
         "Le",
         "Ci",
-        "Ne"
+        "Ne",
+        "La"
       ],
       "correct_index": 2,
       "explanation": "With a number: ne compro sei."
@@ -109,7 +113,8 @@
       "options": [
         "ci",
         "ne",
-        "li"
+        "li",
+        "la"
       ],
       "correct_index": 1,
       "explanation": "\"Avere bisogno di\": ne."
@@ -119,7 +124,8 @@
       "options": [
         "ne",
         "ci",
-        "la"
+        "la",
+        "lo"
       ],
       "correct_index": 0,
       "explanation": "\"Parlare di\": ne."
@@ -129,7 +135,8 @@
       "options": [
         "ci",
         "ne",
-        "lo"
+        "lo",
+        "la"
       ],
       "correct_index": 0,
       "explanation": "\"Pensare a\": ci."
@@ -139,7 +146,8 @@
       "options": [
         "Ne",
         "Si",
-        "Ci"
+        "Ci",
+        "Lo"
       ],
       "correct_index": 2,
       "explanation": "\"It takes\" is \"ci vuole\"."
@@ -149,7 +157,8 @@
       "options": [
         "vogliono",
         "volere",
-        "vuole"
+        "vuole",
+        "voglio"
       ],
       "correct_index": 0,
       "explanation": "Three hours is plural: ci vogliono."
@@ -159,7 +168,8 @@
       "options": [
         "Lo",
         "Ci",
-        "Ne"
+        "Ne",
+        "Li"
       ],
       "correct_index": 2,
       "explanation": "With an amount: ne voglio un chilo."
@@ -169,7 +179,8 @@
       "options": [
         "ci",
         "ne",
-        "la"
+        "la",
+        "lo"
       ],
       "correct_index": 0,
       "explanation": "A place with \"a\": ci."
@@ -179,7 +190,8 @@
       "options": [
         "ne",
         "la",
-        "ci"
+        "ci",
+        "lo"
       ],
       "correct_index": 1,
       "explanation": "All of it, not a part: la mangio tutta."
@@ -189,7 +201,8 @@
       "options": [
         "ne",
         "ci",
-        "la"
+        "la",
+        "lo"
       ],
       "correct_index": 0,
       "explanation": "A slice of it: ne."
@@ -199,7 +212,8 @@
       "options": [
         "ne",
         "ci",
-        "li"
+        "li",
+        "lo"
       ],
       "correct_index": 1,
       "explanation": "\"Credere a\": ci."
@@ -209,7 +223,8 @@
       "options": [
         "ne",
         "gli",
-        "ci"
+        "ci",
+        "la"
       ],
       "correct_index": 0,
       "explanation": "\"None of them\": non ne ho."
@@ -219,7 +234,8 @@
       "options": [
         "vuole",
         "vogliono",
-        "vogliamo"
+        "vogliamo",
+        "vuoi"
       ],
       "correct_index": 1,
       "explanation": "Four eggs are plural: ci vogliono."
@@ -229,7 +245,8 @@
       "options": [
         "ne",
         "ci",
-        "la"
+        "la",
+        "lo"
       ],
       "correct_index": 0,
       "explanation": "\"Avere voglia di\": ne."
@@ -239,7 +256,8 @@
       "options": [
         "Lo",
         "Ne",
-        "Ci"
+        "Ci",
+        "Li"
       ],
       "correct_index": 2,
       "explanation": "\"I'll take care of it\" is \"ci penso io\"."
@@ -249,7 +267,8 @@
       "options": [
         "ci",
         "ne",
-        "la"
+        "la",
+        "lo"
       ],
       "correct_index": 0,
       "explanation": "A place with \"a\": ci."
@@ -259,7 +278,8 @@
       "options": [
         "Ne",
         "Li",
-        "Ci"
+        "Ci",
+        "Gli"
       ],
       "correct_index": 0,
       "explanation": "With a number: ne ho trenta."
@@ -269,7 +289,8 @@
       "options": [
         "ne",
         "lo",
-        "ci"
+        "ci",
+        "la"
       ],
       "correct_index": 0,
       "explanation": "\"What do you think of it?\" is \"che cosa ne pensi?\"."

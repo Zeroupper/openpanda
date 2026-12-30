@@ -53,7 +53,8 @@
       "options": [
         "klipper",
         "klippe",
-        "klippet"
+        "klippet",
+        "klippede"
       ],
       "correct_index": 2,
       "explanation": "Somebody does it for you: \"have\" plus the finished form."
@@ -63,7 +64,8 @@
       "options": [
         "repareret",
         "reparerede",
-        "reparere"
+        "reparere",
+        "reparerer"
       ],
       "correct_index": 0,
       "explanation": "\"Få\" plus the form after \"har\"."
@@ -73,7 +75,8 @@
       "options": [
         "til at",
         "for at",
-        "at"
+        "at",
+        "og"
       ],
       "correct_index": 0,
       "explanation": "To make somebody do it is \"få nogen til at\"."
@@ -83,7 +86,8 @@
       "options": [
         "lave",
         "lavet",
-        "lavede"
+        "lavede",
+        "laver"
       ],
       "correct_index": 1,
       "explanation": "\"Få\" plus the form after \"har\"."
@@ -93,7 +97,8 @@
       "options": [
         "gør",
         "gjort",
-        "at gøre"
+        "at gøre",
+        "gøre"
       ],
       "correct_index": 2,
       "explanation": "After \"til\" comes \"at\" plus the plain verb."
@@ -103,7 +108,8 @@
       "options": [
         "at prøve",
         "prøver",
-        "prøve"
+        "prøve",
+        "prøvede"
       ],
       "correct_index": 2,
       "explanation": "\"Lade\" takes the plain verb, without \"at\"."
@@ -113,7 +119,8 @@
       "options": [
         "overtalt",
         "overtale",
-        "overtaler"
+        "overtaler",
+        "at overtale"
       ],
       "correct_index": 1,
       "explanation": "\"Lade sig\" takes the plain verb."
@@ -123,7 +130,8 @@
       "options": [
         "nødt",
         "nød",
-        "nødvendig"
+        "nødvendig",
+        "nødig"
       ],
       "correct_index": 0,
       "explanation": "The phrase is \"nødt til at\". \"Nødvendig\" is necessary."
@@ -133,7 +141,8 @@
       "options": [
         "at",
         "til at",
-        "for at"
+        "for at",
+        "for"
       ],
       "correct_index": 1,
       "explanation": "The phrase is \"nødt til at\"."
@@ -143,7 +152,8 @@
       "options": [
         "Jeg fik klippet mit hår",
         "Jeg fik mit hår at klippe",
-        "Jeg fik klippe mit hår"
+        "Jeg fik klippe mit hår",
+        "Jeg fik klipper mit hår"
       ],
       "correct_index": 0,
       "explanation": "\"Få\" plus the form after \"har\"."
@@ -153,7 +163,8 @@
       "options": [
         "Hun fik mig til at grine",
         "Hun fik mig grine",
-        "Hun lavede mig grine"
+        "Hun lavede mig grine",
+        "Hun fik mig til grine"
       ],
       "correct_index": 0,
       "explanation": "\"Make somebody do\" is \"få nogen til at\"."
@@ -163,7 +174,8 @@
       "options": [
         "stået",
         "står",
-        "stå"
+        "stå",
+        "stod"
       ],
       "correct_index": 2,
       "explanation": "\"Lade\" takes the plain verb."
@@ -173,7 +185,8 @@
       "options": [
         "malet",
         "maler",
-        "male"
+        "male",
+        "malede"
       ],
       "correct_index": 0,
       "explanation": "Somebody does it for you: \"have\" plus the finished form."
@@ -183,7 +196,8 @@
       "options": [
         "skrev",
         "skrive",
-        "skrevet"
+        "skrevet",
+        "skriver"
       ],
       "correct_index": 2,
       "explanation": "\"Få\" plus the form after \"har\"."
@@ -193,7 +207,8 @@
       "options": [
         "på",
         "for",
-        "til"
+        "til",
+        "med"
       ],
       "correct_index": 2,
       "explanation": "The phrase is \"få nogen til at\"."
@@ -203,7 +218,8 @@
       "options": [
         "bygget",
         "bygge",
-        "bygger"
+        "bygger",
+        "byggede"
       ],
       "correct_index": 1,
       "explanation": "\"Lade\" takes the plain verb, also when others do the work."
@@ -213,7 +229,8 @@
       "options": [
         "bestilt",
         "bestiller",
-        "bestille"
+        "bestille",
+        "bestilte"
       ],
       "correct_index": 0,
       "explanation": "\"Få\" plus the form after \"har\"."
@@ -223,7 +240,8 @@
       "options": [
         "gå",
         "at gå",
-        "går"
+        "går",
+        "gik"
       ],
       "correct_index": 0,
       "explanation": "\"Lade\" takes the plain verb, without \"at\"."
@@ -233,7 +251,8 @@
       "options": [
         "gjort",
         "gøre",
-        "gør"
+        "gør",
+        "at gøre"
       ],
       "correct_index": 1,
       "explanation": "\"Lade sig\" takes the plain verb."
@@ -243,7 +262,8 @@
       "options": [
         "stjålet",
         "stjal",
-        "stjæle"
+        "stjæle",
+        "stjæler"
       ],
       "correct_index": 0,
       "explanation": "\"Få\" plus the form after \"har\", also for bad luck."
@@ -253,7 +273,8 @@
       "options": [
         "til at",
         "og",
-        "at"
+        "at",
+        "for at"
       ],
       "correct_index": 0,
       "explanation": "To make it work is \"få det til at virke\"."

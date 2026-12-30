@@ -41,7 +41,8 @@
       "options": [
         "will have lain",
         "will be lying",
-        "lie"
+        "lie",
+        "will lying"
       ],
       "correct_index": 1,
       "explanation": "Egy jövőbeli pillanatban éppen zajlik: 'will be' + -ing."
@@ -51,7 +52,8 @@
       "options": [
         "will have finished",
         "finish",
-        "will be finishing"
+        "will be finishing",
+        "will have finish"
       ],
       "correct_index": 0,
       "explanation": "'by Friday' = péntekre kész lesz: 'will have' + harmadik alak."
@@ -61,7 +63,8 @@
       "options": [
         "will have had",
         "will be having",
-        "have had"
+        "have had",
+        "will having"
       ],
       "correct_index": 1,
       "explanation": "Nyolckor éppen vacsorázunk: 'will be' + -ing."
@@ -69,9 +72,10 @@
     {
       "prompt": "By 2050 the climate ___ a lot.",
       "options": [
-        "will be changing",
+        "will changing",
         "will have changed",
-        "changes"
+        "changes",
+        "will have change"
       ],
       "correct_index": 1,
       "explanation": "'by 2050' = addigra megtörtént."
@@ -81,7 +85,8 @@
       "options": [
         "will have",
         "will have been",
-        "are being"
+        "are being",
+        "will been"
       ],
       "correct_index": 1,
       "explanation": "Addigra húsz éve tart: 'will have been'."
@@ -91,7 +96,8 @@
       "options": [
         "will have been working",
         "am working",
-        "will be working"
+        "will be working",
+        "will have working"
       ],
       "correct_index": 0,
       "explanation": "Időtartam egy jövőbeli pontig: 'will have been' + -ing."
@@ -101,7 +107,8 @@
       "options": [
         "will been flying",
         "will have flown",
-        "will be flying"
+        "will be flying",
+        "will flying"
       ],
       "correct_index": 2,
       "explanation": "Éjfélkor éppen zajlik: 'will be' + -ing."
@@ -111,7 +118,8 @@
       "options": [
         "close",
         "closed",
-        "closing"
+        "closing",
+        "closes"
       ],
       "correct_index": 1,
       "explanation": "A 'will have' után harmadik alak áll."
@@ -121,7 +129,8 @@
       "options": [
         "will have got",
         "will get",
-        "get"
+        "get",
+        "getting"
       ],
       "correct_index": 2,
       "explanation": "A 'by the time' után jelen idő áll, nem 'will'."
@@ -131,7 +140,8 @@
       "options": [
         "will be waking up",
         "will have woken up",
-        "wakes up"
+        "wakes up",
+        "will have wake up"
       ],
       "correct_index": 1,
       "explanation": "Addigra már felébredt, ezért hívható."
@@ -141,7 +151,8 @@
       "options": [
         "have used",
         "be using",
-        "using"
+        "using",
+        "be use"
       ],
       "correct_index": 1,
       "explanation": "Udvarias kérdés a tervekről: 'will you be' + -ing."
@@ -151,7 +162,8 @@
       "options": [
         "receiving",
         "receive",
-        "received"
+        "received",
+        "receives"
       ],
       "correct_index": 2,
       "explanation": "A 'won't have' után harmadik alak áll."
@@ -161,7 +173,8 @@
       "options": [
         "will be travelling",
         "travel",
-        "will have travelled"
+        "will have travelled",
+        "will be travel"
       ],
       "correct_index": 0,
       "explanation": "Abban a pillanatban éppen zajlik."
@@ -171,7 +184,8 @@
       "options": [
         "Have you will finished",
         "Will have you finished",
-        "Will you have finished"
+        "Will you have finished",
+        "Will you have finish"
       ],
       "correct_index": 2,
       "explanation": "Kérdésben csak a 'will' kerül az alany elé."
@@ -181,7 +195,8 @@
       "options": [
         "will have graduated",
         "has graduated",
-        "will have been graduating"
+        "will have been graduating",
+        "will have graduate"
       ],
       "correct_index": 0,
       "explanation": "Egyszeri, addigra kész esemény, nincs -ing."
@@ -191,7 +206,8 @@
       "options": [
         "will be sleeping",
         "will sleeping",
-        "will have slept"
+        "will have slept",
+        "will be sleep"
       ],
       "correct_index": 0,
       "explanation": "Tízkor éppen aludni fogok."
@@ -201,7 +217,8 @@
       "options": [
         "have built",
         "will be build",
-        "will have built"
+        "will have built",
+        "will have build"
       ],
       "correct_index": 2,
       "explanation": "'by next year' = addigra kész."
@@ -211,7 +228,8 @@
       "options": [
         "I will have finished by five",
         "I will have finished until five",
-        "I will be finishing until five"
+        "I will be finishing until five",
+        "I will have finish by five"
       ],
       "correct_index": 0,
       "explanation": "A határidő 'by'; az 'until' azt jelentené, hogy addig tart."
@@ -221,7 +239,8 @@
       "options": [
         "will be driving",
         "will have been driving",
-        "am driving"
+        "am driving",
+        "will have driving"
       ],
       "correct_index": 1,
       "explanation": "Mennyi ideje tart addigra: 'will have been' + -ing."
@@ -231,7 +250,8 @@
       "options": [
         "will have worn",
         "will be wearing",
-        "will wearing"
+        "will wearing",
+        "will be wear"
       ],
       "correct_index": 1,
       "explanation": "Abban a pillanatban éppen rajtam lesz."

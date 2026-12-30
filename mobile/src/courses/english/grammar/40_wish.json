@@ -45,7 +45,8 @@
       "options": [
         "have",
         "had",
-        "would have"
+        "would have",
+        "will have"
       ],
       "correct_index": 1,
       "explanation": "Mostani kívánság: egyszerű múlt."
@@ -55,7 +56,8 @@
       "options": [
         "would speak",
         "spoke",
-        "had spoken"
+        "had spoken",
+        "have spoken"
       ],
       "correct_index": 2,
       "explanation": "Múltra vonatkozó kívánság: 'had' + harmadik alak."
@@ -65,7 +67,8 @@
       "options": [
         "would stop",
         "stops",
-        "will stop"
+        "will stop",
+        "stop"
       ],
       "correct_index": 0,
       "explanation": "Bosszantó helyzet, változást várunk: 'would'."
@@ -75,7 +78,8 @@
       "options": [
         "can",
         "could",
-        "would"
+        "would",
+        "will"
       ],
       "correct_index": 1,
       "explanation": "Magunkról, képesség: 'could'."
@@ -85,7 +89,8 @@
       "options": [
         "would be",
         "am",
-        "were"
+        "were",
+        "will be"
       ],
       "correct_index": 2,
       "explanation": "Mostani kívánság: múlt idő, 'would be' nem jó állapotra."
@@ -95,7 +100,8 @@
       "options": [
         "would leave",
         "left",
-        "had left"
+        "had left",
+        "have left"
       ],
       "correct_index": 2,
       "explanation": "Már elkéstünk: 'had' + harmadik alak."
@@ -105,7 +111,8 @@
       "options": [
         "lives",
         "lived",
-        "will live"
+        "will live",
+        "live"
       ],
       "correct_index": 1,
       "explanation": "Mostani kívánság: egyszerű múlt."
@@ -115,7 +122,8 @@
       "options": [
         "will stop",
         "stop",
-        "would stop"
+        "would stop",
+        "stopping"
       ],
       "correct_index": 2,
       "explanation": "Mások viselkedése: 'would'."
@@ -125,7 +133,8 @@
       "options": [
         "hadn't bought",
         "wouldn't buy",
-        "didn't buy"
+        "didn't buy",
+        "hasn't bought"
       ],
       "correct_index": 0,
       "explanation": "Múltbeli hiba: 'hadn't' + harmadik alak."
@@ -135,7 +144,8 @@
       "options": [
         "know",
         "knew",
-        "would know"
+        "would know",
+        "will know"
       ],
       "correct_index": 1,
       "explanation": "Mostani kívánság: egyszerű múlt."
@@ -145,7 +155,8 @@
       "options": [
         "would be",
         "are",
-        "were"
+        "were",
+        "will be"
       ],
       "correct_index": 2,
       "explanation": "Mostani állapot: múlt idő."
@@ -155,7 +166,8 @@
       "options": [
         "were",
         "will be",
-        "are"
+        "are",
+        "be"
       ],
       "correct_index": 0,
       "explanation": "Mostani kívánság: múlt idő."
@@ -165,7 +177,8 @@
       "options": [
         "didn't",
         "won't",
-        "don't"
+        "don't",
+        "haven't"
       ],
       "correct_index": 0,
       "explanation": "Mostani kívánság: egyszerű múlt."
@@ -175,7 +188,8 @@
       "options": [
         "told",
         "had told",
-        "would tell"
+        "would tell",
+        "have told"
       ],
       "correct_index": 1,
       "explanation": "'last week' múltbeli: 'had' + harmadik alak."
@@ -185,7 +199,8 @@
       "options": [
         "calls",
         "will call",
-        "would call"
+        "would call",
+        "call"
       ],
       "correct_index": 2,
       "explanation": "Mástól várunk valamit: 'would'."
@@ -195,7 +210,8 @@
       "options": [
         "didn't eat",
         "hadn't eaten",
-        "wouldn't eat"
+        "wouldn't eat",
+        "haven't eaten"
       ],
       "correct_index": 1,
       "explanation": "Már megtörtént: 'hadn't' + harmadik alak."
@@ -205,7 +221,8 @@
       "options": [
         "hope",
         "wish",
-        "want"
+        "want",
+        "like"
       ],
       "correct_index": 1,
       "explanation": "Jókívánság két tárggyal: 'wish you a ...'."
@@ -215,7 +232,8 @@
       "options": [
         "want",
         "wish",
-        "hope"
+        "hope",
+        "wait"
       ],
       "correct_index": 2,
       "explanation": "Valós, lehetséges jövő: 'hope'. A 'wish' után nem állhat 'feel'."
@@ -225,7 +243,8 @@
       "options": [
         "I wish you are here",
         "I wish you were here",
-        "I wish you will be here"
+        "I wish you will be here",
+        "I wish you would be here"
       ],
       "correct_index": 1,
       "explanation": "Mostani kívánság: múlt idő."
@@ -235,7 +254,8 @@
       "options": [
         "I wish I hadn't said it",
         "I wish I wouldn't say it",
-        "I wish I didn't say it"
+        "I wish I didn't say it",
+        "I wish I haven't said it"
       ],
       "correct_index": 0,
       "explanation": "Múltra vonatkozó kívánság: 'hadn't' + harmadik alak."

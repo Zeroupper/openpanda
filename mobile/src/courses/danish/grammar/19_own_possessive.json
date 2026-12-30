@@ -57,7 +57,8 @@
       "options": [
         "hans",
         "sin",
-        "sit"
+        "sit",
+        "ham"
       ],
       "correct_index": 1,
       "explanation": "His own car: sin."
@@ -67,7 +68,8 @@
       "options": [
         "sit",
         "hendes",
-        "sin"
+        "sin",
+        "sine"
       ],
       "correct_index": 2,
       "explanation": "Her own mother: sin."
@@ -77,7 +79,8 @@
       "options": [
         "hans",
         "sit",
-        "sin"
+        "sin",
+        "sine"
       ],
       "correct_index": 1,
       "explanation": "\"Et hus\" takes \"sit\"."
@@ -87,7 +90,8 @@
       "options": [
         "sine",
         "sin",
-        "hendes"
+        "hendes",
+        "sit"
       ],
       "correct_index": 0,
       "explanation": "Several take \"sine\"."
@@ -97,7 +101,8 @@
       "options": [
         "Sine",
         "Hans",
-        "Sin"
+        "Sin",
+        "Sit"
       ],
       "correct_index": 1,
       "explanation": "In the subject itself you can't use \"sin\"."
@@ -107,7 +112,8 @@
       "options": [
         "sine",
         "sin",
-        "deres"
+        "deres",
+        "sit"
       ],
       "correct_index": 2,
       "explanation": "With \"de\" it is always \"deres\"."
@@ -117,7 +123,8 @@
       "options": [
         "sit",
         "sin",
-        "hans"
+        "hans",
+        "sine"
       ],
       "correct_index": 2,
       "explanation": "The subject of \"tog\" is Ole, so Lars's bike is \"hans\"."
@@ -127,7 +134,8 @@
       "options": [
         "sin",
         "hendes",
-        "sit"
+        "sit",
+        "sine"
       ],
       "correct_index": 0,
       "explanation": "Her own bag: sin."
@@ -137,7 +145,8 @@
       "options": [
         "sit",
         "sin",
-        "hans"
+        "hans",
+        "sine"
       ],
       "correct_index": 0,
       "explanation": "\"Et arbejde\" takes \"sit\"."
@@ -147,7 +156,8 @@
       "options": [
         "sit",
         "mit",
-        "hans"
+        "hans",
+        "min"
       ],
       "correct_index": 1,
       "explanation": "\"Sin\" is only for he, she and it."
@@ -157,7 +167,8 @@
       "options": [
         "sin",
         "hans",
-        "sine"
+        "sine",
+        "sit"
       ],
       "correct_index": 1,
       "explanation": "It is part of the subject, so \"hans\"."
@@ -167,7 +178,8 @@
       "options": [
         "sine",
         "sin",
-        "hendes"
+        "hendes",
+        "sit"
       ],
       "correct_index": 0,
       "explanation": "Several take \"sine\"."
@@ -177,7 +189,8 @@
       "options": [
         "dens",
         "sit",
-        "sin"
+        "sin",
+        "sine"
       ],
       "correct_index": 2,
       "explanation": "\"En bold\" takes \"sin\"."
@@ -187,7 +200,8 @@
       "options": [
         "deres",
         "sine",
-        "vores"
+        "vores",
+        "os"
       ],
       "correct_index": 2,
       "explanation": "\"Sin\" is only for he, she and it."
@@ -197,7 +211,8 @@
       "options": [
         "sit",
         "hans",
-        "sin"
+        "sin",
+        "sine"
       ],
       "correct_index": 1,
       "explanation": "The sister is Bo's, not the subject's: hans."
@@ -207,7 +222,8 @@
       "options": [
         "sine",
         "hans",
-        "sin"
+        "sin",
+        "sit"
       ],
       "correct_index": 2,
       "explanation": "His own hat: sin."
@@ -217,7 +233,8 @@
       "options": [
         "sine",
         "sin",
-        "hendes"
+        "hendes",
+        "sit"
       ],
       "correct_index": 0,
       "explanation": "Her own, and several keys: \"sine\"."
@@ -227,7 +244,8 @@
       "options": [
         "Sin",
         "Hans",
-        "Sit"
+        "Sit",
+        "Sine"
       ],
       "correct_index": 1,
       "explanation": "\"Sin\" can't be used here: the son is the one who is five, and Ole belongs to the sentence before."
@@ -237,7 +255,8 @@
       "options": [
         "hendes",
         "sine",
-        "sin"
+        "sin",
+        "sit"
       ],
       "correct_index": 0,
       "explanation": "Eva's husband, not his own: \"hendes\"."
@@ -247,7 +266,8 @@
       "options": [
         "sine",
         "vores",
-        "sit"
+        "sit",
+        "sin"
       ],
       "correct_index": 1,
       "explanation": "With \"vi\" it is \"vores\". \"Sin\" goes with \"han\", \"hun\" and \"den\"."

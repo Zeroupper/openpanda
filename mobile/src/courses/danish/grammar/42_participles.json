@@ -49,7 +49,8 @@
       "options": [
         "stjæle",
         "stjålne",
-        "stjålet"
+        "stjålet",
+        "stjæler"
       ],
       "correct_index": 2,
       "explanation": "One car with \"en\": the form after \"har\"."
@@ -59,7 +60,8 @@
       "options": [
         "stjålne",
         "stjæler",
-        "stjålet"
+        "stjålet",
+        "stjæle"
       ],
       "correct_index": 0,
       "explanation": "After \"den\" the irregular -et becomes -ne."
@@ -69,7 +71,8 @@
       "options": [
         "skrive",
         "skrevet",
-        "skrevne"
+        "skrevne",
+        "skriver"
       ],
       "correct_index": 2,
       "explanation": "With several, \"skrevet\" becomes \"skrevne\"."
@@ -79,7 +82,8 @@
       "options": [
         "smilet",
         "smilede",
-        "smilende"
+        "smilende",
+        "smile"
       ],
       "correct_index": 2,
       "explanation": "\"-ing\" is -ende."
@@ -89,7 +93,8 @@
       "options": [
         "legende",
         "leget",
-        "legede"
+        "legede",
+        "leger"
       ],
       "correct_index": 0,
       "explanation": "\"-ing\" is -ende, and it never changes."
@@ -99,7 +104,8 @@
       "options": [
         "lukkede",
         "lukkende",
-        "lukket"
+        "lukket",
+        "lukke"
       ],
       "correct_index": 0,
       "explanation": "After \"det\" the regular -et becomes -ede."
@@ -109,7 +115,8 @@
       "options": [
         "lukkede",
         "lukket",
-        "lukke"
+        "lukke",
+        "lukker"
       ],
       "correct_index": 1,
       "explanation": "One window with \"et\": the form after \"har\"."
@@ -119,7 +126,8 @@
       "options": [
         "kendte",
         "kendende",
-        "kendt"
+        "kendt",
+        "kender"
       ],
       "correct_index": 0,
       "explanation": "After \"den\" -t becomes -te."
@@ -129,7 +137,8 @@
       "options": [
         "kendt",
         "kender",
-        "kendte"
+        "kendte",
+        "kendende"
       ],
       "correct_index": 0,
       "explanation": "One with \"en\": the form after \"har\"."
@@ -139,7 +148,8 @@
       "options": [
         "malede",
         "malende",
-        "malet"
+        "malet",
+        "male"
       ],
       "correct_index": 0,
       "explanation": "After \"den\" the regular -et becomes -ede."
@@ -149,7 +159,8 @@
       "options": [
         "kogte",
         "kogt",
-        "kogende"
+        "kogende",
+        "koge"
       ],
       "correct_index": 2,
       "explanation": "\"-ing\" is -ende. \"Kogte\" is boiled."
@@ -159,7 +170,8 @@
       "options": [
         "kogt",
         "kogende",
-        "kogte"
+        "kogte",
+        "koger"
       ],
       "correct_index": 0,
       "explanation": "One egg with \"et\": \"kogt\". \"Kogende\" is boiling."
@@ -169,7 +181,8 @@
       "options": [
         "kommet",
         "kommende",
-        "komne"
+        "komne",
+        "kommer"
       ],
       "correct_index": 1,
       "explanation": "\"-ing\" is -ende."
@@ -179,7 +192,8 @@
       "options": [
         "brækkede",
         "brækket",
-        "brækkende"
+        "brækkende",
+        "brække"
       ],
       "correct_index": 1,
       "explanation": "One with \"en\": the form after \"har\"."
@@ -189,7 +203,8 @@
       "options": [
         "brækkende",
         "brækket",
-        "brækkede"
+        "brækkede",
+        "brække"
       ],
       "correct_index": 2,
       "explanation": "After \"hans\" it takes the same ending as after \"den\"."
@@ -199,7 +214,8 @@
       "options": [
         "finde",
         "fundet",
-        "fundne"
+        "fundne",
+        "finder"
       ],
       "correct_index": 2,
       "explanation": "After \"de\" the irregular -et becomes -ne."
@@ -209,7 +225,8 @@
       "options": [
         "spændende",
         "spændt",
-        "spændte"
+        "spændte",
+        "spænde"
       ],
       "correct_index": 0,
       "explanation": "The film excites you: -ende. A person who is excited is \"spændt\"."
@@ -219,7 +236,8 @@
       "options": [
         "inviterende",
         "inviteret",
-        "inviterede"
+        "inviterede",
+        "invitere"
       ],
       "correct_index": 2,
       "explanation": "After \"de\" the regular -et becomes -ede."
@@ -229,7 +247,8 @@
       "options": [
         "bygget",
         "byggende",
-        "byggede"
+        "byggede",
+        "bygge"
       ],
       "correct_index": 0,
       "explanation": "One house with \"et\": the form after \"har\"."
@@ -239,7 +258,8 @@
       "options": [
         "bygget",
         "byggede",
-        "bygge"
+        "bygge",
+        "byggende"
       ],
       "correct_index": 1,
       "explanation": "After \"den\" the regular -et becomes -ede."

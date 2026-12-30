@@ -31,6 +31,7 @@ import {
   allAnswers, fixMistakes, logAnswer, refreshIfNeeded, refreshProgress, restoreProgress, setLevel,
   setMenuLanguage, switchCourse, useApp,
 } from "../src/state/app";
+import { wordBook } from "../src/core/word-book";
 import { cardChoice, readCards, saveFirstTry, sessionCards, wordChoice, wordTask, writeCards } from "../src/state/cards";
 import { allChecks, saveLevelCheck, saveWeekly } from "../src/state/checks";
 import { goals, saveGoals } from "../src/state/goals";
@@ -128,7 +129,7 @@ jest.mock("../src/ai/tutor", () => ({
         topic: "tutor:Verbs with to",
         item: "",
         question: "I want ___ go.",
-        options: ["to", "for", "at"],
+        options: ["to", "for", "at", "of"],
         correctIndex: 0,
         explanation: "want to",
       },
@@ -761,7 +762,10 @@ describe("someone new", () => {
     await failAll();
     expect(screen.getByText("What did you do yesterday?".split(" ")[0] + " ")).toBeTruthy();
     const input = screen.getByPlaceholderText(tr("Write your answer in {0}", tr("English")));
-    await act(async () => fireEvent.changeText(input, "I went home."));
+    for (const [text, words] of [["I went home.", 3], ["", 0], ["I went home.", 3]] as const) {
+      await act(async () => fireEvent.changeText(input, text));
+      expect(screen.getByText(tr("Words: {0}", words))).toBeTruthy();
+    }
     await press("Check my writing");
     expect(allChecks().at(-1)?.scores).toEqual({ writing: 90 }); // Before going on.
     await press("Next");
@@ -938,6 +942,18 @@ describe("someone new", () => {
       });
       expect(screen.getByText(flag)).toBeTruthy();
     }
+  });
+
+  test("a word has four meanings to pick from, even if few are like it", () => {
+    const { book, course } = useApp.getState();
+    const german = courses.find((c) => c.id === "german")!;
+    const { vocabulary } = german.content();
+    act(() => useApp.setState({ course: german, book: wordBook(vocabulary, german) }));
+    const { id } = vocabulary.find((w) => w.pos === "article")!;
+    for (const direction of ["toTarget", "toKnown"] as const) {
+      expect(new Set(wordChoice({ wordId: id, direction }).options).size).toBe(4);
+    }
+    act(() => useApp.setState({ course, book }));
   });
 
   test("missed days are named, and new words win the hearts back", async () => {

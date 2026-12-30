@@ -39,7 +39,8 @@
       "options": [
         "is",
         "was",
-        "will be"
+        "will be",
+        "be"
       ],
       "correct_index": 1,
       "explanation": "Backshift: present → past ('was')."
@@ -49,7 +50,8 @@
       "options": [
         "said",
         "told",
-        "say"
+        "say",
+        "spoke"
       ],
       "correct_index": 1,
       "explanation": "Személlyel: 'told me'."
@@ -59,7 +61,8 @@
       "options": [
         "will",
         "would",
-        "shall"
+        "shall",
+        "would to"
       ],
       "correct_index": 1,
       "explanation": "will → would függő beszédben."
@@ -69,7 +72,8 @@
       "options": [
         "lives",
         "lived",
-        "will live"
+        "will live",
+        "living"
       ],
       "correct_index": 1,
       "explanation": "Függő beszédben present → past, így 'lived'."
@@ -79,7 +83,8 @@
       "options": [
         "knows",
         "knew",
-        "has known"
+        "has known",
+        "know"
       ],
       "correct_index": 1,
       "explanation": "Függő beszédben az igeidő egy lépéssel hátrébb csúszik."
@@ -89,7 +94,8 @@
       "options": [
         "go",
         "went",
-        "would go"
+        "would go",
+        "gone"
       ],
       "correct_index": 2,
       "explanation": "'Will go' helyett 'would go' a függő beszédben."
@@ -99,7 +105,8 @@
       "options": [
         "told",
         "said",
-        "tells"
+        "tells",
+        "spoke"
       ],
       "correct_index": 1,
       "explanation": "'Say' után nem áll személy, így 'said' a helyes."
@@ -107,9 +114,10 @@
     {
       "prompt": "He told me he ___ finished his homework.",
       "options": [
-        "has",
+        "having",
         "had",
-        "have"
+        "have",
+        "was"
       ],
       "correct_index": 1,
       "explanation": "Present perfect → past perfect, így 'had'."
@@ -119,7 +127,8 @@
       "options": [
         "can",
         "could",
-        "will"
+        "will",
+        "could to"
       ],
       "correct_index": 1,
       "explanation": "'Can' → 'could' a függő beszédben."
@@ -127,9 +136,10 @@
     {
       "prompt": "She told her friend that she ___ never been to Paris.",
       "options": [
-        "has",
+        "having",
         "had",
-        "have"
+        "have",
+        "was"
       ],
       "correct_index": 1,
       "explanation": "Present perfect → past perfect, így 'had'."
@@ -139,7 +149,8 @@
       "options": [
         "told",
         "said",
-        "said me"
+        "said me",
+        "spoke"
       ],
       "correct_index": 1,
       "explanation": "A 'say' után nem áll közvetlenül személy; a 'tell' után viszont kötelező (told me)."
@@ -147,9 +158,10 @@
     {
       "prompt": "They told us they ___ working on the project.",
       "options": [
-        "are",
+        "been",
         "were",
-        "be"
+        "be",
+        "was"
       ],
       "correct_index": 1,
       "explanation": "Present continuous → past continuous, így 'were'."
@@ -159,7 +171,8 @@
       "options": [
         "call / when",
         "called / when",
-        "call / what"
+        "call / what",
+        "calling / when"
       ],
       "correct_index": 0,
       "explanation": "'Call me when' a megfelelő szerkezet."
@@ -167,9 +180,10 @@
     {
       "prompt": "He told me he ___ come to the meeting.",
       "options": [
-        "can't",
+        "not could",
         "couldn't",
-        "won't"
+        "didn't could",
+        "couldn't to"
       ],
       "correct_index": 1,
       "explanation": "'Can't' → 'couldn't' a függő beszédben."
@@ -179,7 +193,8 @@
       "options": [
         "is",
         "was",
-        "will be"
+        "will be",
+        "were"
       ],
       "correct_index": 1,
       "explanation": "'Today' → 'that day', present → past, így 'was'."
@@ -189,7 +204,8 @@
       "options": [
         "reads",
         "read",
-        "will read"
+        "will read",
+        "reading"
       ],
       "correct_index": 1,
       "explanation": "Past simple marad past simple-nek, de kontextus miatt 'read'."
@@ -199,7 +215,8 @@
       "options": [
         "told",
         "said",
-        "said me"
+        "said me",
+        "asked"
       ],
       "correct_index": 1,
       "explanation": "A 'say' után nem áll közvetlenül személy; a 'tell' után viszont kötelező (told me)."
@@ -207,9 +224,10 @@
     {
       "prompt": "They told us they ___ already eaten lunch.",
       "options": [
-        "have",
+        "having",
         "had",
-        "has"
+        "has",
+        "were"
       ],
       "correct_index": 1,
       "explanation": "Present perfect → past perfect, így 'had'."
@@ -219,7 +237,8 @@
       "options": [
         "loses",
         "lost",
-        "has lost"
+        "has lost",
+        "lose"
       ],
       "correct_index": 1,
       "explanation": "Past simple a függő beszédben."
@@ -229,7 +248,8 @@
       "options": [
         "has bought",
         "had bought",
-        "buys"
+        "buys",
+        "have bought"
       ],
       "correct_index": 1,
       "explanation": "Függő beszédben egy idővel visszalépünk: 'bought' → 'had bought'."
@@ -239,7 +259,8 @@
       "options": [
         "don't",
         "didn't",
-        "won't"
+        "won't",
+        "weren't"
       ],
       "correct_index": 1,
       "explanation": "Present → past, így 'didn't'."
@@ -249,7 +270,8 @@
       "options": [
         "will",
         "would",
-        "is going to"
+        "is going to",
+        "would to"
       ],
       "correct_index": 1,
       "explanation": "'Will' → 'would' a függő beszédben."
@@ -259,7 +281,8 @@
       "options": [
         "told",
         "said",
-        "said me"
+        "said me",
+        "spoke"
       ],
       "correct_index": 1,
       "explanation": "A 'say' után nem áll közvetlenül személy; a 'tell' után viszont kötelező (told me)."
@@ -269,7 +292,8 @@
       "options": [
         "have",
         "had",
-        "has"
+        "has",
+        "were"
       ],
       "correct_index": 1,
       "explanation": "Present perfect continuous → past perfect, így 'had'."
@@ -277,9 +301,10 @@
     {
       "prompt": "She said she ___ find her phone.",
       "options": [
-        "can't",
+        "not could",
         "couldn't",
-        "won't"
+        "didn't could",
+        "wasn't"
       ],
       "correct_index": 1,
       "explanation": "Present → past, 'can't' → 'couldn't'."
@@ -289,7 +314,8 @@
       "options": [
         "is",
         "was",
-        "be"
+        "be",
+        "were"
       ],
       "correct_index": 1,
       "explanation": "Függő beszédben egy idővel visszalépünk: 'am' → 'was'."
@@ -299,7 +325,8 @@
       "options": [
         "go",
         "went",
-        "will go"
+        "will go",
+        "gone"
       ],
       "correct_index": 1,
       "explanation": "Szokás kifejezésében is igeidő-eltolás történik."
@@ -307,9 +334,10 @@
     {
       "prompt": "She told her mother she ___ tired.",
       "options": [
-        "is",
+        "be",
         "am",
-        "was"
+        "was",
+        "were"
       ],
       "correct_index": 2,
       "explanation": "Present → past, így 'was'."
@@ -319,7 +347,8 @@
       "options": [
         "told",
         "said",
-        "said me"
+        "said me",
+        "spoke"
       ],
       "correct_index": 1,
       "explanation": "A 'say' után nem áll közvetlenül személy; a 'tell' után viszont kötelező (told me)."
@@ -329,7 +358,8 @@
       "options": [
         "hear",
         "heard",
-        "will hear"
+        "will hear",
+        "hearing"
       ],
       "correct_index": 1,
       "explanation": "Past simple a függő beszédben."
@@ -338,8 +368,9 @@
       "prompt": "She said she ___ tasted sushi before.",
       "options": [
         "had never",
-        "has never",
-        "never has"
+        "had ever",
+        "never have",
+        "have never"
       ],
       "correct_index": 0,
       "explanation": "Present perfect → past perfect, így 'had never'."
@@ -349,7 +380,8 @@
       "options": [
         "tomorrow",
         "the next day",
-        "next day"
+        "next day",
+        "the tomorrow"
       ],
       "correct_index": 1,
       "explanation": "Időhatározók is változnak: 'tomorrow' → 'the next day'."
@@ -359,7 +391,8 @@
       "options": [
         "would",
         "will",
-        "are going to"
+        "are going to",
+        "would to"
       ],
       "correct_index": 0,
       "explanation": "'Will' → 'would' a függő beszédben."
@@ -369,7 +402,8 @@
       "options": [
         "has",
         "had",
-        "have"
+        "have",
+        "was"
       ],
       "correct_index": 1,
       "explanation": "Present perfect → past perfect."
@@ -379,7 +413,8 @@
       "options": [
         "told",
         "said",
-        "said me"
+        "said me",
+        "spoke"
       ],
       "correct_index": 1,
       "explanation": "A 'say' után nem áll közvetlenül személy; a 'tell' után viszont kötelező (told me)."
@@ -389,7 +424,8 @@
       "options": [
         "will",
         "would",
-        "shall"
+        "shall",
+        "would to"
       ],
       "correct_index": 1,
       "explanation": "'Will' → 'would' a függő beszédben."
@@ -397,9 +433,10 @@
     {
       "prompt": "She said she ___ like chocolate.",
       "options": [
-        "doesn't",
+        "don't",
         "didn't",
-        "won't"
+        "isn't",
+        "wasn't"
       ],
       "correct_index": 1,
       "explanation": "Present → past, így 'didn't'."
@@ -409,7 +446,8 @@
       "options": [
         "has lost",
         "had lost",
-        "loses"
+        "loses",
+        "have lost"
       ],
       "correct_index": 1,
       "explanation": "Függő beszédben egy idővel visszalépünk: 'lost' → 'had lost'."
@@ -419,7 +457,8 @@
       "options": [
         "are",
         "were",
-        "will be"
+        "will be",
+        "was"
       ],
       "correct_index": 1,
       "explanation": "Present continuous → past continuous, így 'were'."
@@ -427,9 +466,10 @@
     {
       "prompt": "She told him she ___ study all night.",
       "options": [
-        "will",
+        "would be",
         "would",
-        "is going to"
+        "would have",
+        "would to"
       ],
       "correct_index": 1,
       "explanation": "'Will' → 'would' a függő beszédben."
@@ -439,7 +479,8 @@
       "options": [
         "told",
         "said",
-        "said me"
+        "said me",
+        "spoke"
       ],
       "correct_index": 1,
       "explanation": "A 'say' után nem áll közvetlenül személy; a 'tell' után viszont kötelező (told me)."
@@ -447,9 +488,10 @@
     {
       "prompt": "They told us they ___ already seen that film.",
       "options": [
-        "have",
+        "having",
         "had",
-        "has"
+        "has",
+        "were"
       ],
       "correct_index": 1,
       "explanation": "Present perfect → past perfect."
@@ -459,7 +501,8 @@
       "options": [
         "would",
         "will",
-        "can"
+        "can",
+        "would to"
       ],
       "correct_index": 0,
       "explanation": "Feltételes mód függő beszédben."
@@ -469,7 +512,8 @@
       "options": [
         "today",
         "that day",
-        "this day"
+        "this day",
+        "this today"
       ],
       "correct_index": 1,
       "explanation": "'Today' → 'that day' az időhatározó-eltolás."
@@ -479,7 +523,8 @@
       "options": [
         "have",
         "had",
-        "has"
+        "has",
+        "were"
       ],
       "correct_index": 1,
       "explanation": "Present perfect → past perfect, így 'had'."
@@ -489,7 +534,8 @@
       "options": [
         "doesn't",
         "didn't",
-        "won't"
+        "won't",
+        "wasn't"
       ],
       "correct_index": 1,
       "explanation": "Present → past, így 'didn't'."
@@ -499,7 +545,8 @@
       "options": [
         "told",
         "said",
-        "said me"
+        "said me",
+        "spoke"
       ],
       "correct_index": 1,
       "explanation": "A 'say' után nem áll közvetlenül személy; a 'tell' után viszont kötelező (told me)."
@@ -509,7 +556,8 @@
       "options": [
         "were",
         "are",
-        "will be"
+        "will be",
+        "was"
       ],
       "correct_index": 0,
       "explanation": "'Last week' → 'the week before', és az ige múlt időben áll: 'were'."
@@ -519,7 +567,8 @@
       "options": [
         "will",
         "would",
-        "is going"
+        "is going",
+        "would to"
       ],
       "correct_index": 1,
       "explanation": "A 'will' igeidő a függő beszédben 'would'-ra változik (igeidő-eltolás)."
@@ -529,7 +578,8 @@
       "options": [
         "it",
         "that",
-        "this"
+        "this",
+        "there"
       ],
       "correct_index": 0,
       "explanation": "Az 'it' a weather/időjárás kifejezésekben használandó, nem pedig 'that' vagy 'this'."

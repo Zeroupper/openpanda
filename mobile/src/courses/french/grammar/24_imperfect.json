@@ -63,7 +63,8 @@
       "options": [
         "était",
         "étais",
-        "suis"
+        "suis",
+        "étions"
       ],
       "correct_index": 1,
       "explanation": "Être: j'étais."
@@ -73,7 +74,8 @@
       "options": [
         "fait",
         "faisais",
-        "faisait"
+        "faisait",
+        "faire"
       ],
       "correct_index": 2,
       "explanation": "Nous faisons, so il faisait."
@@ -83,7 +85,8 @@
       "options": [
         "habitons",
         "habitaient",
-        "habitions"
+        "habitions",
+        "habitiez"
       ],
       "correct_index": 2,
       "explanation": "Nous takes -ions: habitions."
@@ -93,7 +96,8 @@
       "options": [
         "jouait",
         "jouaient",
-        "jouions"
+        "jouions",
+        "jouais"
       ],
       "correct_index": 1,
       "explanation": "They take -aient: jouaient."
@@ -103,7 +107,8 @@
       "options": [
         "avait",
         "aviez",
-        "avais"
+        "avais",
+        "avaient"
       ],
       "correct_index": 2,
       "explanation": "Nous avons, so tu avais."
@@ -113,7 +118,8 @@
       "options": [
         "travaillez",
         "travaillaient",
-        "travailliez"
+        "travailliez",
+        "travaillait"
       ],
       "correct_index": 2,
       "explanation": "Vous takes -iez: travailliez."
@@ -123,7 +129,8 @@
       "options": [
         "était",
         "a",
-        "étais"
+        "étais",
+        "étaient"
       ],
       "correct_index": 0,
       "explanation": "Être: elle était."
@@ -133,7 +140,8 @@
       "options": [
         "allais",
         "allaient",
-        "allait"
+        "allait",
+        "allions"
       ],
       "correct_index": 2,
       "explanation": "\"On\" has the verb of \"he\": on allait."
@@ -143,7 +151,8 @@
       "options": [
         "lisait",
         "lirais",
-        "lisais"
+        "lisais",
+        "lisaient"
       ],
       "correct_index": 2,
       "explanation": "Nous lisons, so je lisais."
@@ -153,7 +162,8 @@
       "options": [
         "avait",
         "était",
-        "avaient"
+        "avaient",
+        "avais"
       ],
       "correct_index": 0,
       "explanation": "\"There was\" and \"there were\" are \"il y avait\"."
@@ -163,7 +173,8 @@
       "options": [
         "racontait",
         "racontaient",
-        "racontais"
+        "racontais",
+        "racontions"
       ],
       "correct_index": 0,
       "explanation": "Il takes -ait: racontait."
@@ -173,7 +184,8 @@
       "options": [
         "savais",
         "saurais",
-        "savait"
+        "savait",
+        "savaient"
       ],
       "correct_index": 0,
       "explanation": "Nous savons, so je savais."
@@ -183,7 +195,8 @@
       "options": [
         "était",
         "étaient",
-        "étions"
+        "étions",
+        "étais"
       ],
       "correct_index": 1,
       "explanation": "They take -aient: étaient."
@@ -193,7 +206,8 @@
       "options": [
         "mangeait",
         "mange",
-        "mangera"
+        "mangera",
+        "mangeaient"
       ],
       "correct_index": 0,
       "explanation": "\"How about\": et si on, and the imperfect."
@@ -203,7 +217,8 @@
       "options": [
         "avions",
         "avez",
-        "avaient"
+        "avaient",
+        "avait"
       ],
       "correct_index": 0,
       "explanation": "Nous takes -ions: avions."
@@ -213,7 +228,8 @@
       "options": [
         "faisaient",
         "faisiez",
-        "faites"
+        "faites",
+        "faisait"
       ],
       "correct_index": 1,
       "explanation": "Nous faisons, so vous faisiez."
@@ -223,7 +239,8 @@
       "options": [
         "boivais",
         "buvais",
-        "buvait"
+        "buvait",
+        "buvaient"
       ],
       "correct_index": 1,
       "explanation": "Nous buvons, so je buvais."
@@ -233,7 +250,8 @@
       "options": [
         "finissait",
         "finissais",
-        "finait"
+        "finait",
+        "finissaient"
       ],
       "correct_index": 0,
       "explanation": "Nous finissons, so il finissait."
@@ -243,7 +261,8 @@
       "options": [
         "était",
         "étaient",
-        "étais"
+        "étais",
+        "étions"
       ],
       "correct_index": 1,
       "explanation": "They take -aient: étaient."
@@ -253,7 +272,8 @@
       "options": [
         "prendions",
         "prenons",
-        "prenions"
+        "prenions",
+        "prenaient"
       ],
       "correct_index": 2,
       "explanation": "Nous prenons, so nous prenions."

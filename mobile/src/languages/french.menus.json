@@ -636,5 +636,6 @@
   "Report this AI answer?": "Signaler cette réponse de l’IA ?",
   "If it is offensive or harmful, send it to us. We get the last answer of the AI, which can repeat what you wrote, but not who you are.": "Si elle est choquante ou dangereuse, envoie-la-nous. On reçoit la dernière réponse de l’IA, qui peut répéter ce que tu as écrit, mais pas qui tu es.",
   "Report": "Signaler",
-  "Thanks! We’ll look at it.": "Merci ! On va regarder ça."
+  "Thanks! We’ll look at it.": "Merci ! On va regarder ça.",
+  "Words: {0}": "Mots : {0}"
 }

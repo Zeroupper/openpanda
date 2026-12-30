@@ -65,7 +65,8 @@
       "options": [
         "a",
         "an",
-        "–"
+        "–",
+        "any"
       ],
       "correct_index": 1,
       "explanation": "Magánhangzó-hanggal kezdődő szó előtt 'an'."
@@ -75,7 +76,8 @@
       "options": [
         "a",
         "an",
-        "–"
+        "–",
+        "any"
       ],
       "correct_index": 0,
       "explanation": "Mássalhangzó-hanggal kezdődő szó előtt 'a'."
@@ -85,7 +87,8 @@
       "options": [
         "a",
         "an",
-        "–"
+        "–",
+        "any"
       ],
       "correct_index": 1,
       "explanation": "'Elephant' magánhangzó-hanggal kezdődik, ezért 'an'."
@@ -95,7 +98,8 @@
       "options": [
         "a / a",
         "an / an",
-        "a / an"
+        "a / an",
+        "any / any"
       ],
       "correct_index": 0,
       "explanation": "Mindkét szó mássalhangzó-hanggal kezdődik, ezért mindkettő előtt 'a'."
@@ -105,7 +109,8 @@
       "options": [
         "a",
         "an",
-        "–"
+        "–",
+        "any"
       ],
       "correct_index": 0,
       "explanation": "Az 'u' itt 'yu' (mássalhangzó-) hanggal kezdődik, ezért 'a university'."
@@ -115,7 +120,8 @@
       "options": [
         "a",
         "an",
-        "–"
+        "–",
+        "any"
       ],
       "correct_index": 0,
       "explanation": "Mássalhangzó-hanggal kezdődő 'long' előtt 'a'."
@@ -125,7 +131,8 @@
       "options": [
         "a",
         "an",
-        "the"
+        "the",
+        "many"
       ],
       "correct_index": 2,
       "explanation": "Konkrét, jelen lévő dologra utalunk (add ide a sót), ezért 'the'."
@@ -135,7 +142,8 @@
       "options": [
         "a",
         "an",
-        "–"
+        "–",
+        "any"
       ],
       "correct_index": 0,
       "explanation": "Mássalhangzó-hanggal kezdődő 'book' előtt 'a'."
@@ -145,7 +153,8 @@
       "options": [
         "a",
         "an",
-        "–"
+        "–",
+        "any"
       ],
       "correct_index": 1,
       "explanation": "'Interesting' magánhangzó-hanggal kezdődik, ezért 'an'."
@@ -155,7 +164,8 @@
       "options": [
         "a",
         "an",
-        "–"
+        "–",
+        "any"
       ],
       "correct_index": 1,
       "explanation": "'Engineer' magánhangzó-hanggal kezdődik, ezért 'an'."
@@ -165,7 +175,8 @@
       "options": [
         "a",
         "an",
-        "the"
+        "the",
+        "these"
       ],
       "correct_index": 2,
       "explanation": "Konkrét, ismert dologról van szó, ezért 'the'."
@@ -175,7 +186,8 @@
       "options": [
         "a",
         "an",
-        "–"
+        "–",
+        "any"
       ],
       "correct_index": 1,
       "explanation": "'Umbrella' magánhangzó-hanggal kezdődik, ezért 'an'."
@@ -185,7 +197,8 @@
       "options": [
         "a",
         "an",
-        "–"
+        "–",
+        "any"
       ],
       "correct_index": 0,
       "explanation": "A 'nice' mássalhangzó-hanggal kezdődik, ezért 'a'."
@@ -195,7 +208,8 @@
       "options": [
         "a",
         "an",
-        "–"
+        "–",
+        "any"
       ],
       "correct_index": 1,
       "explanation": "'Orange' magánhangzó-hanggal kezdődik, ezért 'an'."
@@ -205,7 +219,8 @@
       "options": [
         "a",
         "an",
-        "the"
+        "the",
+        "these"
       ],
       "correct_index": 2,
       "explanation": "Konkrét, ismert válaszról van szó, ezért 'the'."
@@ -215,7 +230,8 @@
       "options": [
         "a",
         "an",
-        "–"
+        "–",
+        "any"
       ],
       "correct_index": 0,
       "explanation": "Mássalhangzó-hanggal kezdődő 'new' előtt 'a'."
@@ -225,7 +241,8 @@
       "options": [
         "a",
         "an",
-        "–"
+        "–",
+        "any"
       ],
       "correct_index": 1,
       "explanation": "Az 'idea' magánhangzó-hanggal kezdődik, ezért 'an'."
@@ -235,7 +252,8 @@
       "options": [
         "a",
         "an",
-        "the"
+        "the",
+        "these"
       ],
       "correct_index": 2,
       "explanation": "Egy konkrét város, ezért 'the'."
@@ -245,7 +263,8 @@
       "options": [
         "a",
         "an",
-        "–"
+        "–",
+        "any"
       ],
       "correct_index": 1,
       "explanation": "Az 'ice' magánhangzó-hanggal kezdődik, ezért 'an'."
@@ -255,7 +274,8 @@
       "options": [
         "a",
         "an",
-        "–"
+        "–",
+        "any"
       ],
       "correct_index": 1,
       "explanation": "'Old' magánhangzó-hanggal kezdődik, ezért 'an'."
@@ -265,7 +285,8 @@
       "options": [
         "a",
         "an",
-        "–"
+        "–",
+        "any"
       ],
       "correct_index": 1,
       "explanation": "'Accident' magánhangzó-hanggal kezdődik, ezért 'an'."
@@ -275,7 +296,8 @@
       "options": [
         "a",
         "an",
-        "–"
+        "–",
+        "any"
       ],
       "correct_index": 0,
       "explanation": "Egyes számú, mássalhangzó-hanggal kezdődő főnév előtt 'a'."
@@ -285,7 +307,8 @@
       "options": [
         "a",
         "an",
-        "–"
+        "–",
+        "any"
       ],
       "correct_index": 0,
       "explanation": "Mássalhangzó-hanggal kezdődő 'blue' előtt 'a'."
@@ -295,7 +318,8 @@
       "options": [
         "a",
         "an",
-        "–"
+        "–",
+        "any"
       ],
       "correct_index": 1,
       "explanation": "'Owl' magánhangzó-hanggal kezdődik, ezért 'an'."
@@ -305,7 +329,8 @@
       "options": [
         "a",
         "an",
-        "–"
+        "–",
+        "any"
       ],
       "correct_index": 1,
       "explanation": "'Expensive' magánhangzó-hanggal kezdődik, ezért 'an'."
@@ -315,7 +340,8 @@
       "options": [
         "a",
         "an",
-        "–"
+        "–",
+        "these"
       ],
       "correct_index": 0,
       "explanation": "Mássalhangzó-hanggal kezdődő 'pen' előtt 'a'."
@@ -325,7 +351,8 @@
       "options": [
         "a",
         "an",
-        "–"
+        "–",
+        "any"
       ],
       "correct_index": 1,
       "explanation": "'Artist' magánhangzó-hanggal kezdődik, ezért 'an'."
@@ -335,7 +362,8 @@
       "options": [
         "a",
         "an",
-        "–"
+        "–",
+        "any"
       ],
       "correct_index": 1,
       "explanation": "'Excellent' magánhangzó-hanggal kezdődik, ezért 'an'."
@@ -345,7 +373,8 @@
       "options": [
         "a",
         "an",
-        "–"
+        "–",
+        "any"
       ],
       "correct_index": 0,
       "explanation": "A 'bird' mássalhangzó-hanggal kezdődik, ezért 'a'."
@@ -355,7 +384,8 @@
       "options": [
         "a",
         "the",
-        "–"
+        "–",
+        "an"
       ],
       "correct_index": 2,
       "explanation": "Általában a kávéról mint italról beszélünk; megszámlálhatatlan főnév előtt ilyenkor nincs névelő."
@@ -365,7 +395,8 @@
       "options": [
         "a",
         "an",
-        "–"
+        "–",
+        "any"
       ],
       "correct_index": 1,
       "explanation": "Magánhangzó-hanggal kezdődő szó ('honest') előtt 'an' áll."
@@ -375,7 +406,8 @@
       "options": [
         "a",
         "an",
-        "the"
+        "the",
+        "any"
       ],
       "correct_index": 2,
       "explanation": "Sorszámnév ('first') előtt határozott névelő áll: 'the first'."
@@ -385,7 +417,8 @@
       "options": [
         "an",
         "–",
-        "a"
+        "a",
+        "these"
       ],
       "correct_index": 2,
       "explanation": "Először említett, általános szinguláris főnév előtt 'a' áll."
@@ -395,7 +428,8 @@
       "options": [
         "a",
         "an",
-        "The"
+        "The",
+        "These"
       ],
       "correct_index": 2,
       "explanation": "Egyedüli, ismert dolog előtt (a Nap) határozott névelő 'The' kell."
@@ -405,7 +439,8 @@
       "options": [
         "a",
         "an",
-        "–"
+        "–",
+        "many"
       ],
       "correct_index": 1,
       "explanation": "Magánhangzó-hanggal kezdődő szó ('instrument') előtt 'an' áll."
@@ -415,7 +450,8 @@
       "options": [
         "a",
         "an",
-        "–"
+        "–",
+        "many"
       ],
       "correct_index": 2,
       "explanation": "Megszámlálhatatlan főnév előtt nincs névelő."
@@ -425,7 +461,8 @@
       "options": [
         "a",
         "an",
-        "–"
+        "–",
+        "any"
       ],
       "correct_index": 0,
       "explanation": "Mássalhangzó-hanggal kezdődő szó ('university') előtt 'a' áll, bár u-val kezdődik."
@@ -435,7 +472,8 @@
       "options": [
         "a",
         "an",
-        "–"
+        "–",
+        "any"
       ],
       "correct_index": 1,
       "explanation": "Magánhangzó-hanggal kezdődő szó ('interesting') előtt 'an' áll."
@@ -445,7 +483,8 @@
       "options": [
         "a",
         "an",
-        "–"
+        "–",
+        "many"
       ],
       "correct_index": 2,
       "explanation": "Az 'information' megszámlálhatatlan főnév, ezért általában nincs névelő."
@@ -455,7 +494,8 @@
       "options": [
         "a",
         "an",
-        "–"
+        "–",
+        "these"
       ],
       "correct_index": 0,
       "explanation": "Egy nem meghatározott autóról van szó, ezért 'a' kell."
@@ -465,7 +505,8 @@
       "options": [
         "a",
         "an",
-        "–"
+        "–",
+        "these"
       ],
       "correct_index": 0,
       "explanation": "Egy konkrét pohár vizet kérünk, de még nem említett, ezért 'a' áll."
@@ -475,7 +516,8 @@
       "options": [
         "a",
         "an",
-        "–"
+        "–",
+        "much"
       ],
       "correct_index": 2,
       "explanation": "Általános értelemben vett többes számú főnév előtt nincs névelő."
@@ -485,7 +527,8 @@
       "options": [
         "a",
         "an",
-        "–"
+        "–",
+        "any"
       ],
       "correct_index": 0,
       "explanation": "Mássalhangzó-hanggal kezdődő szó ('lost') előtt 'a' áll."
@@ -495,7 +538,8 @@
       "options": [
         "An / the",
         "The / the",
-        "The / an"
+        "The / an",
+        "An / an"
       ],
       "correct_index": 1,
       "explanation": "Konkrét tanár és konkrét lecke, mindkettő előtt 'the' kell."
@@ -505,7 +549,8 @@
       "options": [
         "a",
         "an",
-        "–"
+        "–",
+        "any"
       ],
       "correct_index": 1,
       "explanation": "Magánhangzó-hanggal kezdődő szó ('allergy') előtt 'an' áll."
@@ -515,7 +560,8 @@
       "options": [
         "an / an",
         "a / a",
-        "an / a"
+        "an / a",
+        "the / a"
       ],
       "correct_index": 0,
       "explanation": "Mindkét főnév magánhangzó-hanggal kezdődik, ezért 'an'."
@@ -525,7 +571,8 @@
       "options": [
         "an",
         "a",
-        "–"
+        "–",
+        "any"
       ],
       "correct_index": 1,
       "explanation": "A 'one' kiejtése 'w' hanggal kezdődik, ezért 'a'."
@@ -535,7 +582,8 @@
       "options": [
         "a",
         "–",
-        "an"
+        "an",
+        "any"
       ],
       "correct_index": 2,
       "explanation": "Az 'office' magánhangzó-hanggal kezdődik, ezért 'an'."
@@ -545,7 +593,8 @@
       "options": [
         "an / the",
         "a / the",
-        "an / a"
+        "an / a",
+        "a / an"
       ],
       "correct_index": 0,
       "explanation": "Az 'accident' magánhangzóval kezdődik ('an'), a rendőrség konkrét és egyedi ('the')."
@@ -555,7 +604,8 @@
       "options": [
         "the / the",
         "a / a",
-        "the / a"
+        "the / a",
+        "a / the"
       ],
       "correct_index": 0,
       "explanation": "Mindkét ismert és konkrét dolog: az égbolt és annak csillagai, ezért mindkettő előtt 'the' kell."

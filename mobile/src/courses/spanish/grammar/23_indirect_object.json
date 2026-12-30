@@ -53,7 +53,8 @@
       "options": [
         "Se",
         "Le",
-        "La"
+        "La",
+        "Lo"
       ],
       "correct_index": 1,
       "explanation": "\"To my mother\" is \"le\", also with the name there."
@@ -63,7 +64,8 @@
       "options": [
         "Yo",
         "Mi",
-        "Me"
+        "Me",
+        "Mí"
       ],
       "correct_index": 2,
       "explanation": "\"To me\" is \"me\"."
@@ -73,7 +75,8 @@
       "options": [
         "Les",
         "Le",
-        "Los"
+        "Los",
+        "Se"
       ],
       "correct_index": 0,
       "explanation": "\"To my friends\" is several people: les."
@@ -83,7 +86,8 @@
       "options": [
         "se",
         "les",
-        "nos"
+        "nos",
+        "nosotros"
       ],
       "correct_index": 2,
       "explanation": "\"To us\" is \"nos\"."
@@ -93,7 +97,8 @@
       "options": [
         "duelen",
         "duele",
-        "duelo"
+        "duelo",
+        "dolor"
       ],
       "correct_index": 1,
       "explanation": "One head: the verb is singular."
@@ -103,7 +108,8 @@
       "options": [
         "duelo",
         "duelen",
-        "duele"
+        "duele",
+        "dolemos"
       ],
       "correct_index": 1,
       "explanation": "Several feet: the verb is plural."
@@ -113,7 +119,8 @@
       "options": [
         "se",
         "le",
-        "lo"
+        "lo",
+        "la"
       ],
       "correct_index": 1,
       "explanation": "\"To Luis\" is \"le\"."
@@ -123,7 +130,8 @@
       "options": [
         "ti",
         "tú",
-        "te"
+        "te",
+        "tu"
       ],
       "correct_index": 2,
       "explanation": "\"To you\" is \"te\"."
@@ -133,7 +141,8 @@
       "options": [
         "Lo",
         "Le",
-        "La"
+        "La",
+        "Se"
       ],
       "correct_index": 1,
       "explanation": "The message goes to Pedro: le."
@@ -143,7 +152,8 @@
       "options": [
         "yo",
         "mi",
-        "me"
+        "me",
+        "mí"
       ],
       "correct_index": 2,
       "explanation": "\"To me\" is \"me\", also after \"a mí\"."
@@ -153,7 +163,8 @@
       "options": [
         "le",
         "les",
-        "los"
+        "los",
+        "se"
       ],
       "correct_index": 1,
       "explanation": "\"To the children\" is several people: les."
@@ -163,7 +174,8 @@
       "options": [
         "le decir",
         "decirles",
-        "decirle"
+        "decirle",
+        "decirla"
       ],
       "correct_index": 2,
       "explanation": "\"To him\" is \"le\", hung on to the end of the infinitive."
@@ -173,7 +185,8 @@
       "options": [
         "interesamos",
         "interesa",
-        "interesan"
+        "interesan",
+        "intereso"
       ],
       "correct_index": 2,
       "explanation": "Several films interest us: plural."
@@ -183,7 +196,8 @@
       "options": [
         "los",
         "se",
-        "les"
+        "les",
+        "le"
       ],
       "correct_index": 2,
       "explanation": "\"To you all\" is \"les\"."
@@ -193,7 +207,8 @@
       "options": [
         "lo",
         "le",
-        "se"
+        "se",
+        "la"
       ],
       "correct_index": 1,
       "explanation": "To the dog is \"le\"."
@@ -203,7 +218,8 @@
       "options": [
         "Le",
         "La",
-        "Te"
+        "Te",
+        "Lo"
       ],
       "correct_index": 0,
       "explanation": "To \"usted\" is \"le\"."
@@ -213,7 +229,8 @@
       "options": [
         "me",
         "yo",
-        "mí"
+        "mí",
+        "mi"
       ],
       "correct_index": 0,
       "explanation": "For me is \"me\"."
@@ -223,7 +240,8 @@
       "options": [
         "duelen",
         "duelo",
-        "duele"
+        "duele",
+        "dolor"
       ],
       "correct_index": 0,
       "explanation": "The eyes are several: \"duelen\"."
@@ -233,7 +251,8 @@
       "options": [
         "los",
         "les",
-        "le"
+        "le",
+        "se"
       ],
       "correct_index": 1,
       "explanation": "To several people is \"les\"."
@@ -243,7 +262,8 @@
       "options": [
         "hacermi",
         "me hacer",
-        "hacerme"
+        "hacerme",
+        "hacerle"
       ],
       "correct_index": 2,
       "explanation": "\"Me\" hangs on to the infinitive."

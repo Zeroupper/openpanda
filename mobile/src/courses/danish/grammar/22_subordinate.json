@@ -63,7 +63,8 @@
       "options": [
         "kommer ikke",
         "ikke komme",
-        "ikke kommer"
+        "ikke kommer",
+        "komme ikke"
       ],
       "correct_index": 2,
       "explanation": "After \"at\" \"ikke\" stands before the verb."
@@ -73,7 +74,8 @@
       "options": [
         "ikke kommer",
         "ikke komme",
-        "kommer ikke"
+        "kommer ikke",
+        "komme ikke"
       ],
       "correct_index": 2,
       "explanation": "In a main sentence \"ikke\" stands after the verb."
@@ -83,7 +85,8 @@
       "options": [
         "ringede ikke",
         "ikke ringe",
-        "ikke ringede"
+        "ikke ringede",
+        "ringe ikke"
       ],
       "correct_index": 2,
       "explanation": "After \"fordi\" \"ikke\" stands before the verb."
@@ -93,7 +96,8 @@
       "options": [
         "ikke går",
         "ikke gå",
-        "går ikke"
+        "går ikke",
+        "gå ikke"
       ],
       "correct_index": 0,
       "explanation": "After \"hvis\" \"ikke\" stands before the verb."
@@ -103,7 +107,8 @@
       "options": [
         "aldrig drikke",
         "drikker aldrig",
-        "aldrig drikker"
+        "aldrig drikker",
+        "drikke aldrig"
       ],
       "correct_index": 2,
       "explanation": "\"Aldrig\" moves in front of the verb."
@@ -113,7 +118,8 @@
       "options": [
         "aldrig drikke",
         "aldrig drikker",
-        "drikker aldrig"
+        "drikker aldrig",
+        "drikke aldrig"
       ],
       "correct_index": 2,
       "explanation": "In a main sentence it stands after the verb."
@@ -123,7 +129,8 @@
       "options": [
         "taler ikke",
         "ikke tale",
-        "ikke taler"
+        "ikke taler",
+        "tale ikke"
       ],
       "correct_index": 2,
       "explanation": "After \"som\" \"ikke\" stands before the verb."
@@ -133,7 +140,8 @@
       "options": [
         "ikke sove",
         "sover ikke",
-        "ikke sover"
+        "ikke sover",
+        "sove ikke"
       ],
       "correct_index": 1,
       "explanation": "\"Men\" changes nothing."
@@ -143,7 +151,8 @@
       "options": [
         "altid",
         "arbejder altid",
-        "om altid"
+        "om altid",
+        "altid er"
       ],
       "correct_index": 0,
       "explanation": "\"Altid\" stands before the verb."
@@ -153,7 +162,8 @@
       "options": [
         "ikke penge har",
         "ikke har penge",
-        "har ikke penge"
+        "har ikke penge",
+        "har penge ikke"
       ],
       "correct_index": 1,
       "explanation": "After \"fordi\" \"ikke\" stands before the verb."
@@ -163,7 +173,8 @@
       "options": [
         "Jeg tror ikke, at han ikke kan svømme",
         "Jeg tror, at han ikke kan svømme",
-        "Jeg tror, at han kan ikke svømme"
+        "Jeg tror, at han kan ikke svømme",
+        "Jeg tror, at han ikke kan svømmer"
       ],
       "correct_index": 1,
       "explanation": "\"Ikke\" stands before \"kan\"."
@@ -173,7 +184,8 @@
       "options": [
         "kan ikke",
         "ikke kunne",
-        "ikke kan"
+        "ikke kan",
+        "kunne ikke"
       ],
       "correct_index": 2,
       "explanation": "After \"når\" \"ikke\" stands before the verb."
@@ -183,7 +195,8 @@
       "options": [
         "kommer også",
         "også komme",
-        "også kommer"
+        "også kommer",
+        "komme også"
       ],
       "correct_index": 2,
       "explanation": "\"Også\" stands before the verb."
@@ -193,7 +206,8 @@
       "options": [
         "arbejder ikke",
         "ikke arbejde",
-        "ikke arbejder"
+        "ikke arbejder",
+        "arbejde ikke"
       ],
       "correct_index": 0,
       "explanation": "\"For\" changes nothing."
@@ -203,7 +217,8 @@
       "options": [
         "han er",
         "er han",
-        "han være"
+        "han være",
+        "være han"
       ],
       "correct_index": 0,
       "explanation": "\"At\" can be left out, the order stays."
@@ -213,7 +228,8 @@
       "options": [
         "ikke er",
         "ikke være",
-        "er ikke"
+        "er ikke",
+        "være ikke"
       ],
       "correct_index": 0,
       "explanation": "After \"at\" \"ikke\" stands before the verb."
@@ -223,7 +239,8 @@
       "options": [
         "ikke have",
         "har ikke",
-        "ikke har"
+        "ikke har",
+        "have ikke"
       ],
       "correct_index": 2,
       "explanation": "In a side sentence \"ikke\" stands before the verb."
@@ -233,7 +250,8 @@
       "options": [
         "kunne alligevel komme",
         "alligevel kunne komme",
-        "kunne komme alligevel ikke"
+        "kunne komme alligevel ikke",
+        "alligevel kunne kommer"
       ],
       "correct_index": 1,
       "explanation": "In a side sentence words like \"alligevel\" stand before the verb."
@@ -243,7 +261,8 @@
       "options": [
         "ikke vil arbejde",
         "vil ikke arbejde",
-        "ikke arbejde vil"
+        "ikke arbejde vil",
+        "vil ikke arbejder"
       ],
       "correct_index": 1,
       "explanation": "\"For\" changes nothing: \"ikke\" stands after the first verb."
@@ -253,7 +272,8 @@
       "options": [
         "hviler aldrig sig",
         "hviler sig aldrig",
-        "aldrig hviler sig"
+        "aldrig hviler sig",
+        "sig aldrig hviler"
       ],
       "correct_index": 2,
       "explanation": "In a side sentence \"aldrig\" stands before the verb."

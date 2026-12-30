@@ -51,7 +51,8 @@
       "options": [
         "llueva",
         "llueve",
-        "lloverá"
+        "lloverá",
+        "llover"
       ],
       "correct_index": 1,
       "explanation": "It may well happen: the present after \"si\"."
@@ -61,7 +62,8 @@
       "options": [
         "seré",
         "sería",
-        "fuera"
+        "fuera",
+        "soy"
       ],
       "correct_index": 2,
       "explanation": "A dream: the past subjunctive after \"si\"."
@@ -71,7 +73,8 @@
       "options": [
         "compraría",
         "compro",
-        "compraré"
+        "compraré",
+        "compraba"
       ],
       "correct_index": 0,
       "explanation": "After a dream comes \"would\"."
@@ -81,7 +84,8 @@
       "options": [
         "tengo",
         "tenga",
-        "tendría"
+        "tendría",
+        "tener"
       ],
       "correct_index": 0,
       "explanation": "It may well happen: the present after \"si\"."
@@ -91,7 +95,8 @@
       "options": [
         "ganarías",
         "ganas",
-        "ganaras"
+        "ganaras",
+        "ganarás"
       ],
       "correct_index": 2,
       "explanation": "A dream: the past subjunctive after \"si\", never \"would\"."
@@ -101,7 +106,8 @@
       "options": [
         "está",
         "estaría",
-        "estuviera"
+        "estuviera",
+        "estará"
       ],
       "correct_index": 2,
       "explanation": "A dream: estuvieron becomes estuviera."
@@ -111,7 +117,8 @@
       "options": [
         "aprobaras",
         "aprobarás",
-        "aprobarías"
+        "aprobarías",
+        "aprobar"
       ],
       "correct_index": 1,
       "explanation": "It may well happen: present, then future."
@@ -121,7 +128,8 @@
       "options": [
         "he",
         "habría",
-        "haya"
+        "haya",
+        "hube"
       ],
       "correct_index": 1,
       "explanation": "It is too late: \"would have\" is \"habría\"."
@@ -131,7 +139,8 @@
       "options": [
         "fuera",
         "era",
-        "soy"
+        "soy",
+        "sería"
       ],
       "correct_index": 0,
       "explanation": "\"If I were you\" is a dream: si yo fuera tú."
@@ -141,7 +150,8 @@
       "options": [
         "corres",
         "corrieras",
-        "correrías"
+        "correrías",
+        "correr"
       ],
       "correct_index": 1,
       "explanation": "A dream: corrieron becomes corrieras."
@@ -151,7 +161,8 @@
       "options": [
         "nos demos",
         "nos daríamos",
-        "nos damos"
+        "nos damos",
+        "darnos"
       ],
       "correct_index": 2,
       "explanation": "It may well happen: the present after \"si\"."
@@ -161,7 +172,8 @@
       "options": [
         "viviría",
         "vivo",
-        "viviré"
+        "viviré",
+        "vivir"
       ],
       "correct_index": 0,
       "explanation": "After a dream comes \"would\"."
@@ -171,7 +183,8 @@
       "options": [
         "habías",
         "hubieras",
-        "habrías"
+        "habrías",
+        "has"
       ],
       "correct_index": 1,
       "explanation": "It is too late: \"si hubieras\" and the -do word."
@@ -181,7 +194,8 @@
       "options": [
         "será",
         "sería",
-        "fuera"
+        "fuera",
+        "es"
       ],
       "correct_index": 2,
       "explanation": "A dream: the past subjunctive after \"si\", never \"would\"."
@@ -191,7 +205,8 @@
       "options": [
         "tienes",
         "tendrás",
-        "tengas"
+        "tengas",
+        "tuvieras"
       ],
       "correct_index": 0,
       "explanation": "It may well be so: the present."
@@ -201,7 +216,8 @@
       "options": [
         "tendría",
         "tengo",
-        "tuviera"
+        "tuviera",
+        "tendré"
       ],
       "correct_index": 2,
       "explanation": "A dream: the -ra form after \"si\"."
@@ -211,7 +227,8 @@
       "options": [
         "digo",
         "diría",
-        "dijeras"
+        "dijeras",
+        "dije"
       ],
       "correct_index": 1,
       "explanation": "The other part takes -ía."
@@ -221,7 +238,8 @@
       "options": [
         "sería",
         "es",
-        "fuera"
+        "fuera",
+        "será"
       ],
       "correct_index": 2,
       "explanation": "A dream: the -ra form after \"si\". The -ía form goes in the other part."
@@ -231,7 +249,8 @@
       "options": [
         "habrías",
         "habrás",
-        "has"
+        "has",
+        "hayas"
       ],
       "correct_index": 0,
       "explanation": "Too late: \"habrías\" plus the verb."
@@ -241,7 +260,8 @@
       "options": [
         "tomamos",
         "tomaremos",
-        "tomemos"
+        "tomemos",
+        "tomáramos"
       ],
       "correct_index": 0,
       "explanation": "It may well happen: the present after \"si\"."

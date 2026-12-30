@@ -74,7 +74,8 @@
       "options": [
         "voudrais",
         "voudrai",
-        "voudrait"
+        "voudrait",
+        "voudriez"
       ],
       "correct_index": 0,
       "explanation": "\"I would like\" is \"je voudrais\"."
@@ -83,8 +84,9 @@
       "prompt": "___-vous m'aider ? (pouvoir, politely)",
       "options": [
         "Pouviez",
-        "Pourrez",
-        "Pourriez"
+        "Pouvoir",
+        "Pourriez",
+        "Pourrait"
       ],
       "correct_index": 2,
       "explanation": "\"Could you\" is \"pourriez-vous\"."
@@ -94,7 +96,8 @@
       "options": [
         "devrais",
         "devras",
-        "devais"
+        "devais",
+        "devrait"
       ],
       "correct_index": 0,
       "explanation": "\"You should\" is \"tu devrais\"."
@@ -104,7 +107,8 @@
       "options": [
         "dirai",
         "dirais",
-        "disais"
+        "disais",
+        "dirait"
       ],
       "correct_index": 1,
       "explanation": "What I would do: dirais."
@@ -114,7 +118,8 @@
       "options": [
         "aimerais",
         "aimais",
-        "aimerai"
+        "aimerai",
+        "aimerait"
       ],
       "correct_index": 0,
       "explanation": "\"I would like to\" is \"j'aimerais\"."
@@ -124,7 +129,8 @@
       "options": [
         "étions",
         "serions",
-        "serons"
+        "serons",
+        "seraient"
       ],
       "correct_index": 1,
       "explanation": "\"We would be\" is \"nous serions\"."
@@ -134,7 +140,8 @@
       "options": [
         "feras",
         "ferais",
-        "faisais"
+        "faisais",
+        "ferait"
       ],
       "correct_index": 1,
       "explanation": "What you would do: ferais."
@@ -144,7 +151,8 @@
       "options": [
         "auraient",
         "avaient",
-        "auront"
+        "auront",
+        "aurait"
       ],
       "correct_index": 0,
       "explanation": "\"They would have\" is \"ils auraient\"."
@@ -154,7 +162,8 @@
       "options": [
         "achètera",
         "achetait",
-        "achèterait"
+        "achèterait",
+        "achèterais"
       ],
       "correct_index": 2,
       "explanation": "\"He would buy\" is \"il achèterait\"."
@@ -164,7 +173,8 @@
       "options": [
         "serais",
         "aurais",
-        "aurai"
+        "aurai",
+        "aurait"
       ],
       "correct_index": 1,
       "explanation": "\"Préférer\" goes with \"avoir\": j'aurais préféré."
@@ -174,7 +184,8 @@
       "options": [
         "aurais",
         "serais",
-        "serai"
+        "serai",
+        "serait"
       ],
       "correct_index": 1,
       "explanation": "\"Venir\" goes with \"être\": je serais venu."
@@ -184,7 +195,8 @@
       "options": [
         "viendrais",
         "venir",
-        "viendrait"
+        "viendrait",
+        "viendraient"
       ],
       "correct_index": 2,
       "explanation": "\"He said he would\" takes the conditional: viendrait."
@@ -194,7 +206,8 @@
       "options": [
         "vouliez",
         "voudrez",
-        "voudriez"
+        "voudriez",
+        "voudrait"
       ],
       "correct_index": 2,
       "explanation": "\"Would you\" is \"vous voudriez\"."
@@ -203,8 +216,9 @@
       "prompt": "On ___ aller au cinéma ! (we could)",
       "options": [
         "pourra",
-        "pouvait",
-        "pourrait"
+        "pouvoir",
+        "pourrait",
+        "pourrais"
       ],
       "correct_index": 2,
       "explanation": "\"We could\", for an idea, is \"on pourrait\"."
@@ -214,7 +228,8 @@
       "options": [
         "serai",
         "serais",
-        "étais"
+        "étais",
+        "serait"
       ],
       "correct_index": 1,
       "explanation": "What would be so: serais."
@@ -224,7 +239,8 @@
       "options": [
         "aurais",
         "serais",
-        "auras"
+        "auras",
+        "aurait"
       ],
       "correct_index": 0,
       "explanation": "\"You should have\" is \"tu aurais dû\"."
@@ -234,7 +250,8 @@
       "options": [
         "irais",
         "allais",
-        "irai"
+        "irai",
+        "irait"
       ],
       "correct_index": 0,
       "explanation": "\"I wouldn't go\" is \"je n'irais pas\"."
@@ -244,7 +261,8 @@
       "options": [
         "voudrait",
         "voudra",
-        "veuille"
+        "veuille",
+        "voudrais"
       ],
       "correct_index": 0,
       "explanation": "\"She would like\" is \"elle voudrait\"."
@@ -254,7 +272,8 @@
       "options": [
         "pourrions",
         "pourrons",
-        "pouvions"
+        "pouvoir",
+        "pourraient"
       ],
       "correct_index": 0,
       "explanation": "\"We could\" is \"nous pourrions\"."
@@ -264,7 +283,8 @@
       "options": [
         "plaisait",
         "plairait",
-        "plaira"
+        "plaira",
+        "plairais"
       ],
       "correct_index": 1,
       "explanation": "An invitation: ça te plairait."

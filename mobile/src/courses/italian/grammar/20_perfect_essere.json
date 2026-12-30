@@ -63,7 +63,8 @@
       "options": [
         "è",
         "ha",
-        "sono"
+        "sono",
+        "hanno"
       ],
       "correct_index": 0,
       "explanation": "\"Andare\" takes \"essere\": è andato."
@@ -73,7 +74,8 @@
       "options": [
         "andato",
         "andate",
-        "andata"
+        "andata",
+        "andati"
       ],
       "correct_index": 2,
       "explanation": "Anna is a woman: andata."
@@ -83,7 +85,8 @@
       "options": [
         "partiti",
         "partite",
-        "partito"
+        "partito",
+        "partita"
       ],
       "correct_index": 0,
       "explanation": "Several boys: partiti."
@@ -93,7 +96,8 @@
       "options": [
         "arrivate",
         "arrivata",
-        "arrivati"
+        "arrivati",
+        "arrivato"
       ],
       "correct_index": 0,
       "explanation": "Several women: arrivate."
@@ -103,7 +107,8 @@
       "options": [
         "siete",
         "siamo",
-        "abbiamo"
+        "abbiamo",
+        "sono"
       ],
       "correct_index": 1,
       "explanation": "\"Tornare\" takes \"essere\": siamo tornati."
@@ -113,7 +118,8 @@
       "options": [
         "arrivato",
         "arrivata",
-        "arrivare"
+        "arrivare",
+        "arrivati"
       ],
       "correct_index": 0,
       "explanation": "\"Treno\" is masculine: arrivato."
@@ -123,7 +129,8 @@
       "options": [
         "ha",
         "sono",
-        "è"
+        "è",
+        "hanno"
       ],
       "correct_index": 2,
       "explanation": "\"Nascere\" takes \"essere\": è nata."
@@ -133,7 +140,8 @@
       "options": [
         "ha",
         "sei",
-        "è"
+        "è",
+        "hanno"
       ],
       "correct_index": 2,
       "explanation": "Reflexive verbs take \"essere\": si è svegliata."
@@ -143,7 +151,8 @@
       "options": [
         "alzata",
         "alzato",
-        "alzati"
+        "alzati",
+        "alzate"
       ],
       "correct_index": 1,
       "explanation": "Paolo is a man: alzato."
@@ -153,7 +162,8 @@
       "options": [
         "avete",
         "siete",
-        "siamo"
+        "siamo",
+        "sono"
       ],
       "correct_index": 1,
       "explanation": "\"Uscire\" takes \"essere\": siete usciti."
@@ -163,7 +173,8 @@
       "options": [
         "state",
         "stato",
-        "stata"
+        "stata",
+        "stati"
       ],
       "correct_index": 2,
       "explanation": "Marta is a woman: stata."
@@ -173,7 +184,8 @@
       "options": [
         "abbiamo",
         "siamo",
-        "sono"
+        "sono",
+        "siete"
       ],
       "correct_index": 0,
       "explanation": "\"Mangiare\" takes \"avere\": abbiamo mangiato."
@@ -183,7 +195,8 @@
       "options": [
         "è",
         "ha",
-        "sono"
+        "sono",
+        "hanno"
       ],
       "correct_index": 1,
       "explanation": "\"Lavorare\" takes \"avere\": ha lavorato."
@@ -193,7 +206,8 @@
       "options": [
         "morta",
         "morito",
-        "morto"
+        "morto",
+        "morti"
       ],
       "correct_index": 2,
       "explanation": "\"Morire\" is irregular: è morto."
@@ -203,7 +217,8 @@
       "options": [
         "arrivata",
         "arrivato",
-        "arrivate"
+        "arrivate",
+        "arrivati"
       ],
       "correct_index": 0,
       "explanation": "\"Lettera\" is feminine: arrivata."
@@ -213,7 +228,8 @@
       "options": [
         "addormentati",
         "addormentato",
-        "addormentate"
+        "addormentate",
+        "addormentata"
       ],
       "correct_index": 0,
       "explanation": "\"I bambini\" is masculine plural: addormentati."
@@ -223,7 +239,8 @@
       "options": [
         "siete",
         "hanno",
-        "sono"
+        "sono",
+        "è"
       ],
       "correct_index": 2,
       "explanation": "\"Venire\" takes \"essere\": sono venute."
@@ -233,7 +250,8 @@
       "options": [
         "ha",
         "è",
-        "sono"
+        "sono",
+        "sei"
       ],
       "correct_index": 0,
       "explanation": "\"Comprare\" takes \"avere\": ha comprato."
@@ -243,7 +261,8 @@
       "options": [
         "uscite",
         "uscito",
-        "usciti"
+        "usciti",
+        "uscita"
       ],
       "correct_index": 2,
       "explanation": "A man and a woman together are masculine plural: usciti."
@@ -253,7 +272,8 @@
       "options": [
         "è",
         "ha",
-        "sono"
+        "sono",
+        "hanno"
       ],
       "correct_index": 0,
       "explanation": "\"Essere\" takes \"essere\": è stato."
@@ -263,7 +283,8 @@
       "options": [
         "diventati",
         "diventato",
-        "diventata"
+        "diventata",
+        "diventate"
       ],
       "correct_index": 2,
       "explanation": "Elena is a woman: diventata."

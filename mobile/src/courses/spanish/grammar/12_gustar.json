@@ -59,7 +59,8 @@
       "options": [
         "gusto",
         "gusta",
-        "gustan"
+        "gustan",
+        "gustas"
       ],
       "correct_index": 1,
       "explanation": "Coffee is one thing: gusta."
@@ -69,7 +70,8 @@
       "options": [
         "gusta",
         "gusto",
-        "gustan"
+        "gustan",
+        "gustas"
       ],
       "correct_index": 2,
       "explanation": "Several cats: gustan."
@@ -79,7 +81,8 @@
       "options": [
         "Tú",
         "Te",
-        "Tu"
+        "Tu",
+        "Ti"
       ],
       "correct_index": 1,
       "explanation": "\"To you\" is \"te\"."
@@ -89,7 +92,8 @@
       "options": [
         "la",
         "le",
-        "ella"
+        "ella",
+        "se"
       ],
       "correct_index": 1,
       "explanation": "\"To her\" is \"le\", also when the name is there."
@@ -99,7 +103,8 @@
       "options": [
         "Les",
         "Nosotros",
-        "Nos"
+        "Nos",
+        "Se"
       ],
       "correct_index": 2,
       "explanation": "\"To us\" is \"nos\"."
@@ -109,7 +114,8 @@
       "options": [
         "los",
         "le",
-        "les"
+        "les",
+        "se"
       ],
       "correct_index": 2,
       "explanation": "\"To them\" is \"les\"."
@@ -119,7 +125,8 @@
       "options": [
         "nadar",
         "nadando",
-        "nado"
+        "nado",
+        "nada"
       ],
       "correct_index": 0,
       "explanation": "After \"gusta\" the verb is an infinitive."
@@ -129,7 +136,8 @@
       "options": [
         "me gusta perros",
         "me gustan los perros",
-        "yo gusto los perros"
+        "yo gusto los perros",
+        "me gusto los perros"
       ],
       "correct_index": 1,
       "explanation": "Dogs please me: the verb is plural and the noun keeps its article."
@@ -139,7 +147,8 @@
       "options": [
         "gustan",
         "gusto",
-        "gusta"
+        "gusta",
+        "gustas"
       ],
       "correct_index": 2,
       "explanation": "Verbs count as one thing: gusta."
@@ -149,7 +158,8 @@
       "options": [
         "me",
         "mi",
-        "yo"
+        "yo",
+        "mí"
       ],
       "correct_index": 0,
       "explanation": "\"To me\" is \"me\", and \"no\" stands in front of it."
@@ -159,7 +169,8 @@
       "options": [
         "A",
         "En",
-        "De"
+        "De",
+        "Con"
       ],
       "correct_index": 0,
       "explanation": "A name takes \"a\" with gustar."
@@ -169,7 +180,8 @@
       "options": [
         "le",
         "les",
-        "se"
+        "se",
+        "los"
       ],
       "correct_index": 1,
       "explanation": "\"To you all\" is \"les\"."
@@ -179,7 +191,8 @@
       "options": [
         "gusta",
         "gustan",
-        "gusto"
+        "gusto",
+        "gustas"
       ],
       "correct_index": 1,
       "explanation": "Several apples: gustan."
@@ -189,7 +202,8 @@
       "options": [
         "gusta",
         "gustan",
-        "gustas"
+        "gustas",
+        "gusto"
       ],
       "correct_index": 0,
       "explanation": "One thing, ice cream: gusta."
@@ -199,7 +213,8 @@
       "options": [
         "gusto",
         "gusta",
-        "gustan"
+        "gustan",
+        "gustas"
       ],
       "correct_index": 2,
       "explanation": "Several films please me: \"gustan\"."
@@ -209,7 +224,8 @@
       "options": [
         "gustan",
         "gusta",
-        "gustas"
+        "gustas",
+        "gusto"
       ],
       "correct_index": 1,
       "explanation": "A verb after it takes \"gusta\"."
@@ -219,7 +235,8 @@
       "options": [
         "le",
         "lo",
-        "se"
+        "se",
+        "la"
       ],
       "correct_index": 0,
       "explanation": "To him is \"le\"."
@@ -229,7 +246,8 @@
       "options": [
         "yo",
         "mi",
-        "me"
+        "me",
+        "mí"
       ],
       "correct_index": 2,
       "explanation": "\"A mí\" goes with \"me\"."
@@ -239,7 +257,8 @@
       "options": [
         "gustamos",
         "gusta",
-        "gustan"
+        "gustan",
+        "gusto"
       ],
       "correct_index": 1,
       "explanation": "The song is one thing: \"gusta\"."
@@ -249,7 +268,8 @@
       "options": [
         "tú",
         "ti",
-        "tu"
+        "tu",
+        "te"
       ],
       "correct_index": 1,
       "explanation": "After \"a\" you say \"ti\"."

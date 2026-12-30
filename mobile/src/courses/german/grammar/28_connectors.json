@@ -59,7 +59,8 @@
       "options": [
         "gehe ich",
         "ich ins gehe",
-        "ich gehe"
+        "ich gehe",
+        "ich gehen"
       ],
       "correct_index": 0,
       "explanation": "After \"deshalb\" the verb comes right away."
@@ -69,7 +70,8 @@
       "options": [
         "deshalb",
         "trotzdem",
-        "denn"
+        "denn",
+        "weil"
       ],
       "correct_index": 1,
       "explanation": "\"Still, anyway\" is \"trotzdem\"."
@@ -79,7 +81,8 @@
       "options": [
         "deshalb",
         "weil",
-        "trotzdem"
+        "trotzdem",
+        "denn"
       ],
       "correct_index": 0,
       "explanation": "\"That's why\" is \"deshalb\"."
@@ -89,7 +92,8 @@
       "options": [
         "regnet es",
         "es regnet",
-        "es regnen"
+        "es regnen",
+        "regnen es"
       ],
       "correct_index": 1,
       "explanation": "After \"denn\" the order stays normal."
@@ -99,7 +103,8 @@
       "options": [
         "weil",
         "denn",
-        "deshalb"
+        "deshalb",
+        "obwohl"
       ],
       "correct_index": 1,
       "explanation": "The verb is not at the end, so it is \"denn\"."
@@ -109,7 +114,8 @@
       "options": [
         "denn",
         "deshalb",
-        "weil"
+        "weil",
+        "trotzdem"
       ],
       "correct_index": 2,
       "explanation": "The verb is at the end, so it is \"weil\"."
@@ -119,7 +125,8 @@
       "options": [
         "sondern",
         "denn",
-        "oder"
+        "oder",
+        "weil"
       ],
       "correct_index": 0,
       "explanation": "After \"nicht\" you put it right with \"sondern\"."
@@ -129,7 +136,8 @@
       "options": [
         "denn",
         "sondern",
-        "aber"
+        "aber",
+        "weil"
       ],
       "correct_index": 2,
       "explanation": "There is no \"not\" to put right: \"aber\"."
@@ -139,7 +147,8 @@
       "options": [
         "sonst",
         "und",
-        "deshalb"
+        "deshalb",
+        "weil"
       ],
       "correct_index": 0,
       "explanation": "\"Otherwise\" is \"sonst\"."
@@ -149,7 +158,8 @@
       "options": [
         "arbeiten",
         "arbeite",
-        "arbeitet"
+        "arbeitet",
+        "arbeitest"
       ],
       "correct_index": 1,
       "explanation": "After \"dann\" the verb comes right away: ich arbeite."
@@ -159,7 +169,8 @@
       "options": [
         "Paul arbeitet",
         "Paul arbeiten",
-        "arbeitet Paul"
+        "arbeitet Paul",
+        "arbeiten Paul"
       ],
       "correct_index": 2,
       "explanation": "After \"trotzdem\" the verb comes right away."
@@ -169,7 +180,8 @@
       "options": [
         "oder",
         "aber",
-        "denn"
+        "denn",
+        "sondern"
       ],
       "correct_index": 0,
       "explanation": "A choice is \"oder\"."
@@ -179,7 +191,8 @@
       "options": [
         "Sonst",
         "Trotzdem",
-        "Außerdem"
+        "Außerdem",
+        "Denn"
       ],
       "correct_index": 2,
       "explanation": "\"Besides\" is \"außerdem\"."
@@ -189,7 +202,8 @@
       "options": [
         "sondern",
         "deshalb",
-        "denn"
+        "denn",
+        "oder"
       ],
       "correct_index": 0,
       "explanation": "After \"kein\" you put it right with \"sondern\"."
@@ -199,7 +213,8 @@
       "options": [
         "Paul deckt",
         "Paul decken",
-        "deckt Paul"
+        "deckt Paul",
+        "decken Paul"
       ],
       "correct_index": 0,
       "explanation": "After \"und\" the order stays normal."
@@ -209,7 +224,8 @@
       "options": [
         "denn",
         "aber",
-        "sondern"
+        "sondern",
+        "weil"
       ],
       "correct_index": 1,
       "explanation": "The second part does not put the first one right: \"aber\"."
@@ -219,7 +235,8 @@
       "options": [
         "geht wir",
         "gehen wir",
-        "wir gehen"
+        "wir gehen",
+        "wir geht"
       ],
       "correct_index": 1,
       "explanation": "After \"danach\" the verb comes right away."
@@ -229,7 +246,8 @@
       "options": [
         "nimmt wir",
         "wir nehmen",
-        "nehmen wir"
+        "nehmen wir",
+        "wir nimmt"
       ],
       "correct_index": 2,
       "explanation": "After \"deshalb\" the verb comes right away."
@@ -239,7 +257,8 @@
       "options": [
         "weil",
         "denn",
-        "trotzdem"
+        "trotzdem",
+        "deshalb"
       ],
       "correct_index": 1,
       "explanation": "The verb is not at the end, so it is \"denn\"."
@@ -249,7 +268,8 @@
       "options": [
         "aber",
         "deshalb",
-        "trotzdem"
+        "trotzdem",
+        "denn"
       ],
       "correct_index": 2,
       "explanation": "The verb comes right after, so it is \"trotzdem\"."
@@ -259,7 +279,8 @@
       "options": [
         "werden du",
         "du wirst",
-        "wirst du"
+        "wirst du",
+        "du werden"
       ],
       "correct_index": 2,
       "explanation": "After \"sonst\" the verb comes right away."

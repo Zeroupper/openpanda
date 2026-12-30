@@ -39,7 +39,8 @@
       "options": [
         "can",
         "cans",
-        "can to"
+        "can to",
+        "could to"
       ],
       "correct_index": 0,
       "explanation": "'Can' után alapalak, nincs -s."
@@ -49,7 +50,8 @@
       "options": [
         "can",
         "could",
-        "cans"
+        "cans",
+        "could to"
       ],
       "correct_index": 1,
       "explanation": "Múltbeli képesség: 'could'."
@@ -59,7 +61,8 @@
       "options": [
         "Can",
         "Do can",
-        "Are"
+        "Are",
+        "Can to"
       ],
       "correct_index": 0,
       "explanation": "Kérdés: 'Can you…?', segédige nélkül."
@@ -69,7 +72,8 @@
       "options": [
         "can",
         "cans",
-        "can to"
+        "can to",
+        "could to"
       ],
       "correct_index": 0,
       "explanation": "A 'can' után a főige alapalakban áll, és nem kap -s-t."
@@ -79,7 +83,8 @@
       "options": [
         "can",
         "do can",
-        "are can"
+        "are can",
+        "can to"
       ],
       "correct_index": 0,
       "explanation": "A 'can' a képességet fejezi ki, és főige alapalakban követi."
@@ -89,7 +94,8 @@
       "options": [
         "can't to",
         "don't can",
-        "can't"
+        "can't",
+        "not can"
       ],
       "correct_index": 2,
       "explanation": "A 'can' tagadása 'can't' (vagy 'cannot'), utána 'to' nélkül áll az ige."
@@ -99,7 +105,8 @@
       "options": [
         "Can",
         "Cans",
-        "Is"
+        "Is",
+        "Can to"
       ],
       "correct_index": 0,
       "explanation": "A 'can' kérdés formában nem használ 'do' segédigét."
@@ -109,7 +116,8 @@
       "options": [
         "cans",
         "can",
-        "can to"
+        "can to",
+        "could to"
       ],
       "correct_index": 1,
       "explanation": "A 'can' minden személyben változatlan, utána 'to' nélkül áll az ige."
@@ -119,7 +127,8 @@
       "options": [
         "cans",
         "can to",
-        "can"
+        "can",
+        "could to"
       ],
       "correct_index": 2,
       "explanation": "A 'can' után a főige alapalakban, 'to' nélkül."
@@ -129,7 +138,8 @@
       "options": [
         "can",
         "cans",
-        "can to"
+        "can to",
+        "could to"
       ],
       "correct_index": 0,
       "explanation": "A 'can' képességet fejez ki."
@@ -139,7 +149,8 @@
       "options": [
         "Cans",
         "Can",
-        "Are"
+        "Are",
+        "Can to"
       ],
       "correct_index": 1,
       "explanation": "Kérdésben a 'can' az alany elé kerül, 'do' nélkül."
@@ -149,7 +160,8 @@
       "options": [
         "can't to",
         "don't can",
-        "can't"
+        "can't",
+        "not can"
       ],
       "correct_index": 2,
       "explanation": "A 'can' tagadása 'can't' (vagy 'cannot'), utána 'to' nélkül áll az ige."
@@ -159,7 +171,8 @@
       "options": [
         "Can",
         "Cans",
-        "Are"
+        "Are",
+        "Can to"
       ],
       "correct_index": 0,
       "explanation": "Kérdésben 'Can you' a helyes forma."
@@ -169,7 +182,8 @@
       "options": [
         "can't to",
         "can't",
-        "don't can"
+        "don't can",
+        "not can"
       ],
       "correct_index": 1,
       "explanation": "A 'can' tagadása 'can't' (vagy 'cannot'), utána 'to' nélkül áll az ige."
@@ -179,7 +193,8 @@
       "options": [
         "cans",
         "can to",
-        "can"
+        "can",
+        "could to"
       ],
       "correct_index": 2,
       "explanation": "A 'can' után a főige alapalakban, he/she/it után sem kap -s-t."
@@ -189,7 +204,8 @@
       "options": [
         "Can",
         "Cans",
-        "Am"
+        "Am",
+        "Can to"
       ],
       "correct_index": 0,
       "explanation": "Kérdésben a 'can' nem használ 'do' segédigét."
@@ -199,7 +215,8 @@
       "options": [
         "cans",
         "can",
-        "can to"
+        "can to",
+        "could to"
       ],
       "correct_index": 1,
       "explanation": "A 'can' után a főige alapalakban."
@@ -209,7 +226,8 @@
       "options": [
         "can't to",
         "don't can",
-        "can't"
+        "can't",
+        "not can"
       ],
       "correct_index": 2,
       "explanation": "A 'can' tagadása 'can't' (vagy 'cannot'), utána 'to' nélkül áll az ige."
@@ -219,7 +237,8 @@
       "options": [
         "can",
         "cans",
-        "can to"
+        "can to",
+        "could to"
       ],
       "correct_index": 0,
       "explanation": "A 'can' képességet fejez ki, és után a főige alapalak."
@@ -229,7 +248,8 @@
       "options": [
         "Cans",
         "Can",
-        "Is"
+        "Is",
+        "Can to"
       ],
       "correct_index": 1,
       "explanation": "Kérdésben a 'can' önmagában fordul elő."
@@ -239,7 +259,8 @@
       "options": [
         "can't to",
         "don't can",
-        "can't"
+        "can't",
+        "not can"
       ],
       "correct_index": 2,
       "explanation": "A 'can' tagadása 'can't' (vagy 'cannot'), utána 'to' nélkül áll az ige."
@@ -249,7 +270,8 @@
       "options": [
         "can't",
         "can't to",
-        "don't can"
+        "don't can",
+        "not can"
       ],
       "correct_index": 0,
       "explanation": "A 'can' tagadása 'can't' (vagy 'cannot'), utána 'to' nélkül áll az ige."
@@ -259,7 +281,8 @@
       "options": [
         "Cans",
         "Can",
-        "Are"
+        "Are",
+        "Can to"
       ],
       "correct_index": 1,
       "explanation": "Kérdésben 'Can you' a helyes forma."
@@ -269,7 +292,8 @@
       "options": [
         "can't to",
         "don't can",
-        "can't"
+        "can't",
+        "not can"
       ],
       "correct_index": 2,
       "explanation": "A 'can' tagadása 'can't' (vagy 'cannot'), utána 'to' nélkül áll az ige."
@@ -279,7 +303,8 @@
       "options": [
         "can",
         "cans",
-        "can to"
+        "can to",
+        "could to"
       ],
       "correct_index": 0,
       "explanation": "A 'can' képességet fejez ki, és után a főige alapalak."
@@ -289,7 +314,8 @@
       "options": [
         "cans",
         "can",
-        "can to"
+        "can to",
+        "could to"
       ],
       "correct_index": 1,
       "explanation": "A 'can' a képességet fejezi ki."
@@ -299,7 +325,8 @@
       "options": [
         "Cans",
         "Is",
-        "Can"
+        "Can",
+        "Can to"
       ],
       "correct_index": 2,
       "explanation": "Kérdésben a 'can' nem használ 'do' segédigét."
@@ -309,7 +336,8 @@
       "options": [
         "can't",
         "can't to",
-        "don't can"
+        "don't can",
+        "not can"
       ],
       "correct_index": 0,
       "explanation": "A 'can' tagadása 'can't' (vagy 'cannot'), utána 'to' nélkül áll az ige."
@@ -319,7 +347,8 @@
       "options": [
         "cans",
         "can",
-        "can to"
+        "can to",
+        "could to"
       ],
       "correct_index": 1,
       "explanation": "A 'can' képességet fejez ki."
@@ -329,7 +358,8 @@
       "options": [
         "can't to",
         "don't can",
-        "can't"
+        "can't",
+        "not can"
       ],
       "correct_index": 2,
       "explanation": "A 'can' tagadása 'can't' (vagy 'cannot'), utána 'to' nélkül áll az ige."
@@ -339,7 +369,8 @@
       "options": [
         "Can",
         "Cans",
-        "Are"
+        "Are",
+        "Can to"
       ],
       "correct_index": 0,
       "explanation": "Kérdésben a 'can' önmagában használatos."
@@ -349,7 +380,8 @@
       "options": [
         "cans",
         "can",
-        "can to"
+        "can to",
+        "could to"
       ],
       "correct_index": 1,
       "explanation": "A 'can' képességet fejez ki, és után a főige alapalak."
@@ -359,7 +391,8 @@
       "options": [
         "can't to",
         "don't can",
-        "can't"
+        "can't",
+        "not can"
       ],
       "correct_index": 2,
       "explanation": "A 'can' tagadása 'can't' (vagy 'cannot'), utána 'to' nélkül áll az ige."
@@ -369,7 +402,8 @@
       "options": [
         "Can",
         "Cans",
-        "Are"
+        "Are",
+        "Can to"
       ],
       "correct_index": 0,
       "explanation": "Kérdésben 'Can you' a helyes forma."
@@ -379,7 +413,8 @@
       "options": [
         "cans",
         "can",
-        "can to"
+        "can to",
+        "could to"
       ],
       "correct_index": 1,
       "explanation": "A 'can' után a főige alapalakban."
@@ -389,7 +424,8 @@
       "options": [
         "can't to",
         "don't can",
-        "can't"
+        "can't",
+        "not can"
       ],
       "correct_index": 2,
       "explanation": "A 'can' tagadása 'can't' (vagy 'cannot'), utána 'to' nélkül áll az ige."
@@ -399,7 +435,8 @@
       "options": [
         "can",
         "cans",
-        "can to"
+        "can to",
+        "could to"
       ],
       "correct_index": 0,
       "explanation": "A 'can' képességet fejez ki."
@@ -409,7 +446,8 @@
       "options": [
         "Cans",
         "Can",
-        "Am"
+        "Am",
+        "Can to"
       ],
       "correct_index": 1,
       "explanation": "Kérdésben a 'can' nem használ 'do' segédigét."
@@ -419,7 +457,8 @@
       "options": [
         "can't to",
         "don't can",
-        "can't"
+        "can't",
+        "not can"
       ],
       "correct_index": 2,
       "explanation": "A 'can' tagadása 'can't' (vagy 'cannot'), utána 'to' nélkül áll az ige."
@@ -429,7 +468,8 @@
       "options": [
         "can",
         "cans",
-        "can to"
+        "can to",
+        "could to"
       ],
       "correct_index": 0,
       "explanation": "A 'can' képességet fejez ki, és után a főige alapalak."
@@ -439,7 +479,8 @@
       "options": [
         "Cans",
         "Can",
-        "Are"
+        "Are",
+        "Can to"
       ],
       "correct_index": 1,
       "explanation": "Kérdésben a 'can' önmagában fordul elő."
@@ -449,7 +490,8 @@
       "options": [
         "can't to",
         "don't can",
-        "can't"
+        "can't",
+        "not can"
       ],
       "correct_index": 2,
       "explanation": "A 'can' tagadása 'can't' (vagy 'cannot'), utána 'to' nélkül áll az ige."
@@ -459,7 +501,8 @@
       "options": [
         "can",
         "cans",
-        "can to"
+        "can to",
+        "could to"
       ],
       "correct_index": 0,
       "explanation": "A 'can' után a főige alapalakban."
@@ -469,7 +512,8 @@
       "options": [
         "Cans",
         "Can",
-        "Are"
+        "Are",
+        "Can to"
       ],
       "correct_index": 1,
       "explanation": "Kérdésben a 'can' nem használ 'do' segédigét."
@@ -479,7 +523,8 @@
       "options": [
         "can't to",
         "don't can",
-        "can't"
+        "can't",
+        "not can"
       ],
       "correct_index": 2,
       "explanation": "A 'can' tagadása 'can't' (vagy 'cannot'), utána 'to' nélkül áll az ige."
@@ -489,7 +534,8 @@
       "options": [
         "can",
         "cans",
-        "can to"
+        "can to",
+        "could to"
       ],
       "correct_index": 0,
       "explanation": "A 'can' képességet fejez ki."
@@ -499,7 +545,8 @@
       "options": [
         "Cans",
         "Can",
-        "Is"
+        "Is",
+        "Can to"
       ],
       "correct_index": 1,
       "explanation": "Kérdésben 'Can he' a helyes forma."
@@ -509,7 +556,8 @@
       "options": [
         "cans",
         "can to",
-        "can"
+        "can",
+        "could to"
       ],
       "correct_index": 2,
       "explanation": "'Can' képességet fejez ki, és he után nem kap -s-t: 'can', nem 'cans'."
@@ -519,7 +567,8 @@
       "options": [
         "Can",
         "Cans",
-        "Are"
+        "Are",
+        "Can to"
       ],
       "correct_index": 0,
       "explanation": "'Can' nem használ do/does segédigét kérdésben: 'Can they…?'"
@@ -529,7 +578,8 @@
       "options": [
         "can't to",
         "can't",
-        "don't can"
+        "don't can",
+        "not can"
       ],
       "correct_index": 1,
       "explanation": "A 'can' tagadása 'can't' (vagy 'cannot'), utána 'to' nélkül áll az ige."

@@ -75,7 +75,8 @@
       "options": [
         "Woher",
         "Wohin",
-        "Wo"
+        "Wo",
+        "Wann"
       ],
       "correct_index": 2,
       "explanation": "You ask where somebody is: wo."
@@ -85,7 +86,8 @@
       "options": [
         "Wohin",
         "Wo",
-        "Woher"
+        "Woher",
+        "Wer"
       ],
       "correct_index": 2,
       "explanation": "You ask where from: woher."
@@ -95,7 +97,8 @@
       "options": [
         "Wohin",
         "Woher",
-        "Wo"
+        "Wo",
+        "Wann"
       ],
       "correct_index": 0,
       "explanation": "You ask where to: wohin."
@@ -105,7 +108,8 @@
       "options": [
         "Wo",
         "Wer",
-        "Was"
+        "Was",
+        "Wie"
       ],
       "correct_index": 1,
       "explanation": "The answer is a person: wer."
@@ -115,7 +119,8 @@
       "options": [
         "Wer",
         "Wie",
-        "Was"
+        "Was",
+        "Wo"
       ],
       "correct_index": 2,
       "explanation": "The answer is a thing: was."
@@ -125,7 +130,8 @@
       "options": [
         "Was",
         "Wie",
-        "Wer"
+        "Wer",
+        "Wo"
       ],
       "correct_index": 1,
       "explanation": "German asks \"how are you called\": wie heißen Sie?"
@@ -135,7 +141,8 @@
       "options": [
         "Wie",
         "Wo",
-        "Wann"
+        "Wann",
+        "Wer"
       ],
       "correct_index": 2,
       "explanation": "The answer is a time: wann."
@@ -145,7 +152,8 @@
       "options": [
         "Warum",
         "Wo",
-        "Wann"
+        "Wann",
+        "Wer"
       ],
       "correct_index": 0,
       "explanation": "The answer is a reason: warum."
@@ -155,7 +163,8 @@
       "options": [
         "lange",
         "alt",
-        "viele"
+        "viele",
+        "viel"
       ],
       "correct_index": 2,
       "explanation": "Things you can count take \"wie viele\"."
@@ -165,7 +174,8 @@
       "options": [
         "lang",
         "viele",
-        "viel"
+        "viel",
+        "spät"
       ],
       "correct_index": 2,
       "explanation": "A price is \"wie viel\"."
@@ -175,7 +185,8 @@
       "options": [
         "alt",
         "spät",
-        "viel"
+        "viel",
+        "viele"
       ],
       "correct_index": 0,
       "explanation": "\"How old\" is \"wie alt\"."
@@ -185,7 +196,8 @@
       "options": [
         "spät",
         "alt",
-        "lange"
+        "lange",
+        "viele"
       ],
       "correct_index": 0,
       "explanation": "\"What time is it?\" is \"Wie spät ist es?\"."
@@ -195,7 +207,8 @@
       "options": [
         "Was",
         "Möchtest",
-        "Wie"
+        "Wie",
+        "Möchtet"
       ],
       "correct_index": 1,
       "explanation": "A yes or no question starts with the verb."
@@ -205,7 +218,8 @@
       "options": [
         "machst du",
         "du machst",
-        "tust machen"
+        "tust machen",
+        "du machen"
       ],
       "correct_index": 0,
       "explanation": "The verb comes right after the question word: was machst du?"
@@ -215,7 +229,8 @@
       "options": [
         "Macht",
         "Spricht",
-        "Tut"
+        "Tut",
+        "Sprechen"
       ],
       "correct_index": 1,
       "explanation": "There is no \"do\" in German. The verb itself comes first."
@@ -225,7 +240,8 @@
       "options": [
         "macht",
         "gehst",
-        "geht"
+        "geht",
+        "gehen"
       ],
       "correct_index": 2,
       "explanation": "\"How are you?\" is \"Wie geht es Ihnen?\"."
@@ -235,7 +251,8 @@
       "options": [
         "Welcher",
         "Welches",
-        "Welche"
+        "Welche",
+        "Welchen"
       ],
       "correct_index": 1,
       "explanation": "\"Das Buch\", so \"welches Buch\"."
@@ -245,7 +262,8 @@
       "options": [
         "Welches",
         "Welcher",
-        "Welchen"
+        "Welchen",
+        "Welche"
       ],
       "correct_index": 2,
       "explanation": "\"Der Film\" is the object: welchen Film."
@@ -255,7 +273,8 @@
       "options": [
         "Welches",
         "Welche",
-        "Welcher"
+        "Welcher",
+        "Welchen"
       ],
       "correct_index": 2,
       "explanation": "\"Der Tag\", so \"welcher Tag\"."
@@ -265,7 +284,8 @@
       "options": [
         "Was",
         "Wie",
-        "Wann"
+        "Wann",
+        "Wo"
       ],
       "correct_index": 1,
       "explanation": "\"How long\" is \"wie lange\"."
@@ -275,7 +295,8 @@
       "options": [
         "Stunde",
         "Zeit",
-        "Uhr"
+        "Uhr",
+        "Minute"
       ],
       "correct_index": 2,
       "explanation": "\"At what time?\" is \"Um wie viel Uhr?\"."

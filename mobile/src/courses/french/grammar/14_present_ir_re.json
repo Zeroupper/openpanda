@@ -55,7 +55,8 @@
       "options": [
         "fine",
         "finis",
-        "finit"
+        "finit",
+        "finissent"
       ],
       "correct_index": 1,
       "explanation": "Finir: je finis."
@@ -65,7 +66,8 @@
       "options": [
         "finissent",
         "finissons",
-        "finons"
+        "finons",
+        "finissez"
       ],
       "correct_index": 1,
       "explanation": "With \"nous\" there is -iss-: finissons."
@@ -75,7 +77,8 @@
       "options": [
         "choisent",
         "choisissent",
-        "choisit"
+        "choisit",
+        "choisissons"
       ],
       "correct_index": 1,
       "explanation": "In the plural there is -iss-: choisissent."
@@ -85,7 +88,8 @@
       "options": [
         "vends",
         "vend",
-        "vendt"
+        "vendt",
+        "vendent"
       ],
       "correct_index": 1,
       "explanation": "Il has no ending: vend."
@@ -95,7 +99,8 @@
       "options": [
         "attende",
         "attend",
-        "attends"
+        "attends",
+        "attendez"
       ],
       "correct_index": 2,
       "explanation": "Je takes -s: j'attends."
@@ -105,7 +110,8 @@
       "options": [
         "entendons",
         "entendez",
-        "entendent"
+        "entendent",
+        "entends"
       ],
       "correct_index": 1,
       "explanation": "Vous takes -ez: entendez."
@@ -115,7 +121,8 @@
       "options": [
         "dorme",
         "dors",
-        "dort"
+        "dort",
+        "dorment"
       ],
       "correct_index": 2,
       "explanation": "Dormir: il dort."
@@ -125,7 +132,8 @@
       "options": [
         "dormissons",
         "dorons",
-        "dormons"
+        "dormons",
+        "dormez"
       ],
       "correct_index": 2,
       "explanation": "\"Dormir\" has no -iss-: dormons."
@@ -133,9 +141,10 @@
     {
       "prompt": "Le train ___ à midi. (partir)",
       "options": [
-        "partit",
+        "partez",
         "parte",
-        "part"
+        "part",
+        "pars"
       ],
       "correct_index": 2,
       "explanation": "Partir: il part."
@@ -145,7 +154,8 @@
       "options": [
         "sortis",
         "sors",
-        "sort"
+        "sort",
+        "sortent"
       ],
       "correct_index": 1,
       "explanation": "Sortir: je sors."
@@ -155,7 +165,8 @@
       "options": [
         "ouvris",
         "ouvrez",
-        "ouvres"
+        "ouvres",
+        "ouvre"
       ],
       "correct_index": 2,
       "explanation": "\"Ouvrir\" takes the endings of -er: tu ouvres."
@@ -165,7 +176,8 @@
       "options": [
         "lit",
         "lise",
-        "lis"
+        "lis",
+        "lisent"
       ],
       "correct_index": 0,
       "explanation": "Lire: elle lit."
@@ -175,7 +187,8 @@
       "options": [
         "écrivons",
         "écrions",
-        "écrivez"
+        "écrivez",
+        "écrivent"
       ],
       "correct_index": 0,
       "explanation": "Écrire: nous écrivons."
@@ -185,7 +198,8 @@
       "options": [
         "répond",
         "réponsent",
-        "répondent"
+        "répondent",
+        "répondons"
       ],
       "correct_index": 2,
       "explanation": "They take -ent: répondent."
@@ -195,7 +209,8 @@
       "options": [
         "perds",
         "perdes",
-        "perd"
+        "perd",
+        "perdez"
       ],
       "correct_index": 0,
       "explanation": "Tu takes -s: perds."
@@ -205,7 +220,8 @@
       "options": [
         "choisez",
         "choisissent",
-        "choisissez"
+        "choisissez",
+        "choisis"
       ],
       "correct_index": 2,
       "explanation": "With \"vous\" there is -iss-: choisissez."
@@ -215,7 +231,8 @@
       "options": [
         "partissent",
         "part",
-        "partent"
+        "partent",
+        "partons"
       ],
       "correct_index": 2,
       "explanation": "\"Partir\" has no -iss-: partent."
@@ -225,7 +242,8 @@
       "options": [
         "ouvre",
         "ouvres",
-        "ouvrit"
+        "ouvrons",
+        "ouvrent"
       ],
       "correct_index": 0,
       "explanation": "\"Ouvrir\" takes the endings of -er: il ouvre."
@@ -235,7 +253,8 @@
       "options": [
         "grandit",
         "grandissent",
-        "grandent"
+        "grandent",
+        "grandissons"
       ],
       "correct_index": 1,
       "explanation": "In the plural there is -iss-: grandissent."
@@ -245,7 +264,8 @@
       "options": [
         "lit",
         "lire",
-        "lis"
+        "lis",
+        "lisent"
       ],
       "correct_index": 2,
       "explanation": "Lire: je lis."

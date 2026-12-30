@@ -65,7 +65,8 @@
       "options": [
         "ne",
         "n'",
-        "non"
+        "non",
+        "pas"
       ],
       "correct_index": 0,
       "explanation": "\"Ne\" goes in front of the verb."
@@ -75,7 +76,8 @@
       "options": [
         "n'",
         "non",
-        "ne"
+        "ne",
+        "pas"
       ],
       "correct_index": 0,
       "explanation": "Before a vowel \"ne\" becomes \"n'\"."
@@ -85,7 +87,8 @@
       "options": [
         "non",
         "ne",
-        "pas"
+        "pas",
+        "n'"
       ],
       "correct_index": 2,
       "explanation": "\"Not\" is \"ne … pas\"."
@@ -95,7 +98,8 @@
       "options": [
         "Non",
         "Ne",
-        "Pas"
+        "Pas",
+        "N'"
       ],
       "correct_index": 0,
       "explanation": "The answer \"no\" is \"non\"."
@@ -105,7 +109,8 @@
       "options": [
         "de",
         "une",
-        "la"
+        "d'",
+        "un"
       ],
       "correct_index": 0,
       "explanation": "After \"ne … pas\", \"une\" becomes \"de\"."
@@ -115,7 +120,8 @@
       "options": [
         "d'",
         "l'",
-        "de l'"
+        "de l'",
+        "de"
       ],
       "correct_index": 0,
       "explanation": "After \"ne … pas\", \"de l'\" becomes \"d'\"."
@@ -125,7 +131,8 @@
       "options": [
         "le",
         "du",
-        "de"
+        "de",
+        "d'"
       ],
       "correct_index": 0,
       "explanation": "\"Le, la, les\" stay the same after a \"not\"."
@@ -135,7 +142,8 @@
       "options": [
         "jamais",
         "personne",
-        "rien"
+        "rien",
+        "non"
       ],
       "correct_index": 0,
       "explanation": "\"Never\" is \"ne … jamais\"."
@@ -145,7 +153,8 @@
       "options": [
         "pas",
         "personne",
-        "rien"
+        "rien",
+        "jamais"
       ],
       "correct_index": 2,
       "explanation": "\"Nothing\" is \"ne … rien\"."
@@ -155,7 +164,8 @@
       "options": [
         "rien",
         "personne",
-        "jamais"
+        "jamais",
+        "pas"
       ],
       "correct_index": 1,
       "explanation": "\"Nobody\" is \"ne … personne\"."
@@ -165,7 +175,8 @@
       "options": [
         "jamais",
         "plus",
-        "rien"
+        "rien",
+        "personne"
       ],
       "correct_index": 1,
       "explanation": "\"Not any more\" is \"ne … plus\"."
@@ -175,7 +186,8 @@
       "options": [
         "du",
         "de",
-        "un"
+        "un",
+        "des"
       ],
       "correct_index": 2,
       "explanation": "With \"être\" nothing changes: pas un problème."
@@ -184,8 +196,9 @@
       "prompt": "Nous n'avons pas ___ enfants.",
       "options": [
         "d'",
-        "les",
-        "des"
+        "un",
+        "des",
+        "de"
       ],
       "correct_index": 0,
       "explanation": "After \"ne … pas\", \"des\" becomes \"d'\" before a vowel."
@@ -195,7 +208,8 @@
       "options": [
         "viens-tu",
         "venir",
-        "viens"
+        "viens",
+        "vient"
       ],
       "correct_index": 2,
       "explanation": "The verb stands between \"ne\" and \"pas\"."
@@ -205,7 +219,8 @@
       "options": [
         "ne",
         "non",
-        "n'"
+        "n'",
+        "pas"
       ],
       "correct_index": 2,
       "explanation": "Before a vowel \"ne\" becomes \"n'\"."
@@ -213,9 +228,10 @@
     {
       "prompt": "Je ne mange pas ___ viande.",
       "options": [
-        "la",
+        "d'",
         "de la",
-        "de"
+        "de",
+        "du"
       ],
       "correct_index": 2,
       "explanation": "After \"ne … pas\", \"de la\" becomes \"de\"."
@@ -225,7 +241,8 @@
       "options": [
         "Pas",
         "Personne",
-        "Rien"
+        "Rien",
+        "Jamais"
       ],
       "correct_index": 1,
       "explanation": "\"Personne\" can also come first, with \"ne\"."
@@ -235,7 +252,8 @@
       "options": [
         "Pas",
         "Ne",
-        "Non"
+        "Non",
+        "Rien"
       ],
       "correct_index": 2,
       "explanation": "The answer \"no\" is \"non\"."
@@ -245,7 +263,8 @@
       "options": [
         "pas",
         "rien",
-        "non"
+        "non",
+        "ne"
       ],
       "correct_index": 0,
       "explanation": "\"Not\" is \"ne … pas\"."
@@ -255,7 +274,8 @@
       "options": [
         "du",
         "de",
-        "le"
+        "le",
+        "des"
       ],
       "correct_index": 1,
       "explanation": "After a \"not\" of any kind, \"du\" becomes \"de\"."

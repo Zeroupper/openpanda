@@ -59,7 +59,8 @@
       "options": [
         "aveva",
         "era",
-        "avrà"
+        "avrà",
+        "abbia"
       ],
       "correct_index": 0,
       "explanation": "\"Mangiare\" goes with \"avere\": aveva mangiato."
@@ -69,7 +70,8 @@
       "options": [
         "era",
         "è",
-        "aveva"
+        "aveva",
+        "sarà"
       ],
       "correct_index": 0,
       "explanation": "\"Partire\" goes with \"essere\": era partito."
@@ -79,7 +81,8 @@
       "options": [
         "avessi",
         "ero",
-        "avevo"
+        "avevo",
+        "aveva"
       ],
       "correct_index": 2,
       "explanation": "\"Vedere\" goes with \"avere\": avevo visto."
@@ -89,7 +92,8 @@
       "options": [
         "uscire",
         "uscito",
-        "uscita"
+        "uscita",
+        "usciti"
       ],
       "correct_index": 2,
       "explanation": "With \"essere\" the ending agrees: uscita."
@@ -99,7 +103,8 @@
       "options": [
         "erano",
         "era",
-        "avevano"
+        "avevano",
+        "hanno"
       ],
       "correct_index": 0,
       "explanation": "Reflexive verbs go with \"essere\": si erano addormentati."
@@ -109,7 +114,8 @@
       "options": [
         "era",
         "avesse",
-        "aveva"
+        "aveva",
+        "avere"
       ],
       "correct_index": 2,
       "explanation": "He had lost them before: aveva perso."
@@ -119,7 +125,8 @@
       "options": [
         "ero",
         "avevo",
-        "sono"
+        "sono",
+        "abbia"
       ],
       "correct_index": 1,
       "explanation": "\"Lavorare\" goes with \"avere\": avevo lavorato."
@@ -129,7 +136,8 @@
       "options": [
         "finito",
         "finiti",
-        "finire"
+        "finire",
+        "finendo"
       ],
       "correct_index": 0,
       "explanation": "With \"avere\" the participle keeps its -o."
@@ -139,7 +147,8 @@
       "options": [
         "tornate",
         "tornato",
-        "tornati"
+        "tornati",
+        "tornare"
       ],
       "correct_index": 0,
       "explanation": "Several women: tornate."
@@ -149,7 +158,8 @@
       "options": [
         "eri",
         "avevi",
-        "aveva"
+        "aveva",
+        "avevo"
       ],
       "correct_index": 1,
       "explanation": "Tu avevi letto."
@@ -159,7 +169,8 @@
       "options": [
         "avrei",
         "avevo",
-        "ero"
+        "ero",
+        "era"
       ],
       "correct_index": 2,
       "explanation": "\"Being\" somewhere goes with \"essere\": ero stato."
@@ -169,7 +180,8 @@
       "options": [
         "scappato",
         "scappata",
-        "scappando"
+        "scappando",
+        "scappate"
       ],
       "correct_index": 0,
       "explanation": "\"Il ladro\" is masculine: scappato."
@@ -179,7 +191,8 @@
       "options": [
         "prenotuto",
         "prenotata",
-        "prenotato"
+        "prenotato",
+        "prenotare"
       ],
       "correct_index": 2,
       "explanation": "Verbs in -are take -ato: prenotato."
@@ -189,7 +202,8 @@
       "options": [
         "aveva",
         "era",
-        "avesse"
+        "avesse",
+        "avere"
       ],
       "correct_index": 0,
       "explanation": "\"Perdere\" goes with \"avere\": aveva perso."
@@ -199,7 +213,8 @@
       "options": [
         "avevate",
         "eravate",
-        "erano"
+        "erano",
+        "avete"
       ],
       "correct_index": 1,
       "explanation": "\"Uscire\" goes with \"essere\": eravate usciti."
@@ -209,7 +224,8 @@
       "options": [
         "erano",
         "avessero",
-        "avevano"
+        "avevano",
+        "abbiano"
       ],
       "correct_index": 2,
       "explanation": "\"Dire\" goes with \"avere\": avevano detto."
@@ -219,7 +235,8 @@
       "options": [
         "sarebbero",
         "avevano",
-        "erano"
+        "erano",
+        "hanno"
       ],
       "correct_index": 2,
       "explanation": "The ending in -i shows it is \"essere\": erano vissuti."
@@ -229,7 +246,8 @@
       "options": [
         "avevi",
         "hai",
-        "eri"
+        "eri",
+        "avessi"
       ],
       "correct_index": 2,
       "explanation": "Reflexive verbs go with \"essere\": ti eri trasferito."
@@ -239,7 +257,8 @@
       "options": [
         "vedo",
         "vedevo",
-        "ho visto"
+        "ho visto",
+        "vedrò"
       ],
       "correct_index": 1,
       "explanation": "\"The first time that\", told in the past, takes the imperfect here: vedevo."
@@ -249,7 +268,8 @@
       "options": [
         "fa",
         "aveva fatto",
-        "farà"
+        "farà",
+        "fare"
       ],
       "correct_index": 1,
       "explanation": "She made it before you ate it: aveva fatto."
@@ -259,7 +279,8 @@
       "options": [
         "avevo",
         "sono",
-        "ero"
+        "ero",
+        "ho"
       ],
       "correct_index": 2,
       "explanation": "Reflexive verbs go with \"essere\": mi ero svegliato."

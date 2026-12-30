@@ -58,7 +58,8 @@
       "options": [
         "faite",
         "faisé",
-        "fait"
+        "fait",
+        "faire"
       ],
       "correct_index": 2,
       "explanation": "Faire: fait."
@@ -68,7 +69,8 @@
       "options": [
         "prit",
         "pris",
-        "prendu"
+        "prendu",
+        "prendre"
       ],
       "correct_index": 1,
       "explanation": "Prendre: pris."
@@ -78,7 +80,8 @@
       "options": [
         "voyu",
         "vi",
-        "vu"
+        "vu",
+        "voir"
       ],
       "correct_index": 2,
       "explanation": "Voir: vu."
@@ -88,7 +91,8 @@
       "options": [
         "lu",
         "li",
-        "lit"
+        "lit",
+        "lire"
       ],
       "correct_index": 0,
       "explanation": "Lire: lu."
@@ -98,7 +102,8 @@
       "options": [
         "buvé",
         "bu",
-        "boit"
+        "boit",
+        "boire"
       ],
       "correct_index": 1,
       "explanation": "Boire: bu."
@@ -108,7 +113,8 @@
       "options": [
         "écri",
         "écrit",
-        "écrivé"
+        "écrivé",
+        "écrire"
       ],
       "correct_index": 1,
       "explanation": "Écrire: écrit."
@@ -118,7 +124,8 @@
       "options": [
         "ouvré",
         "ouvert",
-        "ouvri"
+        "ouvri",
+        "ouvrir"
       ],
       "correct_index": 1,
       "explanation": "Ouvrir: ouvert."
@@ -128,7 +135,8 @@
       "options": [
         "dis",
         "disé",
-        "dit"
+        "dit",
+        "dire"
       ],
       "correct_index": 2,
       "explanation": "Dire: dit."
@@ -138,7 +146,8 @@
       "options": [
         "été",
         "êtré",
-        "étais"
+        "étais",
+        "être"
       ],
       "correct_index": 0,
       "explanation": "Être: été."
@@ -148,7 +157,8 @@
       "options": [
         "avu",
         "été",
-        "eu"
+        "eu",
+        "avoir"
       ],
       "correct_index": 2,
       "explanation": "Avoir: eu."
@@ -158,7 +168,8 @@
       "options": [
         "comprit",
         "compris",
-        "comprendu"
+        "comprendu",
+        "comprendre"
       ],
       "correct_index": 1,
       "explanation": "Comprendre: compris."
@@ -168,7 +179,8 @@
       "options": [
         "mis",
         "mit",
-        "mettu"
+        "mettu",
+        "mettre"
       ],
       "correct_index": 0,
       "explanation": "Mettre: mis."
@@ -178,7 +190,8 @@
       "options": [
         "dû",
         "doit",
-        "devu"
+        "devu",
+        "devoir"
       ],
       "correct_index": 0,
       "explanation": "Devoir: dû, with a hat."
@@ -188,7 +201,8 @@
       "options": [
         "pouvu",
         "peut",
-        "pu"
+        "pu",
+        "pouvoir"
       ],
       "correct_index": 2,
       "explanation": "Pouvoir: pu."
@@ -198,7 +212,8 @@
       "options": [
         "voulé",
         "voulu",
-        "veut"
+        "veut",
+        "vouloir"
       ],
       "correct_index": 1,
       "explanation": "Vouloir: voulu."
@@ -208,7 +223,8 @@
       "options": [
         "reçu",
         "recu",
-        "recevu"
+        "recevu",
+        "recevoir"
       ],
       "correct_index": 0,
       "explanation": "Recevoir: reçu, with a ç."
@@ -218,7 +234,8 @@
       "options": [
         "offré",
         "offri",
-        "offert"
+        "offert",
+        "offrir"
       ],
       "correct_index": 2,
       "explanation": "Offrir: offert."
@@ -228,7 +245,8 @@
       "options": [
         "apprit",
         "apprendu",
-        "appris"
+        "appris",
+        "apprendre"
       ],
       "correct_index": 2,
       "explanation": "Apprendre: appris."
@@ -238,7 +256,8 @@
       "options": [
         "croyu",
         "croit",
-        "cru"
+        "cru",
+        "croire"
       ],
       "correct_index": 2,
       "explanation": "Croire: cru."
@@ -248,7 +267,8 @@
       "options": [
         "venus",
         "venis",
-        "vus"
+        "vus",
+        "venir"
       ],
       "correct_index": 0,
       "explanation": "Venir: venu, here in the plural."

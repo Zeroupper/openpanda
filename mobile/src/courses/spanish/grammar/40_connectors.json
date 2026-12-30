@@ -81,7 +81,8 @@
       "options": [
         "sino",
         "pero",
-        "aunque"
+        "aunque",
+        "por eso"
       ],
       "correct_index": 0,
       "explanation": "You correct a \"no\": sino."
@@ -91,7 +92,8 @@
       "options": [
         "porque",
         "pero",
-        "sino"
+        "sino",
+        "ni"
       ],
       "correct_index": 1,
       "explanation": "You add something and correct nothing: pero."
@@ -101,7 +103,8 @@
       "options": [
         "Porque",
         "Sin embargo",
-        "Aunque"
+        "Aunque",
+        "Sino"
       ],
       "correct_index": 2,
       "explanation": "\"Although\" is \"aunque\"."
@@ -111,7 +114,8 @@
       "options": [
         "aunque",
         "porque",
-        "así que"
+        "así que",
+        "sino"
       ],
       "correct_index": 2,
       "explanation": "The result: así que."
@@ -121,7 +125,8 @@
       "options": [
         "porque",
         "por eso",
-        "sino"
+        "sino",
+        "sin embargo"
       ],
       "correct_index": 0,
       "explanation": "The reason: porque."
@@ -131,7 +136,8 @@
       "options": [
         "así que",
         "porque",
-        "a causa de"
+        "a causa de",
+        "aunque"
       ],
       "correct_index": 2,
       "explanation": "Before a noun it is \"a causa de\"; \"porque\" needs a verb."
@@ -141,7 +147,8 @@
       "options": [
         "Aunque",
         "Sin embargo",
-        "Sino"
+        "Sino",
+        "Porque"
       ],
       "correct_index": 1,
       "explanation": "On its own at the start of a sentence: sin embargo."
@@ -151,7 +158,8 @@
       "options": [
         "y",
         "o",
-        "ni"
+        "ni",
+        "e"
       ],
       "correct_index": 2,
       "explanation": "\"Neither ... nor\" is \"ni ... ni\"."
@@ -161,7 +169,8 @@
       "options": [
         "e",
         "u",
-        "y"
+        "y",
+        "ni"
       ],
       "correct_index": 0,
       "explanation": "Before an i sound \"y\" becomes \"e\"."
@@ -171,7 +180,8 @@
       "options": [
         "u",
         "o",
-        "e"
+        "e",
+        "ni"
       ],
       "correct_index": 0,
       "explanation": "Before an o sound \"o\" becomes \"u\"."
@@ -181,7 +191,8 @@
       "options": [
         "Sin embargo",
         "Aunque",
-        "A pesar de"
+        "A pesar de",
+        "Por eso"
       ],
       "correct_index": 2,
       "explanation": "Before a noun it is \"a pesar de\"; \"aunque\" needs a verb."
@@ -191,7 +202,8 @@
       "options": [
         "Por eso",
         "Porque",
-        "Aunque"
+        "Aunque",
+        "Sin embargo"
       ],
       "correct_index": 0,
       "explanation": "The result: por eso."
@@ -201,7 +213,8 @@
       "options": [
         "aunque",
         "sino",
-        "pero"
+        "pero",
+        "porque"
       ],
       "correct_index": 1,
       "explanation": "You correct a \"no\": sino."
@@ -211,7 +224,8 @@
       "options": [
         "O",
         "Ni",
-        "Y"
+        "Y",
+        "Pero"
       ],
       "correct_index": 0,
       "explanation": "\"Either ... or\" is \"o ... o\"."
@@ -221,7 +235,8 @@
       "options": [
         "sino",
         "pero",
-        "porque"
+        "porque",
+        "por eso"
       ],
       "correct_index": 1,
       "explanation": "\"Pero\" adds a contrast. \"Sino\" corrects a \"no\"."
@@ -231,7 +246,8 @@
       "options": [
         "aunque",
         "pero",
-        "sino"
+        "sino",
+        "porque"
       ],
       "correct_index": 2,
       "explanation": "After \"no\", correcting it: \"sino\"."
@@ -241,7 +257,8 @@
       "options": [
         "sino",
         "así que",
-        "porque"
+        "porque",
+        "sin embargo"
       ],
       "correct_index": 2,
       "explanation": "The reason takes \"porque\"."
@@ -251,7 +268,8 @@
       "options": [
         "u",
         "y",
-        "e"
+        "e",
+        "ni"
       ],
       "correct_index": 2,
       "explanation": "\"Y\" becomes \"e\" before the sound i, and the h in \"hijas\" is silent."
@@ -261,7 +279,8 @@
       "options": [
         "y",
         "o",
-        "ni"
+        "ni",
+        "e"
       ],
       "correct_index": 2,
       "explanation": "Neither ... nor is \"ni ... ni\"."
@@ -271,7 +290,8 @@
       "options": [
         "u",
         "y",
-        "o"
+        "o",
+        "ni"
       ],
       "correct_index": 0,
       "explanation": "\"O\" becomes \"u\" before the sound o."

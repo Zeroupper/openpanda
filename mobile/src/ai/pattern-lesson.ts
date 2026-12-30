@@ -32,7 +32,7 @@ export async function patternLesson(mistakes: Answer[], signal?: AbortSignal): P
 - "title": the weakness in 2-5 ${known} words.
 - "about": 2-4 short, encouraging sentences in simple ${known}: what goes wrong, and the rule that fixes it, with one ${target} example.
 - "examples": the numbers of all the mistakes that this weakness explains, the clearest first.
-- "tasks": ${taskCount + 3} questions that practise exactly this, no harder than the student's own sentences. "question": a ${target} sentence with one gap written as ___. "options": 3 ${target} ways to fill it, of which exactly one is correct; the wrong ones are the mistakes this student would make. ${gapRules} Vary the position of the correct option.
+- "tasks": ${taskCount + 3} questions that practise exactly this, no harder than the student's own sentences. "question": a ${target} sentence with one gap written as ___. "options": 4 ${target} ways to fill it, of which exactly one is correct; the wrong ones are the mistakes this student would make. ${gapRules} Vary the position of the correct option.
 Return JSON only.`,
     user: mistakes
       .map((m, i) => `${i}. Task: ${m.question}\n   Student: ${m.given}\n   Correct: ${m.correct}`)

@@ -63,7 +63,8 @@
       "options": [
         "vengas",
         "venir",
-        "vienes"
+        "vienes",
+        "vendrás"
       ],
       "correct_index": 0,
       "explanation": "You want somebody else to do it: subjunctive."
@@ -73,7 +74,8 @@
       "options": [
         "están",
         "estar",
-        "estén"
+        "estén",
+        "estando"
       ],
       "correct_index": 2,
       "explanation": "After \"espero que\" comes the subjunctive."
@@ -83,7 +85,8 @@
       "options": [
         "ser",
         "es",
-        "sea"
+        "sea",
+        "sean"
       ],
       "correct_index": 0,
       "explanation": "She wants it for herself, so the infinitive."
@@ -93,7 +96,8 @@
       "options": [
         "estudia",
         "estudio",
-        "estudie"
+        "estudie",
+        "estudiar"
       ],
       "correct_index": 2,
       "explanation": "She wants somebody else to do it, and -ar verbs get e."
@@ -103,7 +107,8 @@
       "options": [
         "llegar",
         "llegues",
-        "llegas"
+        "llegas",
+        "llegarás"
       ],
       "correct_index": 1,
       "explanation": "After asking somebody to do something: subjunctive."
@@ -113,7 +118,8 @@
       "options": [
         "haga",
         "hace",
-        "hacer"
+        "hacer",
+        "hará"
       ],
       "correct_index": 0,
       "explanation": "\"Ojalá\" always takes the subjunctive."
@@ -123,7 +129,8 @@
       "options": [
         "sea",
         "ser",
-        "es"
+        "es",
+        "siendo"
       ],
       "correct_index": 0,
       "explanation": "After \"espero que\": sea."
@@ -133,7 +140,8 @@
       "options": [
         "comer",
         "comemos",
-        "comamos"
+        "comamos",
+        "comeremos"
       ],
       "correct_index": 2,
       "explanation": "\"Prefer that\": subjunctive, and -er verbs get a."
@@ -143,7 +151,8 @@
       "options": [
         "que voy",
         "ir",
-        "vaya"
+        "vaya",
+        "voy"
       ],
       "correct_index": 1,
       "explanation": "You want it for yourself, so the infinitive."
@@ -153,7 +162,8 @@
       "options": [
         "duerma",
         "duerme",
-        "dormir"
+        "dormir",
+        "dormirá"
       ],
       "correct_index": 0,
       "explanation": "After \"recommend that\": subjunctive."
@@ -163,7 +173,8 @@
       "options": [
         "ayudes",
         "ayudas",
-        "ayudar"
+        "ayudar",
+        "ayudarás"
       ],
       "correct_index": 0,
       "explanation": "\"Need that\" somebody else does it: subjunctive."
@@ -173,7 +184,8 @@
       "options": [
         "volver",
         "vuelva",
-        "vuelvo"
+        "vuelvo",
+        "volviendo"
       ],
       "correct_index": 1,
       "explanation": "They hope it of somebody else: subjunctive."
@@ -183,7 +195,8 @@
       "options": [
         "saben",
         "saber",
-        "sepan"
+        "sepan",
+        "sabrán"
       ],
       "correct_index": 2,
       "explanation": "\"Saber\" is irregular: sepan."
@@ -193,7 +206,8 @@
       "options": [
         "tiene",
         "tenga",
-        "tener"
+        "tener",
+        "tendrá"
       ],
       "correct_index": 1,
       "explanation": "A wish starts with \"que\" and takes the subjunctive."
@@ -203,7 +217,8 @@
       "options": [
         "ser",
         "es",
-        "sea"
+        "sea",
+        "será"
       ],
       "correct_index": 2,
       "explanation": "After \"quiero que\" with somebody else: the subjunctive."
@@ -213,7 +228,8 @@
       "options": [
         "tener",
         "tienen",
-        "tengan"
+        "tengan",
+        "teniendo"
       ],
       "correct_index": 2,
       "explanation": "After \"espero que\": the subjunctive."
@@ -223,7 +239,8 @@
       "options": [
         "se quedan",
         "quedarse",
-        "se queden"
+        "se queden",
+        "se quedar"
       ],
       "correct_index": 1,
       "explanation": "The same person: the infinitive."
@@ -233,7 +250,8 @@
       "options": [
         "vaya",
         "ir",
-        "voy"
+        "voy",
+        "iré"
       ],
       "correct_index": 0,
       "explanation": "Ir is irregular: \"vaya\"."
@@ -243,7 +261,8 @@
       "options": [
         "gana",
         "gane",
-        "ganar"
+        "ganar",
+        "ganará"
       ],
       "correct_index": 1,
       "explanation": "After \"ojalá\": the subjunctive."
@@ -253,7 +272,8 @@
       "options": [
         "decir",
         "dices",
-        "digas"
+        "digas",
+        "dirás"
       ],
       "correct_index": 2,
       "explanation": "After \"pido que\": the subjunctive."

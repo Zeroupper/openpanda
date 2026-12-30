@@ -53,7 +53,8 @@
       "options": [
         "vågnede",
         "vågner",
-        "vækkede"
+        "vækkede",
+        "vækker"
       ],
       "correct_index": 0,
       "explanation": "It happened to you: \"vågne\". \"Vække\" needs somebody that you wake."
@@ -63,7 +64,8 @@
       "options": [
         "vækker",
         "vågne",
-        "vække"
+        "vække",
+        "vågner"
       ],
       "correct_index": 2,
       "explanation": "You do it to somebody: \"vække\", plain after \"kan\"."
@@ -73,7 +75,8 @@
       "options": [
         "lå",
         "lagde",
-        "ligger"
+        "ligger",
+        "ligget"
       ],
       "correct_index": 1,
       "explanation": "He does it to the book: lægge, lagde."
@@ -83,7 +86,8 @@
       "options": [
         "ligge",
         "lagde",
-        "lå"
+        "lå",
+        "lægger"
       ],
       "correct_index": 2,
       "explanation": "How it was placed: ligge, lå."
@@ -93,7 +97,8 @@
       "options": [
         "sætter",
         "satte",
-        "sad"
+        "sad",
+        "sidde"
       ],
       "correct_index": 2,
       "explanation": "How she was placed: sidde, sad."
@@ -103,7 +108,8 @@
       "options": [
         "satte",
         "sidder",
-        "sad"
+        "sad",
+        "sidde"
       ],
       "correct_index": 0,
       "explanation": "She does it to the child: sætte, satte."
@@ -113,7 +119,8 @@
       "options": [
         "faldt",
         "fældede",
-        "fælder"
+        "fælder",
+        "falder"
       ],
       "correct_index": 1,
       "explanation": "They do it to the tree: fælde. Yesterday takes the past."
@@ -123,7 +130,8 @@
       "options": [
         "faldt",
         "falder",
-        "fældede"
+        "fældede",
+        "fælder"
       ],
       "correct_index": 0,
       "explanation": "It happened to the tree: falde, faldt."
@@ -133,7 +141,8 @@
       "options": [
         "hang",
         "hænger",
-        "hængte"
+        "hængte",
+        "hænge"
       ],
       "correct_index": 0,
       "explanation": "How it was placed: \"hang\"."
@@ -143,7 +152,8 @@
       "options": [
         "hang",
         "hængte",
-        "hænger"
+        "hænger",
+        "hænge"
       ],
       "correct_index": 1,
       "explanation": "You did it to the coat: \"hængte\"."
@@ -153,7 +163,8 @@
       "options": [
         "sank",
         "synker",
-        "sænkede"
+        "sænkede",
+        "sænker"
       ],
       "correct_index": 0,
       "explanation": "It happened to the ship: synke, sank."
@@ -163,7 +174,8 @@
       "options": [
         "synkede",
         "sank",
-        "sænkede"
+        "sænkede",
+        "synker"
       ],
       "correct_index": 2,
       "explanation": "They did it to the ship: sænke, sænkede."
@@ -173,7 +185,8 @@
       "options": [
         "sprængte",
         "springer",
-        "sprang"
+        "sprang",
+        "sprænger"
       ],
       "correct_index": 0,
       "explanation": "They did it to the bridge: sprænge."
@@ -183,7 +196,8 @@
       "options": [
         "sprang",
         "sprængt",
-        "sprængte"
+        "sprængte",
+        "sprænger"
       ],
       "correct_index": 0,
       "explanation": "To jump is springe, sprang."
@@ -193,7 +207,8 @@
       "options": [
         "ligge",
         "ligget",
-        "lagt"
+        "lagt",
+        "lægge"
       ],
       "correct_index": 2,
       "explanation": "You did it to the keys: har lagt."
@@ -203,7 +218,8 @@
       "options": [
         "lægge",
         "lagt",
-        "ligget"
+        "ligget",
+        "ligge"
       ],
       "correct_index": 2,
       "explanation": "How it was placed: har ligget."
@@ -213,7 +229,8 @@
       "options": [
         "sat",
         "siddet",
-        "sidder"
+        "sidder",
+        "sidde"
       ],
       "correct_index": 1,
       "explanation": "How you were placed: har siddet."
@@ -223,7 +240,8 @@
       "options": [
         "siddet",
         "sat",
-        "sidde"
+        "sidde",
+        "sætte"
       ],
       "correct_index": 1,
       "explanation": "You do it to the potatoes: har sat."
@@ -233,7 +251,8 @@
       "options": [
         "Larmen vækkede mig",
         "Larmen vågnede op mig",
-        "Larmen vågnede mig"
+        "Larmen vågnede mig",
+        "Larmen vågner mig"
       ],
       "correct_index": 0,
       "explanation": "The noise did it to you: \"vække\". \"Vågne\" takes no object."
@@ -243,7 +262,8 @@
       "options": [
         "falder",
         "fældet",
-        "faldet"
+        "faldet",
+        "fælde"
       ],
       "correct_index": 2,
       "explanation": "It happened to the price: er faldet."
@@ -253,7 +273,8 @@
       "options": [
         "sænke",
         "sænker",
-        "synke"
+        "synke",
+        "synker"
       ],
       "correct_index": 0,
       "explanation": "They do it to the tax: \"sænke\", plain after \"vil\"."

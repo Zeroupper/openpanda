@@ -39,7 +39,8 @@
       "options": [
         "work",
         "working",
-        "worked"
+        "worked",
+        "works"
       ],
       "correct_index": 1,
       "explanation": "have been + ige-ing."
@@ -49,7 +50,8 @@
       "options": [
         "study",
         "studied",
-        "studying"
+        "studying",
+        "studies"
       ],
       "correct_index": 2,
       "explanation": "has been + ige-ing."
@@ -59,7 +61,8 @@
       "options": [
         "for",
         "since",
-        "from"
+        "from",
+        "ago"
       ],
       "correct_index": 1,
       "explanation": "Kezdőpont: 'since'."
@@ -69,7 +72,8 @@
       "options": [
         "work",
         "working",
-        "worked"
+        "worked",
+        "works"
       ],
       "correct_index": 1,
       "explanation": "Present perfect continuous a 'have been' után -ing alakot igényel."
@@ -79,7 +83,8 @@
       "options": [
         "learn",
         "learning",
-        "learned"
+        "learned",
+        "learns"
       ],
       "correct_index": 1,
       "explanation": "Present perfect continuous a 'has been' után -ing alakot igényel."
@@ -89,7 +94,8 @@
       "options": [
         "paint",
         "painting",
-        "painted"
+        "painted",
+        "paints"
       ],
       "correct_index": 1,
       "explanation": "Present perfect continuous a 'have been' után -ing alakot igényel."
@@ -99,7 +105,8 @@
       "options": [
         "drink",
         "drinking",
-        "drank"
+        "drank",
+        "drinks"
       ],
       "correct_index": 1,
       "explanation": "Present perfect continuous a 'have been' után -ing alakot igényel."
@@ -109,7 +116,8 @@
       "options": [
         "work",
         "working",
-        "works"
+        "works",
+        "worked"
       ],
       "correct_index": 1,
       "explanation": "Present perfect continuous a 'has been' után -ing alakot igényel."
@@ -119,7 +127,8 @@
       "options": [
         "look",
         "looking",
-        "looked"
+        "looked",
+        "looks"
       ],
       "correct_index": 1,
       "explanation": "Present perfect continuous a 'have been' után -ing alakot igényel."
@@ -129,7 +138,8 @@
       "options": [
         "play",
         "playing",
-        "played"
+        "played",
+        "plays"
       ],
       "correct_index": 1,
       "explanation": "Present perfect continuous a 'have been' után -ing alakot igényel."
@@ -139,7 +149,8 @@
       "options": [
         "since",
         "for",
-        "from"
+        "from",
+        "during"
       ],
       "correct_index": 1,
       "explanation": "'for' + időtartam (mennyi ideje)."
@@ -149,7 +160,8 @@
       "options": [
         "for",
         "from",
-        "since"
+        "since",
+        "ago"
       ],
       "correct_index": 2,
       "explanation": "'since' + kezdőpont (mióta: mikortól)."
@@ -159,7 +171,8 @@
       "options": [
         "for",
         "since",
-        "from"
+        "from",
+        "during"
       ],
       "correct_index": 0,
       "explanation": "'for' + időtartam (mennyi ideje)."
@@ -169,7 +182,8 @@
       "options": [
         "talk",
         "talking",
-        "talked"
+        "talked",
+        "talks"
       ],
       "correct_index": 1,
       "explanation": "Present perfect continuous a 'have been' után -ing alakot igényel."
@@ -179,7 +193,8 @@
       "options": [
         "read",
         "reading",
-        "reads"
+        "reads",
+        "to read"
       ],
       "correct_index": 1,
       "explanation": "Present perfect continuous a 'have been' után -ing alakot igényel."
@@ -189,7 +204,8 @@
       "options": [
         "since",
         "for",
-        "from"
+        "from",
+        "ago"
       ],
       "correct_index": 0,
       "explanation": "'since' + kezdőpont (mióta: mikortól)."
@@ -199,7 +215,8 @@
       "options": [
         "say",
         "saying",
-        "said"
+        "said",
+        "says"
       ],
       "correct_index": 1,
       "explanation": "Present perfect continuous a 'have been' után -ing alakot igényel."
@@ -209,7 +226,8 @@
       "options": [
         "bark",
         "barking",
-        "barked"
+        "barked",
+        "barks"
       ],
       "correct_index": 1,
       "explanation": "Present perfect continuous a 'has been' után -ing alakot igényel."
@@ -219,7 +237,8 @@
       "options": [
         "for",
         "since",
-        "from"
+        "from",
+        "during"
       ],
       "correct_index": 0,
       "explanation": "'for' + időtartam (mennyi ideje)."
@@ -229,7 +248,8 @@
       "options": [
         "make",
         "making",
-        "makes"
+        "makes",
+        "made"
       ],
       "correct_index": 1,
       "explanation": "Present perfect continuous a 'has been' után -ing alakot igényel."
@@ -239,7 +259,8 @@
       "options": [
         "for",
         "from",
-        "since"
+        "since",
+        "ago"
       ],
       "correct_index": 2,
       "explanation": "'since' + kezdőpont (mióta: mikortól)."
@@ -249,7 +270,8 @@
       "options": [
         "clean",
         "cleaning",
-        "cleaned"
+        "cleaned",
+        "cleans"
       ],
       "correct_index": 1,
       "explanation": "Present perfect continuous a 'have been' után -ing alakot igényel."
@@ -259,7 +281,8 @@
       "options": [
         "since",
         "for",
-        "from"
+        "from",
+        "during"
       ],
       "correct_index": 1,
       "explanation": "'for' + időtartam (mennyi ideje)."
@@ -269,7 +292,8 @@
       "options": [
         "talk",
         "talking",
-        "talked"
+        "talked",
+        "talks"
       ],
       "correct_index": 1,
       "explanation": "Present perfect continuous a 'have been' után -ing alakot igényel."
@@ -279,7 +303,8 @@
       "options": [
         "ask",
         "asking",
-        "asked"
+        "asked",
+        "asks"
       ],
       "correct_index": 1,
       "explanation": "Present perfect continuous a 'has been' után -ing alakot igényel."
@@ -289,7 +314,8 @@
       "options": [
         "for",
         "since",
-        "from"
+        "from",
+        "ago"
       ],
       "correct_index": 1,
       "explanation": "'since' + kezdőpont (mióta: mikortól)."
@@ -299,7 +325,8 @@
       "options": [
         "since",
         "from",
-        "for"
+        "for",
+        "during"
       ],
       "correct_index": 2,
       "explanation": "'for' + időtartam (mennyi ideje)."
@@ -309,7 +336,8 @@
       "options": [
         "for",
         "since",
-        "from"
+        "from",
+        "during"
       ],
       "correct_index": 0,
       "explanation": "'for' + időtartam (mennyi ideje)."
@@ -319,7 +347,8 @@
       "options": [
         "follow",
         "following",
-        "follows"
+        "follows",
+        "followed"
       ],
       "correct_index": 1,
       "explanation": "Present perfect continuous a 'has been' után -ing alakot igényel."
@@ -329,7 +358,8 @@
       "options": [
         "spread",
         "spreading",
-        "spreads"
+        "spreads",
+        "to spread"
       ],
       "correct_index": 1,
       "explanation": "Present perfect continuous a 'have been' után -ing alakot igényel."
@@ -339,7 +369,8 @@
       "options": [
         "help",
         "helping",
-        "helped"
+        "helped",
+        "helps"
       ],
       "correct_index": 1,
       "explanation": "Present perfect continuous a 'have been' után -ing alakot igényel."
@@ -349,7 +380,8 @@
       "options": [
         "since",
         "for",
-        "from"
+        "from",
+        "during"
       ],
       "correct_index": 1,
       "explanation": "'for' + időtartam (mennyi ideje)."
@@ -359,7 +391,8 @@
       "options": [
         "check",
         "checking",
-        "checks"
+        "checks",
+        "checked"
       ],
       "correct_index": 1,
       "explanation": "Present perfect continuous a 'have been' után -ing alakot igényel."
@@ -369,7 +402,8 @@
       "options": [
         "for",
         "since",
-        "from"
+        "from",
+        "during"
       ],
       "correct_index": 0,
       "explanation": "'for' + időtartam (mennyi ideje)."
@@ -379,7 +413,8 @@
       "options": [
         "write",
         "writing",
-        "writes"
+        "writes",
+        "written"
       ],
       "correct_index": 1,
       "explanation": "Present perfect continuous a 'has been' után -ing alakot igényel."
@@ -389,7 +424,8 @@
       "options": [
         "test",
         "testing",
-        "tested"
+        "tested",
+        "tests"
       ],
       "correct_index": 1,
       "explanation": "Present perfect continuous a 'have been' után -ing alakot igényel."
@@ -399,7 +435,8 @@
       "options": [
         "for",
         "since",
-        "from"
+        "from",
+        "during"
       ],
       "correct_index": 0,
       "explanation": "'for' + időtartam (mennyi ideje)."
@@ -409,7 +446,8 @@
       "options": [
         "for",
         "since",
-        "from"
+        "from",
+        "ago"
       ],
       "correct_index": 1,
       "explanation": "'since' + kezdőpont (mióta: mikortól)."
@@ -419,7 +457,8 @@
       "options": [
         "for",
         "from",
-        "since"
+        "since",
+        "during"
       ],
       "correct_index": 2,
       "explanation": "'since' + kezdőpont (mióta: mikortól)."
@@ -429,7 +468,8 @@
       "options": [
         "pour",
         "pouring",
-        "pours"
+        "pours",
+        "poured"
       ],
       "correct_index": 1,
       "explanation": "Present perfect continuous a 'has been' után -ing alakot igényel."
@@ -439,7 +479,8 @@
       "options": [
         "ignore",
         "ignoring",
-        "ignores"
+        "ignores",
+        "ignored"
       ],
       "correct_index": 1,
       "explanation": "Present perfect continuous a 'have been' után -ing alakot igényel."
@@ -449,7 +490,8 @@
       "options": [
         "since",
         "from",
-        "for"
+        "for",
+        "during"
       ],
       "correct_index": 2,
       "explanation": "'for' + időtartam (mennyi ideje)."
@@ -459,7 +501,8 @@
       "options": [
         "avoid",
         "avoiding",
-        "avoids"
+        "avoids",
+        "avoided"
       ],
       "correct_index": 1,
       "explanation": "Present perfect continuous a 'have been' után -ing alakot igényel."
@@ -469,7 +512,8 @@
       "options": [
         "for",
         "since",
-        "during"
+        "during",
+        "ago"
       ],
       "correct_index": 1,
       "explanation": "'since' + kezdőpont (mióta: mikortól)."
@@ -479,7 +523,8 @@
       "options": [
         "since",
         "from",
-        "for"
+        "for",
+        "during"
       ],
       "correct_index": 2,
       "explanation": "'for' + időtartam (mennyi ideje)."
@@ -489,7 +534,8 @@
       "options": [
         "turn",
         "turning",
-        "turns"
+        "turns",
+        "turned"
       ],
       "correct_index": 1,
       "explanation": "Present perfect continuous a 'has been' után -ing alakot igényel."
@@ -499,7 +545,8 @@
       "options": [
         "since",
         "for",
-        "from"
+        "from",
+        "during"
       ],
       "correct_index": 1,
       "explanation": "'for' + időtartam (mennyi ideje)."
@@ -509,7 +556,8 @@
       "options": [
         "waste",
         "wasting",
-        "wastes"
+        "wastes",
+        "wasted"
       ],
       "correct_index": 1,
       "explanation": "Present perfect continuous a 'have been' után -ing alakot igényel."
@@ -519,7 +567,8 @@
       "options": [
         "for",
         "since",
-        "from"
+        "from",
+        "during"
       ],
       "correct_index": 0,
       "explanation": "'for' + időtartam (mennyi ideje)."
@@ -529,7 +578,8 @@
       "options": [
         "decorated",
         "decorating",
-        "decorate"
+        "decorate",
+        "decorates"
       ],
       "correct_index": 1,
       "explanation": "A present perfect continuous képzése: have/has been + ige-ing forma. Az 'since yesterday' azt mutatja, hogy a tevékenység múltban kezdődött és a jelenig tart."

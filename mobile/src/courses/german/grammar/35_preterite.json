@@ -60,7 +60,8 @@
       "options": [
         "lebte",
         "liebte",
-        "lebtete"
+        "lebtete",
+        "gelebt"
       ],
       "correct_index": 0,
       "explanation": "Regular verbs get -te: sie lebte."
@@ -70,7 +71,8 @@
       "options": [
         "gehte",
         "gang",
-        "ging"
+        "ging",
+        "gingen"
       ],
       "correct_index": 2,
       "explanation": "\"Gehen\" becomes \"ging\", without an ending."
@@ -80,7 +82,8 @@
       "options": [
         "spielte",
         "spielten",
-        "gespielt"
+        "gespielt",
+        "spieltet"
       ],
       "correct_index": 1,
       "explanation": "They: sie spielten."
@@ -90,7 +93,8 @@
       "options": [
         "kamte",
         "kommte",
-        "kam"
+        "kam",
+        "kamen"
       ],
       "correct_index": 2,
       "explanation": "\"Kommen\" becomes \"kam\"."
@@ -100,7 +104,8 @@
       "options": [
         "sah",
         "sahte",
-        "sehte"
+        "sehte",
+        "sahen"
       ],
       "correct_index": 0,
       "explanation": "\"Sehen\" becomes \"sah\"."
@@ -110,7 +115,8 @@
       "options": [
         "warteten",
         "warteteten",
-        "wartten"
+        "wartten",
+        "wartete"
       ],
       "correct_index": 0,
       "explanation": "Stems in -t get an extra e: warteten."
@@ -120,7 +126,8 @@
       "options": [
         "wüsste",
         "wisste",
-        "wusste"
+        "wusste",
+        "wussten"
       ],
       "correct_index": 2,
       "explanation": "\"Wissen\" becomes \"wusste\"."
@@ -130,7 +137,8 @@
       "options": [
         "nahmte",
         "nahm",
-        "nehmte"
+        "nehmte",
+        "nahmen"
       ],
       "correct_index": 1,
       "explanation": "\"Nehmen\" becomes \"nahm\"."
@@ -140,7 +148,8 @@
       "options": [
         "würde",
         "wurde",
-        "werdete"
+        "werdete",
+        "wurden"
       ],
       "correct_index": 1,
       "explanation": "\"Werden\" becomes \"wurde\"."
@@ -150,7 +159,8 @@
       "options": [
         "schriebte",
         "schreibte",
-        "schrieb"
+        "schrieb",
+        "schrieben"
       ],
       "correct_index": 2,
       "explanation": "\"Schreiben\" becomes \"schrieb\"."
@@ -160,7 +170,8 @@
       "options": [
         "bliebten",
         "bleibten",
-        "blieben"
+        "blieben",
+        "blieb"
       ],
       "correct_index": 2,
       "explanation": "\"Bleiben\" becomes \"blieb\": sie blieben."
@@ -170,7 +181,8 @@
       "options": [
         "fand",
         "findete",
-        "fandte"
+        "fandte",
+        "fanden"
       ],
       "correct_index": 0,
       "explanation": "\"Finden\" becomes \"fand\"."
@@ -180,7 +192,8 @@
       "options": [
         "dacht",
         "denkte",
-        "dachte"
+        "dachte",
+        "dachten"
       ],
       "correct_index": 2,
       "explanation": "\"Denken\" becomes \"dachte\"."
@@ -190,7 +203,8 @@
       "options": [
         "fuhrte",
         "fuhr",
-        "fahrte"
+        "fahrte",
+        "fuhren"
       ],
       "correct_index": 1,
       "explanation": "\"Fahren\" becomes \"fuhr\"."
@@ -200,7 +214,8 @@
       "options": [
         "schlaften",
         "schlief",
-        "schliefen"
+        "schliefen",
+        "schliefst"
       ],
       "correct_index": 2,
       "explanation": "\"Schlafen\" becomes \"schlief\": sie schliefen."
@@ -210,7 +225,8 @@
       "options": [
         "bringte",
         "brachte",
-        "brach"
+        "brach",
+        "brachten"
       ],
       "correct_index": 1,
       "explanation": "\"Bringen\" becomes \"brachte\"."
@@ -220,7 +236,8 @@
       "options": [
         "sprechte",
         "sprach",
-        "sprachte"
+        "sprachte",
+        "sprachen"
       ],
       "correct_index": 1,
       "explanation": "\"Sprechen\" becomes \"sprach\"."
@@ -230,7 +247,8 @@
       "options": [
         "wurde",
         "war",
-        "gab"
+        "gab",
+        "waren"
       ],
       "correct_index": 1,
       "explanation": "\"Once upon a time there was\" is \"es war einmal\"."
@@ -240,7 +258,8 @@
       "options": [
         "stand",
         "standte",
-        "stehte"
+        "stehte",
+        "standen"
       ],
       "correct_index": 0,
       "explanation": "\"Stehen\" becomes \"stand\"."
@@ -250,7 +269,8 @@
       "options": [
         "offen",
         "öffnte",
-        "öffnete"
+        "öffnete",
+        "öffneten"
       ],
       "correct_index": 2,
       "explanation": "\"Öffnen\" needs the extra e: öffnete."
@@ -260,7 +280,8 @@
       "options": [
         "gabte",
         "gab",
-        "gebte"
+        "gebte",
+        "gaben"
       ],
       "correct_index": 1,
       "explanation": "\"Geben\" becomes \"gab\"."

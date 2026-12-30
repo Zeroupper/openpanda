@@ -67,7 +67,8 @@
       "options": [
         "at",
         "for",
-        "til"
+        "til",
+        "og"
       ],
       "correct_index": 0,
       "explanation": "After \"prøve\" comes \"at\"."
@@ -77,7 +78,8 @@
       "options": [
         "går",
         "gå",
-        "at gå"
+        "at gå",
+        "gået"
       ],
       "correct_index": 1,
       "explanation": "After \"bør\" there is no \"at\"."
@@ -87,7 +89,8 @@
       "options": [
         "at sige",
         "sige",
-        "sigende"
+        "sigende",
+        "siger"
       ],
       "correct_index": 0,
       "explanation": "After \"uden\" comes \"at\", not an -ing form."
@@ -97,7 +100,8 @@
       "options": [
         "til",
         "for at",
-        "at"
+        "at",
+        "for"
       ],
       "correct_index": 1,
       "explanation": "\"In order to\" is \"for at\"."
@@ -107,7 +111,8 @@
       "options": [
         "at se",
         "ser",
-        "se"
+        "se",
+        "set"
       ],
       "correct_index": 2,
       "explanation": "After \"lade\" there is no \"at\"."
@@ -117,7 +122,8 @@
       "options": [
         "grine",
         "griner",
-        "at grine"
+        "at grine",
+        "grinede"
       ],
       "correct_index": 0,
       "explanation": "After \"høre\" there is no \"at\"."
@@ -127,7 +133,8 @@
       "options": [
         "At løbe",
         "Løbende",
-        "Løber"
+        "Løber",
+        "Løbe"
       ],
       "correct_index": 0,
       "explanation": "\"Running\" as a thing is \"at løbe\"."
@@ -137,7 +144,8 @@
       "options": [
         "syngende",
         "at synge",
-        "synge"
+        "synge",
+        "synger"
       ],
       "correct_index": 1,
       "explanation": "After \"til\" comes \"at\"."
@@ -147,7 +155,8 @@
       "options": [
         "siger",
         "sagde",
-        "sige"
+        "sige",
+        "siges"
       ],
       "correct_index": 2,
       "explanation": "After \"tør\" comes the plain verb, normally without \"at\"."
@@ -157,7 +166,8 @@
       "options": [
         "møde",
         "mødende",
-        "at møde"
+        "at møde",
+        "møder"
       ],
       "correct_index": 2,
       "explanation": "\"Look forward to meeting\": til at møde."
@@ -167,7 +177,8 @@
       "options": [
         "til",
         "at",
-        "for at"
+        "for at",
+        "og"
       ],
       "correct_index": 1,
       "explanation": "After \"begynde\" comes \"at\"."
@@ -177,7 +188,8 @@
       "options": [
         "at",
         "for",
-        "til"
+        "til",
+        "og"
       ],
       "correct_index": 0,
       "explanation": "After an adjective comes \"at\"."
@@ -187,7 +199,8 @@
       "options": [
         "at",
         "til at",
-        "for at"
+        "for at",
+        "for"
       ],
       "correct_index": 2,
       "explanation": "The purpose: for at."
@@ -197,7 +210,8 @@
       "options": [
         "lavede mad",
         "laver mad",
-        "lave mad"
+        "lave mad",
+        "lavet mad"
       ],
       "correct_index": 2,
       "explanation": "After \"gider\" comes the plain verb, normally without \"at\"."
@@ -207,7 +221,8 @@
       "options": [
         "at",
         "og",
-        "til"
+        "til",
+        "for"
       ],
       "correct_index": 0,
       "explanation": "After \"i stedet for\" comes \"at\"."
@@ -217,7 +232,8 @@
       "options": [
         "løb",
         "at løbe",
-        "løbe"
+        "løbe",
+        "løber"
       ],
       "correct_index": 2,
       "explanation": "After \"se\" there is no \"at\"."
@@ -227,7 +243,8 @@
       "options": [
         "og",
         "at",
-        "for"
+        "for",
+        "til"
       ],
       "correct_index": 1,
       "explanation": "After \"det er\" plus an adjective comes \"at\"."
@@ -237,7 +254,8 @@
       "options": [
         "hører",
         "at høre",
-        "høre"
+        "høre",
+        "hørt"
       ],
       "correct_index": 2,
       "explanation": "After \"kan\" the plain verb, without \"at\"."
@@ -247,7 +265,8 @@
       "options": [
         "for",
         "til at",
-        "for at"
+        "for at",
+        "til"
       ],
       "correct_index": 2,
       "explanation": "In order to is \"for at\"."
@@ -257,7 +276,8 @@
       "options": [
         "at vente",
         "ventende",
-        "vente"
+        "vente",
+        "venter"
       ],
       "correct_index": 0,
       "explanation": "After a small word comes \"at\" plus the plain verb."

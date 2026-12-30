@@ -63,7 +63,8 @@
       "options": [
         "lernt",
         "lernst",
-        "lerne"
+        "lerne",
+        "lernen"
       ],
       "correct_index": 2,
       "explanation": "Ich takes -e: lerne."
@@ -73,7 +74,8 @@
       "options": [
         "kocht",
         "kochst",
-        "koche"
+        "koche",
+        "kochen"
       ],
       "correct_index": 1,
       "explanation": "Du takes -st: kochst."
@@ -83,7 +85,8 @@
       "options": [
         "wohnst",
         "wohnt",
-        "wohnen"
+        "wohnen",
+        "wohne"
       ],
       "correct_index": 1,
       "explanation": "Sie (she) takes -t: wohnt."
@@ -93,7 +96,8 @@
       "options": [
         "spiele",
         "spielt",
-        "spielen"
+        "spielen",
+        "spielst"
       ],
       "correct_index": 2,
       "explanation": "Wir takes -en: spielen."
@@ -103,7 +107,8 @@
       "options": [
         "lacht",
         "lachen",
-        "lachst"
+        "lachst",
+        "lache"
       ],
       "correct_index": 0,
       "explanation": "Ihr takes -t: lacht."
@@ -113,7 +118,8 @@
       "options": [
         "kaufen",
         "kaufst",
-        "kauft"
+        "kauft",
+        "kaufe"
       ],
       "correct_index": 0,
       "explanation": "They take -en: kaufen."
@@ -123,7 +129,8 @@
       "options": [
         "wohnen",
         "wohnt",
-        "wohnst"
+        "wohnst",
+        "wohne"
       ],
       "correct_index": 0,
       "explanation": "The polite \"Sie\" takes -en: wohnen."
@@ -133,7 +140,8 @@
       "options": [
         "arbeitet",
         "arbeiten",
-        "arbeit"
+        "arbeit",
+        "arbeite"
       ],
       "correct_index": 0,
       "explanation": "Stems in -t get an extra e: arbeitet."
@@ -143,7 +151,8 @@
       "options": [
         "arbeitest",
         "arbeitet",
-        "arbeitst"
+        "arbeitst",
+        "arbeite"
       ],
       "correct_index": 0,
       "explanation": "Stems in -t get an extra e: arbeitest."
@@ -153,7 +162,8 @@
       "options": [
         "heißst",
         "heiße",
-        "heißt"
+        "heißt",
+        "heißen"
       ],
       "correct_index": 2,
       "explanation": "After ß \"du\" adds only -t: heißt."
@@ -163,7 +173,8 @@
       "options": [
         "tanzst",
         "tanzt",
-        "tanzen"
+        "tanzen",
+        "tanze"
       ],
       "correct_index": 1,
       "explanation": "After z \"du\" adds only -t: tanzt."
@@ -173,7 +184,8 @@
       "options": [
         "trinken",
         "trinkt",
-        "trinke"
+        "trinke",
+        "trinkst"
       ],
       "correct_index": 2,
       "explanation": "Ich takes -e: trinke."
@@ -183,7 +195,8 @@
       "options": [
         "spielt",
         "spielst",
-        "spielen"
+        "spielen",
+        "spiele"
       ],
       "correct_index": 0,
       "explanation": "Es takes -t: spielt."
@@ -193,7 +206,8 @@
       "options": [
         "kosten",
         "kostt",
-        "kostet"
+        "kostet",
+        "koste"
       ],
       "correct_index": 2,
       "explanation": "Stems in -t get an extra e: kostet."
@@ -203,7 +217,8 @@
       "options": [
         "hören",
         "hört",
-        "hörst"
+        "hörst",
+        "höre"
       ],
       "correct_index": 0,
       "explanation": "They take -en: hören."
@@ -213,7 +228,8 @@
       "options": [
         "komme",
         "kommt",
-        "kommst"
+        "kommst",
+        "kommen"
       ],
       "correct_index": 0,
       "explanation": "Ich takes -e: komme."
@@ -223,7 +239,8 @@
       "options": [
         "singen",
         "singt",
-        "singst"
+        "singst",
+        "singe"
       ],
       "correct_index": 1,
       "explanation": "Ihr takes -t: singt."
@@ -233,7 +250,8 @@
       "options": [
         "gehen",
         "gehe",
-        "geht"
+        "geht",
+        "gehst"
       ],
       "correct_index": 0,
       "explanation": "Wir takes -en: gehen."
@@ -243,7 +261,8 @@
       "options": [
         "Findet",
         "Findest",
-        "Findst"
+        "Findst",
+        "Finden"
       ],
       "correct_index": 1,
       "explanation": "Stems in -d get an extra e: findest."
@@ -253,7 +272,8 @@
       "options": [
         "regnet",
         "regnt",
-        "regnen"
+        "regnen",
+        "regne"
       ],
       "correct_index": 0,
       "explanation": "\"Regnen\" gets an extra e before -t: regnet."
@@ -263,7 +283,8 @@
       "options": [
         "studierst",
         "studiert",
-        "studieren"
+        "studieren",
+        "studiere"
       ],
       "correct_index": 1,
       "explanation": "Er takes -t: studiert."

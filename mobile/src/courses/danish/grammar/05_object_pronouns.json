@@ -53,7 +53,8 @@
       "options": [
         "min",
         "jeg",
-        "mig"
+        "mig",
+        "mine"
       ],
       "correct_index": 2,
       "explanation": "\"Me\" is \"mig\"."
@@ -63,7 +64,8 @@
       "options": [
         "dig",
         "du",
-        "din"
+        "din",
+        "dit"
       ],
       "correct_index": 0,
       "explanation": "\"Du\" becomes \"dig\" after the verb."
@@ -73,7 +75,8 @@
       "options": [
         "hans",
         "ham",
-        "han"
+        "han",
+        "hende"
       ],
       "correct_index": 1,
       "explanation": "\"Him\" is \"ham\"."
@@ -83,7 +86,8 @@
       "options": [
         "hun",
         "hendes",
-        "hende"
+        "hende",
+        "ham"
       ],
       "correct_index": 2,
       "explanation": "\"Her\" as a person is \"hende\"; \"hendes\" is \"her\" with a thing."
@@ -93,7 +97,8 @@
       "options": [
         "vi",
         "vores",
-        "os"
+        "os",
+        "jer"
       ],
       "correct_index": 2,
       "explanation": "\"Us\" is \"os\"."
@@ -103,7 +108,8 @@
       "options": [
         "de",
         "deres",
-        "dem"
+        "dem",
+        "der"
       ],
       "correct_index": 2,
       "explanation": "\"Them\" is \"dem\"."
@@ -113,7 +119,8 @@
       "options": [
         "dig",
         "jer",
-        "I"
+        "I",
+        "jeres"
       ],
       "correct_index": 1,
       "explanation": "Several people: \"I\" becomes \"jer\"."
@@ -123,7 +130,8 @@
       "options": [
         "den",
         "det",
-        "ham"
+        "ham",
+        "han"
       ],
       "correct_index": 0,
       "explanation": "\"En bil\" is \"den\", as an object too."
@@ -133,7 +141,8 @@
       "options": [
         "dem",
         "det",
-        "den"
+        "den",
+        "han"
       ],
       "correct_index": 1,
       "explanation": "\"Et hus\" is \"det\", as an object too."
@@ -143,7 +152,8 @@
       "options": [
         "jeg",
         "mig",
-        "min"
+        "min",
+        "mit"
       ],
       "correct_index": 1,
       "explanation": "After \"med\" use \"mig\"."
@@ -153,7 +163,8 @@
       "options": [
         "han",
         "hans",
-        "ham"
+        "ham",
+        "hende"
       ],
       "correct_index": 2,
       "explanation": "After \"på\" use \"ham\"."
@@ -163,7 +174,8 @@
       "options": [
         "Hendes",
         "Hun",
-        "Hende"
+        "Hende",
+        "Ham"
       ],
       "correct_index": 1,
       "explanation": "The one who does something is \"hun\"."
@@ -173,7 +185,8 @@
       "options": [
         "deres",
         "dem",
-        "de"
+        "de",
+        "der"
       ],
       "correct_index": 2,
       "explanation": "The one who does something is \"de\"."
@@ -183,7 +196,8 @@
       "options": [
         "dem",
         "de",
-        "deres"
+        "deres",
+        "der"
       ],
       "correct_index": 0,
       "explanation": "After \"med\" use \"dem\"."
@@ -193,7 +207,8 @@
       "options": [
         "den",
         "dem",
-        "de"
+        "de",
+        "deres"
       ],
       "correct_index": 1,
       "explanation": "\"Them\" is \"dem\"."
@@ -203,7 +218,8 @@
       "options": [
         "vores",
         "os",
-        "vi"
+        "vi",
+        "vor"
       ],
       "correct_index": 1,
       "explanation": "After \"til\" use \"os\"."
@@ -213,7 +229,8 @@
       "options": [
         "hendes",
         "hun",
-        "hende"
+        "hende",
+        "sig"
       ],
       "correct_index": 2,
       "explanation": "After the verb: \"hende\". \"Hun\" is the one who does something."
@@ -223,7 +240,8 @@
       "options": [
         "ham",
         "hans",
-        "han"
+        "han",
+        "sig"
       ],
       "correct_index": 0,
       "explanation": "After \"med\": \"ham\"."
@@ -233,7 +251,8 @@
       "options": [
         "vi",
         "os",
-        "vores"
+        "vores",
+        "vor"
       ],
       "correct_index": 1,
       "explanation": "After the verb: \"os\"."
@@ -243,7 +262,8 @@
       "options": [
         "I",
         "jer",
-        "jeres"
+        "jeres",
+        "jer selv"
       ],
       "correct_index": 1,
       "explanation": "After \"til\": \"jer\"."

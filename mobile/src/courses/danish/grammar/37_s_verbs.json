@@ -57,7 +57,8 @@
       "options": [
         "se",
         "ser",
-        "ses"
+        "ses",
+        "sås"
       ],
       "correct_index": 2,
       "explanation": "\"Each other\" is the -s. \"Ser\" needs something that you see."
@@ -67,7 +68,8 @@
       "options": [
         "skændes",
         "skænde",
-        "skænder"
+        "skænder",
+        "skændte"
       ],
       "correct_index": 0,
       "explanation": "To argue is \"at skændes\". Without the -s it is to tell somebody off."
@@ -77,7 +79,8 @@
       "options": [
         "mødtes",
         "mødes",
-        "mødte"
+        "mødte",
+        "møde"
       ],
       "correct_index": 0,
       "explanation": "The past plus -s for \"each other\". \"Mødes\" is the present."
@@ -87,7 +90,8 @@
       "options": [
         "finde",
         "finder",
-        "findes"
+        "findes",
+        "finds"
       ],
       "correct_index": 2,
       "explanation": "To exist is \"at findes\", always with -s."
@@ -97,7 +101,8 @@
       "options": [
         "lykkede",
         "lykkes",
-        "lykkedes"
+        "lykkedes",
+        "lykke"
       ],
       "correct_index": 2,
       "explanation": "Yesterday takes the past, and the -s stays on."
@@ -107,7 +112,8 @@
       "options": [
         "synes",
         "syntes",
-        "synede"
+        "synede",
+        "syntet"
       ],
       "correct_index": 1,
       "explanation": "The past of \"synes\" is \"syntes\"."
@@ -117,7 +123,8 @@
       "options": [
         "lykkes",
         "lykkedes",
-        "lykkede"
+        "lykkede",
+        "lykke"
       ],
       "correct_index": 1,
       "explanation": "After \"er\" comes \"lykkedes\", the same form as the past."
@@ -127,7 +134,8 @@
       "options": [
         "slås",
         "slå",
-        "slår"
+        "slår",
+        "slog"
       ],
       "correct_index": 0,
       "explanation": "To fight each other is \"at slås\". \"Slår\" is to hit somebody or something."
@@ -137,7 +145,8 @@
       "options": [
         "triver",
         "trives",
-        "trive"
+        "trive",
+        "trivs"
       ],
       "correct_index": 1,
       "explanation": "\"Trives\" always has its -s."
@@ -147,7 +156,8 @@
       "options": [
         "mødes",
         "møde",
-        "møder"
+        "møder",
+        "mødte"
       ],
       "correct_index": 0,
       "explanation": "After \"at\" the plain form, and it keeps the -s for \"each other\"."
@@ -157,7 +167,8 @@
       "options": [
         "længe",
         "længer",
-        "længes"
+        "længes",
+        "længte"
       ],
       "correct_index": 2,
       "explanation": "\"Længes\" always has its -s."
@@ -167,7 +178,8 @@
       "options": [
         "følger",
         "følge",
-        "følges"
+        "følges",
+        "fulgte"
       ],
       "correct_index": 2,
       "explanation": "Going together is \"at følges\". \"Følge\" needs somebody that you follow."
@@ -177,7 +189,8 @@
       "options": [
         "skændes",
         "skændtes",
-        "skændte"
+        "skændte",
+        "skænde"
       ],
       "correct_index": 1,
       "explanation": "The past plus -s."
@@ -187,7 +200,8 @@
       "options": [
         "Det findes ikke noget perfekt svar",
         "Der finder ikke noget perfekt svar",
-        "Der findes ikke noget perfekt svar"
+        "Der findes ikke noget perfekt svar",
+        "Det finder ikke noget perfekt svar"
       ],
       "correct_index": 2,
       "explanation": "\"There is\" starts with \"der\", and to exist is \"findes\"."
@@ -197,7 +211,8 @@
       "options": [
         "minde",
         "minder",
-        "mindes"
+        "mindes",
+        "mindede"
       ],
       "correct_index": 2,
       "explanation": "To recall is \"at mindes\". \"Minde\" is to remind."
@@ -207,7 +222,8 @@
       "options": [
         "mødte",
         "mødes",
-        "mødtes"
+        "mødtes",
+        "møde"
       ],
       "correct_index": 2,
       "explanation": "After \"har\" the form is the same as the past: \"mødtes\"."
@@ -217,7 +233,8 @@
       "options": [
         "finder",
         "findes",
-        "finde"
+        "finde",
+        "fandt"
       ],
       "correct_index": 1,
       "explanation": "Without -s the animal would be the one that finds something."
@@ -227,7 +244,8 @@
       "options": [
         "sloges",
         "slås",
-        "slog"
+        "slog",
+        "slå"
       ],
       "correct_index": 0,
       "explanation": "The past of \"slås\" is \"sloges\"."
@@ -236,8 +254,9 @@
       "prompt": "Vi ___ ved i morgen! (will talk)",
       "options": [
         "tale",
-        "taler",
-        "tales"
+        "talt",
+        "tales",
+        "talte"
       ],
       "correct_index": 2,
       "explanation": "\"At tales ved\" is to talk to each other, with -s."
@@ -247,7 +266,8 @@
       "options": [
         "findes",
         "fandt",
-        "fandtes"
+        "fandtes",
+        "finder"
       ],
       "correct_index": 2,
       "explanation": "The past of \"findes\" is \"fandtes\"."

@@ -55,7 +55,8 @@
       "options": [
         "an",
         "auf",
-        "ein"
+        "ein",
+        "aus"
       ],
       "correct_index": 1,
       "explanation": "\"To get up\" is \"aufstehen\": ich stehe auf."
@@ -65,7 +66,8 @@
       "options": [
         "aus",
         "auf",
-        "an"
+        "an",
+        "ein"
       ],
       "correct_index": 2,
       "explanation": "\"To call\" is \"anrufen\": er ruft an."
@@ -75,7 +77,8 @@
       "options": [
         "ein",
         "aus",
-        "an"
+        "an",
+        "vor"
       ],
       "correct_index": 0,
       "explanation": "\"To go shopping\" is \"einkaufen\": wir kaufen ein."
@@ -85,7 +88,8 @@
       "options": [
         "ein",
         "an",
-        "auf"
+        "auf",
+        "zu"
       ],
       "correct_index": 1,
       "explanation": "\"To arrive\" is \"ankommen\": er kommt an."
@@ -95,7 +99,8 @@
       "options": [
         "zurück",
         "ein",
-        "fern"
+        "fern",
+        "an"
       ],
       "correct_index": 2,
       "explanation": "\"To watch TV\" is \"fernsehen\": wir sehen fern."
@@ -105,7 +110,8 @@
       "options": [
         "ein",
         "auf",
-        "mit"
+        "mit",
+        "an"
       ],
       "correct_index": 2,
       "explanation": "\"To come along\" is \"mitkommen\": kommst du mit?"
@@ -115,7 +121,8 @@
       "options": [
         "steht",
         "aufstehst",
-        "stehst"
+        "stehst",
+        "stehen"
       ],
       "correct_index": 2,
       "explanation": "The verb splits up: du stehst auf."
@@ -125,7 +132,8 @@
       "options": [
         "kaufe ein",
         "kaufen ein",
-        "einkaufen"
+        "einkaufen",
+        "einzukaufen"
       ],
       "correct_index": 2,
       "explanation": "After a modal verb it stays in one piece."
@@ -135,7 +143,8 @@
       "options": [
         "fängt",
         "fangt",
-        "anfängt"
+        "anfängt",
+        "fangen"
       ],
       "correct_index": 0,
       "explanation": "\"Anfangen\" splits up and changes its vowel: er fängt an."
@@ -145,7 +154,8 @@
       "options": [
         "anrufen",
         "rufen an",
-        "rufst an"
+        "rufst an",
+        "anzurufen"
       ],
       "correct_index": 0,
       "explanation": "After a modal verb it stays in one piece."
@@ -155,7 +165,8 @@
       "options": [
         "an",
         "ein",
-        "auf"
+        "auf",
+        "zu"
       ],
       "correct_index": 1,
       "explanation": "\"To invite\" is \"einladen\": sie lädt ein."
@@ -165,7 +176,8 @@
       "options": [
         "suche be",
         "besuche",
-        "besuchen"
+        "besuchen",
+        "besucht"
       ],
       "correct_index": 1,
       "explanation": "\"Be-\" never moves: ich besuche."
@@ -175,7 +187,8 @@
       "options": [
         "an",
         "mit",
-        "zurück"
+        "zurück",
+        "auf"
       ],
       "correct_index": 2,
       "explanation": "\"To come back\" is \"zurückkommen\": du kommst zurück."
@@ -185,7 +198,8 @@
       "options": [
         "stehe ver",
         "aufstehe",
-        "verstehe"
+        "verstehe",
+        "verstehst"
       ],
       "correct_index": 2,
       "explanation": "\"Ver-\" never moves: ich verstehe."
@@ -195,7 +209,8 @@
       "options": [
         "ein",
         "ab",
-        "auf"
+        "auf",
+        "an"
       ],
       "correct_index": 2,
       "explanation": "\"To open\" is \"aufmachen\": es macht die Tür auf."
@@ -205,7 +220,8 @@
       "options": [
         "schlaft",
         "schläft",
-        "einschläft"
+        "einschläft",
+        "schlafen"
       ],
       "correct_index": 1,
       "explanation": "\"Einschlafen\" splits up and changes its vowel: er schläft ein."
@@ -215,7 +231,8 @@
       "options": [
         "auf",
         "ein",
-        "aus"
+        "aus",
+        "zu"
       ],
       "correct_index": 2,
       "explanation": "\"To turn off\" is \"ausmachen\": mach das Licht aus."
@@ -225,7 +242,8 @@
       "options": [
         "ausgehen",
         "gehen aus",
-        "gehen wir aus"
+        "gehen wir aus",
+        "auszugehen"
       ],
       "correct_index": 0,
       "explanation": "After \"möchten\" it stays in one piece."
@@ -235,7 +253,8 @@
       "options": [
         "auf",
         "ein",
-        "an"
+        "an",
+        "zu"
       ],
       "correct_index": 0,
       "explanation": "\"To tidy up\" is \"aufräumen\": ich räume auf."
@@ -245,7 +264,8 @@
       "options": [
         "seht",
         "sieht",
-        "aussieht"
+        "aussieht",
+        "sehen"
       ],
       "correct_index": 1,
       "explanation": "\"Aussehen\" splits up and changes its vowel: es sieht aus."
@@ -255,7 +275,8 @@
       "options": [
         "ab",
         "mit",
-        "ein"
+        "ein",
+        "auf"
       ],
       "correct_index": 0,
       "explanation": "\"To leave\" is \"abfahren\": er fährt ab."

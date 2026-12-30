@@ -67,7 +67,8 @@
       "options": [
         "like",
         "lide",
-        "lider"
+        "lider",
+        "lidt"
       ],
       "correct_index": 1,
       "explanation": "\"To like\" is \"kan lide\"."
@@ -77,7 +78,8 @@
       "options": [
         "gør",
         "kan",
-        "er"
+        "er",
+        "har"
       ],
       "correct_index": 1,
       "explanation": "\"Doesn't like\" is \"kan ikke lide\"."
@@ -87,7 +89,8 @@
       "options": [
         "at",
         "og",
-        "til"
+        "til",
+        "for"
       ],
       "correct_index": 0,
       "explanation": "Before a verb use \"at\"."
@@ -97,7 +100,8 @@
       "options": [
         "gerne",
         "helst",
-        "hellere"
+        "hellere",
+        "bedre"
       ],
       "correct_index": 2,
       "explanation": "\"Rather\" is \"hellere\"."
@@ -107,7 +111,8 @@
       "options": [
         "gerne",
         "godt lide",
-        "hellere"
+        "hellere",
+        "lide"
       ],
       "correct_index": 0,
       "explanation": "\"Would like\" is \"vil gerne\"."
@@ -115,9 +120,10 @@
     {
       "prompt": "Jeg har smagt suppen. Jeg ___, den er god.",
       "options": [
-        "ved",
+        "kan",
         "tror",
-        "synes"
+        "synes",
+        "gider"
       ],
       "correct_index": 2,
       "explanation": "How you find it yourself: synes."
@@ -127,7 +133,8 @@
       "options": [
         "tror",
         "kan lide",
-        "synes"
+        "synes",
+        "gider"
       ],
       "correct_index": 0,
       "explanation": "You are guessing: tror."
@@ -137,7 +144,8 @@
       "options": [
         "Jeg liker dig",
         "Jeg lider dig",
-        "Jeg kan godt lide dig"
+        "Jeg kan godt lide dig",
+        "Jeg kan godt lide du"
       ],
       "correct_index": 2,
       "explanation": "\"To like\" is \"kan lide\"."
@@ -147,7 +155,8 @@
       "options": [
         "gerne",
         "gider",
-        "synes"
+        "synes",
+        "lide"
       ],
       "correct_index": 1,
       "explanation": "\"Can't be bothered\" is \"gider ikke\"."
@@ -157,7 +166,8 @@
       "options": [
         "synes",
         "tror",
-        "ved"
+        "ved",
+        "gider"
       ],
       "correct_index": 0,
       "explanation": "Asking how somebody finds it: synes."
@@ -167,7 +177,8 @@
       "options": [
         "kan lide",
         "tror",
-        "synes"
+        "synes",
+        "gider"
       ],
       "correct_index": 1,
       "explanation": "A guess about the future: tror."
@@ -177,7 +188,8 @@
       "options": [
         "Kan",
         "Er",
-        "Gør"
+        "Gør",
+        "Har"
       ],
       "correct_index": 0,
       "explanation": "\"Do you like\" is \"kan du lide\"."
@@ -187,7 +199,8 @@
       "options": [
         "hellere",
         "bedst",
-        "bedre"
+        "bedre",
+        "gerne"
       ],
       "correct_index": 1,
       "explanation": "\"Like best\" is \"bedst lide\"."
@@ -197,7 +210,8 @@
       "options": [
         "at",
         "for",
-        "til"
+        "til",
+        "og"
       ],
       "correct_index": 0,
       "explanation": "Before a verb use \"at\"."
@@ -207,7 +221,8 @@
       "options": [
         "hellere end",
         "helst",
-        "gerne"
+        "gerne",
+        "bedre"
       ],
       "correct_index": 1,
       "explanation": "The one you want most: helst."
@@ -217,7 +232,8 @@
       "options": [
         "tror på",
         "kan lide",
-        "mener"
+        "mener",
+        "gider"
       ],
       "correct_index": 2,
       "explanation": "A firm opinion: mener."
@@ -227,7 +243,8 @@
       "options": [
         "kan lide",
         "lide",
-        "lider"
+        "lider",
+        "at lide"
       ],
       "correct_index": 1,
       "explanation": "After \"kan\" comes the plain \"lide\"."
@@ -237,7 +254,8 @@
       "options": [
         "tror",
         "gider",
-        "synes"
+        "synes",
+        "kan lide"
       ],
       "correct_index": 0,
       "explanation": "A guess about a fact takes \"tror\"."
@@ -247,7 +265,8 @@
       "options": [
         "bedst",
         "hellere end",
-        "gerne"
+        "gerne",
+        "lide"
       ],
       "correct_index": 2,
       "explanation": "\"Vil gerne have\" is would like."
@@ -257,7 +276,8 @@
       "options": [
         "syntes",
         "gad",
-        "troede på"
+        "troede på",
+        "kunne lide"
       ],
       "correct_index": 0,
       "explanation": "An opinion about something you tried takes \"synes\", past \"syntes\"."

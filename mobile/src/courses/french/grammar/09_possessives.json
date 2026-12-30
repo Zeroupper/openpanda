@@ -67,7 +67,8 @@
       "options": [
         "mes",
         "mon",
-        "ma"
+        "ma",
+        "moi"
       ],
       "correct_index": 1,
       "explanation": "\"Livre\" is masculine: mon livre."
@@ -77,7 +78,8 @@
       "options": [
         "Ma",
         "Mes",
-        "Mon"
+        "Mon",
+        "Moi"
       ],
       "correct_index": 0,
       "explanation": "\"Maison\" is feminine: ma maison."
@@ -87,7 +89,8 @@
       "options": [
         "Ma",
         "Mon",
-        "Mes"
+        "Mes",
+        "Moi"
       ],
       "correct_index": 2,
       "explanation": "Plural: mes parents."
@@ -97,7 +100,8 @@
       "options": [
         "tes",
         "ton",
-        "ta"
+        "ta",
+        "toi"
       ],
       "correct_index": 2,
       "explanation": "\"Sœur\" is feminine: ta sœur."
@@ -107,7 +111,8 @@
       "options": [
         "ton",
         "tes",
-        "ta"
+        "ta",
+        "toi"
       ],
       "correct_index": 0,
       "explanation": "\"Frère\" is masculine: ton frère."
@@ -117,7 +122,8 @@
       "options": [
         "leur",
         "son",
-        "sa"
+        "sa",
+        "ses"
       ],
       "correct_index": 1,
       "explanation": "It agrees with \"chien\", not with Marie: son chien."
@@ -127,7 +133,8 @@
       "options": [
         "sa",
         "son",
-        "ses"
+        "ses",
+        "leur"
       ],
       "correct_index": 0,
       "explanation": "It agrees with \"clé\", not with Paul: sa clé."
@@ -137,7 +144,8 @@
       "options": [
         "Mon",
         "Mes",
-        "Ma"
+        "Ma",
+        "Moi"
       ],
       "correct_index": 0,
       "explanation": "Before a vowel it is \"mon\", also with a feminine noun."
@@ -147,7 +155,8 @@
       "options": [
         "sa",
         "ses",
-        "son"
+        "son",
+        "leur"
       ],
       "correct_index": 2,
       "explanation": "Before a vowel it is \"son\": son école."
@@ -157,7 +166,8 @@
       "options": [
         "Nos",
         "Vos",
-        "Notre"
+        "Notre",
+        "Nous"
       ],
       "correct_index": 0,
       "explanation": "Plural: nos enfants."
@@ -167,7 +177,8 @@
       "options": [
         "Notre",
         "Nos",
-        "Leur"
+        "Leur",
+        "Nous"
       ],
       "correct_index": 0,
       "explanation": "One car: notre voiture."
@@ -177,7 +188,8 @@
       "options": [
         "votre",
         "ton",
-        "vos"
+        "vos",
+        "ta"
       ],
       "correct_index": 0,
       "explanation": "The polite \"your\" is \"votre\"."
@@ -187,7 +199,8 @@
       "options": [
         "leur",
         "sa",
-        "leurs"
+        "leurs",
+        "ses"
       ],
       "correct_index": 0,
       "explanation": "Two owners, one house: leur maison."
@@ -197,7 +210,8 @@
       "options": [
         "ses",
         "leur",
-        "leurs"
+        "leurs",
+        "son"
       ],
       "correct_index": 2,
       "explanation": "Two owners, several children: leurs enfants."
@@ -207,7 +221,8 @@
       "options": [
         "tes",
         "ton",
-        "ta"
+        "ta",
+        "vos"
       ],
       "correct_index": 0,
       "explanation": "Plural: tes lunettes."
@@ -217,7 +232,8 @@
       "options": [
         "Ses",
         "Son",
-        "Sa"
+        "Sa",
+        "Leur"
       ],
       "correct_index": 2,
       "explanation": "\"Mère\" is feminine: sa mère."
@@ -227,7 +243,8 @@
       "options": [
         "mes",
         "ma",
-        "mon"
+        "mon",
+        "moi"
       ],
       "correct_index": 2,
       "explanation": "\"Travail\" is masculine: mon travail."
@@ -237,7 +254,8 @@
       "options": [
         "vos",
         "tes",
-        "votre"
+        "votre",
+        "ta"
       ],
       "correct_index": 0,
       "explanation": "To several people, and plural: vos chaussures."
@@ -247,7 +265,8 @@
       "options": [
         "Votre",
         "Vos",
-        "Ta"
+        "Ta",
+        "Tes"
       ],
       "correct_index": 0,
       "explanation": "The polite \"your\" is \"votre\"."
@@ -257,7 +276,8 @@
       "options": [
         "ses",
         "leurs",
-        "son"
+        "son",
+        "sa"
       ],
       "correct_index": 0,
       "explanation": "Plural, one owner: ses amis."

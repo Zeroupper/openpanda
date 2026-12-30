@@ -45,7 +45,8 @@
       "options": [
         "heated",
         "had heated",
-        "heat"
+        "heat",
+        "heats"
       ],
       "correct_index": 2,
       "explanation": "Általános igazság: jelen + jelen."
@@ -55,7 +56,8 @@
       "options": [
         "will get",
         "had got",
-        "get"
+        "get",
+        "gets"
       ],
       "correct_index": 2,
       "explanation": "Valós jövő: az 'if' után jelen idő áll."
@@ -65,7 +67,8 @@
       "options": [
         "had",
         "have",
-        "had had"
+        "had had",
+        "would have"
       ],
       "correct_index": 0,
       "explanation": "Elképzelt jelen: 'if' + past simple."
@@ -75,7 +78,8 @@
       "options": [
         "had left",
         "left",
-        "would leave"
+        "would leave",
+        "have left"
       ],
       "correct_index": 0,
       "explanation": "Meg nem történt múlt: 'if' + past perfect."
@@ -85,7 +89,8 @@
       "options": [
         "would have been",
         "will be",
-        "would be"
+        "would be",
+        "had been"
       ],
       "correct_index": 2,
       "explanation": "Múltbeli feltétel, mai eredmény ('today'): 'would' + alapalak."
@@ -95,7 +100,8 @@
       "options": [
         "would have come",
         "would come",
-        "will come"
+        "will come",
+        "had come"
       ],
       "correct_index": 0,
       "explanation": "Állandó ok, múltbeli eredmény: 'would have' + harmadik alak."
@@ -105,7 +111,8 @@
       "options": [
         "passes",
         "had passed",
-        "would pass"
+        "would pass",
+        "pass"
       ],
       "correct_index": 0,
       "explanation": "Valós lehetőség: jelen idő, majd 'will'."
@@ -115,7 +122,8 @@
       "options": [
         "wouldn't be",
         "wouldn't have been",
-        "won't be"
+        "won't be",
+        "aren't"
       ],
       "correct_index": 0,
       "explanation": "Múltbeli ok, mai eredmény ('now')."
@@ -125,7 +133,8 @@
       "options": [
         "am",
         "were",
-        "had been"
+        "had been",
+        "would be"
       ],
       "correct_index": 1,
       "explanation": "Elképzelt helyzet: 'If I were you'."
@@ -135,7 +144,8 @@
       "options": [
         "for",
         "of",
-        "with"
+        "with",
+        "from"
       ],
       "correct_index": 0,
       "explanation": "but for = ha nem lett volna."
@@ -145,7 +155,8 @@
       "options": [
         "If",
         "Had",
-        "Would"
+        "Would",
+        "Have"
       ],
       "correct_index": 1,
       "explanation": "Az 'if' elhagyható, ilyenkor a 'had' előre kerül."
@@ -155,7 +166,8 @@
       "options": [
         "are",
         "were",
-        "would"
+        "would",
+        "will"
       ],
       "correct_index": 1,
       "explanation": "'were to' + alapalak: valószínűtlen, elképzelt jövő."
@@ -165,7 +177,8 @@
       "options": [
         "would",
         "had",
-        "did"
+        "did",
+        "were"
       ],
       "correct_index": 0,
       "explanation": "Udvarias kérésben az 'if' után is állhat 'would'."
@@ -175,7 +188,8 @@
       "options": [
         "will forget",
         "had forgotten",
-        "would have forgotten"
+        "would have forgotten",
+        "would have forget"
       ],
       "correct_index": 2,
       "explanation": "Meg nem történt múltbeli eredmény."
@@ -185,7 +199,8 @@
       "options": [
         "weren't",
         "isn't",
-        "won't be"
+        "won't be",
+        "wouldn't be"
       ],
       "correct_index": 0,
       "explanation": "If it weren't for = ha nem lenne."
@@ -195,7 +210,8 @@
       "options": [
         "listens",
         "will listen",
-        "listened"
+        "listened",
+        "would listen"
       ],
       "correct_index": 2,
       "explanation": "Állandó tulajdonság: past simple, múltbeli eredmény: 'would have'."
@@ -205,7 +221,8 @@
       "options": [
         "had",
         "having",
-        "have"
+        "have",
+        "has"
       ],
       "correct_index": 2,
       "explanation": "'Should you' + alapalak = ha esetleg."
@@ -215,7 +232,8 @@
       "options": [
         "will be",
         "are",
-        "would be"
+        "would be",
+        "be"
       ],
       "correct_index": 1,
       "explanation": "Az 'as long as' után nincs 'will'."
@@ -225,7 +243,8 @@
       "options": [
         "provided",
         "case",
-        "condition"
+        "condition",
+        "unless"
       ],
       "correct_index": 2,
       "explanation": "on condition that = azzal a feltétellel, hogy."
@@ -235,7 +254,8 @@
       "options": [
         "had",
         "could",
-        "did"
+        "did",
+        "can"
       ],
       "correct_index": 1,
       "explanation": "Ha meg tehetted volna: 'could have' + harmadik alak."
@@ -245,7 +265,8 @@
       "options": [
         "unless",
         "otherwise",
-        "provided"
+        "provided",
+        "in case"
       ],
       "correct_index": 1,
       "explanation": "otherwise = különben."
@@ -255,7 +276,8 @@
       "options": [
         "If I would have had time, I would have helped",
         "If I had had time, I would have helped",
-        "If I had time, I would help"
+        "If I had time, I would help",
+        "If I had had time, I had helped"
       ],
       "correct_index": 1,
       "explanation": "Az 'if' után 'had had', nem 'would have'. A harmadik mondat a jelenről szól."
@@ -265,7 +287,8 @@
       "options": [
         "If I would have more time, I would learn Italian",
         "If I had more time, I would learn Italian",
-        "If I had had more time, I would have learnt Italian"
+        "If I had had more time, I would have learnt Italian",
+        "If I had more time, I will learn Italian"
       ],
       "correct_index": 1,
       "explanation": "Elképzelt jelen: 'if' + past simple. A magyar „lenne” miatt se írj 'would'-ot az 'if' után."
@@ -275,7 +298,8 @@
       "options": [
         "When he will arrive, I'll tell you",
         "If he would arrive, I'll tell you",
-        "When he arrives, I'll tell you"
+        "When he arrives, I'll tell you",
+        "When he arrived, I'll tell you"
       ],
       "correct_index": 2,
       "explanation": "Biztos jövőbeli eseménynél 'when' áll, utána jelen idő, 'will' nélkül."

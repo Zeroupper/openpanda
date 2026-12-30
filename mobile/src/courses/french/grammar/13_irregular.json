@@ -64,7 +64,8 @@
       "options": [
         "va",
         "vas",
-        "vais"
+        "vais",
+        "aller"
       ],
       "correct_index": 2,
       "explanation": "Aller: je vais."
@@ -74,7 +75,8 @@
       "options": [
         "vais",
         "va",
-        "vas"
+        "vas",
+        "allez"
       ],
       "correct_index": 2,
       "explanation": "Aller: tu vas."
@@ -84,7 +86,8 @@
       "options": [
         "allons",
         "allez",
-        "vons"
+        "vons",
+        "vont"
       ],
       "correct_index": 0,
       "explanation": "Aller: nous allons."
@@ -94,7 +97,8 @@
       "options": [
         "allent",
         "vont",
-        "sont"
+        "sont",
+        "va"
       ],
       "correct_index": 1,
       "explanation": "Aller: ils vont."
@@ -104,7 +108,8 @@
       "options": [
         "font",
         "faites",
-        "faisez"
+        "faisez",
+        "faisons"
       ],
       "correct_index": 1,
       "explanation": "Faire: vous faites."
@@ -114,7 +119,8 @@
       "options": [
         "fais",
         "fait",
-        "faire"
+        "faire",
+        "font"
       ],
       "correct_index": 0,
       "explanation": "Faire: je fais."
@@ -124,7 +130,8 @@
       "options": [
         "vont",
         "font",
-        "faisent"
+        "faisent",
+        "fait"
       ],
       "correct_index": 1,
       "explanation": "Faire: ils font."
@@ -134,7 +141,8 @@
       "options": [
         "viens",
         "venis",
-        "vient"
+        "vient",
+        "venez"
       ],
       "correct_index": 0,
       "explanation": "Venir: tu viens."
@@ -144,7 +152,8 @@
       "options": [
         "viennent",
         "vient",
-        "venent"
+        "venent",
+        "venez"
       ],
       "correct_index": 0,
       "explanation": "Venir: ils viennent."
@@ -154,7 +163,8 @@
       "options": [
         "viens",
         "viennez",
-        "venez"
+        "venez",
+        "viennent"
       ],
       "correct_index": 2,
       "explanation": "Venir: vous venez."
@@ -164,7 +174,8 @@
       "options": [
         "prende",
         "prend",
-        "prends"
+        "prends",
+        "prennent"
       ],
       "correct_index": 2,
       "explanation": "Prendre: je prends."
@@ -174,7 +185,8 @@
       "options": [
         "prenons",
         "prendons",
-        "prennent"
+        "prennent",
+        "prenez"
       ],
       "correct_index": 0,
       "explanation": "Prendre has no d with \"nous\": prenons."
@@ -184,7 +196,8 @@
       "options": [
         "comprend",
         "comprens",
-        "comprends"
+        "comprends",
+        "comprennent"
       ],
       "correct_index": 2,
       "explanation": "It goes like \"prendre\": je comprends."
@@ -194,7 +207,8 @@
       "options": [
         "apprend",
         "apprendent",
-        "apprennent"
+        "apprennent",
+        "apprenons"
       ],
       "correct_index": 2,
       "explanation": "It goes like \"prendre\": elles apprennent."
@@ -204,7 +218,8 @@
       "options": [
         "dit",
         "dis",
-        "dites"
+        "dites",
+        "disent"
       ],
       "correct_index": 1,
       "explanation": "Dire: tu dis."
@@ -214,7 +229,8 @@
       "options": [
         "disent",
         "disez",
-        "dites"
+        "dites",
+        "disons"
       ],
       "correct_index": 2,
       "explanation": "Dire: vous dites."
@@ -224,7 +240,8 @@
       "options": [
         "fait",
         "fais",
-        "va"
+        "va",
+        "font"
       ],
       "correct_index": 0,
       "explanation": "You \"make\" sport: il fait du sport."
@@ -234,7 +251,8 @@
       "options": [
         "va",
         "fait",
-        "est"
+        "est",
+        "vas"
       ],
       "correct_index": 0,
       "explanation": "\"How are things?\" is \"comment ça va ?\"."
@@ -244,7 +262,8 @@
       "options": [
         "faions",
         "faites",
-        "faisons"
+        "faisons",
+        "font"
       ],
       "correct_index": 2,
       "explanation": "Faire: nous faisons."
@@ -254,7 +273,8 @@
       "options": [
         "viens",
         "va",
-        "vient"
+        "vient",
+        "viennent"
       ],
       "correct_index": 2,
       "explanation": "Venir: il vient."

@@ -58,7 +58,8 @@
       "options": [
         "sei",
         "sono",
-        "è"
+        "è",
+        "siamo"
       ],
       "correct_index": 1,
       "explanation": "Io sono."
@@ -68,7 +69,8 @@
       "options": [
         "è",
         "siete",
-        "sei"
+        "sei",
+        "sono"
       ],
       "correct_index": 2,
       "explanation": "Tu sei."
@@ -78,7 +80,8 @@
       "options": [
         "è",
         "sei",
-        "sono"
+        "sono",
+        "siete"
       ],
       "correct_index": 0,
       "explanation": "Lucia is \"she\": lei è."
@@ -88,7 +91,8 @@
       "options": [
         "sono",
         "siamo",
-        "siete"
+        "siete",
+        "sei"
       ],
       "correct_index": 1,
       "explanation": "Noi siamo."
@@ -98,7 +102,8 @@
       "options": [
         "siamo",
         "siete",
-        "sono"
+        "sono",
+        "sei"
       ],
       "correct_index": 1,
       "explanation": "Voi siete."
@@ -108,7 +113,8 @@
       "options": [
         "siamo",
         "sono",
-        "è"
+        "è",
+        "siete"
       ],
       "correct_index": 1,
       "explanation": "Two people are \"they\": loro sono."
@@ -118,7 +124,8 @@
       "options": [
         "sono",
         "è",
-        "e"
+        "e",
+        "sei"
       ],
       "correct_index": 1,
       "explanation": "\"Is\" has an accent: è."
@@ -128,7 +135,8 @@
       "options": [
         "e",
         "o",
-        "è"
+        "è",
+        "a"
       ],
       "correct_index": 0,
       "explanation": "\"And\" has no accent: Paolo e Lucia."
@@ -138,7 +146,8 @@
       "options": [
         "siete",
         "è",
-        "sei"
+        "sei",
+        "sono"
       ],
       "correct_index": 2,
       "explanation": "To a friend it is \"tu\": sei."
@@ -148,7 +157,8 @@
       "options": [
         "siete",
         "siamo",
-        "sono"
+        "sono",
+        "sei"
       ],
       "correct_index": 1,
       "explanation": "\"Luca and I\" is \"we\": siamo."
@@ -158,7 +168,8 @@
       "options": [
         "siamo",
         "sono",
-        "siete"
+        "siete",
+        "sei"
       ],
       "correct_index": 2,
       "explanation": "\"You and Sara\" is \"you\" for several: siete."
@@ -168,7 +179,8 @@
       "options": [
         "è",
         "siete",
-        "sei"
+        "sei",
+        "sono"
       ],
       "correct_index": 0,
       "explanation": "The polite \"Lei\" takes the form of \"she\": Lei è."
@@ -178,7 +190,8 @@
       "options": [
         "siete",
         "sono",
-        "è"
+        "è",
+        "siamo"
       ],
       "correct_index": 1,
       "explanation": "The keys are \"they\": sono."
@@ -188,7 +201,8 @@
       "options": [
         "sono",
         "sei",
-        "è"
+        "è",
+        "siamo"
       ],
       "correct_index": 2,
       "explanation": "It is Monday: è lunedì."
@@ -198,7 +212,8 @@
       "options": [
         "Sono",
         "È",
-        "Sei"
+        "Sei",
+        "Siamo"
       ],
       "correct_index": 0,
       "explanation": "\"I am\" is \"sono\". The person can be left out."
@@ -208,7 +223,8 @@
       "options": [
         "sono",
         "siamo",
-        "è"
+        "è",
+        "siete"
       ],
       "correct_index": 0,
       "explanation": "The children are \"they\": sono."
@@ -218,7 +234,8 @@
       "options": [
         "sei",
         "è",
-        "sono"
+        "sono",
+        "siamo"
       ],
       "correct_index": 1,
       "explanation": "One thing: è."
@@ -228,7 +245,8 @@
       "options": [
         "È",
         "Sono",
-        "Siamo"
+        "Siamo",
+        "Sei"
       ],
       "correct_index": 1,
       "explanation": "From two o'clock on the time is plural: sono le tre."
@@ -238,7 +256,8 @@
       "options": [
         "Sono",
         "Sei",
-        "È"
+        "È",
+        "Siamo"
       ],
       "correct_index": 2,
       "explanation": "One o'clock is the only singular one: è l'una."
@@ -248,7 +267,8 @@
       "options": [
         "sei",
         "siete",
-        "sono"
+        "sono",
+        "siamo"
       ],
       "correct_index": 1,
       "explanation": "To several people it is \"voi\": siete."
@@ -258,7 +278,8 @@
       "options": [
         "è",
         "sei",
-        "sono"
+        "sono",
+        "siamo"
       ],
       "correct_index": 0,
       "explanation": "One thing: dov'è, or dove è, il bagno."

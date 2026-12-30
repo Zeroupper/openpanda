@@ -59,7 +59,8 @@
       "options": [
         "Skønt",
         "Selvom",
-        "Uanset"
+        "Uanset",
+        "Trods"
       ],
       "correct_index": 2,
       "explanation": "Before a question word only \"uanset\" works."
@@ -69,7 +70,8 @@
       "options": [
         "end",
         "da",
-        "som"
+        "som",
+        "om"
       ],
       "correct_index": 0,
       "explanation": "Whatever is \"hvad ... end\"."
@@ -79,7 +81,8 @@
       "options": [
         "end",
         "om",
-        "som"
+        "som",
+        "da"
       ],
       "correct_index": 0,
       "explanation": "However rich is \"hvor rig ... end\"."
@@ -89,7 +92,8 @@
       "options": [
         "Trods",
         "Skønt",
-        "Selvom"
+        "Selvom",
+        "Alligevel"
       ],
       "correct_index": 0,
       "explanation": "Before a noun: \"trods\". The other two need a sentence."
@@ -99,7 +103,8 @@
       "options": [
         "Skønt",
         "Alligevel",
-        "Trods"
+        "Trods",
+        "Ellers"
       ],
       "correct_index": 0,
       "explanation": "Before a sentence: \"skønt\". \"Trods\" takes a noun."
@@ -109,7 +114,8 @@
       "options": [
         "På",
         "Til",
-        "I"
+        "I",
+        "Af"
       ],
       "correct_index": 1,
       "explanation": "It is \"til trods for\", but \"på trods af\"."
@@ -119,7 +125,8 @@
       "options": [
         "af",
         "med",
-        "for"
+        "for",
+        "til"
       ],
       "correct_index": 0,
       "explanation": "It is \"på trods af\", but \"til trods for\"."
@@ -129,7 +136,8 @@
       "options": [
         "end",
         "som helst",
-        "uanset"
+        "uanset",
+        "som end"
       ],
       "correct_index": 1,
       "explanation": "Any at all is \"som helst\"."
@@ -139,7 +147,8 @@
       "options": [
         "der",
         "end",
-        "som"
+        "som",
+        "så"
       ],
       "correct_index": 2,
       "explanation": "Any at all is \"som helst\"."
@@ -149,7 +158,8 @@
       "options": [
         "uanset",
         "skønt",
-        "ganske vist"
+        "ganske vist",
+        "selvom"
       ],
       "correct_index": 2,
       "explanation": "\"Ganske vist\" is answered by \"men\"."
@@ -159,7 +169,8 @@
       "options": [
         "end",
         "fordi",
-        "som"
+        "som",
+        "da"
       ],
       "correct_index": 0,
       "explanation": "Albeit is \"om end\"."
@@ -169,7 +180,8 @@
       "options": [
         "så",
         "da",
-        "som"
+        "som",
+        "at"
       ],
       "correct_index": 0,
       "explanation": "\"Om så\" is even if."
@@ -179,7 +191,8 @@
       "options": [
         "end",
         "nogen",
-        "som"
+        "som",
+        "da"
       ],
       "correct_index": 0,
       "explanation": "Whoever is \"hvem der end\"."
@@ -189,7 +202,8 @@
       "options": [
         "eller",
         "enten",
-        "og"
+        "og",
+        "end"
       ],
       "correct_index": 0,
       "explanation": "Whether this or that is \"om ... eller\"."
@@ -199,7 +213,8 @@
       "options": [
         "Uanset hvad der sker, så ring til mig",
         "Uanset at der sker, så ring til mig",
-        "Uanset hvad sker, så ring til mig"
+        "Uanset hvad sker, så ring til mig",
+        "Uanset der hvad sker, så ring til mig"
       ],
       "correct_index": 0,
       "explanation": "\"Hvad\" is the subject, so \"der\" follows it."
@@ -209,7 +224,8 @@
       "options": [
         "som",
         "hvad",
-        "end"
+        "end",
+        "der"
       ],
       "correct_index": 0,
       "explanation": "Any at all is \"som helst\"."
@@ -219,7 +235,8 @@
       "options": [
         "Selvom",
         "Skønt",
-        "Trods"
+        "Trods",
+        "Alligevel"
       ],
       "correct_index": 2,
       "explanation": "Before a noun: \"trods\"."
@@ -229,7 +246,8 @@
       "options": [
         "at ville",
         "vil jeg",
-        "vil"
+        "vil",
+        "villet"
       ],
       "correct_index": 2,
       "explanation": "\"Jeg\" is already there, and the verb is in the present."
@@ -239,7 +257,8 @@
       "options": [
         "selvom",
         "på trods af",
-        "skønt"
+        "skønt",
+        "uanset"
       ],
       "correct_index": 1,
       "explanation": "Before \"at\" plus a verb you need \"på trods af\"."
@@ -249,7 +268,8 @@
       "options": [
         "end var",
         "trods",
-        "var"
+        "var",
+        "uanset"
       ],
       "correct_index": 2,
       "explanation": "\"Selvom\" is enough on its own, and takes a normal sentence."

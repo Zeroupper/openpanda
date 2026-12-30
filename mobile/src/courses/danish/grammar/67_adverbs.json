@@ -53,7 +53,8 @@
       "options": [
         "hurtigt",
         "hurtig",
-        "hurtige"
+        "hurtige",
+        "hurtighed"
       ],
       "correct_index": 0,
       "explanation": "It tells how he drives, so -t."
@@ -63,7 +64,8 @@
       "options": [
         "hurtigt",
         "hurtig",
-        "hurtige"
+        "hurtige",
+        "hurtighed"
       ],
       "correct_index": 1,
       "explanation": "It tells what the car is like, and \"bil\" is an en-word."
@@ -73,7 +75,8 @@
       "options": [
         "smuk",
         "smukke",
-        "smukt"
+        "smukt",
+        "smukhed"
       ],
       "correct_index": 2,
       "explanation": "It tells how she sings."
@@ -83,7 +86,8 @@
       "options": [
         "godt",
         "gode",
-        "god"
+        "god",
+        "goden"
       ],
       "correct_index": 0,
       "explanation": "\"Dansk\" is an et-word here, so \"godt dansk\"."
@@ -93,7 +97,8 @@
       "options": [
         "god",
         "godt",
-        "gode"
+        "gode",
+        "goden"
       ],
       "correct_index": 1,
       "explanation": "\"Well\" is \"godt\"."
@@ -103,7 +108,8 @@
       "options": [
         "langsom",
         "langsomme",
-        "langsomt"
+        "langsomt",
+        "langsomhed"
       ],
       "correct_index": 2,
       "explanation": "It tells how to speak."
@@ -113,7 +119,8 @@
       "options": [
         "langsom",
         "langsomt",
-        "langsomme"
+        "langsomme",
+        "langsomhed"
       ],
       "correct_index": 0,
       "explanation": "It describes the bus, an en-word."
@@ -123,7 +130,8 @@
       "options": [
         "langt",
         "længe",
-        "lang"
+        "lang",
+        "lange"
       ],
       "correct_index": 1,
       "explanation": "Time is \"længe\"."
@@ -133,7 +141,8 @@
       "options": [
         "længe",
         "lang",
-        "langt"
+        "langt",
+        "lange"
       ],
       "correct_index": 2,
       "explanation": "Distance is \"langt\"."
@@ -143,7 +152,8 @@
       "options": [
         "langt",
         "længe",
-        "lang"
+        "lang",
+        "lange"
       ],
       "correct_index": 0,
       "explanation": "Distance is \"langt\"."
@@ -153,7 +163,8 @@
       "options": [
         "hård",
         "hårdt",
-        "hårde"
+        "hårde",
+        "hårdhed"
       ],
       "correct_index": 1,
       "explanation": "It tells how she works."
@@ -163,7 +174,8 @@
       "options": [
         "stillet",
         "stilt",
-        "stille"
+        "stille",
+        "stiller"
       ],
       "correct_index": 2,
       "explanation": "\"Stille\" never changes."
@@ -173,7 +185,8 @@
       "options": [
         "tydeligt",
         "tydelig",
-        "tydelige"
+        "tydelige",
+        "tydelighed"
       ],
       "correct_index": 0,
       "explanation": "It tells how he writes."
@@ -183,7 +196,8 @@
       "options": [
         "tydeligt",
         "tydelig",
-        "tydelige"
+        "tydelige",
+        "tydelighed"
       ],
       "correct_index": 1,
       "explanation": "It describes the handwriting."
@@ -193,7 +207,8 @@
       "options": [
         "høflig",
         "høflige",
-        "høfligt"
+        "høfligt",
+        "høflighed"
       ],
       "correct_index": 2,
       "explanation": "It tells how she answered."
@@ -203,7 +218,8 @@
       "options": [
         "høflig",
         "høfligt",
-        "høflige"
+        "høflige",
+        "høflighed"
       ],
       "correct_index": 0,
       "explanation": "It describes her."
@@ -213,7 +229,8 @@
       "options": [
         "langt",
         "længe",
-        "lang"
+        "lang",
+        "lange"
       ],
       "correct_index": 1,
       "explanation": "Time is \"længe\"."
@@ -223,7 +240,8 @@
       "options": [
         "godt",
         "gode",
-        "god"
+        "god",
+        "goden"
       ],
       "correct_index": 2,
       "explanation": "It describes the film, an en-word."
@@ -233,7 +251,8 @@
       "options": [
         "Han svømmer godt",
         "Han svømmer god",
-        "Han godt svømmer"
+        "Han godt svømmer",
+        "Han svømmer gode"
       ],
       "correct_index": 0,
       "explanation": "\"Well\" is \"godt\"."
@@ -243,7 +262,8 @@
       "options": [
         "Hun smilede glade",
         "Hun smilede glad",
-        "Hun glad smilede"
+        "Hun glad smilede",
+        "Hun smilede gladen"
       ],
       "correct_index": 1,
       "explanation": "\"Glad\" gets no -t, and here it describes her."

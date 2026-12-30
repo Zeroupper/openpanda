@@ -53,7 +53,8 @@
       "options": [
         "skal",
         "kommer",
-        "bliver"
+        "bliver",
+        "har"
       ],
       "correct_index": 0,
       "explanation": "Something arranged takes \"skal\". The verb \"to go\" can be left out."
@@ -63,7 +64,8 @@
       "options": [
         "skal",
         "bliver",
-        "er blevet"
+        "er blevet",
+        "kommer"
       ],
       "correct_index": 1,
       "explanation": "\"Will be\" about the weather is \"bliver\"."
@@ -73,7 +75,8 @@
       "options": [
         "vil",
         "skal",
-        "kommer til"
+        "kommer til",
+        "bliver"
       ],
       "correct_index": 2,
       "explanation": "Before \"at\", only \"kommer til\" fits. Nobody plans to regret something."
@@ -83,7 +86,8 @@
       "options": [
         "vil",
         "skal",
-        "bliver"
+        "bliver",
+        "kommer"
       ],
       "correct_index": 0,
       "explanation": "\"Vil gerne have\" is \"would like\"."
@@ -93,7 +97,8 @@
       "options": [
         "kørte",
         "kører",
-        "har kørt"
+        "har kørt",
+        "køre"
       ],
       "correct_index": 1,
       "explanation": "With a time word the present is enough."
@@ -103,7 +108,8 @@
       "options": [
         "bliver",
         "kommer",
-        "skal"
+        "skal",
+        "har"
       ],
       "correct_index": 2,
       "explanation": "Asking about plans takes \"skal\"."
@@ -113,7 +119,8 @@
       "options": [
         "vil",
         "bliver",
-        "kommer"
+        "kommer",
+        "har"
       ],
       "correct_index": 0,
       "explanation": "\"Vil ikke\" is \"doesn't want to\"."
@@ -123,7 +130,8 @@
       "options": [
         "kommer",
         "bliver",
-        "har"
+        "har",
+        "skal"
       ],
       "correct_index": 1,
       "explanation": "\"Blive\" is \"become\", and the present is used for the future."
@@ -133,7 +141,8 @@
       "options": [
         "skal",
         "vil",
-        "kommer til"
+        "kommer til",
+        "bliver"
       ],
       "correct_index": 2,
       "explanation": "\"Kommer til at\" is for what nobody plans."
@@ -143,7 +152,8 @@
       "options": [
         "ringer til",
         "ringede til",
-        "har ringet til"
+        "har ringet til",
+        "ringe til"
       ],
       "correct_index": 0,
       "explanation": "The present works for a promise about tonight."
@@ -153,7 +163,8 @@
       "options": [
         "Hvad bliver du i aften?",
         "Hvad skal du i aften?",
-        "Hvad gjorde du i aften?"
+        "Hvad gjorde du i aften?",
+        "Hvad er du i aften?"
       ],
       "correct_index": 1,
       "explanation": "Plans take \"skal\"."
@@ -163,7 +174,8 @@
       "options": [
         "Det skal sjovt",
         "Det vil sjovt",
-        "Det bliver sjovt"
+        "Det bliver sjovt",
+        "Det kommer sjovt"
       ],
       "correct_index": 2,
       "explanation": "\"Will be\" is \"bliver\"."
@@ -173,7 +185,8 @@
       "options": [
         "Jeg vil hjem",
         "Jeg bliver hjem",
-        "Jeg kommer til hjem"
+        "Jeg kommer til hjem",
+        "Jeg har hjem"
       ],
       "correct_index": 0,
       "explanation": "\"Vil\" is what you want."
@@ -183,7 +196,8 @@
       "options": [
         "bliver",
         "skal",
-        "har"
+        "har",
+        "gør"
       ],
       "correct_index": 1,
       "explanation": "An appointment takes \"skal\"."
@@ -193,7 +207,8 @@
       "options": [
         "vil",
         "skal",
-        "kommer til"
+        "kommer til",
+        "bliver"
       ],
       "correct_index": 2,
       "explanation": "It would be an accident, so \"kommer til at\"."
@@ -203,7 +218,8 @@
       "options": [
         "Vil",
         "Bliver",
-        "Har"
+        "Har",
+        "Får"
       ],
       "correct_index": 0,
       "explanation": "An invitation asks what somebody wants."
@@ -213,7 +229,8 @@
       "options": [
         "kom til",
         "kommer",
-        "bliver til"
+        "bliver til",
+        "komme"
       ],
       "correct_index": 1,
       "explanation": "The present is used for the future."
@@ -223,7 +240,8 @@
       "options": [
         "blev",
         "er blevet",
-        "bliver"
+        "bliver",
+        "blive"
       ],
       "correct_index": 2,
       "explanation": "\"Blive hjemme\" is \"stay at home\", in the present."
@@ -233,7 +251,8 @@
       "options": [
         "skal",
         "bliver",
-        "kommer"
+        "kommer",
+        "har"
       ],
       "correct_index": 0,
       "explanation": "\"Skal giftes\" is \"is getting married\"."
@@ -243,7 +262,8 @@
       "options": [
         "kommer",
         "vil",
-        "bliver"
+        "bliver",
+        "har"
       ],
       "correct_index": 1,
       "explanation": "\"Vil gerne\" is \"would like to\"."
@@ -253,7 +273,8 @@
       "options": [
         "skal",
         "vil",
-        "kommer til"
+        "kommer til",
+        "bliver"
       ],
       "correct_index": 2,
       "explanation": "A prediction, not a plan."
@@ -263,7 +284,8 @@
       "options": [
         "bliver",
         "skal",
-        "vil"
+        "vil",
+        "kommer"
       ],
       "correct_index": 0,
       "explanation": "\"Bliver højere\" is \"will be higher\"."
@@ -273,7 +295,8 @@
       "options": [
         "bliver",
         "skal",
-        "kommer"
+        "kommer",
+        "er"
       ],
       "correct_index": 1,
       "explanation": "It is arranged, so \"skal\"."
@@ -283,7 +306,8 @@
       "options": [
         "Jeg bliver til Aarhus i morgen",
         "Jeg var til Aarhus i morgen",
-        "Jeg skal til Aarhus i morgen"
+        "Jeg skal til Aarhus i morgen",
+        "Jeg kommer Aarhus i morgen"
       ],
       "correct_index": 2,
       "explanation": "A plan takes \"skal\", and \"to go\" can be left out."

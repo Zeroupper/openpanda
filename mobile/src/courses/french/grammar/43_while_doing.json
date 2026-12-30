@@ -69,7 +69,8 @@
       "options": [
         "cuisine",
         "cuisiner",
-        "cuisinant"
+        "cuisinant",
+        "cuisiné"
       ],
       "correct_index": 2,
       "explanation": "After \"en\" comes -ant: cuisinant."
@@ -79,7 +80,8 @@
       "options": [
         "regardent",
         "regardant",
-        "regarder"
+        "regarder",
+        "regarde"
       ],
       "correct_index": 1,
       "explanation": "After \"en\" comes -ant: regardant."
@@ -89,7 +91,8 @@
       "options": [
         "faire",
         "faisant",
-        "fairant"
+        "fairant",
+        "fait"
       ],
       "correct_index": 1,
       "explanation": "Nous faisons, so faisant."
@@ -99,7 +102,8 @@
       "options": [
         "mangeant",
         "manger",
-        "mangant"
+        "mangant",
+        "mange"
       ],
       "correct_index": 0,
       "explanation": "Nous mangeons, so mangeant."
@@ -109,7 +113,8 @@
       "options": [
         "en lisant",
         "lire",
-        "lisant"
+        "lisant",
+        "lis"
       ],
       "correct_index": 1,
       "explanation": "After another verb French has the infinitive."
@@ -119,7 +124,8 @@
       "options": [
         "partir",
         "partant",
-        "pars"
+        "pars",
+        "parti"
       ],
       "correct_index": 0,
       "explanation": "After \"avant de\" comes the infinitive."
@@ -129,7 +135,8 @@
       "options": [
         "parle",
         "parler",
-        "parlant"
+        "parlant",
+        "parlé"
       ],
       "correct_index": 1,
       "explanation": "After \"sans\" comes the infinitive."
@@ -139,7 +146,8 @@
       "options": [
         "prendre",
         "prenant",
-        "prendant"
+        "prendant",
+        "prend"
       ],
       "correct_index": 1,
       "explanation": "Nous prenons, so prenant."
@@ -149,7 +157,8 @@
       "options": [
         "faire",
         "fait",
-        "faisant"
+        "faisant",
+        "faisons"
       ],
       "correct_index": 2,
       "explanation": "How you do it: en faisant."
@@ -159,7 +168,8 @@
       "options": [
         "rangeant",
         "rangant",
-        "ranger"
+        "ranger",
+        "range"
       ],
       "correct_index": 0,
       "explanation": "Nous rangeons, so rangeant."
@@ -169,7 +179,8 @@
       "options": [
         "En descendant",
         "De descendre",
-        "Descendre"
+        "Descendre",
+        "En descendre"
       ],
       "correct_index": 0,
       "explanation": "At the same time: en descendant."
@@ -179,7 +190,8 @@
       "options": [
         "par",
         "à",
-        "en"
+        "en",
+        "de"
       ],
       "correct_index": 2,
       "explanation": "\"While\" is \"en\"."
@@ -189,7 +201,8 @@
       "options": [
         "lisant",
         "lirant",
-        "lire"
+        "lire",
+        "lit"
       ],
       "correct_index": 0,
       "explanation": "Nous lisons, so lisant."
@@ -199,7 +212,8 @@
       "options": [
         "travaillant",
         "travaillent",
-        "travailler"
+        "travailler",
+        "travaille"
       ],
       "correct_index": 0,
       "explanation": "How you do it: en travaillant."
@@ -209,7 +223,8 @@
       "options": [
         "travaille",
         "suis travaillant",
-        "travaillant"
+        "travaillant",
+        "travailler"
       ],
       "correct_index": 0,
       "explanation": "\"I'm working\" is just \"je travaille\"."
@@ -219,7 +234,8 @@
       "options": [
         "ouvrissant",
         "ouvrir",
-        "ouvrant"
+        "ouvrant",
+        "ouvre"
       ],
       "correct_index": 2,
       "explanation": "Nous ouvrons, so ouvrant."
@@ -229,7 +245,8 @@
       "options": [
         "écrivant",
         "écrire",
-        "écrisant"
+        "écrisant",
+        "écrit"
       ],
       "correct_index": 0,
       "explanation": "Nous écrivons, so écrivant."
@@ -239,7 +256,8 @@
       "options": [
         "dire",
         "disant",
-        "direant"
+        "direant",
+        "dit"
       ],
       "correct_index": 1,
       "explanation": "Nous disons, so disant."
@@ -249,7 +267,8 @@
       "options": [
         "aller",
         "allant",
-        "vaisant"
+        "vaisant",
+        "va"
       ],
       "correct_index": 1,
       "explanation": "Nous allons, so allant."
@@ -259,7 +278,8 @@
       "options": [
         "sourire",
         "souriant",
-        "sourissant"
+        "sourissant",
+        "sourit"
       ],
       "correct_index": 1,
       "explanation": "Nous sourions, so souriant."

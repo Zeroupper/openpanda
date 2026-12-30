@@ -16,6 +16,7 @@ import { MicButton } from "./mic-button";
 import { maxPlays, Recording } from "./recording";
 import { useShuffled } from "./use-shuffled";
 import { useSpeech } from "./use-speech";
+import { WordCounter } from "./word-counter";
 import { Words } from "./words";
 
 type Answers = Record<string, string>;
@@ -173,14 +174,17 @@ function Question({ question, number, isSpoken, answer, onAnswer }: QuestionProp
       ))}
       {isSpoken && <SpokenAnswer answer={answer} onAnswer={onAnswer} />}
       {question.options.length === 0 && !isSpoken && (
-        <Input
-          multiline
-          value={answer}
-          onChangeText={onAnswer}
-          placeholder={tr("Write your answer in {0}…", language)}
-          size={18}
-          style={{ minHeight: 110, textAlignVertical: "top" }}
-        />
+        <>
+          <Input
+            multiline
+            value={answer}
+            onChangeText={onAnswer}
+            placeholder={tr("Write your answer in {0}…", language)}
+            size={18}
+            style={{ minHeight: 110, textAlignVertical: "top" }}
+          />
+          <WordCounter text={answer} />
+        </>
       )}
     </Card>
   );

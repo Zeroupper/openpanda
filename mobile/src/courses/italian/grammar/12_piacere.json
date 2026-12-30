@@ -69,7 +69,8 @@
       "options": [
         "piacciono",
         "piace",
-        "piaccio"
+        "piaccio",
+        "piaci"
       ],
       "correct_index": 1,
       "explanation": "One thing: piace."
@@ -79,7 +80,8 @@
       "options": [
         "piacciono",
         "piace",
-        "piaccio"
+        "piaccio",
+        "piaci"
       ],
       "correct_index": 0,
       "explanation": "Several things: piacciono."
@@ -89,7 +91,8 @@
       "options": [
         "piaccio",
         "piacciono",
-        "piace"
+        "piace",
+        "piaci"
       ],
       "correct_index": 2,
       "explanation": "With a verb it is always \"piace\"."
@@ -99,7 +102,8 @@
       "options": [
         "Ti",
         "Tu",
-        "Te"
+        "Te",
+        "Tuo"
       ],
       "correct_index": 0,
       "explanation": "\"To you\" is \"ti\"."
@@ -109,7 +113,8 @@
       "options": [
         "Ci",
         "Noi",
-        "Vi"
+        "Vi",
+        "Nostro"
       ],
       "correct_index": 0,
       "explanation": "\"To us\" is \"ci\"."
@@ -119,7 +124,8 @@
       "options": [
         "A",
         "Per",
-        "Di"
+        "Di",
+        "Con"
       ],
       "correct_index": 0,
       "explanation": "A name takes \"a\": a Anna piace."
@@ -129,7 +135,8 @@
       "options": [
         "mi",
         "me",
-        "io"
+        "io",
+        "ne"
       ],
       "correct_index": 0,
       "explanation": "\"To me\" is \"mi\": non mi piace."
@@ -139,7 +146,8 @@
       "options": [
         "lei",
         "le",
-        "gli"
+        "gli",
+        "la"
       ],
       "correct_index": 1,
       "explanation": "\"To her\" is \"le\"."
@@ -149,7 +157,8 @@
       "options": [
         "Lui",
         "Le",
-        "Gli"
+        "Gli",
+        "Lo"
       ],
       "correct_index": 2,
       "explanation": "\"To him\" is \"gli\"."
@@ -159,7 +168,8 @@
       "options": [
         "piaci",
         "piacciono",
-        "piace"
+        "piace",
+        "piaccio"
       ],
       "correct_index": 1,
       "explanation": "Several things: piacciono."
@@ -169,7 +179,8 @@
       "options": [
         "piace",
         "piaccio",
-        "piacciono"
+        "piacciono",
+        "piaci"
       ],
       "correct_index": 2,
       "explanation": "The films are several: piacciono."
@@ -179,7 +190,8 @@
       "options": [
         "camminando",
         "cammino",
-        "camminare"
+        "camminare",
+        "cammina"
       ],
       "correct_index": 2,
       "explanation": "After \"piace\" the verb stays in the infinitive."
@@ -189,7 +201,8 @@
       "options": [
         "ti",
         "vi",
-        "ci"
+        "ci",
+        "voi"
       ],
       "correct_index": 1,
       "explanation": "To several people it is \"vi\"."
@@ -199,7 +212,8 @@
       "options": [
         "No",
         "Non",
-        "Niente"
+        "Niente",
+        "Nessuno"
       ],
       "correct_index": 1,
       "explanation": "\"Non\" goes in front of everything: non mi piace."
@@ -209,7 +223,8 @@
       "options": [
         "piaciamo",
         "piace",
-        "piacciono"
+        "piacciono",
+        "piaci"
       ],
       "correct_index": 2,
       "explanation": "Languages are several: piacciono."
@@ -219,7 +234,8 @@
       "options": [
         "piacciono",
         "piacere",
-        "piace"
+        "piace",
+        "piaccio"
       ],
       "correct_index": 2,
       "explanation": "One song: piace."
@@ -229,7 +245,8 @@
       "options": [
         "Ti",
         "Le",
-        "Gli"
+        "Gli",
+        "Lei"
       ],
       "correct_index": 1,
       "explanation": "The polite \"to you\" is \"Le\"."
@@ -239,7 +256,8 @@
       "options": [
         "piacciono",
         "piacere",
-        "piace"
+        "piace",
+        "piaccio"
       ],
       "correct_index": 2,
       "explanation": "With a verb it is always \"piace\"."
@@ -249,7 +267,8 @@
       "options": [
         "mi",
         "io",
-        "me"
+        "me",
+        "mia"
       ],
       "correct_index": 2,
       "explanation": "After \"a\" it is \"me\": a me piace."
@@ -259,7 +278,8 @@
       "options": [
         "del",
         "un",
-        "il"
+        "il",
+        "dei"
       ],
       "correct_index": 2,
       "explanation": "Liking something in general takes the article \"the\": il caffè."

@@ -53,7 +53,8 @@
       "options": [
         "war",
         "warte",
-        "ware"
+        "ware",
+        "warst"
       ],
       "correct_index": 0,
       "explanation": "Ich war, without an ending."
@@ -63,7 +64,8 @@
       "options": [
         "warst",
         "war",
-        "wart"
+        "wart",
+        "waren"
       ],
       "correct_index": 0,
       "explanation": "Du warst."
@@ -73,7 +75,8 @@
       "options": [
         "wart",
         "waren",
-        "war"
+        "war",
+        "warst"
       ],
       "correct_index": 1,
       "explanation": "Wir waren."
@@ -83,7 +86,8 @@
       "options": [
         "wart",
         "waren",
-        "war"
+        "war",
+        "warst"
       ],
       "correct_index": 2,
       "explanation": "One thing: es war."
@@ -93,7 +97,8 @@
       "options": [
         "hat",
         "habte",
-        "hatte"
+        "hatte",
+        "hatten"
       ],
       "correct_index": 2,
       "explanation": "\"Haben\" becomes \"hatte\"."
@@ -103,7 +108,8 @@
       "options": [
         "Hattet",
         "Hattest",
-        "Hatten"
+        "Hatten",
+        "Hatte"
       ],
       "correct_index": 0,
       "explanation": "Ihr hattet."
@@ -113,7 +119,8 @@
       "options": [
         "hatten",
         "hatte",
-        "habte"
+        "habte",
+        "hattest"
       ],
       "correct_index": 1,
       "explanation": "Sie (she) hatte."
@@ -123,7 +130,8 @@
       "options": [
         "konnte",
         "kannte",
-        "könnte"
+        "könnte",
+        "konnten"
       ],
       "correct_index": 0,
       "explanation": "\"Können\" loses its umlaut: ich konnte."
@@ -133,7 +141,8 @@
       "options": [
         "müsste",
         "muss",
-        "musste"
+        "musste",
+        "mussten"
       ],
       "correct_index": 2,
       "explanation": "\"Müssen\" loses its umlaut: er musste."
@@ -143,7 +152,8 @@
       "options": [
         "willten",
         "woltet",
-        "wollten"
+        "wollten",
+        "wollte"
       ],
       "correct_index": 2,
       "explanation": "\"Wollen\" becomes \"wollten\"."
@@ -153,7 +163,8 @@
       "options": [
         "durfte",
         "darfte",
-        "dürfte"
+        "dürfte",
+        "durften"
       ],
       "correct_index": 0,
       "explanation": "\"Dürfen\" loses its umlaut: ich durfte."
@@ -163,7 +174,8 @@
       "options": [
         "müssten",
         "mussten",
-        "musste"
+        "musste",
+        "müssen"
       ],
       "correct_index": 1,
       "explanation": "\"Müssen\" loses its umlaut: sie mussten."
@@ -173,7 +185,8 @@
       "options": [
         "gab",
         "gib",
-        "gebte"
+        "gebte",
+        "gaben"
       ],
       "correct_index": 0,
       "explanation": "\"Es gibt\" becomes \"es gab\"."
@@ -183,7 +196,8 @@
       "options": [
         "waren",
         "warst",
-        "wart"
+        "wart",
+        "war"
       ],
       "correct_index": 2,
       "explanation": "Ihr wart."
@@ -193,7 +207,8 @@
       "options": [
         "Wollten",
         "Willst",
-        "Wolltest"
+        "Wolltest",
+        "Wolltet"
       ],
       "correct_index": 2,
       "explanation": "Du wolltest."
@@ -203,7 +218,8 @@
       "options": [
         "hatte",
         "war",
-        "hat"
+        "hat",
+        "waren"
       ],
       "correct_index": 1,
       "explanation": "\"Tired\" is an adjective, so it is \"sein\": ich war müde."
@@ -213,7 +229,8 @@
       "options": [
         "hatte",
         "war",
-        "habte"
+        "habte",
+        "hatten"
       ],
       "correct_index": 0,
       "explanation": "You \"have\" your birthday: er hatte Geburtstag."
@@ -223,7 +240,8 @@
       "options": [
         "hatte",
         "habten",
-        "hatten"
+        "hatten",
+        "hattet"
       ],
       "correct_index": 2,
       "explanation": "They: sie hatten."
@@ -233,7 +251,8 @@
       "options": [
         "solltet",
         "sollst",
-        "solltest"
+        "solltest",
+        "sollten"
       ],
       "correct_index": 2,
       "explanation": "Du solltest."
@@ -243,7 +262,8 @@
       "options": [
         "waren",
         "gab",
-        "war"
+        "war",
+        "hatte"
       ],
       "correct_index": 2,
       "explanation": "One cinema: es war."
@@ -253,7 +273,8 @@
       "options": [
         "konntet",
         "kannte",
-        "konnte"
+        "konnte",
+        "konnten"
       ],
       "correct_index": 2,
       "explanation": "\"Können\" loses its umlaut: sie konnte."

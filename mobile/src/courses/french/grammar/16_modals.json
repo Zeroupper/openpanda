@@ -75,7 +75,8 @@
       "options": [
         "peus",
         "peut",
-        "peux"
+        "peux",
+        "peuvent"
       ],
       "correct_index": 2,
       "explanation": "Pouvoir: je peux."
@@ -85,7 +86,8 @@
       "options": [
         "pouvez",
         "peux",
-        "peut"
+        "peut",
+        "peuvent"
       ],
       "correct_index": 1,
       "explanation": "Pouvoir: tu peux."
@@ -95,7 +97,8 @@
       "options": [
         "peut",
         "peuvent",
-        "peux"
+        "peux",
+        "pouvez"
       ],
       "correct_index": 0,
       "explanation": "Pouvoir: il peut."
@@ -105,7 +108,8 @@
       "options": [
         "peuvons",
         "pouvons",
-        "pouvez"
+        "pouvez",
+        "peuvent"
       ],
       "correct_index": 1,
       "explanation": "Pouvoir: nous pouvons."
@@ -115,7 +119,8 @@
       "options": [
         "peuvent",
         "peut",
-        "pouvent"
+        "pouvent",
+        "pouvons"
       ],
       "correct_index": 0,
       "explanation": "Pouvoir: ils peuvent."
@@ -125,7 +130,8 @@
       "options": [
         "veux",
         "voux",
-        "veut"
+        "veut",
+        "voulons"
       ],
       "correct_index": 0,
       "explanation": "Vouloir: je veux."
@@ -135,7 +141,8 @@
       "options": [
         "voulez",
         "veulez",
-        "veulent"
+        "veulent",
+        "veux"
       ],
       "correct_index": 0,
       "explanation": "Vouloir: vous voulez."
@@ -145,7 +152,8 @@
       "options": [
         "voulent",
         "veulent",
-        "veut"
+        "veut",
+        "voulons"
       ],
       "correct_index": 1,
       "explanation": "Vouloir: elles veulent."
@@ -155,7 +163,8 @@
       "options": [
         "doit",
         "devois",
-        "dois"
+        "dois",
+        "doivent"
       ],
       "correct_index": 2,
       "explanation": "Devoir: je dois."
@@ -165,7 +174,8 @@
       "options": [
         "devez",
         "doivons",
-        "devons"
+        "devons",
+        "doivent"
       ],
       "correct_index": 2,
       "explanation": "Devoir: nous devons."
@@ -175,7 +185,8 @@
       "options": [
         "doivent",
         "doit",
-        "devent"
+        "devent",
+        "devons"
       ],
       "correct_index": 0,
       "explanation": "Devoir: ils doivent."
@@ -185,7 +196,8 @@
       "options": [
         "appeler",
         "appelé",
-        "appelle"
+        "appelle",
+        "appelez"
       ],
       "correct_index": 0,
       "explanation": "After \"je dois\" the verb stays in the infinitive."
@@ -195,7 +207,8 @@
       "options": [
         "venu",
         "venir",
-        "viens"
+        "viens",
+        "vient"
       ],
       "correct_index": 1,
       "explanation": "After \"tu veux\" the verb stays in the infinitive."
@@ -205,7 +218,8 @@
       "options": [
         "veut",
         "peut",
-        "sait"
+        "sait",
+        "sais"
       ],
       "correct_index": 2,
       "explanation": "A skill you learned takes \"savoir\": elle sait nager."
@@ -215,7 +229,8 @@
       "options": [
         "peux",
         "dois",
-        "sais"
+        "sais",
+        "sait"
       ],
       "correct_index": 2,
       "explanation": "A skill you learned takes \"savoir\": je ne sais pas."
@@ -225,7 +240,8 @@
       "options": [
         "dois",
         "veux",
-        "sais"
+        "sais",
+        "doit"
       ],
       "correct_index": 0,
       "explanation": "\"Must\" is \"devoir\": je dois."
@@ -235,7 +251,8 @@
       "options": [
         "Il faut",
         "On veut",
-        "Il doit"
+        "Il doit",
+        "Il peut"
       ],
       "correct_index": 0,
       "explanation": "\"You have to\", for everybody, is \"il faut\"."
@@ -245,7 +262,8 @@
       "options": [
         "sais",
         "dois",
-        "peux"
+        "peux",
+        "peut"
       ],
       "correct_index": 2,
       "explanation": "\"May I\" is \"je peux\"."
@@ -255,7 +273,8 @@
       "options": [
         "pouvez",
         "peuvent",
-        "peuvez"
+        "peuvez",
+        "pouvons"
       ],
       "correct_index": 0,
       "explanation": "Pouvoir: vous pouvez."
@@ -265,7 +284,8 @@
       "options": [
         "veut",
         "doit",
-        "veux"
+        "veux",
+        "peut"
       ],
       "correct_index": 0,
       "explanation": "Vouloir: il veut."

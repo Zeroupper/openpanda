@@ -53,7 +53,8 @@
       "options": [
         "va",
         "voy",
-        "ir"
+        "ir",
+        "vas"
       ],
       "correct_index": 1,
       "explanation": "\"Yo\" takes \"voy\"."
@@ -63,7 +64,8 @@
       "options": [
         "van",
         "vas",
-        "vamos"
+        "vamos",
+        "voy"
       ],
       "correct_index": 2,
       "explanation": "\"Nosotros\" takes \"vamos\"."
@@ -73,7 +75,8 @@
       "options": [
         "a el",
         "a la",
-        "al"
+        "al",
+        "en"
       ],
       "correct_index": 2,
       "explanation": "\"Cine\" is masculine, and \"a\" and \"el\" melt into \"al\"."
@@ -83,7 +86,8 @@
       "options": [
         "a la",
         "al",
-        "a"
+        "a",
+        "en"
       ],
       "correct_index": 0,
       "explanation": "\"Playa\" is feminine: a la. Only \"a el\" melts."
@@ -93,7 +97,8 @@
       "options": [
         "limpiar",
         "limpia",
-        "limpio"
+        "limpio",
+        "limpiando"
       ],
       "correct_index": 0,
       "explanation": "After \"ir a\" the verb is an infinitive."
@@ -103,7 +108,8 @@
       "options": [
         "va",
         "vas",
-        "voy"
+        "voy",
+        "vamos"
       ],
       "correct_index": 1,
       "explanation": "\"Tú\" takes \"vas\"."
@@ -113,7 +119,8 @@
       "options": [
         "que",
         "de",
-        "a"
+        "a",
+        "en"
       ],
       "correct_index": 2,
       "explanation": "\"Going to\" is \"ir a\"."
@@ -123,7 +130,8 @@
       "options": [
         "de el",
         "del",
-        "de la"
+        "de la",
+        "a el"
       ],
       "correct_index": 1,
       "explanation": "\"Trabajo\" is masculine, and \"de\" and \"el\" melt into \"del\"."
@@ -133,7 +141,8 @@
       "options": [
         "va a llover",
         "va llover",
-        "va a llueve"
+        "va a llueve",
+        "va a lloviendo"
       ],
       "correct_index": 0,
       "explanation": "\"Ir\", then \"a\", then the infinitive."
@@ -143,7 +152,8 @@
       "options": [
         "vas",
         "va",
-        "van"
+        "van",
+        "voy"
       ],
       "correct_index": 2,
       "explanation": "\"Ustedes\" takes \"van\"."
@@ -153,7 +163,8 @@
       "options": [
         "vas",
         "voy",
-        "va"
+        "va",
+        "van"
       ],
       "correct_index": 2,
       "explanation": "My mother is she: va."
@@ -163,7 +174,8 @@
       "options": [
         "del",
         "de el",
-        "de la"
+        "de la",
+        "al"
       ],
       "correct_index": 0,
       "explanation": "\"Parque\" is masculine, and \"de\" and \"el\" melt into \"del\"."
@@ -173,7 +185,8 @@
       "options": [
         "vamos",
         "voy",
-        "van"
+        "van",
+        "va"
       ],
       "correct_index": 0,
       "explanation": "My friends and I are \"we\": vamos."
@@ -183,7 +196,8 @@
       "options": [
         "a",
         "al",
-        "de"
+        "de",
+        "en"
       ],
       "correct_index": 0,
       "explanation": "The \"a\" stays also with \"no\"; \"al\" is only for nouns with \"el\"."
@@ -193,7 +207,8 @@
       "options": [
         "en",
         "de",
-        "a"
+        "a",
+        "que"
       ],
       "correct_index": 2,
       "explanation": "Ir + a + verb."
@@ -203,7 +218,8 @@
       "options": [
         "ir",
         "va",
-        "voy"
+        "voy",
+        "vas"
       ],
       "correct_index": 2,
       "explanation": "\"Yo\" takes \"voy\"."
@@ -213,7 +229,8 @@
       "options": [
         "va",
         "vamos",
-        "van"
+        "van",
+        "voy"
       ],
       "correct_index": 2,
       "explanation": "They takes \"van\"."
@@ -223,7 +240,8 @@
       "options": [
         "al",
         "de el",
-        "del"
+        "del",
+        "de la"
       ],
       "correct_index": 2,
       "explanation": "De + el becomes \"del\"."
@@ -233,7 +251,8 @@
       "options": [
         "a el",
         "al",
-        "a la"
+        "a la",
+        "en"
       ],
       "correct_index": 1,
       "explanation": "A + el becomes \"al\"."
@@ -243,7 +262,8 @@
       "options": [
         "somos a comer",
         "vamos comer",
-        "vamos a comer"
+        "vamos a comer",
+        "vamos a comemos"
       ],
       "correct_index": 2,
       "explanation": "Ir + a + verb, and the \"a\" can't be left out."

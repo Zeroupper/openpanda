@@ -59,7 +59,8 @@
       "options": [
         "Puedes",
         "Sabes",
-        "Conoces"
+        "Conoces",
+        "Eres"
       ],
       "correct_index": 2,
       "explanation": "A person takes \"conocer\"."
@@ -69,7 +70,8 @@
       "options": [
         "puedo",
         "sé",
-        "conozco"
+        "conozco",
+        "soy"
       ],
       "correct_index": 1,
       "explanation": "A fact you could say takes \"saber\"."
@@ -79,7 +81,8 @@
       "options": [
         "sabe",
         "está",
-        "conoce"
+        "conoce",
+        "es"
       ],
       "correct_index": 0,
       "explanation": "Something you have learnt to do takes \"saber\"."
@@ -89,7 +92,8 @@
       "options": [
         "podemos",
         "conocemos",
-        "sabemos"
+        "sabemos",
+        "estamos"
       ],
       "correct_index": 1,
       "explanation": "A place takes \"conocer\"."
@@ -99,7 +103,8 @@
       "options": [
         "Conoces",
         "Puedes",
-        "Sabes"
+        "Sabes",
+        "Eres"
       ],
       "correct_index": 2,
       "explanation": "A fact takes \"saber\"."
@@ -109,7 +114,8 @@
       "options": [
         "conocí",
         "conocía",
-        "supe"
+        "supe",
+        "sabía"
       ],
       "correct_index": 0,
       "explanation": "To meet for the first time is the preterite of \"conocer\"."
@@ -119,7 +125,8 @@
       "options": [
         "está",
         "conoce",
-        "sabe"
+        "sabe",
+        "tiene"
       ],
       "correct_index": 2,
       "explanation": "A skill takes \"saber\"."
@@ -129,7 +136,8 @@
       "options": [
         "Sabes",
         "Conoces",
-        "Eres"
+        "Eres",
+        "Puedes"
       ],
       "correct_index": 1,
       "explanation": "A place takes \"conocer\"."
@@ -139,7 +147,8 @@
       "options": [
         "sé",
         "conozco",
-        "soy"
+        "soy",
+        "puedo"
       ],
       "correct_index": 0,
       "explanation": "\"Whether he is coming\" is a fact: saber."
@@ -149,7 +158,8 @@
       "options": [
         "puedo",
         "conozco",
-        "sé"
+        "sé",
+        "sabe"
       ],
       "correct_index": 0,
       "explanation": "You have learnt it, but today you are not able to: poder."
@@ -159,7 +169,8 @@
       "options": [
         "sabía",
         "supe",
-        "conocí"
+        "conocí",
+        "pude"
       ],
       "correct_index": 1,
       "explanation": "To find out is the preterite of \"saber\"."
@@ -169,7 +180,8 @@
       "options": [
         "puede",
         "está",
-        "sabe"
+        "sabe",
+        "es"
       ],
       "correct_index": 2,
       "explanation": "An answer is something you can say: saber."
@@ -179,7 +191,8 @@
       "options": [
         "pueden",
         "saben",
-        "conocen"
+        "conocen",
+        "están"
       ],
       "correct_index": 2,
       "explanation": "A person takes \"conocer\"."
@@ -189,7 +202,8 @@
       "options": [
         "estoy",
         "conozco",
-        "sé"
+        "sé",
+        "soy"
       ],
       "correct_index": 2,
       "explanation": "A skill takes \"saber\"."
@@ -199,7 +213,8 @@
       "options": [
         "Sabes",
         "Conozco",
-        "Conoces"
+        "Conoces",
+        "Puedes"
       ],
       "correct_index": 0,
       "explanation": "A fact takes \"saber\"."
@@ -209,7 +224,8 @@
       "options": [
         "conozco",
         "conoce",
-        "sé"
+        "sé",
+        "puedo"
       ],
       "correct_index": 0,
       "explanation": "A place takes \"conocer\", and \"yo\" is \"conozco\"."
@@ -219,7 +235,8 @@
       "options": [
         "conocer",
         "conocen",
-        "saber"
+        "saber",
+        "poder"
       ],
       "correct_index": 0,
       "explanation": "People take \"conocer\"."
@@ -229,7 +246,8 @@
       "options": [
         "sabe",
         "saber",
-        "conoce"
+        "conoce",
+        "está"
       ],
       "correct_index": 0,
       "explanation": "A skill takes \"saber\"."
@@ -239,7 +257,8 @@
       "options": [
         "saben",
         "sabemos",
-        "conocen"
+        "conocen",
+        "pueden"
       ],
       "correct_index": 0,
       "explanation": "A fact takes \"saber\"."
@@ -249,7 +268,8 @@
       "options": [
         "conoces",
         "conozco",
-        "sabes"
+        "sabes",
+        "puedes"
       ],
       "correct_index": 0,
       "explanation": "People take \"conocer\"."

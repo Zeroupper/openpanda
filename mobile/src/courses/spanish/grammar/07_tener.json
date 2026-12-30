@@ -53,7 +53,8 @@
       "options": [
         "teno",
         "tiene",
-        "tengo"
+        "tengo",
+        "tienes"
       ],
       "correct_index": 2,
       "explanation": "\"Tener\" is irregular with \"yo\": tengo."
@@ -63,7 +64,8 @@
       "options": [
         "tiene",
         "tenes",
-        "tienes"
+        "tienes",
+        "tengo"
       ],
       "correct_index": 2,
       "explanation": "\"Tú\" takes \"tienes\"."
@@ -73,7 +75,8 @@
       "options": [
         "es",
         "está",
-        "tiene"
+        "tiene",
+        "tienes"
       ],
       "correct_index": 2,
       "explanation": "Age takes \"tener\" in Spanish: tiene veinte años."
@@ -83,7 +86,8 @@
       "options": [
         "tenemos",
         "estamos",
-        "somos"
+        "somos",
+        "tienen"
       ],
       "correct_index": 0,
       "explanation": "You \"have\" hunger in Spanish: tenemos hambre."
@@ -93,7 +97,8 @@
       "options": [
         "tenen",
         "tiene",
-        "tienen"
+        "tienen",
+        "tenemos"
       ],
       "correct_index": 2,
       "explanation": "\"Ellos\" takes \"tienen\"."
@@ -103,7 +108,8 @@
       "options": [
         "tienes",
         "estás",
-        "eres"
+        "eres",
+        "tiene"
       ],
       "correct_index": 0,
       "explanation": "Age takes \"tener\": ¿cuántos años tienes?"
@@ -113,7 +119,8 @@
       "options": [
         "soy",
         "estoy",
-        "tengo"
+        "tengo",
+        "tienes"
       ],
       "correct_index": 2,
       "explanation": "You \"have\" thirst in Spanish: tengo sed."
@@ -123,7 +130,8 @@
       "options": [
         "a",
         "que",
-        "de"
+        "de",
+        "en"
       ],
       "correct_index": 1,
       "explanation": "\"To have to\" is \"tener que\"."
@@ -133,7 +141,8 @@
       "options": [
         "trabajo",
         "trabajar",
-        "trabaja"
+        "trabaja",
+        "trabajas"
       ],
       "correct_index": 1,
       "explanation": "After \"tener que\" the verb stays in the infinitive."
@@ -143,7 +152,8 @@
       "options": [
         "tienen",
         "tiene",
-        "son"
+        "son",
+        "están"
       ],
       "correct_index": 0,
       "explanation": "You \"have\" cold in Spanish, and the children are several: tienen frío."
@@ -153,7 +163,8 @@
       "options": [
         "tienes",
         "tienen",
-        "tiene"
+        "tiene",
+        "tengo"
       ],
       "correct_index": 2,
       "explanation": "\"Usted\" takes the form of he and she: tiene."
@@ -163,7 +174,8 @@
       "options": [
         "estoy sueño",
         "soy sueño",
-        "tengo sueño"
+        "tengo sueño",
+        "hago sueño"
       ],
       "correct_index": 2,
       "explanation": "\"Sueño\" is a noun, so you have it: tengo sueño."
@@ -173,7 +185,8 @@
       "options": [
         "tengo",
         "tienen",
-        "tenemos"
+        "tenemos",
+        "tiene"
       ],
       "correct_index": 2,
       "explanation": "My brother and I are \"we\": tenemos."
@@ -183,7 +196,8 @@
       "options": [
         "salir",
         "salen",
-        "salimos"
+        "salimos",
+        "salgo"
       ],
       "correct_index": 0,
       "explanation": "After \"tener que\" the verb stays in the infinitive."
@@ -193,7 +207,8 @@
       "options": [
         "tengo",
         "es",
-        "tiene"
+        "tiene",
+        "está"
       ],
       "correct_index": 2,
       "explanation": "Age takes \"tener\"."
@@ -203,7 +218,8 @@
       "options": [
         "soy hambre",
         "tengo hambre",
-        "estoy hambre"
+        "estoy hambre",
+        "hago hambre"
       ],
       "correct_index": 1,
       "explanation": "You \"have\" hunger in Spanish."
@@ -213,7 +229,8 @@
       "options": [
         "tenimos",
         "tienen",
-        "tenemos"
+        "tenemos",
+        "tengo"
       ],
       "correct_index": 2,
       "explanation": "We takes \"tenemos\"."
@@ -223,7 +240,8 @@
       "options": [
         "tienes",
         "eres",
-        "estás"
+        "estás",
+        "tengo"
       ],
       "correct_index": 0,
       "explanation": "You \"have\" heat in Spanish."
@@ -233,7 +251,8 @@
       "options": [
         "tengo",
         "debo",
-        "tiene"
+        "tiene",
+        "tienes"
       ],
       "correct_index": 0,
       "explanation": "Having to is \"tener que\". \"Debo\" takes no \"que\"."
@@ -243,7 +262,8 @@
       "options": [
         "tienen",
         "tiene",
-        "tenemos"
+        "tenemos",
+        "tengo"
       ],
       "correct_index": 0,
       "explanation": "They takes \"tienen\"."

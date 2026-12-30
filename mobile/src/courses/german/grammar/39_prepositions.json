@@ -63,7 +63,8 @@
       "options": [
         "an",
         "auf",
-        "für"
+        "für",
+        "über"
       ],
       "correct_index": 1,
       "explanation": "\"Warten\" goes with \"auf\"."
@@ -73,7 +74,8 @@
       "options": [
         "an",
         "in",
-        "für"
+        "für",
+        "auf"
       ],
       "correct_index": 2,
       "explanation": "\"Sich interessieren\" goes with \"für\"."
@@ -83,7 +85,8 @@
       "options": [
         "auf",
         "von",
-        "an"
+        "an",
+        "für"
       ],
       "correct_index": 2,
       "explanation": "\"Denken\" goes with \"an\"."
@@ -93,7 +96,8 @@
       "options": [
         "auf",
         "über",
-        "für"
+        "für",
+        "an"
       ],
       "correct_index": 0,
       "explanation": "Something still to come takes \"sich freuen auf\"."
@@ -103,7 +107,8 @@
       "options": [
         "für",
         "über",
-        "an"
+        "an",
+        "von"
       ],
       "correct_index": 1,
       "explanation": "Something you already have takes \"sich freuen über\"."
@@ -113,7 +118,8 @@
       "options": [
         "von",
         "für",
-        "vor"
+        "vor",
+        "an"
       ],
       "correct_index": 2,
       "explanation": "\"Angst haben\" goes with \"vor\"."
@@ -123,7 +129,8 @@
       "options": [
         "um",
         "für",
-        "an"
+        "an",
+        "auf"
       ],
       "correct_index": 0,
       "explanation": "\"Sich kümmern\" goes with \"um\"."
@@ -133,7 +140,8 @@
       "options": [
         "an",
         "von",
-        "über"
+        "über",
+        "für"
       ],
       "correct_index": 1,
       "explanation": "\"Träumen\" goes with \"von\"."
@@ -143,7 +151,8 @@
       "options": [
         "Wovon",
         "Worauf",
-        "Wofür"
+        "Wofür",
+        "Woran"
       ],
       "correct_index": 1,
       "explanation": "You ask for a thing: wo + r + auf."
@@ -153,7 +162,8 @@
       "options": [
         "Auf wen",
         "Worauf",
-        "Auf wem"
+        "Auf wem",
+        "Für wen"
       ],
       "correct_index": 0,
       "explanation": "You ask for a person, in the accusative: auf wen."
@@ -163,7 +173,8 @@
       "options": [
         "dafür",
         "darauf",
-        "daran"
+        "daran",
+        "davon"
       ],
       "correct_index": 1,
       "explanation": "For a thing it is \"darauf\"."
@@ -173,7 +184,8 @@
       "options": [
         "von ihn",
         "von ihm",
-        "davon"
+        "davon",
+        "von er"
       ],
       "correct_index": 1,
       "explanation": "For a person: von and the dative, ihm."
@@ -183,7 +195,8 @@
       "options": [
         "über",
         "an",
-        "auf"
+        "auf",
+        "von"
       ],
       "correct_index": 1,
       "explanation": "\"Sich erinnern\" goes with \"an\"."
@@ -193,7 +206,8 @@
       "options": [
         "dem",
         "den",
-        "der"
+        "der",
+        "das"
       ],
       "correct_index": 0,
       "explanation": "\"Angst haben vor\" takes the dative: vor dem Hund."
@@ -203,7 +217,8 @@
       "options": [
         "ich",
         "mir",
-        "mich"
+        "mich",
+        "mein"
       ],
       "correct_index": 2,
       "explanation": "\"Warten auf\" takes the accusative: auf mich."
@@ -213,7 +228,8 @@
       "options": [
         "an",
         "auf",
-        "in"
+        "in",
+        "zu"
       ],
       "correct_index": 0,
       "explanation": "\"Teilnehmen\" goes with \"an\"."
@@ -223,7 +239,8 @@
       "options": [
         "Worauf",
         "Woran",
-        "Wofür"
+        "Wofür",
+        "Wovon"
       ],
       "correct_index": 2,
       "explanation": "You ask for a thing: wo + für."
@@ -233,7 +250,8 @@
       "options": [
         "an",
         "über",
-        "auf"
+        "auf",
+        "für"
       ],
       "correct_index": 1,
       "explanation": "\"Talk about\" is \"sprechen über\"."
@@ -243,7 +261,8 @@
       "options": [
         "Wovon",
         "Woran",
-        "Worauf"
+        "Worauf",
+        "Wofür"
       ],
       "correct_index": 1,
       "explanation": "You ask for a thing: wo + r + an."
@@ -253,7 +272,8 @@
       "options": [
         "dafür",
         "auf",
-        "darauf"
+        "darauf",
+        "davon"
       ],
       "correct_index": 2,
       "explanation": "Before a whole sentence it is \"darauf\"."
@@ -263,7 +283,8 @@
       "options": [
         "vom",
         "am",
-        "beim"
+        "beim",
+        "zum"
       ],
       "correct_index": 0,
       "explanation": "\"Abhängen\" goes with \"von\": vom Wetter."

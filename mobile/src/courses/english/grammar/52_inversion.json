@@ -49,7 +49,8 @@
       "options": [
         "have I seen",
         "I saw",
-        "I have seen"
+        "I have seen",
+        "I had seen"
       ],
       "correct_index": 0,
       "explanation": "A 'never' elöl áll, ezért kérdő szórend: 'have I seen'."
@@ -59,7 +60,8 @@
       "options": [
         "does he arrive",
         "arrives he",
-        "he arrives"
+        "he arrives",
+        "he does arrive"
       ],
       "correct_index": 0,
       "explanation": "Segédige kell az alany elé: 'does he arrive'."
@@ -69,7 +71,8 @@
       "options": [
         "understood I",
         "I understood",
-        "did I understand"
+        "did I understand",
+        "I did understand"
       ],
       "correct_index": 2,
       "explanation": "'only then' után 'did' + alany + alapalak."
@@ -79,7 +82,8 @@
       "options": [
         "than",
         "then",
-        "when"
+        "when",
+        "that"
       ],
       "correct_index": 0,
       "explanation": "'no sooner ... than'."
@@ -89,7 +93,8 @@
       "options": [
         "then",
         "than",
-        "when"
+        "when",
+        "that"
       ],
       "correct_index": 2,
       "explanation": "'hardly ... when'."
@@ -99,7 +104,8 @@
       "options": [
         "is it",
         "does it",
-        "it is"
+        "it is",
+        "it does"
       ],
       "correct_index": 0,
       "explanation": "'not only' elöl: a 'be' kerül az alany elé."
@@ -109,7 +115,8 @@
       "options": [
         "should you open",
         "you open",
-        "you should open"
+        "you should open",
+        "should open you"
       ],
       "correct_index": 0,
       "explanation": "Tagadó kezdés: segédige az alany elé."
@@ -119,7 +126,8 @@
       "options": [
         "he knew",
         "did he know",
-        "did he knew"
+        "did he knew",
+        "he did know"
       ],
       "correct_index": 1,
       "explanation": "'little' elöl: 'did' + alany + alapalak."
@@ -129,7 +137,8 @@
       "options": [
         "left we",
         "we left",
-        "did we leave"
+        "did we leave",
+        "we did leave"
       ],
       "correct_index": 2,
       "explanation": "A fordítás a főmondatban történik, nem az 'after' után."
@@ -139,7 +148,8 @@
       "options": [
         "does one see",
         "sees one",
-        "one sees"
+        "one sees",
+        "one does see"
       ],
       "correct_index": 0,
       "explanation": "Segédige kell az alany elé."
@@ -149,7 +159,8 @@
       "options": [
         "did you were",
         "you were",
-        "were you"
+        "were you",
+        "you have been"
       ],
       "correct_index": 2,
       "explanation": "A 'be' segédige nélkül kerül az alany elé."
@@ -159,7 +170,8 @@
       "options": [
         "did she opened",
         "she had opened",
-        "had she opened"
+        "had she opened",
+        "she opened"
       ],
       "correct_index": 2,
       "explanation": "'no sooner' + 'had' + alany."
@@ -169,7 +181,8 @@
       "options": [
         "came they",
         "they came",
-        "did they come"
+        "did they come",
+        "they did come"
       ],
       "correct_index": 2,
       "explanation": "'not until' elöl: 'did' + alany + alapalak."
@@ -179,7 +192,8 @@
       "options": [
         "will you find",
         "find you",
-        "you will find"
+        "you will find",
+        "you find"
       ],
       "correct_index": 0,
       "explanation": "Tagadó kezdés: 'will' az alany elé."
@@ -189,7 +203,8 @@
       "options": [
         "did he say",
         "did he said",
-        "he said"
+        "he said",
+        "he did say"
       ],
       "correct_index": 0,
       "explanation": "Tagadott tárgy elöl: segédige az alany elé."
@@ -199,7 +214,8 @@
       "options": [
         "I recognised",
         "did I recognise",
-        "recognised I"
+        "recognised I",
+        "I did recognise"
       ],
       "correct_index": 1,
       "explanation": "A főmondatban fordul meg a sorrend."
@@ -209,7 +225,8 @@
       "options": [
         "was he",
         "did he",
-        "he was"
+        "he was",
+        "he is"
       ],
       "correct_index": 0,
       "explanation": "'so' + melléknév elöl: ige + alany."
@@ -219,7 +236,8 @@
       "options": [
         "you must press",
         "must you press",
-        "you press"
+        "you press",
+        "must press you"
       ],
       "correct_index": 1,
       "explanation": "Tagadó kezdés: segédige az alany elé."
@@ -229,7 +247,8 @@
       "options": [
         "Never did I have lied to you",
         "Never I have lied to you",
-        "Never have I lied to you"
+        "Never have I lied to you",
+        "Never I lied to you"
       ],
       "correct_index": 2,
       "explanation": "'never' + 'have' + alany + harmadik alak."
@@ -239,7 +258,8 @@
       "options": [
         "does the bus come",
         "comes the bus",
-        "come the bus"
+        "come the bus",
+        "is coming the bus"
       ],
       "correct_index": 1,
       "explanation": "'here' után a főnévi alany hátra kerül, segédige nélkül."

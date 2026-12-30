@@ -39,7 +39,8 @@
       "options": [
         "was",
         "were",
-        "did"
+        "did",
+        "has"
       ],
       "correct_index": 0,
       "explanation": "Múlt idejű passzív: was + 3. alak."
@@ -49,7 +50,8 @@
       "options": [
         "are",
         "is",
-        "does"
+        "does",
+        "has"
       ],
       "correct_index": 1,
       "explanation": "Jelen passzív, egyes szám: 'is spoken'."
@@ -59,7 +61,8 @@
       "options": [
         "build",
         "built",
-        "building"
+        "building",
+        "builded"
       ],
       "correct_index": 1,
       "explanation": "be + past participle: 'built'."
@@ -69,7 +72,8 @@
       "options": [
         "was",
         "were",
-        "did"
+        "did",
+        "has"
       ],
       "correct_index": 0,
       "explanation": "Múlt idő egyes szám 3. személyében 'was'."
@@ -79,7 +83,8 @@
       "options": [
         "was",
         "were",
-        "did"
+        "did",
+        "have"
       ],
       "correct_index": 1,
       "explanation": "Többes szám múlt időben 'were'."
@@ -89,7 +94,8 @@
       "options": [
         "has",
         "is",
-        "must"
+        "must",
+        "was"
       ],
       "correct_index": 2,
       "explanation": "Szükséges cselekvést kifejezi: must be + past participle."
@@ -99,7 +105,8 @@
       "options": [
         "was",
         "were",
-        "did"
+        "did",
+        "has"
       ],
       "correct_index": 0,
       "explanation": "Egyes szám, múlt idő: 'was directed'."
@@ -109,7 +116,8 @@
       "options": [
         "is",
         "are",
-        "do"
+        "do",
+        "have"
       ],
       "correct_index": 1,
       "explanation": "Többes szám, jelen idő: 'are trained'."
@@ -119,7 +127,8 @@
       "options": [
         "was",
         "did",
-        "were"
+        "were",
+        "have"
       ],
       "correct_index": 2,
       "explanation": "Többes szám múlt idő: 'were cleaned'."
@@ -129,7 +138,8 @@
       "options": [
         "was",
         "were",
-        "did"
+        "did",
+        "has"
       ],
       "correct_index": 0,
       "explanation": "Egyes szám múlt idő: 'was published'."
@@ -139,7 +149,8 @@
       "options": [
         "were",
         "was",
-        "did"
+        "did",
+        "has"
       ],
       "correct_index": 1,
       "explanation": "Egyes szám múlt idő: 'was patented'."
@@ -149,7 +160,8 @@
       "options": [
         "are",
         "does",
-        "is"
+        "is",
+        "has"
       ],
       "correct_index": 2,
       "explanation": "Tömegfogalom, jelen idő: 'is grown'."
@@ -159,7 +171,8 @@
       "options": [
         "is",
         "are",
-        "does"
+        "does",
+        "do"
       ],
       "correct_index": 0,
       "explanation": "Egyes szám, jelen idő: 'is updated'."
@@ -169,7 +182,8 @@
       "options": [
         "was",
         "were",
-        "did"
+        "did",
+        "have"
       ],
       "correct_index": 1,
       "explanation": "Többes szám múlt idő: 'were signed'."
@@ -179,7 +193,8 @@
       "options": [
         "be",
         "been",
-        "being"
+        "being",
+        "is"
       ],
       "correct_index": 0,
       "explanation": "Jövő idő szenvedő: will be + past participle."
@@ -189,7 +204,8 @@
       "options": [
         "were",
         "was",
-        "did"
+        "did",
+        "do"
       ],
       "correct_index": 0,
       "explanation": "Többes szám múlt idő: 'were sold'."
@@ -199,7 +215,8 @@
       "options": [
         "were",
         "was",
-        "did"
+        "did",
+        "has"
       ],
       "correct_index": 1,
       "explanation": "Egyes szám múlt idő: 'was built'."
@@ -209,7 +226,8 @@
       "options": [
         "were",
         "did",
-        "was"
+        "was",
+        "has"
       ],
       "correct_index": 2,
       "explanation": "Egyes szám múlt idő: 'was given'."
@@ -219,7 +237,8 @@
       "options": [
         "were",
         "was",
-        "did"
+        "did",
+        "have"
       ],
       "correct_index": 0,
       "explanation": "Többes szám múlt idő: 'were arranged'."
@@ -229,7 +248,8 @@
       "options": [
         "was",
         "were",
-        "did"
+        "did",
+        "have"
       ],
       "correct_index": 1,
       "explanation": "Többes szám múlt idő: 'were explained'."
@@ -239,7 +259,8 @@
       "options": [
         "were",
         "did",
-        "was"
+        "was",
+        "has"
       ],
       "correct_index": 2,
       "explanation": "Egyes szám múlt idő: 'was completed'."
@@ -249,7 +270,8 @@
       "options": [
         "was",
         "were",
-        "did"
+        "did",
+        "has"
       ],
       "correct_index": 0,
       "explanation": "Egyes szám múlt idő: 'was repaired'."
@@ -259,7 +281,8 @@
       "options": [
         "were",
         "was",
-        "did"
+        "did",
+        "has"
       ],
       "correct_index": 1,
       "explanation": "Egyes szám múlt idő: 'was postponed'."
@@ -269,7 +292,8 @@
       "options": [
         "was",
         "did",
-        "were"
+        "were",
+        "have"
       ],
       "correct_index": 2,
       "explanation": "Többes szám múlt idő: 'were created'."
@@ -279,7 +303,8 @@
       "options": [
         "was",
         "were",
-        "did"
+        "did",
+        "has"
       ],
       "correct_index": 0,
       "explanation": "Egyes szám múlt idő: 'was sent'."
@@ -289,7 +314,8 @@
       "options": [
         "were",
         "was",
-        "did"
+        "did",
+        "has"
       ],
       "correct_index": 1,
       "explanation": "Egyes szám múlt idő: 'was signed'."
@@ -299,7 +325,8 @@
       "options": [
         "was",
         "did",
-        "were"
+        "were",
+        "have"
       ],
       "correct_index": 2,
       "explanation": "Többes szám múlt idő: 'were followed'."
@@ -309,7 +336,8 @@
       "options": [
         "was",
         "were",
-        "did"
+        "did",
+        "has"
       ],
       "correct_index": 0,
       "explanation": "Egyes szám múlt idő: 'was stolen'."
@@ -319,7 +347,8 @@
       "options": [
         "were",
         "was",
-        "did"
+        "did",
+        "has"
       ],
       "correct_index": 1,
       "explanation": "Egyes szám múlt idő: 'was taken'."
@@ -329,7 +358,8 @@
       "options": [
         "was",
         "did",
-        "were"
+        "were",
+        "have"
       ],
       "correct_index": 2,
       "explanation": "Többes szám múlt idő: 'were delivered'."
@@ -339,7 +369,8 @@
       "options": [
         "was",
         "were",
-        "did"
+        "did",
+        "has"
       ],
       "correct_index": 0,
       "explanation": "Egyes szám múlt idő: 'was attended'."
@@ -349,7 +380,8 @@
       "options": [
         "were",
         "was",
-        "did"
+        "did",
+        "has"
       ],
       "correct_index": 1,
       "explanation": "Egyes szám múlt idő: 'was achieved'."
@@ -359,7 +391,8 @@
       "options": [
         "was",
         "did",
-        "were"
+        "were",
+        "have"
       ],
       "correct_index": 2,
       "explanation": "Többes szám múlt idő: 'were made'."
@@ -369,7 +402,8 @@
       "options": [
         "was",
         "were",
-        "did"
+        "did",
+        "has"
       ],
       "correct_index": 0,
       "explanation": "Egyes szám múlt idő: 'was discovered'."
@@ -379,7 +413,8 @@
       "options": [
         "were",
         "was",
-        "did"
+        "did",
+        "has"
       ],
       "correct_index": 1,
       "explanation": "Egyes szám múlt idő: 'was translated'."
@@ -389,7 +424,8 @@
       "options": [
         "was",
         "did",
-        "were"
+        "were",
+        "have"
       ],
       "correct_index": 2,
       "explanation": "Többes szám múlt idő: 'were presented'."
@@ -399,7 +435,8 @@
       "options": [
         "was",
         "were",
-        "did"
+        "did",
+        "has"
       ],
       "correct_index": 0,
       "explanation": "Egyes szám múlt idő: 'was discovered'."
@@ -409,7 +446,8 @@
       "options": [
         "were",
         "was",
-        "did"
+        "did",
+        "has"
       ],
       "correct_index": 1,
       "explanation": "Egyes szám múlt idő: 'was inspired'."
@@ -419,7 +457,8 @@
       "options": [
         "was",
         "did",
-        "were"
+        "were",
+        "have"
       ],
       "correct_index": 2,
       "explanation": "Többes szám múlt idő: 'were operated'."
@@ -429,7 +468,8 @@
       "options": [
         "was",
         "were",
-        "did"
+        "did",
+        "has"
       ],
       "correct_index": 0,
       "explanation": "Egyes szám múlt idő: 'was approved'."
@@ -439,7 +479,8 @@
       "options": [
         "were",
         "was",
-        "did"
+        "did",
+        "has"
       ],
       "correct_index": 1,
       "explanation": "Egyes szám múlt idő: 'was destroyed'."
@@ -449,7 +490,8 @@
       "options": [
         "were",
         "did",
-        "was"
+        "was",
+        "has"
       ],
       "correct_index": 2,
       "explanation": "Egyes szám múlt idő: 'was collected'."
@@ -459,7 +501,8 @@
       "options": [
         "were",
         "was",
-        "did"
+        "did",
+        "have"
       ],
       "correct_index": 0,
       "explanation": "Többes szám múlt idő: 'were manufactured'."
@@ -469,7 +512,8 @@
       "options": [
         "were",
         "was",
-        "did"
+        "did",
+        "has"
       ],
       "correct_index": 1,
       "explanation": "Egyes szám múlt idő: 'was answered'."
@@ -479,7 +523,8 @@
       "options": [
         "was",
         "did",
-        "were"
+        "were",
+        "have"
       ],
       "correct_index": 2,
       "explanation": "Többes szám múlt idő: 'were awarded'."
@@ -489,7 +534,8 @@
       "options": [
         "was",
         "were",
-        "did"
+        "did",
+        "has"
       ],
       "correct_index": 0,
       "explanation": "Egyes szám múlt idő: 'was rejected'."
@@ -499,7 +545,8 @@
       "options": [
         "are",
         "is",
-        "does"
+        "does",
+        "do"
       ],
       "correct_index": 1,
       "explanation": "Az 'every year' ismétlődő jelen: present simple passive, egyes számban 'is'."
@@ -509,7 +556,8 @@
       "options": [
         "was",
         "did",
-        "were"
+        "were",
+        "have"
       ],
       "correct_index": 2,
       "explanation": "Többes szám múlt idő: 'were analyzed'."
@@ -519,7 +567,8 @@
       "options": [
         "was",
         "were",
-        "did"
+        "did",
+        "has"
       ],
       "correct_index": 0,
       "explanation": "Egyes szám múlt idő: 'was ignored'."
@@ -529,7 +578,8 @@
       "options": [
         "were",
         "was",
-        "did"
+        "did",
+        "have"
       ],
       "correct_index": 1,
       "explanation": "Egyes szám múlt idő: 'was proven'."

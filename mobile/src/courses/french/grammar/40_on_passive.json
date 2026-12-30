@@ -63,7 +63,8 @@
       "options": [
         "Il est",
         "On",
-        "Ils"
+        "Ils",
+        "Se"
       ],
       "correct_index": 1,
       "explanation": "\"People\" is \"on\"."
@@ -73,7 +74,8 @@
       "options": [
         "est",
         "a",
-        "ai"
+        "ai",
+        "ont"
       ],
       "correct_index": 1,
       "explanation": "\"On\" has the verb of \"he\": on m'a volé."
@@ -83,7 +85,8 @@
       "options": [
         "construite",
         "construit",
-        "construire"
+        "construire",
+        "construits"
       ],
       "correct_index": 0,
       "explanation": "It agrees with \"maison\": construite."
@@ -93,7 +96,8 @@
       "options": [
         "de",
         "par",
-        "avec"
+        "avec",
+        "à"
       ],
       "correct_index": 1,
       "explanation": "\"By\" is \"par\"."
@@ -103,7 +107,8 @@
       "options": [
         "on",
         "se",
-        "est"
+        "est",
+        "s'"
       ],
       "correct_index": 1,
       "explanation": "\"People don't say that\" is \"ça ne se dit pas\"."
@@ -113,7 +118,8 @@
       "options": [
         "était",
         "sont",
-        "ont"
+        "ont",
+        "a"
       ],
       "correct_index": 2,
       "explanation": "\"Were written\" is \"ont été écrits\"."
@@ -123,7 +129,8 @@
       "options": [
         "Je suis dit",
         "J'ai été dit",
-        "On m'a dit"
+        "On m'a dit",
+        "On j'ai dit"
       ],
       "correct_index": 2,
       "explanation": "In French you can't \"be told\": on m'a dit."
@@ -133,7 +140,8 @@
       "options": [
         "dînons",
         "dîne",
-        "dînent"
+        "dînent",
+        "dînez"
       ],
       "correct_index": 1,
       "explanation": "\"On\" has the verb of \"he\": on dîne."
@@ -143,7 +151,8 @@
       "options": [
         "bu",
         "boit",
-        "boivent"
+        "boivent",
+        "boire"
       ],
       "correct_index": 1,
       "explanation": "One wine: se boit."
@@ -153,7 +162,8 @@
       "options": [
         "se",
         "sont",
-        "ont"
+        "ont",
+        "est"
       ],
       "correct_index": 1,
       "explanation": "\"Are sold\" is \"sont vendus\"."
@@ -163,7 +173,8 @@
       "options": [
         "envoyer",
         "envoyé",
-        "envoyée"
+        "envoyée",
+        "envoyés"
       ],
       "correct_index": 2,
       "explanation": "It agrees with \"lettre\": envoyée."
@@ -173,7 +184,8 @@
       "options": [
         "s'",
         "est",
-        "on"
+        "on",
+        "se"
       ],
       "correct_index": 0,
       "explanation": "\"How do you write that?\" is \"comment ça s'écrit ?\"."
@@ -183,7 +195,8 @@
       "options": [
         "moi",
         "me",
-        "m'"
+        "m'",
+        "je"
       ],
       "correct_index": 2,
       "explanation": "\"I was given\" is \"on m'a donné\"."
@@ -193,7 +206,8 @@
       "options": [
         "arrêtés",
         "arrêtées",
-        "arrêté"
+        "arrêté",
+        "arrêter"
       ],
       "correct_index": 0,
       "explanation": "It agrees with \"voleurs\": arrêtés."
@@ -203,7 +217,8 @@
       "options": [
         "connue",
         "connaît",
-        "connu"
+        "connu",
+        "connaître"
       ],
       "correct_index": 0,
       "explanation": "It agrees with \"chanson\": connue."
@@ -213,7 +228,8 @@
       "options": [
         "mangent",
         "mange",
-        "mangé"
+        "mangé",
+        "manger"
       ],
       "correct_index": 1,
       "explanation": "One thing: se mange."
@@ -223,7 +239,8 @@
       "options": [
         "ne peuvent",
         "n'est pas",
-        "ne peut"
+        "ne peut",
+        "ne pouvons"
       ],
       "correct_index": 2,
       "explanation": "\"You can't\" is \"on ne peut\"."
@@ -233,7 +250,8 @@
       "options": [
         "s'ouvre",
         "s'ouvrir",
-        "s'ouvrent"
+        "s'ouvrent",
+        "se ouvrent"
       ],
       "correct_index": 2,
       "explanation": "Several windows: s'ouvrent."
@@ -243,7 +261,8 @@
       "options": [
         "répare",
         "réparé",
-        "réparée"
+        "réparée",
+        "réparer"
       ],
       "correct_index": 1,
       "explanation": "It agrees with \"pont\": réparé."
@@ -253,7 +272,8 @@
       "options": [
         "en",
         "ils",
-        "on"
+        "on",
+        "se"
       ],
       "correct_index": 2,
       "explanation": "\"Somebody\" is also \"on\"."

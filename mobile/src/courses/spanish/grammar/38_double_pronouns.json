@@ -53,7 +53,8 @@
       "options": [
         "lo me",
         "mi lo",
-        "me lo"
+        "me lo",
+        "me la"
       ],
       "correct_index": 2,
       "explanation": "The person first, then the thing."
@@ -63,7 +64,8 @@
       "options": [
         "Te lo",
         "La te",
-        "Te la"
+        "Te la",
+        "La se"
       ],
       "correct_index": 2,
       "explanation": "The person first, and \"foto\" is feminine."
@@ -73,7 +75,8 @@
       "options": [
         "Lo le",
         "Le lo",
-        "Se lo"
+        "Se lo",
+        "Se la"
       ],
       "correct_index": 2,
       "explanation": "\"Le\" turns into \"se\" in front of \"lo\"."
@@ -83,7 +86,8 @@
       "options": [
         "Se las",
         "Le las",
-        "Les las"
+        "Les las",
+        "Se los"
       ],
       "correct_index": 0,
       "explanation": "\"Le\" turns into \"se\" in front of \"las\"."
@@ -93,7 +97,8 @@
       "options": [
         "darlome",
         "dármelo",
-        "darmelo"
+        "darmelo",
+        "dámelo"
       ],
       "correct_index": 1,
       "explanation": "The person first, and the accent keeps the stress."
@@ -103,7 +108,8 @@
       "options": [
         "decirlate",
         "decírtela",
-        "te decirla"
+        "te decirla",
+        "decírtelo"
       ],
       "correct_index": 1,
       "explanation": "\"Verdad\" is feminine; the person comes first, at the end of the infinitive."
@@ -113,7 +119,8 @@
       "options": [
         "nos lo",
         "los nos",
-        "nos los"
+        "nos los",
+        "nos las"
       ],
       "correct_index": 2,
       "explanation": "The person first, and there are several tickets."
@@ -123,7 +130,8 @@
       "options": [
         "Se la",
         "Se lo",
-        "Le la"
+        "Le la",
+        "La se"
       ],
       "correct_index": 0,
       "explanation": "\"Le\" turns into \"se\", and \"cuenta\" is feminine."
@@ -133,7 +141,8 @@
       "options": [
         "Dámela",
         "Dámelo",
-        "Dalome"
+        "Dalome",
+        "Me lo da"
       ],
       "correct_index": 1,
       "explanation": "\"Pan\" is masculine; they hang on to the end, the person first."
@@ -143,7 +152,8 @@
       "options": [
         "se lo",
         "le lo",
-        "lo se"
+        "lo se",
+        "se la"
       ],
       "correct_index": 0,
       "explanation": "\"Le\" turns into \"se\" in front of \"lo\"."
@@ -153,7 +163,8 @@
       "options": [
         "Las se",
         "Les las",
-        "Se las"
+        "Se las",
+        "Se los"
       ],
       "correct_index": 2,
       "explanation": "\"Les\" turns into \"se\" as well."
@@ -163,7 +174,8 @@
       "options": [
         "le lo dije",
         "lo se dije",
-        "se lo dije"
+        "se lo dije",
+        "lo le dije"
       ],
       "correct_index": 2,
       "explanation": "\"Le\" turns into \"se\", and the person comes first."
@@ -173,7 +185,8 @@
       "options": [
         "lo les",
         "les lo",
-        "se lo"
+        "se lo",
+        "les la"
       ],
       "correct_index": 2,
       "explanation": "\"Les\" turns into \"se\" as well."
@@ -183,7 +196,8 @@
       "options": [
         "te lo",
         "lo te",
-        "te la"
+        "te la",
+        "me lo"
       ],
       "correct_index": 0,
       "explanation": "The person first, and \"carro\" is masculine."
@@ -193,7 +207,8 @@
       "options": [
         "Se te",
         "Lo te",
-        "Te lo"
+        "Te lo",
+        "Te la"
       ],
       "correct_index": 2,
       "explanation": "The person first, then the thing."
@@ -203,7 +218,8 @@
       "options": [
         "Se la",
         "La se",
-        "Le la"
+        "Le la",
+        "Se lo"
       ],
       "correct_index": 0,
       "explanation": "\"Le\" becomes \"se\" before \"la\"."
@@ -213,7 +229,8 @@
       "options": [
         "mi los",
         "los me",
-        "me los"
+        "me los",
+        "me las"
       ],
       "correct_index": 2,
       "explanation": "The person first, then the thing."
@@ -223,7 +240,8 @@
       "options": [
         "te la mostrar",
         "mostrártela",
-        "mostrarlate"
+        "mostrarlate",
+        "mostrártelo"
       ],
       "correct_index": 1,
       "explanation": "Both hang on to the infinitive, the person first."
@@ -233,7 +251,8 @@
       "options": [
         "se lo dio",
         "lo se dio",
-        "les lo dio"
+        "les lo dio",
+        "se la dio"
       ],
       "correct_index": 0,
       "explanation": "\"Les\" becomes \"se\" before \"lo\"."
@@ -243,7 +262,8 @@
       "options": [
         "Mándamelas",
         "Mándalasme",
-        "Me las manda tú"
+        "Me las manda tú",
+        "Mándamelos"
       ],
       "correct_index": 0,
       "explanation": "Both hang on to a command, the person first."

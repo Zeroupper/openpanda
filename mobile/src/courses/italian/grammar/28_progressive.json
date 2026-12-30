@@ -65,7 +65,8 @@
       "options": [
         "mangiendo",
         "mangiare",
-        "mangiando"
+        "mangiando",
+        "mangiato"
       ],
       "correct_index": 2,
       "explanation": "Verbs in -are take -ando: mangiando."
@@ -75,7 +76,8 @@
       "options": [
         "leggere",
         "leggendo",
-        "leggando"
+        "leggando",
+        "letto"
       ],
       "correct_index": 1,
       "explanation": "Verbs in -ere take -endo: leggendo."
@@ -85,7 +87,8 @@
       "options": [
         "dormendo",
         "dormindo",
-        "dormando"
+        "dormando",
+        "dormire"
       ],
       "correct_index": 0,
       "explanation": "Verbs in -ire take -endo: dormendo."
@@ -95,7 +98,8 @@
       "options": [
         "facendo",
         "farendo",
-        "fando"
+        "fando",
+        "fare"
       ],
       "correct_index": 0,
       "explanation": "Fare: facendo."
@@ -105,7 +109,8 @@
       "options": [
         "è",
         "sta",
-        "ha"
+        "ha",
+        "fa"
       ],
       "correct_index": 1,
       "explanation": "\"Is doing\" uses \"stare\": sta parlando."
@@ -115,7 +120,8 @@
       "options": [
         "state",
         "stiamo",
-        "siamo"
+        "siamo",
+        "abbiamo"
       ],
       "correct_index": 1,
       "explanation": "\"Are doing\" uses \"stare\": stiamo guardando."
@@ -125,7 +131,8 @@
       "options": [
         "sto partendo",
         "partendo",
-        "parto"
+        "parto",
+        "partire"
       ],
       "correct_index": 2,
       "explanation": "A plan takes the simple present: parto."
@@ -135,7 +142,8 @@
       "options": [
         "a",
         "per",
-        "di"
+        "di",
+        "da"
       ],
       "correct_index": 1,
       "explanation": "\"To be about to\" is \"stare per\"."
@@ -145,7 +153,8 @@
       "options": [
         "Ero",
         "Stavo",
-        "Sto"
+        "Sto",
+        "Stavi"
       ],
       "correct_index": 1,
       "explanation": "In the past \"stare\" goes into the imperfect: stavo."
@@ -155,7 +164,8 @@
       "options": [
         "berendo",
         "bevando",
-        "bevendo"
+        "bevendo",
+        "bere"
       ],
       "correct_index": 2,
       "explanation": "Bere: bevendo."
@@ -165,7 +175,8 @@
       "options": [
         "direndo",
         "dicendo",
-        "dicando"
+        "dicando",
+        "dire"
       ],
       "correct_index": 1,
       "explanation": "Dire: dicendo."
@@ -175,7 +186,8 @@
       "options": [
         "piovere",
         "piovendo",
-        "piovando"
+        "piovando",
+        "piovuto"
       ],
       "correct_index": 1,
       "explanation": "Verbs in -ere take -endo: piovendo."
@@ -185,7 +197,8 @@
       "options": [
         "state",
         "stanno",
-        "siete"
+        "siete",
+        "sta"
       ],
       "correct_index": 0,
       "explanation": "\"Are doing\" uses \"stare\": state studiando."
@@ -195,7 +208,8 @@
       "options": [
         "sta",
         "stai",
-        "sei"
+        "sei",
+        "hai"
       ],
       "correct_index": 1,
       "explanation": "\"Are doing\" uses \"stare\": stai scrivendo."
@@ -205,7 +219,8 @@
       "options": [
         "uscire",
         "uscendo",
-        "uscito"
+        "uscito",
+        "esco"
       ],
       "correct_index": 0,
       "explanation": "After \"stare per\" comes the infinitive."
@@ -215,7 +230,8 @@
       "options": [
         "mi sto alzando",
         "mi alzo",
-        "alzando"
+        "alzando",
+        "alzo"
       ],
       "correct_index": 1,
       "explanation": "A habit takes the simple present: mi alzo."
@@ -225,7 +241,8 @@
       "options": [
         "aprire",
         "aprendo",
-        "aprindo"
+        "aprindo",
+        "aperto"
       ],
       "correct_index": 1,
       "explanation": "Verbs in -ire take -endo: aprendo."
@@ -235,7 +252,8 @@
       "options": [
         "vestendo",
         "vestindo",
-        "vestita"
+        "vestita",
+        "vestire"
       ],
       "correct_index": 0,
       "explanation": "Verbs in -ire take -endo: vestendo."
@@ -245,7 +263,8 @@
       "options": [
         "hanno",
         "stanno",
-        "sono"
+        "sono",
+        "sta"
       ],
       "correct_index": 1,
       "explanation": "\"Are doing\" uses \"stare\": stanno giocando."
@@ -255,7 +274,8 @@
       "options": [
         "siamo",
         "stavamo",
-        "stiamo"
+        "stiamo",
+        "eravamo"
       ],
       "correct_index": 1,
       "explanation": "In the past \"stare\" goes into the imperfect: stavamo."

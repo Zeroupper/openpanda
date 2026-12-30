@@ -39,7 +39,8 @@
       "options": [
         "has",
         "had",
-        "was"
+        "was",
+        "have"
       ],
       "correct_index": 1,
       "explanation": "Korábbi múltbeli esemény: past perfect 'had'."
@@ -49,7 +50,8 @@
       "options": [
         "had",
         "has",
-        "was"
+        "was",
+        "have"
       ],
       "correct_index": 0,
       "explanation": "'had' + 3. alak a korábbi cselekvéshez."
@@ -59,7 +61,8 @@
       "options": [
         "read",
         "reading",
-        "reads"
+        "reads",
+        "readed"
       ],
       "correct_index": 0,
       "explanation": "had + past participle: 'read'."
@@ -69,7 +72,8 @@
       "options": [
         "have",
         "had",
-        "has"
+        "has",
+        "was"
       ],
       "correct_index": 1,
       "explanation": "Past perfect: 'had' + past participle a múltban megelőzött cselekvéshez."
@@ -79,7 +83,8 @@
       "options": [
         "have",
         "had",
-        "has"
+        "has",
+        "was"
       ],
       "correct_index": 1,
       "explanation": "Past perfect szerkezetben 'had' szükséges az előző cselekvéshez."
@@ -89,7 +94,8 @@
       "options": [
         "have",
         "had",
-        "has"
+        "has",
+        "were"
       ],
       "correct_index": 1,
       "explanation": "Felismerés múltban: past perfect 'had' + forgotten."
@@ -99,7 +105,8 @@
       "options": [
         "have",
         "had",
-        "has"
+        "has",
+        "having"
       ],
       "correct_index": 1,
       "explanation": "'Before' jelzi, hogy a past perfect a múltbeli sorrend jelölésére szolgál."
@@ -109,7 +116,8 @@
       "options": [
         "have",
         "had",
-        "has"
+        "has",
+        "was"
       ],
       "correct_index": 1,
       "explanation": "Közvetett beszédben past perfect 'had' szükséges."
@@ -119,7 +127,8 @@
       "options": [
         "have already",
         "has already",
-        "had already"
+        "had already",
+        "having already"
       ],
       "correct_index": 2,
       "explanation": "Past perfect: 'had already' + 3. alak, a korábbi eseményre."
@@ -129,7 +138,8 @@
       "options": [
         "have",
         "had",
-        "has"
+        "has",
+        "was"
       ],
       "correct_index": 1,
       "explanation": "Past perfect múltban történt cselekvésre: 'had' + seen."
@@ -139,7 +149,8 @@
       "options": [
         "have",
         "had",
-        "has"
+        "has",
+        "were"
       ],
       "correct_index": 1,
       "explanation": "'By noon' timeframe: past perfect 'had' + eaten."
@@ -149,7 +160,8 @@
       "options": [
         "have",
         "had",
-        "has"
+        "has",
+        "was"
       ],
       "correct_index": 1,
       "explanation": "Past perfect sorrend: 'had' jelzi az előbbi cselekvést."
@@ -159,7 +171,8 @@
       "options": [
         "have",
         "had",
-        "has"
+        "has",
+        "was"
       ],
       "correct_index": 1,
       "explanation": "Past perfect: 'had' + escaped a korábban történt cselekvéshez."
@@ -169,7 +182,8 @@
       "options": [
         "have",
         "had",
-        "has"
+        "has",
+        "having"
       ],
       "correct_index": 1,
       "explanation": "Tagadott múltbeli tudatlanság: past perfect 'had'."
@@ -179,7 +193,8 @@
       "options": [
         "have",
         "had",
-        "has"
+        "has",
+        "was"
       ],
       "correct_index": 1,
       "explanation": "Past perfect: 'had' + washed az első cselekvéshez."
@@ -189,7 +204,8 @@
       "options": [
         "have",
         "had",
-        "has"
+        "has",
+        "were"
       ],
       "correct_index": 1,
       "explanation": "Múltbeli kérdés: past perfect 'had' + done."
@@ -199,7 +215,8 @@
       "options": [
         "have",
         "had",
-        "has"
+        "has",
+        "was"
       ],
       "correct_index": 1,
       "explanation": "Múltban történt felismerés: past perfect 'had' + made."
@@ -209,7 +226,8 @@
       "options": [
         "have",
         "had",
-        "has"
+        "has",
+        "were"
       ],
       "correct_index": 1,
       "explanation": "'Once' után past perfect: 'had' + arrived."
@@ -219,7 +237,8 @@
       "options": [
         "have",
         "had",
-        "has"
+        "has",
+        "having"
       ],
       "correct_index": 1,
       "explanation": "Múltbeli időtartam: past perfect 'had' + worked."
@@ -229,7 +248,8 @@
       "options": [
         "have",
         "had",
-        "has"
+        "has",
+        "was"
       ],
       "correct_index": 1,
       "explanation": "'By the time' + past simple: past perfect 'had' + scored."
@@ -239,7 +259,8 @@
       "options": [
         "have",
         "had",
-        "has"
+        "has",
+        "was"
       ],
       "correct_index": 1,
       "explanation": "Past perfect múltbeli meglepetéshez: 'had' + warned."
@@ -249,7 +270,8 @@
       "options": [
         "have",
         "had",
-        "has"
+        "has",
+        "was"
       ],
       "correct_index": 1,
       "explanation": "Múltbeli emlékezethiány: past perfect 'had' + seen."
@@ -259,7 +281,8 @@
       "options": [
         "have",
         "had",
-        "has"
+        "has",
+        "was"
       ],
       "correct_index": 1,
       "explanation": "Past perfect: 'had' + been az előző cselekvéshez."
@@ -269,7 +292,8 @@
       "options": [
         "have",
         "had",
-        "has"
+        "has",
+        "were"
       ],
       "correct_index": 1,
       "explanation": "Past perfect sorrend: 'had' + discussed."
@@ -279,7 +303,8 @@
       "options": [
         "have just",
         "has just",
-        "had just"
+        "had just",
+        "having just"
       ],
       "correct_index": 2,
       "explanation": "Past perfect: 'had just' + started múltbeli eseményt jelöl."
@@ -289,7 +314,8 @@
       "options": [
         "have",
         "had",
-        "has"
+        "has",
+        "was"
       ],
       "correct_index": 1,
       "explanation": "Múltbeli magyarázat: past perfect 'had' + lost."
@@ -299,7 +325,8 @@
       "options": [
         "have",
         "had",
-        "has"
+        "has",
+        "was"
       ],
       "correct_index": 1,
       "explanation": "'By evening' timeframe: past perfect 'had' + covered."
@@ -309,7 +336,8 @@
       "options": [
         "have",
         "had",
-        "has"
+        "has",
+        "was"
       ],
       "correct_index": 1,
       "explanation": "Past perfect: 'had' + broken az elkövetett bűncselekmény jelölésére."
@@ -319,7 +347,8 @@
       "options": [
         "have",
         "had",
-        "has"
+        "has",
+        "was"
       ],
       "correct_index": 1,
       "explanation": "Múltbeli felismerés: past perfect 'had' + forgotten."
@@ -329,7 +358,8 @@
       "options": [
         "have",
         "had",
-        "has"
+        "has",
+        "having"
       ],
       "correct_index": 1,
       "explanation": "'Before' + past perfect sorrend: 'had' + bought."
@@ -339,7 +369,8 @@
       "options": [
         "have",
         "had",
-        "has"
+        "has",
+        "were"
       ],
       "correct_index": 1,
       "explanation": "Past perfect indoklás: 'had' + played."
@@ -349,7 +380,8 @@
       "options": [
         "have",
         "had",
-        "has"
+        "has",
+        "having"
       ],
       "correct_index": 1,
       "explanation": "Past perfect: 'had' + already + left."
@@ -359,7 +391,8 @@
       "options": [
         "have",
         "had",
-        "has"
+        "has",
+        "having"
       ],
       "correct_index": 1,
       "explanation": "Múltbeli tudatlanság: past perfect 'had' + spoken."
@@ -369,7 +402,8 @@
       "options": [
         "have",
         "had",
-        "has"
+        "has",
+        "having"
       ],
       "correct_index": 1,
       "explanation": "Past perfect sorrend: 'had' + stopped."
@@ -379,7 +413,8 @@
       "options": [
         "have",
         "had",
-        "has"
+        "has",
+        "having"
       ],
       "correct_index": 1,
       "explanation": "A javulás a műtét lemondása előtt történt: past perfect 'had' + improved."
@@ -389,7 +424,8 @@
       "options": [
         "have",
         "had",
-        "has"
+        "has",
+        "having"
       ],
       "correct_index": 1,
       "explanation": "Past perfect: 'had' + already + finished."
@@ -399,7 +435,8 @@
       "options": [
         "have",
         "had",
-        "has"
+        "has",
+        "was"
       ],
       "correct_index": 1,
       "explanation": "Az ok korábban történt: past perfect 'had' + helped."
@@ -409,7 +446,8 @@
       "options": [
         "have",
         "had",
-        "has"
+        "has",
+        "was"
       ],
       "correct_index": 1,
       "explanation": "Múltbeli állítás: past perfect 'had' + discovered."
@@ -419,7 +457,8 @@
       "options": [
         "have",
         "had",
-        "has"
+        "has",
+        "having"
       ],
       "correct_index": 1,
       "explanation": "'Once' + past perfect: 'had' + finished."
@@ -429,7 +468,8 @@
       "options": [
         "have",
         "had",
-        "has"
+        "has",
+        "was"
       ],
       "correct_index": 1,
       "explanation": "Múltbeli emlékezet: past perfect 'had' + never + told."
@@ -439,7 +479,8 @@
       "options": [
         "have",
         "had",
-        "has"
+        "has",
+        "was"
       ],
       "correct_index": 1,
       "explanation": "Past perfect: 'had' + lost az előző mérkőzésre."
@@ -449,7 +490,8 @@
       "options": [
         "have",
         "had",
-        "has"
+        "has",
+        "was"
       ],
       "correct_index": 1,
       "explanation": "'Before' + cselekvés: past perfect 'had' + studied."
@@ -459,7 +501,8 @@
       "options": [
         "have",
         "had",
-        "has"
+        "has",
+        "having"
       ],
       "correct_index": 1,
       "explanation": "Past perfect: 'had' + vanished."
@@ -469,7 +512,8 @@
       "options": [
         "have",
         "had",
-        "has"
+        "has",
+        "was"
       ],
       "correct_index": 1,
       "explanation": "Múltbeli bevallás: past perfect 'had' + cheated."
@@ -479,7 +523,8 @@
       "options": [
         "have",
         "had",
-        "has"
+        "has",
+        "were"
       ],
       "correct_index": 1,
       "explanation": "'By midnight' timeframe: past perfect 'had' + celebrated."
@@ -489,7 +534,8 @@
       "options": [
         "have",
         "had",
-        "has"
+        "has",
+        "was"
       ],
       "correct_index": 1,
       "explanation": "Múltbeli tudatlanság: past perfect 'had' + made."
@@ -499,7 +545,8 @@
       "options": [
         "have",
         "had",
-        "has"
+        "has",
+        "was"
       ],
       "correct_index": 1,
       "explanation": "Múltbeli bizonyítás: past perfect 'had' + seen."
@@ -509,7 +556,8 @@
       "options": [
         "have",
         "had",
-        "has"
+        "has",
+        "was"
       ],
       "correct_index": 1,
       "explanation": "Past perfect sorrend: 'had' + died."
@@ -519,7 +567,8 @@
       "options": [
         "have",
         "had",
-        "has"
+        "has",
+        "were"
       ],
       "correct_index": 1,
       "explanation": "Múltbeli tudás: past perfect 'had' + studied."
@@ -529,7 +578,8 @@
       "options": [
         "have",
         "had",
-        "has"
+        "has",
+        "were"
       ],
       "correct_index": 1,
       "explanation": "Past perfect: két múltbeli esemény közül a korábbi 'had' + 3. alak, mert a vidéken való lakás a londoniak költözés ELŐTT történt."

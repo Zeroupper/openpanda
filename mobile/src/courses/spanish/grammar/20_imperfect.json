@@ -49,7 +49,8 @@
       "options": [
         "vivía",
         "vivo",
-        "vivías"
+        "vivías",
+        "vivían"
       ],
       "correct_index": 0,
       "explanation": "A situation in childhood: imperfect, vivía."
@@ -59,7 +60,8 @@
       "options": [
         "fumaba",
         "fumía",
-        "fuma"
+        "fuma",
+        "fumaban"
       ],
       "correct_index": 0,
       "explanation": "-ar verbs take -aba: fumaba."
@@ -69,7 +71,8 @@
       "options": [
         "era",
         "éramos",
-        "somos"
+        "somos",
+        "eran"
       ],
       "correct_index": 1,
       "explanation": "\"When we were children\" is a background: éramos."
@@ -79,7 +82,8 @@
       "options": [
         "íbamos",
         "iban",
-        "vamos"
+        "vamos",
+        "iba"
       ],
       "correct_index": 0,
       "explanation": "A habit in the past: \"ir\" is \"íbamos\" with \"we\"."
@@ -89,7 +93,8 @@
       "options": [
         "Era",
         "Eran",
-        "Son"
+        "Son",
+        "Es"
       ],
       "correct_index": 1,
       "explanation": "The time in the past takes \"eran\" from two o'clock on."
@@ -99,7 +104,8 @@
       "options": [
         "cocinaba",
         "cocinía",
-        "cocina"
+        "cocina",
+        "cocinaban"
       ],
       "correct_index": 0,
       "explanation": "-ar verbs take -aba: cocinaba."
@@ -109,7 +115,8 @@
       "options": [
         "tengo",
         "tenía",
-        "tuví"
+        "tuví",
+        "tenías"
       ],
       "correct_index": 1,
       "explanation": "Age in the past takes the imperfect: tenía."
@@ -119,7 +126,8 @@
       "options": [
         "hablían",
         "hablaban",
-        "hablan"
+        "hablan",
+        "hablaba"
       ],
       "correct_index": 1,
       "explanation": "-ar verbs take -aban: hablaban."
@@ -129,7 +137,8 @@
       "options": [
         "lees",
         "leabas",
-        "leías"
+        "leías",
+        "leía"
       ],
       "correct_index": 2,
       "explanation": "-er verbs take -ías: leías."
@@ -139,7 +148,8 @@
       "options": [
         "eras",
         "fui",
-        "era"
+        "era",
+        "eran"
       ],
       "correct_index": 2,
       "explanation": "Describing in the past takes the imperfect: era."
@@ -149,7 +159,8 @@
       "options": [
         "vía",
         "ve",
-        "veía"
+        "veía",
+        "veías"
       ],
       "correct_index": 2,
       "explanation": "\"Ver\" keeps its e: veía."
@@ -159,7 +170,8 @@
       "options": [
         "comemos",
         "comábamos",
-        "comíamos"
+        "comíamos",
+        "comían"
       ],
       "correct_index": 2,
       "explanation": "-er verbs take -íamos: comíamos."
@@ -169,7 +181,8 @@
       "options": [
         "tenaba",
         "tuvía",
-        "tenía"
+        "tenía",
+        "tenían"
       ],
       "correct_index": 2,
       "explanation": "-er verbs take -ía on the regular stem: tenía."
@@ -179,7 +192,8 @@
       "options": [
         "iba",
         "ibas",
-        "vas"
+        "vas",
+        "iban"
       ],
       "correct_index": 1,
       "explanation": "A habit in the past: \"ir\" is \"ibas\" with \"tú\"."
@@ -189,7 +203,8 @@
       "options": [
         "jugué",
         "jugaba",
-        "juego"
+        "juego",
+        "jugaban"
       ],
       "correct_index": 1,
       "explanation": "A habit in the past takes the imperfect."
@@ -199,7 +214,8 @@
       "options": [
         "vivieran",
         "viven",
-        "vivían"
+        "vivían",
+        "vivía"
       ],
       "correct_index": 2,
       "explanation": "A habit in the past: -ían."
@@ -209,7 +225,8 @@
       "options": [
         "caminan",
         "caminábamos",
-        "caminábais"
+        "caminábais",
+        "caminaba"
       ],
       "correct_index": 1,
       "explanation": "We takes -ábamos."
@@ -219,7 +236,8 @@
       "options": [
         "fuera",
         "era",
-        "es"
+        "es",
+        "eran"
       ],
       "correct_index": 1,
       "explanation": "Describing the past takes \"era\"."
@@ -229,7 +247,8 @@
       "options": [
         "llegaba",
         "llegas",
-        "llegabas"
+        "llegabas",
+        "llegaban"
       ],
       "correct_index": 2,
       "explanation": "\"Tú\" takes -abas."
@@ -239,7 +258,8 @@
       "options": [
         "van",
         "iban",
-        "eran"
+        "eran",
+        "iba"
       ],
       "correct_index": 1,
       "explanation": "Ir: \"iban\"."

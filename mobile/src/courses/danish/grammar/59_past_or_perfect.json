@@ -53,7 +53,8 @@
       "options": [
         "så",
         "har set",
-        "ser"
+        "ser",
+        "set"
       ],
       "correct_index": 0,
       "explanation": "\"I går\" is over, so the past."
@@ -63,7 +64,8 @@
       "options": [
         "er",
         "har",
-        "var"
+        "var",
+        "bliver"
       ],
       "correct_index": 1,
       "explanation": "\"Aldrig\" up to now takes the perfect, and \"spise\" goes with \"har\"."
@@ -73,7 +75,8 @@
       "options": [
         "bor",
         "boede",
-        "har boet"
+        "har boet",
+        "er boet"
       ],
       "correct_index": 2,
       "explanation": "You still live here, so the perfect."
@@ -83,7 +86,8 @@
       "options": [
         "boede",
         "bor",
-        "er boet"
+        "er boet",
+        "boet"
       ],
       "correct_index": 0,
       "explanation": "It is over: she lives in Rome now."
@@ -93,7 +97,8 @@
       "options": [
         "Er",
         "Har",
-        "Var"
+        "Var",
+        "Blev"
       ],
       "correct_index": 1,
       "explanation": "\"Nogensinde\" takes the perfect, and \"være\" goes with \"har\"."
@@ -101,9 +106,10 @@
     {
       "prompt": "Han ___ for en time siden.",
       "options": [
-        "er gået",
+        "gået",
         "har gået",
-        "gik"
+        "gik",
+        "går"
       ],
       "correct_index": 2,
       "explanation": "\"For en time siden\" gives a finished time."
@@ -113,7 +119,8 @@
       "options": [
         "er gået",
         "går",
-        "har gået"
+        "har gået",
+        "gået"
       ],
       "correct_index": 0,
       "explanation": "It matters now: she is not here. \"Gå hjem\" goes with \"er\"."
@@ -121,9 +128,10 @@
     {
       "prompt": "Min bedstefar ___ i 1998.",
       "options": [
-        "er død",
+        "død",
         "døde",
-        "har dødet"
+        "har dødet",
+        "dødet"
       ],
       "correct_index": 1,
       "explanation": "A year in the past takes the past."
@@ -133,7 +141,8 @@
       "options": [
         "taber",
         "er tabt",
-        "har tabt"
+        "har tabt",
+        "tabe"
       ],
       "correct_index": 2,
       "explanation": "They are still gone, so the perfect."
@@ -143,7 +152,8 @@
       "options": [
         "boede",
         "har boet",
-        "bor"
+        "bor",
+        "boet"
       ],
       "correct_index": 0,
       "explanation": "\"Da jeg var barn\" is over."
@@ -153,7 +163,8 @@
       "options": [
         "kender",
         "har kendt",
-        "kendte"
+        "kendte",
+        "kendt"
       ],
       "correct_index": 1,
       "explanation": "\"Siden 2015\" reaches until now, so the perfect."
@@ -161,9 +172,10 @@
     {
       "prompt": "Hvornår ___ du til Danmark?",
       "options": [
-        "er kommet",
+        "kommet",
         "har kommet",
-        "kom"
+        "kom",
+        "komme"
       ],
       "correct_index": 2,
       "explanation": "\"Hvornår\" asks for a point in the past."
@@ -173,7 +185,8 @@
       "options": [
         "er",
         "har",
-        "var ved"
+        "var ved",
+        "blev"
       ],
       "correct_index": 0,
       "explanation": "\"Endnu ikke\" takes the perfect, and \"komme\" goes with \"er\"."
@@ -183,7 +196,8 @@
       "options": [
         "er kørt",
         "kørte",
-        "har kørt"
+        "har kørt",
+        "kører"
       ],
       "correct_index": 1,
       "explanation": "\"Sidste uge\" is over."
@@ -193,7 +207,8 @@
       "options": [
         "er",
         "gør",
-        "har"
+        "har",
+        "var"
       ],
       "correct_index": 2,
       "explanation": "From then until now is the perfect."
@@ -202,8 +217,9 @@
       "prompt": "Hvad ___ du i lørdags?",
       "options": [
         "lavede",
-        "har lavet",
-        "laver"
+        "lave",
+        "laver",
+        "lavet"
       ],
       "correct_index": 0,
       "explanation": "\"I lørdags\" is last Saturday, so the past."
@@ -213,7 +229,8 @@
       "options": [
         "Jeg arbejder her siden maj",
         "Jeg har arbejdet her siden maj",
-        "Jeg arbejdede her siden maj"
+        "Jeg arbejdede her siden maj",
+        "Jeg er arbejdet her siden maj"
       ],
       "correct_index": 1,
       "explanation": "English and Danish both take the perfect."
@@ -221,9 +238,10 @@
     {
       "prompt": "\"Did you see the match yesterday?\" is ___.",
       "options": [
-        "Har du set kampen i går?",
+        "Har du så kampen i går?",
         "Gjorde du se kampen i går?",
-        "Så du kampen i går?"
+        "Så du kampen i går?",
+        "Så du har kampen i går?"
       ],
       "correct_index": 2,
       "explanation": "A finished time, and no \"did\"."
@@ -233,7 +251,8 @@
       "options": [
         "Hun er lige gået",
         "Hun gik for længe siden",
-        "Hun har lige gået"
+        "Hun har lige gået",
+        "Hun er lige går"
       ],
       "correct_index": 0,
       "explanation": "\"Gå\" in the sense of leaving goes with \"er\"."
@@ -243,7 +262,8 @@
       "options": [
         "læser",
         "har læst",
-        "er læst"
+        "er læst",
+        "læse"
       ],
       "correct_index": 1,
       "explanation": "Three times up to now takes the perfect."
@@ -253,7 +273,8 @@
       "options": [
         "har skrevet",
         "skriver",
-        "skrev"
+        "skrev",
+        "skrive"
       ],
       "correct_index": 2,
       "explanation": "He is dead and the time is over."
@@ -263,7 +284,8 @@
       "options": [
         "har lavet",
         "er lavet",
-        "laver ikke"
+        "laver ikke",
+        "lave"
       ],
       "correct_index": 0,
       "explanation": "The result is here now: the food is ready."
@@ -273,7 +295,8 @@
       "options": [
         "har mistet",
         "mistede",
-        "er mistet"
+        "er mistet",
+        "mister"
       ],
       "correct_index": 1,
       "explanation": "\"For fem år siden\" takes the past."
@@ -283,7 +306,8 @@
       "options": [
         "er",
         "var",
-        "har"
+        "har",
+        "bliver"
       ],
       "correct_index": 2,
       "explanation": "\"Endnu\" takes the perfect, and \"spise\" goes with \"har\"."

@@ -15,6 +15,7 @@ import { Input, Text } from "../ui/text";
 import { AnswerCard } from "./answer-card";
 import { TaskEnd } from "./task-end";
 import { useRequest } from "./use-request";
+import { WordCounter } from "./word-counter";
 import { Words } from "./words";
 
 export const writingTopics = ["Travel", "Food", "Work", "Family", "Hobbies", "Weather", "City"];
@@ -97,6 +98,7 @@ export function WritingTask({ task, question, test }: TaskProps) {
         placeholder={tr("Write your answer in {0}", language)}
         style={{ minHeight: 120, textAlignVertical: "top" }}
       />
+      <WordCounter text={text} />
       {result ? (
         <>
           <Feedback {...result} />

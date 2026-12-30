@@ -63,7 +63,8 @@
       "options": [
         "ældre",
         "mere gammel",
-        "gammelere"
+        "gammelere",
+        "ældst"
       ],
       "correct_index": 0,
       "explanation": "\"Gammel\" becomes \"ældre\"."
@@ -73,7 +74,8 @@
       "options": [
         "mere billig",
         "billigst",
-        "billigere"
+        "billigere",
+        "billig"
       ],
       "correct_index": 2,
       "explanation": "Add -ere: billigere."
@@ -83,7 +85,8 @@
       "options": [
         "end",
         "som",
-        "en"
+        "en",
+        "så"
       ],
       "correct_index": 0,
       "explanation": "\"Than\" is \"end\"."
@@ -93,7 +96,8 @@
       "options": [
         "end",
         "så",
-        "som"
+        "som",
+        "af"
       ],
       "correct_index": 2,
       "explanation": "\"As ... as\" is \"lige så ... som\"."
@@ -103,7 +107,8 @@
       "options": [
         "godere",
         "bedre",
-        "mere god"
+        "mere god",
+        "gode"
       ],
       "correct_index": 1,
       "explanation": "\"God\" becomes \"bedre\"."
@@ -113,7 +118,8 @@
       "options": [
         "større",
         "største",
-        "storeste"
+        "storeste",
+        "stor"
       ],
       "correct_index": 1,
       "explanation": "\"Stor\" becomes \"størst\", and -e after \"den\"."
@@ -123,7 +129,8 @@
       "options": [
         "mest interessant",
         "interessantere",
-        "mere interessant"
+        "mere interessant",
+        "interessant"
       ],
       "correct_index": 2,
       "explanation": "Long words use \"mere\"."
@@ -133,7 +140,8 @@
       "options": [
         "mere varm",
         "varmest",
-        "varmere"
+        "varmere",
+        "varm"
       ],
       "correct_index": 2,
       "explanation": "Add -ere: varmere."
@@ -143,7 +151,8 @@
       "options": [
         "yngre",
         "ungeste",
-        "yngste"
+        "yngste",
+        "ung"
       ],
       "correct_index": 2,
       "explanation": "\"Ung\" becomes \"yngst\", and -e after \"den\"."
@@ -153,7 +162,8 @@
       "options": [
         "småere",
         "lillere",
-        "mindre"
+        "mindre",
+        "mindst"
       ],
       "correct_index": 2,
       "explanation": "\"Lille\" becomes \"mindre\"."
@@ -163,7 +173,8 @@
       "options": [
         "dårligst",
         "værre",
-        "mere dårlig"
+        "mere dårlig",
+        "værst"
       ],
       "correct_index": 1,
       "explanation": "\"Dårlig\" becomes \"værre\"."
@@ -173,7 +184,8 @@
       "options": [
         "mest",
         "flere",
-        "meget"
+        "meget",
+        "mange"
       ],
       "correct_index": 1,
       "explanation": "\"Penge\" is plural in Danish: flere penge."
@@ -183,7 +195,8 @@
       "options": [
         "mest",
         "mange",
-        "flest"
+        "flest",
+        "mangest"
       ],
       "correct_index": 2,
       "explanation": "The most of things you can count: flest."
@@ -193,7 +206,8 @@
       "options": [
         "mere",
         "mest",
-        "flere"
+        "flere",
+        "flest"
       ],
       "correct_index": 0,
       "explanation": "Time is not counted here: mere tid."
@@ -203,7 +217,8 @@
       "options": [
         "mere lang",
         "længere",
-        "langere"
+        "langere",
+        "længst"
       ],
       "correct_index": 1,
       "explanation": "\"Lang\" becomes \"længere\"."
@@ -213,7 +228,8 @@
       "options": [
         "bedst",
         "bedre",
-        "god"
+        "god",
+        "bedste"
       ],
       "correct_index": 0,
       "explanation": "\"Like best\" is \"bedst lide\"."
@@ -223,7 +239,8 @@
       "options": [
         "mere tung",
         "tungere",
-        "tungest"
+        "tungest",
+        "tung"
       ],
       "correct_index": 1,
       "explanation": "Tung, tungere, tungest. Before \"end\" you need the one on -ere."
@@ -233,7 +250,8 @@
       "options": [
         "hurtigst",
         "hurtigere",
-        "mere hurtig"
+        "mere hurtig",
+        "hurtig"
       ],
       "correct_index": 1,
       "explanation": "Hurtig, hurtigere, hurtigst."
@@ -243,7 +261,8 @@
       "options": [
         "dårlige",
         "værre",
-        "værste"
+        "værste",
+        "værst"
       ],
       "correct_index": 2,
       "explanation": "Dårlig, værre, værst, and -e after \"den\"."
@@ -253,7 +272,8 @@
       "options": [
         "som",
         "så",
-        "end"
+        "end",
+        "af"
       ],
       "correct_index": 0,
       "explanation": "\"Så ... som\" is as ... as."

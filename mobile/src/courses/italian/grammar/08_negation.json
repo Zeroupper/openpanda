@@ -67,7 +67,8 @@
       "options": [
         "niente",
         "non",
-        "no"
+        "no",
+        "mai"
       ],
       "correct_index": 1,
       "explanation": "Before a verb, \"not\" is \"non\"."
@@ -77,7 +78,8 @@
       "options": [
         "Non",
         "Mai",
-        "No"
+        "No",
+        "Neanche"
       ],
       "correct_index": 2,
       "explanation": "The answer \"no\" is \"no\"."
@@ -87,7 +89,8 @@
       "options": [
         "non",
         "no",
-        "mai"
+        "mai",
+        "niente"
       ],
       "correct_index": 0,
       "explanation": "Before a verb, \"not\" is \"non\"."
@@ -97,7 +100,8 @@
       "options": [
         "mai",
         "niente",
-        "nessuno"
+        "nessuno",
+        "no"
       ],
       "correct_index": 0,
       "explanation": "\"Never\" is \"mai\", together with \"non\"."
@@ -107,7 +111,8 @@
       "options": [
         "nessuno",
         "niente",
-        "mai"
+        "mai",
+        "no"
       ],
       "correct_index": 1,
       "explanation": "\"Nothing\" is \"niente\", together with \"non\"."
@@ -117,7 +122,8 @@
       "options": [
         "nessuno",
         "mai",
-        "niente"
+        "niente",
+        "no"
       ],
       "correct_index": 0,
       "explanation": "\"Nobody\" is \"nessuno\", together with \"non\"."
@@ -127,7 +133,8 @@
       "options": [
         "Nessuno",
         "Non nessuno",
-        "Non"
+        "Non",
+        "Niente"
       ],
       "correct_index": 0,
       "explanation": "At the start \"nessuno\" needs no \"non\"."
@@ -137,7 +144,8 @@
       "options": [
         "ancora",
         "niente",
-        "più"
+        "più",
+        "nessuno"
       ],
       "correct_index": 2,
       "explanation": "\"Not any more\" is \"non ... più\"."
@@ -147,7 +155,8 @@
       "options": [
         "Niente",
         "No",
-        "Non"
+        "Non",
+        "Nessuno"
       ],
       "correct_index": 2,
       "explanation": "\"Mai\" after the verb needs \"non\" in front of it."
@@ -157,7 +166,8 @@
       "options": [
         "Non",
         "Neanche",
-        "Anche"
+        "Anche",
+        "No"
       ],
       "correct_index": 1,
       "explanation": "After a no it is \"neanche io\" or \"neanch'io\"."
@@ -167,7 +177,8 @@
       "options": [
         "Neanche",
         "Anche",
-        "Più"
+        "Più",
+        "Non"
       ],
       "correct_index": 1,
       "explanation": "After a yes it is \"anche io\" or \"anch'io\"."
@@ -177,7 +188,8 @@
       "options": [
         "nessuno",
         "non",
-        "no"
+        "no",
+        "niente"
       ],
       "correct_index": 1,
       "explanation": "Before a verb, \"not\" is \"non\"."
@@ -187,7 +199,8 @@
       "options": [
         "mai",
         "nessuno",
-        "niente"
+        "niente",
+        "ancora"
       ],
       "correct_index": 2,
       "explanation": "A thing, not a person: niente."
@@ -197,7 +210,8 @@
       "options": [
         "nessuno",
         "niente",
-        "mai"
+        "mai",
+        "no"
       ],
       "correct_index": 0,
       "explanation": "A person, not a thing: nessuno."
@@ -207,7 +221,8 @@
       "options": [
         "ancora",
         "mai",
-        "più"
+        "più",
+        "niente"
       ],
       "correct_index": 0,
       "explanation": "\"Not yet\" is \"non ... ancora\"."
@@ -217,7 +232,8 @@
       "options": [
         "ancora",
         "più",
-        "nessuno"
+        "nessuno",
+        "niente"
       ],
       "correct_index": 1,
       "explanation": "\"No more\" is \"non ... più\"."
@@ -227,7 +243,8 @@
       "options": [
         "niente",
         "non",
-        "no"
+        "no",
+        "nessuno"
       ],
       "correct_index": 1,
       "explanation": "Before a verb, \"not\" is \"non\"."
@@ -237,7 +254,8 @@
       "options": [
         "Non",
         "No",
-        "Niente"
+        "Niente",
+        "Nessuno"
       ],
       "correct_index": 1,
       "explanation": "The answer on its own is \"no\"."
@@ -247,7 +265,8 @@
       "options": [
         "nessuna",
         "niente",
-        "mai"
+        "mai",
+        "nessuno"
       ],
       "correct_index": 0,
       "explanation": "Before a noun it agrees like \"un\", \"una\": nessuna idea."
@@ -257,7 +276,8 @@
       "options": [
         "e",
         "non",
-        "né"
+        "né",
+        "o"
       ],
       "correct_index": 2,
       "explanation": "\"Neither ... nor\" is \"né ... né\"."

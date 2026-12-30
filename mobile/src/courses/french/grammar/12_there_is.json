@@ -81,7 +81,8 @@
       "options": [
         "Il y a",
         "Il est",
-        "C'est"
+        "C'est",
+        "Ce sont"
       ],
       "correct_index": 0,
       "explanation": "\"There is\" is \"il y a\"."
@@ -91,7 +92,8 @@
       "options": [
         "Elles sont",
         "Il y a",
-        "Il est"
+        "Il est",
+        "C'est"
       ],
       "correct_index": 1,
       "explanation": "\"There are\" is also \"il y a\"."
@@ -99,9 +101,10 @@
     {
       "prompt": "___ ma sœur.",
       "options": [
-        "Il y a",
+        "Ce sont",
         "Elle est",
-        "C'est"
+        "C'est",
+        "Il est"
       ],
       "correct_index": 2,
       "explanation": "Before a noun with its article or \"my\": c'est."
@@ -111,7 +114,8 @@
       "options": [
         "C'est",
         "Elle est",
-        "Elle a"
+        "Elle a",
+        "Il y a"
       ],
       "correct_index": 1,
       "explanation": "Before an adjective about somebody: elle est."
@@ -119,9 +123,10 @@
     {
       "prompt": "___ mes amis.",
       "options": [
-        "Il y a",
+        "Il est",
         "Ce sont",
-        "Ils sont"
+        "Ils sont",
+        "Elle est"
       ],
       "correct_index": 1,
       "explanation": "Before a noun in the plural: ce sont."
@@ -131,7 +136,8 @@
       "options": [
         "Il a",
         "C'est",
-        "Il est"
+        "Il est",
+        "Il y a"
       ],
       "correct_index": 2,
       "explanation": "Before a job without an article: il est."
@@ -141,7 +147,8 @@
       "options": [
         "Il est",
         "C'est",
-        "Il y a"
+        "Elle est",
+        "Ce sont"
       ],
       "correct_index": 1,
       "explanation": "With \"un\" it is \"c'est\"."
@@ -151,7 +158,8 @@
       "options": [
         "beaux",
         "beau",
-        "belle"
+        "belle",
+        "bel"
       ],
       "correct_index": 1,
       "explanation": "After \"c'est\" the adjective is masculine."
@@ -161,7 +169,8 @@
       "options": [
         "de",
         "du",
-        "le"
+        "le",
+        "la"
       ],
       "correct_index": 0,
       "explanation": "After \"ne … pas\", \"du\" becomes \"de\"."
@@ -171,7 +180,8 @@
       "options": [
         "Il est",
         "Il a",
-        "Il fait"
+        "Il fait",
+        "Il y a"
       ],
       "correct_index": 2,
       "explanation": "The weather takes \"faire\": il fait froid."
@@ -181,7 +191,8 @@
       "options": [
         "C'est à",
         "Il est",
-        "Il fait"
+        "Il fait",
+        "Elle est"
       ],
       "correct_index": 1,
       "explanation": "The time is \"il est\"."
@@ -191,7 +202,8 @@
       "options": [
         "Est-ce que c'est",
         "Où est",
-        "Est-ce qu'il y a"
+        "Est-ce qu'il y a",
+        "Est-ce qu'il est"
       ],
       "correct_index": 2,
       "explanation": "You ask if there is one: est-ce qu'il y a."
@@ -201,7 +213,8 @@
       "options": [
         "c'est",
         "elle est",
-        "il y a"
+        "il y a",
+        "il est"
       ],
       "correct_index": 0,
       "explanation": "On the phone you say \"c'est\" and your name."
@@ -211,7 +224,8 @@
       "options": [
         "est",
         "fait",
-        "a"
+        "a",
+        "va"
       ],
       "correct_index": 1,
       "explanation": "The weather takes \"faire\": il fait chaud."
@@ -221,7 +235,8 @@
       "options": [
         "il y a",
         "c'est",
-        "il est"
+        "il est",
+        "elle est"
       ],
       "correct_index": 1,
       "explanation": "\"What is it?\" is \"qu'est-ce que c'est ?\"."
@@ -231,7 +246,8 @@
       "options": [
         "C'est",
         "Il est",
-        "Il y a"
+        "Il y a",
+        "Elle est"
       ],
       "correct_index": 0,
       "explanation": "Before a noun with \"my\": c'est."
@@ -241,7 +257,8 @@
       "options": [
         "a",
         "y",
-        "est"
+        "est",
+        "en"
       ],
       "correct_index": 1,
       "explanation": "\"There are\" is \"il y a\"."
@@ -251,7 +268,8 @@
       "options": [
         "Il est",
         "Il fait",
-        "Il y a"
+        "Il y a",
+        "Il a"
       ],
       "correct_index": 0,
       "explanation": "The time is \"il est\": il est midi."
@@ -261,7 +279,8 @@
       "options": [
         "C'est",
         "Il y a",
-        "Il fait"
+        "Il fait",
+        "Il a"
       ],
       "correct_index": 0,
       "explanation": "What you think of something: c'est très bien."
@@ -271,7 +290,8 @@
       "options": [
         "Ils sont",
         "Il y a",
-        "C'est"
+        "C'est",
+        "Il est"
       ],
       "correct_index": 1,
       "explanation": "\"There are\" is \"il y a\"."

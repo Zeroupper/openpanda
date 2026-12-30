@@ -71,7 +71,8 @@
       "options": [
         "dir",
         "du",
-        "dich"
+        "dich",
+        "dein"
       ],
       "correct_index": 2,
       "explanation": "\"Lieben\" takes the accusative: dich."
@@ -81,7 +82,8 @@
       "options": [
         "mich",
         "mir",
-        "ich"
+        "ich",
+        "mein"
       ],
       "correct_index": 1,
       "explanation": "\"Helfen\" takes the dative: mir."
@@ -91,7 +93,8 @@
       "options": [
         "ihn",
         "ihm",
-        "er"
+        "er",
+        "ihr"
       ],
       "correct_index": 0,
       "explanation": "\"Kennen\" takes the accusative: ihn."
@@ -101,7 +104,8 @@
       "options": [
         "mir",
         "mich",
-        "ich"
+        "ich",
+        "mein"
       ],
       "correct_index": 1,
       "explanation": "\"Für\" takes the accusative: für mich."
@@ -111,7 +115,8 @@
       "options": [
         "uns",
         "wir",
-        "unser"
+        "unser",
+        "unsere"
       ],
       "correct_index": 0,
       "explanation": "\"With us\" is \"mit uns\"."
@@ -121,7 +126,8 @@
       "options": [
         "ihm",
         "sie",
-        "ihr"
+        "ihr",
+        "ihn"
       ],
       "correct_index": 2,
       "explanation": "You give something to somebody in the dative: ihr."
@@ -131,7 +137,8 @@
       "options": [
         "er",
         "ihn",
-        "ihm"
+        "ihm",
+        "sein"
       ],
       "correct_index": 2,
       "explanation": "\"Helfen\" takes the dative: ihm."
@@ -141,7 +148,8 @@
       "options": [
         "Ihr",
         "Sie",
-        "Ihnen"
+        "Ihnen",
+        "Ihre"
       ],
       "correct_index": 2,
       "explanation": "The polite form in the dative is \"Ihnen\"."
@@ -151,7 +159,8 @@
       "options": [
         "mir",
         "ich",
-        "mich"
+        "mich",
+        "mein"
       ],
       "correct_index": 0,
       "explanation": "\"Gefallen\" takes the dative: mir."
@@ -161,7 +170,8 @@
       "options": [
         "es",
         "ihn",
-        "ihm"
+        "ihm",
+        "er"
       ],
       "correct_index": 0,
       "explanation": "\"Das Handy\" is neuter: es."
@@ -171,7 +181,8 @@
       "options": [
         "es",
         "ihn",
-        "er"
+        "er",
+        "ihm"
       ],
       "correct_index": 1,
       "explanation": "\"Der Schlüssel\" is masculine and the object: ihn."
@@ -181,7 +192,8 @@
       "options": [
         "ihr",
         "euer",
-        "euch"
+        "euch",
+        "eure"
       ],
       "correct_index": 2,
       "explanation": "\"Anrufen\" takes the accusative: euch."
@@ -191,7 +203,8 @@
       "options": [
         "ihnen",
         "ihn",
-        "sie"
+        "sie",
+        "ihre"
       ],
       "correct_index": 0,
       "explanation": "\"Gehören\" takes the dative: ihnen."
@@ -201,7 +214,8 @@
       "options": [
         "Mir",
         "Ich bin",
-        "Mich"
+        "Mich",
+        "Ich"
       ],
       "correct_index": 0,
       "explanation": "German says \"to me it is cold\": mir ist kalt."
@@ -211,7 +225,8 @@
       "options": [
         "du",
         "dir",
-        "dich"
+        "dich",
+        "dein"
       ],
       "correct_index": 1,
       "explanation": "\"Schmecken\" takes the dative: dir."
@@ -221,7 +236,8 @@
       "options": [
         "ihr",
         "eure",
-        "euch"
+        "euch",
+        "euer"
       ],
       "correct_index": 2,
       "explanation": "\"You\" as an object, for several friends, is \"euch\"."
@@ -231,7 +247,8 @@
       "options": [
         "ihn",
         "ihm",
-        "er"
+        "er",
+        "sein"
       ],
       "correct_index": 0,
       "explanation": "\"Ohne\" takes the accusative: ohne ihn."
@@ -241,7 +258,8 @@
       "options": [
         "ihn",
         "sie",
-        "ihr"
+        "ihr",
+        "ihre"
       ],
       "correct_index": 2,
       "explanation": "\"Mit\" takes the dative: mit ihr."
@@ -251,7 +269,8 @@
       "options": [
         "ihm",
         "er",
-        "ihn"
+        "ihn",
+        "sein"
       ],
       "correct_index": 0,
       "explanation": "\"Antworten\" takes the dative: ihm."
@@ -261,7 +280,8 @@
       "options": [
         "Ihr",
         "Ihnen",
-        "Sie"
+        "Sie",
+        "Ihre"
       ],
       "correct_index": 2,
       "explanation": "\"Fragen\" takes the accusative: Sie."
@@ -271,7 +291,8 @@
       "options": [
         "mich",
         "mir",
-        "ich"
+        "ich",
+        "mein"
       ],
       "correct_index": 1,
       "explanation": "\"Glauben\" a person takes the dative: mir."

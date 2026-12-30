@@ -54,7 +54,8 @@
       "options": [
         "es",
         "est",
-        "suis"
+        "suis",
+        "sommes"
       ],
       "correct_index": 2,
       "explanation": "Je suis."
@@ -64,7 +65,8 @@
       "options": [
         "est",
         "es",
-        "suis"
+        "suis",
+        "êtes"
       ],
       "correct_index": 1,
       "explanation": "Tu es."
@@ -74,7 +76,8 @@
       "options": [
         "es",
         "est",
-        "sont"
+        "sont",
+        "suis"
       ],
       "correct_index": 1,
       "explanation": "Lucie is \"she\": elle est."
@@ -84,7 +87,8 @@
       "options": [
         "êtes",
         "sommes",
-        "sont"
+        "sont",
+        "est"
       ],
       "correct_index": 1,
       "explanation": "Nous sommes."
@@ -94,7 +98,8 @@
       "options": [
         "sommes",
         "est",
-        "êtes"
+        "êtes",
+        "sont"
       ],
       "correct_index": 2,
       "explanation": "Vous êtes."
@@ -104,7 +109,8 @@
       "options": [
         "sont",
         "est",
-        "sommes"
+        "sommes",
+        "êtes"
       ],
       "correct_index": 0,
       "explanation": "Two people are \"they\": ils sont."
@@ -114,7 +120,8 @@
       "options": [
         "est",
         "et",
-        "es"
+        "es",
+        "sont"
       ],
       "correct_index": 0,
       "explanation": "\"Is\" is \"est\". \"Et\" means \"and\"."
@@ -124,7 +131,8 @@
       "options": [
         "es",
         "est",
-        "et"
+        "et",
+        "a"
       ],
       "correct_index": 2,
       "explanation": "\"And\" is \"et\": Paul et Julie."
@@ -134,7 +142,8 @@
       "options": [
         "êtes",
         "sont",
-        "sommes"
+        "sommes",
+        "est"
       ],
       "correct_index": 2,
       "explanation": "Nous sommes."
@@ -144,7 +153,8 @@
       "options": [
         "est",
         "sont",
-        "sommes"
+        "sommes",
+        "êtes"
       ],
       "correct_index": 0,
       "explanation": "\"On\" means \"we\", with the verb of \"he\": on est."
@@ -154,7 +164,8 @@
       "options": [
         "sont",
         "est",
-        "êtes"
+        "êtes",
+        "sommes"
       ],
       "correct_index": 0,
       "explanation": "The keys are \"they\": elles sont."
@@ -164,7 +175,8 @@
       "options": [
         "est",
         "es",
-        "êtes"
+        "êtes",
+        "sont"
       ],
       "correct_index": 2,
       "explanation": "The polite \"you\" is \"vous\": vous êtes."
@@ -174,7 +186,8 @@
       "options": [
         "sommes",
         "sont",
-        "est"
+        "est",
+        "êtes"
       ],
       "correct_index": 1,
       "explanation": "\"Les toilettes\" is plural: sont."
@@ -184,7 +197,8 @@
       "options": [
         "Il",
         "Tu",
-        "Je"
+        "Je",
+        "On"
       ],
       "correct_index": 2,
       "explanation": "\"Suis\" goes with \"je\"."
@@ -194,7 +208,8 @@
       "options": [
         "Elles",
         "Ils",
-        "Elle"
+        "Elle",
+        "Il"
       ],
       "correct_index": 0,
       "explanation": "Only women: elles."
@@ -204,7 +219,8 @@
       "options": [
         "Ils",
         "Il",
-        "Elles"
+        "Elles",
+        "Elle"
       ],
       "correct_index": 0,
       "explanation": "With a man among them it is \"ils\"."
@@ -214,7 +230,8 @@
       "options": [
         "êtes",
         "es",
-        "est"
+        "est",
+        "suis"
       ],
       "correct_index": 1,
       "explanation": "Tu es."
@@ -224,7 +241,8 @@
       "options": [
         "est",
         "et",
-        "es"
+        "es",
+        "suis"
       ],
       "correct_index": 0,
       "explanation": "\"This is\" is \"c'est\"."
@@ -234,7 +252,8 @@
       "options": [
         "sommes",
         "est",
-        "sont"
+        "sont",
+        "êtes"
       ],
       "correct_index": 2,
       "explanation": "The children are \"they\": ils sont."
@@ -244,7 +263,8 @@
       "options": [
         "es",
         "sont",
-        "êtes"
+        "êtes",
+        "sommes"
       ],
       "correct_index": 2,
       "explanation": "Vous êtes."

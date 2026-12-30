@@ -51,7 +51,8 @@
       "options": [
         "aurai",
         "avais",
-        "aurais"
+        "aurais",
+        "avait"
       ],
       "correct_index": 1,
       "explanation": "Never a conditional after \"si\": avais."
@@ -61,7 +62,8 @@
       "options": [
         "aiderai",
         "aidé",
-        "aidais"
+        "aidais",
+        "aider"
       ],
       "correct_index": 0,
       "explanation": "\"Si\" with the present, then the future: aiderai."
@@ -71,7 +73,8 @@
       "options": [
         "fait",
         "ferait",
-        "fera"
+        "fera",
+        "faire"
       ],
       "correct_index": 0,
       "explanation": "Never a future after \"si\": fait."
@@ -81,7 +84,8 @@
       "options": [
         "achetais",
         "achèterais",
-        "achèterai"
+        "achèterai",
+        "achète"
       ],
       "correct_index": 1,
       "explanation": "\"Si\" with the imperfect, then the conditional: achèterais."
@@ -91,7 +95,8 @@
       "options": [
         "habitons",
         "habitions",
-        "habiterions"
+        "habiterions",
+        "habiterons"
       ],
       "correct_index": 1,
       "explanation": "Never a conditional after \"si\": habitions."
@@ -101,7 +106,8 @@
       "options": [
         "gagnerais",
         "gagneras",
-        "gagnais"
+        "gagnais",
+        "gagner"
       ],
       "correct_index": 2,
       "explanation": "Never a conditional after \"si\": gagnais."
@@ -111,7 +117,8 @@
       "options": [
         "serai",
         "serais",
-        "étais"
+        "étais",
+        "aurais"
       ],
       "correct_index": 1,
       "explanation": "It is too late: je serais venu."
@@ -121,7 +128,8 @@
       "options": [
         "as",
         "avais",
-        "aurais"
+        "aurais",
+        "auras"
       ],
       "correct_index": 1,
       "explanation": "After \"si\": tu m'avais appelé."
@@ -131,7 +139,8 @@
       "options": [
         "Si il",
         "Si",
-        "S'il"
+        "S'il",
+        "S'"
       ],
       "correct_index": 2,
       "explanation": "\"Si\" and \"il\" become \"s'il\"."
@@ -141,7 +150,8 @@
       "options": [
         "S'",
         "Que",
-        "Si"
+        "Si",
+        "Sinon"
       ],
       "correct_index": 2,
       "explanation": "\"Si elle\" is not shortened."
@@ -151,7 +161,8 @@
       "options": [
         "est partis",
         "était partis",
-        "serait partis"
+        "serait partis",
+        "sera partis"
       ],
       "correct_index": 1,
       "explanation": "After \"si\" it is \"était\" and the participle."
@@ -161,7 +172,8 @@
       "options": [
         "dirais",
         "dirai",
-        "disais"
+        "disais",
+        "dire"
       ],
       "correct_index": 0,
       "explanation": "\"Si\" with the imperfect, then the conditional: dirais."
@@ -171,7 +183,8 @@
       "options": [
         "manges",
         "mangerais",
-        "mangeras"
+        "mangeras",
+        "manger"
       ],
       "correct_index": 0,
       "explanation": "Never a future after \"si\": manges."
@@ -181,7 +194,8 @@
       "options": [
         "pourrait",
         "pourra",
-        "pouvait"
+        "pouvait",
+        "pouvoir"
       ],
       "correct_index": 2,
       "explanation": "Never a conditional after \"si\": pouvait."
@@ -191,7 +205,8 @@
       "options": [
         "aviez",
         "aurez",
-        "auriez"
+        "auriez",
+        "avez"
       ],
       "correct_index": 2,
       "explanation": "It is too late: vous auriez vu."
@@ -201,7 +216,8 @@
       "options": [
         "était",
         "sera",
-        "serait"
+        "serait",
+        "est"
       ],
       "correct_index": 2,
       "explanation": "\"Si\" with the imperfect, then the conditional: serait."
@@ -211,7 +227,8 @@
       "options": [
         "demandez",
         "demanderiez",
-        "demander"
+        "demander",
+        "demandent"
       ],
       "correct_index": 0,
       "explanation": "After \"si\" with the present you can also give a command."
@@ -221,7 +238,8 @@
       "options": [
         "vivais",
         "vivrais",
-        "vivrai"
+        "vivrai",
+        "vivre"
       ],
       "correct_index": 0,
       "explanation": "Never a conditional after \"si\": vivais."
@@ -231,7 +249,8 @@
       "options": [
         "avaient",
         "auraient",
-        "ont"
+        "ont",
+        "auront"
       ],
       "correct_index": 0,
       "explanation": "After \"si\": ils avaient étudié."
@@ -241,7 +260,8 @@
       "options": [
         "étais",
         "serais",
-        "seras"
+        "seras",
+        "es"
       ],
       "correct_index": 0,
       "explanation": "Never a conditional after \"si\": étais."

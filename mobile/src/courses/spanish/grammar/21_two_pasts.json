@@ -39,7 +39,8 @@
       "options": [
         "sonó",
         "suena",
-        "sonaba"
+        "sonaba",
+        "sonará"
       ],
       "correct_index": 0,
       "explanation": "The ring interrupts the sleep: preterite."
@@ -49,7 +50,8 @@
       "options": [
         "comían",
         "comen",
-        "comieron"
+        "comieron",
+        "comer"
       ],
       "correct_index": 0,
       "explanation": "It was going on when I arrived: imperfect."
@@ -59,7 +61,8 @@
       "options": [
         "oímos",
         "oyen",
-        "oíamos"
+        "oíamos",
+        "oyeron"
       ],
       "correct_index": 0,
       "explanation": "\"Suddenly\" is one moment: preterite."
@@ -69,7 +72,8 @@
       "options": [
         "fue",
         "va",
-        "iba"
+        "iba",
+        "irá"
       ],
       "correct_index": 2,
       "explanation": "A habit: imperfect."
@@ -79,7 +83,8 @@
       "options": [
         "recibo",
         "recibía",
-        "recibí"
+        "recibí",
+        "recibió"
       ],
       "correct_index": 2,
       "explanation": "\"Yesterday\" and once: preterite."
@@ -89,7 +94,8 @@
       "options": [
         "cocino",
         "cocinaba",
-        "cociné"
+        "cociné",
+        "cocinaré"
       ],
       "correct_index": 1,
       "explanation": "Two things going on side by side: imperfect."
@@ -99,7 +105,8 @@
       "options": [
         "Hará",
         "Hacía",
-        "Hace"
+        "Hace",
+        "Hacer"
       ],
       "correct_index": 1,
       "explanation": "The background of a story: imperfect."
@@ -109,7 +116,8 @@
       "options": [
         "salió",
         "salía",
-        "sale"
+        "sale",
+        "saldrá"
       ],
       "correct_index": 0,
       "explanation": "One finished event last night: preterite."
@@ -119,7 +127,8 @@
       "options": [
         "es",
         "era",
-        "eras"
+        "eras",
+        "fui"
       ],
       "correct_index": 1,
       "explanation": "A description in the past: imperfect."
@@ -129,7 +138,8 @@
       "options": [
         "vi",
         "veía",
-        "veo"
+        "veo",
+        "vio"
       ],
       "correct_index": 0,
       "explanation": "\"Once\" is a single event: preterite."
@@ -139,7 +149,8 @@
       "options": [
         "caminé",
         "camino",
-        "caminaba"
+        "caminaba",
+        "caminaré"
       ],
       "correct_index": 2,
       "explanation": "It was going on when I saw you: imperfect."
@@ -149,7 +160,8 @@
       "options": [
         "empezaba",
         "empezará",
-        "empezó"
+        "empezó",
+        "empezar"
       ],
       "correct_index": 2,
       "explanation": "It started at one exact moment: preterite."
@@ -159,7 +171,8 @@
       "options": [
         "soy",
         "fui",
-        "era"
+        "era",
+        "seré"
       ],
       "correct_index": 2,
       "explanation": "A background situation: imperfect."
@@ -169,7 +182,8 @@
       "options": [
         "tenía",
         "tiene",
-        "tuvo"
+        "tuvo",
+        "tendrá"
       ],
       "correct_index": 2,
       "explanation": "A birth is one event with a date: preterite."
@@ -179,7 +193,8 @@
       "options": [
         "llamas",
         "llamabas",
-        "llamaste"
+        "llamaste",
+        "llamarás"
       ],
       "correct_index": 2,
       "explanation": "A single event cuts in: the preterite."
@@ -189,7 +204,8 @@
       "options": [
         "comieron",
         "comíamos",
-        "comemos"
+        "comemos",
+        "comeremos"
       ],
       "correct_index": 1,
       "explanation": "The background takes the imperfect."
@@ -199,7 +215,8 @@
       "options": [
         "pierde",
         "perdía",
-        "perdió"
+        "perdió",
+        "perderá"
       ],
       "correct_index": 2,
       "explanation": "A single finished event: the preterite."
@@ -209,7 +226,8 @@
       "options": [
         "tenía",
         "tengo",
-        "tuviste"
+        "tuviste",
+        "tendré"
       ],
       "correct_index": 0,
       "explanation": "It went on for years: the imperfect."
@@ -219,7 +237,8 @@
       "options": [
         "Eran",
         "Son",
-        "Fueron"
+        "Fueron",
+        "Serán"
       ],
       "correct_index": 0,
       "explanation": "The time in the past takes the imperfect."
@@ -229,7 +248,8 @@
       "options": [
         "empezaba",
         "empezó",
-        "empieza"
+        "empieza",
+        "empezará"
       ],
       "correct_index": 1,
       "explanation": "\"De pronto\" is a sudden event: the preterite."

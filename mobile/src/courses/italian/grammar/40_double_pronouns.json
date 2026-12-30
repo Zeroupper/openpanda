@@ -85,7 +85,8 @@
       "options": [
         "lo ti",
         "ti lo",
-        "te lo"
+        "te lo",
+        "te la"
       ],
       "correct_index": 2,
       "explanation": "\"Ti\" becomes \"te\", and the person comes first: te lo do."
@@ -95,7 +96,8 @@
       "options": [
         "le vi",
         "vi le",
-        "ve le"
+        "ve le",
+        "ve li"
       ],
       "correct_index": 2,
       "explanation": "\"Vi\" becomes \"ve\": ve le mostro."
@@ -105,7 +107,8 @@
       "options": [
         "gli la",
         "la gli",
-        "gliela"
+        "gliela",
+        "glielo"
       ],
       "correct_index": 2,
       "explanation": "\"Gli\" and \"la\" melt together: gliela."
@@ -115,7 +118,8 @@
       "options": [
         "le la",
         "la le",
-        "gliela"
+        "gliela",
+        "glielo"
       ],
       "correct_index": 2,
       "explanation": "\"Le\" also becomes \"glie\": gliela."
@@ -125,7 +129,8 @@
       "options": [
         "Mi l'",
         "Me l'",
-        "Te l'"
+        "Te l'",
+        "Ci l'"
       ],
       "correct_index": 1,
       "explanation": "\"Mi lo\" becomes \"me lo\", before \"ha\": me l'ha dato."
@@ -135,7 +140,8 @@
       "options": [
         "ti la",
         "te la",
-        "me la"
+        "me la",
+        "te lo"
       ],
       "correct_index": 1,
       "explanation": "\"Ti\" becomes \"te\": te la presto."
@@ -145,7 +151,8 @@
       "options": [
         "Te ne",
         "Ne ti",
-        "Ti ne"
+        "Ti ne",
+        "Te lo"
       ],
       "correct_index": 0,
       "explanation": "\"Ti\" becomes \"te\": te ne do tre."
@@ -155,7 +162,8 @@
       "options": [
         "dirmilo",
         "dirlomi",
-        "dirmelo"
+        "dirmelo",
+        "me lo dire"
       ],
       "correct_index": 2,
       "explanation": "It hangs on, person first: dirmelo."
@@ -165,7 +173,8 @@
       "options": [
         "Li ve",
         "Vi li",
-        "Ve li"
+        "Ve li",
+        "Ve le"
       ],
       "correct_index": 2,
       "explanation": "\"Vi\" becomes \"ve\": ve li porto."
@@ -175,7 +184,8 @@
       "options": [
         "ne me",
         "me ne",
-        "mi ne"
+        "mi ne",
+        "me lo"
       ],
       "correct_index": 1,
       "explanation": "\"I'm leaving\" is \"me ne vado\"."
@@ -185,7 +195,8 @@
       "options": [
         "ne gli",
         "gli ne",
-        "gliene"
+        "gliene",
+        "glielo"
       ],
       "correct_index": 2,
       "explanation": "\"Gli\" and \"ne\" melt together: gliene."
@@ -195,7 +206,8 @@
       "options": [
         "compratelo",
         "comprati lo",
-        "compralote"
+        "compralote",
+        "ti lo compra"
       ],
       "correct_index": 0,
       "explanation": "It hangs on, person first: compratelo."
@@ -205,7 +217,8 @@
       "options": [
         "Le lo",
         "Glielo",
-        "La lo"
+        "La lo",
+        "Glieli"
       ],
       "correct_index": 1,
       "explanation": "\"Le\" also becomes \"glie\": glielo."
@@ -215,7 +228,8 @@
       "options": [
         "Lo gli",
         "Gli lo",
-        "Glielo"
+        "Glielo",
+        "Gliela"
       ],
       "correct_index": 2,
       "explanation": "\"Gli\" and \"lo\" melt together: glielo."
@@ -225,7 +239,8 @@
       "options": [
         "La me",
         "Mi la",
-        "Me la"
+        "Me la",
+        "Me lo"
       ],
       "correct_index": 2,
       "explanation": "\"Mi\" becomes \"me\": me la dai."
@@ -235,7 +250,8 @@
       "options": [
         "si le",
         "gliele",
-        "se le"
+        "se le",
+        "se lo"
       ],
       "correct_index": 2,
       "explanation": "\"Si\" becomes \"se\": se le lava."
@@ -245,7 +261,8 @@
       "options": [
         "Ve l'",
         "Ce l'",
-        "Ci l'"
+        "Ci l'",
+        "Vi l'"
       ],
       "correct_index": 1,
       "explanation": "\"Ci\" becomes \"ce\": ce l'ha detto."
@@ -255,7 +272,8 @@
       "options": [
         "Ti la",
         "Te la",
-        "La te"
+        "La te",
+        "Te lo"
       ],
       "correct_index": 1,
       "explanation": "\"Ti\" becomes \"te\": te la racconto."
@@ -265,7 +283,8 @@
       "options": [
         "dato",
         "dati",
-        "date"
+        "date",
+        "data"
       ],
       "correct_index": 2,
       "explanation": "With \"le\" the ending agrees: gliele ho date."
@@ -275,7 +294,8 @@
       "options": [
         "glielo",
         "lo gli",
-        "gli lo"
+        "gli lo",
+        "gliela"
       ],
       "correct_index": 0,
       "explanation": "\"Gli\" and \"lo\" melt together: glielo."
@@ -285,7 +305,8 @@
       "options": [
         "restituirglielo",
         "restituirlogli",
-        "restituirlelo"
+        "restituirlelo",
+        "restituirgliela"
       ],
       "correct_index": 0,
       "explanation": "\"Le\" also becomes \"glie\" and hangs on: restituirglielo."

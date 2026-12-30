@@ -53,7 +53,8 @@
       "options": [
         "var",
         "havde",
-        "blive"
+        "blive",
+        "været"
       ],
       "correct_index": 0,
       "explanation": "\"Er\" moves back to \"var\"."
@@ -63,7 +64,8 @@
       "options": [
         "så på",
         "havde set",
-        "ville se"
+        "ville se",
+        "var set"
       ],
       "correct_index": 1,
       "explanation": "\"Har set\" moves back to \"havde set\"."
@@ -73,7 +75,8 @@
       "options": [
         "vil have",
         "havde",
-        "ville"
+        "ville",
+        "villet"
       ],
       "correct_index": 2,
       "explanation": "\"Vil\" moves back to \"ville\"."
@@ -83,7 +86,8 @@
       "options": [
         "kunne",
         "kunnet",
-        "havde"
+        "havde",
+        "har"
       ],
       "correct_index": 0,
       "explanation": "\"Kan\" moves back to \"kunne\"."
@@ -93,7 +97,8 @@
       "options": [
         "at",
         "om",
-        "hvad"
+        "hvad",
+        "hvis"
       ],
       "correct_index": 1,
       "explanation": "A yes-or-no question takes \"om\"."
@@ -103,7 +108,8 @@
       "options": [
         "boede jeg",
         "boede du",
-        "jeg boede"
+        "jeg boede",
+        "bor jeg"
       ],
       "correct_index": 2,
       "explanation": "The subject comes before the verb."
@@ -113,7 +119,8 @@
       "options": [
         "skulle",
         "havde",
-        "blev"
+        "blev",
+        "var"
       ],
       "correct_index": 0,
       "explanation": "A reported order takes \"skulle\"."
@@ -121,9 +128,10 @@
     {
       "prompt": "\"Vil du ikke nok vente?\" Han bad mig ___ vente.",
       "options": [
-        "at",
+        "på at",
         "om at",
-        "for at"
+        "for at",
+        "som"
       ],
       "correct_index": 1,
       "explanation": "It is \"bede nogen om at\"."
@@ -133,7 +141,8 @@
       "options": [
         "i går",
         "dagen før",
-        "dagen efter"
+        "dagen efter",
+        "sidste uge"
       ],
       "correct_index": 2,
       "explanation": "\"I morgen\" becomes \"dagen efter\"."
@@ -143,7 +152,8 @@
       "options": [
         "dagen før",
         "dagen efter",
-        "i morgen"
+        "i morgen",
+        "næste dag"
       ],
       "correct_index": 0,
       "explanation": "\"I går\" becomes \"dagen før\"."
@@ -153,7 +163,8 @@
       "options": [
         "ville ikke",
         "ikke ville",
-        "ikke havde"
+        "ikke havde",
+        "ikke har"
       ],
       "correct_index": 1,
       "explanation": "In the clause \"ikke\" comes before the verb."
@@ -163,7 +174,8 @@
       "options": [
         "lavede jeg",
         "der lavede",
-        "jeg lavede"
+        "jeg lavede",
+        "lavede der"
       ],
       "correct_index": 2,
       "explanation": "The subject comes before the verb."
@@ -173,7 +185,8 @@
       "options": [
         "der",
         "han",
-        "det"
+        "det",
+        "som"
       ],
       "correct_index": 0,
       "explanation": "When \"hvem\" is the subject, add \"der\"."
@@ -183,7 +196,8 @@
       "options": [
         "havde",
         "skulle",
-        "skullet"
+        "skullet",
+        "blev"
       ],
       "correct_index": 1,
       "explanation": "\"Skal\" moves back to \"skulle\"."
@@ -193,7 +207,8 @@
       "options": [
         "måtte ikke",
         "ikke havde",
-        "ikke måtte"
+        "ikke måtte",
+        "ikke måttet"
       ],
       "correct_index": 2,
       "explanation": "A ban takes \"måtte\", and \"ikke\" comes before the verb."
@@ -203,7 +218,8 @@
       "options": [
         "var",
         "havde",
-        "blev"
+        "blev",
+        "blive"
       ],
       "correct_index": 0,
       "explanation": "\"Er kørt\" moves back to \"var kørt\"."
@@ -213,7 +229,8 @@
       "options": [
         "var",
         "havde",
-        "ville"
+        "ville",
+        "blev"
       ],
       "correct_index": 1,
       "explanation": "\"Har\" moves back to \"havde\"."
@@ -223,7 +240,8 @@
       "options": [
         "Han spurgte, hvis jeg var syg",
         "Han spurgte, om var jeg syg",
-        "Han spurgte, om jeg var syg"
+        "Han spurgte, om jeg var syg",
+        "Han spurgte, at jeg var syg"
       ],
       "correct_index": 2,
       "explanation": "\"Whether\" is \"om\", and the subject comes first."
@@ -233,7 +251,8 @@
       "options": [
         "Hun sagde, at jeg skulle vente",
         "Hun sagde mig at vente",
-        "Hun sagde, at jeg ventede"
+        "Hun sagde, at jeg ventede",
+        "Hun sagde, at jeg vente"
       ],
       "correct_index": 0,
       "explanation": "A reported order takes \"at ... skulle\"."
@@ -243,7 +262,8 @@
       "options": [
         "Han sagde, at han vidste ikke det",
         "Han sagde, at han ikke vidste det",
-        "Han sagde, om han ikke vidste det"
+        "Han sagde, om han ikke vidste det",
+        "Han sagde, at han ikke vide det"
       ],
       "correct_index": 1,
       "explanation": "\"Ikke\" comes before the verb in the clause."
@@ -253,7 +273,8 @@
       "options": [
         "til mig",
         "for mig",
-        "mig"
+        "mig",
+        "hos mig"
       ],
       "correct_index": 2,
       "explanation": "\"Fortælle\" takes the person without a small word."
@@ -262,8 +283,9 @@
       "prompt": "Han sagde ___, at han var syg.",
       "options": [
         "til mig",
-        "mig",
-        "for mig"
+        "af mig",
+        "for mig",
+        "hos mig"
       ],
       "correct_index": 0,
       "explanation": "\"Sige\" needs \"til\" before the person."
@@ -273,7 +295,8 @@
       "options": [
         "begyndte mødet",
         "mødet begyndte",
-        "der begyndte mødet"
+        "der begyndte mødet",
+        "begyndte der mødet"
       ],
       "correct_index": 1,
       "explanation": "The subject comes before the verb."
@@ -283,7 +306,8 @@
       "options": [
         "måttet",
         "havde",
-        "måtte"
+        "måtte",
+        "har"
       ],
       "correct_index": 2,
       "explanation": "\"Må\" moves back to \"måtte\"."

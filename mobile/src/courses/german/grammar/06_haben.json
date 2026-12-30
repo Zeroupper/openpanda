@@ -67,7 +67,8 @@
       "options": [
         "hat",
         "habe",
-        "hast"
+        "hast",
+        "haben"
       ],
       "correct_index": 1,
       "explanation": "Ich habe."
@@ -77,7 +78,8 @@
       "options": [
         "hast",
         "habst",
-        "hat"
+        "hat",
+        "habt"
       ],
       "correct_index": 0,
       "explanation": "Du hast, without the b."
@@ -87,7 +89,8 @@
       "options": [
         "habt",
         "haben",
-        "hat"
+        "hat",
+        "hast"
       ],
       "correct_index": 2,
       "explanation": "Sie (she) hat, without the b."
@@ -97,7 +100,8 @@
       "options": [
         "haben",
         "hat",
-        "habt"
+        "habt",
+        "habe"
       ],
       "correct_index": 0,
       "explanation": "Wir haben."
@@ -107,7 +111,8 @@
       "options": [
         "hat",
         "habt",
-        "haben"
+        "haben",
+        "hast"
       ],
       "correct_index": 1,
       "explanation": "Ihr habt."
@@ -117,7 +122,8 @@
       "options": [
         "habt",
         "haben",
-        "hat"
+        "hat",
+        "hast"
       ],
       "correct_index": 1,
       "explanation": "They: sie haben."
@@ -127,7 +133,8 @@
       "options": [
         "Habt",
         "Hat",
-        "Haben"
+        "Haben",
+        "Hast"
       ],
       "correct_index": 2,
       "explanation": "The polite \"Sie\" takes the form of \"they\": haben."
@@ -137,7 +144,8 @@
       "options": [
         "habe",
         "mache",
-        "bin"
+        "bin",
+        "hat"
       ],
       "correct_index": 0,
       "explanation": "You \"have\" hunger: ich habe Hunger."
@@ -147,7 +155,8 @@
       "options": [
         "bin",
         "hat",
-        "habe"
+        "habe",
+        "ist"
       ],
       "correct_index": 0,
       "explanation": "\"Tired\" is an adjective, so it is \"to be\": ich bin müde."
@@ -157,7 +166,8 @@
       "options": [
         "hat",
         "ist",
-        "macht"
+        "macht",
+        "bist"
       ],
       "correct_index": 1,
       "explanation": "Age is with \"sein\": er ist zehn Jahre alt."
@@ -167,7 +177,8 @@
       "options": [
         "Bist",
         "Hat",
-        "Hast"
+        "Hast",
+        "Habt"
       ],
       "correct_index": 2,
       "explanation": "You \"have\" thirst: hast du Durst?"
@@ -177,7 +188,8 @@
       "options": [
         "hat",
         "ist",
-        "haben"
+        "haben",
+        "hast"
       ],
       "correct_index": 0,
       "explanation": "You \"have\" fear: das Kind hat Angst."
@@ -187,7 +199,8 @@
       "options": [
         "hat",
         "ist",
-        "haben"
+        "haben",
+        "hast"
       ],
       "correct_index": 0,
       "explanation": "One room: es hat."
@@ -197,7 +210,8 @@
       "options": [
         "gern",
         "gut",
-        "viel"
+        "viel",
+        "mögen"
       ],
       "correct_index": 0,
       "explanation": "\"Gern\" after the verb means you like doing it."
@@ -207,7 +221,8 @@
       "options": [
         "habt",
         "hat",
-        "ist"
+        "ist",
+        "haben"
       ],
       "correct_index": 1,
       "explanation": "You \"have\" your birthday: sie hat Geburtstag."
@@ -217,7 +232,8 @@
       "options": [
         "ist",
         "hat",
-        "haben"
+        "haben",
+        "bin"
       ],
       "correct_index": 0,
       "explanation": "Age is with \"sein\": er ist sechzig."
@@ -227,7 +243,8 @@
       "options": [
         "haben",
         "habe",
-        "habt"
+        "habt",
+        "hat"
       ],
       "correct_index": 0,
       "explanation": "\"Paul and I\" is \"we\": wir haben."
@@ -237,7 +254,8 @@
       "options": [
         "Haben",
         "Hat",
-        "Habt"
+        "Habt",
+        "Hast"
       ],
       "correct_index": 2,
       "explanation": "Ihr habt."
@@ -247,7 +265,8 @@
       "options": [
         "sind",
         "haben",
-        "hat"
+        "hat",
+        "seid"
       ],
       "correct_index": 0,
       "explanation": "\"Ill\" is an adjective, so it is \"to be\": wir sind krank."
@@ -257,7 +276,8 @@
       "options": [
         "ist",
         "hat",
-        "habt"
+        "habt",
+        "haben"
       ],
       "correct_index": 1,
       "explanation": "\"To be right\" is \"recht haben\": er hat recht."
@@ -267,7 +287,8 @@
       "options": [
         "gut",
         "gern",
-        "sehr"
+        "sehr",
+        "mögen"
       ],
       "correct_index": 1,
       "explanation": "\"Gern\" after the verb means you like doing it."

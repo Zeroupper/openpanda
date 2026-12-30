@@ -83,7 +83,8 @@
       "options": [
         "les",
         "des",
-        "de"
+        "de",
+        "d'"
       ],
       "correct_index": 2,
       "explanation": "After \"beaucoup\" only \"de\"."
@@ -93,7 +94,8 @@
       "options": [
         "du",
         "le",
-        "de"
+        "de",
+        "d'"
       ],
       "correct_index": 2,
       "explanation": "After \"un peu\" only \"de\"."
@@ -103,7 +105,8 @@
       "options": [
         "de",
         "du",
-        "des"
+        "des",
+        "d'"
       ],
       "correct_index": 0,
       "explanation": "After \"trop\" only \"de\"."
@@ -113,7 +116,8 @@
       "options": [
         "l'",
         "de l'",
-        "d'"
+        "d'",
+        "des"
       ],
       "correct_index": 2,
       "explanation": "After \"assez\" only \"de\", here \"d'\"."
@@ -123,7 +127,8 @@
       "options": [
         "les",
         "des",
-        "de"
+        "de",
+        "d'"
       ],
       "correct_index": 2,
       "explanation": "After \"combien\" only \"de\"."
@@ -133,7 +138,8 @@
       "options": [
         "des",
         "les",
-        "de"
+        "de",
+        "d'"
       ],
       "correct_index": 2,
       "explanation": "After a weight only \"de\"."
@@ -143,7 +149,8 @@
       "options": [
         "l'",
         "de l'",
-        "d'"
+        "d'",
+        "de"
       ],
       "correct_index": 2,
       "explanation": "After a container only \"de\", here \"d'\"."
@@ -153,7 +160,8 @@
       "options": [
         "chaque",
         "quelque",
-        "quelques"
+        "quelques",
+        "quelqu'"
       ],
       "correct_index": 2,
       "explanation": "\"A few\" is \"quelques\", with an -s."
@@ -163,7 +171,8 @@
       "options": [
         "Chaque",
         "Tous",
-        "Tout"
+        "Tout",
+        "Toute"
       ],
       "correct_index": 0,
       "explanation": "\"Every\" with one day is \"chaque jour\"."
@@ -173,7 +182,8 @@
       "options": [
         "Tout",
         "Tous",
-        "Toutes"
+        "Toutes",
+        "Chaque"
       ],
       "correct_index": 1,
       "explanation": "\"Jours\" is masculine plural: tous les jours."
@@ -183,7 +193,8 @@
       "options": [
         "toute",
         "tous",
-        "tout"
+        "tout",
+        "toutes"
       ],
       "correct_index": 0,
       "explanation": "\"Nuit\" is feminine: toute la nuit."
@@ -193,7 +204,8 @@
       "options": [
         "tous",
         "tout",
-        "toute"
+        "toute",
+        "chaque"
       ],
       "correct_index": 1,
       "explanation": "\"Livre\" is masculine: tout le livre."
@@ -203,7 +215,8 @@
       "options": [
         "Toute",
         "Tous",
-        "Toutes"
+        "Toutes",
+        "Chaque"
       ],
       "correct_index": 2,
       "explanation": "\"Filles\" is feminine plural: toutes les filles."
@@ -213,7 +226,8 @@
       "options": [
         "plusieurs",
         "quelque",
-        "chaque"
+        "chaque",
+        "toute"
       ],
       "correct_index": 0,
       "explanation": "\"Several\" is \"plusieurs\". It never changes."
@@ -223,7 +237,8 @@
       "options": [
         "beaucoup",
         "de",
-        "du"
+        "du",
+        "des"
       ],
       "correct_index": 2,
       "explanation": "Without a word for how much, \"some\" is \"du\"."
@@ -233,7 +248,8 @@
       "options": [
         "en",
         "de",
-        "du"
+        "du",
+        "des"
       ],
       "correct_index": 1,
       "explanation": "After a container only \"de\"."
@@ -243,7 +259,8 @@
       "options": [
         "du",
         "de",
-        "le"
+        "le",
+        "d'"
       ],
       "correct_index": 1,
       "explanation": "After \"assez\" only \"de\"."
@@ -253,7 +270,8 @@
       "options": [
         "les élèves",
         "élèves",
-        "élève"
+        "élève",
+        "l'élève"
       ],
       "correct_index": 2,
       "explanation": "After \"chaque\" comes one: chaque élève."
@@ -263,7 +281,8 @@
       "options": [
         "un peu de",
         "une peu de",
-        "un peu"
+        "un peu",
+        "une peu"
       ],
       "correct_index": 0,
       "explanation": "\"A little\" is \"un peu de\"."
@@ -273,7 +292,8 @@
       "options": [
         "trop de",
         "très de",
-        "trop du"
+        "trop du",
+        "très"
       ],
       "correct_index": 0,
       "explanation": "\"Too many\" is \"trop de\"."

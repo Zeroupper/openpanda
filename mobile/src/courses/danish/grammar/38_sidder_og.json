@@ -53,7 +53,8 @@
       "options": [
         "sidde",
         "er",
-        "sidder"
+        "sidder",
+        "sad"
       ],
       "correct_index": 2,
       "explanation": "Say how she is placed, in the present. \"Er og læser\" does not exist."
@@ -63,7 +64,8 @@
       "options": [
         "at se",
         "se",
-        "ser"
+        "ser",
+        "så"
       ],
       "correct_index": 2,
       "explanation": "Both verbs are in the same tense: sidder, ser."
@@ -73,7 +75,8 @@
       "options": [
         "har",
         "er",
-        "står"
+        "står",
+        "bliver"
       ],
       "correct_index": 1,
       "explanation": "The phrase is \"er ved at\"."
@@ -83,7 +86,8 @@
       "options": [
         "for at",
         "og",
-        "at"
+        "at",
+        "om"
       ],
       "correct_index": 2,
       "explanation": "\"Er ved at\" plus the plain verb."
@@ -93,7 +97,8 @@
       "options": [
         "og",
         "for at",
-        "at"
+        "at",
+        "med"
       ],
       "correct_index": 0,
       "explanation": "Two verbs in the same tense are joined by \"og\"."
@@ -103,7 +108,8 @@
       "options": [
         "hoster",
         "hoste",
-        "hostede"
+        "hostede",
+        "hostet"
       ],
       "correct_index": 2,
       "explanation": "\"Lå\" is past, so the second verb is too."
@@ -113,7 +119,8 @@
       "options": [
         "ved",
         "med",
-        "på"
+        "på",
+        "til"
       ],
       "correct_index": 1,
       "explanation": "The phrase is \"i gang med\"."
@@ -123,7 +130,8 @@
       "options": [
         "Jeg er laver mad",
         "Jeg er ved at lave mad",
-        "Jeg er lavende mad"
+        "Jeg er lavende mad",
+        "Jeg er at lave mad"
       ],
       "correct_index": 1,
       "explanation": "English \"-ing\" becomes \"er ved at\" plus the plain verb."
@@ -133,7 +141,8 @@
       "options": [
         "er",
         "går",
-        "gå"
+        "gå",
+        "gået"
       ],
       "correct_index": 1,
       "explanation": "A verb of position or movement, in the present. \"Er og leger\" does not exist."
@@ -143,7 +152,8 @@
       "options": [
         "venter",
         "vente",
-        "ventede"
+        "ventede",
+        "ventet"
       ],
       "correct_index": 2,
       "explanation": "\"Gik\" is past, so the second verb is too."
@@ -153,7 +163,8 @@
       "options": [
         "falder",
         "faldt",
-        "falde"
+        "falde",
+        "faldet"
       ],
       "correct_index": 2,
       "explanation": "After \"at\" comes the plain verb."
@@ -163,7 +174,8 @@
       "options": [
         "koger",
         "koge",
-        "kogt"
+        "kogt",
+        "kogte"
       ],
       "correct_index": 1,
       "explanation": "After \"at\" comes the plain verb."
@@ -173,7 +185,8 @@
       "options": [
         "var",
         "havde",
-        "er"
+        "er",
+        "blev"
       ],
       "correct_index": 0,
       "explanation": "\"Er ved at\" in the past is \"var ved at\"."
@@ -183,7 +196,8 @@
       "options": [
         "taler",
         "talende",
-        "tale"
+        "tale",
+        "talte"
       ],
       "correct_index": 0,
       "explanation": "The same tense as \"står\": the present."
@@ -193,7 +207,8 @@
       "options": [
         "arbejdet",
         "arbejder",
-        "arbejde"
+        "arbejde",
+        "arbejdede"
       ],
       "correct_index": 0,
       "explanation": "After \"har\" both verbs take the same form: siddet, arbejdet."
@@ -203,7 +218,8 @@
       "options": [
         "lå",
         "var",
-        "ligger"
+        "ligger",
+        "ligge"
       ],
       "correct_index": 0,
       "explanation": "\"Sov\" is past, so is \"lå\". \"Var og sov\" does not exist."
@@ -213,7 +229,8 @@
       "options": [
         "at male",
         "maler",
-        "og male"
+        "og male",
+        "malet"
       ],
       "correct_index": 0,
       "explanation": "After \"med\" comes \"at\" plus the plain verb."
@@ -223,7 +240,8 @@
       "options": [
         "at",
         "og",
-        "som"
+        "som",
+        "for"
       ],
       "correct_index": 1,
       "explanation": "\"Sidder og tænker\": two verbs joined by \"og\"."
@@ -233,7 +251,8 @@
       "options": [
         "kørt",
         "kører",
-        "køre"
+        "køre",
+        "kørte"
       ],
       "correct_index": 2,
       "explanation": "After \"at\" comes the plain verb."
@@ -243,7 +262,8 @@
       "options": [
         "Han var læsende, da jeg kom",
         "Han sad og læste, da jeg kom",
-        "Han sad at læse, da jeg kom"
+        "Han sad at læse, da jeg kom",
+        "Han var ved læse, da jeg kom"
       ],
       "correct_index": 1,
       "explanation": "Position plus \"og\", both in the past."
@@ -253,7 +273,8 @@
       "options": [
         "snakket",
         "snakke",
-        "snakkede"
+        "snakkede",
+        "snakker"
       ],
       "correct_index": 0,
       "explanation": "After \"havde\" both verbs take the same form: stået, snakket."

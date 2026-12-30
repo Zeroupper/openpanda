@@ -53,7 +53,8 @@
       "options": [
         "arbejde",
         "arbejder",
-        "arbejdes"
+        "arbejdes",
+        "arbejdet"
       ],
       "correct_index": 2,
       "explanation": "\"Der\" with nobody named takes -s."
@@ -63,7 +64,8 @@
       "options": [
         "forventes",
         "forvente",
-        "forventer"
+        "forventer",
+        "forventet"
       ],
       "correct_index": 0,
       "explanation": "Nobody is named, so the verb takes -s."
@@ -73,7 +75,8 @@
       "options": [
         "siger",
         "siges",
-        "sige"
+        "sige",
+        "sagt"
       ],
       "correct_index": 1,
       "explanation": "Others say it about him: -s. \"Siger\" would be he himself."
@@ -83,7 +86,8 @@
       "options": [
         "taler",
         "tales",
-        "tale"
+        "tale",
+        "talt"
       ],
       "correct_index": 1,
       "explanation": "\"Der\" with nobody named takes -s."
@@ -93,7 +97,8 @@
       "options": [
         "tillader",
         "tillades",
-        "tillade"
+        "tillade",
+        "tilladt"
       ],
       "correct_index": 1,
       "explanation": "Smoking doesn't allow anything itself, so the verb takes -s."
@@ -103,7 +108,8 @@
       "options": [
         "overholdes",
         "overholdt",
-        "overholder"
+        "overholder",
+        "overholde"
       ],
       "correct_index": 0,
       "explanation": "After \"skal\" the plain form with -s."
@@ -113,7 +119,8 @@
       "options": [
         "forårsager",
         "blev forårsaget",
-        "bliver forårsage"
+        "bliver forårsage",
+        "blive forårsaget"
       ],
       "correct_index": 1,
       "explanation": "A single event in the past: \"blev\" plus the finished form."
@@ -123,7 +130,8 @@
       "options": [
         "blev",
         "bliver",
-        "blive"
+        "blive",
+        "blevet"
       ],
       "correct_index": 2,
       "explanation": "After \"at\" comes the plain \"blive\"."
@@ -133,7 +141,8 @@
       "options": [
         "påstås",
         "påstå",
-        "påstår"
+        "påstår",
+        "påstået"
       ],
       "correct_index": 0,
       "explanation": "Nobody is named, so -s."
@@ -143,7 +152,8 @@
       "options": [
         "taget",
         "tager",
-        "tages"
+        "tages",
+        "tage"
       ],
       "correct_index": 2,
       "explanation": "Instructions take -s."
@@ -153,7 +163,8 @@
       "options": [
         "være",
         "har",
-        "er"
+        "er",
+        "blive"
       ],
       "correct_index": 0,
       "explanation": "She has gone: er rejst. After \"at\" that becomes \"være rejst\"."
@@ -163,7 +174,8 @@
       "options": [
         "dansede",
         "danset",
-        "danse"
+        "danse",
+        "danser"
       ],
       "correct_index": 1,
       "explanation": "After \"blev\" comes the form after \"har\"."
@@ -173,7 +185,8 @@
       "options": [
         "køber",
         "købe",
-        "købes"
+        "købes",
+        "købt"
       ],
       "correct_index": 2,
       "explanation": "After \"kan\" the plain form with -s."
@@ -183,7 +196,8 @@
       "options": [
         "bliver",
         "blive",
-        "at blive"
+        "at blive",
+        "blevet"
       ],
       "correct_index": 2,
       "explanation": "After \"ventes\" comes \"at\" plus the plain verb."
@@ -193,7 +207,8 @@
       "options": [
         "blev",
         "har",
-        "er at"
+        "er at",
+        "blive"
       ],
       "correct_index": 0,
       "explanation": "A single event: \"der blev\" plus the finished form."
@@ -203,7 +218,8 @@
       "options": [
         "antages",
         "antaget",
-        "antager"
+        "antager",
+        "antage"
       ],
       "correct_index": 0,
       "explanation": "After \"må\" the plain form with -s."
@@ -213,7 +229,8 @@
       "options": [
         "har",
         "bliver",
-        "blev"
+        "blev",
+        "blive"
       ],
       "correct_index": 2,
       "explanation": "A single event this morning: \"blev\"."
@@ -223,7 +240,8 @@
       "options": [
         "sælges",
         "solgt",
-        "sælger"
+        "sælger",
+        "sælge"
       ],
       "correct_index": 0,
       "explanation": "A rule takes -s."
@@ -233,7 +251,8 @@
       "options": [
         "benægter",
         "benægtes",
-        "benægtet"
+        "benægtet",
+        "benægte"
       ],
       "correct_index": 1,
       "explanation": "After \"kan\" the plain form with -s."
@@ -243,7 +262,8 @@
       "options": [
         "Hun menes er i Norge",
         "Hun mener at være i Norge",
-        "Hun menes at være i Norge"
+        "Hun menes at være i Norge",
+        "Hun menes at er i Norge"
       ],
       "correct_index": 2,
       "explanation": "Others think it: -s, and then \"at\" plus the plain verb."

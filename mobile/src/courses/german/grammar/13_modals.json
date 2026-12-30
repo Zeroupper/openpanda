@@ -54,7 +54,8 @@
       "options": [
         "kannt",
         "kann",
-        "könne"
+        "könne",
+        "können"
       ],
       "correct_index": 1,
       "explanation": "Ich kann, without an ending."
@@ -64,7 +65,8 @@
       "options": [
         "muss",
         "musst",
-        "müsst"
+        "müsst",
+        "müssen"
       ],
       "correct_index": 0,
       "explanation": "Er muss, without an ending."
@@ -74,7 +76,8 @@
       "options": [
         "Kannst",
         "Kann",
-        "Könnst"
+        "Könnst",
+        "Können"
       ],
       "correct_index": 0,
       "explanation": "Du kannst."
@@ -84,7 +87,8 @@
       "options": [
         "müssen",
         "mussen",
-        "muss"
+        "muss",
+        "musst"
       ],
       "correct_index": 0,
       "explanation": "Wir müssen."
@@ -94,7 +98,8 @@
       "options": [
         "wollt",
         "will",
-        "willt"
+        "willt",
+        "wollen"
       ],
       "correct_index": 1,
       "explanation": "Sie will, without an ending."
@@ -104,7 +109,8 @@
       "options": [
         "möchten",
         "möchte",
-        "möchtet"
+        "möchtet",
+        "möchtest"
       ],
       "correct_index": 1,
       "explanation": "Ich möchte."
@@ -114,7 +120,8 @@
       "options": [
         "darft",
         "darf",
-        "dürft"
+        "dürft",
+        "dürfen"
       ],
       "correct_index": 1,
       "explanation": "Man darf, without an ending."
@@ -124,7 +131,8 @@
       "options": [
         "schließen",
         "geschlossen",
-        "schließt"
+        "schließt",
+        "zu schließen"
       ],
       "correct_index": 0,
       "explanation": "After a modal verb the other verb stays in the basic form."
@@ -134,7 +142,8 @@
       "options": [
         "aufstehen",
         "aufstehe",
-        "zu aufstehen"
+        "zu aufstehen",
+        "stehe auf"
       ],
       "correct_index": 0,
       "explanation": "The basic form at the end, without \"to\"."
@@ -144,7 +153,8 @@
       "options": [
         "können",
         "könnt",
-        "kannt"
+        "kannt",
+        "kann"
       ],
       "correct_index": 1,
       "explanation": "Ihr könnt."
@@ -154,7 +164,8 @@
       "options": [
         "Möchten",
         "Möchtest",
-        "Möchtet"
+        "Möchtet",
+        "Möchte"
       ],
       "correct_index": 2,
       "explanation": "Ihr möchtet."
@@ -164,7 +175,8 @@
       "options": [
         "wollen",
         "willen",
-        "wollt"
+        "wollt",
+        "will"
       ],
       "correct_index": 0,
       "explanation": "They: sie wollen."
@@ -174,7 +186,8 @@
       "options": [
         "darf",
         "will",
-        "muss"
+        "muss",
+        "musst"
       ],
       "correct_index": 2,
       "explanation": "\"Don't have to\" is \"nicht müssen\"."
@@ -184,7 +197,8 @@
       "options": [
         "darfst",
         "willst",
-        "musst"
+        "musst",
+        "darf"
       ],
       "correct_index": 0,
       "explanation": "\"Must not\" is \"nicht dürfen\"."
@@ -194,7 +208,8 @@
       "options": [
         "kannt",
         "kann",
-        "könnt"
+        "könnt",
+        "können"
       ],
       "correct_index": 1,
       "explanation": "Er kann, without an ending."
@@ -204,7 +219,8 @@
       "options": [
         "nichts zu machen",
         "machen nichts",
-        "nichts machen"
+        "nichts machen",
+        "nichts gemacht"
       ],
       "correct_index": 2,
       "explanation": "The verb goes to the end, without \"to\"."
@@ -214,7 +230,8 @@
       "options": [
         "sollst",
         "sollt",
-        "soll"
+        "soll",
+        "sollen"
       ],
       "correct_index": 0,
       "explanation": "Du sollst."
@@ -224,7 +241,8 @@
       "options": [
         "mag",
         "magt",
-        "mögt"
+        "mögt",
+        "mögen"
       ],
       "correct_index": 0,
       "explanation": "\"Mögen\" is to like: sie mag."
@@ -234,7 +252,8 @@
       "options": [
         "Kann",
         "Könnt",
-        "Können"
+        "Können",
+        "Kannst"
       ],
       "correct_index": 2,
       "explanation": "The polite \"Sie\" takes the form of \"they\": können."
@@ -244,7 +263,8 @@
       "options": [
         "wollen",
         "willen",
-        "werden"
+        "werden",
+        "wollt"
       ],
       "correct_index": 0,
       "explanation": "\"Want to\" is \"wollen\": wir wollen."
@@ -254,7 +274,8 @@
       "options": [
         "Dürfe",
         "Dürft",
-        "Darf"
+        "Darf",
+        "Dürfen"
       ],
       "correct_index": 2,
       "explanation": "Ich darf, without an ending."

@@ -68,7 +68,8 @@
       "options": [
         "will",
         "wird",
-        "werdet"
+        "werdet",
+        "werden"
       ],
       "correct_index": 1,
       "explanation": "\"Will\" is \"werden\": es wird."
@@ -78,7 +79,8 @@
       "options": [
         "werde",
         "will werden",
-        "wird"
+        "wird",
+        "werden"
       ],
       "correct_index": 0,
       "explanation": "Ich werde."
@@ -88,7 +90,8 @@
       "options": [
         "werdest",
         "wirst",
-        "willst"
+        "willst",
+        "wird"
       ],
       "correct_index": 1,
       "explanation": "Du wirst."
@@ -98,7 +101,8 @@
       "options": [
         "besucht",
         "zu besuchen",
-        "besuchen"
+        "besuchen",
+        "besuchten"
       ],
       "correct_index": 2,
       "explanation": "The other verb stays in the basic form."
@@ -108,7 +112,8 @@
       "options": [
         "geworden",
         "werden",
-        "bekommen"
+        "bekommen",
+        "wird"
       ],
       "correct_index": 1,
       "explanation": "\"To become\" is \"werden\". \"Bekommen\" is to receive."
@@ -118,7 +123,8 @@
       "options": [
         "bekommen",
         "geworden",
-        "werden"
+        "werden",
+        "bekam"
       ],
       "correct_index": 0,
       "explanation": "\"To receive\" is \"bekommen\"."
@@ -128,7 +134,8 @@
       "options": [
         "ist",
         "wird",
-        "hat"
+        "hat",
+        "sind"
       ],
       "correct_index": 0,
       "explanation": "\"Werden\" is a change, so it is \"sein\"."
@@ -138,7 +145,8 @@
       "options": [
         "werden",
         "wirst",
-        "werdet"
+        "werdet",
+        "wird"
       ],
       "correct_index": 2,
       "explanation": "Ihr werdet."
@@ -148,7 +156,8 @@
       "options": [
         "ist geworden",
         "wird",
-        "werdet"
+        "werdet",
+        "werden"
       ],
       "correct_index": 1,
       "explanation": "\"To get\" is \"werden\": es wird kälter."
@@ -158,7 +167,8 @@
       "options": [
         "sein",
         "ist",
-        "werden sein"
+        "werden sein",
+        "war"
       ],
       "correct_index": 0,
       "explanation": "A guess: \"wird wohl\" and the basic form."
@@ -168,7 +178,8 @@
       "options": [
         "werden",
         "wollen werden",
-        "wird"
+        "wird",
+        "werdet"
       ],
       "correct_index": 0,
       "explanation": "They: sie werden."
@@ -178,7 +189,8 @@
       "options": [
         "werde",
         "will",
-        "bekomme"
+        "bekomme",
+        "wird"
       ],
       "correct_index": 0,
       "explanation": "\"To get\" with an adjective is \"werden\"."
@@ -188,7 +200,8 @@
       "options": [
         "gefahren",
         "fahre",
-        "fahren"
+        "fahren",
+        "fährt"
       ],
       "correct_index": 1,
       "explanation": "With \"morgen\" the present is enough: ich fahre."
@@ -198,7 +211,8 @@
       "options": [
         "willst",
         "wollst",
-        "wirst"
+        "wirst",
+        "will"
       ],
       "correct_index": 0,
       "explanation": "\"Want to\" is \"wollen\": du willst."
@@ -208,7 +222,8 @@
       "options": [
         "werdet",
         "wird",
-        "will"
+        "will",
+        "werden"
       ],
       "correct_index": 1,
       "explanation": "\"Es wird teuer\" already means that it will be expensive."
@@ -218,7 +233,8 @@
       "options": [
         "heirateten",
         "heiraten",
-        "zu heiraten"
+        "zu heiraten",
+        "geheiratet"
       ],
       "correct_index": 1,
       "explanation": "The other verb stays in the basic form."
@@ -228,7 +244,8 @@
       "options": [
         "werdest",
         "bekommst",
-        "wirst"
+        "wirst",
+        "wird"
       ],
       "correct_index": 2,
       "explanation": "\"To get\" with an adjective is \"werden\": du wirst."
@@ -238,7 +255,8 @@
       "options": [
         "würde",
         "werde",
-        "wurde"
+        "wurde",
+        "wird"
       ],
       "correct_index": 1,
       "explanation": "A promise: ich werde."
@@ -248,7 +266,8 @@
       "options": [
         "hatten",
         "gehabt",
-        "haben"
+        "haben",
+        "hat"
       ],
       "correct_index": 2,
       "explanation": "With \"in zwei Wochen\" the present is enough."
@@ -258,7 +277,8 @@
       "options": [
         "worden",
         "bekommen",
-        "geworden"
+        "geworden",
+        "werden"
       ],
       "correct_index": 2,
       "explanation": "\"Has got dark\" is \"ist dunkel geworden\", with ge-."
@@ -268,7 +288,8 @@
       "options": [
         "Werdet",
         "Werden",
-        "Wirst"
+        "Wirst",
+        "Wird"
       ],
       "correct_index": 0,
       "explanation": "Ihr werdet."

@@ -63,7 +63,8 @@
       "options": [
         "på",
         "til",
-        "for"
+        "for",
+        "af"
       ],
       "correct_index": 0,
       "explanation": "\"Wait for\" is \"vente på\"."
@@ -72,8 +73,9 @@
       "prompt": "Hun lytter ___ musik.",
       "options": [
         "til",
-        "på",
-        "for"
+        "af",
+        "for",
+        "ved"
       ],
       "correct_index": 0,
       "explanation": "\"Listen to\" is \"lytte til\"."
@@ -83,7 +85,8 @@
       "options": [
         "for",
         "om",
-        "på"
+        "på",
+        "til"
       ],
       "correct_index": 1,
       "explanation": "\"Ask for\" is \"bede om\"."
@@ -93,7 +96,8 @@
       "options": [
         "af",
         "for",
-        "på"
+        "på",
+        "med"
       ],
       "correct_index": 1,
       "explanation": "\"Afraid of\" is \"bange for\"."
@@ -103,7 +107,8 @@
       "options": [
         "i at",
         "på",
-        "til"
+        "til",
+        "for"
       ],
       "correct_index": 2,
       "explanation": "\"Good at\" is \"god til\"."
@@ -113,7 +118,8 @@
       "options": [
         "til",
         "af",
-        "på"
+        "på",
+        "om"
       ],
       "correct_index": 2,
       "explanation": "\"Think of\" is \"tænke på\"."
@@ -123,7 +129,8 @@
       "options": [
         "ud",
         "af",
-        "op"
+        "op",
+        "ned"
       ],
       "correct_index": 2,
       "explanation": "\"Give up\" is \"give op\"."
@@ -133,7 +140,8 @@
       "options": [
         "ud",
         "på",
-        "op"
+        "op",
+        "af"
       ],
       "correct_index": 0,
       "explanation": "\"Find out\" is \"finde ud af\"."
@@ -143,7 +151,8 @@
       "options": [
         "op",
         "på",
-        "ud"
+        "ud",
+        "af"
       ],
       "correct_index": 1,
       "explanation": "\"Make up\" is \"finde på\"."
@@ -153,7 +162,8 @@
       "options": [
         "af jakken",
         "jakken på",
-        "på jakken"
+        "på jakken",
+        "jakken til"
       ],
       "correct_index": 1,
       "explanation": "The noun goes before the small word."
@@ -163,7 +173,8 @@
       "options": [
         "stykket",
         "stykker",
-        "stykke"
+        "stykke",
+        "stykkerne"
       ],
       "correct_index": 1,
       "explanation": "\"Break\" is \"gå i stykker\"."
@@ -173,7 +184,8 @@
       "options": [
         "det ud",
         "det op",
-        "ud det"
+        "ud det",
+        "det af"
       ],
       "correct_index": 0,
       "explanation": "The pronoun goes before the small word."
@@ -183,7 +195,8 @@
       "options": [
         "op",
         "ud",
-        "på"
+        "på",
+        "af"
       ],
       "correct_index": 0,
       "explanation": "\"Stop doing\" is \"holde op med at\"."
@@ -193,7 +206,8 @@
       "options": [
         "på",
         "ud",
-        "op"
+        "op",
+        "til"
       ],
       "correct_index": 2,
       "explanation": "\"Look up\" is \"slå op\"."
@@ -203,7 +217,8 @@
       "options": [
         "stedet",
         "vej",
-        "sted"
+        "sted",
+        "steder"
       ],
       "correct_index": 2,
       "explanation": "\"Set off\" is \"tage af sted\"."
@@ -213,7 +228,8 @@
       "options": [
         "på",
         "op",
-        "ud"
+        "ud",
+        "af"
       ],
       "correct_index": 1,
       "explanation": "\"Get up\" is \"stå op\"."
@@ -223,7 +239,8 @@
       "options": [
         "til",
         "på",
-        "i"
+        "i",
+        "for"
       ],
       "correct_index": 2,
       "explanation": "\"Interested in\" is \"interesseret i\"."
@@ -233,7 +250,8 @@
       "options": [
         "det",
         "den",
-        "dig"
+        "dig",
+        "sig"
       ],
       "correct_index": 0,
       "explanation": "The phrase is \"have det\"."
@@ -243,7 +261,8 @@
       "options": [
         "til",
         "på",
-        "af"
+        "af",
+        "for"
       ],
       "correct_index": 1,
       "explanation": "To look out is \"passe på\"."
@@ -253,7 +272,8 @@
       "options": [
         "op",
         "ud",
-        "på"
+        "på",
+        "til"
       ],
       "correct_index": 1,
       "explanation": "To look like something is \"se ud\"."

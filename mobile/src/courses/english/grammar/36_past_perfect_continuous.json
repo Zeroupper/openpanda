@@ -45,7 +45,8 @@
       "options": [
         "had been waiting",
         "am waiting",
-        "have been waiting"
+        "have been waiting",
+        "had been waited"
       ],
       "correct_index": 0,
       "explanation": "Egy múltbeli pillanatig tartott, ezért 'had been waiting'. A 'have been' a mostanig tartana."
@@ -55,7 +56,8 @@
       "options": [
         "is working",
         "has been working",
-        "had been working"
+        "had been working",
+        "had been worked"
       ],
       "correct_index": 2,
       "explanation": "A fáradtság a múltban volt, az ok még előtte: 'had been working'."
@@ -65,7 +67,8 @@
       "options": [
         "had been writing",
         "had written",
-        "has written"
+        "has written",
+        "had been written"
       ],
       "correct_index": 1,
       "explanation": "Darabszám és kész eredmény: 'had written', -ing nélkül."
@@ -75,7 +78,8 @@
       "options": [
         "have known",
         "had been knowing",
-        "had known"
+        "had known",
+        "was knowing"
       ],
       "correct_index": 2,
       "explanation": "A 'know' állapotige, nem kap -ing-et; múltbeli pontig pedig 'had' kell."
@@ -85,7 +89,8 @@
       "options": [
         "has been raining",
         "had been raining",
-        "is raining"
+        "is raining",
+        "had been rained"
       ],
       "correct_index": 1,
       "explanation": "A nedves föld a múltban volt, az eső még előtte."
@@ -95,7 +100,8 @@
       "options": [
         "had you been waiting",
         "you had been waiting",
-        "have you been waiting"
+        "have you been waiting",
+        "had you been waited"
       ],
       "correct_index": 0,
       "explanation": "Kérdésben a 'had' az alany elé kerül, és a múlthoz 'had' kell, nem 'have'."
@@ -105,7 +111,8 @@
       "options": [
         "hadn't been sleeping",
         "weren't been sleeping",
-        "haven't been sleeping"
+        "haven't been sleeping",
+        "hadn't been slept"
       ],
       "correct_index": 0,
       "explanation": "Tagadás: 'hadn't been' + -ing."
@@ -115,7 +122,8 @@
       "options": [
         "walk",
         "walked",
-        "walking"
+        "walking",
+        "walks"
       ],
       "correct_index": 2,
       "explanation": "A 'had been' után itt -ing alak áll."
@@ -125,7 +133,8 @@
       "options": [
         "since",
         "for",
-        "during"
+        "during",
+        "from"
       ],
       "correct_index": 1,
       "explanation": "Időtartam előtt 'for' áll; a 'since' kezdőpontot kér."
@@ -135,7 +144,8 @@
       "options": [
         "since",
         "during",
-        "for"
+        "for",
+        "ago"
       ],
       "correct_index": 0,
       "explanation": "Kezdőpont előtt 'since' áll."
@@ -145,7 +155,8 @@
       "options": [
         "had seen",
         "have seen",
-        "had been seeing"
+        "had been seeing",
+        "had saw"
       ],
       "correct_index": 0,
       "explanation": "Hányszor: kész eredmény, ezért 'had seen'."
@@ -155,7 +166,8 @@
       "options": [
         "repairs",
         "has repaired",
-        "had been repairing"
+        "had been repairing",
+        "had been repaired"
       ],
       "correct_index": 2,
       "explanation": "A piszkos kéz a múltban volt, a javítás előtte folyt."
@@ -165,7 +177,8 @@
       "options": [
         "has had",
         "had been having",
-        "had had"
+        "had had",
+        "had have"
       ],
       "correct_index": 2,
       "explanation": "A birtoklást jelentő 'have' állapotige, nincs -ing; a múlthoz 'had had' kell."
@@ -175,7 +188,8 @@
       "options": [
         "have already finished",
         "had already been finishing",
-        "had already finished"
+        "had already finished",
+        "had already finish"
       ],
       "correct_index": 2,
       "explanation": "Befejezett cselekvés: 'had finished'."
@@ -185,7 +199,8 @@
       "options": [
         "have been talking",
         "had been talking",
-        "are talking"
+        "are talking",
+        "had been talked"
       ],
       "correct_index": 1,
       "explanation": "A belépés a múltban volt, a beszélgetés előtte folyt."
@@ -195,7 +210,8 @@
       "options": [
         "isn't studying",
         "hasn't been studying",
-        "hadn't been studying"
+        "hadn't been studying",
+        "hadn't been studied"
       ],
       "correct_index": 2,
       "explanation": "A bukás a múltban volt, az ok előtte: 'hadn't been'."
@@ -205,7 +221,8 @@
       "options": [
         "had been eating",
         "had eaten",
-        "have eaten"
+        "have eaten",
+        "had ate"
       ],
       "correct_index": 1,
       "explanation": "'It was the first time' után 'had' + harmadik alak áll."
@@ -215,7 +232,8 @@
       "options": [
         "We had been waiting for an hour when he came",
         "We were waiting since an hour when he came",
-        "We have been waiting for an hour when he came"
+        "We have been waiting for an hour when he came",
+        "We had been waiting since an hour when he came"
       ],
       "correct_index": 0,
       "explanation": "Múltbeli pontig tartott, és az időtartam elé 'for' kell."
@@ -225,7 +243,8 @@
       "options": [
         "are playing",
         "have been playing",
-        "had been playing"
+        "had been playing",
+        "had been played"
       ],
       "correct_index": 2,
       "explanation": "A sár a múltban volt, a játék előtte folyt."
@@ -235,7 +254,8 @@
       "options": [
         "had left",
         "have left",
-        "had been leaving"
+        "had been leaving",
+        "had leave"
       ],
       "correct_index": 0,
       "explanation": "Egyszeri, kész cselekvés: 'had left'."

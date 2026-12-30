@@ -49,7 +49,8 @@
       "options": [
         "–",
         "A",
-        "The"
+        "The",
+        "An"
       ],
       "correct_index": 0,
       "explanation": "Általában az életről: nincs névelő."
@@ -59,7 +60,8 @@
       "options": [
         "–",
         "The",
-        "A"
+        "A",
+        "An"
       ],
       "correct_index": 1,
       "explanation": "Embercsoport melléknévből: 'the rich'."
@@ -69,7 +71,8 @@
       "options": [
         "the",
         "a",
-        "–"
+        "–",
+        "an"
       ],
       "correct_index": 0,
       "explanation": "Folyó elé 'the' kell."
@@ -79,7 +82,8 @@
       "options": [
         "–",
         "a",
-        "the"
+        "the",
+        "an"
       ],
       "correct_index": 0,
       "explanation": "Egyetlen hegy neve előtt nincs névelő."
@@ -89,7 +93,8 @@
       "options": [
         "the",
         "an",
-        "–"
+        "–",
+        "a"
       ],
       "correct_index": 0,
       "explanation": "Hegység elé 'the' kell."
@@ -99,7 +104,8 @@
       "options": [
         "a",
         "–",
-        "the"
+        "the",
+        "an"
       ],
       "correct_index": 2,
       "explanation": "Többes számú országnév elé 'the' kell."
@@ -109,7 +115,8 @@
       "options": [
         "a",
         "the",
-        "–"
+        "–",
+        "an"
       ],
       "correct_index": 2,
       "explanation": "Általában a természetről: nincs névelő."
@@ -119,7 +126,8 @@
       "options": [
         "A",
         "–",
-        "The"
+        "The",
+        "An"
       ],
       "correct_index": 2,
       "explanation": "Egyetlen van belőle: 'the sun'."
@@ -129,7 +137,8 @@
       "options": [
         "some of",
         "an",
-        "–"
+        "–",
+        "any"
       ],
       "correct_index": 2,
       "explanation": "Rendeltetésszerűen, betegként: névelő nélkül."
@@ -139,7 +148,8 @@
       "options": [
         "weather",
         "day",
-        "advice"
+        "advice",
+        "news"
       ],
       "correct_index": 1,
       "explanation": "A 'what a' után megszámlálható főnév kell."
@@ -149,7 +159,8 @@
       "options": [
         "–",
         "an",
-        "the"
+        "the",
+        "a"
       ],
       "correct_index": 0,
       "explanation": "Étkezések előtt általában nincs névelő."
@@ -159,7 +170,8 @@
       "options": [
         "The",
         "–",
-        "A"
+        "A",
+        "An"
       ],
       "correct_index": 1,
       "explanation": "Többes szám, általában: nincs névelő."
@@ -169,7 +181,8 @@
       "options": [
         "some",
         "a",
-        "an"
+        "an",
+        "–"
       ],
       "correct_index": 2,
       "explanation": "Az 'honest' h-ja néma, magánhangzóval kezdődik: 'an'."
@@ -179,7 +192,8 @@
       "options": [
         "–",
         "an",
-        "a"
+        "a",
+        "these"
       ],
       "correct_index": 2,
       "explanation": "A 'university' ejtése 'j' hanggal kezdődik: 'a'."
@@ -189,7 +203,8 @@
       "options": [
         "the",
         "a",
-        "–"
+        "–",
+        "an"
       ],
       "correct_index": 0,
       "explanation": "Embercsoport melléknévből: 'the poor'."
@@ -199,7 +214,8 @@
       "options": [
         "–",
         "a",
-        "one the"
+        "one the",
+        "an"
       ],
       "correct_index": 1,
       "explanation": "Egységenként: 'a kilo'."
@@ -209,7 +225,8 @@
       "options": [
         "an",
         "a the",
-        "–"
+        "–",
+        "any"
       ],
       "correct_index": 2,
       "explanation": "Rendeltetésszerűen, rabként: névelő nélkül."
@@ -219,7 +236,8 @@
       "options": [
         "the",
         "–",
-        "a"
+        "a",
+        "an"
       ],
       "correct_index": 1,
       "explanation": "Tavak neve előtt nincs névelő."
@@ -229,7 +247,8 @@
       "options": [
         "The time is money",
         "Time is money",
-        "The time is the money"
+        "The time is the money",
+        "A time is a money"
       ],
       "correct_index": 1,
       "explanation": "Általában beszélünk: nincs névelő."
@@ -239,7 +258,8 @@
       "options": [
         "A / a",
         "More / more",
-        "The / the"
+        "The / the",
+        "The / a"
       ],
       "correct_index": 2,
       "explanation": "'the ... the' = minél ... annál."

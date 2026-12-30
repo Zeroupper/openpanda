@@ -67,7 +67,8 @@
       "options": [
         "Taler du",
         "Gør du tale",
-        "Du taler"
+        "Du taler",
+        "Tale du"
       ],
       "correct_index": 0,
       "explanation": "The verb comes first, without \"do\"."
@@ -77,7 +78,8 @@
       "options": [
         "Er hun",
         "Hun er",
-        "Gør hun være"
+        "Gør hun være",
+        "Være hun"
       ],
       "correct_index": 0,
       "explanation": "The verb comes first."
@@ -87,7 +89,8 @@
       "options": [
         "Hvem",
         "Hvad",
-        "Hvor"
+        "Hvor",
+        "Hvilken"
       ],
       "correct_index": 2,
       "explanation": "\"Where\" is \"hvor\"."
@@ -97,7 +100,8 @@
       "options": [
         "Hvem",
         "Hvor",
-        "Hvad"
+        "Hvad",
+        "Hvordan"
       ],
       "correct_index": 2,
       "explanation": "In Danish you ask \"what\" are you called."
@@ -107,7 +111,8 @@
       "options": [
         "Hvem",
         "Hvor",
-        "Hvad"
+        "Hvad",
+        "Hvornår"
       ],
       "correct_index": 0,
       "explanation": "Ask for a person with \"hvem\"."
@@ -117,7 +122,8 @@
       "options": [
         "Hvorfor",
         "Hvornår",
-        "Hvor"
+        "Hvor",
+        "Hvordan"
       ],
       "correct_index": 1,
       "explanation": "Ask for a time with \"hvornår\"."
@@ -127,7 +133,8 @@
       "options": [
         "Hvornår",
         "Hvordan",
-        "Hvorfor"
+        "Hvorfor",
+        "Hvad"
       ],
       "correct_index": 2,
       "explanation": "\"Why\" is \"hvorfor\"."
@@ -137,7 +144,8 @@
       "options": [
         "Hvem",
         "Hvad",
-        "Hvordan"
+        "Hvordan",
+        "Hvor"
       ],
       "correct_index": 2,
       "explanation": "\"How is it going?\" is \"hvordan går det?\"."
@@ -147,7 +155,8 @@
       "options": [
         "gør du arbejde",
         "du arbejder",
-        "arbejder du"
+        "arbejder du",
+        "er du arbejder"
       ],
       "correct_index": 2,
       "explanation": "After the question word comes the verb."
@@ -157,7 +166,8 @@
       "options": [
         "Hvordan",
         "Hvor meget",
-        "Hvor mange"
+        "Hvor mange",
+        "Hvor"
       ],
       "correct_index": 1,
       "explanation": "A price is \"hvor meget\"."
@@ -167,7 +177,8 @@
       "options": [
         "Hvor meget",
         "Hvad",
-        "Hvor mange"
+        "Hvor mange",
+        "Hvordan"
       ],
       "correct_index": 2,
       "explanation": "Things you can count take \"hvor mange\"."
@@ -177,7 +188,8 @@
       "options": [
         "Hvordan gammel",
         "Hvor gammel",
-        "Hvad gammel"
+        "Hvad gammel",
+        "Hvor mange"
       ],
       "correct_index": 1,
       "explanation": "\"How old\" is \"hvor gammel\"."
@@ -187,7 +199,8 @@
       "options": [
         "Jo",
         "Nej",
-        "Ja"
+        "Ja",
+        "Ikke"
       ],
       "correct_index": 0,
       "explanation": "Yes to a question with \"ikke\" is \"jo\"."
@@ -197,7 +210,8 @@
       "options": [
         "Ja",
         "Ikke",
-        "Jo"
+        "Jo",
+        "Nej"
       ],
       "correct_index": 0,
       "explanation": "An ordinary yes is \"ja\"."
@@ -207,7 +221,8 @@
       "options": [
         "Gør du have en bil?",
         "Du har en bil gør?",
-        "Har du en bil?"
+        "Har du en bil?",
+        "Har en bil du?"
       ],
       "correct_index": 2,
       "explanation": "The verb comes first, without \"do\"."
@@ -217,7 +232,8 @@
       "options": [
         "Hvad du laver?",
         "Hvad laver du?",
-        "Hvad er du laver?"
+        "Hvad er du laver?",
+        "Hvad gør du laver?"
       ],
       "correct_index": 1,
       "explanation": "One verb, right after the question word."
@@ -227,7 +243,8 @@
       "options": [
         "Hvad",
         "Hvem",
-        "Hvis"
+        "Hvis",
+        "Hvor"
       ],
       "correct_index": 2,
       "explanation": "Whose is \"hvis\". \"Hvem\" is who."
@@ -237,7 +254,8 @@
       "options": [
         "Hvem",
         "Hvor",
-        "Hvornår"
+        "Hvornår",
+        "Hvad"
       ],
       "correct_index": 1,
       "explanation": "The place: \"hvor ... fra\"."
@@ -247,7 +265,8 @@
       "options": [
         "Gør hun arbejde her?",
         "Arbejder hun her?",
-        "Arbejde hun her?"
+        "Arbejde hun her?",
+        "Er hun arbejder her?"
       ],
       "correct_index": 1,
       "explanation": "No \"does\": the verb with -r comes first."
@@ -257,7 +276,8 @@
       "options": [
         "Jo",
         "Nej",
-        "Ja"
+        "Ja",
+        "Ikke"
       ],
       "correct_index": 0,
       "explanation": "Yes to a question with \"ikke\" is \"jo\"."

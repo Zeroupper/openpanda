@@ -69,7 +69,8 @@
       "options": [
         "parlerò",
         "parlerà",
-        "parlarò"
+        "parlarò",
+        "parlerai"
       ],
       "correct_index": 0,
       "explanation": "The a becomes e: parlerò."
@@ -79,7 +80,8 @@
       "options": [
         "andremo",
         "andiremo",
-        "anderemo"
+        "anderemo",
+        "andranno"
       ],
       "correct_index": 0,
       "explanation": "Short stem: andremo."
@@ -89,7 +91,8 @@
       "options": [
         "ci esserà",
         "ci sarà",
-        "c'era"
+        "c'era",
+        "ci saranno"
       ],
       "correct_index": 1,
       "explanation": "Essere: sarà. There will be: ci sarà."
@@ -99,7 +102,8 @@
       "options": [
         "avrai",
         "averò",
-        "avrò"
+        "avrò",
+        "avrà"
       ],
       "correct_index": 2,
       "explanation": "Short stem: avrò."
@@ -109,7 +113,8 @@
       "options": [
         "farrai",
         "farà",
-        "farai"
+        "farai",
+        "farò"
       ],
       "correct_index": 2,
       "explanation": "Short stem: farai."
@@ -119,7 +124,8 @@
       "options": [
         "verrà",
         "verrai",
-        "venirà"
+        "venirà",
+        "verrò"
       ],
       "correct_index": 0,
       "explanation": "Short stem: verrà."
@@ -129,7 +135,8 @@
       "options": [
         "prenderano",
         "prenderanno",
-        "prendranno"
+        "prendranno",
+        "prenderà"
       ],
       "correct_index": 1,
       "explanation": "Loro takes -anno: prenderanno."
@@ -139,7 +146,8 @@
       "options": [
         "arrivarò",
         "arrivavo",
-        "arriverò"
+        "arriverò",
+        "arriverà"
       ],
       "correct_index": 2,
       "explanation": "The a becomes e: arriverò."
@@ -149,7 +157,8 @@
       "options": [
         "andati",
         "andavamo",
-        "andremo"
+        "andremo",
+        "andranno"
       ],
       "correct_index": 2,
       "explanation": "Both halves go into the future: andremo."
@@ -159,7 +168,8 @@
       "options": [
         "Sia",
         "Sarà",
-        "Era"
+        "Era",
+        "Sarò"
       ],
       "correct_index": 1,
       "explanation": "A guess takes the future: sarà."
@@ -169,7 +179,8 @@
       "options": [
         "sarete",
         "esserete",
-        "sareste"
+        "sareste",
+        "saranno"
       ],
       "correct_index": 0,
       "explanation": "Essere: voi sarete."
@@ -179,7 +190,8 @@
       "options": [
         "dovrai",
         "doverai",
-        "dovrà"
+        "dovrà",
+        "dovrò"
       ],
       "correct_index": 0,
       "explanation": "Short stem: dovrai."
@@ -189,7 +201,8 @@
       "options": [
         "dimenticherò",
         "dimenticerò",
-        "dimenticarò"
+        "dimenticarò",
+        "dimenticherà"
       ],
       "correct_index": 0,
       "explanation": "The h keeps the hard sound: dimenticherò."
@@ -199,7 +212,8 @@
       "options": [
         "pagerà",
         "pagherà",
-        "pagarà"
+        "pagarà",
+        "pagherò"
       ],
       "correct_index": 1,
       "explanation": "The h keeps the hard sound: pagherà."
@@ -209,7 +223,8 @@
       "options": [
         "comincerà",
         "cominciarà",
-        "comincierà"
+        "comincierà",
+        "comincerò"
       ],
       "correct_index": 0,
       "explanation": "Verbs in -ciare lose the i: comincerà."
@@ -219,7 +234,8 @@
       "options": [
         "vediremo",
         "vederemo",
-        "vedremo"
+        "vedremo",
+        "vedranno"
       ],
       "correct_index": 2,
       "explanation": "Short stem: vedremo."
@@ -229,7 +245,8 @@
       "options": [
         "saprà",
         "saprai",
-        "saperai"
+        "saperai",
+        "saprò"
       ],
       "correct_index": 1,
       "explanation": "Short stem: saprai."
@@ -239,7 +256,8 @@
       "options": [
         "rimaneranno",
         "rimarranno",
-        "rimanranno"
+        "rimanranno",
+        "rimarrà"
       ],
       "correct_index": 1,
       "explanation": "Short stem: rimarranno."
@@ -249,7 +267,8 @@
       "options": [
         "dormerò",
         "dormirò",
-        "dormirà"
+        "dormirà",
+        "dormirai"
       ],
       "correct_index": 1,
       "explanation": "Verbs in -ire keep their i: dormirò."
@@ -259,7 +278,8 @@
       "options": [
         "sarà",
         "era",
-        "fosse"
+        "fosse",
+        "sarò"
       ],
       "correct_index": 0,
       "explanation": "A guess takes the future: sarà."
@@ -269,7 +289,8 @@
       "options": [
         "avrò",
         "averà",
-        "avrà"
+        "avrà",
+        "avrai"
       ],
       "correct_index": 2,
       "explanation": "Short stem: avrà."

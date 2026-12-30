@@ -57,7 +57,8 @@
       "options": [
         "Vent",
         "Vente",
-        "Venter"
+        "Venter",
+        "Ventet"
       ],
       "correct_index": 0,
       "explanation": "Take the -e away."
@@ -67,7 +68,8 @@
       "options": [
         "Komm",
         "Kom",
-        "Kommer"
+        "Kommer",
+        "Komme"
       ],
       "correct_index": 1,
       "explanation": "One \"m\" goes at the end."
@@ -77,7 +79,8 @@
       "options": [
         "Sidd",
         "Sidder",
-        "Sid"
+        "Sid",
+        "Sidde"
       ],
       "correct_index": 2,
       "explanation": "One \"d\" goes at the end."
@@ -87,7 +90,8 @@
       "options": [
         "Ring til",
         "Ringe til",
-        "Ringer til"
+        "Ringer til",
+        "Ringet til"
       ],
       "correct_index": 0,
       "explanation": "Take the -e away."
@@ -97,7 +101,8 @@
       "options": [
         "Går",
         "Gå",
-        "Gået"
+        "Gået",
+        "At gå"
       ],
       "correct_index": 1,
       "explanation": "\"Gå\" has no -e to lose."
@@ -107,7 +112,8 @@
       "options": [
         "Lukk",
         "Lukker",
-        "Luk"
+        "Luk",
+        "Lukke"
       ],
       "correct_index": 2,
       "explanation": "One \"k\" goes at the end."
@@ -117,7 +123,8 @@
       "options": [
         "Tal",
         "Tale",
-        "Taler"
+        "Taler",
+        "Talt"
       ],
       "correct_index": 0,
       "explanation": "Take the -e away."
@@ -127,7 +134,8 @@
       "options": [
         "Røre",
         "Rør",
-        "Rørt"
+        "Rørt",
+        "Rører"
       ],
       "correct_index": 1,
       "explanation": "Take the -e away."
@@ -137,7 +145,8 @@
       "options": [
         "Give",
         "Giver",
-        "Giv"
+        "Giv",
+        "Givet"
       ],
       "correct_index": 2,
       "explanation": "Take the -e away."
@@ -147,7 +156,8 @@
       "options": [
         "Vær",
         "Være",
-        "Er"
+        "Er",
+        "Været"
       ],
       "correct_index": 0,
       "explanation": "\"Be\" is \"vær\"."
@@ -157,7 +167,8 @@
       "options": [
         "Dreje",
         "Drej",
-        "Drejer"
+        "Drejer",
+        "Drejet"
       ],
       "correct_index": 1,
       "explanation": "Take the -e away."
@@ -167,7 +178,8 @@
       "options": [
         "Tage",
         "Tager",
-        "Tag"
+        "Tag",
+        "Taget"
       ],
       "correct_index": 2,
       "explanation": "Take the -e away."
@@ -177,7 +189,8 @@
       "options": [
         "Se",
         "Ser",
-        "Set"
+        "Set",
+        "Så"
       ],
       "correct_index": 0,
       "explanation": "\"Se\" is short and keeps its -e."
@@ -187,7 +200,8 @@
       "options": [
         "gerne",
         "lige",
-        "meget"
+        "meget",
+        "langt"
       ],
       "correct_index": 1,
       "explanation": "\"Lige\" makes it friendly."
@@ -197,7 +211,8 @@
       "options": [
         "åbn",
         "åbner",
-        "åbne"
+        "åbne",
+        "åbnet"
       ],
       "correct_index": 2,
       "explanation": "After \"vil\" comes the dictionary form without \"at\"."
@@ -207,7 +222,8 @@
       "options": [
         "Løb ikke!",
         "Ikke løb!",
-        "Gør ikke løbe!"
+        "Gør ikke løbe!",
+        "Løber ikke!"
       ],
       "correct_index": 0,
       "explanation": "\"Ikke\" comes after the verb."
@@ -217,7 +233,8 @@
       "options": [
         "Ikke glem det!",
         "Glem det ikke!",
-        "Glemme det ikke!"
+        "Glemme det ikke!",
+        "Glemmer det ikke!"
       ],
       "correct_index": 1,
       "explanation": "A short \"det\" goes before \"ikke\"."
@@ -227,7 +244,8 @@
       "options": [
         "Hjælpe mig!",
         "Hjælper mig!",
-        "Hjælp mig!"
+        "Hjælp mig!",
+        "Hjulpet mig!"
       ],
       "correct_index": 2,
       "explanation": "Take the -e away."
@@ -237,7 +255,8 @@
       "options": [
         "Hav en god tur!",
         "Have en god tur!",
-        "Har en god tur!"
+        "Har en god tur!",
+        "Haft en god tur!"
       ],
       "correct_index": 0,
       "explanation": "Take the -e away."
@@ -247,7 +266,8 @@
       "options": [
         "Spise din mad!",
         "Spis din mad!",
-        "Spiser din mad!"
+        "Spiser din mad!",
+        "Spist din mad!"
       ],
       "correct_index": 1,
       "explanation": "Take the -e away."

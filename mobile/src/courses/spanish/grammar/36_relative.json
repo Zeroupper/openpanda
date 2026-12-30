@@ -69,7 +69,8 @@
       "options": [
         "que",
         "lo que",
-        "quien"
+        "quien",
+        "donde"
       ],
       "correct_index": 0,
       "explanation": "Right after the noun it is \"que\", for people as well."
@@ -79,7 +80,8 @@
       "options": [
         "donde",
         "quien",
-        "que"
+        "que",
+        "lo que"
       ],
       "correct_index": 2,
       "explanation": "For things it is \"que\", and it can't be left out."
@@ -89,7 +91,8 @@
       "options": [
         "donde",
         "lo que",
-        "quien"
+        "quien",
+        "cual"
       ],
       "correct_index": 2,
       "explanation": "After a small word a person is \"quien\"."
@@ -99,7 +102,8 @@
       "options": [
         "donde",
         "quien",
-        "que"
+        "que",
+        "lo que"
       ],
       "correct_index": 0,
       "explanation": "The place where something happens: donde."
@@ -109,7 +113,8 @@
       "options": [
         "que",
         "lo que",
-        "quien"
+        "quien",
+        "donde"
       ],
       "correct_index": 1,
       "explanation": "\"What\" in the middle of a sentence is \"lo que\"."
@@ -119,7 +124,8 @@
       "options": [
         "la que",
         "lo que",
-        "quien"
+        "quien",
+        "el que"
       ],
       "correct_index": 0,
       "explanation": "\"Casa\" is feminine: en la que."
@@ -129,7 +135,8 @@
       "options": [
         "El que",
         "Lo que",
-        "Que"
+        "Que",
+        "Quien"
       ],
       "correct_index": 1,
       "explanation": "\"What\" without a noun is \"lo que\"."
@@ -139,7 +146,8 @@
       "options": [
         "la película que vi",
         "la película quien vi",
-        "la película vi"
+        "la película vi",
+        "la película donde vi"
       ],
       "correct_index": 0,
       "explanation": "English can leave it out, Spanish can't."
@@ -149,7 +157,8 @@
       "options": [
         "hablar",
         "hable",
-        "habla"
+        "habla",
+        "hablando"
       ],
       "correct_index": 1,
       "explanation": "You are looking for somebody unknown: subjunctive."
@@ -159,7 +168,8 @@
       "options": [
         "habla",
         "hablar",
-        "hable"
+        "hable",
+        "hablado"
       ],
       "correct_index": 0,
       "explanation": "She exists, so the normal form."
@@ -169,7 +179,8 @@
       "options": [
         "lo que",
         "quien",
-        "donde"
+        "donde",
+        "cual"
       ],
       "correct_index": 1,
       "explanation": "After a small word a person is \"quien\"."
@@ -179,7 +190,8 @@
       "options": [
         "saber",
         "sabe",
-        "sepa"
+        "sepa",
+        "sabrá"
       ],
       "correct_index": 2,
       "explanation": "Nobody like that exists: subjunctive."
@@ -189,7 +201,8 @@
       "options": [
         "quien",
         "donde",
-        "que"
+        "que",
+        "lo que"
       ],
       "correct_index": 1,
       "explanation": "The place where something happens: donde."
@@ -199,7 +212,8 @@
       "options": [
         "que",
         "lo que",
-        "el que"
+        "el que",
+        "quien"
       ],
       "correct_index": 1,
       "explanation": "\"What\" in the middle of a sentence is \"lo que\"."
@@ -209,7 +223,8 @@
       "options": [
         "quien",
         "que",
-        "donde"
+        "donde",
+        "lo que"
       ],
       "correct_index": 1,
       "explanation": "For things you say \"que\"."
@@ -219,7 +234,8 @@
       "options": [
         "cual",
         "que el",
-        "quien"
+        "quien",
+        "donde"
       ],
       "correct_index": 2,
       "explanation": "A person after a small word is \"quien\"."
@@ -229,7 +245,8 @@
       "options": [
         "donde",
         "cuando",
-        "que"
+        "que",
+        "quien"
       ],
       "correct_index": 0,
       "explanation": "The place is \"donde\"."
@@ -239,7 +256,8 @@
       "options": [
         "lo que",
         "que lo",
-        "el que"
+        "el que",
+        "que"
       ],
       "correct_index": 0,
       "explanation": "That which is \"lo que\"."
@@ -249,7 +267,8 @@
       "options": [
         "que",
         "los",
-        "quienes"
+        "quienes",
+        "donde"
       ],
       "correct_index": 0,
       "explanation": "\"Que\" stays the same for several."
@@ -259,7 +278,8 @@
       "options": [
         "hablar",
         "hablan",
-        "hable"
+        "hable",
+        "hablando"
       ],
       "correct_index": 2,
       "explanation": "Someone you don't know yet: the subjunctive."

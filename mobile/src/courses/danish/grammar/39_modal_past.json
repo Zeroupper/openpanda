@@ -49,7 +49,8 @@
       "options": [
         "vil",
         "skal",
-        "skulle"
+        "skulle",
+        "har"
       ],
       "correct_index": 2,
       "explanation": "\"Should have\" is the past form \"skulle\"."
@@ -59,7 +60,8 @@
       "options": [
         "sige",
         "sagde",
-        "sagt"
+        "sagt",
+        "siger"
       ],
       "correct_index": 2,
       "explanation": "After \"have\" comes the same form as after \"har\"."
@@ -69,7 +71,8 @@
       "options": [
         "have",
         "havde",
-        "har"
+        "har",
+        "haft"
       ],
       "correct_index": 0,
       "explanation": "After a helper comes the plain \"have\"."
@@ -79,7 +82,8 @@
       "options": [
         "tog",
         "taget",
-        "tage"
+        "tage",
+        "tager"
       ],
       "correct_index": 1,
       "explanation": "After \"have\" comes the same form as after \"har\"."
@@ -87,9 +91,10 @@
     {
       "prompt": "Hun burde ___ gået til lægen.",
       "options": [
-        "have",
+        "havde",
         "være",
-        "blive"
+        "blive",
+        "har"
       ],
       "correct_index": 1,
       "explanation": "\"Gå\" somewhere takes \"være\": er gået, være gået."
@@ -99,7 +104,8 @@
       "options": [
         "er",
         "have",
-        "være"
+        "være",
+        "blive"
       ],
       "correct_index": 2,
       "explanation": "The train is gone: er kørt, so \"være\". After \"må\" comes the plain verb."
@@ -109,7 +115,8 @@
       "options": [
         "hjalp",
         "hjulpet",
-        "hjælpe"
+        "hjælpe",
+        "hjælper"
       ],
       "correct_index": 1,
       "explanation": "After \"have\" comes \"hjulpet\"."
@@ -119,7 +126,8 @@
       "options": [
         "bør",
         "vil",
-        "må"
+        "må",
+        "har"
       ],
       "correct_index": 2,
       "explanation": "A conclusion takes \"må\"."
@@ -129,7 +137,8 @@
       "options": [
         "kan",
         "bør",
-        "skal"
+        "skal",
+        "vil"
       ],
       "correct_index": 0,
       "explanation": "Impossible is \"kan ikke have\"."
@@ -139,7 +148,8 @@
       "options": [
         "behøvede",
         "kunne",
-        "skulle"
+        "skulle",
+        "burde"
       ],
       "correct_index": 0,
       "explanation": "Only \"behøve\" is followed by \"at\". The other two never are."
@@ -149,7 +159,8 @@
       "options": [
         "Jeg burde have vidst det",
         "Jeg burde vide det",
-        "Jeg burde har vidst det"
+        "Jeg burde har vidst det",
+        "Jeg skal have vidst det"
       ],
       "correct_index": 0,
       "explanation": "The plain \"have\" after \"burde\". Without \"have\" it is \"I ought to know\"."
@@ -159,7 +170,8 @@
       "options": [
         "Du kunne have ringet",
         "Du har kunnet ringe",
-        "Du kunne har ringet"
+        "Du kunne har ringet",
+        "Du kunne ringet"
       ],
       "correct_index": 0,
       "explanation": "The plain \"have\" after \"kunne\"."
@@ -169,7 +181,8 @@
       "options": [
         "gjorde",
         "gjort",
-        "gøre"
+        "gøre",
+        "gør"
       ],
       "correct_index": 1,
       "explanation": "After \"have\" comes \"gjort\"."
@@ -179,7 +192,8 @@
       "options": [
         "være",
         "er",
-        "have"
+        "have",
+        "blive"
       ],
       "correct_index": 0,
       "explanation": "\"Komme\" takes \"være\", and after \"skulle\" comes the plain form."
@@ -189,7 +203,8 @@
       "options": [
         "havde",
         "vil",
-        "ville"
+        "ville",
+        "have"
       ],
       "correct_index": 2,
       "explanation": "\"Would\" is \"ville\"."
@@ -199,7 +214,8 @@
       "options": [
         "haft",
         "har",
-        "have"
+        "have",
+        "havde"
       ],
       "correct_index": 2,
       "explanation": "After a helper comes the plain \"have\"."
@@ -209,7 +225,8 @@
       "options": [
         "gik",
         "gået",
-        "gå"
+        "gå",
+        "går"
       ],
       "correct_index": 1,
       "explanation": "After \"være\" comes \"gået\"."
@@ -219,7 +236,8 @@
       "options": [
         "bør",
         "må",
-        "vil"
+        "vil",
+        "har"
       ],
       "correct_index": 1,
       "explanation": "A conclusion takes \"må\"."
@@ -229,7 +247,8 @@
       "options": [
         "drukket",
         "drikke",
-        "drak"
+        "drak",
+        "drikker"
       ],
       "correct_index": 0,
       "explanation": "After \"have\" comes \"drukket\"."
@@ -239,7 +258,8 @@
       "options": [
         "komme",
         "kom",
-        "kommet"
+        "kommet",
+        "kommer"
       ],
       "correct_index": 2,
       "explanation": "After \"være\" comes \"kommet\"."

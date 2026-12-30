@@ -81,9 +81,10 @@
     {
       "prompt": "Penso che Marco ___ a casa. (essere)",
       "options": [
-        "sarebbe stato",
+        "essendo",
         "sia",
-        "è"
+        "è",
+        "essere"
       ],
       "correct_index": 1,
       "explanation": "After \"penso che\": sia."
@@ -93,7 +94,8 @@
       "options": [
         "sia",
         "è",
-        "fosse"
+        "fosse",
+        "essere"
       ],
       "correct_index": 1,
       "explanation": "You know it, so no subjunctive: è."
@@ -103,7 +105,8 @@
       "options": [
         "hanno",
         "abbiano",
-        "avere"
+        "avere",
+        "avevano"
       ],
       "correct_index": 1,
       "explanation": "After \"credo che\": abbiano."
@@ -113,7 +116,8 @@
       "options": [
         "abbia",
         "avere",
-        "ha"
+        "ha",
+        "avesse"
       ],
       "correct_index": 2,
       "explanation": "After \"secondo me\" nothing changes: ha."
@@ -123,7 +127,8 @@
       "options": [
         "sarai",
         "sei",
-        "sia"
+        "sia",
+        "essere"
       ],
       "correct_index": 2,
       "explanation": "A feeling takes the subjunctive: sia."
@@ -133,7 +138,8 @@
       "options": [
         "siete",
         "siate",
-        "eravate"
+        "eravate",
+        "essere"
       ],
       "correct_index": 1,
       "explanation": "After \"è importante che\": siate."
@@ -143,7 +149,8 @@
       "options": [
         "sia",
         "è",
-        "essere"
+        "essere",
+        "era"
       ],
       "correct_index": 0,
       "explanation": "After \"mi sembra che\": sia."
@@ -153,7 +160,8 @@
       "options": [
         "sia",
         "è",
-        "fosse"
+        "fosse",
+        "essere"
       ],
       "correct_index": 1,
       "explanation": "After \"è vero che\" it is a fact: è."
@@ -163,7 +171,8 @@
       "options": [
         "nevica",
         "nevicare",
-        "nevichi"
+        "nevichi",
+        "nevicherà"
       ],
       "correct_index": 2,
       "explanation": "After \"è possibile che\": nevichi."
@@ -173,7 +182,8 @@
       "options": [
         "di",
         "a",
-        "che"
+        "che",
+        "da"
       ],
       "correct_index": 0,
       "explanation": "The same person thinks and stays: penso di restare."
@@ -183,7 +193,8 @@
       "options": [
         "dire",
         "dice",
-        "dica"
+        "dica",
+        "detto"
       ],
       "correct_index": 2,
       "explanation": "A doubt takes the subjunctive: dica."
@@ -193,7 +204,8 @@
       "options": [
         "è",
         "sia",
-        "era"
+        "era",
+        "essere"
       ],
       "correct_index": 1,
       "explanation": "A fear takes the subjunctive: sia."
@@ -203,7 +215,8 @@
       "options": [
         "venire",
         "venisse",
-        "verrà"
+        "verrà",
+        "venga"
       ],
       "correct_index": 2,
       "explanation": "When you are sure there is no subjunctive: verrà."
@@ -213,7 +226,8 @@
       "options": [
         "stavi",
         "stia",
-        "stai"
+        "stai",
+        "stare"
       ],
       "correct_index": 1,
       "explanation": "A feeling takes the subjunctive: stia."
@@ -223,7 +237,8 @@
       "options": [
         "andremo",
         "andavamo",
-        "andiamo"
+        "andiamo",
+        "andare"
       ],
       "correct_index": 2,
       "explanation": "After \"è meglio che\", with \"noi\": andiamo."
@@ -233,7 +248,8 @@
       "options": [
         "chiamare",
         "chiama",
-        "chiami"
+        "chiami",
+        "chiamerai"
       ],
       "correct_index": 2,
       "explanation": "After \"bisogna che\": chiami."
@@ -243,7 +259,8 @@
       "options": [
         "avere",
         "averai",
-        "avuto"
+        "avuto",
+        "abbia"
       ],
       "correct_index": 0,
       "explanation": "Without \"che\" comes the infinitive: avere."
@@ -253,7 +270,8 @@
       "options": [
         "sia",
         "è",
-        "abbia"
+        "abbia",
+        "essere"
       ],
       "correct_index": 0,
       "explanation": "Something finished takes \"sia\" and the participle: sia partito."
@@ -263,7 +281,8 @@
       "options": [
         "abbiano",
         "avevano",
-        "hanno"
+        "hanno",
+        "avere"
       ],
       "correct_index": 0,
       "explanation": "Something finished takes \"abbiano\" and the participle: abbiano capito."
@@ -273,7 +292,8 @@
       "options": [
         "risponda",
         "risponde",
-        "rispondeva"
+        "rispondeva",
+        "rispondere"
       ],
       "correct_index": 0,
       "explanation": "After \"è strano che\": risponda."
@@ -283,7 +303,8 @@
       "options": [
         "sii",
         "sia",
-        "sei"
+        "sei",
+        "essere"
       ],
       "correct_index": 2,
       "explanation": "You see it, so it is a fact: sei."

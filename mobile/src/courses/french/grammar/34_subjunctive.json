@@ -65,7 +65,8 @@
       "options": [
         "viennes",
         "viendras",
-        "viens"
+        "viens",
+        "venir"
       ],
       "correct_index": 0,
       "explanation": "After \"je veux que\": viennes."
@@ -75,7 +76,8 @@
       "options": [
         "pars",
         "partirai",
-        "parte"
+        "parte",
+        "partir"
       ],
       "correct_index": 2,
       "explanation": "After \"il faut que\": parte."
@@ -85,7 +87,8 @@
       "options": [
         "es",
         "seras",
-        "sois"
+        "sois",
+        "être"
       ],
       "correct_index": 2,
       "explanation": "After \"il faut que\": sois."
@@ -95,7 +98,8 @@
       "options": [
         "soyons",
         "sommes",
-        "serons"
+        "serons",
+        "être"
       ],
       "correct_index": 0,
       "explanation": "After \"elle veut que\": soyons."
@@ -105,7 +109,8 @@
       "options": [
         "avez",
         "aurez",
-        "ayez"
+        "ayez",
+        "avoir"
       ],
       "correct_index": 2,
       "explanation": "After \"je voudrais que\": ayez."
@@ -115,7 +120,8 @@
       "options": [
         "irai",
         "aille",
-        "vais"
+        "vais",
+        "aller"
       ],
       "correct_index": 1,
       "explanation": "Aller: que j'aille."
@@ -125,7 +131,8 @@
       "options": [
         "fera",
         "fait",
-        "fasse"
+        "fasse",
+        "faire"
       ],
       "correct_index": 2,
       "explanation": "Faire: qu'il fasse."
@@ -135,7 +142,8 @@
       "options": [
         "ferme",
         "fermes",
-        "fermer"
+        "fermer",
+        "fermerai"
       ],
       "correct_index": 0,
       "explanation": "The form of \"je\" is \"ferme\"."
@@ -145,7 +153,8 @@
       "options": [
         "lirez",
         "lisiez",
-        "lisez"
+        "lisez",
+        "lire"
       ],
       "correct_index": 1,
       "explanation": "With \"vous\": lisiez."
@@ -155,7 +164,8 @@
       "options": [
         "diras",
         "dises",
-        "dis"
+        "dis",
+        "dire"
       ],
       "correct_index": 1,
       "explanation": "After \"je préfère que\": dises."
@@ -165,7 +175,8 @@
       "options": [
         "que je parte",
         "partir",
-        "pars"
+        "pars",
+        "partirai"
       ],
       "correct_index": 1,
       "explanation": "The same person wants and leaves, so the infinitive."
@@ -175,7 +186,8 @@
       "options": [
         "vas",
         "ailles",
-        "aller"
+        "aller",
+        "allez"
       ],
       "correct_index": 0,
       "explanation": "After \"espérer\" there is no subjunctive: vas."
@@ -185,7 +197,8 @@
       "options": [
         "devienne",
         "deviens",
-        "deviendrai"
+        "deviendrai",
+        "devenir"
       ],
       "correct_index": 0,
       "explanation": "After \"veulent que\": devienne."
@@ -195,7 +208,8 @@
       "options": [
         "finirons",
         "finissons",
-        "finissions"
+        "finissions",
+        "finir"
       ],
       "correct_index": 2,
       "explanation": "With \"nous\": finissions."
@@ -205,7 +219,8 @@
       "options": [
         "pourras",
         "puisses",
-        "peux"
+        "peux",
+        "pouvoir"
       ],
       "correct_index": 1,
       "explanation": "Pouvoir: que tu puisses."
@@ -215,7 +230,8 @@
       "options": [
         "sache",
         "saura",
-        "sait"
+        "sait",
+        "savoir"
       ],
       "correct_index": 0,
       "explanation": "Savoir: que tout le monde sache."
@@ -225,7 +241,8 @@
       "options": [
         "fasse",
         "faire",
-        "fais"
+        "fais",
+        "fait"
       ],
       "correct_index": 1,
       "explanation": "Without \"que\" comes the infinitive: faire."
@@ -235,7 +252,8 @@
       "options": [
         "prends",
         "prenne",
-        "prendrai"
+        "prendrai",
+        "prendre"
       ],
       "correct_index": 1,
       "explanation": "After \"veut que\": prenne."
@@ -245,7 +263,8 @@
       "options": [
         "arrivera",
         "arrivait",
-        "arrive"
+        "arrive",
+        "arriver"
       ],
       "correct_index": 2,
       "explanation": "After \"j'attends que\" comes the subjunctive, which here looks like the present."
@@ -255,7 +274,8 @@
       "options": [
         "sortent",
         "sortiront",
-        "sorte"
+        "sorte",
+        "sortir"
       ],
       "correct_index": 0,
       "explanation": "With \"ils\": sortent."

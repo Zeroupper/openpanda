@@ -43,7 +43,8 @@
       "options": [
         "vivir",
         "vive",
-        "vivo"
+        "vivo",
+        "vives"
       ],
       "correct_index": 2,
       "explanation": "\"Yo\" ends in -o: vivo."
@@ -53,7 +54,8 @@
       "options": [
         "bebas",
         "bebes",
-        "bebe"
+        "bebe",
+        "bebo"
       ],
       "correct_index": 1,
       "explanation": "-er verbs end in -es with \"tú\": bebes."
@@ -63,7 +65,8 @@
       "options": [
         "lees",
         "lea",
-        "lee"
+        "lee",
+        "leo"
       ],
       "correct_index": 2,
       "explanation": "-er verbs end in -e with \"ella\": lee."
@@ -73,7 +76,8 @@
       "options": [
         "comemos",
         "come",
-        "comen"
+        "comen",
+        "como"
       ],
       "correct_index": 0,
       "explanation": "An -er verb ends in -emos with \"nosotros\"."
@@ -83,7 +87,8 @@
       "options": [
         "viven",
         "vivimos",
-        "vivemos"
+        "vivemos",
+        "vivo"
       ],
       "correct_index": 1,
       "explanation": "An -ir verb ends in -imos with \"nosotros\"."
@@ -93,7 +98,8 @@
       "options": [
         "aprende",
         "aprenden",
-        "aprendan"
+        "aprendan",
+        "aprendo"
       ],
       "correct_index": 1,
       "explanation": "\"Ellos\" ends in -en: aprenden."
@@ -103,7 +109,8 @@
       "options": [
         "escriben",
         "escribe",
-        "escribes"
+        "escribes",
+        "escribo"
       ],
       "correct_index": 1,
       "explanation": "\"Usted\" takes the ending of he and she: escribe."
@@ -113,7 +120,8 @@
       "options": [
         "abre",
         "abras",
-        "abres"
+        "abres",
+        "abro"
       ],
       "correct_index": 2,
       "explanation": "-ir verbs end in -es with \"tú\": abres."
@@ -123,7 +131,8 @@
       "options": [
         "bebemos",
         "bebe",
-        "beben"
+        "beben",
+        "bebo"
       ],
       "correct_index": 2,
       "explanation": "The children are \"they\": beben."
@@ -133,7 +142,8 @@
       "options": [
         "comprende",
         "comprendo",
-        "comprender"
+        "comprender",
+        "comprendes"
       ],
       "correct_index": 1,
       "explanation": "\"Yo\" ends in -o: comprendo."
@@ -143,7 +153,8 @@
       "options": [
         "abres",
         "abre",
-        "abren"
+        "abren",
+        "abro"
       ],
       "correct_index": 1,
       "explanation": "The shop is \"it\": abre."
@@ -153,7 +164,8 @@
       "options": [
         "corren",
         "corremos",
-        "corre"
+        "corre",
+        "corro"
       ],
       "correct_index": 1,
       "explanation": "My brother and I are \"we\", and an -er verb ends in -emos."
@@ -163,7 +175,8 @@
       "options": [
         "venden",
         "vendes",
-        "vende"
+        "vende",
+        "vendo"
       ],
       "correct_index": 0,
       "explanation": "\"Ustedes\" ends in -en: venden."
@@ -173,7 +186,8 @@
       "options": [
         "reciben",
         "recibe",
-        "recibes"
+        "recibes",
+        "recibo"
       ],
       "correct_index": 1,
       "explanation": "Ana is she: recibe."
@@ -183,7 +197,8 @@
       "options": [
         "bebes",
         "bebe",
-        "bebo"
+        "bebo",
+        "beben"
       ],
       "correct_index": 2,
       "explanation": "\"Yo\" takes -o."
@@ -193,7 +208,8 @@
       "options": [
         "vive",
         "vivimos",
-        "viven"
+        "viven",
+        "vivo"
       ],
       "correct_index": 2,
       "explanation": "They takes -en."
@@ -203,7 +219,8 @@
       "options": [
         "lee",
         "lees",
-        "leen"
+        "leen",
+        "leo"
       ],
       "correct_index": 1,
       "explanation": "\"Tú\" takes -es."
@@ -213,7 +230,8 @@
       "options": [
         "escribimos",
         "escriben",
-        "escribemos"
+        "escribemos",
+        "escribe"
       ],
       "correct_index": 0,
       "explanation": "We takes -imos with -ir verbs."
@@ -223,7 +241,8 @@
       "options": [
         "comen",
         "comes",
-        "come"
+        "come",
+        "como"
       ],
       "correct_index": 2,
       "explanation": "\"Usted\" takes the same form as \"él\": -e."
@@ -233,7 +252,8 @@
       "options": [
         "parto",
         "parte",
-        "partimos"
+        "partimos",
+        "partes"
       ],
       "correct_index": 1,
       "explanation": "She takes -e."

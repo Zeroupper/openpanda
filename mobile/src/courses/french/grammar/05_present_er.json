@@ -68,7 +68,8 @@
       "options": [
         "parle",
         "parles",
-        "parlent"
+        "parlent",
+        "parlez"
       ],
       "correct_index": 0,
       "explanation": "Je takes -e: parle."
@@ -78,7 +79,8 @@
       "options": [
         "chante",
         "chantes",
-        "chantent"
+        "chantent",
+        "chantez"
       ],
       "correct_index": 1,
       "explanation": "Tu takes -es: chantes."
@@ -88,7 +90,8 @@
       "options": [
         "travaillent",
         "travailles",
-        "travaille"
+        "travaille",
+        "travaillez"
       ],
       "correct_index": 2,
       "explanation": "Elle takes -e: travaille."
@@ -98,7 +101,8 @@
       "options": [
         "habitons",
         "habitez",
-        "habitent"
+        "habitent",
+        "habite"
       ],
       "correct_index": 0,
       "explanation": "Nous takes -ons: habitons."
@@ -108,7 +112,8 @@
       "options": [
         "regardons",
         "regardent",
-        "regardez"
+        "regardez",
+        "regardes"
       ],
       "correct_index": 2,
       "explanation": "Vous takes -ez: regardez."
@@ -118,7 +123,8 @@
       "options": [
         "jouent",
         "joue",
-        "jouons"
+        "jouons",
+        "jouez"
       ],
       "correct_index": 0,
       "explanation": "They take -ent: jouent."
@@ -128,7 +134,8 @@
       "options": [
         "mangons",
         "mangeons",
-        "mangez"
+        "mangez",
+        "mangent"
       ],
       "correct_index": 1,
       "explanation": "The e stays to keep the soft sound: mangeons."
@@ -138,7 +145,8 @@
       "options": [
         "commencez",
         "commençons",
-        "commencons"
+        "commencons",
+        "commencent"
       ],
       "correct_index": 1,
       "explanation": "The ç keeps the soft sound: commençons."
@@ -148,7 +156,8 @@
       "options": [
         "achete",
         "achètes",
-        "achète"
+        "achète",
+        "achetez"
       ],
       "correct_index": 2,
       "explanation": "It gets an accent where the ending is silent: j'achète."
@@ -158,7 +167,8 @@
       "options": [
         "J'",
         "Tu",
-        "Je"
+        "Je",
+        "Vous"
       ],
       "correct_index": 0,
       "explanation": "Before a vowel or a silent h \"je\" becomes \"j'\"."
@@ -168,7 +178,8 @@
       "options": [
         "écoute",
         "écoutent",
-        "écoutez"
+        "écoutez",
+        "écoutons"
       ],
       "correct_index": 1,
       "explanation": "They take -ent: écoutent."
@@ -178,7 +189,8 @@
       "options": [
         "joue",
         "jouent",
-        "jouons"
+        "jouons",
+        "joues"
       ],
       "correct_index": 0,
       "explanation": "\"On\" has the verb of \"he\": on joue."
@@ -188,7 +200,8 @@
       "options": [
         "parles",
         "parlez",
-        "parlent"
+        "parlent",
+        "parlons"
       ],
       "correct_index": 1,
       "explanation": "Vous takes -ez: parlez."
@@ -198,7 +211,8 @@
       "options": [
         "nettoies",
         "nettoye",
-        "nettoie"
+        "nettoie",
+        "nettoyez"
       ],
       "correct_index": 2,
       "explanation": "The y becomes i where the ending is silent: nettoie."
@@ -208,7 +222,8 @@
       "options": [
         "cherches",
         "cherchez",
-        "cherche"
+        "cherche",
+        "cherchent"
       ],
       "correct_index": 0,
       "explanation": "Tu takes -es: cherches."
@@ -218,7 +233,8 @@
       "options": [
         "étudions",
         "étudiez",
-        "étudient"
+        "étudient",
+        "étudie"
       ],
       "correct_index": 0,
       "explanation": "Nous takes -ons: étudions."
@@ -228,7 +244,8 @@
       "options": [
         "mange",
         "mangent",
-        "mangeons"
+        "mangeons",
+        "mangez"
       ],
       "correct_index": 1,
       "explanation": "They take -ent: mangent."
@@ -238,7 +255,8 @@
       "options": [
         "retrouvent",
         "retrouves",
-        "retrouve"
+        "retrouve",
+        "retrouvez"
       ],
       "correct_index": 2,
       "explanation": "Je takes -e: retrouve."
@@ -248,7 +266,8 @@
       "options": [
         "commence",
         "commencent",
-        "commences"
+        "commences",
+        "commencez"
       ],
       "correct_index": 0,
       "explanation": "One film: commence."
@@ -258,7 +277,8 @@
       "options": [
         "achètons",
         "achetez",
-        "achetons"
+        "achetons",
+        "achètent"
       ],
       "correct_index": 2,
       "explanation": "\"Nous\" has no accent: achetons."

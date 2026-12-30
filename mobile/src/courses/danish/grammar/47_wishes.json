@@ -49,7 +49,8 @@
       "options": [
         "har",
         "havde",
-        "have"
+        "have",
+        "haft"
       ],
       "correct_index": 1,
       "explanation": "A wish about now takes the past."
@@ -59,7 +60,8 @@
       "options": [
         "være",
         "er",
-        "var"
+        "var",
+        "været"
       ],
       "correct_index": 2,
       "explanation": "A wish about now takes the past."
@@ -69,7 +71,8 @@
       "options": [
         "ville",
         "har",
-        "havde"
+        "havde",
+        "er"
       ],
       "correct_index": 2,
       "explanation": "Too late: \"havde\" plus the verb."
@@ -79,7 +82,8 @@
       "options": [
         "kan",
         "kunne",
-        "kunnet"
+        "kunnet",
+        "vil kunne"
       ],
       "correct_index": 1,
       "explanation": "A wish about now takes the past."
@@ -89,7 +93,8 @@
       "options": [
         "har",
         "havde",
-        "ville"
+        "ville",
+        "have"
       ],
       "correct_index": 1,
       "explanation": "Too late: \"havde\" plus the verb."
@@ -99,7 +104,8 @@
       "options": [
         "ville vide",
         "vide",
-        "vidste"
+        "vidste",
+        "vidst"
       ],
       "correct_index": 2,
       "explanation": "Not true: the past, \"vidste\"."
@@ -109,7 +115,8 @@
       "options": [
         "fordi",
         "hvis",
-        "medmindre"
+        "medmindre",
+        "ellers"
       ],
       "correct_index": 2,
       "explanation": "\"Medmindre\" is unless."
@@ -119,7 +126,8 @@
       "options": [
         "som om",
         "medmindre",
-        "så længe"
+        "så længe",
+        "ellers"
       ],
       "correct_index": 2,
       "explanation": "\"Så længe\" is as long as."
@@ -129,7 +137,8 @@
       "options": [
         "medmindre",
         "ellers",
-        "hvis"
+        "hvis",
+        "fordi"
       ],
       "correct_index": 1,
       "explanation": "Or else is \"ellers\", and the verb follows it."
@@ -139,7 +148,8 @@
       "options": [
         "da",
         "fordi",
-        "hvis"
+        "hvis",
+        "ellers"
       ],
       "correct_index": 2,
       "explanation": "What if is \"hvad nu, hvis\"."
@@ -149,7 +159,8 @@
       "options": [
         "græde",
         "har grædt",
-        "grædende"
+        "grædende",
+        "grædt"
       ],
       "correct_index": 1,
       "explanation": "It may well be true, so \"har\" plus the verb."
@@ -159,7 +170,8 @@
       "options": [
         "Skulle",
         "Hvis",
-        "Skal"
+        "Skal",
+        "Skullet"
       ],
       "correct_index": 0,
       "explanation": "\"Skulle du\" is a careful \"if you\". \"Hvis\" would need \"får\"."
@@ -169,7 +181,8 @@
       "options": [
         "har",
         "havde",
-        "ville"
+        "ville",
+        "er"
       ],
       "correct_index": 1,
       "explanation": "Too late: \"havde\" plus the verb."
@@ -179,7 +192,8 @@
       "options": [
         "er",
         "ville være",
-        "var"
+        "var",
+        "være"
       ],
       "correct_index": 2,
       "explanation": "Imagined: \"if I were you\" is \"hvis jeg var dig\"."
@@ -189,7 +203,8 @@
       "options": [
         "Jeg ville ønske, at jeg er rig",
         "Jeg ønsker, at jeg er rig",
-        "Jeg ville ønske, at jeg var rig"
+        "Jeg ville ønske, at jeg var rig",
+        "Jeg vil ønske, at jeg være rig"
       ],
       "correct_index": 2,
       "explanation": "\"Ville ønske\", and the past for what is not true."
@@ -199,7 +214,8 @@
       "options": [
         "Bare han ville komme",
         "Kun hvis han kommer",
-        "Bare han vil kom"
+        "Bare han vil kom",
+        "Bare han at komme"
       ],
       "correct_index": 0,
       "explanation": "\"Bare\" starts the wish. \"Kun hvis\" is only if."
@@ -209,7 +225,8 @@
       "options": [
         "ville",
         "havde",
-        "vil"
+        "vil",
+        "har"
       ],
       "correct_index": 0,
       "explanation": "Imagined and too late: \"ville have\"."
@@ -219,7 +236,8 @@
       "options": [
         "når",
         "om",
-        "da"
+        "da",
+        "ellers"
       ],
       "correct_index": 0,
       "explanation": "It is still to come, so \"når\". \"Da\" is for the past."
@@ -229,7 +247,8 @@
       "options": [
         "medmindre",
         "selv om",
-        "ellers"
+        "ellers",
+        "som om"
       ],
       "correct_index": 1,
       "explanation": "\"Selv om\" is even if."
@@ -239,7 +258,8 @@
       "options": [
         "af",
         "for",
-        "om"
+        "om",
+        "på"
       ],
       "correct_index": 0,
       "explanation": "In case is \"i tilfælde af, at\"."
@@ -249,7 +269,8 @@
       "options": [
         "er",
         "var",
-        "ville være"
+        "ville være",
+        "være"
       ],
       "correct_index": 1,
       "explanation": "Imagined: the past after \"hvis\"."

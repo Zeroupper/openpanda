@@ -47,7 +47,8 @@
       "options": [
         "cannot",
         "can to",
-        "cant"
+        "cant",
+        "cannot to"
       ],
       "correct_index": 0,
       "explanation": "A 'cannot' a helyes forma; a módbeli segédige után nincs 'to'."
@@ -57,7 +58,8 @@
       "options": [
         "passes",
         "will pass",
-        "passing"
+        "passing",
+        "passed"
       ],
       "correct_index": 1,
       "explanation": "First conditional: 'will' + alapige a főmondatban."
@@ -67,7 +69,8 @@
       "options": [
         "can",
         "cans",
-        "to can"
+        "to can",
+        "can to"
       ],
       "correct_index": 0,
       "explanation": "Módbeli segédige után alapalak, nem kaphat -s-t."
@@ -77,7 +80,8 @@
       "options": [
         "will cancel",
         "cancels",
-        "cancelled"
+        "cancelled",
+        "cancelling"
       ],
       "correct_index": 0,
       "explanation": "First conditional: főmondatban 'will' + alapige."
@@ -87,7 +91,8 @@
       "options": [
         "should",
         "should to",
-        "shoulds"
+        "shoulds",
+        "to should"
       ],
       "correct_index": 0,
       "explanation": "'Should' után alapalak 'to' nélkül."
@@ -97,7 +102,8 @@
       "options": [
         "be",
         "been",
-        "will be"
+        "will be",
+        "are"
       ],
       "correct_index": 2,
       "explanation": "First conditional: főmondatban 'will' + alapige."
@@ -107,7 +113,8 @@
       "options": [
         "must",
         "musts",
-        "must to"
+        "must to",
+        "to must"
       ],
       "correct_index": 0,
       "explanation": "'Must' után alapalak, nem kaphat -s-t sem."
@@ -117,7 +124,8 @@
       "options": [
         "saves",
         "will save",
-        "saving"
+        "saving",
+        "save"
       ],
       "correct_index": 0,
       "explanation": "If tagmondatban jelen idő, nem 'will'."
@@ -127,7 +135,8 @@
       "options": [
         "must",
         "must to",
-        "musts"
+        "musts",
+        "to must"
       ],
       "correct_index": 0,
       "explanation": "Módbeli segédige után alapalak 'to' nélkül."
@@ -137,7 +146,8 @@
       "options": [
         "follow",
         "will follow",
-        "follows"
+        "follows",
+        "following"
       ],
       "correct_index": 0,
       "explanation": "If tagmondatban jelen idő használandó."
@@ -147,7 +157,8 @@
       "options": [
         "must not",
         "not must",
-        "musts not"
+        "musts not",
+        "must not to"
       ],
       "correct_index": 0,
       "explanation": "'Must not' tagadás: segédige + not + alapige."
@@ -157,7 +168,8 @@
       "options": [
         "is",
         "will be",
-        "are"
+        "are",
+        "be"
       ],
       "correct_index": 0,
       "explanation": "If tagmondatban jelen idő, harmadik személyhez 'is'."
@@ -167,7 +179,8 @@
       "options": [
         "must",
         "musts",
-        "must to"
+        "must to",
+        "to must"
       ],
       "correct_index": 0,
       "explanation": "'Must' = kell, szükséges; mögötte alapalak."
@@ -177,7 +190,8 @@
       "options": [
         "leave",
         "will leave",
-        "leaves"
+        "leaves",
+        "leaving"
       ],
       "correct_index": 0,
       "explanation": "If tagmondatban jelen idő, nem 'will'."
@@ -187,7 +201,8 @@
       "options": [
         "should",
         "shoulds",
-        "should to"
+        "should to",
+        "to should"
       ],
       "correct_index": 0,
       "explanation": "'Should' után alapalak 'to' nélkül."
@@ -197,7 +212,8 @@
       "options": [
         "were",
         "am",
-        "will be"
+        "will be",
+        "be"
       ],
       "correct_index": 0,
       "explanation": "Second conditional: 'If I were you' (a helyedben), a főmondatban 'would'."
@@ -207,7 +223,8 @@
       "options": [
         "can",
         "cans",
-        "to can"
+        "to can",
+        "can to"
       ],
       "correct_index": 0,
       "explanation": "'Can' után alapalak, harmadik személyhez nincs -s."
@@ -217,7 +234,8 @@
       "options": [
         "do",
         "will do",
-        "does"
+        "does",
+        "doing"
       ],
       "correct_index": 0,
       "explanation": "If tagmondatban jelen idő."
@@ -227,7 +245,8 @@
       "options": [
         "must",
         "musts",
-        "must to"
+        "must to",
+        "to must"
       ],
       "correct_index": 0,
       "explanation": "'Must' = kell; után alapalak."
@@ -237,7 +256,8 @@
       "options": [
         "gets",
         "will get",
-        "getting"
+        "getting",
+        "get"
       ],
       "correct_index": 0,
       "explanation": "If tagmondatban jelen idő."
@@ -247,7 +267,8 @@
       "options": [
         "can to",
         "cans not",
-        "cannot"
+        "cannot",
+        "cannot to"
       ],
       "correct_index": 2,
       "explanation": "'Cannot' tagadás: segédige + not + alapige."
@@ -257,7 +278,8 @@
       "options": [
         "tell",
         "will tell",
-        "tells"
+        "tells",
+        "telling"
       ],
       "correct_index": 0,
       "explanation": "If tagmondatban jelen idő."
@@ -267,7 +289,8 @@
       "options": [
         "must",
         "musts",
-        "should to"
+        "should to",
+        "must to"
       ],
       "correct_index": 0,
       "explanation": "'Must' = kell; után alapalak."
@@ -277,7 +300,8 @@
       "options": [
         "is",
         "will be",
-        "are"
+        "are",
+        "be"
       ],
       "correct_index": 0,
       "explanation": "If tagmondatban jelen idő, 'it' után 'is'."
@@ -287,7 +311,8 @@
       "options": [
         "should",
         "shoulds",
-        "should to"
+        "should to",
+        "to should"
       ],
       "correct_index": 0,
       "explanation": "'Should' = kellene (tanács); után alapalak."
@@ -297,7 +322,8 @@
       "options": [
         "are",
         "will be",
-        "be"
+        "be",
+        "is"
       ],
       "correct_index": 0,
       "explanation": "If tagmondatban jelen idő 'are'."
@@ -307,7 +333,8 @@
       "options": [
         "does not have to",
         "has not to",
-        "must not"
+        "must not",
+        "do not have to"
       ],
       "correct_index": 0,
       "explanation": "'Does not have to' = nem kell; 'must not' = tilos."
@@ -317,7 +344,8 @@
       "options": [
         "leave",
         "will leave",
-        "leaves"
+        "leaves",
+        "leaving"
       ],
       "correct_index": 0,
       "explanation": "If tagmondatban jelen idő."
@@ -327,7 +355,8 @@
       "options": [
         "should",
         "shoulds",
-        "to should"
+        "to should",
+        "should to"
       ],
       "correct_index": 0,
       "explanation": "'Should' után alapalak 'to' nélkül."
@@ -337,7 +366,8 @@
       "options": [
         "drink",
         "will drink",
-        "drinks"
+        "drinks",
+        "drinking"
       ],
       "correct_index": 0,
       "explanation": "If tagmondatban jelen idő."
@@ -347,7 +377,8 @@
       "options": [
         "must",
         "musts",
-        "must to"
+        "must to",
+        "to must"
       ],
       "correct_index": 0,
       "explanation": "'Must not' = tilos; mögötte alapalak."
@@ -357,7 +388,8 @@
       "options": [
         "rains",
         "will rain",
-        "rain"
+        "rain",
+        "raining"
       ],
       "correct_index": 0,
       "explanation": "If tagmondatban jelen idő, harmadik személyhez -s."
@@ -367,7 +399,8 @@
       "options": [
         "must",
         "musts",
-        "can to"
+        "can to",
+        "must to"
       ],
       "correct_index": 0,
       "explanation": "'Must' = kell; után alapalak."
@@ -377,7 +410,8 @@
       "options": [
         "do",
         "will do",
-        "does"
+        "does",
+        "doing"
       ],
       "correct_index": 0,
       "explanation": "If tagmondatban jelen idő."
@@ -387,7 +421,8 @@
       "options": [
         "may",
         "mays",
-        "to may"
+        "to may",
+        "may to"
       ],
       "correct_index": 0,
       "explanation": "'May' = lehetséges/engedély; után alapalak."
@@ -397,7 +432,8 @@
       "options": [
         "loses",
         "will lose",
-        "lose"
+        "lose",
+        "losing"
       ],
       "correct_index": 0,
       "explanation": "If tagmondatban jelen idő."
@@ -407,7 +443,8 @@
       "options": [
         "must not",
         "not must",
-        "musts not"
+        "musts not",
+        "must not to"
       ],
       "correct_index": 0,
       "explanation": "'Must not' = tilos; segédige + not + alapalak."
@@ -417,7 +454,8 @@
       "options": [
         "miss",
         "will miss",
-        "misses"
+        "misses",
+        "missing"
       ],
       "correct_index": 0,
       "explanation": "If tagmondatban jelen idő."
@@ -427,7 +465,8 @@
       "options": [
         "should",
         "shoulds",
-        "should to"
+        "should to",
+        "to should"
       ],
       "correct_index": 0,
       "explanation": "'Should' = kellene; után alapalak."
@@ -437,7 +476,8 @@
       "options": [
         "ask",
         "will ask",
-        "asks"
+        "asks",
+        "asking"
       ],
       "correct_index": 0,
       "explanation": "If tagmondatban jelen idő."
@@ -447,7 +487,8 @@
       "options": [
         "shoulds",
         "should",
-        "should to"
+        "should to",
+        "to should"
       ],
       "correct_index": 1,
       "explanation": "'Should not' tanács; segédige + not + alapige."
@@ -457,7 +498,8 @@
       "options": [
         "does",
         "will do",
-        "do"
+        "do",
+        "doing"
       ],
       "correct_index": 0,
       "explanation": "If tagmondatban jelen idő, harmadik személyhez -s."
@@ -467,7 +509,8 @@
       "options": [
         "must",
         "musts",
-        "to must"
+        "to must",
+        "must to"
       ],
       "correct_index": 0,
       "explanation": "'Must' = kell; után alapalak."
@@ -477,7 +520,8 @@
       "options": [
         "drink",
         "will drink",
-        "drinks"
+        "drinks",
+        "drinking"
       ],
       "correct_index": 0,
       "explanation": "If tagmondatban jelen idő."
@@ -487,7 +531,8 @@
       "options": [
         "can to",
         "cans not",
-        "cannot"
+        "cannot",
+        "cannot to"
       ],
       "correct_index": 2,
       "explanation": "'Cannot' tagadás: segédige + not + alapige."
@@ -497,7 +542,8 @@
       "options": [
         "goes",
         "will go",
-        "going"
+        "going",
+        "go"
       ],
       "correct_index": 0,
       "explanation": "If tagmondatban jelen idő."
@@ -507,7 +553,8 @@
       "options": [
         "should",
         "shoulds",
-        "should to"
+        "should to",
+        "to should"
       ],
       "correct_index": 0,
       "explanation": "'Should' = kellene (tanács); után alapalak."
@@ -517,7 +564,8 @@
       "options": [
         "accept",
         "will accept",
-        "accepts"
+        "accepts",
+        "accepting"
       ],
       "correct_index": 0,
       "explanation": "Az 'if' tagmondatban jelen idő áll, nem will."
@@ -527,7 +575,8 @@
       "options": [
         "can",
         "must not",
-        "may"
+        "may",
+        "must not to"
       ],
       "correct_index": 1,
       "explanation": "A 'must not' azt jelenti, hogy nem szabad; a kontextus szerint ez a helyes választás."
@@ -537,7 +586,8 @@
       "options": [
         "check",
         "will check",
-        "checks"
+        "checks",
+        "checking"
       ],
       "correct_index": 0,
       "explanation": "Az 'if' tagmondatban jelen idő szükséges, nem will + ige."

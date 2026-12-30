@@ -49,7 +49,8 @@
       "options": [
         "spiser vi",
         "vi spiser",
-        "vi spise"
+        "vi spise",
+        "spise vi"
       ],
       "correct_index": 0,
       "explanation": "The verb is second, so \"vi\" goes behind it."
@@ -59,7 +60,8 @@
       "options": [
         "gå jeg",
         "går jeg",
-        "jeg går"
+        "jeg går",
+        "jeg gå"
       ],
       "correct_index": 1,
       "explanation": "After \"nu\" the verb comes first, then \"jeg\"."
@@ -69,7 +71,8 @@
       "options": [
         "hun rejse",
         "hun rejser",
-        "rejser hun"
+        "rejser hun",
+        "rejse hun"
       ],
       "correct_index": 2,
       "explanation": "The verb stays second: rejser hun."
@@ -79,7 +82,8 @@
       "options": [
         "er",
         "ikke",
-        "i dag er"
+        "i dag er",
+        "være"
       ],
       "correct_index": 0,
       "explanation": "The sentence starts with the person, then the verb."
@@ -89,7 +93,8 @@
       "options": [
         "de svømmer",
         "svømmer de",
-        "de svømme"
+        "de svømme",
+        "svømme de"
       ],
       "correct_index": 1,
       "explanation": "After the time comes the verb."
@@ -99,7 +104,8 @@
       "options": [
         "Nu jeg forstår",
         "Jeg nu forstår",
-        "Nu forstår jeg"
+        "Nu forstår jeg",
+        "Nu er jeg forstår"
       ],
       "correct_index": 2,
       "explanation": "The verb must be second."
@@ -109,7 +115,8 @@
       "options": [
         "I dag regner det",
         "I dag er det regner",
-        "I dag det regner"
+        "I dag det regner",
+        "I dag regne det"
       ],
       "correct_index": 0,
       "explanation": "The verb must be second."
@@ -119,7 +126,8 @@
       "options": [
         "jeg bor",
         "bor jeg",
-        "jeg bo"
+        "jeg bo",
+        "bo jeg"
       ],
       "correct_index": 1,
       "explanation": "After \"her\" comes the verb."
@@ -129,7 +137,8 @@
       "options": [
         "drikke han",
         "han drikker",
-        "drikker han"
+        "drikker han",
+        "han drikke"
       ],
       "correct_index": 2,
       "explanation": "After the time comes the verb."
@@ -139,7 +148,8 @@
       "options": [
         "står hun",
         "stå hun",
-        "hun står"
+        "hun står",
+        "hun stå"
       ],
       "correct_index": 0,
       "explanation": "After the time comes the verb."
@@ -149,7 +159,8 @@
       "options": [
         "kører",
         "køre",
-        "de kører"
+        "de kører",
+        "de køre"
       ],
       "correct_index": 0,
       "explanation": "The verb is second, then \"mange\"."
@@ -159,7 +170,8 @@
       "options": [
         "gå han",
         "går han",
-        "han går"
+        "han går",
+        "han gå"
       ],
       "correct_index": 1,
       "explanation": "After \"bagefter\" (afterwards) comes the verb."
@@ -169,7 +181,8 @@
       "options": [
         "vi holder",
         "holder vi",
-        "holde vi"
+        "holde vi",
+        "vi holde"
       ],
       "correct_index": 1,
       "explanation": "After the day comes the verb."
@@ -179,7 +192,8 @@
       "options": [
         "Om aftenen vi ser fjernsyn",
         "Om aftenen ser vi fjernsyn",
-        "Vi om aftenen ser fjernsyn"
+        "Vi om aftenen ser fjernsyn",
+        "Om aftenen se vi fjernsyn"
       ],
       "correct_index": 1,
       "explanation": "The verb must be second."
@@ -189,7 +203,8 @@
       "options": [
         "lave",
         "laver",
-        "vi laver"
+        "vi laver",
+        "vi lave"
       ],
       "correct_index": 1,
       "explanation": "After \"så\" (then) comes the verb."
@@ -199,7 +214,8 @@
       "options": [
         "cykle hun",
         "hun cykler",
-        "cykler hun"
+        "cykler hun",
+        "hun cykle"
       ],
       "correct_index": 2,
       "explanation": "After the time comes the verb."
@@ -209,7 +225,8 @@
       "options": [
         "hun løber",
         "løber hun",
-        "løbe hun"
+        "løbe hun",
+        "hun løbe"
       ],
       "correct_index": 1,
       "explanation": "\"Efter arbejde\" is the first part, so the verb comes next."
@@ -219,7 +236,8 @@
       "options": [
         "laver",
         "at lave",
-        "lave"
+        "lave",
+        "lavet"
       ],
       "correct_index": 0,
       "explanation": "The verb is number two, and in the present."
@@ -229,7 +247,8 @@
       "options": [
         "I morgen er jeg arbejder",
         "I morgen jeg arbejder",
-        "I morgen arbejder jeg"
+        "I morgen arbejder jeg",
+        "I morgen arbejde jeg"
       ],
       "correct_index": 2,
       "explanation": "The verb is number two, right after \"i morgen\"."
@@ -239,7 +258,8 @@
       "options": [
         "kan jeg",
         "jeg ikke kan",
-        "jeg kan"
+        "jeg kan",
+        "jeg ikke kunne"
       ],
       "correct_index": 0,
       "explanation": "\"Desværre\" is the first part, so the verb comes next."

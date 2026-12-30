@@ -49,7 +49,8 @@
       "options": [
         "was having",
         "had",
-        "have"
+        "have",
+        "were having"
       ],
       "correct_index": 0,
       "explanation": "Éppen zajlott, ezért nem hallotta: past continuous."
@@ -59,7 +60,8 @@
       "options": [
         "was knocking",
         "knocked",
-        "knocks"
+        "knocks",
+        "knock"
       ],
       "correct_index": 1,
       "explanation": "A kopogás a rövid esemény, ami félbeszakította a zuhanyzást: past simple."
@@ -69,7 +71,8 @@
       "options": [
         "was taking off",
         "took off",
-        "takes off"
+        "takes off",
+        "taken off"
       ],
       "correct_index": 1,
       "explanation": "Egymás után történt események: mindegyik past simple."
@@ -79,7 +82,8 @@
       "options": [
         "have you been doing",
         "do you do",
-        "were you doing"
+        "were you doing",
+        "are you doing"
       ],
       "correct_index": 2,
       "explanation": "Azt kérdezi, mi zajlott éppen nyolckor: past continuous."
@@ -89,7 +93,8 @@
       "options": [
         "broke",
         "was breaking",
-        "breaks"
+        "breaks",
+        "broken"
       ],
       "correct_index": 0,
       "explanation": "A síelés a háttér, a törés a hirtelen esemény: past simple."
@@ -99,7 +104,8 @@
       "options": [
         "knew",
         "was knowing",
-        "know"
+        "know",
+        "known"
       ],
       "correct_index": 0,
       "explanation": "A 'know' állapotige: nem kap -ing alakot."
@@ -109,7 +115,8 @@
       "options": [
         "was shining",
         "has shone",
-        "shines"
+        "shines",
+        "were shining"
       ],
       "correct_index": 0,
       "explanation": "Háttér: már sütött a nap, amikor elindultunk."
@@ -119,7 +126,8 @@
       "options": [
         "was locking",
         "lock",
-        "locked"
+        "locked",
+        "am locking"
       ],
       "correct_index": 2,
       "explanation": "'First..., then...': egymás utáni, kész események."
@@ -129,7 +137,8 @@
       "options": [
         "has slept",
         "sleeps",
-        "was sleeping"
+        "was sleeping",
+        "sleep"
       ],
       "correct_index": 2,
       "explanation": "Éppen aludt, amikor felébresztették: past continuous."
@@ -139,7 +148,8 @@
       "options": [
         "were wanting",
         "wanted",
-        "want"
+        "want",
+        "are wanting"
       ],
       "correct_index": 1,
       "explanation": "A 'want' állapotige: past simple."
@@ -149,7 +159,8 @@
       "options": [
         "didn't listened",
         "wasn't listening",
-        "don't listen"
+        "don't listen",
+        "weren't listening"
       ],
       "correct_index": 1,
       "explanation": "Abban a pillanatban éppen nem figyelt. A 'didn't' után nem állhat 'listened'."
@@ -159,7 +170,8 @@
       "options": [
         "am running",
         "run",
-        "was running"
+        "was running",
+        "were running"
       ],
       "correct_index": 2,
       "explanation": "A futás a háttér, ami közben a telefon leesett."
@@ -169,7 +181,8 @@
       "options": [
         "read",
         "was reading",
-        "am reading"
+        "am reading",
+        "readed"
       ],
       "correct_index": 0,
       "explanation": "A végére ért ('the whole book'): kész esemény."
@@ -179,7 +192,8 @@
       "options": [
         "was reading",
         "read",
-        "am reading"
+        "am reading",
+        "were reading"
       ],
       "correct_index": 0,
       "explanation": "Az olvasás félbeszakadt: past continuous."
@@ -189,7 +203,8 @@
       "options": [
         "were going",
         "went",
-        "go"
+        "go",
+        "gone"
       ],
       "correct_index": 1,
       "explanation": "Kész esemény, az előző következménye: past simple."
@@ -199,7 +214,8 @@
       "options": [
         "was going",
         "went",
-        "go"
+        "go",
+        "am going"
       ],
       "correct_index": 0,
       "explanation": "Már úton volt, amikor a másik leült: háttér."
@@ -209,7 +225,8 @@
       "options": [
         "ran",
         "was running",
-        "runs"
+        "runs",
+        "run"
       ],
       "correct_index": 0,
       "explanation": "A riasztó UTÁN történt, válaszként: past simple."
@@ -219,7 +236,8 @@
       "options": [
         "drove",
         "was driving",
-        "drives"
+        "drives",
+        "were driving"
       ],
       "correct_index": 1,
       "explanation": "Már vezetett, amikor megállították: past continuous."
@@ -229,7 +247,8 @@
       "options": [
         "were you cutting",
         "do you cut",
-        "did you cut"
+        "did you cut",
+        "did you cutted"
       ],
       "correct_index": 2,
       "explanation": "Egyszeri, kész esemény: past simple."
@@ -239,7 +258,8 @@
       "options": [
         "makes",
         "is making",
-        "was making"
+        "was making",
+        "make"
       ],
       "correct_index": 2,
       "explanation": "Két párhuzamos folyamat: mindkettő past continuous."
@@ -249,7 +269,8 @@
       "options": [
         "was starting",
         "starts",
-        "started"
+        "started",
+        "start"
       ],
       "correct_index": 2,
       "explanation": "Események láncolata: past simple."
@@ -259,7 +280,8 @@
       "options": [
         "did you cry",
         "do you cry",
-        "were you crying"
+        "were you crying",
+        "are you crying"
       ],
       "correct_index": 2,
       "explanation": "Abban a pillanatban zajlott, amikor meglátta: past continuous."
@@ -269,7 +291,8 @@
       "options": [
         "was believing",
         "believe",
-        "believed"
+        "believed",
+        "am believing"
       ],
       "correct_index": 2,
       "explanation": "A 'believe' állapotige: past simple."
@@ -279,7 +302,8 @@
       "options": [
         "rained",
         "was raining",
-        "rains"
+        "rains",
+        "were raining"
       ],
       "correct_index": 1,
       "explanation": "Az eső már esett ébredéskor: háttér."
@@ -289,7 +313,8 @@
       "options": [
         "went",
         "was going",
-        "go"
+        "go",
+        "gone"
       ],
       "correct_index": 0,
       "explanation": "Múltbeli, ismétlődő szokás: past simple."
@@ -299,7 +324,8 @@
       "options": [
         "were standing",
         "stood",
-        "stand"
+        "stand",
+        "standed"
       ],
       "correct_index": 1,
       "explanation": "A tanár bejött, és erre felálltak: egymás utáni események."
@@ -309,7 +335,8 @@
       "options": [
         "were talking",
         "talked",
-        "talk"
+        "talk",
+        "was talking"
       ],
       "correct_index": 0,
       "explanation": "A beszélgetés már zajlott érkezéskor."
@@ -317,9 +344,10 @@
     {
       "prompt": "A 'Mit csináltál, amikor hívtalak?' angolul: ___",
       "options": [
-        "What did you do when I called?",
+        "What did you doing when I called?",
         "What were you doing when I called?",
-        "What were you doing when I was calling?"
+        "What you were doing when I called?",
+        "What are you doing when I called?"
       ],
       "correct_index": 1,
       "explanation": "Az éppen zajló dologra kérdez. A 'What did you do' azt jelentené: mit tettél a hívás után."
@@ -329,7 +357,8 @@
       "options": [
         "I was watching a film yesterday",
         "I have watched a film yesterday",
-        "I watched a film yesterday"
+        "I watched a film yesterday",
+        "I watch a film yesterday"
       ],
       "correct_index": 2,
       "explanation": "A „megnéztem” kész esemény: past simple. A 'yesterday' mellett nem állhat present perfect."
@@ -339,7 +368,8 @@
       "options": [
         "I left when you were arriving",
         "I was leaving when you arrived",
-        "I was leaving when you were arriving"
+        "I was leaving when you were arriving",
+        "I am leaving when you arrived"
       ],
       "correct_index": 1,
       "explanation": "Az indulás zajlott, a megérkezés a rövid esemény."

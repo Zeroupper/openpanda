@@ -63,7 +63,8 @@
       "options": [
         "en",
         "y",
-        "le"
+        "le",
+        "la"
       ],
       "correct_index": 1,
       "explanation": "A place: j'y vais."
@@ -73,7 +74,8 @@
       "options": [
         "le",
         "y",
-        "en"
+        "en",
+        "du"
       ],
       "correct_index": 2,
       "explanation": "\"Du thé\": j'en veux."
@@ -83,7 +85,8 @@
       "options": [
         "les",
         "y",
-        "en"
+        "en",
+        "leur"
       ],
       "correct_index": 2,
       "explanation": "With a number: j'en ai trois."
@@ -93,7 +96,8 @@
       "options": [
         "en",
         "là",
-        "y"
+        "y",
+        "le"
       ],
       "correct_index": 2,
       "explanation": "\"Let's go\" is \"on y va\"."
@@ -103,7 +107,8 @@
       "options": [
         "y",
         "l'",
-        "en"
+        "en",
+        "le"
       ],
       "correct_index": 2,
       "explanation": "\"Avoir besoin de\": en."
@@ -113,7 +118,8 @@
       "options": [
         "le",
         "y",
-        "en"
+        "en",
+        "lui"
       ],
       "correct_index": 1,
       "explanation": "A place: y."
@@ -123,7 +129,8 @@
       "options": [
         "y",
         "en",
-        "le"
+        "le",
+        "du"
       ],
       "correct_index": 1,
       "explanation": "\"Du sucre\": je n'en veux pas."
@@ -133,7 +140,8 @@
       "options": [
         "le",
         "y",
-        "en"
+        "en",
+        "lui"
       ],
       "correct_index": 1,
       "explanation": "\"Penser à\" and a thing: y."
@@ -143,7 +151,8 @@
       "options": [
         "le",
         "y",
-        "en"
+        "en",
+        "lui"
       ],
       "correct_index": 2,
       "explanation": "\"Parler de\": en."
@@ -153,7 +162,8 @@
       "options": [
         "quatre",
         "des quatre",
-        "quatre pommes"
+        "quatre pommes",
+        "de quatre"
       ],
       "correct_index": 0,
       "explanation": "\"En\" stands for the apples, only the number stays."
@@ -163,7 +173,8 @@
       "options": [
         "en",
         "y",
-        "l'"
+        "l'",
+        "lui"
       ],
       "correct_index": 1,
       "explanation": "A place: y."
@@ -173,7 +184,8 @@
       "options": [
         "le",
         "y",
-        "en"
+        "en",
+        "du"
       ],
       "correct_index": 2,
       "explanation": "\"Du pain\": il y en a."
@@ -183,7 +195,8 @@
       "options": [
         "en",
         "la",
-        "y"
+        "y",
+        "le"
       ],
       "correct_index": 2,
       "explanation": "A place: y."
@@ -193,7 +206,8 @@
       "options": [
         "la",
         "une",
-        "un"
+        "un",
+        "des"
       ],
       "correct_index": 1,
       "explanation": "\"Voiture\" is feminine: j'en ai une."
@@ -203,7 +217,8 @@
       "options": [
         "le",
         "y",
-        "en"
+        "en",
+        "lui"
       ],
       "correct_index": 0,
       "explanation": "\"This film\", all of it: le."
@@ -213,7 +228,8 @@
       "options": [
         "la",
         "en",
-        "y"
+        "y",
+        "le"
       ],
       "correct_index": 1,
       "explanation": "\"Revenir de\": en."
@@ -223,7 +239,8 @@
       "options": [
         "peu du",
         "un peu",
-        "un peu de"
+        "un peu de",
+        "une peu"
       ],
       "correct_index": 1,
       "explanation": "\"En\" already says \"of it\": un peu."
@@ -233,7 +250,8 @@
       "options": [
         "en",
         "y",
-        "lui"
+        "lui",
+        "le"
       ],
       "correct_index": 1,
       "explanation": "A place: y."
@@ -243,7 +261,8 @@
       "options": [
         "rien",
         "non",
-        "plus"
+        "plus",
+        "jamais"
       ],
       "correct_index": 2,
       "explanation": "\"No more\" is \"ne … plus\"."
@@ -253,7 +272,8 @@
       "options": [
         "en",
         "y",
-        "le"
+        "le",
+        "lui"
       ],
       "correct_index": 1,
       "explanation": "It stands before its verb: y aller."

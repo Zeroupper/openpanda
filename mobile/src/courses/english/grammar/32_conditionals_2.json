@@ -39,7 +39,8 @@
       "options": [
         "am",
         "were",
-        "will be"
+        "will be",
+        "would be"
       ],
       "correct_index": 1,
       "explanation": "Second conditional: past/were."
@@ -49,7 +50,8 @@
       "options": [
         "boil",
         "boils",
-        "would boil"
+        "would boil",
+        "boiling"
       ],
       "correct_index": 1,
       "explanation": "Zero conditional: jelen + jelen."
@@ -59,7 +61,8 @@
       "options": [
         "will",
         "would",
-        "would to"
+        "would to",
+        "can"
       ],
       "correct_index": 1,
       "explanation": "Second conditional főmondat: 'would + alapige'."
@@ -69,7 +72,8 @@
       "options": [
         "rains",
         "would rain",
-        "rained"
+        "rained",
+        "will rain"
       ],
       "correct_index": 0,
       "explanation": "Zero conditional jelen időben, mert általános igazság."
@@ -79,7 +83,8 @@
       "options": [
         "am",
         "were",
-        "would be"
+        "would be",
+        "will be"
       ],
       "correct_index": 1,
       "explanation": "Second conditional, 'were' minden személyben."
@@ -89,7 +94,8 @@
       "options": [
         "are",
         "would be",
-        "were"
+        "were",
+        "is"
       ],
       "correct_index": 0,
       "explanation": "Zero conditional, általános tény jelen időben."
@@ -99,7 +105,8 @@
       "options": [
         "is",
         "would be",
-        "were"
+        "were",
+        "will be"
       ],
       "correct_index": 2,
       "explanation": "Second conditional, valótlan helyzet, 'were' a helyes."
@@ -109,7 +116,8 @@
       "options": [
         "get",
         "would get",
-        "got"
+        "got",
+        "gets"
       ],
       "correct_index": 0,
       "explanation": "Zero conditional, szabály és tény jelen időben."
@@ -119,7 +127,8 @@
       "options": [
         "would travel",
         "travel",
-        "traveled"
+        "traveled",
+        "will travel"
       ],
       "correct_index": 0,
       "explanation": "Second conditional, elképzelt helyzet, would + alapige."
@@ -129,7 +138,8 @@
       "options": [
         "die",
         "would die",
-        "died"
+        "died",
+        "dies"
       ],
       "correct_index": 0,
       "explanation": "Zero conditional, általános igazság jelen időben."
@@ -139,7 +149,8 @@
       "options": [
         "is",
         "would be",
-        "were"
+        "were",
+        "will be"
       ],
       "correct_index": 2,
       "explanation": "Second conditional, 'were' minden személyben."
@@ -149,7 +160,8 @@
       "options": [
         "look at",
         "would look at",
-        "looked at"
+        "looked at",
+        "looks at"
       ],
       "correct_index": 0,
       "explanation": "Zero conditional, szabály és tény jelen időben."
@@ -159,7 +171,8 @@
       "options": [
         "would buy",
         "will buy",
-        "buy"
+        "buy",
+        "bought"
       ],
       "correct_index": 0,
       "explanation": "Second conditional, would + alapige teljes forma."
@@ -169,7 +182,8 @@
       "options": [
         "get",
         "would get",
-        "got"
+        "got",
+        "gets"
       ],
       "correct_index": 0,
       "explanation": "Zero conditional, általános tény jelen időben."
@@ -179,7 +193,8 @@
       "options": [
         "is",
         "would be",
-        "were"
+        "were",
+        "will be"
       ],
       "correct_index": 2,
       "explanation": "Second conditional, valótlan helyzet, 'were' a helyes."
@@ -189,7 +204,8 @@
       "options": [
         "add",
         "would add",
-        "added"
+        "added",
+        "adds"
       ],
       "correct_index": 0,
       "explanation": "Zero conditional, tudományos tény jelen időben."
@@ -199,7 +215,8 @@
       "options": [
         "live",
         "lived",
-        "would live"
+        "would live",
+        "will live"
       ],
       "correct_index": 1,
       "explanation": "Second conditional past simple, elképzelt helyzet."
@@ -209,7 +226,8 @@
       "options": [
         "doesn't catch",
         "wouldn't catch",
-        "didn't catch"
+        "didn't catch",
+        "don't catch"
       ],
       "correct_index": 0,
       "explanation": "Zero conditional, szabály jelen időben."
@@ -219,7 +237,8 @@
       "options": [
         "were",
         "is",
-        "would be"
+        "would be",
+        "will be"
       ],
       "correct_index": 0,
       "explanation": "Second conditional, valótlan jelen helyzet, 'were' a helyes."
@@ -229,7 +248,8 @@
       "options": [
         "melts",
         "would melt",
-        "melted"
+        "melted",
+        "melt"
       ],
       "correct_index": 0,
       "explanation": "Zero conditional, tudományos szabály jelen időben."
@@ -239,7 +259,8 @@
       "options": [
         "had",
         "would have",
-        "have"
+        "have",
+        "will have"
       ],
       "correct_index": 0,
       "explanation": "Second conditional past simple, elképzelt helyzet."
@@ -249,7 +270,8 @@
       "options": [
         "put",
         "would put",
-        "puts"
+        "puts",
+        "putting"
       ],
       "correct_index": 0,
       "explanation": "Zero conditional, tény jelen időben."
@@ -259,7 +281,8 @@
       "options": [
         "were",
         "is",
-        "would be"
+        "would be",
+        "will be"
       ],
       "correct_index": 0,
       "explanation": "Second conditional, valótlan helyzet, 'were' minden személyben."
@@ -269,7 +292,8 @@
       "options": [
         "don't get",
         "wouldn't get",
-        "didn't get"
+        "didn't get",
+        "doesn't get"
       ],
       "correct_index": 0,
       "explanation": "Zero conditional, általános tény jelen időben."
@@ -279,7 +303,8 @@
       "options": [
         "were",
         "am",
-        "would be"
+        "would be",
+        "will be"
       ],
       "correct_index": 0,
       "explanation": "Second conditional, elképzelt helyzet, 'were' a helyes."
@@ -289,7 +314,8 @@
       "options": [
         "set",
         "would set",
-        "sets"
+        "sets",
+        "setting"
       ],
       "correct_index": 0,
       "explanation": "Zero conditional, szabály jelen időben."
@@ -299,7 +325,8 @@
       "options": [
         "were",
         "is",
-        "would be"
+        "would be",
+        "will be"
       ],
       "correct_index": 0,
       "explanation": "Second conditional, valótlan helyzet, 'were' a helyes."
@@ -309,7 +336,8 @@
       "options": [
         "freezes",
         "would freeze",
-        "froze"
+        "froze",
+        "freeze"
       ],
       "correct_index": 0,
       "explanation": "Zero conditional, tudományos tény jelen időben."
@@ -319,7 +347,8 @@
       "options": [
         "were",
         "am",
-        "would be"
+        "would be",
+        "will be"
       ],
       "correct_index": 0,
       "explanation": "Second conditional, elképzelt helyzet, 'were' a helyes."
@@ -329,7 +358,8 @@
       "options": [
         "don't do",
         "wouldn't do",
-        "didn't do"
+        "didn't do",
+        "doesn't do"
       ],
       "correct_index": 0,
       "explanation": "Zero conditional, szabály jelen időben."
@@ -339,7 +369,8 @@
       "options": [
         "were",
         "is",
-        "would be"
+        "would be",
+        "will be"
       ],
       "correct_index": 0,
       "explanation": "Second conditional, valótlan helyzet, 'were' a helyes."
@@ -349,7 +380,8 @@
       "options": [
         "would reach",
         "reaches",
-        "reached"
+        "reached",
+        "reach"
       ],
       "correct_index": 1,
       "explanation": "Zero conditional, tudományos tény jelen időben."
@@ -359,7 +391,8 @@
       "options": [
         "were",
         "am",
-        "would be"
+        "would be",
+        "will be"
       ],
       "correct_index": 0,
       "explanation": "Second conditional, klasszikus kifejezés 'were' minden személyben."
@@ -369,7 +402,8 @@
       "options": [
         "eat",
         "would eat",
-        "ate"
+        "ate",
+        "eats"
       ],
       "correct_index": 0,
       "explanation": "Zero conditional, általános tény jelen időben."
@@ -379,7 +413,8 @@
       "options": [
         "were",
         "is",
-        "would be"
+        "would be",
+        "will be"
       ],
       "correct_index": 0,
       "explanation": "Second conditional, valótlan helyzet, 'were' a helyes."
@@ -389,7 +424,8 @@
       "options": [
         "walk",
         "would walk",
-        "walked"
+        "walked",
+        "walks"
       ],
       "correct_index": 0,
       "explanation": "Zero conditional, szabály és veszély jelen időben."
@@ -399,7 +435,8 @@
       "options": [
         "were",
         "am",
-        "would be"
+        "would be",
+        "will be"
       ],
       "correct_index": 0,
       "explanation": "Second conditional, elképzelt helyzet, 'were' a helyes."
@@ -409,7 +446,8 @@
       "options": [
         "is heated",
         "would be heated",
-        "was heated"
+        "was heated",
+        "are heated"
       ],
       "correct_index": 0,
       "explanation": "Zero conditional, tudományos tény jelen időben."
@@ -419,7 +457,8 @@
       "options": [
         "were",
         "is",
-        "would be"
+        "would be",
+        "will be"
       ],
       "correct_index": 0,
       "explanation": "Second conditional, valótlan helyzet, 'were' a helyes."
@@ -429,7 +468,8 @@
       "options": [
         "don't use",
         "wouldn't use",
-        "didn't use"
+        "didn't use",
+        "doesn't use"
       ],
       "correct_index": 0,
       "explanation": "Zero conditional, egészségügyi szabály jelen időben."
@@ -439,7 +479,8 @@
       "options": [
         "were",
         "am",
-        "would be"
+        "would be",
+        "will be"
       ],
       "correct_index": 0,
       "explanation": "Second conditional, elképzelt helyzet, 'were' a helyes."
@@ -449,7 +490,8 @@
       "options": [
         "doesn't contain",
         "wouldn't contain",
-        "didn't contain"
+        "didn't contain",
+        "don't contain"
       ],
       "correct_index": 0,
       "explanation": "Zero conditional, tudományos tény jelen időben."
@@ -459,7 +501,8 @@
       "options": [
         "were",
         "is",
-        "would be"
+        "would be",
+        "will be"
       ],
       "correct_index": 0,
       "explanation": "Second conditional, valótlan helyzet, 'were' a helyes."
@@ -469,7 +512,8 @@
       "options": [
         "lose",
         "would lose",
-        "will lose"
+        "will lose",
+        "loses"
       ],
       "correct_index": 0,
       "explanation": "Zero conditional, logikai következmény jelen időben."
@@ -479,7 +523,8 @@
       "options": [
         "were",
         "am",
-        "would be"
+        "would be",
+        "will be"
       ],
       "correct_index": 0,
       "explanation": "Second conditional, 'I were you' klasszikus kifejezés."
@@ -489,7 +534,8 @@
       "options": [
         "is applied",
         "would be applied",
-        "was applied"
+        "was applied",
+        "are applied"
       ],
       "correct_index": 0,
       "explanation": "Zero conditional, fizikai törvény jelen időben."
@@ -499,7 +545,8 @@
       "options": [
         "were",
         "is",
-        "would be"
+        "would be",
+        "will be"
       ],
       "correct_index": 0,
       "explanation": "Second conditional, valótlan helyzet, 'were' a helyes."
@@ -509,7 +556,8 @@
       "options": [
         "leave",
         "leaves",
-        "left"
+        "left",
+        "will leave"
       ],
       "correct_index": 0,
       "explanation": "First conditional: az 'if' után jelen idő, a főmondatban 'will'."
@@ -519,7 +567,8 @@
       "options": [
         "have",
         "had",
-        "would have"
+        "would have",
+        "will have"
       ],
       "correct_index": 1,
       "explanation": "Second conditional: valótlan jelen helyzet. Past simple 'had' az if után, 'would' + alapige az akkor után."
@@ -529,7 +578,8 @@
       "options": [
         "follows",
         "follow",
-        "followed"
+        "followed",
+        "will follow"
       ],
       "correct_index": 1,
       "explanation": "First conditional: az 'if' után jelen idő, a főmondatban 'will'."

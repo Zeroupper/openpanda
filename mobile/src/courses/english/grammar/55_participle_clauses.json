@@ -55,7 +55,8 @@
       "options": [
         "Walking",
         "Walk",
-        "Walked"
+        "Walked",
+        "Walks"
       ],
       "correct_index": 0,
       "explanation": "Egyidejű és cselekvő: -ing."
@@ -65,7 +66,8 @@
       "options": [
         "Having built",
         "Building",
-        "Built"
+        "Built",
+        "Build"
       ],
       "correct_index": 2,
       "explanation": "A házat építették, szenvedő: harmadik alak."
@@ -75,7 +77,8 @@
       "options": [
         "Having finished",
         "Being finished",
-        "Finished"
+        "Finished",
+        "Finish"
       ],
       "correct_index": 0,
       "explanation": "Előbb történt, és ő végezte: 'having' + harmadik alak."
@@ -85,7 +88,8 @@
       "options": [
         "knowing",
         "know",
-        "known"
+        "known",
+        "knew"
       ],
       "correct_index": 0,
       "explanation": "Ok, cselekvő: 'not' + -ing."
@@ -95,7 +99,8 @@
       "options": [
         "wearing",
         "wears",
-        "worn"
+        "worn",
+        "wore"
       ],
       "correct_index": 0,
       "explanation": "Ő viseli, cselekvő: -ing."
@@ -105,7 +110,8 @@
       "options": [
         "stolen",
         "stole",
-        "stealing"
+        "stealing",
+        "steal"
       ],
       "correct_index": 0,
       "explanation": "Az autót lopták, szenvedő: harmadik alak."
@@ -115,7 +121,8 @@
       "options": [
         "Having seen",
         "Seeing",
-        "Seen"
+        "Seen",
+        "See"
       ],
       "correct_index": 2,
       "explanation": "A Földet látják, szenvedő: harmadik alak."
@@ -125,7 +132,8 @@
       "options": [
         "seen",
         "seeing",
-        "saw"
+        "saw",
+        "see"
       ],
       "correct_index": 0,
       "explanation": "A 'having' után harmadik alak áll."
@@ -135,7 +143,8 @@
       "options": [
         "to reading",
         "reading",
-        "reads"
+        "reads",
+        "is reading"
       ],
       "correct_index": 1,
       "explanation": "Egyidejű és cselekvő: -ing."
@@ -145,7 +154,8 @@
       "options": [
         "wanted",
         "wanting",
-        "wants"
+        "wants",
+        "want"
       ],
       "correct_index": 1,
       "explanation": "Főnév után, cselekvő: -ing."
@@ -155,7 +165,8 @@
       "options": [
         "Having",
         "Had",
-        "Being"
+        "Being",
+        "Have"
       ],
       "correct_index": 0,
       "explanation": "Előbb történt, szenvedő: 'having been' + harmadik alak."
@@ -165,7 +176,8 @@
       "options": [
         "Using",
         "Used",
-        "Having used"
+        "Having used",
+        "Use"
       ],
       "correct_index": 1,
       "explanation": "A gépet használják, szenvedő: harmadik alak."
@@ -175,7 +187,8 @@
       "options": [
         "sends",
         "sending",
-        "sent"
+        "sent",
+        "send"
       ],
       "correct_index": 2,
       "explanation": "A leveleket küldték, szenvedő: harmadik alak."
@@ -185,7 +198,8 @@
       "options": [
         "the church appeared",
         "I saw the church",
-        "there was the church"
+        "there was the church",
+        "the church was in front of me"
       ],
       "correct_index": 1,
       "explanation": "A két rész alanya azonos: én fordultam be."
@@ -195,7 +209,8 @@
       "options": [
         "Been",
         "Being",
-        "Be"
+        "Be",
+        "Is"
       ],
       "correct_index": 1,
       "explanation": "Ok: 'being' + melléknév = mivel fáradt volt."
@@ -205,7 +220,8 @@
       "options": [
         "closed",
         "close",
-        "to close"
+        "to close",
+        "closes"
       ],
       "correct_index": 0,
       "explanation": "A szeme be van csukva: harmadik alak."
@@ -215,7 +231,8 @@
       "options": [
         "ate",
         "eaten",
-        "eating"
+        "eating",
+        "eat"
       ],
       "correct_index": 1,
       "explanation": "A 'having' után harmadik alak áll."
@@ -225,7 +242,8 @@
       "options": [
         "Having ate, we left",
         "Eaten, we left",
-        "Having eaten, we left"
+        "Having eaten, we left",
+        "Have eaten, we left"
       ],
       "correct_index": 2,
       "explanation": "Előbb történt: 'having' + harmadik alak."
@@ -235,7 +253,8 @@
       "options": [
         "connects",
         "connected",
-        "connecting"
+        "connecting",
+        "connect"
       ],
       "correct_index": 2,
       "explanation": "A híd köti össze, cselekvő: -ing."
@@ -245,7 +264,8 @@
       "options": [
         "left",
         "leave",
-        "leaving"
+        "leaving",
+        "leaves"
       ],
       "correct_index": 0,
       "explanation": "A papírt hagyják ott, szenvedő: harmadik alak."

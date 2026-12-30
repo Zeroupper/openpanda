@@ -63,7 +63,8 @@
       "options": [
         "eres",
         "es",
-        "soy"
+        "soy",
+        "son"
       ],
       "correct_index": 2,
       "explanation": "\"Yo\" takes \"soy\"."
@@ -73,7 +74,8 @@
       "options": [
         "eres",
         "es",
-        "soy"
+        "soy",
+        "son"
       ],
       "correct_index": 0,
       "explanation": "\"Tú\" takes \"eres\"."
@@ -83,7 +85,8 @@
       "options": [
         "es",
         "eres",
-        "son"
+        "son",
+        "soy"
       ],
       "correct_index": 0,
       "explanation": "\"Ella\" takes \"es\"."
@@ -93,7 +96,8 @@
       "options": [
         "soy",
         "son",
-        "somos"
+        "somos",
+        "es"
       ],
       "correct_index": 2,
       "explanation": "\"Nosotros\" takes \"somos\"."
@@ -103,7 +107,8 @@
       "options": [
         "somos",
         "son",
-        "es"
+        "es",
+        "soy"
       ],
       "correct_index": 1,
       "explanation": "\"Ellos\" takes \"son\"."
@@ -113,7 +118,8 @@
       "options": [
         "eres",
         "son",
-        "es"
+        "es",
+        "soy"
       ],
       "correct_index": 2,
       "explanation": "\"Usted\" means \"you\" but takes the form of he and she: es."
@@ -123,7 +129,8 @@
       "options": [
         "Es",
         "Somos",
-        "Son"
+        "Son",
+        "Soy"
       ],
       "correct_index": 2,
       "explanation": "From two o'clock on, the hours are plural: son las cinco."
@@ -133,7 +140,8 @@
       "options": [
         "Son",
         "Es",
-        "Eres"
+        "Eres",
+        "Soy"
       ],
       "correct_index": 1,
       "explanation": "One o'clock is singular: es la una."
@@ -143,7 +151,8 @@
       "options": [
         "son",
         "eres",
-        "es"
+        "es",
+        "soy"
       ],
       "correct_index": 2,
       "explanation": "A day is one thing: es lunes."
@@ -153,7 +162,8 @@
       "options": [
         "somos",
         "son",
-        "soy"
+        "soy",
+        "es"
       ],
       "correct_index": 0,
       "explanation": "Carlos and I together are \"we\": somos."
@@ -163,7 +173,8 @@
       "options": [
         "es",
         "somos",
-        "son"
+        "son",
+        "soy"
       ],
       "correct_index": 2,
       "explanation": "Ana and Luis together are \"they\": son."
@@ -173,7 +184,8 @@
       "options": [
         "es",
         "eres",
-        "soy"
+        "soy",
+        "son"
       ],
       "correct_index": 1,
       "explanation": "\"Tú\" takes \"eres\"."
@@ -183,7 +195,8 @@
       "options": [
         "somos",
         "es",
-        "son"
+        "son",
+        "eres"
       ],
       "correct_index": 2,
       "explanation": "Several shoes: son."
@@ -193,7 +206,8 @@
       "options": [
         "eres",
         "son",
-        "es"
+        "es",
+        "soy"
       ],
       "correct_index": 1,
       "explanation": "\"Ustedes\" takes the same form as \"they\": son."
@@ -203,7 +217,8 @@
       "options": [
         "están",
         "es",
-        "son"
+        "son",
+        "soy"
       ],
       "correct_index": 1,
       "explanation": "What something is like by nature takes \"ser\", and one house takes \"es\"."
@@ -213,7 +228,8 @@
       "options": [
         "son",
         "somos",
-        "sois"
+        "sois",
+        "es"
       ],
       "correct_index": 1,
       "explanation": "You and I is \"we\": \"somos\"."
@@ -223,7 +239,8 @@
       "options": [
         "es",
         "son",
-        "somos"
+        "somos",
+        "eres"
       ],
       "correct_index": 1,
       "explanation": "Several flowers: \"son\"."
@@ -233,7 +250,8 @@
       "options": [
         "son",
         "es",
-        "está"
+        "está",
+        "eres"
       ],
       "correct_index": 1,
       "explanation": "The question is always \"¿Qué hora es?\"."
@@ -243,7 +261,8 @@
       "options": [
         "soy",
         "estoy",
-        "es"
+        "es",
+        "eres"
       ],
       "correct_index": 0,
       "explanation": "\"Yo\" with a job is \"soy\"."
@@ -253,7 +272,8 @@
       "options": [
         "está",
         "eres",
-        "es"
+        "es",
+        "son"
       ],
       "correct_index": 2,
       "explanation": "Who somebody is takes \"ser\": \"es\"."

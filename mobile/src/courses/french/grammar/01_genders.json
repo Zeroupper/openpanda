@@ -75,7 +75,8 @@
       "options": [
         "L'",
         "Le",
-        "La"
+        "La",
+        "Les"
       ],
       "correct_index": 1,
       "explanation": "\"Livre\" (book) is masculine: le livre."
@@ -85,7 +86,8 @@
       "options": [
         "Le",
         "L'",
-        "La"
+        "La",
+        "Les"
       ],
       "correct_index": 2,
       "explanation": "\"Maison\" is feminine: la maison."
@@ -95,7 +97,8 @@
       "options": [
         "Le",
         "La",
-        "L'"
+        "L'",
+        "Les"
       ],
       "correct_index": 2,
       "explanation": "\"École\" starts with a vowel: l'école."
@@ -105,7 +108,8 @@
       "options": [
         "Le",
         "La",
-        "L'"
+        "L'",
+        "Les"
       ],
       "correct_index": 2,
       "explanation": "You don't hear the h, so it is l'homme."
@@ -115,7 +119,8 @@
       "options": [
         "L'",
         "Le",
-        "La"
+        "La",
+        "Les"
       ],
       "correct_index": 2,
       "explanation": "\"Voiture\" is feminine: la voiture."
@@ -125,7 +130,8 @@
       "options": [
         "Le",
         "L'",
-        "La"
+        "La",
+        "Les"
       ],
       "correct_index": 0,
       "explanation": "\"Problème\" is masculine, even with an e at the end: le problème."
@@ -135,7 +141,8 @@
       "options": [
         "l'",
         "le",
-        "la"
+        "la",
+        "les"
       ],
       "correct_index": 2,
       "explanation": "\"Main\" is feminine: la main."
@@ -145,7 +152,8 @@
       "options": [
         "La",
         "L'",
-        "Le"
+        "Le",
+        "Les"
       ],
       "correct_index": 1,
       "explanation": "You don't hear the h, so it is l'hôtel."
@@ -155,7 +163,8 @@
       "options": [
         "Le",
         "La",
-        "L'"
+        "L'",
+        "Les"
       ],
       "correct_index": 0,
       "explanation": "Words in -age are nearly always masculine: le voyage."
@@ -165,7 +174,8 @@
       "options": [
         "Le",
         "La",
-        "L'"
+        "L'",
+        "Les"
       ],
       "correct_index": 1,
       "explanation": "Words in -tion are feminine: la question."
@@ -175,7 +185,8 @@
       "options": [
         "La",
         "L'",
-        "Le"
+        "Le",
+        "Les"
       ],
       "correct_index": 2,
       "explanation": "Words in -eau are nearly always masculine: le gâteau."
@@ -185,7 +196,8 @@
       "options": [
         "le",
         "la",
-        "l'"
+        "l'",
+        "les"
       ],
       "correct_index": 0,
       "explanation": "\"Soleil\" is masculine: le soleil."
@@ -195,7 +207,8 @@
       "options": [
         "l'",
         "le",
-        "la"
+        "la",
+        "les"
       ],
       "correct_index": 2,
       "explanation": "\"Clé\" is feminine: la clé."
@@ -205,7 +218,8 @@
       "options": [
         "le",
         "l'",
-        "la"
+        "la",
+        "les"
       ],
       "correct_index": 2,
       "explanation": "\"Gare\" is feminine: la gare."
@@ -215,7 +229,8 @@
       "options": [
         "le",
         "la",
-        "l'"
+        "l'",
+        "les"
       ],
       "correct_index": 1,
       "explanation": "\"Porte\" is feminine: la porte."
@@ -225,7 +240,8 @@
       "options": [
         "l'",
         "le",
-        "la"
+        "la",
+        "les"
       ],
       "correct_index": 0,
       "explanation": "\"Orange\" starts with a vowel: l'orange."
@@ -235,7 +251,8 @@
       "options": [
         "Le",
         "La",
-        "L'"
+        "L'",
+        "Les"
       ],
       "correct_index": 2,
       "explanation": "\"Appartement\" starts with a vowel: l'appartement."
@@ -245,7 +262,8 @@
       "options": [
         "L'",
         "Le",
-        "La"
+        "La",
+        "Les"
       ],
       "correct_index": 1,
       "explanation": "\"Chat\" is masculine: le chat."
@@ -255,7 +273,8 @@
       "options": [
         "Le",
         "L'",
-        "La"
+        "La",
+        "Les"
       ],
       "correct_index": 2,
       "explanation": "\"Nuit\" is feminine: la nuit."
@@ -265,7 +284,8 @@
       "options": [
         "Le",
         "L'",
-        "La"
+        "La",
+        "Les"
       ],
       "correct_index": 1,
       "explanation": "\"Université\" starts with a vowel: l'université."

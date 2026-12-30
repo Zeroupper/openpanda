@@ -46,7 +46,8 @@
       "options": [
         "a sonné",
         "sonne",
-        "sonnait"
+        "sonnait",
+        "sonnera"
       ],
       "correct_index": 0,
       "explanation": "It came in between: a sonné."
@@ -56,7 +57,8 @@
       "options": [
         "a plu",
         "pleut",
-        "pleuvait"
+        "pleuvait",
+        "pleuvra"
       ],
       "correct_index": 2,
       "explanation": "It was going on already: pleuvait."
@@ -66,7 +68,8 @@
       "options": [
         "verrai",
         "voyais",
-        "ai vu"
+        "ai vu",
+        "vois"
       ],
       "correct_index": 2,
       "explanation": "It happened once: ai vu."
@@ -74,9 +77,10 @@
     {
       "prompt": "Quand il était petit, il ___ peur du noir.",
       "options": [
-        "a eu",
+        "avoir",
         "avait",
-        "aura"
+        "aura",
+        "a"
       ],
       "correct_index": 1,
       "explanation": "How it was: avait."
@@ -86,7 +90,8 @@
       "options": [
         "aboyait",
         "a aboyé",
-        "aboie"
+        "aboyer",
+        "aboiera"
       ],
       "correct_index": 1,
       "explanation": "\"Soudain\" says it happened: a aboyé."
@@ -96,7 +101,8 @@
       "options": [
         "me levais",
         "me lèverai",
-        "me suis levé"
+        "me suis levé",
+        "me lever"
       ],
       "correct_index": 0,
       "explanation": "A habit: me levais."
@@ -105,8 +111,9 @@
       "prompt": "En 2010, ils ___ une maison.",
       "options": [
         "ont acheté",
-        "achetaient",
-        "achètent"
+        "acheté",
+        "acheter",
+        "achèteront"
       ],
       "correct_index": 0,
       "explanation": "It happened once: ont acheté."
@@ -116,7 +123,8 @@
       "options": [
         "a été",
         "sera",
-        "était"
+        "était",
+        "serait"
       ],
       "correct_index": 2,
       "explanation": "How it was: était."
@@ -126,7 +134,8 @@
       "options": [
         "arrives",
         "es arrivé",
-        "arrivais"
+        "arrivais",
+        "arriveras"
       ],
       "correct_index": 1,
       "explanation": "It came in between: es arrivé."
@@ -136,7 +145,8 @@
       "options": [
         "est parti",
         "partait",
-        "part"
+        "part",
+        "partira"
       ],
       "correct_index": 0,
       "explanation": "It came in between: est parti."
@@ -146,7 +156,8 @@
       "options": [
         "fumera",
         "fumait",
-        "a fumé"
+        "a fumé",
+        "fumer"
       ],
       "correct_index": 1,
       "explanation": "A habit: fumait."
@@ -156,7 +167,8 @@
       "options": [
         "fera",
         "faisait",
-        "a fait"
+        "faire",
+        "ferait"
       ],
       "correct_index": 1,
       "explanation": "The scene: il faisait froid."
@@ -166,7 +178,8 @@
       "options": [
         "avais",
         "aurai",
-        "ai eu"
+        "avoir",
+        "aurais"
       ],
       "correct_index": 0,
       "explanation": "How you felt: j'avais faim."
@@ -176,7 +189,8 @@
       "options": [
         "téléphonait",
         "a téléphoné",
-        "téléphone"
+        "téléphone",
+        "téléphonera"
       ],
       "correct_index": 1,
       "explanation": "A number of times, and over: a téléphoné."
@@ -186,7 +200,8 @@
       "options": [
         "faisais",
         "as fait",
-        "feras"
+        "feras",
+        "fais"
       ],
       "correct_index": 0,
       "explanation": "It was going on: faisais."
@@ -196,7 +211,8 @@
       "options": [
         "commençait",
         "commence",
-        "a commencé"
+        "a commencé",
+        "commencera"
       ],
       "correct_index": 2,
       "explanation": "It happened once: a commencé."
@@ -205,8 +221,9 @@
       "prompt": "Quand nous étions jeunes, nous ___ souvent. (danser)",
       "options": [
         "danserons",
-        "avons dansé",
-        "dansions"
+        "danser",
+        "dansions",
+        "danserions"
       ],
       "correct_index": 2,
       "explanation": "A habit: dansions."
@@ -216,7 +233,8 @@
       "options": [
         "tombais",
         "tomberai",
-        "suis tombé"
+        "suis tombé",
+        "tomberais"
       ],
       "correct_index": 2,
       "explanation": "\"Tout à coup\" says it happened: suis tombé."
@@ -226,7 +244,8 @@
       "options": [
         "aura",
         "avait",
-        "a eu"
+        "a eu",
+        "aurait"
       ],
       "correct_index": 1,
       "explanation": "The scene: il y avait."
@@ -236,7 +255,8 @@
       "options": [
         "ouvrira",
         "ouvrait",
-        "a ouvert"
+        "a ouvert",
+        "ouvrirait"
       ],
       "correct_index": 2,
       "explanation": "One thing after the other: a ouvert."

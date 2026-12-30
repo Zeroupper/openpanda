@@ -71,7 +71,8 @@
       "options": [
         "havde",
         "bliver",
-        "blev"
+        "blev",
+        "har"
       ],
       "correct_index": 2,
       "explanation": "What happened: blev."
@@ -81,7 +82,8 @@
       "options": [
         "af",
         "fra",
-        "ved"
+        "ved",
+        "med"
       ],
       "correct_index": 0,
       "explanation": "\"By\" is \"af\"."
@@ -91,7 +93,8 @@
       "options": [
         "lukker",
         "lukkes",
-        "lukkets"
+        "lukkets",
+        "lukke"
       ],
       "correct_index": 1,
       "explanation": "After \"skal\" use the -s form."
@@ -101,7 +104,8 @@
       "options": [
         "blive",
         "blevet",
-        "været"
+        "været",
+        "bliver"
       ],
       "correct_index": 1,
       "explanation": "\"Has been stolen\" is \"er blevet stjålet\"."
@@ -111,7 +115,8 @@
       "options": [
         "udlejede",
         "udlejes",
-        "udlejer"
+        "udlejer",
+        "udleje"
       ],
       "correct_index": 1,
       "explanation": "Signs use the -s form."
@@ -121,7 +126,8 @@
       "options": [
         "blev",
         "bliver",
-        "er"
+        "er",
+        "har"
       ],
       "correct_index": 0,
       "explanation": "What happened yesterday: blev."
@@ -131,7 +137,8 @@
       "options": [
         "er",
         "har",
-        "bliver"
+        "bliver",
+        "have"
       ],
       "correct_index": 2,
       "explanation": "It is going on: bliver."
@@ -141,7 +148,8 @@
       "options": [
         "har",
         "blev",
-        "er"
+        "er",
+        "havde"
       ],
       "correct_index": 2,
       "explanation": "A state: er."
@@ -151,7 +159,8 @@
       "options": [
         "løses",
         "løste",
-        "løser"
+        "løser",
+        "løse"
       ],
       "correct_index": 0,
       "explanation": "After \"kan\" use the -s form."
@@ -161,7 +170,8 @@
       "options": [
         "bages",
         "bagte",
-        "bagt"
+        "bagt",
+        "bage"
       ],
       "correct_index": 2,
       "explanation": "After \"blev\" comes the form in -t: bagt."
@@ -171,7 +181,8 @@
       "options": [
         "er",
         "må",
-        "har"
+        "har",
+        "bliver"
       ],
       "correct_index": 1,
       "explanation": "\"Must not be smoked\" is \"må ikke ryges\"."
@@ -181,7 +192,8 @@
       "options": [
         "Brevet var sender i går",
         "Brevet sendte i går",
-        "Brevet blev sendt i går"
+        "Brevet blev sendt i går",
+        "Brevet bliver sendte i går"
       ],
       "correct_index": 2,
       "explanation": "Blev + sendt."
@@ -191,7 +203,8 @@
       "options": [
         "opbevaret",
         "opbevares",
-        "opbevarer"
+        "opbevarer",
+        "opbevare"
       ],
       "correct_index": 1,
       "explanation": "After \"skal\" use the -s form."
@@ -201,7 +214,8 @@
       "options": [
         "blive",
         "blevet",
-        "været blevet"
+        "været blevet",
+        "bliver"
       ],
       "correct_index": 1,
       "explanation": "\"Have been invited\": er blevet inviteret."
@@ -211,7 +225,8 @@
       "options": [
         "taler",
         "tales",
-        "tale"
+        "tale",
+        "talt"
       ],
       "correct_index": 1,
       "explanation": "A general truth: the -s form."
@@ -221,7 +236,8 @@
       "options": [
         "fangede",
         "fanget",
-        "fange"
+        "fange",
+        "fanger"
       ],
       "correct_index": 1,
       "explanation": "After \"blev\" comes the form in -et."
@@ -231,7 +247,8 @@
       "options": [
         "serveres",
         "serveret",
-        "serverer"
+        "serverer",
+        "servere"
       ],
       "correct_index": 0,
       "explanation": "After \"skal\" the plain form with -s."
@@ -241,7 +258,8 @@
       "options": [
         "har",
         "er bliver",
-        "blev"
+        "blev",
+        "skal"
       ],
       "correct_index": 2,
       "explanation": "A single event in the past: \"blev\"."
@@ -251,7 +269,8 @@
       "options": [
         "blev åbne",
         "åbnet",
-        "åbnes"
+        "åbnes",
+        "åbne"
       ],
       "correct_index": 2,
       "explanation": "A habit can take the -s form."
@@ -261,7 +280,8 @@
       "options": [
         "fra",
         "af",
-        "med"
+        "med",
+        "ved"
       ],
       "correct_index": 1,
       "explanation": "By is \"af\"."

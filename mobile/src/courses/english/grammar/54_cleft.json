@@ -45,7 +45,8 @@
       "options": [
         "he",
         "which",
-        "who"
+        "who",
+        "whom"
       ],
       "correct_index": 2,
       "explanation": "Személy kiemelése: 'it was ... who'."
@@ -55,7 +56,8 @@
       "options": [
         "It",
         "That",
-        "What"
+        "What",
+        "Which"
       ],
       "correct_index": 2,
       "explanation": "'what' = az, amire."
@@ -65,7 +67,8 @@
       "options": [
         "that",
         "what",
-        "which"
+        "which",
+        "who"
       ],
       "correct_index": 0,
       "explanation": "Helyhatározó kiemelése: 'it was ... that'."
@@ -75,7 +78,8 @@
       "options": [
         "it is",
         "are",
-        "is"
+        "is",
+        "be"
       ],
       "correct_index": 2,
       "explanation": "Az 'all I want' egyes számú alany."
@@ -85,7 +89,8 @@
       "options": [
         "did",
         "is that",
-        "was"
+        "was",
+        "were"
       ],
       "correct_index": 2,
       "explanation": "'what he did was' + alapalak."
@@ -95,7 +100,8 @@
       "options": [
         "writing",
         "wrote",
-        "write"
+        "write",
+        "writes"
       ],
       "correct_index": 2,
       "explanation": "'what she did was' + alapalak."
@@ -105,7 +111,8 @@
       "options": [
         "It",
         "There",
-        "That"
+        "That",
+        "What"
       ],
       "correct_index": 0,
       "explanation": "Kiemelés: 'it was ... that'."
@@ -115,7 +122,8 @@
       "options": [
         "that",
         "than",
-        "when that"
+        "when that",
+        "what"
       ],
       "correct_index": 0,
       "explanation": "'it wasn't until ... that'."
@@ -125,7 +133,8 @@
       "options": [
         "were",
         "was",
-        "it was"
+        "it was",
+        "be"
       ],
       "correct_index": 1,
       "explanation": "A 'what'-mondat egyes számú alany."
@@ -135,7 +144,8 @@
       "options": [
         "why",
         "what",
-        "because"
+        "because",
+        "who"
       ],
       "correct_index": 0,
       "explanation": "'the reason why ... was'."
@@ -145,7 +155,8 @@
       "options": [
         "were",
         "was",
-        "are"
+        "are",
+        "be"
       ],
       "correct_index": 1,
       "explanation": "Az 'it' után mindig egyes szám áll: 'it was'."
@@ -155,7 +166,8 @@
       "options": [
         "is",
         "are",
-        "it is"
+        "it is",
+        "be"
       ],
       "correct_index": 0,
       "explanation": "Az 'it' felesleges, a 'what'-mondat maga az alany."
@@ -165,7 +177,8 @@
       "options": [
         "which it",
         "what",
-        "that"
+        "that",
+        "whose"
       ],
       "correct_index": 2,
       "explanation": "Kiemelés: 'it is ... that'."
@@ -175,7 +188,8 @@
       "options": [
         "that",
         "it",
-        "what"
+        "what",
+        "who"
       ],
       "correct_index": 0,
       "explanation": "Főnév után 'that' áll, 'what' nem."
@@ -185,7 +199,8 @@
       "options": [
         "What do I like is the food",
         "That I like is the food",
-        "What I like is the food"
+        "What I like is the food",
+        "What I like it is the food"
       ],
       "correct_index": 2,
       "explanation": "'what' + kijelentő szórend + 'is'."
@@ -195,7 +210,8 @@
       "options": [
         "It was Peter who helped",
         "It was Peter he helped",
-        "He was Peter who helped"
+        "He was Peter who helped",
+        "It was Peter which helped"
       ],
       "correct_index": 0,
       "explanation": "'it was ... who'."
@@ -205,7 +221,8 @@
       "options": [
         "where",
         "what",
-        "which"
+        "which",
+        "who"
       ],
       "correct_index": 0,
       "explanation": "Hely: 'the place where'."
@@ -215,7 +232,8 @@
       "options": [
         "it was",
         "was",
-        "were"
+        "were",
+        "be"
       ],
       "correct_index": 1,
       "explanation": "A 'what happened' egyes számú alany."
@@ -225,7 +243,8 @@
       "options": [
         "complains",
         "complained",
-        "complain"
+        "complain",
+        "complaining"
       ],
       "correct_index": 2,
       "explanation": "'all he did was' + alapalak."
@@ -235,7 +254,8 @@
       "options": [
         "what",
         "that",
-        "which"
+        "which",
+        "who"
       ],
       "correct_index": 1,
       "explanation": "Kérdésben is: 'is it ... that'."

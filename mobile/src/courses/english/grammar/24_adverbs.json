@@ -39,7 +39,8 @@
       "options": [
         "usually",
         "usual",
-        "am usually"
+        "am usually",
+        "very"
       ],
       "correct_index": 0,
       "explanation": "Gyakorisági határozó a főige előtt."
@@ -49,7 +50,8 @@
       "options": [
         "always",
         "always is",
-        "happily"
+        "happily",
+        "often is"
       ],
       "correct_index": 0,
       "explanation": "'be' ige UTÁN áll a gyakorisági határozó."
@@ -59,7 +61,8 @@
       "options": [
         "good",
         "well",
-        "goodly"
+        "goodly",
+        "nice"
       ],
       "correct_index": 1,
       "explanation": "'good' rendhagyó módhatározója: 'well'."
@@ -69,7 +72,8 @@
       "options": [
         "always",
         "very",
-        "well"
+        "well",
+        "usual"
       ],
       "correct_index": 0,
       "explanation": "A gyakorisági határozó 'always' a főige előtt áll."
@@ -79,7 +83,8 @@
       "options": [
         "never",
         "not",
-        "bad"
+        "bad",
+        "usual"
       ],
       "correct_index": 0,
       "explanation": "A 'never' gyakorisági határozó a főige előtt helyezkedik el."
@@ -89,7 +94,8 @@
       "options": [
         "good",
         "very",
-        "often"
+        "often",
+        "frequent"
       ],
       "correct_index": 2,
       "explanation": "Az 'often' gyakorisági határozó a főige előtt áll."
@@ -99,7 +105,8 @@
       "options": [
         "usually",
         "usual",
-        "well"
+        "well",
+        "frequent"
       ],
       "correct_index": 0,
       "explanation": "A 'usually' gyakorisági határozó a 'be' ige után áll."
@@ -109,7 +116,8 @@
       "options": [
         "well",
         "always",
-        "good"
+        "good",
+        "usual"
       ],
       "correct_index": 1,
       "explanation": "Az 'always' gyakorisági határozó a 'be' ige után áll."
@@ -119,7 +127,8 @@
       "options": [
         "quick",
         "good",
-        "quickly"
+        "quickly",
+        "rapid"
       ],
       "correct_index": 2,
       "explanation": "A módhatározó -ly végződéssel: quick → quickly."
@@ -129,7 +138,8 @@
       "options": [
         "correct",
         "correctly",
-        "true"
+        "true",
+        "exact"
       ],
       "correct_index": 1,
       "explanation": "Az -ly végzódéssel képzett módhatározó: correct → correctly."
@@ -139,7 +149,8 @@
       "options": [
         "many",
         "very",
-        "well"
+        "well",
+        "much"
       ],
       "correct_index": 1,
       "explanation": "Melléknevet a 'very' erősít: 'very quiet'."
@@ -149,7 +160,8 @@
       "options": [
         "careful",
         "carefully",
-        "slow"
+        "careless",
+        "good"
       ],
       "correct_index": 1,
       "explanation": "A módhatározó -ly végződéssel: careful → carefully."
@@ -159,7 +171,8 @@
       "options": [
         "well",
         "good",
-        "quick"
+        "quick",
+        "clear"
       ],
       "correct_index": 0,
       "explanation": "Igét jellemzünk, ezért határozószó kell: 'well'. A mondat végén, a tárgy után áll."
@@ -169,7 +182,8 @@
       "options": [
         "well",
         "never",
-        "good"
+        "good",
+        "usual"
       ],
       "correct_index": 1,
       "explanation": "Gyakorisági határozó a 'be' ige után áll: 'We are never late'."
@@ -179,7 +193,8 @@
       "options": [
         "usually",
         "very",
-        "good"
+        "good",
+        "usual"
       ],
       "correct_index": 0,
       "explanation": "Az 'usually' gyakorisági határozó a főige előtt helyezkedik el."
@@ -187,9 +202,10 @@
     {
       "prompt": "The music plays ___ in the concert hall.",
       "options": [
-        "loud",
+        "noisy",
         "loudly",
-        "soft"
+        "soft",
+        "quiet"
       ],
       "correct_index": 1,
       "explanation": "A módhatározó -ly végződéssel: loud → loudly."
@@ -199,7 +215,8 @@
       "options": [
         "many",
         "very",
-        "well"
+        "well",
+        "much"
       ],
       "correct_index": 1,
       "explanation": "A 'very' módhatározó az melléknév előtt áll, nem gyakorisági."
@@ -209,7 +226,8 @@
       "options": [
         "good",
         "well",
-        "often"
+        "often",
+        "frequent"
       ],
       "correct_index": 2,
       "explanation": "Az 'often' gyakorisági határozó a főige előtt áll."
@@ -219,7 +237,8 @@
       "options": [
         "clear",
         "clearly",
-        "good"
+        "good",
+        "careful"
       ],
       "correct_index": 1,
       "explanation": "A módhatározó -ly végződéssel: clear → clearly."
@@ -229,7 +248,8 @@
       "options": [
         "no",
         "not",
-        "don't"
+        "don't",
+        "doesn't"
       ],
       "correct_index": 1,
       "explanation": "A 'be' tagadása: 'are not'."
@@ -239,7 +259,8 @@
       "options": [
         "sometimes",
         "very",
-        "loud"
+        "loud",
+        "usual"
       ],
       "correct_index": 0,
       "explanation": "A 'sometimes' gyakorisági határozó a főige előtt helyezkedik el."
@@ -249,7 +270,8 @@
       "options": [
         "bright",
         "brightly",
-        "clear"
+        "clear",
+        "warm"
       ],
       "correct_index": 1,
       "explanation": "A módhatározó -ly végződéssel: bright → brightly."
@@ -259,7 +281,8 @@
       "options": [
         "many",
         "very",
-        "well"
+        "well",
+        "much"
       ],
       "correct_index": 1,
       "explanation": "A 'very' módhatározó az melléknév előtt áll a 'be' ige után."
@@ -269,7 +292,8 @@
       "options": [
         "always",
         "very",
-        "quick"
+        "quick",
+        "usual"
       ],
       "correct_index": 0,
       "explanation": "Az 'always' gyakorisági határozó a főige előtt áll."
@@ -279,7 +303,8 @@
       "options": [
         "hard",
         "hardly",
-        "good"
+        "good",
+        "careful"
       ],
       "correct_index": 0,
       "explanation": "A 'hard' határozóként is 'hard'; a 'hardly' jelentése 'alig'."
@@ -289,7 +314,8 @@
       "options": [
         "usual",
         "usually",
-        "well"
+        "well",
+        "frequent"
       ],
       "correct_index": 1,
       "explanation": "Az 'usually' gyakorisági határozó a 'be' ige után áll."
@@ -299,7 +325,8 @@
       "options": [
         "good",
         "goodly",
-        "well"
+        "well",
+        "fluent"
       ],
       "correct_index": 2,
       "explanation": "A 'well' rendhagyó módhatározó, 'good' helyett használjuk."
@@ -309,7 +336,8 @@
       "options": [
         "never",
         "bad",
-        "slow"
+        "slow",
+        "usual"
       ],
       "correct_index": 0,
       "explanation": "A 'never' gyakorisági határozó a főige előtt helyezkedik el."
@@ -319,7 +347,8 @@
       "options": [
         "quick",
         "quickly",
-        "good"
+        "good",
+        "sudden"
       ],
       "correct_index": 1,
       "explanation": "A módhatározó -ly végződéssel: quick → quickly."
@@ -329,7 +358,8 @@
       "options": [
         "many",
         "well",
-        "very"
+        "very",
+        "lot"
       ],
       "correct_index": 2,
       "explanation": "A 'very' módhatározó az melléknév előtt áll a 'be' ige után."
@@ -339,7 +369,8 @@
       "options": [
         "always",
         "very",
-        "well"
+        "well",
+        "usual"
       ],
       "correct_index": 0,
       "explanation": "Az 'always' gyakorisági határozó a főige előtt áll."
@@ -349,7 +380,8 @@
       "options": [
         "excellent",
         "excellently",
-        "bad"
+        "bad",
+        "good"
       ],
       "correct_index": 1,
       "explanation": "A módhatározó -ly végződéssel: excellent → excellently."
@@ -359,7 +391,8 @@
       "options": [
         "many",
         "well",
-        "very"
+        "very",
+        "much"
       ],
       "correct_index": 2,
       "explanation": "A 'very' módhatározó az melléknév előtt áll a 'be' ige után."
@@ -369,7 +402,8 @@
       "options": [
         "sometimes",
         "good",
-        "fast"
+        "fast",
+        "frequent"
       ],
       "correct_index": 0,
       "explanation": "A 'sometimes' gyakorisági határozó a főige előtt helyezkedik el."
@@ -379,7 +413,8 @@
       "options": [
         "beautiful",
         "beautifully",
-        "good"
+        "good",
+        "clear"
       ],
       "correct_index": 1,
       "explanation": "A módhatározó -ly végződéssel: beautiful → beautifully."
@@ -389,7 +424,8 @@
       "options": [
         "many",
         "well",
-        "very"
+        "very",
+        "much"
       ],
       "correct_index": 2,
       "explanation": "A 'very' módhatározó az melléknév előtt áll a 'be' ige után."
@@ -399,7 +435,8 @@
       "options": [
         "often",
         "quick",
-        "well"
+        "well",
+        "usual"
       ],
       "correct_index": 0,
       "explanation": "Az 'often' gyakorisági határozó a főige előtt helyezkedik el."
@@ -409,7 +446,8 @@
       "options": [
         "beautiful",
         "beautifully",
-        "soft"
+        "soft",
+        "careful"
       ],
       "correct_index": 1,
       "explanation": "A módhatározó -ly végződéssel: beautiful → beautifully."
@@ -419,7 +457,8 @@
       "options": [
         "many",
         "well",
-        "very"
+        "very",
+        "much"
       ],
       "correct_index": 2,
       "explanation": "A 'very' módhatározó az melléknév előtt áll a 'be' ige után."
@@ -429,7 +468,8 @@
       "options": [
         "sometimes",
         "bad",
-        "quick"
+        "quick",
+        "frequent"
       ],
       "correct_index": 0,
       "explanation": "A 'sometimes' gyakorisági határozó a főige előtt helyezkedik el."
@@ -437,9 +477,10 @@
     {
       "prompt": "The clock ticks ___ in the quiet room.",
       "options": [
-        "loud",
+        "noisy",
         "loudly",
-        "slow"
+        "quiet",
+        "soft"
       ],
       "correct_index": 1,
       "explanation": "A módhatározó -ly végződéssel: loud → loudly."
@@ -449,7 +490,8 @@
       "options": [
         "many",
         "well",
-        "very"
+        "very",
+        "lots"
       ],
       "correct_index": 2,
       "explanation": "A 'very' módhatározó az melléknév előtt áll a 'be' ige után."
@@ -459,7 +501,8 @@
       "options": [
         "never",
         "very",
-        "good"
+        "good",
+        "usual"
       ],
       "correct_index": 0,
       "explanation": "A 'never' gyakorisági határozó a főige előtt áll."
@@ -469,7 +512,8 @@
       "options": [
         "quick",
         "quickly",
-        "good"
+        "good",
+        "rapid"
       ],
       "correct_index": 1,
       "explanation": "A módhatározó -ly végződéssel: quick → quickly."
@@ -479,7 +523,8 @@
       "options": [
         "many",
         "much",
-        "very"
+        "very",
+        "lots"
       ],
       "correct_index": 2,
       "explanation": "A 'very' módhatározó az melléknév előtt áll a 'be' ige után."
@@ -489,7 +534,8 @@
       "options": [
         "usually",
         "very",
-        "good"
+        "good",
+        "frequent"
       ],
       "correct_index": 0,
       "explanation": "Az 'usually' gyakorisági határozó a főige előtt helyezkedik el."
@@ -499,7 +545,8 @@
       "options": [
         "graceful",
         "gracefully",
-        "grace"
+        "grace",
+        "elegant"
       ],
       "correct_index": 1,
       "explanation": "A módhatározó -ly végződéssel: graceful → gracefully."
@@ -509,7 +556,8 @@
       "options": [
         "many",
         "well",
-        "very"
+        "very",
+        "much"
       ],
       "correct_index": 2,
       "explanation": "A 'very' módhatározó az melléknév előtt áll a 'be' ige után."
@@ -519,7 +567,8 @@
       "options": [
         "always",
         "good",
-        "fast"
+        "fast",
+        "usual"
       ],
       "correct_index": 0,
       "explanation": "Az 'always' gyakorisági határozó a főige előtt áll."
@@ -529,7 +578,8 @@
       "options": [
         "usual",
         "usually",
-        "good"
+        "good",
+        "very"
       ],
       "correct_index": 1,
       "explanation": "A gyakoriság határozó (usually) a főige előtt áll."

@@ -53,7 +53,8 @@
       "options": [
         "med",
         "for",
-        "til"
+        "til",
+        "af"
       ],
       "correct_index": 1,
       "explanation": "It is \"glad for\"."
@@ -63,7 +64,8 @@
       "options": [
         "for",
         "på",
-        "af"
+        "af",
+        "med"
       ],
       "correct_index": 2,
       "explanation": "It is \"stolt af\"."
@@ -73,7 +75,8 @@
       "options": [
         "over",
         "for",
-        "af"
+        "af",
+        "på"
       ],
       "correct_index": 2,
       "explanation": "It is \"ked af\"."
@@ -83,7 +86,8 @@
       "options": [
         "med",
         "af",
-        "til"
+        "til",
+        "hos"
       ],
       "correct_index": 0,
       "explanation": "Married to is \"gift med\"."
@@ -93,7 +97,8 @@
       "options": [
         "på",
         "med",
-        "til"
+        "til",
+        "af"
       ],
       "correct_index": 2,
       "explanation": "Used to is \"vant til\"."
@@ -103,7 +108,8 @@
       "options": [
         "med",
         "på",
-        "af"
+        "af",
+        "for"
       ],
       "correct_index": 1,
       "explanation": "Angry with somebody is \"vred på\"."
@@ -113,7 +119,8 @@
       "options": [
         "på",
         "med",
-        "i"
+        "i",
+        "af"
       ],
       "correct_index": 2,
       "explanation": "In love with is \"forelsket i\"."
@@ -123,7 +130,8 @@
       "options": [
         "for",
         "af",
-        "med"
+        "med",
+        "på"
       ],
       "correct_index": 1,
       "explanation": "Tired of is \"træt af\"."
@@ -133,7 +141,8 @@
       "options": [
         "for",
         "af",
-        "med"
+        "med",
+        "på"
       ],
       "correct_index": 2,
       "explanation": "Done with is \"færdig med\"."
@@ -143,7 +152,8 @@
       "options": [
         "fra",
         "på",
-        "af"
+        "af",
+        "til"
       ],
       "correct_index": 2,
       "explanation": "Dependent on is \"afhængig af\"."
@@ -153,7 +163,8 @@
       "options": [
         "for",
         "på",
-        "med"
+        "med",
+        "til"
       ],
       "correct_index": 2,
       "explanation": "Crazy about is \"vild med\"."
@@ -163,7 +174,8 @@
       "options": [
         "til",
         "i",
-        "med"
+        "med",
+        "på"
       ],
       "correct_index": 2,
       "explanation": "You agree \"med\" a person."
@@ -173,7 +185,8 @@
       "options": [
         "til",
         "på",
-        "i"
+        "i",
+        "af"
       ],
       "correct_index": 2,
       "explanation": "You agree \"i\" what is said."
@@ -183,7 +196,8 @@
       "options": [
         "for",
         "på",
-        "med"
+        "med",
+        "af"
       ],
       "correct_index": 0,
       "explanation": "Known for is \"kendt for\"."
@@ -193,7 +207,8 @@
       "options": [
         "af",
         "for",
-        "om"
+        "om",
+        "på"
       ],
       "correct_index": 1,
       "explanation": "\"Bange for\" also keeps its small word at the end of a question."
@@ -203,7 +218,8 @@
       "options": [
         "af",
         "for",
-        "på"
+        "på",
+        "over"
       ],
       "correct_index": 1,
       "explanation": "Responsible for is \"ansvarlig for\"."
@@ -213,7 +229,8 @@
       "options": [
         "for",
         "over",
-        "om"
+        "om",
+        "på"
       ],
       "correct_index": 1,
       "explanation": "Surprised at is \"overrasket over\"."
@@ -223,7 +240,8 @@
       "options": [
         "på",
         "til",
-        "af"
+        "af",
+        "i"
       ],
       "correct_index": 0,
       "explanation": "Sure of is \"sikker på\", also before \"at\"."
@@ -233,7 +251,8 @@
       "options": [
         "på",
         "af",
-        "med"
+        "med",
+        "for"
       ],
       "correct_index": 2,
       "explanation": "Satisfied with is \"tilfreds med\"."
@@ -243,7 +262,8 @@
       "options": [
         "end",
         "fra",
-        "til"
+        "til",
+        "af"
       ],
       "correct_index": 1,
       "explanation": "Different from is \"forskellig fra\". \"End\" is for comparing with -ere."
@@ -253,7 +273,8 @@
       "options": [
         "om",
         "til",
-        "på"
+        "på",
+        "af"
       ],
       "correct_index": 2,
       "explanation": "Aware of is \"opmærksom på\"."

@@ -71,7 +71,8 @@
       "options": [
         "en",
         "à",
-        "au"
+        "au",
+        "aux"
       ],
       "correct_index": 1,
       "explanation": "Towns take \"à\"."
@@ -81,7 +82,8 @@
       "options": [
         "en",
         "au",
-        "à"
+        "à",
+        "aux"
       ],
       "correct_index": 0,
       "explanation": "Countries in -e take \"en\"."
@@ -91,7 +93,8 @@
       "options": [
         "à",
         "en",
-        "au"
+        "au",
+        "aux"
       ],
       "correct_index": 2,
       "explanation": "\"Canada\" is masculine: au Canada."
@@ -101,7 +104,8 @@
       "options": [
         "aux",
         "au",
-        "en"
+        "en",
+        "à la"
       ],
       "correct_index": 0,
       "explanation": "\"Les États-Unis\" is plural: aux États-Unis."
@@ -111,7 +115,8 @@
       "options": [
         "à le",
         "à la",
-        "au"
+        "au",
+        "à l'"
       ],
       "correct_index": 2,
       "explanation": "\"À\" and \"le\" melt into \"au\"."
@@ -121,7 +126,8 @@
       "options": [
         "à l'",
         "au",
-        "à la"
+        "à la",
+        "à les"
       ],
       "correct_index": 0,
       "explanation": "Before a vowel: à l'école."
@@ -131,7 +137,8 @@
       "options": [
         "à",
         "au",
-        "à la"
+        "à la",
+        "à l'"
       ],
       "correct_index": 2,
       "explanation": "\"Plage\" is feminine: à la plage."
@@ -141,7 +148,8 @@
       "options": [
         "à la",
         "chez le",
-        "au"
+        "au",
+        "en le"
       ],
       "correct_index": 1,
       "explanation": "To a person: chez le dentiste."
@@ -151,7 +159,8 @@
       "options": [
         "chez",
         "en",
-        "à"
+        "à",
+        "au"
       ],
       "correct_index": 0,
       "explanation": "At home: chez moi."
@@ -161,7 +170,8 @@
       "options": [
         "de la",
         "de le",
-        "du"
+        "du",
+        "de l'"
       ],
       "correct_index": 2,
       "explanation": "\"De\" and \"le\" melt into \"du\"."
@@ -171,7 +181,8 @@
       "options": [
         "du",
         "de la",
-        "à la"
+        "à la",
+        "de"
       ],
       "correct_index": 1,
       "explanation": "\"Près de\", and \"gare\" is feminine: près de la gare."
@@ -181,7 +192,8 @@
       "options": [
         "à les",
         "au",
-        "aux"
+        "aux",
+        "à l'"
       ],
       "correct_index": 2,
       "explanation": "\"À\" and \"les\" melt into \"aux\"."
@@ -191,7 +203,8 @@
       "options": [
         "en",
         "au",
-        "à l'"
+        "à l'",
+        "aux"
       ],
       "correct_index": 0,
       "explanation": "A country with a vowel: en Italie."
@@ -201,7 +214,8 @@
       "options": [
         "de",
         "à la",
-        "du"
+        "du",
+        "de la"
       ],
       "correct_index": 0,
       "explanation": "A town takes no article: de Londres."
@@ -211,7 +225,8 @@
       "options": [
         "au",
         "en",
-        "à la"
+        "à la",
+        "aux"
       ],
       "correct_index": 0,
       "explanation": "\"Restaurant\" is masculine: au restaurant."
@@ -221,7 +236,8 @@
       "options": [
         "des",
         "de les",
-        "du"
+        "du",
+        "de la"
       ],
       "correct_index": 0,
       "explanation": "\"De\" and \"les\" melt into \"des\"."
@@ -231,7 +247,8 @@
       "options": [
         "chez",
         "en",
-        "à"
+        "à",
+        "au"
       ],
       "correct_index": 0,
       "explanation": "At somebody's home: chez mes parents."
@@ -241,7 +258,8 @@
       "options": [
         "au",
         "à la",
-        "à l'"
+        "à l'",
+        "aux"
       ],
       "correct_index": 2,
       "explanation": "Before a silent h: à l'hôpital."
@@ -251,7 +269,8 @@
       "options": [
         "au",
         "à",
-        "en"
+        "en",
+        "à la"
       ],
       "correct_index": 0,
       "explanation": "\"Japon\" is masculine: au Japon."
@@ -261,7 +280,8 @@
       "options": [
         "dans",
         "chez",
-        "sur"
+        "sur",
+        "en"
       ],
       "correct_index": 2,
       "explanation": "\"On\" is \"sur\": sur la table."

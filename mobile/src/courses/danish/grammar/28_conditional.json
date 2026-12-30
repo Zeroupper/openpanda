@@ -55,7 +55,8 @@
       "options": [
         "var",
         "ville være",
-        "er"
+        "er",
+        "har været"
       ],
       "correct_index": 0,
       "explanation": "Imagined: the past after \"hvis\"."
@@ -65,7 +66,8 @@
       "options": [
         "ville",
         "vil",
-        "havde"
+        "havde",
+        "har"
       ],
       "correct_index": 0,
       "explanation": "Imagined: \"ville\" in the other part."
@@ -75,7 +77,8 @@
       "options": [
         "bliver",
         "ville",
-        "blev"
+        "blev",
+        "blive"
       ],
       "correct_index": 0,
       "explanation": "It can really happen: the present."
@@ -85,7 +88,8 @@
       "options": [
         "have sagt",
         "har sagt",
-        "sagde"
+        "sagde",
+        "have sige"
       ],
       "correct_index": 0,
       "explanation": "Too late: ville have + sagt."
@@ -95,7 +99,8 @@
       "options": [
         "var",
         "bliver",
-        "er"
+        "er",
+        "ville være"
       ],
       "correct_index": 0,
       "explanation": "\"If I were you\" is \"hvis jeg var dig\"."
@@ -105,7 +110,8 @@
       "options": [
         "gøre",
         "gjorde",
-        "gør"
+        "gør",
+        "gjort"
       ],
       "correct_index": 0,
       "explanation": "After \"ville\" comes the plain verb."
@@ -115,7 +121,8 @@
       "options": [
         "Hvis",
         "Havde",
-        "Har"
+        "Har",
+        "Ville"
       ],
       "correct_index": 1,
       "explanation": "Without \"hvis\" the verb comes first: havde jeg."
@@ -125,7 +132,8 @@
       "options": [
         "ville arbejde",
         "arbejdede",
-        "arbejder"
+        "arbejder",
+        "arbejde"
       ],
       "correct_index": 1,
       "explanation": "Imagined: the past after \"hvis\", never \"ville\"."
@@ -135,7 +143,8 @@
       "options": [
         "ville",
         "havde",
-        "har"
+        "har",
+        "var"
       ],
       "correct_index": 1,
       "explanation": "Too late: havde taget."
@@ -145,7 +154,8 @@
       "options": [
         "går",
         "ville gå",
-        "gik"
+        "gik",
+        "gå"
       ],
       "correct_index": 0,
       "explanation": "It can really happen: the present."
@@ -155,7 +165,8 @@
       "options": [
         "ville have",
         "havde",
-        "har"
+        "har",
+        "have"
       ],
       "correct_index": 1,
       "explanation": "Imagined: the past."
@@ -165,7 +176,8 @@
       "options": [
         "tager jeg",
         "ville jeg tage",
-        "jeg ville tage"
+        "jeg ville tage",
+        "jeg tog"
       ],
       "correct_index": 1,
       "explanation": "Verb right after the comma, and \"ville\"."
@@ -175,7 +187,8 @@
       "options": [
         "Hvis jeg ved det",
         "Hvis jeg ville vide det",
-        "Hvis jeg vidste det"
+        "Hvis jeg vidste det",
+        "Hvis jeg vide det"
       ],
       "correct_index": 2,
       "explanation": "Imagined: the past of \"vide\"."
@@ -185,7 +198,8 @@
       "options": [
         "bad dig",
         "ville bede dig",
-        "beder dig"
+        "beder dig",
+        "bede dig"
       ],
       "correct_index": 0,
       "explanation": "Imagined: the past of \"bede\" is \"bad\"."
@@ -195,7 +209,8 @@
       "options": [
         "spiste",
         "spise",
-        "spist"
+        "spist",
+        "spiser"
       ],
       "correct_index": 2,
       "explanation": "After \"ville have\" comes \"spist\"."
@@ -205,7 +220,8 @@
       "options": [
         "var",
         "er",
-        "være"
+        "være",
+        "været"
       ],
       "correct_index": 2,
       "explanation": "After \"ville\" comes the plain verb."
@@ -215,7 +231,8 @@
       "options": [
         "havde",
         "ville have",
-        "har"
+        "har",
+        "have"
       ],
       "correct_index": 0,
       "explanation": "Imagined: the past after \"hvis\"."
@@ -225,7 +242,8 @@
       "options": [
         "vil",
         "ville",
-        "havde"
+        "havde",
+        "har"
       ],
       "correct_index": 1,
       "explanation": "Too late: \"ville have\" in the other part."
@@ -235,7 +253,8 @@
       "options": [
         "kommer",
         "ville komme",
-        "kom"
+        "kom",
+        "komme"
       ],
       "correct_index": 0,
       "explanation": "It can really happen: the present."
@@ -245,7 +264,8 @@
       "options": [
         "kan",
         "kunne",
-        "ville kunne"
+        "ville kunne",
+        "kunnet"
       ],
       "correct_index": 1,
       "explanation": "Imagined: the past after \"hvis\"."

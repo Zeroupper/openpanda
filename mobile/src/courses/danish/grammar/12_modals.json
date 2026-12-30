@@ -63,7 +63,8 @@
       "options": [
         "svømme",
         "at svømme",
-        "svømmer"
+        "svømmer",
+        "svømmede"
       ],
       "correct_index": 0,
       "explanation": "After \"kan\" there is no \"at\" and no -r."
@@ -73,7 +74,8 @@
       "options": [
         "vil",
         "skal",
-        "kan"
+        "kan",
+        "er"
       ],
       "correct_index": 1,
       "explanation": "\"Have to\" is \"skal\"."
@@ -81,9 +83,10 @@
     {
       "prompt": "Hun ___ gerne have en kop te.",
       "options": [
-        "skal",
-        "må",
-        "vil"
+        "bliver",
+        "gør",
+        "vil",
+        "har"
       ],
       "correct_index": 2,
       "explanation": "\"Vil gerne have\" is \"would like\"."
@@ -93,7 +96,8 @@
       "options": [
         "Skal",
         "Vil",
-        "Må"
+        "Må",
+        "Er"
       ],
       "correct_index": 2,
       "explanation": "Ask for permission with \"må\"."
@@ -103,7 +107,8 @@
       "options": [
         "vil",
         "må",
-        "kan"
+        "kan",
+        "har"
       ],
       "correct_index": 2,
       "explanation": "\"Can\" is \"kan\"."
@@ -113,7 +118,8 @@
       "options": [
         "kan",
         "vil",
-        "må"
+        "må",
+        "er"
       ],
       "correct_index": 2,
       "explanation": "A ban is \"må ikke\"."
@@ -123,7 +129,8 @@
       "options": [
         "arbejde",
         "arbejder",
-        "at arbejde"
+        "at arbejde",
+        "arbejdede"
       ],
       "correct_index": 0,
       "explanation": "After \"skal\" there is no \"at\" and no -r."
@@ -133,7 +140,8 @@
       "options": [
         "har",
         "at have",
-        "have"
+        "have",
+        "haver"
       ],
       "correct_index": 2,
       "explanation": "After \"vil\" comes the plain verb."
@@ -143,7 +151,8 @@
       "options": [
         "skal",
         "kan",
-        "må"
+        "må",
+        "er"
       ],
       "correct_index": 0,
       "explanation": "A plan is \"skal\", and \"go\" can be left out."
@@ -153,7 +162,8 @@
       "options": [
         "hjælpe",
         "hjælper",
-        "at hjælpe"
+        "at hjælpe",
+        "hjulpet"
       ],
       "correct_index": 0,
       "explanation": "After \"kan\" there is no \"at\" and no -r."
@@ -163,7 +173,8 @@
       "options": [
         "Han vil sover",
         "Han vil sove",
-        "Han vil at sove"
+        "Han vil at sove",
+        "Han vil sovet"
       ],
       "correct_index": 1,
       "explanation": "After \"vil\" comes the plain verb."
@@ -173,7 +184,8 @@
       "options": [
         "Jeg skal gå nu",
         "Jeg skal går nu",
-        "Jeg har at gå nu"
+        "Jeg har at gå nu",
+        "Jeg skal at gå nu"
       ],
       "correct_index": 0,
       "explanation": "\"Have to\" is \"skal\", not \"har\"."
@@ -183,7 +195,8 @@
       "options": [
         "må",
         "er",
-        "kan"
+        "kan",
+        "har"
       ],
       "correct_index": 2,
       "explanation": "\"Can't\" is \"kan ikke\"."
@@ -193,7 +206,8 @@
       "options": [
         "må",
         "vil",
-        "skal"
+        "skal",
+        "er"
       ],
       "correct_index": 1,
       "explanation": "\"Want\" is \"vil\"."
@@ -203,7 +217,8 @@
       "options": [
         "går",
         "gå",
-        "at gå"
+        "at gå",
+        "gået"
       ],
       "correct_index": 1,
       "explanation": "After \"skal\" comes the plain verb."
@@ -213,7 +228,8 @@
       "options": [
         "låne",
         "at låne",
-        "låner"
+        "låner",
+        "lånt"
       ],
       "correct_index": 0,
       "explanation": "After \"må\" comes the plain verb."
@@ -223,7 +239,8 @@
       "options": [
         "bliver",
         "skal",
-        "må"
+        "må",
+        "har"
       ],
       "correct_index": 2,
       "explanation": "Being allowed is \"må gerne\"."
@@ -233,7 +250,8 @@
       "options": [
         "at gå",
         "går",
-        "gå"
+        "gå",
+        "gået"
       ],
       "correct_index": 2,
       "explanation": "After \"skal\" the plain verb, without \"at\"."
@@ -243,7 +261,8 @@
       "options": [
         "kan",
         "vil",
-        "må"
+        "må",
+        "er"
       ],
       "correct_index": 0,
       "explanation": "Knowing how to is \"kan\"."
@@ -253,7 +272,8 @@
       "options": [
         "Hun vil arbejde",
         "Hun er at arbejde",
-        "Hun skal arbejde"
+        "Hun skal arbejde",
+        "Hun skal arbejder"
       ],
       "correct_index": 2,
       "explanation": "Having to is \"skal\". \"Vil\" is wanting to."

@@ -45,7 +45,8 @@
       "options": [
         "to break",
         "breaking",
-        "break"
+        "break",
+        "broken"
       ],
       "correct_index": 1,
       "explanation": "A 'deny' után -ing áll."
@@ -55,7 +56,8 @@
       "options": [
         "us to go",
         "to go",
-        "going"
+        "going",
+        "we going"
       ],
       "correct_index": 2,
       "explanation": "A 'suggest' után -ing áll, soha nem 'to'."
@@ -65,7 +67,8 @@
       "options": [
         "to call",
         "me to call",
-        "calling"
+        "calling",
+        "call"
       ],
       "correct_index": 0,
       "explanation": "A 'promise' után 'to' áll."
@@ -75,7 +78,8 @@
       "options": [
         "to drink",
         "drink",
-        "drinking"
+        "drinking",
+        "drank"
       ],
       "correct_index": 0,
       "explanation": "'advise' + személy + 'to'."
@@ -85,7 +89,8 @@
       "options": [
         "answer",
         "answering",
-        "to answer"
+        "to answer",
+        "answered"
       ],
       "correct_index": 2,
       "explanation": "A 'refuse' után 'to' áll."
@@ -95,7 +100,8 @@
       "options": [
         "for being",
         "of being",
-        "to be"
+        "to be",
+        "for be"
       ],
       "correct_index": 0,
       "explanation": "'apologise for' + -ing."
@@ -105,7 +111,8 @@
       "options": [
         "of stealing",
         "to steal",
-        "for stealing"
+        "for stealing",
+        "of steal"
       ],
       "correct_index": 0,
       "explanation": "'accuse somebody of' + -ing."
@@ -115,7 +122,8 @@
       "options": [
         "in paying",
         "to pay",
-        "on paying"
+        "on paying",
+        "on pay"
       ],
       "correct_index": 2,
       "explanation": "'insist on' + -ing."
@@ -125,7 +133,8 @@
       "options": [
         "buying",
         "to buy",
-        "buy"
+        "buy",
+        "bought"
       ],
       "correct_index": 1,
       "explanation": "'remind' + személy + 'to'."
@@ -135,7 +144,8 @@
       "options": [
         "don't swim",
         "to not swimming",
-        "not to swim"
+        "not to swim",
+        "not swim"
       ],
       "correct_index": 2,
       "explanation": "Tagadás: 'warn' + személy + 'not to'."
@@ -145,7 +155,8 @@
       "options": [
         "making",
         "make",
-        "to make"
+        "to make",
+        "made"
       ],
       "correct_index": 0,
       "explanation": "Az 'admit' után -ing áll."
@@ -155,7 +166,8 @@
       "options": [
         "helping",
         "to help",
-        "help"
+        "help",
+        "helped"
       ],
       "correct_index": 1,
       "explanation": "Az 'offer' után 'to' áll."
@@ -165,7 +177,8 @@
       "options": [
         "told",
         "explained",
-        "said"
+        "said",
+        "suggested"
       ],
       "correct_index": 0,
       "explanation": "Csak a 'tell' után áll közvetlenül a személy."
@@ -175,7 +188,8 @@
       "options": [
         "reminded",
         "told",
-        "said"
+        "said",
+        "asked"
       ],
       "correct_index": 2,
       "explanation": "Személy nélkül 'said'. A másik kettő személyt kér."
@@ -185,7 +199,8 @@
       "options": [
         "on winning",
         "for win",
-        "to win"
+        "to win",
+        "on win"
       ],
       "correct_index": 0,
       "explanation": "'congratulate somebody on' + -ing."
@@ -195,7 +210,8 @@
       "options": [
         "to me",
         "for me it",
-        "me"
+        "me",
+        "me it"
       ],
       "correct_index": 0,
       "explanation": "Az 'explain' után a személy elé 'to' kell."
@@ -205,7 +221,8 @@
       "options": [
         "to take",
         "taking",
-        "you taking to"
+        "you taking to",
+        "to taking"
       ],
       "correct_index": 1,
       "explanation": "A 'recommend' után -ing áll."
@@ -215,7 +232,8 @@
       "options": [
         "to see",
         "see",
-        "seeing"
+        "seeing",
+        "seen"
       ],
       "correct_index": 1,
       "explanation": "'suggest that' + alany + alapalak."
@@ -225,7 +243,8 @@
       "options": [
         "to meet",
         "meet",
-        "meeting"
+        "meeting",
+        "met"
       ],
       "correct_index": 0,
       "explanation": "Az 'agree' után 'to' áll."
@@ -235,7 +254,8 @@
       "options": [
         "She suggested that we go",
         "She suggested to go us",
-        "She suggested us to go"
+        "She suggested us to go",
+        "She suggested us go"
       ],
       "correct_index": 0,
       "explanation": "A 'suggest' után nem állhat személy + 'to'."

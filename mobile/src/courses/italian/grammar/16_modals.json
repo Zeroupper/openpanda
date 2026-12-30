@@ -65,7 +65,8 @@
       "options": [
         "può",
         "posso",
-        "puoi"
+        "puoi",
+        "possono"
       ],
       "correct_index": 1,
       "explanation": "Potere: io posso."
@@ -75,7 +76,8 @@
       "options": [
         "puoi",
         "poti",
-        "può"
+        "può",
+        "potete"
       ],
       "correct_index": 0,
       "explanation": "Potere: tu puoi."
@@ -85,7 +87,8 @@
       "options": [
         "puó",
         "puoi",
-        "può"
+        "può",
+        "posso"
       ],
       "correct_index": 2,
       "explanation": "Potere: lui può, with a grave accent."
@@ -95,7 +98,8 @@
       "options": [
         "potiamo",
         "possiamo",
-        "potete"
+        "potete",
+        "possono"
       ],
       "correct_index": 1,
       "explanation": "Potere: noi possiamo."
@@ -105,7 +109,8 @@
       "options": [
         "potono",
         "possono",
-        "può"
+        "può",
+        "potete"
       ],
       "correct_index": 1,
       "explanation": "Potere: loro possono."
@@ -115,7 +120,8 @@
       "options": [
         "volo",
         "vuole",
-        "voglio"
+        "voglio",
+        "volere"
       ],
       "correct_index": 2,
       "explanation": "Volere: io voglio."
@@ -125,7 +131,8 @@
       "options": [
         "vuole",
         "vuoi",
-        "voli"
+        "voli",
+        "voglio"
       ],
       "correct_index": 1,
       "explanation": "Volere: tu vuoi."
@@ -135,7 +142,8 @@
       "options": [
         "vuole",
         "volono",
-        "vogliono"
+        "vogliono",
+        "volete"
       ],
       "correct_index": 2,
       "explanation": "Volere: loro vogliono."
@@ -145,7 +153,8 @@
       "options": [
         "Vorrei",
         "Vuoi",
-        "Vuole"
+        "Vuole",
+        "Vorrebbe"
       ],
       "correct_index": 0,
       "explanation": "\"I would like\" is \"vorrei\"."
@@ -155,7 +164,8 @@
       "options": [
         "deve",
         "devo",
-        "dovo"
+        "dovo",
+        "devi"
       ],
       "correct_index": 1,
       "explanation": "Dovere: io devo."
@@ -165,7 +175,8 @@
       "options": [
         "doviamo",
         "dovete",
-        "dobbiamo"
+        "dobbiamo",
+        "devono"
       ],
       "correct_index": 2,
       "explanation": "Dovere: noi dobbiamo."
@@ -175,7 +186,8 @@
       "options": [
         "dovete",
         "devete",
-        "dobbiamo"
+        "dobbiamo",
+        "devono"
       ],
       "correct_index": 0,
       "explanation": "Dovere: voi dovete."
@@ -185,7 +197,8 @@
       "options": [
         "chiamo",
         "chiamare",
-        "chiamato"
+        "chiamato",
+        "chiama"
       ],
       "correct_index": 1,
       "explanation": "After \"devo\" the verb stays in the infinitive."
@@ -195,7 +208,8 @@
       "options": [
         "mangiato",
         "mangiare",
-        "mangiamo"
+        "mangiamo",
+        "mangia"
       ],
       "correct_index": 1,
       "explanation": "After \"vogliamo\" the verb stays in the infinitive."
@@ -205,7 +219,8 @@
       "options": [
         "deve",
         "sa",
-        "vuole"
+        "vuole",
+        "sta"
       ],
       "correct_index": 1,
       "explanation": "A skill you learned takes \"sapere\": sa nuotare."
@@ -215,7 +230,8 @@
       "options": [
         "voglio",
         "devo",
-        "so"
+        "so",
+        "sto"
       ],
       "correct_index": 2,
       "explanation": "A skill you learned takes \"sapere\": so guidare."
@@ -225,7 +241,8 @@
       "options": [
         "so",
         "devo",
-        "voglio"
+        "voglio",
+        "posso"
       ],
       "correct_index": 1,
       "explanation": "\"Must\" is \"dovere\": devo."
@@ -235,7 +252,8 @@
       "options": [
         "devo",
         "so",
-        "posso"
+        "posso",
+        "sto"
       ],
       "correct_index": 2,
       "explanation": "\"May I\" is \"posso\"."
@@ -245,7 +263,8 @@
       "options": [
         "vuole",
         "volete",
-        "vuoi"
+        "vuoi",
+        "voglio"
       ],
       "correct_index": 2,
       "explanation": "Volere: tu vuoi."
@@ -255,7 +274,8 @@
       "options": [
         "voliete",
         "volete",
-        "vuoi"
+        "vuoi",
+        "vogliono"
       ],
       "correct_index": 1,
       "explanation": "Volere: voi volete."
@@ -265,7 +285,8 @@
       "options": [
         "dovono",
         "devono",
-        "deve"
+        "deve",
+        "dovete"
       ],
       "correct_index": 1,
       "explanation": "Dovere: loro devono."

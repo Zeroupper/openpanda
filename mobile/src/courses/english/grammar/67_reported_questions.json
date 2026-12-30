@@ -51,7 +51,8 @@
       "options": [
         "did I live",
         "I did live",
-        "I lived"
+        "I lived",
+        "lived I"
       ],
       "correct_index": 2,
       "explanation": "Függő kérdésben egyenes szórend áll, 'did' nélkül."
@@ -61,7 +62,8 @@
       "options": [
         "if I was",
         "was I",
-        "that I was"
+        "that I was",
+        "if was I"
       ],
       "correct_index": 0,
       "explanation": "Eldöntendő kérdésnél 'if' vagy 'whether' kell, utána egyenes szórend."
@@ -71,7 +73,8 @@
       "options": [
         "is the station",
         "does the station be",
-        "the station is"
+        "the station is",
+        "is it the station"
       ],
       "correct_index": 2,
       "explanation": "Az udvarias bevezetés után egyenes szórend áll."
@@ -81,7 +84,8 @@
       "options": [
         "the shop closes",
         "does the shop close",
-        "closes the shop"
+        "closes the shop",
+        "does close the shop"
       ],
       "correct_index": 0,
       "explanation": "'I don't know' után nincs kérdő szórend."
@@ -91,7 +95,8 @@
       "options": [
         "to not being",
         "don't be",
-        "not to be"
+        "not to be",
+        "not being"
       ],
       "correct_index": 2,
       "explanation": "Tagadó utasítás: 'not to' + alapalak."
@@ -101,7 +106,8 @@
       "options": [
         "that I open",
         "opening",
-        "to open"
+        "to open",
+        "open"
       ],
       "correct_index": 2,
       "explanation": "Kérés: ask + személy + 'to' + alapalak."
@@ -111,7 +117,8 @@
       "options": [
         "whether",
         "that",
-        "what"
+        "what",
+        "did"
       ],
       "correct_index": 0,
       "explanation": "Eldöntendő kérdés: 'whether' vagy 'if'."
@@ -121,7 +128,8 @@
       "options": [
         "had he done",
         "he had done",
-        "did he do"
+        "did he do",
+        "he had did"
       ],
       "correct_index": 1,
       "explanation": "Egyenes szórend, és a korábbi esemény past perfect."
@@ -131,7 +139,8 @@
       "options": [
         "they would arrive",
         "would they arrive",
-        "they will arrived"
+        "they will arrived",
+        "they would arrived"
       ],
       "correct_index": 0,
       "explanation": "Egyenes szórend, a 'will' 'would' lesz."
@@ -141,7 +150,8 @@
       "options": [
         "does this cost",
         "costs this",
-        "this costs"
+        "this costs",
+        "this cost"
       ],
       "correct_index": 2,
       "explanation": "A 'Do you know' után egyenes szórend áll."
@@ -151,7 +161,8 @@
       "options": [
         "if",
         "whether",
-        "that"
+        "that",
+        "what"
       ],
       "correct_index": 1,
       "explanation": "Közvetlenül az 'or not' előtt csak 'whether' állhat."
@@ -161,7 +172,8 @@
       "options": [
         "that stop",
         "stopping",
-        "to stop"
+        "to stop",
+        "stopped"
       ],
       "correct_index": 2,
       "explanation": "Utasítás: tell + személy + 'to' + alapalak."
@@ -171,7 +183,8 @@
       "options": [
         "we had been waiting",
         "had we been waiting",
-        "did we wait"
+        "did we wait",
+        "we had been waited"
       ],
       "correct_index": 0,
       "explanation": "Egyenes szórend, segédige-csere nélkül."
@@ -181,7 +194,8 @@
       "options": [
         "is he",
         "does he be",
-        "he is"
+        "he is",
+        "he be"
       ],
       "correct_index": 2,
       "explanation": "Az 'I wonder' után egyenes szórend áll."
@@ -191,7 +205,8 @@
       "options": [
         "can helped",
         "could help",
-        "to help"
+        "to help",
+        "could helped"
       ],
       "correct_index": 1,
       "explanation": "A 'can' függő beszédben 'could', utána alapalak."
@@ -201,7 +216,8 @@
       "options": [
         "asked",
         "said",
-        "suggested"
+        "suggested",
+        "spoke"
       ],
       "correct_index": 0,
       "explanation": "Személy + 'to' csak az 'ask' után állhat itt; a 'say' és 'suggest' után nem."
@@ -211,7 +227,8 @@
       "options": [
         "had he broken",
         "had broken",
-        "did break"
+        "did break",
+        "had broke"
       ],
       "correct_index": 1,
       "explanation": "A 'who' itt alany: utána rögtön az ige jön."
@@ -221,7 +238,8 @@
       "options": [
         "did we park",
         "parked we",
-        "we parked"
+        "we parked",
+        "we did parked"
       ],
       "correct_index": 2,
       "explanation": "Beágyazott kérdés: egyenes szórend, 'did' nélkül."
@@ -231,7 +249,8 @@
       "options": [
         "to don't tell",
         "not to tell",
-        "that not tell"
+        "that not tell",
+        "not tell"
       ],
       "correct_index": 1,
       "explanation": "Tagadó utasítás: 'not to' + alapalak."
@@ -241,7 +260,8 @@
       "options": [
         "was",
         "did",
-        "be"
+        "be",
+        "were"
       ],
       "correct_index": 0,
       "explanation": "Egyenes szórend: a 'was' a végére kerül."
@@ -251,7 +271,8 @@
       "options": [
         "She asked that I spoke English",
         "She asked if I spoke English",
-        "She asked did I spoke English"
+        "She asked did I spoke English",
+        "She asked if did I speak English"
       ],
       "correct_index": 1,
       "explanation": "A magyar „-e” megfelelője 'if' vagy 'whether'."
@@ -261,7 +282,8 @@
       "options": [
         "I don't know where does he live",
         "I don't know where he lives",
-        "I don't know where lives he"
+        "I don't know where lives he",
+        "I don't know where he live"
       ],
       "correct_index": 1,
       "explanation": "Beágyazott kérdésben nincs 'does'."
@@ -271,7 +293,8 @@
       "options": [
         "She said me to wait",
         "She told me to wait",
-        "She told that I wait"
+        "She told that I wait",
+        "She told me wait"
       ],
       "correct_index": 1,
       "explanation": "tell + személy + 'to'. A 'say' után nem állhat így személy."
@@ -281,7 +304,8 @@
       "options": [
         "He asked what I was doing",
         "He asked what was I doing",
-        "He asked what did I do"
+        "He asked what did I do",
+        "He asked what I did doing"
       ],
       "correct_index": 0,
       "explanation": "Egyenes szórend, és a folyamatos jelenből folyamatos múlt lesz."

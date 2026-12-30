@@ -41,7 +41,8 @@
       "options": [
         "of",
         "from",
-        "on"
+        "on",
+        "at"
       ],
       "correct_index": 2,
       "explanation": "'depend on' = valamitől függ."
@@ -51,7 +52,8 @@
       "options": [
         "on",
         "at",
-        "from"
+        "from",
+        "of"
       ],
       "correct_index": 1,
       "explanation": "'good at' = jó valamiben."
@@ -61,7 +63,8 @@
       "options": [
         "of",
         "with",
-        "from"
+        "from",
+        "at"
       ],
       "correct_index": 0,
       "explanation": "'afraid of' = fél valamitől."
@@ -71,7 +74,8 @@
       "options": [
         "passing",
         "pass",
-        "to pass"
+        "to pass",
+        "passed"
       ],
       "correct_index": 0,
       "explanation": "Elöljáró után -ing áll."
@@ -81,7 +85,8 @@
       "options": [
         "in",
         "about",
-        "for"
+        "for",
+        "on"
       ],
       "correct_index": 0,
       "explanation": "'interested in' = érdekli valami."
@@ -91,7 +96,8 @@
       "options": [
         "with",
         "to",
-        "by"
+        "by",
+        "of"
       ],
       "correct_index": 1,
       "explanation": "'married to'."
@@ -101,7 +107,8 @@
       "options": [
         "–",
         "for",
-        "to"
+        "to",
+        "at"
       ],
       "correct_index": 2,
       "explanation": "'belong to' = valakié."
@@ -111,7 +118,8 @@
       "options": [
         "of",
         "in",
-        "from"
+        "from",
+        "with"
       ],
       "correct_index": 0,
       "explanation": "'consist of' = áll valamiből."
@@ -121,7 +129,8 @@
       "options": [
         "of",
         "for",
-        "from"
+        "from",
+        "on"
       ],
       "correct_index": 1,
       "explanation": "'responsible for' = felelős valamiért."
@@ -131,7 +140,8 @@
       "options": [
         "see",
         "seeing",
-        "saw"
+        "saw",
+        "seen"
       ],
       "correct_index": 1,
       "explanation": "A 'to' itt elöljáró, utána -ing áll."
@@ -141,7 +151,8 @@
       "options": [
         "on",
         "of",
-        "from"
+        "from",
+        "with"
       ],
       "correct_index": 1,
       "explanation": "'proud of' = büszke valakire."
@@ -151,7 +162,8 @@
       "options": [
         "to",
         "at",
-        "–"
+        "–",
+        "on"
       ],
       "correct_index": 0,
       "explanation": "'listen to' = hallgat valakit."
@@ -161,7 +173,8 @@
       "options": [
         "to",
         "with",
-        "–"
+        "–",
+        "from"
       ],
       "correct_index": 1,
       "explanation": "'agree with' = egyetért valakivel."
@@ -171,7 +184,8 @@
       "options": [
         "on",
         "of",
-        "in"
+        "in",
+        "at"
       ],
       "correct_index": 1,
       "explanation": "'think of' + -ing = gondolkodik rajta."
@@ -181,7 +195,8 @@
       "options": [
         "of",
         "on",
-        "to"
+        "to",
+        "from"
       ],
       "correct_index": 0,
       "explanation": "'remind somebody of' = emlékeztet valakire."
@@ -191,7 +206,8 @@
       "options": [
         "than",
         "with",
-        "to"
+        "to",
+        "as"
       ],
       "correct_index": 2,
       "explanation": "'similar to' = hasonló valamihez."
@@ -201,7 +217,8 @@
       "options": [
         "of",
         "with",
-        "for"
+        "for",
+        "from"
       ],
       "correct_index": 2,
       "explanation": "'blame somebody for'."
@@ -211,7 +228,8 @@
       "options": [
         "from",
         "for",
-        "about"
+        "about",
+        "with"
       ],
       "correct_index": 1,
       "explanation": "'famous for' = híres valamiről."
@@ -221,7 +239,8 @@
       "options": [
         "about",
         "–",
-        "on"
+        "on",
+        "over"
       ],
       "correct_index": 1,
       "explanation": "A 'discuss' után nincs elöljáró."
@@ -231,7 +250,8 @@
       "options": [
         "help",
         "helping",
-        "to help"
+        "to help",
+        "helped"
       ],
       "correct_index": 1,
       "explanation": "Elöljáró után -ing áll."

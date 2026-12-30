@@ -53,7 +53,8 @@
       "options": [
         "leggi",
         "leggo",
-        "legge"
+        "legge",
+        "leggono"
       ],
       "correct_index": 1,
       "explanation": "Io takes -o: leggo."
@@ -63,7 +64,8 @@
       "options": [
         "scriva",
         "scrivi",
-        "scrive"
+        "scrive",
+        "scrivo"
       ],
       "correct_index": 2,
       "explanation": "He, with a verb in -ere, takes -e: scrive."
@@ -73,7 +75,8 @@
       "options": [
         "prendono",
         "prendete",
-        "prendiamo"
+        "prendiamo",
+        "prende"
       ],
       "correct_index": 2,
       "explanation": "Noi takes -iamo: prendiamo."
@@ -83,7 +86,8 @@
       "options": [
         "prendate",
         "prendite",
-        "prendete"
+        "prendete",
+        "prendi"
       ],
       "correct_index": 2,
       "explanation": "Voi, with a verb in -ere, takes -ete: prendete."
@@ -93,7 +97,8 @@
       "options": [
         "dormite",
         "dormate",
-        "dormete"
+        "dormete",
+        "dormi"
       ],
       "correct_index": 0,
       "explanation": "Voi, with a verb in -ire, takes -ite: dormite."
@@ -103,7 +108,8 @@
       "options": [
         "dorme",
         "dormano",
-        "dormono"
+        "dormono",
+        "dormite"
       ],
       "correct_index": 2,
       "explanation": "Loro takes -ono: dormono."
@@ -113,7 +119,8 @@
       "options": [
         "parte",
         "partisce",
-        "parta"
+        "parta",
+        "partono"
       ],
       "correct_index": 0,
       "explanation": "\"Partire\" has no -isc-: parte."
@@ -123,7 +130,8 @@
       "options": [
         "capisco",
         "capio",
-        "capo"
+        "capo",
+        "capisce"
       ],
       "correct_index": 0,
       "explanation": "\"Capire\" takes -isc-: capisco."
@@ -133,7 +141,8 @@
       "options": [
         "capisci",
         "capi",
-        "capisce"
+        "capisce",
+        "capisco"
       ],
       "correct_index": 0,
       "explanation": "Tu, with -isc-: capisci."
@@ -143,7 +152,8 @@
       "options": [
         "capisciamo",
         "capiamo",
-        "capite"
+        "capite",
+        "capiscono"
       ],
       "correct_index": 1,
       "explanation": "\"Noi\" has no -isc-: capiamo."
@@ -153,7 +163,8 @@
       "options": [
         "finisci",
         "finisce",
-        "fine"
+        "fine",
+        "finiscono"
       ],
       "correct_index": 1,
       "explanation": "\"Finire\" takes -isc-: finisce."
@@ -163,7 +174,8 @@
       "options": [
         "preferono",
         "preferiscono",
-        "preferisce"
+        "preferisce",
+        "preferisci"
       ],
       "correct_index": 1,
       "explanation": "Loro, with -isc-: preferiscono."
@@ -173,7 +185,8 @@
       "options": [
         "pulo",
         "pulisco",
-        "pulisce"
+        "pulisce",
+        "pulisci"
       ],
       "correct_index": 1,
       "explanation": "\"Pulire\" takes -isc-: pulisco."
@@ -183,7 +196,8 @@
       "options": [
         "vive",
         "vivi",
-        "viva"
+        "viva",
+        "vivo"
       ],
       "correct_index": 1,
       "explanation": "Tu takes -i: vivi."
@@ -193,7 +207,8 @@
       "options": [
         "aprisce",
         "apre",
-        "apra"
+        "apra",
+        "apri"
       ],
       "correct_index": 1,
       "explanation": "\"Aprire\" has no -isc-: apre."
@@ -203,7 +218,8 @@
       "options": [
         "chiudete",
         "chiudono",
-        "chiudiamo"
+        "chiudiamo",
+        "chiude"
       ],
       "correct_index": 2,
       "explanation": "Noi takes -iamo: chiudiamo."
@@ -213,7 +229,8 @@
       "options": [
         "apriscono",
         "aprano",
-        "aprono"
+        "aprono",
+        "apre"
       ],
       "correct_index": 2,
       "explanation": "Loro takes -ono, and there is no -isc-: aprono."
@@ -223,7 +240,8 @@
       "options": [
         "finiscite",
         "finite",
-        "finete"
+        "finete",
+        "finisci"
       ],
       "correct_index": 1,
       "explanation": "\"Voi\" has no -isc-: finite."
@@ -233,7 +251,8 @@
       "options": [
         "venda",
         "vendono",
-        "vende"
+        "vende",
+        "vendi"
       ],
       "correct_index": 2,
       "explanation": "She, with a verb in -ere, takes -e: vende."
@@ -243,7 +262,8 @@
       "options": [
         "legge",
         "legghi",
-        "leggi"
+        "leggi",
+        "leggo"
       ],
       "correct_index": 2,
       "explanation": "Tu takes -i: leggi."
@@ -253,7 +273,8 @@
       "options": [
         "prendano",
         "prendono",
-        "prende"
+        "prende",
+        "prendete"
       ],
       "correct_index": 1,
       "explanation": "Loro takes -ono: prendono."

@@ -67,7 +67,8 @@
       "options": [
         "hvem",
         "hvad",
-        "der"
+        "der",
+        "hvor"
       ],
       "correct_index": 2,
       "explanation": "\"Det er ..., der\": she is the subject."
@@ -77,7 +78,8 @@
       "options": [
         "jeg kan",
         "kan jeg",
-        "kan"
+        "kan",
+        "jeg kunne"
       ],
       "correct_index": 1,
       "explanation": "The object is first, the verb still second."
@@ -87,7 +89,8 @@
       "options": [
         "tror jeg",
         "jeg tror",
-        "tror"
+        "tror",
+        "tro jeg"
       ],
       "correct_index": 0,
       "explanation": "\"I think so\" is \"det tror jeg\"."
@@ -97,7 +100,8 @@
       "options": [
         "håber jeg",
         "jeg håber",
-        "håbe jeg"
+        "håbe jeg",
+        "jeg håbe"
       ],
       "correct_index": 0,
       "explanation": "\"Det\" first, then the verb."
@@ -107,7 +111,8 @@
       "options": [
         "jeg kender",
         "kender jeg",
-        "kende jeg"
+        "kende jeg",
+        "jeg kende"
       ],
       "correct_index": 1,
       "explanation": "The object is first, the verb still second."
@@ -117,7 +122,8 @@
       "options": [
         "min",
         "mit",
-        "mig"
+        "mig",
+        "mine"
       ],
       "correct_index": 2,
       "explanation": "After \"det er\" the usual form is \"mig\"."
@@ -127,7 +133,8 @@
       "options": [
         "jeg",
         "jeg har",
-        "har jeg"
+        "har jeg",
+        "har"
       ],
       "correct_index": 2,
       "explanation": "The object is first, the verb still second."
@@ -137,7 +144,8 @@
       "options": [
         "hvem",
         "hvor",
-        "der"
+        "der",
+        "hvad"
       ],
       "correct_index": 2,
       "explanation": "\"Who is it that\": der."
@@ -147,7 +155,8 @@
       "options": [
         "hvem vi",
         "vi",
-        "der vi"
+        "der vi",
+        "hvad vi"
       ],
       "correct_index": 1,
       "explanation": "\"Det var i Paris, (at) vi mødtes.\""
@@ -157,7 +166,8 @@
       "options": [
         "vide jeg",
         "jeg ved",
-        "ved jeg"
+        "ved jeg",
+        "jeg vide"
       ],
       "correct_index": 2,
       "explanation": "\"Det ved jeg ikke.\""
@@ -167,7 +177,8 @@
       "options": [
         "hun drikker",
         "drikker hun",
-        "drikke hun"
+        "drikke hun",
+        "hun drikke"
       ],
       "correct_index": 1,
       "explanation": "The object is first, the verb still second."
@@ -177,7 +188,8 @@
       "options": [
         "som",
         "hvem",
-        "der"
+        "der",
+        "hvor"
       ],
       "correct_index": 0,
       "explanation": "\"Jeg\" is the subject, so \"som\", or nothing."
@@ -187,7 +199,8 @@
       "options": [
         "Tror du så?",
         "Tror du det?",
-        "Du tror så?"
+        "Du tror så?",
+        "Gør du tro det?"
       ],
       "correct_index": 1,
       "explanation": "\"So\" is \"det\"."
@@ -197,7 +210,8 @@
       "options": [
         "jeg er",
         "gør jeg",
-        "er jeg"
+        "er jeg",
+        "jeg gør"
       ],
       "correct_index": 2,
       "explanation": "\"Yes, I am\" is \"ja, det er jeg\"."
@@ -207,7 +221,8 @@
       "options": [
         "gør jeg",
         "er jeg",
-        "taler"
+        "taler",
+        "jeg gør"
       ],
       "correct_index": 0,
       "explanation": "\"Yes, I do\" is \"ja, det gør jeg\"."
@@ -217,7 +232,8 @@
       "options": [
         "hjem han kom",
         "han kom hjem",
-        "kom han hjem"
+        "kom han hjem",
+        "han hjem kom"
       ],
       "correct_index": 2,
       "explanation": "The time is first, the verb still second."
@@ -227,7 +243,8 @@
       "options": [
         "har vi",
         "vi",
-        "vi har"
+        "vi har",
+        "har"
       ],
       "correct_index": 0,
       "explanation": "The thing is the first part, so the verb comes next."
@@ -237,7 +254,8 @@
       "options": [
         "hun er",
         "er hun",
-        "gør hun"
+        "gør hun",
+        "hun gør"
       ],
       "correct_index": 1,
       "explanation": "\"Det\" is the first part, so the verb comes next, and \"er\" is answered by \"er\"."
@@ -247,7 +265,8 @@
       "options": [
         "gør jeg",
         "jeg kan",
-        "kan jeg"
+        "kan jeg",
+        "jeg gør"
       ],
       "correct_index": 2,
       "explanation": "\"Kan\" is answered by \"kan\", and it comes right after \"det\"."
@@ -257,7 +276,8 @@
       "options": [
         "de",
         "dem",
-        "der de"
+        "der de",
+        "som de"
       ],
       "correct_index": 0,
       "explanation": "The day is in front and \"de\" does the coming, so there is no \"der\"."

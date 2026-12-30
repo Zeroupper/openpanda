@@ -57,7 +57,8 @@
       "options": [
         "bo",
         "bore",
-        "bor"
+        "bor",
+        "boer"
       ],
       "correct_index": 2,
       "explanation": "Add -r to \"bo\": bor."
@@ -67,7 +68,8 @@
       "options": [
         "spis",
         "spiser",
-        "spise"
+        "spise",
+        "spist"
       ],
       "correct_index": 1,
       "explanation": "Add -r to \"spise\": spiser."
@@ -77,7 +79,8 @@
       "options": [
         "tale",
         "tales",
-        "taler"
+        "taler",
+        "talt"
       ],
       "correct_index": 2,
       "explanation": "The ending is -r for \"they\" as well."
@@ -87,7 +90,8 @@
       "options": [
         "se",
         "seer",
-        "ser"
+        "ser",
+        "set"
       ],
       "correct_index": 2,
       "explanation": "Add -r to \"se\": ser."
@@ -97,7 +101,8 @@
       "options": [
         "jeg læser",
         "jeg er læser",
-        "jeg er læse"
+        "jeg er læse",
+        "jeg læse"
       ],
       "correct_index": 0,
       "explanation": "Danish has no \"am reading\": just \"jeg læser\"."
@@ -107,7 +112,8 @@
       "options": [
         "han arbejde",
         "han arbejder",
-        "han er arbejder"
+        "han er arbejder",
+        "han er arbejde"
       ],
       "correct_index": 1,
       "explanation": "One present for both: han arbejder."
@@ -117,7 +123,8 @@
       "options": [
         "vider",
         "vide",
-        "ved"
+        "ved",
+        "vid"
       ],
       "correct_index": 2,
       "explanation": "\"At vide\" is irregular: jeg ved."
@@ -127,7 +134,8 @@
       "options": [
         "har",
         "haver",
-        "have"
+        "have",
+        "hars"
       ],
       "correct_index": 0,
       "explanation": "\"At have\" is irregular: har."
@@ -137,7 +145,8 @@
       "options": [
         "gør",
         "gører",
-        "gøre"
+        "gøre",
+        "gjort"
       ],
       "correct_index": 0,
       "explanation": "\"At gøre\" is irregular: gør."
@@ -147,7 +156,8 @@
       "options": [
         "komme",
         "kommer",
-        "kommet"
+        "kommet",
+        "kommes"
       ],
       "correct_index": 1,
       "explanation": "Add -r: kommer."
@@ -157,7 +167,8 @@
       "options": [
         "siger",
         "sigers",
-        "sige"
+        "sige",
+        "sagt"
       ],
       "correct_index": 0,
       "explanation": "Add -r: siger."
@@ -167,7 +178,8 @@
       "options": [
         "leger",
         "lege",
-        "leges"
+        "leges",
+        "leget"
       ],
       "correct_index": 0,
       "explanation": "Add -r, for several people as well."
@@ -177,7 +189,8 @@
       "options": [
         "drik",
         "drikker",
-        "drikke"
+        "drikke",
+        "drukket"
       ],
       "correct_index": 1,
       "explanation": "Add -r: drikker."
@@ -187,7 +200,8 @@
       "options": [
         "gå",
         "gåer",
-        "går"
+        "går",
+        "gået"
       ],
       "correct_index": 2,
       "explanation": "Add -r to \"gå\": går."
@@ -197,7 +211,8 @@
       "options": [
         "kører",
         "køre",
-        "kør"
+        "kør",
+        "kørt"
       ],
       "correct_index": 0,
       "explanation": "Add -r: kører."
@@ -207,7 +222,8 @@
       "options": [
         "De bo i Danmark",
         "De bor i Danmark",
-        "De er bor i Danmark"
+        "De er bor i Danmark",
+        "De boede i Danmark"
       ],
       "correct_index": 1,
       "explanation": "One word, with -r: bor."
@@ -217,7 +233,8 @@
       "options": [
         "er",
         "være",
-        "bliver er"
+        "bliver er",
+        "værer"
       ],
       "correct_index": 0,
       "explanation": "\"At være\" is irregular: er."
@@ -227,7 +244,8 @@
       "options": [
         "er arbejde",
         "arbejde",
-        "arbejder"
+        "arbejder",
+        "arbejd"
       ],
       "correct_index": 2,
       "explanation": "The present takes -r, for all persons."
@@ -237,7 +255,8 @@
       "options": [
         "er",
         "erer",
-        "være"
+        "være",
+        "har"
       ],
       "correct_index": 0,
       "explanation": "The present of \"være\" is \"er\"."
@@ -247,7 +266,8 @@
       "options": [
         "Tale du engelsk?",
         "Gør du tale engelsk?",
-        "Taler du engelsk?"
+        "Taler du engelsk?",
+        "Er du taler engelsk?"
       ],
       "correct_index": 2,
       "explanation": "No \"do\": the verb with -r comes first."

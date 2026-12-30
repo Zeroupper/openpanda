@@ -68,7 +68,8 @@
       "options": [
         "ando",
         "vado",
-        "va"
+        "va",
+        "vai"
       ],
       "correct_index": 1,
       "explanation": "Andare: io vado."
@@ -78,7 +79,8 @@
       "options": [
         "andiamo",
         "vadiamo",
-        "andate"
+        "andate",
+        "vanno"
       ],
       "correct_index": 0,
       "explanation": "Andare: noi andiamo."
@@ -88,7 +90,8 @@
       "options": [
         "andano",
         "vanno",
-        "vano"
+        "vano",
+        "va"
       ],
       "correct_index": 1,
       "explanation": "Andare: loro vanno."
@@ -98,7 +101,8 @@
       "options": [
         "faci",
         "fa",
-        "fai"
+        "fai",
+        "faccio"
       ],
       "correct_index": 2,
       "explanation": "Fare: tu fai."
@@ -108,7 +112,8 @@
       "options": [
         "faccio",
         "faco",
-        "fazzo"
+        "fazzo",
+        "fa"
       ],
       "correct_index": 0,
       "explanation": "Fare: io faccio."
@@ -118,7 +123,8 @@
       "options": [
         "fanno",
         "fa",
-        "fai"
+        "fai",
+        "faccio"
       ],
       "correct_index": 1,
       "explanation": "The weather \"makes\" hot and cold: fa caldo."
@@ -128,7 +134,8 @@
       "options": [
         "stai",
         "sei",
-        "sta"
+        "sta",
+        "sto"
       ],
       "correct_index": 0,
       "explanation": "How somebody is: stare. Tu stai."
@@ -138,7 +145,8 @@
       "options": [
         "stanno",
         "sono",
-        "stano"
+        "stano",
+        "sta"
       ],
       "correct_index": 0,
       "explanation": "Stare: loro stanno."
@@ -148,7 +156,8 @@
       "options": [
         "viene",
         "vieni",
-        "vene"
+        "vene",
+        "vengo"
       ],
       "correct_index": 0,
       "explanation": "Venire: lui viene."
@@ -158,7 +167,8 @@
       "options": [
         "vieno",
         "vengo",
-        "veno"
+        "veno",
+        "viene"
       ],
       "correct_index": 1,
       "explanation": "Venire: io vengo."
@@ -168,7 +178,8 @@
       "options": [
         "esce",
         "escono",
-        "uscono"
+        "uscono",
+        "uscite"
       ],
       "correct_index": 1,
       "explanation": "Uscire: loro escono."
@@ -178,7 +189,8 @@
       "options": [
         "esciamo",
         "usciamo",
-        "uscite"
+        "uscite",
+        "escono"
       ],
       "correct_index": 1,
       "explanation": "Uscire: noi usciamo."
@@ -188,7 +200,8 @@
       "options": [
         "dicio",
         "dico",
-        "dice"
+        "dice",
+        "dici"
       ],
       "correct_index": 1,
       "explanation": "Dire: io dico."
@@ -198,7 +211,8 @@
       "options": [
         "beri",
         "beve",
-        "bevi"
+        "bevi",
+        "bevo"
       ],
       "correct_index": 2,
       "explanation": "Bere: tu bevi."
@@ -208,7 +222,8 @@
       "options": [
         "beriamo",
         "bevete",
-        "beviamo"
+        "beviamo",
+        "bevono"
       ],
       "correct_index": 2,
       "explanation": "Bere: noi beviamo."
@@ -218,7 +233,8 @@
       "options": [
         "da",
         "dai",
-        "dà"
+        "dà",
+        "do"
       ],
       "correct_index": 2,
       "explanation": "\"Gives\" has an accent: dà."
@@ -228,7 +244,8 @@
       "options": [
         "facete",
         "fare",
-        "fate"
+        "fate",
+        "fai"
       ],
       "correct_index": 2,
       "explanation": "Fare: voi fate."
@@ -238,7 +255,8 @@
       "options": [
         "vadete",
         "vate",
-        "andate"
+        "andate",
+        "vanno"
       ],
       "correct_index": 2,
       "explanation": "Andare: voi andate."
@@ -248,7 +266,8 @@
       "options": [
         "faccono",
         "fanno",
-        "fano"
+        "fano",
+        "fa"
       ],
       "correct_index": 1,
       "explanation": "Fare: loro fanno."
@@ -258,7 +277,8 @@
       "options": [
         "dicia",
         "dice",
-        "dici"
+        "dici",
+        "dicono"
       ],
       "correct_index": 1,
       "explanation": "Dire: lei dice."
@@ -268,7 +288,8 @@
       "options": [
         "esce",
         "usci",
-        "esci"
+        "esci",
+        "esco"
       ],
       "correct_index": 2,
       "explanation": "Uscire: tu esci."

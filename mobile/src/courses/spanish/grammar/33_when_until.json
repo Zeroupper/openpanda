@@ -49,7 +49,8 @@
       "options": [
         "llegar",
         "llegues",
-        "llegas"
+        "llegas",
+        "llegarás"
       ],
       "correct_index": 1,
       "explanation": "It is still to come: subjunctive."
@@ -59,7 +60,8 @@
       "options": [
         "llego",
         "llegar",
-        "llegué"
+        "llegué",
+        "llegue"
       ],
       "correct_index": 0,
       "explanation": "It happens regularly: the normal form."
@@ -69,7 +71,8 @@
       "options": [
         "volver",
         "vuelvas",
-        "vuelves"
+        "vuelves",
+        "volverás"
       ],
       "correct_index": 1,
       "explanation": "It hasn't happened yet: subjunctive."
@@ -79,7 +82,8 @@
       "options": [
         "entender",
         "entiendes",
-        "entiendas"
+        "entiendas",
+        "entenderás"
       ],
       "correct_index": 2,
       "explanation": "\"Para que\" always takes the subjunctive."
@@ -89,7 +93,8 @@
       "options": [
         "gane",
         "gano",
-        "ganar"
+        "ganar",
+        "ganando"
       ],
       "correct_index": 2,
       "explanation": "The same person does both, so \"para\" and the infinitive."
@@ -99,7 +104,8 @@
       "options": [
         "llover",
         "llueva",
-        "llueve"
+        "llueve",
+        "lloverá"
       ],
       "correct_index": 1,
       "explanation": "\"Antes de que\" always takes the subjunctive."
@@ -109,7 +115,8 @@
       "options": [
         "llegar",
         "llegue",
-        "llegó"
+        "llegó",
+        "llega"
       ],
       "correct_index": 2,
       "explanation": "It has happened: the normal form."
@@ -119,7 +126,8 @@
       "options": [
         "tener",
         "tenga",
-        "tengo"
+        "tengo",
+        "tendré"
       ],
       "correct_index": 1,
       "explanation": "It is still to come: subjunctive."
@@ -129,7 +137,8 @@
       "options": [
         "vas",
         "vayas",
-        "ir"
+        "ir",
+        "irás"
       ],
       "correct_index": 1,
       "explanation": "\"A menos que\" always takes the subjunctive."
@@ -139,7 +148,8 @@
       "options": [
         "como",
         "comer",
-        "coma"
+        "coma",
+        "comiendo"
       ],
       "correct_index": 1,
       "explanation": "The same person does both, so \"antes de\" and the infinitive."
@@ -149,7 +159,8 @@
       "options": [
         "soy",
         "ser",
-        "sea"
+        "sea",
+        "seré"
       ],
       "correct_index": 2,
       "explanation": "It is still to come: subjunctive."
@@ -159,7 +170,8 @@
       "options": [
         "vimos",
         "viéramos",
-        "ver"
+        "ver",
+        "veíamos"
       ],
       "correct_index": 1,
       "explanation": "\"Sin que\" always takes the subjunctive, here in the past."
@@ -169,7 +181,8 @@
       "options": [
         "venir",
         "vendrá",
-        "viene"
+        "viene",
+        "viniendo"
       ],
       "correct_index": 2,
       "explanation": "It happens regularly: the normal form."
@@ -179,7 +192,8 @@
       "options": [
         "leas",
         "leer",
-        "lees"
+        "lees",
+        "leerás"
       ],
       "correct_index": 0,
       "explanation": "\"Para que\" always takes the subjunctive."
@@ -189,7 +203,8 @@
       "options": [
         "verás",
         "ves",
-        "veas"
+        "veas",
+        "ver"
       ],
       "correct_index": 2,
       "explanation": "Still to come: the subjunctive."
@@ -199,7 +214,8 @@
       "options": [
         "llover",
         "llovió",
-        "llueve"
+        "llueve",
+        "lloviendo"
       ],
       "correct_index": 2,
       "explanation": "A habit takes the normal form."
@@ -209,7 +225,8 @@
       "options": [
         "llego",
         "llegue",
-        "llegaré"
+        "llegaré",
+        "llegar"
       ],
       "correct_index": 1,
       "explanation": "Still to come: the subjunctive."
@@ -219,7 +236,8 @@
       "options": [
         "hacer",
         "hace",
-        "haga"
+        "haga",
+        "hará"
       ],
       "correct_index": 2,
       "explanation": "\"Para que\" always takes the subjunctive."
@@ -229,7 +247,8 @@
       "options": [
         "sea",
         "ser",
-        "es"
+        "es",
+        "siendo"
       ],
       "correct_index": 1,
       "explanation": "The same person: the infinitive."
@@ -239,7 +258,8 @@
       "options": [
         "vi",
         "veré",
-        "vea"
+        "vea",
+        "veo"
       ],
       "correct_index": 0,
       "explanation": "It has happened: the normal past."

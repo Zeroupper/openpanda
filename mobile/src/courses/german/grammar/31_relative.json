@@ -83,7 +83,8 @@
       "options": [
         "der",
         "wer",
-        "den"
+        "den",
+        "dem"
       ],
       "correct_index": 0,
       "explanation": "The man is the one who is standing: der."
@@ -93,7 +94,8 @@
       "options": [
         "die",
         "der",
-        "wer"
+        "wer",
+        "den"
       ],
       "correct_index": 0,
       "explanation": "\"Die Frau\" is the one who lives here: die."
@@ -103,7 +105,8 @@
       "options": [
         "dass",
         "das",
-        "was"
+        "was",
+        "dem"
       ],
       "correct_index": 1,
       "explanation": "\"Das Buch\" gives \"das\", with one s."
@@ -113,7 +116,8 @@
       "options": [
         "der",
         "dem",
-        "den"
+        "den",
+        "das"
       ],
       "correct_index": 2,
       "explanation": "\"Der Film\" is what I saw, the object: den."
@@ -123,7 +127,8 @@
       "options": [
         "den",
         "die",
-        "der"
+        "der",
+        "denen"
       ],
       "correct_index": 1,
       "explanation": "The plural is \"die\"."
@@ -133,7 +138,8 @@
       "options": [
         "der",
         "dem",
-        "den"
+        "den",
+        "das"
       ],
       "correct_index": 1,
       "explanation": "\"Helfen\" takes the dative: dem."
@@ -143,7 +149,8 @@
       "options": [
         "denen",
         "die",
-        "den"
+        "den",
+        "der"
       ],
       "correct_index": 0,
       "explanation": "The dative plural is \"denen\"."
@@ -153,7 +160,8 @@
       "options": [
         "dem",
         "der",
-        "die"
+        "die",
+        "den"
       ],
       "correct_index": 1,
       "explanation": "In + dative. Die Stadt: in der."
@@ -163,7 +171,8 @@
       "options": [
         "das",
         "der",
-        "dem"
+        "dem",
+        "den"
       ],
       "correct_index": 2,
       "explanation": "In + dative. Das Hotel: in dem."
@@ -173,7 +182,8 @@
       "options": [
         "deren",
         "der",
-        "dessen"
+        "dessen",
+        "dem"
       ],
       "correct_index": 2,
       "explanation": "\"Whose\" after \"der Mann\" is \"dessen\"."
@@ -183,7 +193,8 @@
       "options": [
         "dessen",
         "deren",
-        "die"
+        "die",
+        "der"
       ],
       "correct_index": 1,
       "explanation": "\"Whose\" after \"die Frau\" is \"deren\"."
@@ -193,7 +204,8 @@
       "options": [
         "wer",
         "was",
-        "dass"
+        "dass",
+        "den"
       ],
       "correct_index": 1,
       "explanation": "After \"alles\" it is \"was\"."
@@ -203,7 +215,8 @@
       "options": [
         "gekauft habe",
         "habe gekauft",
-        "kaufen"
+        "kaufen",
+        "gekauft haben"
       ],
       "correct_index": 0,
       "explanation": "The verb goes to the end, and \"habe\" is the last word."
@@ -213,7 +226,8 @@
       "options": [
         "den",
         "dem",
-        "der"
+        "der",
+        "das"
       ],
       "correct_index": 0,
       "explanation": "\"Der Schlüssel\" is what you are looking for, the object: den."
@@ -223,7 +237,8 @@
       "options": [
         "der",
         "den",
-        "die"
+        "die",
+        "dem"
       ],
       "correct_index": 0,
       "explanation": "You write \"to her\", in the dative: der."
@@ -233,7 +248,8 @@
       "options": [
         "dass",
         "was",
-        "wer"
+        "wer",
+        "den"
       ],
       "correct_index": 1,
       "explanation": "After \"etwas\" it is \"was\"."
@@ -243,7 +259,8 @@
       "options": [
         "dem",
         "den",
-        "der"
+        "der",
+        "das"
       ],
       "correct_index": 0,
       "explanation": "\"Mit\" takes the dative. Der Zug: mit dem."
@@ -253,7 +270,8 @@
       "options": [
         "die",
         "den",
-        "denen"
+        "denen",
+        "der"
       ],
       "correct_index": 0,
       "explanation": "The plural stays the same as an object: die."
@@ -263,7 +281,8 @@
       "options": [
         "den",
         "der",
-        "dem"
+        "dem",
+        "das"
       ],
       "correct_index": 0,
       "explanation": "\"Warten auf\" takes the accusative: auf den."
@@ -273,7 +292,8 @@
       "options": [
         "der",
         "dass",
-        "das"
+        "das",
+        "dem"
       ],
       "correct_index": 2,
       "explanation": "\"Das Kind\" gives \"das\", with one s."
@@ -283,7 +303,8 @@
       "options": [
         "wer",
         "dass",
-        "was"
+        "was",
+        "den"
       ],
       "correct_index": 2,
       "explanation": "After \"nichts\" it is \"was\"."

@@ -85,7 +85,8 @@
       "options": [
         "allo",
         "alla",
-        "al"
+        "al",
+        "all'"
       ],
       "correct_index": 2,
       "explanation": "A + il is \"al\": al supermercato."
@@ -95,7 +96,8 @@
       "options": [
         "al",
         "alla",
-        "all'"
+        "all'",
+        "allo"
       ],
       "correct_index": 1,
       "explanation": "A + la is \"alla\": alla stazione."
@@ -105,7 +107,8 @@
       "options": [
         "sul",
         "sullo",
-        "sulla"
+        "sulla",
+        "sull'"
       ],
       "correct_index": 0,
       "explanation": "Su + il is \"sul\": sul tavolo."
@@ -115,7 +118,8 @@
       "options": [
         "nel",
         "in la",
-        "nella"
+        "nella",
+        "nello"
       ],
       "correct_index": 2,
       "explanation": "In + la is \"nella\": nella borsa."
@@ -125,7 +129,8 @@
       "options": [
         "in il",
         "nel",
-        "nella"
+        "nella",
+        "nello"
       ],
       "correct_index": 1,
       "explanation": "In + il is \"nel\": nel frigorifero."
@@ -135,7 +140,8 @@
       "options": [
         "del",
         "della",
-        "di la"
+        "di la",
+        "dello"
       ],
       "correct_index": 1,
       "explanation": "Di + la is \"della\": la porta della casa."
@@ -145,7 +151,8 @@
       "options": [
         "del",
         "della",
-        "dello"
+        "dello",
+        "dell'"
       ],
       "correct_index": 2,
       "explanation": "Di + lo is \"dello\": il nome dello studente."
@@ -155,7 +162,8 @@
       "options": [
         "alla",
         "alle",
-        "ai"
+        "ai",
+        "al"
       ],
       "correct_index": 1,
       "explanation": "\"Le nove\", so \"alle nove\"."
@@ -165,7 +173,8 @@
       "options": [
         "dalla",
         "dalle",
-        "dai"
+        "dai",
+        "dagli"
       ],
       "correct_index": 1,
       "explanation": "\"Le nove\", so \"dalle nove\"."
@@ -175,7 +184,8 @@
       "options": [
         "dallo",
         "dal",
-        "dalla"
+        "dalla",
+        "dall'"
       ],
       "correct_index": 1,
       "explanation": "Da + il is \"dal\": dal dentista."
@@ -185,7 +195,8 @@
       "options": [
         "di",
         "del",
-        "da"
+        "da",
+        "dello"
       ],
       "correct_index": 0,
       "explanation": "A name has no article: di Marco."
@@ -195,7 +206,8 @@
       "options": [
         "ai",
         "agli",
-        "alle"
+        "alle",
+        "allo"
       ],
       "correct_index": 1,
       "explanation": "\"Gli amici\", so \"agli amici\"."
@@ -205,7 +217,8 @@
       "options": [
         "nella",
         "nel",
-        "nello"
+        "nello",
+        "nell'"
       ],
       "correct_index": 1,
       "explanation": "In + il is \"nel\": nel giardino."
@@ -215,7 +228,8 @@
       "options": [
         "sul",
         "sullo",
-        "sulla"
+        "sulla",
+        "sull'"
       ],
       "correct_index": 2,
       "explanation": "Su + la is \"sulla\": sulla sedia."
@@ -225,7 +239,8 @@
       "options": [
         "nello",
         "nel",
-        "nell'"
+        "nell'",
+        "nella"
       ],
       "correct_index": 2,
       "explanation": "\"L'ospedale\", so \"nell'ospedale\"."
@@ -235,7 +250,8 @@
       "options": [
         "da",
         "per",
-        "di"
+        "di",
+        "a"
       ],
       "correct_index": 1,
       "explanation": "\"Per\" stays separate: per la mamma."
@@ -245,7 +261,8 @@
       "options": [
         "dei",
         "degli",
-        "delle"
+        "delle",
+        "dello"
       ],
       "correct_index": 0,
       "explanation": "\"I bambini\", so \"dei bambini\"."
@@ -255,7 +272,8 @@
       "options": [
         "dallo",
         "dal",
-        "dall'"
+        "dall'",
+        "dalla"
       ],
       "correct_index": 2,
       "explanation": "\"L'ufficio\", so \"dall'ufficio\"."
@@ -265,7 +283,8 @@
       "options": [
         "alle",
         "alla",
-        "all'"
+        "all'",
+        "al"
       ],
       "correct_index": 2,
       "explanation": "\"L'una\", so \"all'una\"."
@@ -275,7 +294,8 @@
       "options": [
         "nella",
         "nel",
-        "nello"
+        "nello",
+        "nell'"
       ],
       "correct_index": 2,
       "explanation": "\"Lo zaino\", so \"nello zaino\"."
@@ -285,7 +305,8 @@
       "options": [
         "di",
         "degli",
-        "dei"
+        "dei",
+        "delle"
       ],
       "correct_index": 2,
       "explanation": "\"I miei nonni\", so \"dei miei nonni\"."

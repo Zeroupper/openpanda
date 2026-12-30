@@ -45,7 +45,8 @@
       "options": [
         "who",
         "which",
-        "that"
+        "that",
+        "whose"
       ],
       "correct_index": 0,
       "explanation": "Vesszők között 'that' nem állhat; személyre 'who'."
@@ -55,7 +56,8 @@
       "options": [
         "which",
         "that",
-        "what"
+        "what",
+        "who"
       ],
       "correct_index": 0,
       "explanation": "Az egész mondatra vessző után 'which' utal."
@@ -65,7 +67,8 @@
       "options": [
         "whose",
         "who's",
-        "who"
+        "who",
+        "which"
       ],
       "correct_index": 0,
       "explanation": "Birtoklás: 'whose'. A 'who's' = 'who is' vagy 'who has'."
@@ -75,7 +78,8 @@
       "options": [
         "that",
         "which",
-        "where"
+        "where",
+        "what"
       ],
       "correct_index": 1,
       "explanation": "Vesszők között dologra 'which'; a 'where' nem lehet alany."
@@ -85,7 +89,8 @@
       "options": [
         "whom",
         "that",
-        "who"
+        "who",
+        "which"
       ],
       "correct_index": 0,
       "explanation": "Elöljáró után személyre 'whom'."
@@ -95,7 +100,8 @@
       "options": [
         "that",
         "which",
-        "where"
+        "where",
+        "whom"
       ],
       "correct_index": 1,
       "explanation": "Elöljáró után dologra 'which'."
@@ -105,7 +111,8 @@
       "options": [
         "who",
         "them",
-        "whom"
+        "whom",
+        "which"
       ],
       "correct_index": 2,
       "explanation": "Mellékmondatban 'both of whom'; a 'them' új mondatot kezdene."
@@ -115,7 +122,8 @@
       "options": [
         "which",
         "that",
-        "them"
+        "them",
+        "whom"
       ],
       "correct_index": 0,
       "explanation": "Mellékmondatban 'most of which'."
@@ -125,7 +133,8 @@
       "options": [
         "it",
         "what",
-        "which"
+        "which",
+        "that"
       ],
       "correct_index": 2,
       "explanation": "Az egész mondatra 'which' utal."
@@ -135,7 +144,8 @@
       "options": [
         "which you",
         "that",
-        "what"
+        "what",
+        "what that"
       ],
       "correct_index": 2,
       "explanation": "'what' = azt, amit; előtte nincs főnév."
@@ -145,7 +155,8 @@
       "options": [
         "because",
         "which",
-        "why"
+        "why",
+        "what"
       ],
       "correct_index": 2,
       "explanation": "'the reason why' = az ok, amiért."
@@ -155,7 +166,8 @@
       "options": [
         "that",
         "who",
-        "what"
+        "what",
+        "whose"
       ],
       "correct_index": 0,
       "explanation": "Szükséges információ, dolog: 'that'. A 'what' főnév után nem áll."
@@ -165,7 +177,8 @@
       "options": [
         "which",
         "what",
-        "that"
+        "that",
+        "who"
       ],
       "correct_index": 0,
       "explanation": "Vesszők között a névmás nem hagyható el, és 'that' sem lehet."
@@ -175,7 +188,8 @@
       "options": [
         "which",
         "who",
-        "whose"
+        "whose",
+        "whom"
       ],
       "correct_index": 2,
       "explanation": "Birtoklás: 'whose'."
@@ -185,7 +199,8 @@
       "options": [
         "which",
         "when",
-        "what"
+        "what",
+        "who"
       ],
       "correct_index": 1,
       "explanation": "Időre: 'when'."
@@ -195,7 +210,8 @@
       "options": [
         "on it",
         "on",
-        "on which"
+        "on which",
+        "on that"
       ],
       "correct_index": 1,
       "explanation": "Az elöljáró a végén marad, 'it' nélkül."
@@ -205,7 +221,8 @@
       "options": [
         "what",
         "that",
-        "who"
+        "who",
+        "whose"
       ],
       "correct_index": 1,
       "explanation": "Az 'everything' után 'that' áll, 'what' soha."
@@ -215,7 +232,8 @@
       "options": [
         "which",
         "that",
-        "who"
+        "who",
+        "whom"
       ],
       "correct_index": 2,
       "explanation": "Vesszők között, személyre: 'who'."
@@ -225,7 +243,8 @@
       "options": [
         "He forgot it, that is a problem",
         "He forgot it, what is a problem",
-        "He forgot it, which is a problem"
+        "He forgot it, which is a problem",
+        "He forgot it, who is a problem"
       ],
       "correct_index": 2,
       "explanation": "Az egész mondatra 'which' utal, a 'what' itt hibás."
@@ -235,7 +254,8 @@
       "options": [
         "who",
         "which",
-        "whose"
+        "whose",
+        "what"
       ],
       "correct_index": 0,
       "explanation": "Személy, az elöljáró a végén áll: 'who'."

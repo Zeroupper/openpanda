@@ -53,7 +53,8 @@
       "options": [
         "gøre",
         "træffe",
-        "stille"
+        "stille",
+        "lave"
       ],
       "correct_index": 1,
       "explanation": "You \"træffer\" a decision."
@@ -63,7 +64,8 @@
       "options": [
         "stille",
         "gøre",
-        "spørge"
+        "spørge",
+        "give"
       ],
       "correct_index": 0,
       "explanation": "You \"stiller\" a question. \"Spørge\" stands alone."
@@ -73,7 +75,8 @@
       "options": [
         "til",
         "af",
-        "med"
+        "med",
+        "på"
       ],
       "correct_index": 2,
       "explanation": "It is \"i forbindelse med\"."
@@ -83,7 +86,8 @@
       "options": [
         "med",
         "af",
-        "fra"
+        "fra",
+        "på"
       ],
       "correct_index": 1,
       "explanation": "It is \"ved hjælp af\"."
@@ -93,7 +97,8 @@
       "options": [
         "af",
         "til",
-        "om"
+        "om",
+        "med"
       ],
       "correct_index": 0,
       "explanation": "It is \"på vegne af\"."
@@ -103,7 +108,8 @@
       "options": [
         "for",
         "til",
-        "på"
+        "på",
+        "med"
       ],
       "correct_index": 2,
       "explanation": "It is \"med henblik på\"."
@@ -113,7 +119,8 @@
       "options": [
         "i",
         "til",
-        "på"
+        "på",
+        "af"
       ],
       "correct_index": 2,
       "explanation": "To stress something is \"lægge vægt på\"."
@@ -123,7 +130,8 @@
       "options": [
         "på",
         "for",
-        "til"
+        "til",
+        "af"
       ],
       "correct_index": 2,
       "explanation": "To consider somebody is \"tage hensyn til\"."
@@ -133,7 +141,8 @@
       "options": [
         "med",
         "af",
-        "til"
+        "til",
+        "på"
       ],
       "correct_index": 2,
       "explanation": "It is \"i henhold til\"."
@@ -143,7 +152,8 @@
       "options": [
         "i",
         "af",
-        "på"
+        "på",
+        "for"
       ],
       "correct_index": 1,
       "explanation": "It is \"i løbet af\"."
@@ -153,7 +163,8 @@
       "options": [
         "gennemføringen",
         "gennemførelsen",
-        "gennemførheden"
+        "gennemførheden",
+        "gennemføren"
       ],
       "correct_index": 1,
       "explanation": "This one takes -else."
@@ -163,7 +174,8 @@
       "options": [
         "undersøgelsen",
         "undersøgheden",
-        "undersøgningen"
+        "undersøgningen",
+        "undersøgeriet"
       ],
       "correct_index": 0,
       "explanation": "This one takes -else."
@@ -173,7 +185,8 @@
       "options": [
         "udviklelsen",
         "udviklingen",
-        "udvikleriet"
+        "udvikleriet",
+        "udviklheden"
       ],
       "correct_index": 1,
       "explanation": "This one takes -ing."
@@ -183,7 +196,8 @@
       "options": [
         "holde",
         "stille",
-        "gøre"
+        "gøre",
+        "træffe"
       ],
       "correct_index": 0,
       "explanation": "You \"holder\" a speech."
@@ -193,7 +207,8 @@
       "options": [
         "udsat",
         "taget",
-        "givet"
+        "givet",
+        "stillet"
       ],
       "correct_index": 0,
       "explanation": "To be exposed to it is \"blive udsat for\"."
@@ -203,7 +218,8 @@
       "options": [
         "gør",
         "leger",
-        "spiller"
+        "spiller",
+        "holder"
       ],
       "correct_index": 2,
       "explanation": "A role takes \"spille\". \"Lege\" is what children do."
@@ -213,7 +229,8 @@
       "options": [
         "med",
         "til",
-        "på"
+        "på",
+        "af"
       ],
       "correct_index": 2,
       "explanation": "Influence on is \"indflydelse på\"."
@@ -223,7 +240,8 @@
       "options": [
         "for",
         "med",
-        "af"
+        "af",
+        "til"
       ],
       "correct_index": 0,
       "explanation": "In favour of is \"til fordel for\"."
@@ -233,7 +251,8 @@
       "options": [
         "få",
         "gøre",
-        "tage"
+        "tage",
+        "træffe"
       ],
       "correct_index": 2,
       "explanation": "The phrase is \"tage stilling til\"."
@@ -243,7 +262,8 @@
       "options": [
         "konkurs",
         "til konkurs",
-        "i konkurs"
+        "i konkurs",
+        "på konkurs"
       ],
       "correct_index": 0,
       "explanation": "The phrase is \"gå konkurs\", without a small word."

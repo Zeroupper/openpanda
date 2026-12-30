@@ -61,7 +61,8 @@
       "options": [
         "for",
         "om",
-        "i"
+        "i",
+        "på"
       ],
       "correct_index": 1,
       "explanation": "How soon: om."
@@ -71,7 +72,8 @@
       "options": [
         "i",
         "for",
-        "om"
+        "om",
+        "på"
       ],
       "correct_index": 0,
       "explanation": "How long: i."
@@ -81,7 +83,8 @@
       "options": [
         "i / siden",
         "for / siden",
-        "om / før"
+        "om / før",
+        "om / siden"
       ],
       "correct_index": 1,
       "explanation": "How long ago: for ... siden."
@@ -91,7 +94,8 @@
       "options": [
         "om",
         "i",
-        "på"
+        "på",
+        "af"
       ],
       "correct_index": 2,
       "explanation": "Next Friday: på fredag."
@@ -101,7 +105,8 @@
       "options": [
         "på fredag",
         "i fredags",
-        "om fredagen"
+        "om fredagen",
+        "på fredagen"
       ],
       "correct_index": 1,
       "explanation": "Last Friday: i fredags."
@@ -111,7 +116,8 @@
       "options": [
         "I",
         "Om",
-        "På"
+        "På",
+        "Ved"
       ],
       "correct_index": 1,
       "explanation": "Every Sunday: om søndagen."
@@ -121,7 +127,8 @@
       "options": [
         "Jeg vil komme på morgen",
         "Jeg kommer i morgen",
-        "Jeg er kommer i morgen"
+        "Jeg er kommer i morgen",
+        "Jeg kommer på morgen"
       ],
       "correct_index": 1,
       "explanation": "The present is enough for the future."
@@ -131,7 +138,8 @@
       "options": [
         "er",
         "har",
-        "skal"
+        "skal",
+        "bliver"
       ],
       "correct_index": 2,
       "explanation": "A plan is \"skal\"."
@@ -139,9 +147,10 @@
     {
       "prompt": "Han kommer tilbage ___ en uge.",
       "options": [
-        "i",
+        "ved",
         "for",
-        "om"
+        "om",
+        "på"
       ],
       "correct_index": 2,
       "explanation": "How soon: om en uge."
@@ -151,7 +160,8 @@
       "options": [
         "i",
         "på",
-        "om"
+        "om",
+        "for"
       ],
       "correct_index": 0,
       "explanation": "How long: i."
@@ -161,7 +171,8 @@
       "options": [
         "før",
         "siden",
-        "siden af"
+        "siden af",
+        "sidst"
       ],
       "correct_index": 1,
       "explanation": "\"Ago\" is \"for ... siden\"."
@@ -171,7 +182,8 @@
       "options": [
         "Om",
         "På",
-        "For"
+        "For",
+        "I"
       ],
       "correct_index": 0,
       "explanation": "In the seasons in general: om vinteren."
@@ -181,7 +193,8 @@
       "options": [
         "om morgenen",
         "i morgen",
-        "på morgen"
+        "på morgen",
+        "om morgen"
       ],
       "correct_index": 0,
       "explanation": "\"In the morning\" is \"om morgenen\"; \"i morgen\" is \"tomorrow\"."
@@ -191,7 +204,8 @@
       "options": [
         "i morgen",
         "om morgenen",
-        "på morgen"
+        "på morgen",
+        "om morgen"
       ],
       "correct_index": 0,
       "explanation": "\"Tomorrow\" is \"i morgen\"."
@@ -201,7 +215,8 @@
       "options": [
         "2:30",
         "3:30",
-        "3:00"
+        "3:00",
+        "2:00"
       ],
       "correct_index": 0,
       "explanation": "\"Halv tre\" is half way to three!"
@@ -211,7 +226,8 @@
       "options": [
         "10:45",
         "10:15",
-        "9:45"
+        "9:45",
+        "11:15"
       ],
       "correct_index": 1,
       "explanation": "\"Kvart over\" is a quarter past."
@@ -221,7 +237,8 @@
       "options": [
         "siden",
         "for",
-        "i"
+        "i",
+        "om"
       ],
       "correct_index": 0,
       "explanation": "From a point in time until now is \"siden\"."
@@ -231,7 +248,8 @@
       "options": [
         "i",
         "om",
-        "for"
+        "for",
+        "på"
       ],
       "correct_index": 2,
       "explanation": "Ago is \"for ... siden\"."
@@ -241,7 +259,8 @@
       "options": [
         "om",
         "til",
-        "på"
+        "på",
+        "i"
       ],
       "correct_index": 1,
       "explanation": "Until a time is \"til\"."
@@ -251,7 +270,8 @@
       "options": [
         "7:55",
         "8:55",
-        "8:05"
+        "8:05",
+        "7:05"
       ],
       "correct_index": 0,
       "explanation": "\"I\" is before the hour, \"over\" is after it."

@@ -69,7 +69,8 @@
       "options": [
         "hätte",
         "habe",
-        "hatte"
+        "hatte",
+        "hätten"
       ],
       "correct_index": 0,
       "explanation": "It is not so: \"hätte\", with ä."
@@ -79,7 +80,8 @@
       "options": [
         "wäre",
         "bin",
-        "wären"
+        "wären",
+        "war"
       ],
       "correct_index": 0,
       "explanation": "It is not so: \"wäre\"."
@@ -89,7 +91,8 @@
       "options": [
         "würden wir",
         "werden wir",
-        "wir würden"
+        "wir würden",
+        "wir werden"
       ],
       "correct_index": 0,
       "explanation": "After the comma the verb comes first."
@@ -99,7 +102,8 @@
       "options": [
         "besuchte",
         "besucht",
-        "besuche"
+        "besuche",
+        "besuchen"
       ],
       "correct_index": 2,
       "explanation": "It is possible, so everything stays normal."
@@ -109,7 +113,8 @@
       "options": [
         "Hätte",
         "Habe",
-        "Wenn"
+        "Wenn",
+        "Hatte"
       ],
       "correct_index": 0,
       "explanation": "Without \"wenn\" the verb comes first: hätte ich."
@@ -119,7 +124,8 @@
       "options": [
         "bin",
         "wäre",
-        "würde"
+        "würde",
+        "war"
       ],
       "correct_index": 1,
       "explanation": "\"If I were you\" is \"wenn ich du wäre\"."
@@ -129,7 +135,8 @@
       "options": [
         "wissen",
         "wusste",
-        "gewusst"
+        "gewusst",
+        "gewissen"
       ],
       "correct_index": 2,
       "explanation": "In the past it is \"hätte\" and the second form: gewusst."
@@ -139,7 +146,8 @@
       "options": [
         "würde",
         "hätte",
-        "wäre"
+        "wäre",
+        "hätten"
       ],
       "correct_index": 1,
       "explanation": "\"Would have\" is \"hätte\" and the second form."
@@ -149,7 +157,8 @@
       "options": [
         "wäre",
         "hätte",
-        "würde"
+        "würde",
+        "wären"
       ],
       "correct_index": 0,
       "explanation": "\"Mitkommen\" takes \"sein\" in the past: wäre."
@@ -159,7 +168,8 @@
       "options": [
         "kann",
         "konnte",
-        "könnte"
+        "könnte",
+        "könnten"
       ],
       "correct_index": 2,
       "explanation": "It is a wish: \"könnte\", with ö."
@@ -169,7 +179,8 @@
       "options": [
         "gewinnen wirst",
         "gewonnen hast",
-        "gewinnen würdest"
+        "gewinnen würdest",
+        "gewinnen würde"
       ],
       "correct_index": 2,
       "explanation": "It is not so, and both parts take the \"would\" form."
@@ -179,7 +190,8 @@
       "options": [
         "würde",
         "hätte",
-        "würden"
+        "würden",
+        "wäre"
       ],
       "correct_index": 0,
       "explanation": "With another verb \"would\" is \"würde\"."
@@ -189,7 +201,8 @@
       "options": [
         "kannten",
         "könnten",
-        "konnten"
+        "konnten",
+        "könnte"
       ],
       "correct_index": 1,
       "explanation": "\"We could\" is \"könnten\", with ö."
@@ -199,7 +212,8 @@
       "options": [
         "hätte",
         "habe",
-        "hatte"
+        "hatte",
+        "hätten"
       ],
       "correct_index": 0,
       "explanation": "\"He would have\" is \"hätte\", with ä."
@@ -209,7 +223,8 @@
       "options": [
         "gekommen",
         "kommen",
-        "kamen"
+        "kamen",
+        "gekommt"
       ],
       "correct_index": 0,
       "explanation": "In the past it is \"wäre\" and the second form: gekommen."
@@ -219,7 +234,8 @@
       "options": [
         "hatte",
         "gehabt",
-        "haben"
+        "haben",
+        "gehaben"
       ],
       "correct_index": 1,
       "explanation": "In the past it is \"hätte\" and the second form: gehabt."
@@ -229,7 +245,8 @@
       "options": [
         "seid",
         "wart",
-        "wärt"
+        "wärt",
+        "wären"
       ],
       "correct_index": 2,
       "explanation": "\"You would be\" is \"wärt\"."
@@ -239,7 +256,8 @@
       "options": [
         "brauchen",
         "brauchst",
-        "gebraucht"
+        "gebraucht",
+        "braucht"
       ],
       "correct_index": 1,
       "explanation": "It is possible, so everything stays normal."
@@ -249,7 +267,8 @@
       "options": [
         "Wärst",
         "Warst",
-        "Bist"
+        "Bist",
+        "Wäre"
       ],
       "correct_index": 0,
       "explanation": "It is a wish: \"wärst\", with ä."
@@ -259,7 +278,8 @@
       "options": [
         "hätte",
         "würde",
-        "wäre"
+        "wäre",
+        "hatte"
       ],
       "correct_index": 0,
       "explanation": "\"Would have\" is \"hätte\" and the second form."
@@ -269,7 +289,8 @@
       "options": [
         "würde",
         "wäre",
-        "hätte"
+        "hätte",
+        "wären"
       ],
       "correct_index": 1,
       "explanation": "\"Einschlafen\" takes \"sein\" in the past: wäre."

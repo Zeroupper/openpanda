@@ -41,7 +41,8 @@
       "options": [
         "ha",
         "había",
-        "haya"
+        "haya",
+        "he"
       ],
       "correct_index": 1,
       "explanation": "Earlier than another past moment: había."
@@ -51,7 +52,8 @@
       "options": [
         "había",
         "haya",
-        "he"
+        "he",
+        "ha"
       ],
       "correct_index": 0,
       "explanation": "Before that trip: había."
@@ -61,7 +63,8 @@
       "options": [
         "cenar",
         "cenado",
-        "cenando"
+        "cenando",
+        "cenaron"
       ],
       "correct_index": 1,
       "explanation": "After \"haber\" comes the -do word."
@@ -71,7 +74,8 @@
       "options": [
         "haber",
         "haya",
-        "había"
+        "había",
+        "han"
       ],
       "correct_index": 2,
       "explanation": "What somebody said about something earlier: había."
@@ -81,7 +85,8 @@
       "options": [
         "habías",
         "has",
-        "hubieras"
+        "hubieras",
+        "he"
       ],
       "correct_index": 0,
       "explanation": "Earlier than the call: habías."
@@ -91,7 +96,8 @@
       "options": [
         "había",
         "haber",
-        "haya"
+        "haya",
+        "han"
       ],
       "correct_index": 0,
       "explanation": "Earlier than the past moment: había."
@@ -101,7 +107,8 @@
       "options": [
         "habremos",
         "habíamos",
-        "habíanos"
+        "habíanos",
+        "habían"
       ],
       "correct_index": 1,
       "explanation": "\"We had\" is \"habíamos\"."
@@ -111,7 +118,8 @@
       "options": [
         "dejado de llover",
         "dejando de llover",
-        "dejar de llover"
+        "dejar de llover",
+        "dejó de llover"
       ],
       "correct_index": 0,
       "explanation": "After \"había\" comes the -do word: dejado."
@@ -121,7 +129,8 @@
       "options": [
         "haber",
         "haya",
-        "había"
+        "había",
+        "han"
       ],
       "correct_index": 2,
       "explanation": "What was true before that moment: había."
@@ -131,7 +140,8 @@
       "options": [
         "perdido",
         "perder",
-        "perdidas"
+        "perdidas",
+        "perdiendo"
       ],
       "correct_index": 0,
       "explanation": "After \"haber\" the -do word never changes."
@@ -141,7 +151,8 @@
       "options": [
         "cerrado",
         "cerrando",
-        "cerrada"
+        "cerrada",
+        "cerrar"
       ],
       "correct_index": 0,
       "explanation": "After \"haber\" the -do word never changes."
@@ -151,7 +162,8 @@
       "options": [
         "había",
         "haber",
-        "haya"
+        "haya",
+        "han"
       ],
       "correct_index": 0,
       "explanation": "The bad night came before: había."
@@ -161,7 +173,8 @@
       "options": [
         "puesta",
         "ponido",
-        "puesto"
+        "puesto",
+        "poniendo"
       ],
       "correct_index": 2,
       "explanation": "\"Poner\" is irregular: puesto."
@@ -171,7 +184,8 @@
       "options": [
         "he",
         "habías",
-        "había"
+        "había",
+        "ha"
       ],
       "correct_index": 2,
       "explanation": "\"Yo\" takes \"había\"."
@@ -181,7 +195,8 @@
       "options": [
         "habían",
         "he",
-        "había"
+        "había",
+        "ha"
       ],
       "correct_index": 2,
       "explanation": "Before another past: \"había\"."
@@ -191,7 +206,8 @@
       "options": [
         "ido",
         "fue",
-        "iba"
+        "iba",
+        "ir"
       ],
       "correct_index": 0,
       "explanation": "\"Había\" plus -ido: ido."
@@ -201,7 +217,8 @@
       "options": [
         "había",
         "haben",
-        "habían"
+        "habían",
+        "he"
       ],
       "correct_index": 2,
       "explanation": "They takes \"habían\"."
@@ -211,7 +228,8 @@
       "options": [
         "veído",
         "visto",
-        "vio"
+        "vio",
+        "viendo"
       ],
       "correct_index": 1,
       "explanation": "Ver is irregular: \"visto\"."
@@ -221,7 +239,8 @@
       "options": [
         "habían",
         "habrá",
-        "había"
+        "había",
+        "hay"
       ],
       "correct_index": 2,
       "explanation": "What came before another past: \"había\"."
@@ -231,7 +250,8 @@
       "options": [
         "salir",
         "salimos",
-        "salido"
+        "salido",
+        "saliendo"
       ],
       "correct_index": 2,
       "explanation": "\"Había\" plus -ido."

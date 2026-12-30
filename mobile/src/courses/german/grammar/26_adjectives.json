@@ -75,7 +75,8 @@
       "options": [
         "großes",
         "großer",
-        "große"
+        "große",
+        "großen"
       ],
       "correct_index": 1,
       "explanation": "\"Ein\" and der Hund: ein großer Hund."
@@ -85,7 +86,8 @@
       "options": [
         "schöner",
         "schönes",
-        "schöne"
+        "schöne",
+        "schönen"
       ],
       "correct_index": 2,
       "explanation": "\"Eine\" and die Stadt: eine schöne Stadt."
@@ -95,7 +97,8 @@
       "options": [
         "gute",
         "guter",
-        "gutes"
+        "gutes",
+        "guten"
       ],
       "correct_index": 2,
       "explanation": "\"Ein\" and das Buch: ein gutes Buch."
@@ -105,7 +108,8 @@
       "options": [
         "altes",
         "alter",
-        "alte"
+        "alte",
+        "alten"
       ],
       "correct_index": 2,
       "explanation": "After \"der\" it is -e: der alte Mann."
@@ -115,7 +119,8 @@
       "options": [
         "blaue",
         "blaues",
-        "blauer"
+        "blauer",
+        "blauen"
       ],
       "correct_index": 0,
       "explanation": "After \"das\" it is -e: das blaue Auto."
@@ -125,7 +130,8 @@
       "options": [
         "kleinen",
         "kleine",
-        "kleiner"
+        "kleiner",
+        "kleines"
       ],
       "correct_index": 0,
       "explanation": "After \"die\" in the plural it is -en: die kleinen Kinder."
@@ -135,7 +141,8 @@
       "options": [
         "heiße",
         "heißes",
-        "heiß"
+        "heiß",
+        "heißen"
       ],
       "correct_index": 2,
       "explanation": "After the noun there is no ending."
@@ -145,7 +152,8 @@
       "options": [
         "neuen",
         "neuer",
-        "neue"
+        "neue",
+        "neues"
       ],
       "correct_index": 0,
       "explanation": "\"Der Mantel\" is the object: einen neuen Mantel."
@@ -155,7 +163,8 @@
       "options": [
         "weißen",
         "weiße",
-        "weißes"
+        "weißes",
+        "weißer"
       ],
       "correct_index": 2,
       "explanation": "\"Das Hemd\" stays the same as an object: ein weißes Hemd."
@@ -165,7 +174,8 @@
       "options": [
         "gelbe",
         "gelber",
-        "gelben"
+        "gelben",
+        "gelbes"
       ],
       "correct_index": 2,
       "explanation": "\"Der Vogel\" is the object: den gelben Vogel."
@@ -175,7 +185,8 @@
       "options": [
         "rote",
         "roter",
-        "roten"
+        "roten",
+        "rotes"
       ],
       "correct_index": 0,
       "explanation": "\"Die Jacke\" stays the same as an object: eine rote Jacke."
@@ -185,7 +196,8 @@
       "options": [
         "kleiner",
         "kleines",
-        "kleine"
+        "kleine",
+        "kleinen"
       ],
       "correct_index": 0,
       "explanation": "\"Mein\" works like \"ein\". Der Bruder: mein kleiner Bruder."
@@ -195,7 +207,8 @@
       "options": [
         "alten",
         "alter",
-        "alte"
+        "alte",
+        "altes"
       ],
       "correct_index": 0,
       "explanation": "After \"meine\" in the plural it is -en: meine alten Schuhe."
@@ -205,7 +218,8 @@
       "options": [
         "kleines",
         "kleiner",
-        "kleine"
+        "kleine",
+        "kleinen"
       ],
       "correct_index": 0,
       "explanation": "\"Ein\" and das Problem: ein kleines Problem."
@@ -215,7 +229,8 @@
       "options": [
         "netter",
         "nette",
-        "netten"
+        "netten",
+        "nettes"
       ],
       "correct_index": 2,
       "explanation": "\"Der Lehrer\" is the object: einen netten Lehrer."
@@ -225,7 +240,8 @@
       "options": [
         "neuer",
         "neuen",
-        "neue"
+        "neue",
+        "neues"
       ],
       "correct_index": 2,
       "explanation": "After \"die\" for one thing it is -e: die neue Lampe."
@@ -235,7 +251,8 @@
       "options": [
         "neuen",
         "neuer",
-        "neues"
+        "neues",
+        "neue"
       ],
       "correct_index": 2,
       "explanation": "\"Das Fahrrad\" stays the same as an object: ein neues Fahrrad."
@@ -245,7 +262,8 @@
       "options": [
         "lang",
         "langer",
-        "langen"
+        "langen",
+        "langes"
       ],
       "correct_index": 0,
       "explanation": "After the noun there is no ending."
@@ -255,7 +273,8 @@
       "options": [
         "grüne",
         "grünen",
-        "grünes"
+        "grünes",
+        "grüner"
       ],
       "correct_index": 0,
       "explanation": "After \"das\" it is -e: das grüne Kleid."
@@ -265,7 +284,8 @@
       "options": [
         "guter",
         "guten",
-        "gute"
+        "gute",
+        "gutes"
       ],
       "correct_index": 0,
       "explanation": "After \"sein\" there is no object. Der Freund: ein guter Freund."
@@ -275,7 +295,8 @@
       "options": [
         "roten",
         "rote",
-        "roter"
+        "roter",
+        "rotes"
       ],
       "correct_index": 0,
       "explanation": "\"Der Apfel\" is the object: den roten Apfel."

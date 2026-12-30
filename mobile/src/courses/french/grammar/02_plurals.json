@@ -81,7 +81,8 @@
       "options": [
         "Les",
         "L'",
-        "Le"
+        "Le",
+        "La"
       ],
       "correct_index": 0,
       "explanation": "In the plural it is always \"les\"."
@@ -91,7 +92,8 @@
       "options": [
         "La",
         "Le",
-        "Les"
+        "Les",
+        "L'"
       ],
       "correct_index": 2,
       "explanation": "In the plural it is always \"les\"."
@@ -101,7 +103,8 @@
       "options": [
         "magasin",
         "magasins",
-        "magasines"
+        "magasines",
+        "magasinx"
       ],
       "correct_index": 1,
       "explanation": "One shop, two shops: magasin, magasins."
@@ -111,7 +114,8 @@
       "options": [
         "animales",
         "animaux",
-        "animals"
+        "animals",
+        "animal"
       ],
       "correct_index": 1,
       "explanation": "Words in -al change to -aux: animaux."
@@ -121,7 +125,8 @@
       "options": [
         "journeaux",
         "journaux",
-        "journals"
+        "journals",
+        "journal"
       ],
       "correct_index": 1,
       "explanation": "Words in -al change to -aux: journaux."
@@ -131,7 +136,8 @@
       "options": [
         "filx",
         "filses",
-        "fils"
+        "fils",
+        "fil"
       ],
       "correct_index": 2,
       "explanation": "\"Fils\" already has an -s, so nothing changes."
@@ -141,7 +147,8 @@
       "options": [
         "œils",
         "yeuxs",
-        "yeux"
+        "yeux",
+        "œil"
       ],
       "correct_index": 2,
       "explanation": "One eye, two eyes: œil, yeux."
@@ -151,7 +158,8 @@
       "options": [
         "gâteaux",
         "gâteaus",
-        "gâteau"
+        "gâteau",
+        "gâteaues"
       ],
       "correct_index": 0,
       "explanation": "Words in -eau get an -x: gâteaux."
@@ -161,7 +169,8 @@
       "options": [
         "prixes",
         "pris",
-        "prix"
+        "prix",
+        "prixs"
       ],
       "correct_index": 2,
       "explanation": "\"Prix\" already has an -x, so nothing changes."
@@ -171,7 +180,8 @@
       "options": [
         "les",
         "la",
-        "le"
+        "le",
+        "l'"
       ],
       "correct_index": 0,
       "explanation": "Several keys: les clés."
@@ -181,7 +191,8 @@
       "options": [
         "amis",
         "amies",
-        "ami"
+        "ami",
+        "amie"
       ],
       "correct_index": 0,
       "explanation": "\"Gentils\" is masculine plural: amis."
@@ -191,7 +202,8 @@
       "options": [
         "cheveux",
         "chevaux",
-        "chevals"
+        "chevals",
+        "cheval"
       ],
       "correct_index": 1,
       "explanation": "Words in -al change to -aux: chevaux. \"Cheveux\" is hair."
@@ -201,7 +213,8 @@
       "options": [
         "chevaux",
         "cheveux",
-        "cheveu"
+        "cheveu",
+        "cheveus"
       ],
       "correct_index": 1,
       "explanation": "\"Cheveux\" is hair, \"chevaux\" are horses."
@@ -211,7 +224,8 @@
       "options": [
         "buss",
         "buses",
-        "bus"
+        "bus",
+        "busses"
       ],
       "correct_index": 2,
       "explanation": "\"Bus\" already has an -s, so nothing changes."
@@ -221,7 +235,8 @@
       "options": [
         "cadeaus",
         "cadeaux",
-        "cadeau"
+        "cadeau",
+        "cadeauxs"
       ],
       "correct_index": 1,
       "explanation": "Words in -eau get an -x: cadeaux."
@@ -231,7 +246,8 @@
       "options": [
         "hôpital",
         "hôpitals",
-        "hôpitaux"
+        "hôpitaux",
+        "hôpitales"
       ],
       "correct_index": 2,
       "explanation": "Words in -al change to -aux: hôpitaux."
@@ -241,7 +257,8 @@
       "options": [
         "oiseaus",
         "oiseau",
-        "oiseaux"
+        "oiseaux",
+        "oiseauxs"
       ],
       "correct_index": 2,
       "explanation": "Words in -eau get an -x: oiseaux."
@@ -251,7 +268,8 @@
       "options": [
         "Le",
         "L'",
-        "Les"
+        "Les",
+        "La"
       ],
       "correct_index": 1,
       "explanation": "One friend, and a vowel: l'ami."
@@ -261,7 +279,8 @@
       "options": [
         "cafés",
         "café",
-        "cafées"
+        "cafées",
+        "cafée"
       ],
       "correct_index": 0,
       "explanation": "Three coffees get an -s: cafés."
@@ -271,7 +290,8 @@
       "options": [
         "jeus",
         "jeu",
-        "jeux"
+        "jeux",
+        "jeuxs"
       ],
       "correct_index": 2,
       "explanation": "Words in -eu get an -x: jeux."

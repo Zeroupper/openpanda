@@ -53,7 +53,8 @@
       "options": [
         "femogtyve",
         "tyvefem",
-        "tyveogfem"
+        "tyveogfem",
+        "femtyve"
       ],
       "correct_index": 0,
       "explanation": "The ones come first: five and twenty."
@@ -63,7 +64,8 @@
       "options": [
         "tres",
         "halvtreds",
-        "halvfems"
+        "halvfems",
+        "halvfjerds"
       ],
       "correct_index": 1,
       "explanation": "\"Halvtreds\" is 50, \"tres\" is 60, \"halvfems\" is 90."
@@ -73,7 +75,8 @@
       "options": [
         "tredive",
         "halvtreds",
-        "tres"
+        "tres",
+        "firs"
       ],
       "correct_index": 2,
       "explanation": "\"Tres\" is 60, \"tredive\" is 30."
@@ -83,7 +86,8 @@
       "options": [
         "halvfjerds",
         "firs",
-        "halvfems"
+        "halvfems",
+        "fyrre"
       ],
       "correct_index": 0,
       "explanation": "\"Halvfjerds\" is 70."
@@ -93,7 +97,8 @@
       "options": [
         "fyrre",
         "firs",
-        "halvfjerds"
+        "halvfjerds",
+        "halvfems"
       ],
       "correct_index": 1,
       "explanation": "\"Firs\" is 80, \"fyrre\" is 40."
@@ -103,7 +108,8 @@
       "options": [
         "halvtreds",
         "firs",
-        "halvfems"
+        "halvfems",
+        "halvfjerds"
       ],
       "correct_index": 2,
       "explanation": "\"Halvfems\" is 90."
@@ -113,7 +119,8 @@
       "options": [
         "toogfyrre",
         "fireogtyve",
-        "fyrreto"
+        "fyrreto",
+        "toogtyve"
       ],
       "correct_index": 0,
       "explanation": "Two and forty."
@@ -123,7 +130,8 @@
       "options": [
         "syvogtredive",
         "treoghalvfjerds",
-        "treoghalvtreds"
+        "treoghalvtreds",
+        "treoghalvfems"
       ],
       "correct_index": 1,
       "explanation": "Three and seventy."
@@ -133,7 +141,8 @@
       "options": [
         "65 kr.",
         "95 kr.",
-        "55 kr."
+        "55 kr.",
+        "45 kr."
       ],
       "correct_index": 2,
       "explanation": "\"Halvtreds\" is 50."
@@ -143,7 +152,8 @@
       "options": [
         "66",
         "36",
-        "56"
+        "56",
+        "76"
       ],
       "correct_index": 0,
       "explanation": "\"Tres\" is 60."
@@ -153,7 +163,8 @@
       "options": [
         "halv to",
         "halv tre",
-        "to halv"
+        "to halv",
+        "halv fire"
       ],
       "correct_index": 1,
       "explanation": "\"Halv\" counts towards the next hour."
@@ -163,7 +174,8 @@
       "options": [
         "8:30",
         "8:15",
-        "7:30"
+        "7:30",
+        "8:00"
       ],
       "correct_index": 2,
       "explanation": "Half an hour before eight."
@@ -173,7 +185,8 @@
       "options": [
         "kvart i otte",
         "kvart over otte",
-        "kvart i syv"
+        "kvart i syv",
+        "kvart over syv"
       ],
       "correct_index": 0,
       "explanation": "A quarter to eight."
@@ -183,7 +196,8 @@
       "options": [
         "kvart i ni",
         "kvart over ni",
-        "kvart over ti"
+        "kvart over ti",
+        "kvart i ti"
       ],
       "correct_index": 1,
       "explanation": "\"Over\" is past."
@@ -193,7 +207,8 @@
       "options": [
         "ti minutter i ti",
         "halv ti",
-        "ti minutter over ti"
+        "ti minutter over ti",
+        "ti minutter over ni"
       ],
       "correct_index": 2,
       "explanation": "\"Over\" is past."
@@ -203,7 +218,8 @@
       "options": [
         "Hvad",
         "Hvor",
-        "Hvornår"
+        "Hvornår",
+        "Hvordan"
       ],
       "correct_index": 0,
       "explanation": "Danish asks \"what is the clock\"."
@@ -213,7 +229,8 @@
       "options": [
         "på",
         "klokken",
-        "timen"
+        "timen",
+        "ved"
       ],
       "correct_index": 1,
       "explanation": "\"At six\" is \"klokken seks\"."
@@ -223,7 +240,8 @@
       "options": [
         "9:30",
         "9:00",
-        "8:30"
+        "8:30",
+        "8:00"
       ],
       "correct_index": 2,
       "explanation": "Half an hour before nine."
@@ -233,7 +251,8 @@
       "options": [
         "tredje",
         "tre",
-        "tredive"
+        "tredive",
+        "tretten"
       ],
       "correct_index": 0,
       "explanation": "Dates take \"third\": \"den tredje\"."
@@ -243,7 +262,8 @@
       "options": [
         "to",
         "anden",
-        "andet"
+        "andet",
+        "andre"
       ],
       "correct_index": 1,
       "explanation": "\"Second\" is \"anden\" with an en-word like \"sal\"."

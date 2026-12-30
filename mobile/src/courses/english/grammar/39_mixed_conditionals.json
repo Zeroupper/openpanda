@@ -41,7 +41,8 @@
       "options": [
         "had been",
         "will be",
-        "would be"
+        "would be",
+        "would been"
       ],
       "correct_index": 2,
       "explanation": "A 'now' mai eredményt kér: 'would' + alapalak."
@@ -51,7 +52,8 @@
       "options": [
         "won't be",
         "wouldn't be",
-        "hadn't been"
+        "hadn't been",
+        "aren't"
       ],
       "correct_index": 1,
       "explanation": "A 'today' mai eredményt kér: 'wouldn't be'."
@@ -61,7 +63,8 @@
       "options": [
         "am not",
         "wouldn't be",
-        "weren't"
+        "weren't",
+        "won't be"
       ],
       "correct_index": 2,
       "explanation": "Állandó tulajdonság: 'if' + egyszerű múlt."
@@ -71,7 +74,8 @@
       "options": [
         "wouldn't have broken",
         "didn't break",
-        "hadn't broken"
+        "hadn't broken",
+        "hasn't broken"
       ],
       "correct_index": 2,
       "explanation": "Múltbeli ok: 'hadn't' + harmadik alak."
@@ -81,7 +85,8 @@
       "options": [
         "would have got",
         "will have got",
-        "would get"
+        "would get",
+        "had got"
       ],
       "correct_index": 0,
       "explanation": "A 'last year' múltbeli eredményt kér: 'would have' + harmadik alak."
@@ -91,7 +96,8 @@
       "options": [
         "would have taken",
         "had taken",
-        "take"
+        "take",
+        "have taken"
       ],
       "correct_index": 1,
       "explanation": "Múltbeli ok: 'had' + harmadik alak."
@@ -101,7 +107,8 @@
       "options": [
         "as long as",
         "unless",
-        "in case"
+        "in case",
+        "provided"
       ],
       "correct_index": 1,
       "explanation": "'unless' = hacsak nem."
@@ -111,7 +118,8 @@
       "options": [
         "don't hurry",
         "hurry",
-        "will hurry"
+        "will hurry",
+        "hurried"
       ],
       "correct_index": 1,
       "explanation": "Az 'unless' már tagad (hacsak nem), és nincs utána 'will'."
@@ -121,7 +129,8 @@
       "options": [
         "unless",
         "as long as",
-        "otherwise"
+        "otherwise",
+        "in case"
       ],
       "correct_index": 1,
       "explanation": "'as long as' = feltéve, hogy."
@@ -131,7 +140,8 @@
       "options": [
         "unless",
         "in case",
-        "otherwise"
+        "otherwise",
+        "as long as"
       ],
       "correct_index": 1,
       "explanation": "'in case' = arra az esetre, ha."
@@ -141,7 +151,8 @@
       "options": [
         "provided",
         "unless",
-        "otherwise"
+        "otherwise",
+        "in case"
       ],
       "correct_index": 2,
       "explanation": "'otherwise' = különben."
@@ -151,7 +162,8 @@
       "options": [
         "unless",
         "provided",
-        "in case"
+        "in case",
+        "otherwise"
       ],
       "correct_index": 1,
       "explanation": "'provided that' = feltéve, hogy."
@@ -161,7 +173,8 @@
       "options": [
         "get",
         "would get",
-        "will get"
+        "will get",
+        "getting"
       ],
       "correct_index": 0,
       "explanation": "Az 'in case' után jelen idő áll, nem 'will'."
@@ -171,7 +184,8 @@
       "options": [
         "had won",
         "have won",
-        "would win"
+        "would win",
+        "would have won"
       ],
       "correct_index": 0,
       "explanation": "Múltbeli ok: 'had' + harmadik alak."
@@ -181,7 +195,8 @@
       "options": [
         "wouldn't rain",
         "won't rain",
-        "doesn't rain"
+        "doesn't rain",
+        "isn't rain"
       ],
       "correct_index": 2,
       "explanation": "A 'provided' után jelen idő áll, nem 'will'."
@@ -191,7 +206,8 @@
       "options": [
         "Otherwise",
         "Unless",
-        "Suppose"
+        "Suppose",
+        "In case"
       ],
       "correct_index": 2,
       "explanation": "'suppose' = tegyük fel, hogy."
@@ -201,7 +217,8 @@
       "options": [
         "otherwise",
         "in case",
-        "unless"
+        "unless",
+        "provided"
       ],
       "correct_index": 2,
       "explanation": "'unless' = hacsak nem."
@@ -211,7 +228,8 @@
       "options": [
         "had listened",
         "listen",
-        "would have listened"
+        "would have listened",
+        "have listened"
       ],
       "correct_index": 0,
       "explanation": "Múltbeli ok: 'had' + harmadik alak."
@@ -221,7 +239,8 @@
       "options": [
         "if",
         "otherwise",
-        "unless"
+        "unless",
+        "although"
       ],
       "correct_index": 0,
       "explanation": "'only ... if' = csak akkor, ha."
@@ -231,7 +250,8 @@
       "options": [
         "He'll come unless he'll be tired",
         "He'll come unless he isn't tired",
-        "He'll come unless he's tired"
+        "He'll come unless he's tired",
+        "He'll come unless he won't be tired"
       ],
       "correct_index": 2,
       "explanation": "Az 'unless' már tagad, és utána jelen idő áll."

@@ -59,7 +59,8 @@
       "options": [
         "fue",
         "fui",
-        "voy"
+        "voy",
+        "fuiste"
       ],
       "correct_index": 1,
       "explanation": "\"Ir\" is \"fui\" with \"yo\" in the past."
@@ -69,7 +70,8 @@
       "options": [
         "es",
         "fui",
-        "fue"
+        "fue",
+        "fueron"
       ],
       "correct_index": 2,
       "explanation": "\"Ser\" is \"fue\" for one thing in the past."
@@ -79,7 +81,8 @@
       "options": [
         "tení",
         "tuve",
-        "tuvo"
+        "tuvo",
+        "tengo"
       ],
       "correct_index": 1,
       "explanation": "\"Tener\" has the stem tuv-, and \"yo\" ends in -e: tuve."
@@ -89,7 +92,8 @@
       "options": [
         "hizo",
         "hiciste",
-        "haciste"
+        "haciste",
+        "hice"
       ],
       "correct_index": 1,
       "explanation": "\"Hacer\" has the stem hic-, and \"tú\" ends in -iste."
@@ -99,7 +103,8 @@
       "options": [
         "podió",
         "pude",
-        "pudo"
+        "pudo",
+        "pudieron"
       ],
       "correct_index": 2,
       "explanation": "\"Poder\" has the stem pud-, and \"ella\" ends in -o: pudo."
@@ -109,7 +114,8 @@
       "options": [
         "dijieron",
         "decieron",
-        "dijeron"
+        "dijeron",
+        "dijo"
       ],
       "correct_index": 2,
       "explanation": "\"Decir\" has the stem dij-, with -eron after the j."
@@ -119,7 +125,8 @@
       "options": [
         "hizo",
         "hice",
-        "hico"
+        "hico",
+        "hació"
       ],
       "correct_index": 0,
       "explanation": "\"He made\" is written with z: hizo."
@@ -129,7 +136,8 @@
       "options": [
         "estuvimos",
         "estamos",
-        "estuvieron"
+        "estuvieron",
+        "estuve"
       ],
       "correct_index": 0,
       "explanation": "\"Estar\" has the stem estuv-, and \"we\" ends in -imos."
@@ -139,7 +147,8 @@
       "options": [
         "puso",
         "poní",
-        "puse"
+        "puse",
+        "pusiste"
       ],
       "correct_index": 2,
       "explanation": "\"Poner\" has the stem pus-, and \"yo\" ends in -e: puse."
@@ -149,7 +158,8 @@
       "options": [
         "trajo",
         "traje",
-        "trayó"
+        "trayó",
+        "trajiste"
       ],
       "correct_index": 0,
       "explanation": "\"Traer\" has the stem traj-, and \"who\" ends in -o: trajo."
@@ -159,7 +169,8 @@
       "options": [
         "vinieron",
         "venieron",
-        "vino"
+        "vino",
+        "vienen"
       ],
       "correct_index": 0,
       "explanation": "\"Venir\" has the stem vin-, and \"they\" ends in -ieron."
@@ -169,7 +180,8 @@
       "options": [
         "dio",
         "dió",
-        "di"
+        "di",
+        "da"
       ],
       "correct_index": 0,
       "explanation": "\"Dio\" is one syllable and has no accent; \"di\" is \"I gave\"."
@@ -179,7 +191,8 @@
       "options": [
         "van",
         "fueron",
-        "fuimos"
+        "fuimos",
+        "fue"
       ],
       "correct_index": 1,
       "explanation": "\"Ir\" is \"fueron\" with \"they\" in the past."
@@ -189,7 +202,8 @@
       "options": [
         "oyó",
         "oí",
-        "oigo"
+        "oigo",
+        "oye"
       ],
       "correct_index": 1,
       "explanation": "The past with \"yo\": oí. \"Oyó\" is \"he heard\"."
@@ -199,7 +213,8 @@
       "options": [
         "fuimos",
         "vamos",
-        "fueron"
+        "fueron",
+        "fui"
       ],
       "correct_index": 0,
       "explanation": "Ir: \"fuimos\"."
@@ -209,7 +224,8 @@
       "options": [
         "estuviste",
         "estuvo",
-        "estaste"
+        "estaste",
+        "estás"
       ],
       "correct_index": 0,
       "explanation": "Estar gets a new stem: \"estuviste\"."
@@ -219,7 +235,8 @@
       "options": [
         "quise",
         "querió",
-        "quiso"
+        "quiso",
+        "quisieron"
       ],
       "correct_index": 2,
       "explanation": "Querer: she takes \"quiso\"."
@@ -229,7 +246,8 @@
       "options": [
         "hacieron",
         "hicieron",
-        "hizo"
+        "hizo",
+        "hacen"
       ],
       "correct_index": 1,
       "explanation": "Hacer: \"hicieron\"."
@@ -239,7 +257,8 @@
       "options": [
         "di",
         "dio",
-        "dé"
+        "dé",
+        "da"
       ],
       "correct_index": 0,
       "explanation": "Dar: \"yo di\"."
@@ -249,7 +268,8 @@
       "options": [
         "deciste",
         "dijiste",
-        "dijo"
+        "dijo",
+        "dices"
       ],
       "correct_index": 1,
       "explanation": "Decir: \"tú dijiste\"."

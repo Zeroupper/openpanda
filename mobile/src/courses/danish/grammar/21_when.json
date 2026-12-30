@@ -59,7 +59,8 @@
       "options": [
         "Når",
         "Da",
-        "Hvornår"
+        "Hvornår",
+        "Hvorfor"
       ],
       "correct_index": 1,
       "explanation": "One period in the past: da."
@@ -69,7 +70,8 @@
       "options": [
         "Da",
         "Hvornår",
-        "Når"
+        "Når",
+        "Hvorfor"
       ],
       "correct_index": 2,
       "explanation": "In the future: når."
@@ -79,7 +81,8 @@
       "options": [
         "Hvornår",
         "Når",
-        "Da"
+        "Da",
+        "Hvis"
       ],
       "correct_index": 0,
       "explanation": "In a question \"when\" is \"hvornår\"."
@@ -89,7 +92,8 @@
       "options": [
         "Hvis",
         "Hvornår",
-        "Da"
+        "Hvad",
+        "Hvorfor"
       ],
       "correct_index": 0,
       "explanation": "It is not certain: hvis."
@@ -99,7 +103,8 @@
       "options": [
         "Hvis",
         "Når",
-        "Da"
+        "Da",
+        "Hvornår"
       ],
       "correct_index": 2,
       "explanation": "One time in the past: da."
@@ -109,7 +114,8 @@
       "options": [
         "Da",
         "Når",
-        "Hvornår"
+        "Hvornår",
+        "Hvorfor"
       ],
       "correct_index": 1,
       "explanation": "Again and again: når."
@@ -119,7 +125,8 @@
       "options": [
         "lavede",
         "vi lavede",
-        "har"
+        "har",
+        "laver"
       ],
       "correct_index": 0,
       "explanation": "The main verb comes right after the comma."
@@ -129,7 +136,8 @@
       "options": [
         "du",
         "du skal",
-        "skal du"
+        "skal du",
+        "du skulle"
       ],
       "correct_index": 2,
       "explanation": "The main verb comes right after the comma."
@@ -139,7 +147,8 @@
       "options": [
         "hvis",
         "når",
-        "da"
+        "da",
+        "hvornår"
       ],
       "correct_index": 2,
       "explanation": "One time in the past: da."
@@ -149,7 +158,8 @@
       "options": [
         "da",
         "når",
-        "hvornår"
+        "hvornår",
+        "hvorfor"
       ],
       "correct_index": 1,
       "explanation": "Again and again: når."
@@ -159,7 +169,8 @@
       "options": [
         "Hvis",
         "Hvornår",
-        "Da"
+        "Hvordan",
+        "Hvorfor"
       ],
       "correct_index": 0,
       "explanation": "It is not certain: hvis."
@@ -169,7 +180,8 @@
       "options": [
         "da",
         "hvornår",
-        "når"
+        "når",
+        "hvis"
       ],
       "correct_index": 1,
       "explanation": "A question inside a sentence: hvornår."
@@ -179,7 +191,8 @@
       "options": [
         "Da",
         "Når",
-        "Hvis"
+        "Hvorfor",
+        "Hvornår"
       ],
       "correct_index": 0,
       "explanation": "One period in the past: da."
@@ -189,7 +202,8 @@
       "options": [
         "tager vi",
         "vi tager",
-        "vi"
+        "vi",
+        "tage vi"
       ],
       "correct_index": 0,
       "explanation": "The main verb comes right after the comma."
@@ -199,7 +213,8 @@
       "options": [
         "hvornår",
         "når",
-        "da"
+        "hvordan",
+        "hvorfor"
       ],
       "correct_index": 1,
       "explanation": "In the future: når."
@@ -208,8 +223,9 @@
       "prompt": "___ jeg havde penge, ville jeg rejse.",
       "options": [
         "Hvis",
-        "Når",
-        "Da"
+        "Hvorfor",
+        "Hvordan",
+        "Hvornår"
       ],
       "correct_index": 0,
       "explanation": "It is only imagined: hvis."
@@ -219,7 +235,8 @@
       "options": [
         "Når",
         "Da",
-        "Hvornår"
+        "Hvornår",
+        "Hvorfor"
       ],
       "correct_index": 1,
       "explanation": "One time in the past is \"da\"."
@@ -229,7 +246,8 @@
       "options": [
         "Da",
         "Hvis",
-        "Når"
+        "Når",
+        "Hvornår"
       ],
       "correct_index": 0,
       "explanation": "Being little was one period in the past: \"da\"."
@@ -239,7 +257,8 @@
       "options": [
         "da",
         "hvornår",
-        "når som"
+        "når som",
+        "hvorfor"
       ],
       "correct_index": 1,
       "explanation": "A question, also inside a sentence, takes \"hvornår\"."
@@ -249,7 +268,8 @@
       "options": [
         "når",
         "hvornår",
-        "da"
+        "da",
+        "hvorfor"
       ],
       "correct_index": 0,
       "explanation": "What happens every time takes \"når\"."

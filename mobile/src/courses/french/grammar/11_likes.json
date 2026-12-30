@@ -64,7 +64,8 @@
       "options": [
         "un",
         "du",
-        "le"
+        "le",
+        "de"
       ],
       "correct_index": 2,
       "explanation": "You mean all chocolate: j'aime le chocolat."
@@ -74,7 +75,8 @@
       "options": [
         "une",
         "la",
-        "de la"
+        "de la",
+        "de"
       ],
       "correct_index": 1,
       "explanation": "You mean music in general: la musique."
@@ -84,7 +86,8 @@
       "options": [
         "des",
         "les",
-        "de"
+        "de",
+        "le"
       ],
       "correct_index": 1,
       "explanation": "All cats: les chats."
@@ -94,7 +97,8 @@
       "options": [
         "à aller",
         "aller",
-        "vais"
+        "vais",
+        "allé"
       ],
       "correct_index": 1,
       "explanation": "The second verb stays in the infinitive."
@@ -104,7 +108,8 @@
       "options": [
         "cuisiner",
         "cuisines",
-        "de cuisiner"
+        "de cuisiner",
+        "cuisiné"
       ],
       "correct_index": 0,
       "explanation": "The second verb stays in the infinitive, without \"de\"."
@@ -114,7 +119,8 @@
       "options": [
         "J'aime",
         "J'adore",
-        "Je voudrais"
+        "Je voudrais",
+        "Je vais"
       ],
       "correct_index": 2,
       "explanation": "For something you want now: je voudrais."
@@ -124,7 +130,8 @@
       "options": [
         "de",
         "du",
-        "le"
+        "le",
+        "un"
       ],
       "correct_index": 2,
       "explanation": "\"Le\" stays, also after a \"not\"."
@@ -134,7 +141,8 @@
       "options": [
         "aussi",
         "non plus",
-        "pas"
+        "pas",
+        "très"
       ],
       "correct_index": 0,
       "explanation": "After a yes: moi aussi."
@@ -144,7 +152,8 @@
       "options": [
         "non plus",
         "aussi",
-        "pas aussi"
+        "pas aussi",
+        "plus"
       ],
       "correct_index": 0,
       "explanation": "After a no: moi non plus."
@@ -154,7 +163,8 @@
       "options": [
         "adorez",
         "adorons",
-        "adorent"
+        "adorent",
+        "adore"
       ],
       "correct_index": 1,
       "explanation": "Nous takes -ons: adorons."
@@ -164,7 +174,8 @@
       "options": [
         "préfére",
         "préfère",
-        "préfères"
+        "préfères",
+        "préfèrent"
       ],
       "correct_index": 1,
       "explanation": "The accent turns around where the ending is silent: je préfère."
@@ -174,7 +185,8 @@
       "options": [
         "t'",
         "tu",
-        "te"
+        "te",
+        "toi"
       ],
       "correct_index": 0,
       "explanation": "Before a vowel \"te\" becomes \"t'\": je t'aime."
@@ -184,7 +196,8 @@
       "options": [
         "aimez",
         "aimer",
-        "aimes"
+        "aimes",
+        "aimons"
       ],
       "correct_index": 0,
       "explanation": "Vous takes -ez: aimez."
@@ -194,7 +207,8 @@
       "options": [
         "très",
         "bien sûr",
-        "beaucoup"
+        "beaucoup",
+        "beaucoup de"
       ],
       "correct_index": 2,
       "explanation": "With a verb \"a lot\" is \"beaucoup\"."
@@ -204,7 +218,8 @@
       "options": [
         "l'",
         "un",
-        "le"
+        "le",
+        "la"
       ],
       "correct_index": 0,
       "explanation": "\"Été\" starts with a vowel: l'été."
@@ -214,7 +229,8 @@
       "options": [
         "jouent",
         "joué",
-        "jouer"
+        "jouer",
+        "jouez"
       ],
       "correct_index": 2,
       "explanation": "The second verb stays in the infinitive."
@@ -224,7 +240,8 @@
       "options": [
         "des",
         "du",
-        "de"
+        "de",
+        "de la"
       ],
       "correct_index": 1,
       "explanation": "You drink some of it, not all coffee: du café."
@@ -234,7 +251,8 @@
       "options": [
         "de",
         "des",
-        "les"
+        "les",
+        "la"
       ],
       "correct_index": 2,
       "explanation": "All of them: les frites."
@@ -244,7 +262,8 @@
       "options": [
         "préférez",
         "préfères",
-        "préfèrez"
+        "préfèrez",
+        "préférons"
       ],
       "correct_index": 0,
       "explanation": "\"Vous\" keeps both accents: préférez."
@@ -254,7 +273,8 @@
       "options": [
         "aimerais",
         "adore",
-        "aime"
+        "aime",
+        "aimerait"
       ],
       "correct_index": 0,
       "explanation": "\"I would like\" is \"j'aimerais\" or \"je voudrais\"."

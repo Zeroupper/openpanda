@@ -63,7 +63,8 @@
       "options": [
         "hvem",
         "hvad",
-        "der"
+        "der",
+        "hvor"
       ],
       "correct_index": 2,
       "explanation": "She is the subject: der or som."
@@ -73,7 +74,8 @@
       "options": [
         "som",
         "hvem",
-        "der"
+        "der",
+        "hvis"
       ],
       "correct_index": 0,
       "explanation": "\"Vi\" is the subject, so \"der\" is not possible."
@@ -83,7 +85,8 @@
       "options": [
         "der",
         "hvor",
-        "som"
+        "som",
+        "hvem"
       ],
       "correct_index": 1,
       "explanation": "\"Where\" is \"hvor\"."
@@ -93,7 +96,8 @@
       "options": [
         "hvis",
         "hvem",
-        "som"
+        "som",
+        "der"
       ],
       "correct_index": 0,
       "explanation": "\"Whose\" is \"hvis\"."
@@ -103,7 +107,8 @@
       "options": [
         "læser",
         "der læser",
-        "som læser"
+        "som læser",
+        "den læser"
       ],
       "correct_index": 0,
       "explanation": "With \"jeg\" as subject, \"som\" can be left out."
@@ -113,7 +118,8 @@
       "options": [
         "der",
         "som",
-        "hvis"
+        "hvis",
+        "hvem"
       ],
       "correct_index": 1,
       "explanation": "\"Jeg\" is the subject: som, or nothing."
@@ -123,7 +129,8 @@
       "options": [
         "på",
         "på den",
-        "i den"
+        "i den",
+        "den på"
       ],
       "correct_index": 0,
       "explanation": "The small word goes last, without \"den\"."
@@ -133,7 +140,8 @@
       "options": [
         "hvem",
         "hvor",
-        "der"
+        "der",
+        "hvad"
       ],
       "correct_index": 2,
       "explanation": "They are the subject: der or som."
@@ -143,7 +151,8 @@
       "options": [
         "som",
         "hvem",
-        "hvad"
+        "hvad",
+        "hvor"
       ],
       "correct_index": 0,
       "explanation": "\"Who\" inside a sentence is \"som\" or \"der\"."
@@ -153,7 +162,8 @@
       "options": [
         "som",
         "hvor",
-        "der"
+        "der",
+        "hvad"
       ],
       "correct_index": 1,
       "explanation": "The place: hvor."
@@ -163,7 +173,8 @@
       "options": [
         "der",
         "hvis",
-        "som"
+        "som",
+        "hvem"
       ],
       "correct_index": 1,
       "explanation": "\"Whose\" is \"hvis\"."
@@ -173,7 +184,8 @@
       "options": [
         "Manden, hvem jeg mødte",
         "Manden, der jeg mødte",
-        "Manden, jeg mødte"
+        "Manden, jeg mødte",
+        "Manden, hvad jeg mødte"
       ],
       "correct_index": 2,
       "explanation": "\"Som\" can be left out, \"der\" does not fit."
@@ -183,7 +195,8 @@
       "options": [
         "hvem",
         "hvor",
-        "der"
+        "der",
+        "hvad"
       ],
       "correct_index": 2,
       "explanation": "The bus is the subject: der or som."
@@ -193,7 +206,8 @@
       "options": [
         "hvem",
         "hvad",
-        "der"
+        "der",
+        "hvor"
       ],
       "correct_index": 1,
       "explanation": "After \"alt\" you use \"hvad\" or \"som\"."
@@ -203,7 +217,8 @@
       "options": [
         "på",
         "på den",
-        "om"
+        "om",
+        "på hvad"
       ],
       "correct_index": 0,
       "explanation": "\"Tænke på\", with \"på\" last."
@@ -213,7 +228,8 @@
       "options": [
         "hvis",
         "hvem",
-        "som"
+        "som",
+        "der"
       ],
       "correct_index": 0,
       "explanation": "\"Whose\" is \"hvis\"."
@@ -223,7 +239,8 @@
       "options": [
         "hvem",
         "hvis",
-        "som"
+        "som",
+        "der"
       ],
       "correct_index": 1,
       "explanation": "Whose is \"hvis\"."
@@ -233,7 +250,8 @@
       "options": [
         "som",
         "hvor",
-        "der"
+        "der",
+        "hvad"
       ],
       "correct_index": 1,
       "explanation": "The place where you did something is \"hvor\"."
@@ -243,7 +261,8 @@
       "options": [
         "hvor",
         "hvem",
-        "der"
+        "der",
+        "hvad"
       ],
       "correct_index": 2,
       "explanation": "It is the subject, so \"der\". \"Hvem\" can't be used here."
@@ -253,7 +272,8 @@
       "options": [
         "der",
         "som",
-        "hvor"
+        "hvor",
+        "hvem"
       ],
       "correct_index": 1,
       "explanation": "\"Du\" is already the subject, so \"der\" is not possible."

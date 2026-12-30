@@ -51,7 +51,8 @@
       "options": [
         "Whoever",
         "However",
-        "Whatever"
+        "Whatever",
+        "Wherever"
       ],
       "correct_index": 2,
       "explanation": "Bármit: 'whatever'."
@@ -61,7 +62,8 @@
       "options": [
         "However",
         "Whenever",
-        "Whatever"
+        "Whatever",
+        "Whoever"
       ],
       "correct_index": 0,
       "explanation": "Melléknév vagy határozó előtt 'however'."
@@ -71,7 +73,8 @@
       "options": [
         "Whomever's",
         "Whatever",
-        "Whoever"
+        "Whoever",
+        "Whenever"
       ],
       "correct_index": 2,
       "explanation": "Aki csak, alanyként: 'whoever'."
@@ -81,7 +84,8 @@
       "options": [
         "whoever",
         "whatever",
-        "whenever"
+        "whenever",
+        "whichever"
       ],
       "correct_index": 2,
       "explanation": "Bármikor: 'whenever'."
@@ -91,7 +95,8 @@
       "options": [
         "matter",
         "mind",
-        "case"
+        "case",
+        "problem"
       ],
       "correct_index": 0,
       "explanation": "A kifejezés 'no matter'."
@@ -101,7 +106,8 @@
       "options": [
         "it takes long",
         "long it takes",
-        "long does it take"
+        "long does it take",
+        "long takes it"
       ],
       "correct_index": 1,
       "explanation": "A 'how' mellett közvetlenül a 'long' áll, utána kijelentő szórend."
@@ -111,7 +117,8 @@
       "options": [
         "as",
         "so",
-        "however"
+        "however",
+        "than"
       ],
       "correct_index": 0,
       "explanation": "Melléknév + 'as' = bármilyen fáradt volt is."
@@ -121,7 +128,8 @@
       "options": [
         "Whatever",
         "Wherever",
-        "However it"
+        "However it",
+        "Whoever"
       ],
       "correct_index": 1,
       "explanation": "Bárhová: 'wherever'."
@@ -131,7 +139,8 @@
       "options": [
         "whoever",
         "whichever",
-        "however"
+        "however",
+        "whenever"
       ],
       "correct_index": 1,
       "explanation": "Szűk választék: 'whichever'."
@@ -141,7 +150,8 @@
       "options": [
         "will happen",
         "happens",
-        "does happen it"
+        "does happen it",
+        "happen"
       ],
       "correct_index": 1,
       "explanation": "Itt a jövőre is jelen idő áll, nem 'will'."
@@ -151,7 +161,8 @@
       "options": [
         "he is",
         "he will be",
-        "is he"
+        "is he",
+        "he be"
       ],
       "correct_index": 0,
       "explanation": "Kijelentő szórend: alany + ige."
@@ -161,7 +172,8 @@
       "options": [
         "whoever",
         "who",
-        "that"
+        "that",
+        "whose"
       ],
       "correct_index": 1,
       "explanation": "A 'no matter' után egyszerű kérdőszó áll."
@@ -171,7 +183,8 @@
       "options": [
         "However",
         "Whatever",
-        "Whoever"
+        "Whoever",
+        "Whenever"
       ],
       "correct_index": 2,
       "explanation": "Bárki: 'whoever'."
@@ -181,7 +194,8 @@
       "options": [
         "as",
         "however",
-        "but"
+        "but",
+        "despite"
       ],
       "correct_index": 2,
       "explanation": "Két mondatot vesszővel a 'but' köt össze; a 'however' új mondatot kezdene."
@@ -191,7 +205,8 @@
       "options": [
         "so",
         "however",
-        "as"
+        "as",
+        "that"
       ],
       "correct_index": 2,
       "explanation": "'much as' = bármennyire is."
@@ -201,7 +216,8 @@
       "options": [
         "however",
         "whatever it",
-        "whoever"
+        "whoever",
+        "wherever it"
       ],
       "correct_index": 0,
       "explanation": "Akárhogyan: 'however'."
@@ -211,7 +227,8 @@
       "options": [
         "were",
         "being",
-        "will be"
+        "will be",
+        "been"
       ],
       "correct_index": 0,
       "explanation": "Kijelentő szórend, múlt idő: 'your reasons were'."
@@ -221,7 +238,8 @@
       "options": [
         "Wherever you will be, call me",
         "Wherever are you, call me",
-        "Wherever you are, call me"
+        "Wherever you are, call me",
+        "Whatever you are, call me"
       ],
       "correct_index": 2,
       "explanation": "Kijelentő szórend, 'will' nélkül."
@@ -231,7 +249,8 @@
       "options": [
         "Whatever hard it is, I'll do it",
         "However it is hard, I'll do it",
-        "However hard it is, I'll do it"
+        "However hard it is, I'll do it",
+        "However hard is it, I'll do it"
       ],
       "correct_index": 2,
       "explanation": "A melléknév közvetlenül a 'however' mellett áll."
@@ -241,7 +260,8 @@
       "options": [
         "whatever",
         "whoever",
-        "however it"
+        "however it",
+        "whenever it"
       ],
       "correct_index": 0,
       "explanation": "Bármit: 'whatever'."

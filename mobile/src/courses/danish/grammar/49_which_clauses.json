@@ -55,7 +55,8 @@
       "options": [
         "som",
         "der",
-        "hvilket"
+        "hvilket",
+        "hvad"
       ],
       "correct_index": 2,
       "explanation": "It points at the whole sentence, so \"hvilket\"."
@@ -65,7 +66,8 @@
       "options": [
         "hvilket",
         "hvorefter",
-        "hvorfra"
+        "hvorfra",
+        "som"
       ],
       "correct_index": 1,
       "explanation": "After which is \"hvorefter\"."
@@ -75,7 +77,8 @@
       "options": [
         "Det",
         "Der",
-        "Hvilket"
+        "Hvilket",
+        "Hvem"
       ],
       "correct_index": 0,
       "explanation": "That which you say: \"det, du siger\"."
@@ -85,7 +88,8 @@
       "options": [
         "Det",
         "Den",
-        "Hvilken"
+        "Hvilken",
+        "Der"
       ],
       "correct_index": 1,
       "explanation": "The person who: \"den, der\"."
@@ -95,7 +99,8 @@
       "options": [
         "hvilket",
         "der",
-        "hvad"
+        "hvad",
+        "hvem"
       ],
       "correct_index": 1,
       "explanation": "It points at the one word \"noget\", so \"der\"."
@@ -105,7 +110,8 @@
       "options": [
         "som",
         "hvilket",
-        "der"
+        "der",
+        "hvad"
       ],
       "correct_index": 1,
       "explanation": "After a small word \"som\" and \"der\" are not possible. \"Firma\" is an et-word."
@@ -115,7 +121,8 @@
       "options": [
         "der",
         "som",
-        "hvem"
+        "hvem",
+        "hvis"
       ],
       "correct_index": 2,
       "explanation": "After a small word a person is \"hvem\"."
@@ -125,7 +132,8 @@
       "options": [
         "hvor",
         "der",
-        "hvilket"
+        "hvilket",
+        "hvem"
       ],
       "correct_index": 2,
       "explanation": "It points at the whole sentence, so \"hvilket\"."
@@ -135,7 +143,8 @@
       "options": [
         "hvilket",
         "hvad",
-        "der"
+        "der",
+        "hvem"
       ],
       "correct_index": 1,
       "explanation": "After \"alt\" comes \"hvad\". \"Der\" can't be used, because \"vi\" is the subject."
@@ -145,7 +154,8 @@
       "options": [
         "hvorfor",
         "hvorfra",
-        "hvilket"
+        "hvilket",
+        "som"
       ],
       "correct_index": 0,
       "explanation": "Which is why is \"hvorfor\"."
@@ -155,7 +165,8 @@
       "options": [
         "Han løj, hvilket var dumt",
         "Han løj, der var dumt",
-        "Han løj, som var dumt"
+        "Han løj, som var dumt",
+        "Han løj, hvad var dumt"
       ],
       "correct_index": 0,
       "explanation": "The lying was stupid, the whole sentence: \"hvilket\"."
@@ -165,7 +176,8 @@
       "options": [
         "Det",
         "Den",
-        "De"
+        "De",
+        "Der"
       ],
       "correct_index": 2,
       "explanation": "Several people: \"de, der\". \"Syge\" shows it too."
@@ -175,7 +187,8 @@
       "options": [
         "som",
         "hvilket",
-        "hvilken"
+        "hvilken",
+        "der"
       ],
       "correct_index": 2,
       "explanation": "After a small word, and \"by\" is an en-word."
@@ -185,7 +198,8 @@
       "options": [
         "hvilket",
         "hvorefter",
-        "hvad"
+        "hvad",
+        "som"
       ],
       "correct_index": 1,
       "explanation": "One thing after another: \"hvorefter\"."
@@ -195,7 +209,8 @@
       "options": [
         "der",
         "hvad",
-        "hvilket"
+        "hvilket",
+        "hvem"
       ],
       "correct_index": 0,
       "explanation": "It points at the one word \"intet\" and is the subject: \"der\"."
@@ -205,7 +220,8 @@
       "options": [
         "som",
         "der",
-        "hvilket"
+        "hvilket",
+        "hvad"
       ],
       "correct_index": 0,
       "explanation": "It points at \"måde\", and \"hun\" is the subject: \"som\"."
@@ -215,7 +231,8 @@
       "options": [
         "hvilke",
         "hvilket",
-        "hvem"
+        "hvem",
+        "hvor"
       ],
       "correct_index": 1,
       "explanation": "It points at the whole sentence: \"hvilket\"."
@@ -225,7 +242,8 @@
       "options": [
         "hvilke",
         "som",
-        "hvilket"
+        "hvilket",
+        "der"
       ],
       "correct_index": 0,
       "explanation": "After a small word, and \"regler\" is plural."
@@ -235,7 +253,8 @@
       "options": [
         "hvad",
         "hvilken",
-        "der"
+        "der",
+        "hvem"
       ],
       "correct_index": 2,
       "explanation": "It points at \"den eneste\" and is the subject: \"der\"."
@@ -245,7 +264,8 @@
       "options": [
         "der",
         "hvilket",
-        "hvad"
+        "hvad",
+        "som"
       ],
       "correct_index": 2,
       "explanation": "What you say is \"hvad du siger\"."

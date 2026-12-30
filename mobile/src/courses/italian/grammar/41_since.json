@@ -83,7 +83,8 @@
       "options": [
         "da",
         "per",
-        "fa"
+        "fa",
+        "in"
       ],
       "correct_index": 0,
       "explanation": "It is still going on: da due anni."
@@ -93,7 +94,8 @@
       "options": [
         "Abito",
         "Ho abitato",
-        "Abiterò"
+        "Abiterò",
+        "Abitavo"
       ],
       "correct_index": 0,
       "explanation": "It is still going on, so the present: abito."
@@ -103,7 +105,8 @@
       "options": [
         "per",
         "da",
-        "fa"
+        "fa",
+        "tra"
       ],
       "correct_index": 0,
       "explanation": "It is over: per tre anni."
@@ -113,7 +116,8 @@
       "options": [
         "da",
         "per",
-        "fa"
+        "fa",
+        "tra"
       ],
       "correct_index": 2,
       "explanation": "\"Ago\" is \"fa\", after the time."
@@ -123,7 +127,8 @@
       "options": [
         "fa",
         "tra",
-        "da"
+        "da",
+        "per"
       ],
       "correct_index": 1,
       "explanation": "\"In\", counted from now, is \"tra\" or \"fra\"."
@@ -133,7 +138,8 @@
       "options": [
         "fa",
         "in",
-        "tra"
+        "tra",
+        "da"
       ],
       "correct_index": 1,
       "explanation": "How long it took: in due ore."
@@ -143,7 +149,8 @@
       "options": [
         "fa",
         "da",
-        "tra"
+        "tra",
+        "in"
       ],
       "correct_index": 1,
       "explanation": "It is still going on: da molto tempo."
@@ -153,7 +160,8 @@
       "options": [
         "per",
         "tra",
-        "da"
+        "da",
+        "fa"
       ],
       "correct_index": 2,
       "explanation": "\"Since\" is also \"da\"."
@@ -163,7 +171,8 @@
       "options": [
         "Da",
         "Fa",
-        "Per"
+        "Per",
+        "Tra"
       ],
       "correct_index": 0,
       "explanation": "\"How long have you been\" is \"da quanto tempo\"."
@@ -173,7 +182,8 @@
       "options": [
         "da",
         "che",
-        "fa"
+        "fa",
+        "quando"
       ],
       "correct_index": 1,
       "explanation": "\"It has been a month that\": è un mese che."
@@ -183,7 +193,8 @@
       "options": [
         "mai",
         "ancora",
-        "appena"
+        "appena",
+        "più"
       ],
       "correct_index": 2,
       "explanation": "\"Just\" is \"appena\"."
@@ -193,7 +204,8 @@
       "options": [
         "ancora",
         "già",
-        "appena"
+        "appena",
+        "mai"
       ],
       "correct_index": 0,
       "explanation": "\"Still\" is \"ancora\"."
@@ -203,7 +215,8 @@
       "options": [
         "fa",
         "da",
-        "in"
+        "in",
+        "tra"
       ],
       "correct_index": 1,
       "explanation": "It is still going on: da mezz'ora."
@@ -213,7 +226,8 @@
       "options": [
         "per",
         "fa",
-        "da"
+        "da",
+        "tra"
       ],
       "correct_index": 1,
       "explanation": "\"Ago\" is \"fa\", after the time."
@@ -223,7 +237,8 @@
       "options": [
         "fa",
         "da",
-        "tra"
+        "tra",
+        "per"
       ],
       "correct_index": 0,
       "explanation": "\"Ago\" is \"fa\", after the time."
@@ -233,7 +248,8 @@
       "options": [
         "dal",
         "dalla",
-        "in"
+        "in",
+        "fa"
       ],
       "correct_index": 0,
       "explanation": "Da + il is \"dal\", and years take the article."
@@ -243,7 +259,8 @@
       "options": [
         "fa",
         "per",
-        "da"
+        "da",
+        "in"
       ],
       "correct_index": 2,
       "explanation": "\"Since\" is \"da\"."
@@ -253,7 +270,8 @@
       "options": [
         "fa",
         "da",
-        "tra"
+        "tra",
+        "in"
       ],
       "correct_index": 1,
       "explanation": "It is still so: da anni."
@@ -263,7 +281,8 @@
       "options": [
         "tra",
         "fa",
-        "da"
+        "da",
+        "per"
       ],
       "correct_index": 0,
       "explanation": "\"In a moment\" is \"tra un attimo\"."
@@ -273,7 +292,8 @@
       "options": [
         "Conosco",
         "Conoscerò",
-        "Ho conosciuto"
+        "Ho conosciuto",
+        "Conoscevo"
       ],
       "correct_index": 0,
       "explanation": "It is still going on, so the present: conosco."
@@ -283,7 +303,8 @@
       "options": [
         "da",
         "fa",
-        "per"
+        "per",
+        "tra"
       ],
       "correct_index": 2,
       "explanation": "It is over: per tre ore."

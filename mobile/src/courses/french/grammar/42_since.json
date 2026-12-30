@@ -79,7 +79,8 @@
       "options": [
         "il y a",
         "pendant",
-        "depuis"
+        "depuis",
+        "dans"
       ],
       "correct_index": 2,
       "explanation": "It is still going on: depuis."
@@ -89,7 +90,8 @@
       "options": [
         "il y a",
         "depuis",
-        "dans"
+        "dans",
+        "pour"
       ],
       "correct_index": 0,
       "explanation": "\"Ago\" is \"il y a\", in front of the time."
@@ -97,9 +99,10 @@
     {
       "prompt": "J'ai travaillé à Rome ___ un an. (it is over)",
       "options": [
-        "il y a",
+        "dès",
         "depuis",
-        "pendant"
+        "pendant",
+        "dans"
       ],
       "correct_index": 2,
       "explanation": "It is over: pendant."
@@ -109,7 +112,8 @@
       "options": [
         "en",
         "il y a",
-        "dans"
+        "dans",
+        "depuis"
       ],
       "correct_index": 2,
       "explanation": "In the future: dans."
@@ -119,7 +123,8 @@
       "options": [
         "pleut",
         "plu",
-        "a plu"
+        "a plu",
+        "pleuvra"
       ],
       "correct_index": 0,
       "explanation": "It is still raining, so French has the present: pleut."
@@ -129,7 +134,8 @@
       "options": [
         "dans",
         "en",
-        "depuis"
+        "depuis",
+        "à"
       ],
       "correct_index": 1,
       "explanation": "How long it took: en."
@@ -139,7 +145,8 @@
       "options": [
         "a",
         "est",
-        "fait"
+        "fait",
+        "va"
       ],
       "correct_index": 2,
       "explanation": "\"Ça fait … que\" for how long."
@@ -149,7 +156,8 @@
       "options": [
         "nous connaissons",
         "nous sommes connus",
-        "nous connaîtrons"
+        "nous connaîtrons",
+        "nous connaîtrions"
       ],
       "correct_index": 0,
       "explanation": "It is still so, so French has the present."
@@ -159,7 +167,8 @@
       "options": [
         "pour",
         "depuis",
-        "il y a"
+        "il y a",
+        "en"
       ],
       "correct_index": 0,
       "explanation": "For a time you plan: pour."
@@ -169,7 +178,8 @@
       "options": [
         "En",
         "Depuis",
-        "Dans"
+        "Dans",
+        "Il y a"
       ],
       "correct_index": 1,
       "explanation": "You are still learning: depuis combien de temps."
@@ -179,7 +189,8 @@
       "options": [
         "dans",
         "il y a",
-        "en"
+        "en",
+        "pour"
       ],
       "correct_index": 1,
       "explanation": "\"A long time ago\" is \"il y a longtemps\"."
@@ -189,7 +200,8 @@
       "options": [
         "dans",
         "pendant",
-        "depuis"
+        "depuis",
+        "il y a"
       ],
       "correct_index": 1,
       "explanation": "It is over: pendant."
@@ -199,7 +211,8 @@
       "options": [
         "il y a",
         "depuis",
-        "pendant"
+        "pendant",
+        "dans"
       ],
       "correct_index": 1,
       "explanation": "Since January, and it is still so: depuis."
@@ -209,7 +222,8 @@
       "options": [
         "depuis",
         "il y a",
-        "dans"
+        "dans",
+        "pendant"
       ],
       "correct_index": 2,
       "explanation": "In the future: dans."
@@ -219,7 +233,8 @@
       "options": [
         "travaille",
         "a travaillé",
-        "travaillera"
+        "travaillera",
+        "travailler"
       ],
       "correct_index": 0,
       "explanation": "She still works here, so French has the present."
@@ -229,7 +244,8 @@
       "options": [
         "en",
         "pour",
-        "dans"
+        "dans",
+        "depuis"
       ],
       "correct_index": 0,
       "explanation": "How long it took: en un jour."
@@ -239,7 +255,8 @@
       "options": [
         "depuis",
         "il y a",
-        "pendant"
+        "pendant",
+        "en"
       ],
       "correct_index": 1,
       "explanation": "\"Ago\" is \"il y a\"."
@@ -249,7 +266,8 @@
       "options": [
         "que",
         "quand",
-        "si"
+        "si",
+        "où"
       ],
       "correct_index": 0,
       "explanation": "Before a sentence it is \"depuis que\"."
@@ -259,7 +277,8 @@
       "options": [
         "attendais",
         "attends",
-        "ai attendu"
+        "ai attendu",
+        "attendrai"
       ],
       "correct_index": 0,
       "explanation": "It was still going on in the past, so the imperfect: attendais."
@@ -269,7 +288,8 @@
       "options": [
         "quand",
         "que",
-        "depuis"
+        "depuis",
+        "où"
       ],
       "correct_index": 1,
       "explanation": "It is \"ça fait … que\"."

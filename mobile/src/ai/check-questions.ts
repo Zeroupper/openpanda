@@ -61,6 +61,8 @@ export async function checkQuestions<T extends Choices>(
   );
   const judged = (await Promise.all(batches.map((b) => judge(b, passage, signal)))).flat();
   return questions.flatMap((q, i) =>
+    q.options.length === 4 &&
+    new Set(q.options).size === 4 &&
     q.options[q.correct_index] !== undefined &&
     judged[i]?.length === q.options.length &&
     judged[i].every(({ correct }, option) => correct === (option === q.correct_index))

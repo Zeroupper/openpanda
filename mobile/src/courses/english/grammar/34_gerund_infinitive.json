@@ -39,7 +39,8 @@
       "options": [
         "taking",
         "to take",
-        "take"
+        "take",
+        "took"
       ],
       "correct_index": 0,
       "explanation": "'suggest' után -ing."
@@ -49,7 +50,8 @@
       "options": [
         "taking",
         "to take",
-        "take"
+        "take",
+        "took"
       ],
       "correct_index": 1,
       "explanation": "'refuse' után 'to + alapige'."
@@ -59,7 +61,8 @@
       "options": [
         "locking",
         "to lock",
-        "lock"
+        "lock",
+        "locked"
       ],
       "correct_index": 1,
       "explanation": "'remember to do' = jövőbeli teendő."
@@ -69,7 +72,8 @@
       "options": [
         "to receive",
         "receiving",
-        "receive"
+        "receive",
+        "received"
       ],
       "correct_index": 1,
       "explanation": "Az 'appreciate' ige -ing-et vonz."
@@ -79,7 +83,8 @@
       "options": [
         "to",
         "ing",
-        "-"
+        "-",
+        "for"
       ],
       "correct_index": 0,
       "explanation": "Az 'agree' ige to-infinitívet vonz."
@@ -89,7 +94,8 @@
       "options": [
         "to answer",
         "answering",
-        "answer"
+        "answer",
+        "answered"
       ],
       "correct_index": 1,
       "explanation": "Az 'avoid' ige -ing-et vonz."
@@ -99,7 +105,8 @@
       "options": [
         "to",
         "ing",
-        "-"
+        "-",
+        "for"
       ],
       "correct_index": 0,
       "explanation": "A 'manage' ige to-infinitívet vonz."
@@ -109,7 +116,8 @@
       "options": [
         "to take",
         "taking",
-        "take"
+        "take",
+        "took"
       ],
       "correct_index": 0,
       "explanation": "A 'stop to do' kifejezés azt jelenti, hogy megállunk valaminek a céljából."
@@ -119,7 +127,8 @@
       "options": [
         "to take",
         "taking",
-        "take"
+        "take",
+        "took"
       ],
       "correct_index": 0,
       "explanation": "A 'forget' ige to-infinitívet vonz, ha jövőbeli cselekvésről van szó."
@@ -129,7 +138,8 @@
       "options": [
         "to open",
         "open",
-        "opened"
+        "opened",
+        "opens"
       ],
       "correct_index": 0,
       "explanation": "try + to = megpróbál, igyekszik valamit megtenni."
@@ -139,7 +149,8 @@
       "options": [
         "to be involved",
         "being involved",
-        "be involved"
+        "be involved",
+        "been involved"
       ],
       "correct_index": 1,
       "explanation": "A 'deny' ige -ing-et vonz."
@@ -149,7 +160,8 @@
       "options": [
         "to leave",
         "leaving",
-        "leave"
+        "leave",
+        "left"
       ],
       "correct_index": 1,
       "explanation": "A 'suggest' ige -ing-et vonz."
@@ -159,7 +171,8 @@
       "options": [
         "to live",
         "living",
-        "live"
+        "live",
+        "lived"
       ],
       "correct_index": 1,
       "explanation": "Az 'imagine' ige -ing-et vonz."
@@ -169,7 +182,8 @@
       "options": [
         "to accept",
         "accepting",
-        "accept"
+        "accept",
+        "accepted"
       ],
       "correct_index": 0,
       "explanation": "A 'refuse' ige to-infinitívet vonz."
@@ -179,7 +193,8 @@
       "options": [
         "to watch",
         "watching",
-        "watch"
+        "watch",
+        "watched"
       ],
       "correct_index": 1,
       "explanation": "A 'mind' ige -ing-et vonz."
@@ -189,7 +204,8 @@
       "options": [
         "to go",
         "going",
-        "go"
+        "go",
+        "went"
       ],
       "correct_index": 0,
       "explanation": "A 'decide' ige to-infinitívet vonz."
@@ -199,7 +215,8 @@
       "options": [
         "to remind",
         "reminding",
-        "remind"
+        "remind",
+        "reminds"
       ],
       "correct_index": 1,
       "explanation": "A 'keep' ige -ing-et vonz."
@@ -209,7 +226,8 @@
       "options": [
         "to hike",
         "hiking",
-        "hike"
+        "hike",
+        "hiked"
       ],
       "correct_index": 1,
       "explanation": "Az 'enjoy' ige -ing-et vonz."
@@ -219,7 +237,8 @@
       "options": [
         "to finish",
         "finishing",
-        "finish"
+        "finish",
+        "finished"
       ],
       "correct_index": 1,
       "explanation": "Az elöljáró 'after' után mindig -ing-et használunk."
@@ -229,7 +248,8 @@
       "options": [
         "to sell",
         "selling",
-        "sell"
+        "sell",
+        "sold"
       ],
       "correct_index": 1,
       "explanation": "Az elöljáró 'before' után mindig -ing-et használunk."
@@ -239,7 +259,8 @@
       "options": [
         "to lose",
         "losing",
-        "lose"
+        "lose",
+        "lost"
       ],
       "correct_index": 1,
       "explanation": "A 'risk' ige -ing-et vonz."
@@ -249,7 +270,8 @@
       "options": [
         "to pass",
         "passing",
-        "pass"
+        "pass",
+        "passed"
       ],
       "correct_index": 0,
       "explanation": "A 'fail' ige to-infinitívet vonz."
@@ -259,7 +281,8 @@
       "options": [
         "to have",
         "having",
-        "have"
+        "have",
+        "had"
       ],
       "correct_index": 1,
       "explanation": "A 'postpone' ige -ing-et vonz."
@@ -269,7 +292,8 @@
       "options": [
         "to stay",
         "staying",
-        "stay"
+        "stay",
+        "stayed"
       ],
       "correct_index": 1,
       "explanation": "Az elöljáró 'instead of' után mindig -ing-et használunk."
@@ -279,7 +303,8 @@
       "options": [
         "to do",
         "doing",
-        "do"
+        "do",
+        "did"
       ],
       "correct_index": 1,
       "explanation": "A 'mind' ige -ing-et vonz."
@@ -289,7 +314,8 @@
       "options": [
         "to make",
         "making",
-        "make"
+        "make",
+        "made"
       ],
       "correct_index": 1,
       "explanation": "Az 'admit' ige -ing-et vonz."
@@ -299,7 +325,8 @@
       "options": [
         "to come",
         "coming",
-        "come"
+        "come",
+        "came"
       ],
       "correct_index": 0,
       "explanation": "A 'promise' ige to-infinitívet vonz."
@@ -309,7 +336,8 @@
       "options": [
         "to open",
         "opening",
-        "open"
+        "open",
+        "opened"
       ],
       "correct_index": 1,
       "explanation": "A 'discuss' ige -ing-et vonz."
@@ -319,7 +347,8 @@
       "options": [
         "to answer",
         "answering",
-        "answer"
+        "answer",
+        "answered"
       ],
       "correct_index": 0,
       "explanation": "A 'hesitate' ige to-infinitívet vonz."
@@ -329,7 +358,8 @@
       "options": [
         "to read",
         "reading",
-        "read"
+        "read",
+        "reads"
       ],
       "correct_index": 1,
       "explanation": "A 'finish' ige -ing-et vonz."
@@ -339,7 +369,8 @@
       "options": [
         "to buy",
         "buying",
-        "buy"
+        "buy",
+        "bought"
       ],
       "correct_index": 1,
       "explanation": "A 'consider' ige -ing-et vonz."
@@ -349,7 +380,8 @@
       "options": [
         "to pay",
         "paying",
-        "pay"
+        "pay",
+        "paid"
       ],
       "correct_index": 1,
       "explanation": "Elöljáró ('on') után mindig -ing alak áll."
@@ -359,7 +391,8 @@
       "options": [
         "to work",
         "working",
-        "work"
+        "work",
+        "worked"
       ],
       "correct_index": 1,
       "explanation": "Az elöljáró 'without' után mindig -ing-et használunk."
@@ -369,7 +402,8 @@
       "options": [
         "to give",
         "giving",
-        "give"
+        "give",
+        "gave"
       ],
       "correct_index": 1,
       "explanation": "A 'resist' ige -ing-et vonz."
@@ -379,7 +413,8 @@
       "options": [
         "to stay",
         "staying",
-        "stay"
+        "stay",
+        "stayed"
       ],
       "correct_index": 0,
       "explanation": "A 'plan' ige to-infinitívet vonz."
@@ -389,7 +424,8 @@
       "options": [
         "to meet",
         "meeting",
-        "meet"
+        "meet",
+        "met"
       ],
       "correct_index": 1,
       "explanation": "A 'recall' ige -ing-et vonz múltbeli eseménynél."
@@ -399,7 +435,8 @@
       "options": [
         "to solve",
         "solved",
-        "solve"
+        "solve",
+        "solves"
       ],
       "correct_index": 0,
       "explanation": "Az 'attempt' ige to-infinitívet vonz."
@@ -409,7 +446,8 @@
       "options": [
         "to practice",
         "practicing",
-        "practice"
+        "practice",
+        "practiced"
       ],
       "correct_index": 1,
       "explanation": "Az elöljáró 'by' után mindig -ing-et használunk."
@@ -419,7 +457,8 @@
       "options": [
         "to tell",
         "telling",
-        "tell"
+        "tell",
+        "told"
       ],
       "correct_index": 1,
       "explanation": "A 'delay' ige -ing-et vonz."
@@ -429,7 +468,8 @@
       "options": [
         "to hit",
         "hitting",
-        "hit"
+        "hit",
+        "hits"
       ],
       "correct_index": 0,
       "explanation": "Az 'aim' ige to-infinitívet vonz."
@@ -439,7 +479,8 @@
       "options": [
         "to worry",
         "worrying",
-        "worry"
+        "worry",
+        "worried"
       ],
       "correct_index": 1,
       "explanation": "A 'stop doing' kifejezés azt jelenti, hogy véglegesen abbahagyjuk valamit."
@@ -449,7 +490,8 @@
       "options": [
         "taking",
         "take",
-        "to take"
+        "to take",
+        "took"
       ],
       "correct_index": 2,
       "explanation": "Az 'afford' után 'to' + ige áll."
@@ -459,7 +501,8 @@
       "options": [
         "working",
         "to working",
-        "worked"
+        "worked",
+        "works"
       ],
       "correct_index": 0,
       "explanation": "A 'begin' után -ing (vagy 'to' + ige) áll, puszta alapige nem."
@@ -469,7 +512,8 @@
       "options": [
         "to receive",
         "receiving",
-        "receive"
+        "receive",
+        "received"
       ],
       "correct_index": 0,
       "explanation": "Az 'expect' ige to-infinitívet vonz."
@@ -479,7 +523,8 @@
       "options": [
         "to finish",
         "finishing",
-        "finish"
+        "finish",
+        "finished"
       ],
       "correct_index": 1,
       "explanation": "Az elöljáró 'after' után mindig -ing-et használunk."
@@ -489,7 +534,8 @@
       "options": [
         "to",
         "ing",
-        "-"
+        "-",
+        "for"
       ],
       "correct_index": 0,
       "explanation": "A 'try' ige to-infinitívet vonz, ha erőfeszítésről van szó."
@@ -499,7 +545,8 @@
       "options": [
         "to visit",
         "visiting",
-        "visit"
+        "visit",
+        "visited"
       ],
       "correct_index": 1,
       "explanation": "A 'recommend' ige -ing-et vonz."
@@ -508,8 +555,9 @@
       "prompt": "I appreciate you ___ the time to help.",
       "options": [
         "to take",
-        "took",
-        "taking"
+        "to taking",
+        "taking",
+        "taken"
       ],
       "correct_index": 2,
       "explanation": "Az 'appreciate' után -ing alak áll."
@@ -519,7 +567,8 @@
       "options": [
         "to hear",
         "hearing",
-        "hear"
+        "hear",
+        "heard"
       ],
       "correct_index": 1,
       "explanation": "Az elöljáró 'upon' után mindig -ing-et használunk."
@@ -529,7 +578,8 @@
       "options": [
         "to make",
         "making",
-        "make"
+        "make",
+        "made"
       ],
       "correct_index": 0,
       "explanation": "A 'tend' ige to-infinitívet vonz."

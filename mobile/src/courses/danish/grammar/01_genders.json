@@ -64,7 +64,9 @@
       "prompt": "Jeg har ___ bil.",
       "options": [
         "et",
-        "en"
+        "en",
+        "to",
+        "nogle"
       ],
       "correct_index": 1,
       "explanation": "\"Bil\" is an en-word: en bil."
@@ -73,7 +75,9 @@
       "prompt": "De bor i ___ hus.",
       "options": [
         "et",
-        "en"
+        "en",
+        "to",
+        "nogle"
       ],
       "correct_index": 0,
       "explanation": "\"Hus\" is an et-word: et hus."
@@ -82,7 +86,9 @@
       "prompt": "Hun har ___ barn.",
       "options": [
         "et",
-        "en"
+        "en",
+        "to",
+        "nogle"
       ],
       "correct_index": 0,
       "explanation": "\"Barn\" is an et-word, although it is a person."
@@ -91,7 +97,9 @@
       "prompt": "Vi har ___ hund.",
       "options": [
         "en",
-        "et"
+        "et",
+        "to",
+        "nogle"
       ],
       "correct_index": 0,
       "explanation": "Most animals are en-words: en hund."
@@ -100,7 +108,9 @@
       "prompt": "Jeg læser ___ bog.",
       "options": [
         "en",
-        "et"
+        "et",
+        "to",
+        "nogle"
       ],
       "correct_index": 0,
       "explanation": "\"Bog\" is an en-word: en bog."
@@ -109,7 +119,9 @@
       "prompt": "Han spiser ___ æble.",
       "options": [
         "en",
-        "et"
+        "et",
+        "to",
+        "nogle"
       ],
       "correct_index": 1,
       "explanation": "\"Æble\" is an et-word: et æble."
@@ -118,7 +130,9 @@
       "prompt": "Der står ___ bord i køkkenet.",
       "options": [
         "et",
-        "en"
+        "en",
+        "to",
+        "nogle"
       ],
       "correct_index": 0,
       "explanation": "\"Bord\" is an et-word: et bord."
@@ -127,7 +141,9 @@
       "prompt": "Jeg sidder på ___ stol.",
       "options": [
         "et",
-        "en"
+        "en",
+        "to",
+        "nogle"
       ],
       "correct_index": 1,
       "explanation": "\"Stol\" is an en-word: en stol."
@@ -136,7 +152,9 @@
       "prompt": "Må jeg få ___ glas vand?",
       "options": [
         "en",
-        "et"
+        "et",
+        "den",
+        "meget"
       ],
       "correct_index": 1,
       "explanation": "\"Glas\" is an et-word: et glas."
@@ -145,7 +163,9 @@
       "prompt": "Vil du have ___ kop kaffe?",
       "options": [
         "en",
-        "et"
+        "et",
+        "to",
+        "nogle"
       ],
       "correct_index": 0,
       "explanation": "\"Kop\" is an en-word: en kop."
@@ -155,7 +175,8 @@
       "options": [
         "læge",
         "en læge",
-        "et læge"
+        "et læge",
+        "læger"
       ],
       "correct_index": 0,
       "explanation": "Danish has no article in front of a job."
@@ -165,7 +186,8 @@
       "options": [
         "lærer",
         "en lærer",
-        "et lærer"
+        "et lærer",
+        "lærere"
       ],
       "correct_index": 0,
       "explanation": "Danish has no article in front of a job."
@@ -174,7 +196,9 @@
       "prompt": "Hun skriver ___ brev.",
       "options": [
         "et",
-        "en"
+        "en",
+        "to",
+        "nogle"
       ],
       "correct_index": 0,
       "explanation": "\"Brev\" is an et-word: et brev."
@@ -183,7 +207,9 @@
       "prompt": "Vi køber ___ billet.",
       "options": [
         "en",
-        "et"
+        "et",
+        "to",
+        "nogle"
       ],
       "correct_index": 0,
       "explanation": "\"Billet\" is an en-word: en billet."
@@ -192,7 +218,9 @@
       "prompt": "Er det ___ kat?",
       "options": [
         "et",
-        "en"
+        "en",
+        "to",
+        "nogle"
       ],
       "correct_index": 1,
       "explanation": "\"Kat\" is an en-word: en kat."
@@ -201,7 +229,9 @@
       "prompt": "Jeg har ___ spørgsmål.",
       "options": [
         "en",
-        "et"
+        "et",
+        "den",
+        "meget"
       ],
       "correct_index": 1,
       "explanation": "\"Spørgsmål\" is an et-word: et spørgsmål."
@@ -210,7 +240,9 @@
       "prompt": "Der er ___ vindue i rummet.",
       "options": [
         "en",
-        "et"
+        "et",
+        "to",
+        "nogle"
       ],
       "correct_index": 1,
       "explanation": "\"Vindue\" is an et-word: et vindue."
@@ -219,7 +251,9 @@
       "prompt": "Hun er ___ sød pige.",
       "options": [
         "et",
-        "en"
+        "en",
+        "to",
+        "nogle"
       ],
       "correct_index": 1,
       "explanation": "\"Pige\" is an en-word: en pige."
@@ -229,7 +263,8 @@
       "options": [
         "et",
         "to",
-        "en"
+        "en",
+        "nogle"
       ],
       "correct_index": 0,
       "explanation": "Et køkken. The -t in \"stort\" shows it too."
@@ -239,7 +274,8 @@
       "options": [
         "et sygeplejerske",
         "en sygeplejerske",
-        "sygeplejerske"
+        "sygeplejerske",
+        "sygeplejersker"
       ],
       "correct_index": 2,
       "explanation": "No \"en\" with a job."

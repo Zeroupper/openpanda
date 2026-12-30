@@ -49,7 +49,8 @@
       "options": [
         "getting up",
         "got up",
-        "get up"
+        "get up",
+        "to get up"
       ],
       "correct_index": 0,
       "explanation": "'be used to' + -ing: hozzá vagyok szokva."
@@ -59,7 +60,8 @@
       "options": [
         "getting up",
         "get up",
-        "got up"
+        "got up",
+        "gets up"
       ],
       "correct_index": 1,
       "explanation": "'used to' + alapalak: régen szokásom volt."
@@ -69,7 +71,8 @@
       "options": [
         "driving",
         "drove",
-        "drive"
+        "drive",
+        "driven"
       ],
       "correct_index": 0,
       "explanation": "'get used to' + -ing: hozzászokik."
@@ -79,7 +82,8 @@
       "options": [
         "leaving",
         "to leave",
-        "leave"
+        "leave",
+        "left"
       ],
       "correct_index": 2,
       "explanation": "'had better' + alapalak, 'to' nélkül."
@@ -89,7 +93,8 @@
       "options": [
         "stay",
         "staying",
-        "to stay"
+        "to stay",
+        "stayed"
       ],
       "correct_index": 0,
       "explanation": "'would rather' + alapalak."
@@ -99,7 +104,8 @@
       "options": [
         "won't smoke",
         "not smoking",
-        "didn't smoke"
+        "didn't smoke",
+        "not to smoke"
       ],
       "correct_index": 2,
       "explanation": "Másról szól: 'would rather' + múlt idő."
@@ -109,7 +115,8 @@
       "options": [
         "don't be",
         "not be",
-        "not to be"
+        "not to be",
+        "not being"
       ],
       "correct_index": 1,
       "explanation": "Tagadás: 'had better not' + alapalak."
@@ -119,7 +126,8 @@
       "options": [
         "was use",
         "is",
-        "did"
+        "did",
+        "has"
       ],
       "correct_index": 1,
       "explanation": "Megszokás: 'be used to'."
@@ -129,7 +137,8 @@
       "options": [
         "use",
         "using",
-        "uses"
+        "uses",
+        "be used"
       ],
       "correct_index": 0,
       "explanation": "A 'did' után alapalak: 'use to'."
@@ -139,7 +148,8 @@
       "options": [
         "as",
         "then",
-        "than"
+        "than",
+        "from"
       ],
       "correct_index": 2,
       "explanation": "'rather ... than'."
@@ -149,7 +159,8 @@
       "options": [
         "go",
         "to go",
-        "going to"
+        "going to",
+        "went"
       ],
       "correct_index": 1,
       "explanation": "'would prefer' + 'to'."
@@ -159,7 +170,8 @@
       "options": [
         "to",
         "from",
-        "than"
+        "than",
+        "as"
       ],
       "correct_index": 0,
       "explanation": "'prefer A to B'."
@@ -169,7 +181,8 @@
       "options": [
         "living",
         "lived",
-        "live"
+        "live",
+        "to live"
       ],
       "correct_index": 0,
       "explanation": "'get used to' + -ing."
@@ -179,7 +192,8 @@
       "options": [
         "have",
         "would",
-        "had"
+        "had",
+        "are"
       ],
       "correct_index": 2,
       "explanation": "A kifejezés 'had better'."
@@ -189,7 +203,8 @@
       "options": [
         "used",
         "was used",
-        "is used"
+        "is used",
+        "uses"
       ],
       "correct_index": 0,
       "explanation": "'there used to be' = régen volt."
@@ -199,7 +214,8 @@
       "options": [
         "coming",
         "came",
-        "will come"
+        "will come",
+        "to come"
       ],
       "correct_index": 1,
       "explanation": "Másról szól: 'would rather' + múlt idő."
@@ -209,7 +225,8 @@
       "options": [
         "be",
         "being",
-        "been"
+        "been",
+        "to be"
       ],
       "correct_index": 1,
       "explanation": "'be used to' + -ing."
@@ -219,7 +236,8 @@
       "options": [
         "I'd rather walking",
         "I'd rather to walk",
-        "I'd rather walk"
+        "I'd rather walk",
+        "I'd rather walked"
       ],
       "correct_index": 2,
       "explanation": "'would rather' + alapalak."
@@ -229,7 +247,8 @@
       "options": [
         "I used to the cold",
         "I'm used to the cold",
-        "I use to the cold"
+        "I use to the cold",
+        "I'm use to the cold"
       ],
       "correct_index": 1,
       "explanation": "Megszokás: 'be used to' + főnév."
@@ -239,7 +258,8 @@
       "options": [
         "to talk",
         "talk",
-        "talking"
+        "talking",
+        "talked"
       ],
       "correct_index": 1,
       "explanation": "'would rather not' + alapalak."

@@ -63,7 +63,8 @@
       "options": [
         "gemacht",
         "gemachen",
-        "macht"
+        "macht",
+        "machen"
       ],
       "correct_index": 0,
       "explanation": "Regular verbs get ge- and -t: gemacht."
@@ -73,7 +74,8 @@
       "options": [
         "sind",
         "werden",
-        "haben"
+        "haben",
+        "habt"
       ],
       "correct_index": 2,
       "explanation": "\"Spielen\" takes \"haben\": wir haben gespielt."
@@ -83,7 +85,8 @@
       "options": [
         "gekaufen",
         "kaufte",
-        "gekauft"
+        "gekauft",
+        "kaufen"
       ],
       "correct_index": 2,
       "explanation": "Regular verbs get ge- and -t: gekauft."
@@ -93,7 +96,8 @@
       "options": [
         "bist",
         "hat",
-        "hast"
+        "hast",
+        "habt"
       ],
       "correct_index": 2,
       "explanation": "\"Machen\" takes \"haben\": du hast gemacht."
@@ -103,7 +107,8 @@
       "options": [
         "studieren",
         "gestudiert",
-        "studiert"
+        "studiert",
+        "studierte"
       ],
       "correct_index": 2,
       "explanation": "Verbs in -ieren get no ge-: studiert."
@@ -113,7 +118,8 @@
       "options": [
         "besucht",
         "gebesucht",
-        "begesucht"
+        "begesucht",
+        "besuchen"
       ],
       "correct_index": 0,
       "explanation": "Verbs with be- get no ge-: besucht."
@@ -123,7 +129,8 @@
       "options": [
         "gearbeit",
         "gearbeitet",
-        "arbeitet"
+        "arbeitet",
+        "arbeiten"
       ],
       "correct_index": 1,
       "explanation": "Stems in -t get an extra e: gearbeitet."
@@ -133,7 +140,8 @@
       "options": [
         "geeinkauft",
         "eingekauft",
-        "einkauft"
+        "einkauft",
+        "einkaufen"
       ],
       "correct_index": 1,
       "explanation": "In a verb with two parts \"ge\" goes in the middle: eingekauft."
@@ -143,7 +151,8 @@
       "options": [
         "aufmacht",
         "geaufmacht",
-        "aufgemacht"
+        "aufgemacht",
+        "aufmachen"
       ],
       "correct_index": 2,
       "explanation": "In a verb with two parts \"ge\" goes in the middle: aufgemacht."
@@ -153,7 +162,8 @@
       "options": [
         "geerklärt",
         "ergeklärt",
-        "erklärt"
+        "erklärt",
+        "erklären"
       ],
       "correct_index": 2,
       "explanation": "Verbs with er- get no ge-: erklärt."
@@ -163,7 +173,8 @@
       "options": [
         "lacht",
         "gelachen",
-        "gelacht"
+        "gelacht",
+        "lachen"
       ],
       "correct_index": 2,
       "explanation": "Regular verbs get ge- and -t: gelacht."
@@ -173,7 +184,8 @@
       "options": [
         "geregnet",
         "regnet",
-        "geregnt"
+        "geregnt",
+        "regnen"
       ],
       "correct_index": 0,
       "explanation": "\"Regnen\" needs the extra e: geregnet."
@@ -183,7 +195,8 @@
       "options": [
         "habe",
         "bin",
-        "hat"
+        "hat",
+        "hast"
       ],
       "correct_index": 0,
       "explanation": "\"Wissen\" takes \"haben\": ich habe gewusst."
@@ -193,7 +206,8 @@
       "options": [
         "kosten",
         "gekost",
-        "gekostet"
+        "gekostet",
+        "kostet"
       ],
       "correct_index": 2,
       "explanation": "Stems in -t get an extra e: gekostet."
@@ -203,7 +217,8 @@
       "options": [
         "gerepariert",
         "repariert",
-        "reparieren"
+        "reparieren",
+        "reparierte"
       ],
       "correct_index": 1,
       "explanation": "Verbs in -ieren get no ge-: repariert."
@@ -213,7 +228,8 @@
       "options": [
         "geverkauft",
         "vergekauft",
-        "verkauft"
+        "verkauft",
+        "verkaufen"
       ],
       "correct_index": 2,
       "explanation": "Verbs with ver- get no ge-: verkauft."
@@ -223,7 +239,8 @@
       "options": [
         "gespielen",
         "spielt",
-        "gespielt"
+        "gespielt",
+        "spielen"
       ],
       "correct_index": 2,
       "explanation": "Regular verbs get ge- and -t: gespielt."
@@ -233,7 +250,8 @@
       "options": [
         "gelernt viel",
         "viel lernen",
-        "viel gelernt"
+        "viel gelernt",
+        "viel lernt"
       ],
       "correct_index": 2,
       "explanation": "The second form of the verb goes to the end."
@@ -243,7 +261,8 @@
       "options": [
         "gehört",
         "hört",
-        "gehören"
+        "gehören",
+        "hören"
       ],
       "correct_index": 0,
       "explanation": "Regular verbs get ge- and -t: gehört."
@@ -253,7 +272,8 @@
       "options": [
         "gewartet",
         "gewart",
-        "warten"
+        "warten",
+        "wartet"
       ],
       "correct_index": 0,
       "explanation": "Stems in -t get an extra e: gewartet."
@@ -263,7 +283,8 @@
       "options": [
         "gebezahlt",
         "bezahlt",
-        "begezahlt"
+        "begezahlt",
+        "bezahlen"
       ],
       "correct_index": 1,
       "explanation": "Verbs with be- get no ge-: bezahlt."

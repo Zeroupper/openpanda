@@ -71,7 +71,8 @@
       "options": [
         "Jeg gør ikke ryge",
         "Jeg ikke ryger",
-        "Jeg ryger ikke"
+        "Jeg ryger ikke",
+        "Jeg ryger nej"
       ],
       "correct_index": 2,
       "explanation": "\"Ikke\" stands after the verb, and there is no \"do\"."
@@ -81,7 +82,8 @@
       "options": [
         "Hun her er ikke",
         "Hun ikke er her",
-        "Hun er ikke her"
+        "Hun er ikke her",
+        "Hun er nej her"
       ],
       "correct_index": 2,
       "explanation": "\"Ikke\" stands right after the verb."
@@ -91,7 +93,8 @@
       "options": [
         "Jeg kan ikke komme",
         "Jeg ikke kan komme",
-        "Jeg kan komme ikke"
+        "Jeg kan komme ikke",
+        "Jeg kan nej komme"
       ],
       "correct_index": 0,
       "explanation": "\"Ikke\" stands after the first verb."
@@ -100,8 +103,9 @@
       "prompt": "\"I don't know him\" is ___.",
       "options": [
         "Jeg kender ham ikke",
-        "Jeg kender ikke ham",
-        "Jeg ikke kender ham"
+        "Jeg kender ham nej",
+        "Jeg ikke kender ham",
+        "Jeg gør ikke kende ham"
       ],
       "correct_index": 0,
       "explanation": "A short pronoun goes before \"ikke\"."
@@ -111,7 +115,8 @@
       "options": [
         "Jeg gør ikke vide",
         "Jeg ikke ved det",
-        "Jeg ved det ikke"
+        "Jeg ved det ikke",
+        "Jeg vider det ikke"
       ],
       "correct_index": 2,
       "explanation": "\"Det\" is needed, and it goes before \"ikke\"."
@@ -121,7 +126,8 @@
       "options": [
         "ikke",
         "ingenting",
-        "nej"
+        "nej",
+        "intet"
       ],
       "correct_index": 0,
       "explanation": "\"Not\" is \"ikke\"; \"nej\" is only the answer \"no\"."
@@ -131,7 +137,8 @@
       "options": [
         "intet",
         "nej",
-        "ingen"
+        "ingen",
+        "ingenting"
       ],
       "correct_index": 2,
       "explanation": "\"No money\" is \"ingen penge\"."
@@ -141,7 +148,8 @@
       "options": [
         "spiser ikke",
         "gør ikke spise",
-        "ikke spiser"
+        "ikke spiser",
+        "spiser nej"
       ],
       "correct_index": 0,
       "explanation": "Verb first, then \"ikke\"."
@@ -151,7 +159,8 @@
       "options": [
         "Ingen",
         "Nej",
-        "Ikke"
+        "Ikke",
+        "Intet"
       ],
       "correct_index": 1,
       "explanation": "The answer \"no\" is \"nej\"."
@@ -161,7 +170,8 @@
       "options": [
         "ikke taler",
         "gør ikke tale",
-        "taler ikke"
+        "taler ikke",
+        "nej taler"
       ],
       "correct_index": 2,
       "explanation": "Verb first, then \"ikke\"."
@@ -171,7 +181,8 @@
       "options": [
         "nej sove",
         "ikke sove",
-        "sove ikke"
+        "sove ikke",
+        "ikke sover"
       ],
       "correct_index": 1,
       "explanation": "\"Ikke\" stands between the two verbs."
@@ -180,8 +191,9 @@
       "prompt": "Hun ser ___.",
       "options": [
         "ikke jeg",
-        "ikke mig",
-        "mig ikke"
+        "jeg ikke",
+        "mig ikke",
+        "mig nej"
       ],
       "correct_index": 2,
       "explanation": "\"Mig\" is short, so it goes before \"ikke\"."
@@ -191,7 +203,8 @@
       "options": [
         "nej",
         "ingen",
-        "ikke"
+        "ikke",
+        "intet"
       ],
       "correct_index": 2,
       "explanation": "\"Not open\" is \"ikke åben\"."
@@ -201,7 +214,8 @@
       "options": [
         "ingen",
         "nej",
-        "ikke"
+        "ikke",
+        "aldrig"
       ],
       "correct_index": 0,
       "explanation": "\"Nobody\" is \"ingen\"."
@@ -211,7 +225,8 @@
       "options": [
         "ikke har",
         "har ikke",
-        "gør ikke have"
+        "gør ikke have",
+        "har nej"
       ],
       "correct_index": 1,
       "explanation": "Verb first, then \"ikke\"."
@@ -221,7 +236,8 @@
       "options": [
         "nej",
         "ikke",
-        "ingen"
+        "ingen",
+        "intet"
       ],
       "correct_index": 1,
       "explanation": "After the verb: arbejder ikke."
@@ -231,7 +247,8 @@
       "options": [
         "Vi gør ikke trætte",
         "Vi ikke er trætte",
-        "Vi er ikke trætte"
+        "Vi er ikke trætte",
+        "Vi er nej trætte"
       ],
       "correct_index": 2,
       "explanation": "\"Ikke\" comes right after the verb, and there is no \"do\"."
@@ -241,7 +258,8 @@
       "options": [
         "ikke arbejder",
         "arbejde ikke",
-        "ikke arbejde"
+        "ikke arbejde",
+        "ikke at arbejde"
       ],
       "correct_index": 2,
       "explanation": "With two verbs \"ikke\" stands between them, and the second is plain."
@@ -251,7 +269,8 @@
       "options": [
         "intet nogen",
         "ingen",
-        "nej"
+        "nej",
+        "ingenting"
       ],
       "correct_index": 1,
       "explanation": "\"Ingen\" is no or none. \"Nej\" is only the answer."
@@ -261,7 +280,8 @@
       "options": [
         "ikke",
         "nej",
-        "ingen"
+        "ingen",
+        "intet"
       ],
       "correct_index": 0,
       "explanation": "\"Not\" in a sentence is \"ikke\"."

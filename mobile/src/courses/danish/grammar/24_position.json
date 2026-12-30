@@ -61,7 +61,8 @@
       "options": [
         "ligger",
         "står",
-        "sidder"
+        "sidder",
+        "lægger"
       ],
       "correct_index": 0,
       "explanation": "Flat things lie: ligger."
@@ -71,7 +72,8 @@
       "options": [
         "sidder",
         "lægger",
-        "står"
+        "står",
+        "stiller"
       ],
       "correct_index": 2,
       "explanation": "A car stands on its wheels: står."
@@ -81,7 +83,8 @@
       "options": [
         "sidder",
         "ligger",
-        "står"
+        "står",
+        "sætter"
       ],
       "correct_index": 0,
       "explanation": "On a chair you sit."
@@ -91,7 +94,8 @@
       "options": [
         "står",
         "sidder",
-        "ligger"
+        "ligger",
+        "lægger"
       ],
       "correct_index": 2,
       "explanation": "Towns lie: ligger."
@@ -101,7 +105,8 @@
       "options": [
         "står",
         "lægger",
-        "ligger"
+        "ligger",
+        "lagt"
       ],
       "correct_index": 1,
       "explanation": "Putting something flat: lægger."
@@ -111,7 +116,8 @@
       "options": [
         "hjemme",
         "hjemmet",
-        "hjem"
+        "hjem",
+        "i hjem"
       ],
       "correct_index": 2,
       "explanation": "Movement: hjem."
@@ -121,7 +127,8 @@
       "options": [
         "til hjem",
         "hjem",
-        "hjemme"
+        "hjemme",
+        "hjemmet"
       ],
       "correct_index": 2,
       "explanation": "Being there: hjemme."
@@ -131,7 +138,8 @@
       "options": [
         "ude",
         "uden",
-        "ud"
+        "ud",
+        "udad"
       ],
       "correct_index": 0,
       "explanation": "Being there: ude."
@@ -141,7 +149,8 @@
       "options": [
         "ind",
         "inde",
-        "i"
+        "i",
+        "inden"
       ],
       "correct_index": 0,
       "explanation": "Movement: ind."
@@ -151,7 +160,8 @@
       "options": [
         "inde",
         "inden",
-        "ind"
+        "ind",
+        "indad"
       ],
       "correct_index": 0,
       "explanation": "Being there: inde."
@@ -161,7 +171,8 @@
       "options": [
         "over",
         "op",
-        "oppe"
+        "oppe",
+        "opad"
       ],
       "correct_index": 2,
       "explanation": "Being there: oppe."
@@ -171,7 +182,8 @@
       "options": [
         "nede",
         "ned",
-        "under"
+        "under",
+        "neden"
       ],
       "correct_index": 1,
       "explanation": "Movement: ned."
@@ -181,7 +193,8 @@
       "options": [
         "ligger",
         "sidder",
-        "står"
+        "står",
+        "lægger"
       ],
       "correct_index": 2,
       "explanation": "Upright things stand: står."
@@ -191,7 +204,8 @@
       "options": [
         "lægger",
         "står",
-        "ligger"
+        "ligger",
+        "sætter"
       ],
       "correct_index": 2,
       "explanation": "In bed you lie: ligger. \"Lægger\" is putting."
@@ -201,7 +215,8 @@
       "options": [
         "ligger",
         "stiller",
-        "står"
+        "står",
+        "sidder"
       ],
       "correct_index": 1,
       "explanation": "Putting something upright: stiller."
@@ -211,7 +226,8 @@
       "options": [
         "hjemme",
         "hjem",
-        "i hjem"
+        "i hjem",
+        "til hjemme"
       ],
       "correct_index": 1,
       "explanation": "Movement: hjem."
@@ -221,7 +237,8 @@
       "options": [
         "står",
         "sidder",
-        "ligger"
+        "ligger",
+        "lægger"
       ],
       "correct_index": 0,
       "explanation": "Plates, like things on their base, \"står\"."
@@ -231,7 +248,8 @@
       "options": [
         "lægge",
         "ligger",
-        "ligge"
+        "ligge",
+        "lægger"
       ],
       "correct_index": 0,
       "explanation": "Putting is \"lægge\". \"Ligge\" is to lie."
@@ -241,7 +259,8 @@
       "options": [
         "hjem",
         "hjemme",
-        "hjemad"
+        "hjemad",
+        "til hjem"
       ],
       "correct_index": 1,
       "explanation": "Being there takes the -e: \"hjemme\"."
@@ -251,7 +270,8 @@
       "options": [
         "udenfor i",
         "ude",
-        "ud"
+        "ud",
+        "uden"
       ],
       "correct_index": 2,
       "explanation": "Movement to a new place takes the short form."

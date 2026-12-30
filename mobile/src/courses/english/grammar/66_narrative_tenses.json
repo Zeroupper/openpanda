@@ -53,7 +53,8 @@
       "options": [
         "has left",
         "was leaving",
-        "had left"
+        "had left",
+        "had leave"
       ],
       "correct_index": 2,
       "explanation": "A vonat az érkezésünk ELŐTT ment el: past perfect."
@@ -63,7 +64,8 @@
       "options": [
         "starts",
         "has started",
-        "was starting"
+        "was starting",
+        "were starting"
       ],
       "correct_index": 2,
       "explanation": "Éppen akkor zajlott: past continuous."
@@ -73,7 +75,8 @@
       "options": [
         "had lost",
         "has lost",
-        "loses"
+        "loses",
+        "had lose"
       ],
       "correct_index": 0,
       "explanation": "A fogyás a találkozás előtt történt: past perfect."
@@ -83,7 +86,8 @@
       "options": [
         "opened",
         "had opened",
-        "was opening"
+        "was opening",
+        "opens"
       ],
       "correct_index": 0,
       "explanation": "Időrendben mesélt események: past simple, 'had' nélkül."
@@ -93,7 +97,8 @@
       "options": [
         "has been driving",
         "had been driving",
-        "was driving"
+        "was driving",
+        "have been driving"
       ],
       "correct_index": 1,
       "explanation": "Egy múltbeli pontig tartó tevékenység, 'since'-szel: past perfect continuous."
@@ -103,7 +108,8 @@
       "options": [
         "had been driving",
         "have been driving",
-        "was driving"
+        "was driving",
+        "has been driving"
       ],
       "correct_index": 1,
       "explanation": "A nézőpont a jelen ('I'm'): present perfect continuous."
@@ -113,7 +119,8 @@
       "options": [
         "had snowed",
         "has snowed",
-        "snows"
+        "snows",
+        "had snow"
       ],
       "correct_index": 0,
       "explanation": "A havazás megelőzte azt, hogy kinézett: past perfect."
@@ -123,7 +130,8 @@
       "options": [
         "had had",
         "have had",
-        "were having"
+        "were having",
+        "was having"
       ],
       "correct_index": 2,
       "explanation": "Háttér, amit félbeszakít valami: past continuous."
@@ -133,7 +141,8 @@
       "options": [
         "have left",
         "had left",
-        "was leaving"
+        "was leaving",
+        "had leave"
       ],
       "correct_index": 1,
       "explanation": "Visszalépés az időben: a táskát előbb hagyta ott."
@@ -143,7 +152,8 @@
       "options": [
         "laughed",
         "had laughed",
-        "has laughed"
+        "has laughed",
+        "laughs"
       ],
       "correct_index": 0,
       "explanation": "A nevetés (hiánya) a vicc utáni esemény: past simple."
@@ -153,7 +163,8 @@
       "options": [
         "has never flown",
         "was never flying",
-        "had never flown"
+        "had never flown",
+        "had never flew"
       ],
       "correct_index": 2,
       "explanation": "A múltbeli pontig tartó tapasztalat: past perfect."
@@ -163,7 +174,8 @@
       "options": [
         "had never flown",
         "has never flown",
-        "was never flying"
+        "was never flying",
+        "has never flew"
       ],
       "correct_index": 1,
       "explanation": "A nézőpont a jelen ('She's'): present perfect."
@@ -173,7 +185,8 @@
       "options": [
         "has been working",
         "had been working",
-        "works"
+        "works",
+        "have been working"
       ],
       "correct_index": 1,
       "explanation": "Egy múltbeli pontban látszó nyom: past perfect continuous."
@@ -183,7 +196,8 @@
       "options": [
         "were closing",
         "closed",
-        "have closed"
+        "have closed",
+        "close"
       ],
       "correct_index": 1,
       "explanation": "A csengő utáni események láncolata: past simple."
@@ -193,7 +207,8 @@
       "options": [
         "has started",
         "had started",
-        "starts"
+        "starts",
+        "had start"
       ],
       "correct_index": 1,
       "explanation": "A 'by the time' + past simple előtt történt: past perfect."
@@ -203,7 +218,8 @@
       "options": [
         "was walking",
         "had walked",
-        "have walked"
+        "have walked",
+        "were walking"
       ],
       "correct_index": 0,
       "explanation": "A történet háttere: past continuous."
@@ -213,7 +229,8 @@
       "options": [
         "had moved",
         "has moved",
-        "was moving"
+        "was moving",
+        "had move"
       ],
       "correct_index": 0,
       "explanation": "Az 'a month earlier' a múltbeli ponthoz képest korábbi: past perfect."
@@ -223,7 +240,8 @@
       "options": [
         "have been living together",
         "are living together",
-        "had been living together"
+        "had been living together",
+        "had been lived together"
       ],
       "correct_index": 2,
       "explanation": "Addig tíz éve tartott: past perfect continuous."
@@ -233,7 +251,8 @@
       "options": [
         "called",
         "had called",
-        "was calling"
+        "was calling",
+        "calls"
       ],
       "correct_index": 0,
       "explanation": "A hír UTÁN telefonált: past simple."
@@ -243,7 +262,8 @@
       "options": [
         "had started",
         "has started",
-        "started"
+        "started",
+        "starts"
       ],
       "correct_index": 2,
       "explanation": "A történet következő eseménye: past simple."
@@ -253,7 +273,8 @@
       "options": [
         "has changed",
         "was changing",
-        "had changed"
+        "had changed",
+        "had change"
       ],
       "correct_index": 2,
       "explanation": "A 'the day before' korábbi esemény: past perfect."
@@ -263,7 +284,8 @@
       "options": [
         "hadn't been rained",
         "hasn't rained",
-        "wasn't raining"
+        "wasn't raining",
+        "weren't raining"
       ],
       "correct_index": 2,
       "explanation": "Az 'at the time' az adott pillanat: past continuous."
@@ -273,7 +295,8 @@
       "options": [
         "have you been waiting",
         "are you waiting",
-        "had you been waiting"
+        "had you been waiting",
+        "had you been waited"
       ],
       "correct_index": 2,
       "explanation": "Egy múltbeli pontig tartó várakozás: past perfect continuous."
@@ -283,7 +306,8 @@
       "options": [
         "had taken",
         "has taken",
-        "takes"
+        "takes",
+        "had took"
       ],
       "correct_index": 0,
       "explanation": "A beismerés előtt történt: past perfect."
@@ -293,7 +317,8 @@
       "options": [
         "haven't enjoyed",
         "didn't enjoy",
-        "hadn't been enjoyed"
+        "hadn't been enjoyed",
+        "didn't enjoyed"
       ],
       "correct_index": 1,
       "explanation": "A történet fő szála: past simple. A könyvet olvasta korábban, azért áll ott 'had'."
@@ -303,7 +328,8 @@
       "options": [
         "has lost",
         "had lost",
-        "was losing"
+        "was losing",
+        "had lose"
       ],
       "correct_index": 1,
       "explanation": "'It was the second time' után past perfect áll ('It is...' után present perfect)."
@@ -313,7 +339,8 @@
       "options": [
         "had stood",
         "were standing",
-        "have stood"
+        "have stood",
+        "was standing"
       ],
       "correct_index": 1,
       "explanation": "A jelenet leírása: past continuous."
@@ -323,7 +350,8 @@
       "options": [
         "By the time we got there, the film had started",
         "By the time we got there, the film has started",
-        "By the time we had got there, the film started"
+        "By the time we had got there, the film started",
+        "By the time we got there, the film had start"
       ],
       "correct_index": 0,
       "explanation": "A film kezdése az előbbi esemény, az kapja a 'had'-et."
@@ -333,7 +361,8 @@
       "options": [
         "They were having dinner when I arrived",
         "They had had dinner when I arrived",
-        "They had dinner when I was arriving"
+        "They had dinner when I was arriving",
+        "They have had dinner when I arrived"
       ],
       "correct_index": 0,
       "explanation": "Zajló háttér: past continuous. A 'had had' azt jelentené, hogy már megvacsoráztak."
@@ -343,7 +372,8 @@
       "options": [
         "I was waiting since two hours when he called",
         "I have been waiting for two hours when he called",
-        "I had been waiting for two hours when he called"
+        "I had been waiting for two hours when he called",
+        "I had been waiting since two hours when he called"
       ],
       "correct_index": 2,
       "explanation": "Egy múltbeli pontig tartó tevékenység: past perfect continuous, időtartam előtt 'for'."

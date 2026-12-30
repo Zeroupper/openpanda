@@ -55,7 +55,8 @@
       "options": [
         "However,",
         "Despite",
-        "Although"
+        "Although",
+        "In spite of"
       ],
       "correct_index": 2,
       "explanation": "Utána mondat jön: 'although'. A 'despite' főnevet kér."
@@ -65,7 +66,8 @@
       "options": [
         "Despite",
         "Even though",
-        "Although"
+        "Although",
+        "Because"
       ],
       "correct_index": 0,
       "explanation": "Utána főnév jön: 'despite'."
@@ -75,7 +77,8 @@
       "options": [
         "from",
         "–",
-        "of"
+        "of",
+        "to"
       ],
       "correct_index": 2,
       "explanation": "'in spite of', de 'despite' elöljáró nélkül."
@@ -85,7 +88,8 @@
       "options": [
         "be",
         "he was",
-        "being"
+        "being",
+        "is"
       ],
       "correct_index": 2,
       "explanation": "A 'despite' után főnév vagy -ing áll."
@@ -95,7 +99,8 @@
       "options": [
         "therefore",
         "despite",
-        "whereas"
+        "whereas",
+        "because of"
       ],
       "correct_index": 2,
       "explanation": "Szembeállítás két mondat között: 'whereas'."
@@ -105,7 +110,8 @@
       "options": [
         "because",
         "because of",
-        "although"
+        "although",
+        "so that"
       ],
       "correct_index": 1,
       "explanation": "Főnév előtt: 'because of'."
@@ -115,7 +121,8 @@
       "options": [
         "because",
         "due to",
-        "because of"
+        "because of",
+        "despite"
       ],
       "correct_index": 0,
       "explanation": "Mondat előtt: 'because'."
@@ -125,7 +132,8 @@
       "options": [
         "so that",
         "because of",
-        "in order to"
+        "in order to",
+        "despite"
       ],
       "correct_index": 0,
       "explanation": "Cél mondattal: 'so that'."
@@ -135,7 +143,8 @@
       "options": [
         "so that",
         "in order to",
-        "for"
+        "for",
+        "because"
       ],
       "correct_index": 1,
       "explanation": "Cél alapalakkal: 'in order to'."
@@ -145,7 +154,8 @@
       "options": [
         "that not",
         "as not",
-        "not as"
+        "not as",
+        "for not"
       ],
       "correct_index": 1,
       "explanation": "Tagadott cél: 'so as not to'."
@@ -155,7 +165,8 @@
       "options": [
         "However",
         "Despite",
-        "Although"
+        "Although",
+        "Whereas"
       ],
       "correct_index": 0,
       "explanation": "Külön mondat elején, vesszővel: 'however'."
@@ -165,7 +176,8 @@
       "options": [
         "Although",
         "Therefore",
-        "Whereas"
+        "Whereas",
+        "Despite"
       ],
       "correct_index": 1,
       "explanation": "Következmény: 'therefore'."
@@ -175,7 +187,8 @@
       "options": [
         "Although",
         "Despite",
-        "Even though"
+        "Even though",
+        "However"
       ],
       "correct_index": 1,
       "explanation": "A 'the fact that' előtt 'despite' áll."
@@ -185,7 +198,8 @@
       "options": [
         "though",
         "so",
-        "although"
+        "although",
+        "despite"
       ],
       "correct_index": 0,
       "explanation": "A kifejezés 'even though'."
@@ -195,7 +209,8 @@
       "options": [
         "though",
         "despite",
-        "although"
+        "although",
+        "whereas"
       ],
       "correct_index": 0,
       "explanation": "A mondat végén csak 'though' állhat."
@@ -205,7 +220,8 @@
       "options": [
         "for",
         "of",
-        "to"
+        "to",
+        "from"
       ],
       "correct_index": 2,
       "explanation": "A kifejezés 'due to'."
@@ -215,7 +231,8 @@
       "options": [
         "However",
         "Despite",
-        "While"
+        "While",
+        "Therefore"
       ],
       "correct_index": 2,
       "explanation": "Szembeállítás mondattal: 'while'."
@@ -225,7 +242,8 @@
       "options": [
         "although",
         "despite",
-        "even though"
+        "even though",
+        "in spite"
       ],
       "correct_index": 1,
       "explanation": "Főnév előtt: 'despite'."
@@ -235,7 +253,8 @@
       "options": [
         "Although he was tired, he came",
         "Despite he was tired, he came",
-        "Although he was tired, but he came"
+        "Although he was tired, but he came",
+        "In spite of he was tired, he came"
       ],
       "correct_index": 0,
       "explanation": "Az 'although' mellé nem kell 'but'; a 'despite' után nem jön mondat."
@@ -245,7 +264,8 @@
       "options": [
         "aren't",
         "not",
-        "don't"
+        "don't",
+        "isn't"
       ],
       "correct_index": 2,
       "explanation": "A 'so that' után teljes mondat jön: 'you don't'."

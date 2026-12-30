@@ -55,7 +55,8 @@
       "options": [
         "habló",
         "hablo",
-        "hablé"
+        "hablé",
+        "hablaste"
       ],
       "correct_index": 2,
       "explanation": "\"Yesterday\" needs the past, and \"yo\" ends in -é: hablé."
@@ -65,7 +66,8 @@
       "options": [
         "comió",
         "comí",
-        "come"
+        "come",
+        "comiste"
       ],
       "correct_index": 0,
       "explanation": "\"Last night\" needs the past, and \"ella\" ends in -ió: comió."
@@ -75,7 +77,8 @@
       "options": [
         "compraran",
         "compraron",
-        "compran"
+        "compran",
+        "compramos"
       ],
       "correct_index": 1,
       "explanation": "A finished past with \"ellos\" in an -ar verb: compraron."
@@ -85,7 +88,8 @@
       "options": [
         "escribes",
         "escribiste",
-        "escribió"
+        "escribió",
+        "escribí"
       ],
       "correct_index": 1,
       "explanation": "\"Yesterday\" needs the past, and \"tú\" ends in -iste."
@@ -95,7 +99,8 @@
       "options": [
         "vivieron",
         "vivemos",
-        "vivimos"
+        "vivimos",
+        "vivió"
       ],
       "correct_index": 2,
       "explanation": "-ir verbs end in -imos with \"nosotros\", in the present and in the past."
@@ -105,7 +110,8 @@
       "options": [
         "trabajó",
         "trabajo",
-        "trabaja"
+        "trabaja",
+        "trabajé"
       ],
       "correct_index": 0,
       "explanation": "\"Trabajó\" with an accent is \"he worked\"; \"trabajo\" is \"I work\"."
@@ -115,7 +121,8 @@
       "options": [
         "llegó",
         "llegué",
-        "llegé"
+        "llegé",
+        "llegaste"
       ],
       "correct_index": 1,
       "explanation": "\"Llegar\" is written with gu before é: llegué."
@@ -125,7 +132,8 @@
       "options": [
         "buscé",
         "buscó",
-        "busqué"
+        "busqué",
+        "busco"
       ],
       "correct_index": 2,
       "explanation": "\"Buscar\" is written with qu before é: busqué."
@@ -135,7 +143,8 @@
       "options": [
         "salen",
         "salieron",
-        "salió"
+        "salió",
+        "salimos"
       ],
       "correct_index": 1,
       "explanation": "A finished past with \"they\": salieron."
@@ -145,7 +154,8 @@
       "options": [
         "cerró",
         "cierra",
-        "cierró"
+        "cierró",
+        "cerré"
       ],
       "correct_index": 0,
       "explanation": "\"Cerrar\" does not change its vowel in the past: cerró."
@@ -155,7 +165,8 @@
       "options": [
         "leo",
         "leyó",
-        "leí"
+        "leí",
+        "leíste"
       ],
       "correct_index": 2,
       "explanation": "\"Last week\" needs the past, and \"yo\" ends in -í: leí."
@@ -165,7 +176,8 @@
       "options": [
         "bailaron",
         "bailamos",
-        "bailemos"
+        "bailemos",
+        "bailé"
       ],
       "correct_index": 1,
       "explanation": "Ana and I are \"we\": bailamos."
@@ -175,7 +187,8 @@
       "options": [
         "vio",
         "ven",
-        "vieron"
+        "vieron",
+        "vi"
       ],
       "correct_index": 2,
       "explanation": "\"Last night\" needs the past, and \"ustedes\" ends in -ieron: vieron."
@@ -185,7 +198,8 @@
       "options": [
         "sale",
         "salió",
-        "salí"
+        "salí",
+        "salen"
       ],
       "correct_index": 1,
       "explanation": "\"Ten minutes ago\" is finished, and the train is \"it\": salió."
@@ -195,7 +209,8 @@
       "options": [
         "comimos",
         "comieron",
-        "comemos"
+        "comemos",
+        "comió"
       ],
       "correct_index": 0,
       "explanation": "We takes -imos in the past."
@@ -205,7 +220,8 @@
       "options": [
         "cantaste",
         "cantó",
-        "cantas"
+        "cantas",
+        "canto"
       ],
       "correct_index": 0,
       "explanation": "\"Tú\" takes -aste."
@@ -215,7 +231,8 @@
       "options": [
         "escribo",
         "escribí",
-        "escribió"
+        "escribió",
+        "escribiste"
       ],
       "correct_index": 1,
       "explanation": "\"Yo\" takes -í."
@@ -225,7 +242,8 @@
       "options": [
         "llamó",
         "llamé",
-        "llama"
+        "llama",
+        "llamaste"
       ],
       "correct_index": 0,
       "explanation": "She takes -ó, with the accent."
@@ -235,7 +253,8 @@
       "options": [
         "pagué",
         "pagó",
-        "pagé"
+        "pagé",
+        "pago"
       ],
       "correct_index": 0,
       "explanation": "Pagar with \"yo\": -gué, to keep the hard g."
@@ -245,7 +264,8 @@
       "options": [
         "abrimos",
         "abren",
-        "abrieron"
+        "abrieron",
+        "abrió"
       ],
       "correct_index": 2,
       "explanation": "They takes -ieron."

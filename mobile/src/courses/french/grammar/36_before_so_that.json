@@ -53,7 +53,8 @@
       "options": [
         "pleut",
         "pleuve",
-        "pleuvra"
+        "pleuvra",
+        "pleuvoir"
       ],
       "correct_index": 1,
       "explanation": "After \"avant que\": pleuve."
@@ -63,7 +64,8 @@
       "options": [
         "comprends",
         "comprennes",
-        "comprendras"
+        "comprendras",
+        "comprendre"
       ],
       "correct_index": 1,
       "explanation": "After \"pour que\": comprennes."
@@ -73,7 +75,8 @@
       "options": [
         "sera",
         "soit",
-        "est"
+        "est",
+        "être"
       ],
       "correct_index": 1,
       "explanation": "After \"bien que\": soit."
@@ -83,7 +86,8 @@
       "options": [
         "sois",
         "être",
-        "suis"
+        "suis",
+        "est"
       ],
       "correct_index": 2,
       "explanation": "\"Parce que\" gives a fact: suis."
@@ -93,7 +97,8 @@
       "options": [
         "feras",
         "fasses",
-        "fais"
+        "fais",
+        "faire"
       ],
       "correct_index": 1,
       "explanation": "After \"à condition que\": fasses."
@@ -103,7 +108,8 @@
       "options": [
         "reviens",
         "revienne",
-        "reviendrai"
+        "reviendrai",
+        "revenir"
       ],
       "correct_index": 1,
       "explanation": "After \"jusqu'à ce que\": revienne."
@@ -113,7 +119,8 @@
       "options": [
         "verrai",
         "vois",
-        "voie"
+        "voie",
+        "voir"
       ],
       "correct_index": 2,
       "explanation": "After \"sans que\": voie."
@@ -123,7 +130,8 @@
       "options": [
         "fera",
         "fait",
-        "fasse"
+        "fasse",
+        "faire"
       ],
       "correct_index": 2,
       "explanation": "After \"à moins que\": fasse."
@@ -133,7 +141,8 @@
       "options": [
         "de",
         "à",
-        "que"
+        "que",
+        "pour"
       ],
       "correct_index": 0,
       "explanation": "The same person, so \"avant de\" and the infinitive."
@@ -143,7 +152,8 @@
       "options": [
         "que",
         "pour",
-        "pour que"
+        "pour que",
+        "de"
       ],
       "correct_index": 1,
       "explanation": "The same person, so \"pour\" and the infinitive."
@@ -153,7 +163,8 @@
       "options": [
         "dire",
         "dit",
-        "dise"
+        "dise",
+        "disant"
       ],
       "correct_index": 0,
       "explanation": "After \"sans\" comes the infinitive: dire."
@@ -163,7 +174,8 @@
       "options": [
         "dormir",
         "dormes",
-        "dors"
+        "dors",
+        "dort"
       ],
       "correct_index": 2,
       "explanation": "\"Pendant que\" takes no subjunctive: dors."
@@ -173,7 +185,8 @@
       "options": [
         "pour que",
         "parce que",
-        "pour"
+        "pour",
+        "afin de"
       ],
       "correct_index": 0,
       "explanation": "Two different people and a subjunctive: pour que."
@@ -183,7 +196,8 @@
       "options": [
         "Bien qu'",
         "Parce qu'",
-        "Dès qu'"
+        "Dès qu'",
+        "Pour qu'"
       ],
       "correct_index": 0,
       "explanation": "\"Although\" is \"bien que\", here \"bien qu'\"."
@@ -193,7 +207,8 @@
       "options": [
         "arriver",
         "arrivera",
-        "arriverait"
+        "arriverait",
+        "arrivait"
       ],
       "correct_index": 1,
       "explanation": "\"Dès que\" takes the future, no subjunctive."
@@ -203,7 +218,8 @@
       "options": [
         "rentrait",
         "rentrera",
-        "rentre"
+        "rentre",
+        "rentrer"
       ],
       "correct_index": 2,
       "explanation": "After \"avant que\" comes the subjunctive, which here looks like the present."
@@ -213,7 +229,8 @@
       "options": [
         "sache",
         "sais",
-        "saurai"
+        "saurai",
+        "savoir"
       ],
       "correct_index": 0,
       "explanation": "After \"pour que\": sache."
@@ -223,7 +240,8 @@
       "options": [
         "jusqu'à ce que",
         "bien que",
-        "à condition que"
+        "à condition que",
+        "avant que"
       ],
       "correct_index": 2,
       "explanation": "\"Provided that\" is \"à condition que\"."
@@ -233,7 +251,8 @@
       "options": [
         "aurons",
         "avons",
-        "ayons"
+        "ayons",
+        "avoir"
       ],
       "correct_index": 2,
       "explanation": "After \"bien que\": ayons."
@@ -243,7 +262,8 @@
       "options": [
         "d'",
         "pour",
-        "qu'"
+        "qu'",
+        "à"
       ],
       "correct_index": 0,
       "explanation": "The same person, so \"afin de\" and the infinitive."

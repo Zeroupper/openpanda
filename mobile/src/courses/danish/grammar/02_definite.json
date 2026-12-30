@@ -61,7 +61,8 @@
       "options": [
         "bilet",
         "bilen",
-        "den bil"
+        "den bil",
+        "bilerne"
       ],
       "correct_index": 1,
       "explanation": "\"En bil\" takes -en: bilen."
@@ -71,7 +72,8 @@
       "options": [
         "det hus",
         "huset",
-        "husen"
+        "husen",
+        "husene"
       ],
       "correct_index": 1,
       "explanation": "\"Et hus\" takes -et: huset."
@@ -81,7 +83,8 @@
       "options": [
         "borden",
         "bordet",
-        "det bord"
+        "det bord",
+        "bordene"
       ],
       "correct_index": 1,
       "explanation": "\"Et bord\" takes -et: bordet."
@@ -91,7 +94,8 @@
       "options": [
         "boget",
         "den bog",
-        "bogen"
+        "bogen",
+        "bøgerne"
       ],
       "correct_index": 2,
       "explanation": "\"En bog\" takes -en: bogen."
@@ -101,7 +105,8 @@
       "options": [
         "kvindeen",
         "kvinden",
-        "kvindet"
+        "kvindet",
+        "kvinderne"
       ],
       "correct_index": 1,
       "explanation": "\"Kvinde\" already ends in -e, so add only -n."
@@ -111,7 +116,8 @@
       "options": [
         "æblet",
         "æblen",
-        "æbleet"
+        "æbleet",
+        "æblerne"
       ],
       "correct_index": 0,
       "explanation": "\"Et æble\" already ends in -e, so add only -t."
@@ -121,7 +127,8 @@
       "options": [
         "katen",
         "katten",
-        "kattet"
+        "kattet",
+        "kattene"
       ],
       "correct_index": 1,
       "explanation": "After a short vowel the consonant is doubled: katten."
@@ -131,7 +138,8 @@
       "options": [
         "busset",
         "busen",
-        "bussen"
+        "bussen",
+        "busserne"
       ],
       "correct_index": 2,
       "explanation": "After a short vowel the consonant is doubled: bussen."
@@ -141,7 +149,8 @@
       "options": [
         "nøgleen",
         "nøglen",
-        "nøglet"
+        "nøglet",
+        "nøglerne"
       ],
       "correct_index": 1,
       "explanation": "\"En nøgle\" ends in -e, so add only -n."
@@ -151,7 +160,8 @@
       "options": [
         "den dør",
         "døret",
-        "døren"
+        "døren",
+        "dørene"
       ],
       "correct_index": 2,
       "explanation": "\"En dør\" takes -en: døren."
@@ -161,7 +171,8 @@
       "options": [
         "breven",
         "det brev",
-        "brevet"
+        "brevet",
+        "brevene"
       ],
       "correct_index": 2,
       "explanation": "\"Et brev\" takes -et: brevet."
@@ -171,7 +182,8 @@
       "options": [
         "Glasset",
         "Glassen",
-        "Glaset"
+        "Glaset",
+        "Glassene"
       ],
       "correct_index": 0,
       "explanation": "\"Et glas\" takes -et and doubles the s: glasset."
@@ -181,7 +193,8 @@
       "options": [
         "Det barn",
         "Barnet",
-        "Barnen"
+        "Barnen",
+        "Børnene"
       ],
       "correct_index": 1,
       "explanation": "\"Et barn\" takes -et: barnet."
@@ -191,7 +204,8 @@
       "options": [
         "Den hund",
         "Hunden",
-        "Hundet"
+        "Hundet",
+        "Hundene"
       ],
       "correct_index": 1,
       "explanation": "\"En hund\" takes -en: hunden."
@@ -201,7 +215,8 @@
       "options": [
         "parket",
         "en parken",
-        "parken"
+        "parken",
+        "parkerne"
       ],
       "correct_index": 2,
       "explanation": "\"En park\" takes -en, and a word never has both articles."
@@ -211,7 +226,8 @@
       "options": [
         "det vindue",
         "vinduet",
-        "vinduen"
+        "vinduen",
+        "vinduerne"
       ],
       "correct_index": 1,
       "explanation": "\"Et vindue\" ends in -e, so add only -t."
@@ -221,7 +237,8 @@
       "options": [
         "Togen",
         "Toget",
-        "Det tog"
+        "Det tog",
+        "Togene"
       ],
       "correct_index": 1,
       "explanation": "\"Et tog\" takes -et: toget."
@@ -231,7 +248,8 @@
       "options": [
         "drengen",
         "en drengen",
-        "drenget"
+        "drenget",
+        "drengene"
       ],
       "correct_index": 0,
       "explanation": "En dreng, so -en at the end. \"En\" and the ending are not used together."
@@ -241,7 +259,8 @@
       "options": [
         "værelset",
         "et værelset",
-        "værelsen"
+        "værelsen",
+        "værelserne"
       ],
       "correct_index": 0,
       "explanation": "Et værelse, so only -t is added."
@@ -251,7 +270,8 @@
       "options": [
         "et toget",
         "togen",
-        "toget"
+        "toget",
+        "togene"
       ],
       "correct_index": 2,
       "explanation": "Et tog, so -et at the end."

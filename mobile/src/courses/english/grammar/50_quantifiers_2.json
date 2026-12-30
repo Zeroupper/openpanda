@@ -45,7 +45,8 @@
       "options": [
         "little",
         "a few",
-        "few"
+        "few",
+        "a little"
       ],
       "correct_index": 2,
       "explanation": "Alig van, ezért magányos: 'few'. A 'little' nem megszámlálhatóval áll."
@@ -55,7 +56,8 @@
       "options": [
         "few",
         "a few",
-        "a little"
+        "a little",
+        "little"
       ],
       "correct_index": 1,
       "explanation": "Van néhány: 'a few'."
@@ -65,7 +67,8 @@
       "options": [
         "a little",
         "few",
-        "a few"
+        "a few",
+        "many"
       ],
       "correct_index": 0,
       "explanation": "Nem megszámlálható, van egy kevés: 'a little'."
@@ -75,7 +78,8 @@
       "options": [
         "little",
         "a few",
-        "few"
+        "few",
+        "many"
       ],
       "correct_index": 0,
       "explanation": "Nem megszámlálható, alig van: 'little'."
@@ -85,7 +89,8 @@
       "options": [
         "Neither",
         "Either",
-        "Any"
+        "Any",
+        "Both"
       ],
       "correct_index": 0,
       "explanation": "Kettőből egyik sem: 'neither'."
@@ -95,7 +100,8 @@
       "options": [
         "Either",
         "Neither",
-        "None"
+        "None",
+        "Any"
       ],
       "correct_index": 2,
       "explanation": "Több mint kettőből egyik sem: 'none'."
@@ -105,7 +111,8 @@
       "options": [
         "neither",
         "either",
-        "both"
+        "both",
+        "all"
       ],
       "correct_index": 1,
       "explanation": "Bármelyik a kettőből: 'either', utána egyes szám."
@@ -115,7 +122,8 @@
       "options": [
         "gets",
         "are getting",
-        "get"
+        "get",
+        "getting"
       ],
       "correct_index": 0,
       "explanation": "Az 'every' után egyes szám áll."
@@ -125,7 +133,8 @@
       "options": [
         "All",
         "Every",
-        "Each"
+        "Each",
+        "Both"
       ],
       "correct_index": 2,
       "explanation": "'of' előtt 'each' állhat, 'every' nem; a 'has' egyes szám."
@@ -135,7 +144,8 @@
       "options": [
         "Each",
         "Either",
-        "Both"
+        "Both",
+        "Every"
       ],
       "correct_index": 2,
       "explanation": "Többes számú ige: 'both'."
@@ -145,7 +155,8 @@
       "options": [
         "neither",
         "either",
-        "none"
+        "none",
+        "no"
       ],
       "correct_index": 1,
       "explanation": "A 'don't' már tagad, ezért 'either'."
@@ -155,7 +166,8 @@
       "options": [
         "and",
         "or",
-        "nor"
+        "nor",
+        "not"
       ],
       "correct_index": 2,
       "explanation": "'neither ... nor'."
@@ -165,7 +177,8 @@
       "options": [
         "nor",
         "or",
-        "and"
+        "and",
+        "than"
       ],
       "correct_index": 1,
       "explanation": "'either ... or'."
@@ -175,7 +188,8 @@
       "options": [
         "villages",
         "village",
-        "people"
+        "people",
+        "inhabitants"
       ],
       "correct_index": 1,
       "explanation": "A 'whole' egyetlen egész dologra: 'the whole village', egyes számú igével."
@@ -185,7 +199,8 @@
       "options": [
         "a great deal of",
         "many",
-        "a great number of"
+        "a great number of",
+        "a few"
       ],
       "correct_index": 0,
       "explanation": "Nem megszámlálható: 'a great deal of'."
@@ -195,7 +210,8 @@
       "options": [
         "fewer",
         "little",
-        "least"
+        "least",
+        "fewest"
       ],
       "correct_index": 0,
       "explanation": "Megszámlálható: 'fewer'."
@@ -205,7 +221,8 @@
       "options": [
         "–",
         "of",
-        "from"
+        "from",
+        "in"
       ],
       "correct_index": 1,
       "explanation": "Birtokos szó előtt 'most of' kell."
@@ -215,7 +232,8 @@
       "options": [
         "Most of",
         "Most",
-        "The most of"
+        "The most of",
+        "Much"
       ],
       "correct_index": 1,
       "explanation": "Általában beszélve 'most' + főnév."
@@ -225,7 +243,8 @@
       "options": [
         "neither",
         "both",
-        "either"
+        "either",
+        "any"
       ],
       "correct_index": 0,
       "explanation": "Kettőből egyik sem: 'neither'."
@@ -235,7 +254,8 @@
       "options": [
         "None answer is right",
         "Neither answer isn't right",
-        "Neither answer is right"
+        "Neither answer is right",
+        "Neither answers is right"
       ],
       "correct_index": 2,
       "explanation": "A 'neither' már tagad, így nem kell 'not'."

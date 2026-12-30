@@ -75,7 +75,8 @@
       "options": [
         "la mia",
         "mio",
-        "il mio"
+        "il mio",
+        "il mia"
       ],
       "correct_index": 2,
       "explanation": "\"Libro\" is masculine and needs the article: il mio libro."
@@ -85,7 +86,8 @@
       "options": [
         "Il mio",
         "La mia",
-        "Mia"
+        "Mia",
+        "Le mie"
       ],
       "correct_index": 1,
       "explanation": "\"Casa\" is feminine and needs the article: la mia casa."
@@ -95,7 +97,8 @@
       "options": [
         "Il mio",
         "Mia",
-        "La mia"
+        "La mia",
+        "Mio"
       ],
       "correct_index": 1,
       "explanation": "One relative takes no article: mia madre."
@@ -105,7 +108,8 @@
       "options": [
         "tua",
         "il tuo",
-        "tuo"
+        "tuo",
+        "la tua"
       ],
       "correct_index": 2,
       "explanation": "One relative takes no article: tuo fratello."
@@ -115,7 +119,8 @@
       "options": [
         "I tuoi",
         "I tui",
-        "Le tue"
+        "Le tue",
+        "Tuoi"
       ],
       "correct_index": 0,
       "explanation": "Masculine plural: i tuoi amici."
@@ -125,7 +130,8 @@
       "options": [
         "I miei",
         "Miei",
-        "I mii"
+        "I mii",
+        "Le mie"
       ],
       "correct_index": 0,
       "explanation": "Several relatives take the article: i miei fratelli."
@@ -135,7 +141,8 @@
       "options": [
         "la sua",
         "il suo",
-        "il loro"
+        "il loro",
+        "suo"
       ],
       "correct_index": 1,
       "explanation": "It agrees with \"cane\", not with Anna: il suo cane."
@@ -145,7 +152,8 @@
       "options": [
         "la sua",
         "la loro",
-        "il suo"
+        "il suo",
+        "sua"
       ],
       "correct_index": 0,
       "explanation": "It agrees with \"borsa\", not with Marco: la sua borsa."
@@ -155,7 +163,8 @@
       "options": [
         "La nostra",
         "Nostra",
-        "Il nostro"
+        "Il nostro",
+        "Nostro"
       ],
       "correct_index": 0,
       "explanation": "\"Macchina\" is feminine: la nostra macchina."
@@ -165,7 +174,8 @@
       "options": [
         "vostro",
         "il vostro",
-        "il tuo"
+        "il tuo",
+        "la vostra"
       ],
       "correct_index": 1,
       "explanation": "To several people: il vostro insegnante."
@@ -175,7 +185,8 @@
       "options": [
         "la sua",
         "la loro",
-        "loro"
+        "loro",
+        "il loro"
       ],
       "correct_index": 1,
       "explanation": "Two owners: la loro casa."
@@ -185,7 +196,8 @@
       "options": [
         "Le mie",
         "Le mia",
-        "I miei"
+        "I miei",
+        "Mie"
       ],
       "correct_index": 0,
       "explanation": "Feminine plural: le mie scarpe."
@@ -195,7 +207,8 @@
       "options": [
         "Il loro",
         "Loro",
-        "Il suo"
+        "Il suo",
+        "La loro"
       ],
       "correct_index": 0,
       "explanation": "\"Loro\" always keeps the article: il loro padre."
@@ -205,7 +218,8 @@
       "options": [
         "tue",
         "i tuoi",
-        "le tue"
+        "le tue",
+        "tuoi"
       ],
       "correct_index": 2,
       "explanation": "Feminine plural: le tue chiavi."
@@ -215,7 +229,8 @@
       "options": [
         "Suo",
         "La sua",
-        "Sua"
+        "Sua",
+        "Il suo"
       ],
       "correct_index": 2,
       "explanation": "One relative takes no article: sua sorella."
@@ -225,7 +240,8 @@
       "options": [
         "I nostri",
         "Nostri",
-        "I nostro"
+        "I nostro",
+        "Le nostre"
       ],
       "correct_index": 0,
       "explanation": "Several relatives take the article: i nostri nonni."
@@ -235,7 +251,8 @@
       "options": [
         "la vostra",
         "la Sua",
-        "la tua"
+        "la tua",
+        "Sua"
       ],
       "correct_index": 1,
       "explanation": "The polite \"your\" is \"Suo, Sua\": la Sua borsa."
@@ -245,7 +262,8 @@
       "options": [
         "Mio",
         "Mia",
-        "Il mio"
+        "Il mio",
+        "La mia"
       ],
       "correct_index": 0,
       "explanation": "One relative takes no article: mio zio."
@@ -255,7 +273,8 @@
       "options": [
         "la sua",
         "le sue",
-        "i suoi"
+        "i suoi",
+        "sue"
       ],
       "correct_index": 1,
       "explanation": "\"Lettere\" is feminine plural: le sue lettere."
@@ -265,7 +284,8 @@
       "options": [
         "il mio",
         "la mia",
-        "mio"
+        "mio",
+        "la mio"
       ],
       "correct_index": 0,
       "explanation": "\"Ufficio\" is masculine and needs the article: il mio ufficio."

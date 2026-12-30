@@ -49,7 +49,8 @@
       "options": [
         "blev vi",
         "bliver",
-        "vi blev"
+        "vi blev",
+        "vi bliver"
       ],
       "correct_index": 0,
       "explanation": "After \"derfor\" the verb comes at once."
@@ -59,7 +60,8 @@
       "options": [
         "selvom",
         "alligevel",
-        "derfor"
+        "derfor",
+        "desuden"
       ],
       "correct_index": 0,
       "explanation": "\"Although\" is \"selvom\"."
@@ -69,7 +71,8 @@
       "options": [
         "Fordi",
         "Selvom",
-        "Alligevel"
+        "Alligevel",
+        "Men"
       ],
       "correct_index": 2,
       "explanation": "\"Still, all the same\" is \"alligevel\"."
@@ -79,7 +82,8 @@
       "options": [
         "samt",
         "og",
-        "eller"
+        "eller",
+        "både"
       ],
       "correct_index": 1,
       "explanation": "\"Both ... and\" is \"både ... og\"."
@@ -89,7 +93,8 @@
       "options": [
         "og",
         "eller",
-        "end"
+        "end",
+        "både"
       ],
       "correct_index": 1,
       "explanation": "\"Either ... or\" is \"enten ... eller\"."
@@ -99,7 +104,8 @@
       "options": [
         "ikke",
         "og",
-        "eller"
+        "eller",
+        "både"
       ],
       "correct_index": 2,
       "explanation": "\"Neither ... nor\" is \"hverken ... eller\"."
@@ -109,7 +115,8 @@
       "options": [
         "end",
         "så",
-        "jo"
+        "jo",
+        "som"
       ],
       "correct_index": 2,
       "explanation": "\"The more ... the more\" is \"jo ... jo\"."
@@ -119,7 +126,8 @@
       "options": [
         "mens",
         "derfor",
-        "under"
+        "under",
+        "alligevel"
       ],
       "correct_index": 0,
       "explanation": "\"While\" is \"mens\"."
@@ -129,7 +137,8 @@
       "options": [
         "er",
         "så er",
-        "være"
+        "være",
+        "ville"
       ],
       "correct_index": 0,
       "explanation": "A plain present in the side sentence."
@@ -139,7 +148,8 @@
       "options": [
         "kan",
         "jeg kan",
-        "kan jeg"
+        "kan jeg",
+        "jeg kunne"
       ],
       "correct_index": 2,
       "explanation": "After the side sentence the verb comes at once."
@@ -149,7 +159,8 @@
       "options": [
         "Desuden",
         "Derfor",
-        "Selvom"
+        "Selvom",
+        "Fordi"
       ],
       "correct_index": 0,
       "explanation": "\"Besides\" is \"desuden\"."
@@ -159,7 +170,8 @@
       "options": [
         "fordi",
         "alligevel",
-        "derfor"
+        "derfor",
+        "desuden"
       ],
       "correct_index": 0,
       "explanation": "\"Because\" is \"fordi\"."
@@ -169,7 +181,8 @@
       "options": [
         "Derfor",
         "Selvom",
-        "Fordi"
+        "Fordi",
+        "Mens"
       ],
       "correct_index": 0,
       "explanation": "\"That is why\" is \"derfor\"."
@@ -179,7 +192,8 @@
       "options": [
         "mens at",
         "til at",
-        "indtil"
+        "indtil",
+        "under"
       ],
       "correct_index": 2,
       "explanation": "\"Until\" is \"indtil\"."
@@ -189,7 +203,8 @@
       "options": [
         "desuden",
         "derimod",
-        "derfor"
+        "derfor",
+        "selvom"
       ],
       "correct_index": 1,
       "explanation": "\"On the other hand\" is \"derimod\"."
@@ -199,7 +214,8 @@
       "options": [
         "selvom",
         "så længe",
-        "så snart"
+        "så snart",
+        "derfor"
       ],
       "correct_index": 2,
       "explanation": "\"As soon as\" is \"så snart\"."
@@ -209,7 +225,8 @@
       "options": [
         "derfor",
         "ellers",
-        "selvom"
+        "selvom",
+        "fordi"
       ],
       "correct_index": 1,
       "explanation": "Otherwise is \"ellers\"."
@@ -219,7 +236,8 @@
       "options": [
         "både",
         "eller",
-        "hverken"
+        "hverken",
+        "end"
       ],
       "correct_index": 1,
       "explanation": "One of the two is \"eller\"."
@@ -229,7 +247,8 @@
       "options": [
         "derfor",
         "hverken",
-        "mens"
+        "mens",
+        "under"
       ],
       "correct_index": 2,
       "explanation": "At the same time is \"mens\"."
@@ -239,7 +258,8 @@
       "options": [
         "Alligevel",
         "Fordi",
-        "Selvom"
+        "Selvom",
+        "Mens"
       ],
       "correct_index": 0,
       "explanation": "Even so is \"alligevel\", and the verb follows it."

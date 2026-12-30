@@ -53,7 +53,8 @@
       "options": [
         "sig",
         "min",
-        "mig"
+        "mig",
+        "jeg"
       ],
       "correct_index": 2,
       "explanation": "With \"jeg\" it is \"mig\"."
@@ -63,7 +64,8 @@
       "options": [
         "sig",
         "mig",
-        "hende"
+        "hende",
+        "hun"
       ],
       "correct_index": 0,
       "explanation": "With \"hun\" it is \"sig\", not \"hende\"."
@@ -73,7 +75,8 @@
       "options": [
         "os",
         "vi",
-        "sig"
+        "sig",
+        "vores"
       ],
       "correct_index": 0,
       "explanation": "With \"vi\" it is \"os\"."
@@ -83,7 +86,8 @@
       "options": [
         "sig",
         "dig",
-        "du"
+        "du",
+        "din"
       ],
       "correct_index": 1,
       "explanation": "To one person: dig."
@@ -93,7 +97,8 @@
       "options": [
         "dem",
         "os",
-        "sig"
+        "sig",
+        "de"
       ],
       "correct_index": 2,
       "explanation": "With \"de\" it is \"sig\", not \"dem\"."
@@ -103,7 +108,8 @@
       "options": [
         "jer",
         "sig",
-        "dig"
+        "dig",
+        "I"
       ],
       "correct_index": 0,
       "explanation": "To several people: jer."
@@ -113,7 +119,8 @@
       "options": [
         "hans",
         "sig",
-        "ham"
+        "ham",
+        "han"
       ],
       "correct_index": 1,
       "explanation": "With \"han\" it is \"sig\"."
@@ -123,7 +130,8 @@
       "options": [
         "din",
         "sig",
-        "dig"
+        "dig",
+        "du"
       ],
       "correct_index": 2,
       "explanation": "With \"du\" it is \"dig\"."
@@ -133,7 +141,8 @@
       "options": [
         "Jeg glæder mig til at se dig",
         "Jeg ser frem at se dig",
-        "Jeg glæder til at se dig"
+        "Jeg glæder til at se dig",
+        "Jeg glæder sig til at se dig"
       ],
       "correct_index": 0,
       "explanation": "\"Glæde sig til\" needs \"mig\"."
@@ -143,7 +152,8 @@
       "options": [
         "deres",
         "dem",
-        "sig"
+        "sig",
+        "de"
       ],
       "correct_index": 2,
       "explanation": "With \"de\" it is \"sig\"."
@@ -153,7 +163,8 @@
       "options": [
         "mig",
         "jeg",
-        "sig"
+        "sig",
+        "min"
       ],
       "correct_index": 0,
       "explanation": "With \"jeg\" it is \"mig\"."
@@ -163,7 +174,8 @@
       "options": [
         "vores",
         "sig",
-        "os"
+        "os",
+        "vi"
       ],
       "correct_index": 2,
       "explanation": "With \"vi\" it is \"os\"."
@@ -173,7 +185,8 @@
       "options": [
         "sig",
         "mig",
-        "hende"
+        "hende",
+        "hun"
       ],
       "correct_index": 0,
       "explanation": "With \"hun\" it is \"sig\"."
@@ -183,7 +196,8 @@
       "options": [
         "sig",
         "jer",
-        "os"
+        "os",
+        "jeres"
       ],
       "correct_index": 1,
       "explanation": "With \"I\" it is \"jer\"."
@@ -193,7 +207,8 @@
       "options": [
         "glæde",
         "glæder mig",
-        "glæde mig"
+        "glæde mig",
+        "glæde sig"
       ],
       "correct_index": 2,
       "explanation": "After \"skal\" the plain verb, with \"mig\"."
@@ -203,7 +218,8 @@
       "options": [
         "Han skyndte ham hjem",
         "Han skyndte hjem",
-        "Han skyndte sig hjem"
+        "Han skyndte sig hjem",
+        "Han skyndte han hjem"
       ],
       "correct_index": 2,
       "explanation": "\"Skynde sig\" needs \"sig\"."
@@ -213,7 +229,8 @@
       "options": [
         "sig",
         "os",
-        "vi"
+        "vi",
+        "vores"
       ],
       "correct_index": 1,
       "explanation": "\"Vi\" takes \"os\"."
@@ -223,7 +240,8 @@
       "options": [
         "sig",
         "dig",
-        "du"
+        "du",
+        "din"
       ],
       "correct_index": 1,
       "explanation": "You talk to one person: \"dig\"."
@@ -233,7 +251,8 @@
       "options": [
         "det",
         "sig",
-        "ham"
+        "ham",
+        "dens"
       ],
       "correct_index": 1,
       "explanation": "He, she and it take \"sig\"."
@@ -243,7 +262,8 @@
       "options": [
         "I",
         "sig",
-        "jer"
+        "jer",
+        "dig"
       ],
       "correct_index": 2,
       "explanation": "\"I\" takes \"jer\"."

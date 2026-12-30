@@ -47,7 +47,8 @@
       "options": [
         "He",
         "She",
-        "It"
+        "It",
+        "Him"
       ],
       "correct_index": 0,
       "explanation": "Férfi családtag, ezért 'he'."
@@ -57,7 +58,8 @@
       "options": [
         "He",
         "She",
-        "It"
+        "It",
+        "They"
       ],
       "correct_index": 2,
       "explanation": "A 'soup' tárgy, ezért 'it'."
@@ -67,7 +69,8 @@
       "options": [
         "He",
         "She",
-        "It"
+        "It",
+        "Her"
       ],
       "correct_index": 1,
       "explanation": "Nő családtag, ezért 'she'."
@@ -77,7 +80,8 @@
       "options": [
         "He",
         "She",
-        "It"
+        "It",
+        "Him"
       ],
       "correct_index": 0,
       "explanation": "Férfi név (Tom), ezért 'he'."
@@ -87,7 +91,8 @@
       "options": [
         "He",
         "She",
-        "It"
+        "It",
+        "They"
       ],
       "correct_index": 2,
       "explanation": "Tárgy (table), ezért 'it'."
@@ -97,7 +102,8 @@
       "options": [
         "He",
         "She",
-        "It"
+        "It",
+        "Her"
       ],
       "correct_index": 1,
       "explanation": "Női név (Maria), ezért 'she'."
@@ -107,7 +113,8 @@
       "options": [
         "He",
         "She",
-        "It"
+        "It",
+        "They"
       ],
       "correct_index": 2,
       "explanation": "A 'radio' tárgy, ezért 'it'."
@@ -117,7 +124,8 @@
       "options": [
         "He",
         "She",
-        "It"
+        "It",
+        "Him"
       ],
       "correct_index": 0,
       "explanation": "Férfi (Mr.), ezért 'he'."
@@ -127,7 +135,8 @@
       "options": [
         "He",
         "She",
-        "It"
+        "It",
+        "Him"
       ],
       "correct_index": 0,
       "explanation": "Férfi név (Peter), ezért 'he'."
@@ -137,7 +146,8 @@
       "options": [
         "He",
         "She",
-        "It"
+        "It",
+        "They"
       ],
       "correct_index": 2,
       "explanation": "Tárgy (book), ezért 'it'."
@@ -147,7 +157,8 @@
       "options": [
         "He",
         "She",
-        "It"
+        "It",
+        "Her"
       ],
       "correct_index": 1,
       "explanation": "Nő családtag (mother), ezért 'she'."
@@ -157,7 +168,8 @@
       "options": [
         "He",
         "She",
-        "It"
+        "It",
+        "They"
       ],
       "correct_index": 2,
       "explanation": "Tárgy (car), ezért 'it'."
@@ -167,7 +179,8 @@
       "options": [
         "He",
         "She",
-        "It"
+        "It",
+        "Her"
       ],
       "correct_index": 1,
       "explanation": "Női név (Anna), ezért 'she'."
@@ -177,7 +190,8 @@
       "options": [
         "He",
         "She",
-        "It"
+        "It",
+        "Him"
       ],
       "correct_index": 0,
       "explanation": "Férfi név (Paul), ezért 'he'."
@@ -187,7 +201,8 @@
       "options": [
         "He",
         "She",
-        "It"
+        "It",
+        "They"
       ],
       "correct_index": 2,
       "explanation": "Tárgy (phone), ezért 'it'."
@@ -197,7 +212,8 @@
       "options": [
         "He",
         "She",
-        "It"
+        "It",
+        "Him"
       ],
       "correct_index": 0,
       "explanation": "Férfi családtag (father), ezért 'he'."
@@ -207,7 +223,8 @@
       "options": [
         "He",
         "She",
-        "It"
+        "It",
+        "They"
       ],
       "correct_index": 2,
       "explanation": "Tárgy (window), ezért 'it'."
@@ -217,7 +234,8 @@
       "options": [
         "He",
         "She",
-        "It"
+        "It",
+        "Her"
       ],
       "correct_index": 1,
       "explanation": "Női név (Lucy), ezért 'she'."
@@ -227,7 +245,8 @@
       "options": [
         "He",
         "She",
-        "It"
+        "It",
+        "Him"
       ],
       "correct_index": 0,
       "explanation": "Férfi név (John), ezért 'he'."
@@ -237,7 +256,8 @@
       "options": [
         "He",
         "She",
-        "It"
+        "It",
+        "They"
       ],
       "correct_index": 2,
       "explanation": "Tárgy (tree), ezért 'it'."
@@ -247,7 +267,8 @@
       "options": [
         "he",
         "him",
-        "it"
+        "his",
+        "she"
       ],
       "correct_index": 1,
       "explanation": "Tárgyeset: 'he' → 'him'."
@@ -257,7 +278,8 @@
       "options": [
         "he",
         "him",
-        "her"
+        "her",
+        "she"
       ],
       "correct_index": 1,
       "explanation": "Tárgyeset: 'he' → 'him'."
@@ -267,7 +289,8 @@
       "options": [
         "she",
         "her",
-        "it"
+        "it",
+        "he"
       ],
       "correct_index": 1,
       "explanation": "Tárgyeset: 'she' → 'her'."
@@ -277,7 +300,8 @@
       "options": [
         "he",
         "him",
-        "it"
+        "it",
+        "she"
       ],
       "correct_index": 1,
       "explanation": "Tárgyeset: 'he' → 'him'."
@@ -287,7 +311,8 @@
       "options": [
         "he",
         "she",
-        "it"
+        "it",
+        "they"
       ],
       "correct_index": 2,
       "explanation": "Tárgyeset, tárgy: 'it'."
@@ -297,7 +322,8 @@
       "options": [
         "she",
         "her",
-        "it"
+        "it",
+        "he"
       ],
       "correct_index": 1,
       "explanation": "Tárgyeset: 'she' → 'her'."
@@ -307,7 +333,8 @@
       "options": [
         "he",
         "him",
-        "she"
+        "she",
+        "they"
       ],
       "correct_index": 1,
       "explanation": "Tárgyeset: 'he' → 'him'."
@@ -317,7 +344,8 @@
       "options": [
         "he",
         "she",
-        "it"
+        "it",
+        "they"
       ],
       "correct_index": 2,
       "explanation": "Tárgyeset, tárgy: 'it'."
@@ -327,7 +355,8 @@
       "options": [
         "she",
         "her",
-        "he"
+        "he",
+        "they"
       ],
       "correct_index": 1,
       "explanation": "Tárgyeset: 'she' → 'her'."
@@ -337,7 +366,8 @@
       "options": [
         "he",
         "him",
-        "it"
+        "it",
+        "she"
       ],
       "correct_index": 1,
       "explanation": "Tárgyeset: 'he' → 'him'."
@@ -347,7 +377,8 @@
       "options": [
         "He",
         "She",
-        "It"
+        "It",
+        "Him"
       ],
       "correct_index": 0,
       "explanation": "Férfi (brother), ezért 'he'."
@@ -357,7 +388,8 @@
       "options": [
         "He",
         "She",
-        "It"
+        "It",
+        "They"
       ],
       "correct_index": 2,
       "explanation": "Tárgy (bicycle), ezért 'it'."
@@ -367,7 +399,8 @@
       "options": [
         "He",
         "She",
-        "It"
+        "It",
+        "Her"
       ],
       "correct_index": 1,
       "explanation": "Női név (Sarah), ezért 'she'."
@@ -377,7 +410,8 @@
       "options": [
         "He",
         "She",
-        "It"
+        "It",
+        "Him"
       ],
       "correct_index": 0,
       "explanation": "Férfi név (Tom), ezért 'he'."
@@ -387,7 +421,8 @@
       "options": [
         "He",
         "She",
-        "It"
+        "It",
+        "They"
       ],
       "correct_index": 2,
       "explanation": "Tárgy (door), ezért 'it'."
@@ -397,7 +432,8 @@
       "options": [
         "He",
         "She",
-        "It"
+        "It",
+        "Her"
       ],
       "correct_index": 1,
       "explanation": "Nő családtag (aunt), ezért 'she'."
@@ -407,7 +443,8 @@
       "options": [
         "He",
         "She",
-        "It"
+        "It",
+        "Him"
       ],
       "correct_index": 0,
       "explanation": "Férfi név (Michael), ezért 'he'."
@@ -417,7 +454,8 @@
       "options": [
         "He",
         "She",
-        "It"
+        "It",
+        "They"
       ],
       "correct_index": 2,
       "explanation": "Tárgy (apple), ezért 'it'."
@@ -427,7 +465,8 @@
       "options": [
         "he",
         "his",
-        "him"
+        "him",
+        "she"
       ],
       "correct_index": 2,
       "explanation": "Elöljáró ('to') után tárgyesetű névmás áll: 'him'."
@@ -437,7 +476,8 @@
       "options": [
         "she",
         "her",
-        "he"
+        "he",
+        "they"
       ],
       "correct_index": 1,
       "explanation": "Tárgyeset: 'she' → 'her'."
@@ -447,7 +487,8 @@
       "options": [
         "he",
         "she",
-        "it"
+        "it",
+        "they"
       ],
       "correct_index": 2,
       "explanation": "Tárgyeset, tárgy: 'it'."
@@ -457,7 +498,8 @@
       "options": [
         "he",
         "him",
-        "she"
+        "she",
+        "they"
       ],
       "correct_index": 1,
       "explanation": "Tárgyeset: 'he' → 'him'."
@@ -467,7 +509,8 @@
       "options": [
         "she",
         "her",
-        "he"
+        "he",
+        "they"
       ],
       "correct_index": 1,
       "explanation": "Tárgyeset: 'she' → 'her'."
@@ -477,7 +520,8 @@
       "options": [
         "he",
         "she",
-        "it"
+        "it",
+        "they"
       ],
       "correct_index": 2,
       "explanation": "Tárgyeset, tárgy: 'it'."
@@ -487,7 +531,8 @@
       "options": [
         "he",
         "him",
-        "it"
+        "it",
+        "she"
       ],
       "correct_index": 1,
       "explanation": "Tárgyeset: 'he' → 'him'."
@@ -497,7 +542,8 @@
       "options": [
         "he",
         "him",
-        "she"
+        "she",
+        "they"
       ],
       "correct_index": 1,
       "explanation": "Tárgyeset: 'he' → 'him'."
@@ -507,7 +553,8 @@
       "options": [
         "he",
         "she",
-        "it"
+        "it",
+        "they"
       ],
       "correct_index": 2,
       "explanation": "Tárgyeset, tárgy: 'it'."
@@ -517,7 +564,8 @@
       "options": [
         "she",
         "her",
-        "he"
+        "he",
+        "they"
       ],
       "correct_index": 1,
       "explanation": "Tárgyeset: 'she' → 'her'."
@@ -527,7 +575,8 @@
       "options": [
         "she",
         "he",
-        "my"
+        "my",
+        "me"
       ],
       "correct_index": 2,
       "explanation": "Személyes birtokos névmás szükséges."
@@ -537,7 +586,8 @@
       "options": [
         "me",
         "I",
-        "my"
+        "my",
+        "mine"
       ],
       "correct_index": 1,
       "explanation": "A mondat alanya, ezért alanyesetű névmás kell: 'I'."

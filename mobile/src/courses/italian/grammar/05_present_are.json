@@ -57,7 +57,8 @@
       "options": [
         "parli",
         "parla",
-        "parlo"
+        "parlo",
+        "parlano"
       ],
       "correct_index": 2,
       "explanation": "Io takes -o: parlo."
@@ -67,7 +68,8 @@
       "options": [
         "canti",
         "canta",
-        "canto"
+        "canto",
+        "cantate"
       ],
       "correct_index": 0,
       "explanation": "Tu takes -i: canti."
@@ -77,7 +79,8 @@
       "options": [
         "lavora",
         "lavori",
-        "lavoro"
+        "lavoro",
+        "lavorano"
       ],
       "correct_index": 0,
       "explanation": "Lei takes -a: lavora."
@@ -87,7 +90,8 @@
       "options": [
         "abitano",
         "abitiamo",
-        "abitate"
+        "abitate",
+        "abito"
       ],
       "correct_index": 1,
       "explanation": "Noi takes -iamo: abitiamo."
@@ -97,7 +101,8 @@
       "options": [
         "guardiamo",
         "guardano",
-        "guardate"
+        "guardate",
+        "guarda"
       ],
       "correct_index": 2,
       "explanation": "Voi takes -ate: guardate."
@@ -107,7 +112,8 @@
       "options": [
         "ascoltate",
         "ascolta",
-        "ascoltano"
+        "ascoltano",
+        "ascolto"
       ],
       "correct_index": 2,
       "explanation": "Loro takes -ano: ascoltano."
@@ -117,7 +123,8 @@
       "options": [
         "gioca",
         "giochi",
-        "gioci"
+        "gioci",
+        "gioco"
       ],
       "correct_index": 1,
       "explanation": "The h keeps the hard sound: giochi."
@@ -127,7 +134,8 @@
       "options": [
         "pagi",
         "paghi",
-        "paga"
+        "paga",
+        "pago"
       ],
       "correct_index": 1,
       "explanation": "The h keeps the hard sound: paghi."
@@ -137,7 +145,8 @@
       "options": [
         "mangii",
         "mangi",
-        "mangia"
+        "mangia",
+        "mangio"
       ],
       "correct_index": 1,
       "explanation": "There is only one i: mangi."
@@ -147,7 +156,8 @@
       "options": [
         "aspetti",
         "aspetta",
-        "aspetto"
+        "aspetto",
+        "aspettate"
       ],
       "correct_index": 2,
       "explanation": "Io takes -o: aspetto."
@@ -157,7 +167,8 @@
       "options": [
         "viaggiamo",
         "viaggia",
-        "viaggiano"
+        "viaggiano",
+        "viaggi"
       ],
       "correct_index": 2,
       "explanation": "Loro takes -ano: viaggiano."
@@ -167,7 +178,8 @@
       "options": [
         "prepara",
         "prepari",
-        "preparano"
+        "preparano",
+        "preparo"
       ],
       "correct_index": 0,
       "explanation": "\"My mother\" is \"she\": prepara."
@@ -177,7 +189,8 @@
       "options": [
         "torni",
         "torna",
-        "tornate"
+        "tornate",
+        "torno"
       ],
       "correct_index": 0,
       "explanation": "Tu takes -i: torni."
@@ -187,7 +200,8 @@
       "options": [
         "mangiamo",
         "mangiate",
-        "mangiano"
+        "mangiano",
+        "mangio"
       ],
       "correct_index": 0,
       "explanation": "Noi takes -iamo, with one i: mangiamo."
@@ -197,7 +211,8 @@
       "options": [
         "parli",
         "parla",
-        "parlate"
+        "parlate",
+        "parlano"
       ],
       "correct_index": 1,
       "explanation": "The polite \"Lei\" takes the form of \"she\": parla."
@@ -207,7 +222,8 @@
       "options": [
         "studiate",
         "studiano",
-        "studiamo"
+        "studiamo",
+        "studio"
       ],
       "correct_index": 2,
       "explanation": "\"Paolo and I\" is \"we\": studiamo."
@@ -217,7 +233,8 @@
       "options": [
         "chiamano",
         "chiama",
-        "chiamo"
+        "chiamo",
+        "chiami"
       ],
       "correct_index": 1,
       "explanation": "Lui takes -a: chiama."
@@ -227,7 +244,8 @@
       "options": [
         "comprate",
         "comprano",
-        "compriamo"
+        "compriamo",
+        "compri"
       ],
       "correct_index": 0,
       "explanation": "Voi takes -ate: comprate."
@@ -237,7 +255,8 @@
       "options": [
         "cominciano",
         "cominci",
-        "comincia"
+        "comincia",
+        "comincio"
       ],
       "correct_index": 2,
       "explanation": "One lesson: comincia."
@@ -247,7 +266,8 @@
       "options": [
         "cerchi",
         "cerca",
-        "cerci"
+        "cerci",
+        "cercate"
       ],
       "correct_index": 0,
       "explanation": "The h keeps the hard sound: cerchi."
@@ -257,7 +277,8 @@
       "options": [
         "cercate",
         "cerchiamo",
-        "cerciamo"
+        "cerciamo",
+        "cercano"
       ],
       "correct_index": 1,
       "explanation": "The h is also needed before -iamo: cerchiamo."

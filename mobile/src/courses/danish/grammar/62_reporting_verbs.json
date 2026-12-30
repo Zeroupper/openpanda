@@ -49,7 +49,8 @@
       "options": [
         "for",
         "om",
-        "til"
+        "til",
+        "af"
       ],
       "correct_index": 0,
       "explanation": "It is \"beskylde nogen for\"."
@@ -59,7 +60,8 @@
       "options": [
         "til",
         "mod",
-        "på"
+        "på",
+        "af"
       ],
       "correct_index": 1,
       "explanation": "It is \"advare mod\"."
@@ -69,7 +71,8 @@
       "options": [
         "for",
         "mod",
-        "til"
+        "til",
+        "om"
       ],
       "correct_index": 2,
       "explanation": "It is \"opfordre til\"."
@@ -79,7 +82,8 @@
       "options": [
         "på",
         "til",
-        "om"
+        "om",
+        "for"
       ],
       "correct_index": 0,
       "explanation": "It is \"insistere på\"."
@@ -89,7 +93,8 @@
       "options": [
         "om",
         "for",
-        "på"
+        "på",
+        "med"
       ],
       "correct_index": 1,
       "explanation": "It is \"undskylde for\"."
@@ -99,7 +104,8 @@
       "options": [
         "om",
         "til",
-        "for"
+        "for",
+        "med"
       ],
       "correct_index": 2,
       "explanation": "It is \"takke for\"."
@@ -109,7 +115,8 @@
       "options": [
         "have",
         "har",
-        "havde"
+        "havde",
+        "haft"
       ],
       "correct_index": 0,
       "explanation": "After \"at\" comes the plain verb \"have\"."
@@ -119,7 +126,8 @@
       "options": [
         "have været",
         "være",
-        "er"
+        "er",
+        "været"
       ],
       "correct_index": 1,
       "explanation": "\"Gå\" in the sense of leaving goes with \"være\"."
@@ -129,7 +137,8 @@
       "options": [
         "til",
         "på",
-        "om"
+        "om",
+        "for"
       ],
       "correct_index": 2,
       "explanation": "It is \"et løfte om\"."
@@ -139,7 +148,8 @@
       "options": [
         "om",
         "for",
-        "til"
+        "til",
+        "på"
       ],
       "correct_index": 0,
       "explanation": "It is \"en påstand om, at\"."
@@ -149,7 +159,8 @@
       "options": [
         "på",
         "mod",
-        "til"
+        "til",
+        "af"
       ],
       "correct_index": 1,
       "explanation": "It is \"en advarsel mod\"."
@@ -159,7 +170,8 @@
       "options": [
         "havde ikke",
         "ikke var",
-        "ikke havde"
+        "ikke havde",
+        "var ikke"
       ],
       "correct_index": 2,
       "explanation": "\"Ikke\" comes before the verb, and \"ringe\" goes with \"har\"."
@@ -169,7 +181,8 @@
       "options": [
         "med",
         "for",
-        "på"
+        "på",
+        "af"
       ],
       "correct_index": 0,
       "explanation": "It is \"true med\"."
@@ -179,7 +192,8 @@
       "options": [
         "for",
         "til",
-        "om"
+        "om",
+        "på"
       ],
       "correct_index": 1,
       "explanation": "It is \"overtale til\"."
@@ -189,7 +203,8 @@
       "options": [
         "til",
         "om",
-        "af"
+        "af",
+        "på"
       ],
       "correct_index": 2,
       "explanation": "It is \"prale af\"."
@@ -199,7 +214,8 @@
       "options": [
         "om",
         "til",
-        "på"
+        "på",
+        "af"
       ],
       "correct_index": 0,
       "explanation": "It is \"minde om\"."
@@ -209,7 +225,8 @@
       "options": [
         "for",
         "med",
-        "til"
+        "til",
+        "på"
       ],
       "correct_index": 1,
       "explanation": "It is \"lykønske med\"."
@@ -219,7 +236,8 @@
       "options": [
         "om",
         "hvis",
-        "at"
+        "at",
+        "som"
       ],
       "correct_index": 2,
       "explanation": "\"Benægte\" takes \"at\"."
@@ -229,7 +247,8 @@
       "options": [
         "om",
         "hvis",
-        "der"
+        "der",
+        "som"
       ],
       "correct_index": 0,
       "explanation": "\"Whether\" is \"om\"."
@@ -239,7 +258,8 @@
       "options": [
         "vi mødtes at",
         "at vi mødtes",
-        "om vi mødtes"
+        "om vi mødtes",
+        "vi at mødtes"
       ],
       "correct_index": 1,
       "explanation": "\"Foreslå\" takes \"at\" and then the subject."
@@ -249,7 +269,8 @@
       "options": [
         "Han nægter at har løjet",
         "Han nægter for at lyve",
-        "Han nægter at have løjet"
+        "Han nægter at have løjet",
+        "Han nægter at være løjet"
       ],
       "correct_index": 2,
       "explanation": "\"At have\" plus the verb."
@@ -259,7 +280,8 @@
       "options": [
         "Hun advarede mig mod at gå",
         "Hun advarede mig til ikke at gå",
-        "Hun advarede mig om at gå"
+        "Hun advarede mig om at gå",
+        "Hun advarede mig på at gå"
       ],
       "correct_index": 0,
       "explanation": "\"Advare mod\" already has the \"not\" in it."
@@ -269,7 +291,8 @@
       "options": [
         "De opfordrede os for at vente",
         "De opfordrede os til at vente",
-        "De opfordrede os med at vente"
+        "De opfordrede os med at vente",
+        "De opfordrede os på at vente"
       ],
       "correct_index": 1,
       "explanation": "It is \"opfordre til\"."
@@ -279,7 +302,8 @@
       "options": [
         "Jeg blev beskyldt om at snyde",
         "Jeg har beskyldt for at snyde",
-        "Jeg blev beskyldt for at snyde"
+        "Jeg blev beskyldt for at snyde",
+        "Jeg blev beskyldt med at snyde"
       ],
       "correct_index": 2,
       "explanation": "The passive with \"blev\", and \"beskylde for\"."

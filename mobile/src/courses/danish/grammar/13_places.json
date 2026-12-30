@@ -71,7 +71,8 @@
       "options": [
         "Den",
         "Der",
-        "Det"
+        "Det",
+        "De"
       ],
       "correct_index": 1,
       "explanation": "\"There is\" is \"der er\"."
@@ -81,7 +82,8 @@
       "options": [
         "De er to katte",
         "Der er to katte",
-        "Det er to katte"
+        "Det er to katte",
+        "Der har to katte"
       ],
       "correct_index": 1,
       "explanation": "\"There are\" is \"der er\" as well."
@@ -91,7 +93,8 @@
       "options": [
         "på",
         "i",
-        "hos"
+        "hos",
+        "om"
       ],
       "correct_index": 0,
       "explanation": "On top of the table: på."
@@ -101,7 +104,8 @@
       "options": [
         "på",
         "i",
-        "hos"
+        "hos",
+        "ad"
       ],
       "correct_index": 1,
       "explanation": "Inside the fridge: i."
@@ -111,7 +115,8 @@
       "options": [
         "i",
         "hos",
-        "på"
+        "på",
+        "til"
       ],
       "correct_index": 0,
       "explanation": "Countries take \"i\"."
@@ -121,7 +126,8 @@
       "options": [
         "i",
         "hos",
-        "på"
+        "på",
+        "til"
       ],
       "correct_index": 2,
       "explanation": "Smaller islands take \"på\"."
@@ -131,7 +137,8 @@
       "options": [
         "hos",
         "på",
-        "ved"
+        "ved",
+        "til"
       ],
       "correct_index": 1,
       "explanation": "\"At work\" is \"på arbejde\"."
@@ -141,7 +148,8 @@
       "options": [
         "i",
         "på",
-        "hos"
+        "hos",
+        "ved"
       ],
       "correct_index": 0,
       "explanation": "\"At school\" is \"i skole\"."
@@ -151,7 +159,8 @@
       "options": [
         "på",
         "i",
-        "hos"
+        "hos",
+        "om"
       ],
       "correct_index": 2,
       "explanation": "At a person's place: hos."
@@ -161,7 +170,8 @@
       "options": [
         "hos",
         "på",
-        "i"
+        "i",
+        "til"
       ],
       "correct_index": 1,
       "explanation": "\"In hospital\" is \"på hospitalet\"."
@@ -171,7 +181,8 @@
       "options": [
         "på",
         "hos",
-        "i"
+        "i",
+        "om"
       ],
       "correct_index": 2,
       "explanation": "\"To the cinema\" is \"i biografen\"."
@@ -181,7 +192,8 @@
       "options": [
         "er",
         "har",
-        "ar"
+        "ar",
+        "bliver"
       ],
       "correct_index": 0,
       "explanation": "\"There are\" is \"der er\"."
@@ -191,7 +203,8 @@
       "options": [
         "på",
         "hos",
-        "til"
+        "til",
+        "om"
       ],
       "correct_index": 0,
       "explanation": "On the sofa: på."
@@ -201,7 +214,8 @@
       "options": [
         "på",
         "i",
-        "hos"
+        "om",
+        "til"
       ],
       "correct_index": 1,
       "explanation": "A bank takes \"i\"."
@@ -211,7 +225,8 @@
       "options": [
         "på",
         "i",
-        "hos"
+        "hos",
+        "til"
       ],
       "correct_index": 2,
       "explanation": "At a person's place: hos."
@@ -221,7 +236,8 @@
       "options": [
         "den",
         "det",
-        "der"
+        "der",
+        "de"
       ],
       "correct_index": 2,
       "explanation": "The question \"is there\" is \"er der\"."
@@ -231,7 +247,8 @@
       "options": [
         "på",
         "til",
-        "i"
+        "i",
+        "hos"
       ],
       "correct_index": 0,
       "explanation": "On a surface is \"på\"."
@@ -241,7 +258,8 @@
       "options": [
         "er",
         "bliver",
-        "har"
+        "har",
+        "gør"
       ],
       "correct_index": 0,
       "explanation": "There is: \"der er\". \"Har\" is to have."
@@ -251,7 +269,8 @@
       "options": [
         "i",
         "på",
-        "hos"
+        "hos",
+        "om"
       ],
       "correct_index": 1,
       "explanation": "It is \"på universitetet\"."
@@ -261,7 +280,8 @@
       "options": [
         "hos",
         "på",
-        "i"
+        "i",
+        "til"
       ],
       "correct_index": 2,
       "explanation": "Towns take \"i\"."

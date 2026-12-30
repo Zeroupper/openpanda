@@ -93,7 +93,8 @@
       "options": [
         "vor",
         "für",
-        "seit"
+        "seit",
+        "ab"
       ],
       "correct_index": 0,
       "explanation": "\"Ago\" is \"vor\", and it comes first."
@@ -103,7 +104,8 @@
       "options": [
         "für",
         "seit",
-        "vor"
+        "vor",
+        "ab"
       ],
       "correct_index": 1,
       "explanation": "It is still going on: \"seit\"."
@@ -113,7 +115,8 @@
       "options": [
         "einem",
         "eine",
-        "einer"
+        "einer",
+        "einen"
       ],
       "correct_index": 2,
       "explanation": "\"In\" takes the dative. Die Woche: in einer Woche."
@@ -123,7 +126,8 @@
       "options": [
         "einen",
         "einem",
-        "ein"
+        "ein",
+        "einer"
       ],
       "correct_index": 1,
       "explanation": "\"Vor\" takes the dative. Der Monat: vor einem Monat."
@@ -133,7 +137,8 @@
       "options": [
         "bis",
         "zu",
-        "nach"
+        "nach",
+        "seit"
       ],
       "correct_index": 0,
       "explanation": "\"From ... to\" is \"von ... bis\"."
@@ -143,7 +148,8 @@
       "options": [
         "Bis",
         "Seit",
-        "Ab"
+        "Ab",
+        "Vor"
       ],
       "correct_index": 2,
       "explanation": "\"From ... on\" is \"ab\"."
@@ -153,7 +159,8 @@
       "options": [
         "seit",
         "in",
-        "vor"
+        "vor",
+        "ab"
       ],
       "correct_index": 0,
       "explanation": "You are still waiting: \"seit\"."
@@ -163,7 +170,8 @@
       "options": [
         "Jeder",
         "Jeden",
-        "Jedem"
+        "Jedem",
+        "Jedes"
       ],
       "correct_index": 1,
       "explanation": "A time without a small word takes the accusative. Der Tag: jeden Tag."
@@ -173,7 +181,8 @@
       "options": [
         "Nächster",
         "Nächsten",
-        "Nächste"
+        "Nächste",
+        "Nächstes"
       ],
       "correct_index": 2,
       "explanation": "Die Woche: nächste Woche."
@@ -183,7 +192,8 @@
       "options": [
         "Letztem",
         "Letzter",
-        "Letzten"
+        "Letzten",
+        "Letztes"
       ],
       "correct_index": 2,
       "explanation": "A time without a small word takes the accusative. Der Freitag: letzten Freitag."
@@ -193,7 +203,8 @@
       "options": [
         "acht",
         "neun",
-        "sieben"
+        "sieben",
+        "sechs"
       ],
       "correct_index": 0,
       "explanation": "\"Halb\" looks forward: halfway to eight."
@@ -203,7 +214,8 @@
       "options": [
         "über",
         "nach",
-        "vor"
+        "vor",
+        "bis"
       ],
       "correct_index": 1,
       "explanation": "Quarter past is \"Viertel nach\"."
@@ -213,7 +225,8 @@
       "options": [
         "bis",
         "nach",
-        "vor"
+        "vor",
+        "über"
       ],
       "correct_index": 2,
       "explanation": "Quarter to is \"Viertel vor\"."
@@ -223,7 +236,8 @@
       "options": [
         "lernte",
         "lerne",
-        "habe gelernt"
+        "habe gelernt",
+        "lernen"
       ],
       "correct_index": 1,
       "explanation": "With \"seit\" the verb is in the present."
@@ -233,7 +247,8 @@
       "options": [
         "vor",
         "bis",
-        "seit"
+        "seit",
+        "ab"
       ],
       "correct_index": 1,
       "explanation": "\"Until\" is \"bis\"."
@@ -243,7 +258,8 @@
       "options": [
         "Minute",
         "Minutes",
-        "Minuten"
+        "Minuten",
+        "Minuter"
       ],
       "correct_index": 2,
       "explanation": "Several minutes: zehn Minuten."
@@ -253,7 +269,8 @@
       "options": [
         "Tage",
         "Tag",
-        "Tagen"
+        "Tagen",
+        "Tages"
       ],
       "correct_index": 2,
       "explanation": "In the dative plural the noun gets -n: vor drei Tagen."
@@ -263,7 +280,8 @@
       "options": [
         "Nach",
         "Vor",
-        "Seit"
+        "Seit",
+        "Bis"
       ],
       "correct_index": 1,
       "explanation": "\"Before\" with a noun is \"vor\"."
@@ -273,7 +291,8 @@
       "options": [
         "Nach",
         "Vor",
-        "Bis"
+        "Bis",
+        "Seit"
       ],
       "correct_index": 0,
       "explanation": "\"After\" with a noun is \"nach\"."
@@ -283,7 +302,8 @@
       "options": [
         "wer",
         "wo",
-        "wann"
+        "wann",
+        "was"
       ],
       "correct_index": 2,
       "explanation": "\"Since when, how long\" is \"seit wann\"."
@@ -293,7 +313,8 @@
       "options": [
         "Seit",
         "Vor",
-        "Während"
+        "Während",
+        "Bis"
       ],
       "correct_index": 2,
       "explanation": "\"During\" is \"während\"."

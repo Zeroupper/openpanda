@@ -57,7 +57,8 @@
       "options": [
         "noget",
         "nogen",
-        "nogle"
+        "nogle",
+        "alle"
       ],
       "correct_index": 2,
       "explanation": "A few of them, in a plain statement, is \"nogle\"."
@@ -67,7 +68,8 @@
       "options": [
         "noget",
         "nogle",
-        "nogen"
+        "nogen",
+        "hver"
       ],
       "correct_index": 2,
       "explanation": "Anybody is \"nogen\"."
@@ -77,7 +79,8 @@
       "options": [
         "nogle",
         "nogen",
-        "noget"
+        "noget",
+        "hver"
       ],
       "correct_index": 2,
       "explanation": "Something is \"noget\"."
@@ -87,7 +90,8 @@
       "options": [
         "noget",
         "nogle",
-        "nogen"
+        "nogen",
+        "hver"
       ],
       "correct_index": 2,
       "explanation": "Any after \"ikke\" is \"nogen\", and \"penge\" is plural."
@@ -96,8 +100,9 @@
       "prompt": "Har du ___ søskende? (any)",
       "options": [
         "noget",
-        "nogle",
-        "nogen"
+        "meget",
+        "nogen",
+        "hver"
       ],
       "correct_index": 2,
       "explanation": "Any in a question is \"nogen\"."
@@ -107,7 +112,8 @@
       "options": [
         "Noget",
         "Nogen",
-        "Nogle"
+        "Nogle",
+        "Hver"
       ],
       "correct_index": 2,
       "explanation": "Some of them, in a statement, is \"nogle\"."
@@ -117,7 +123,8 @@
       "options": [
         "noget",
         "hvert",
-        "nogle"
+        "nogle",
+        "alle"
       ],
       "correct_index": 0,
       "explanation": "You can't count water, so \"noget\"."
@@ -127,7 +134,8 @@
       "options": [
         "Alle",
         "Alt",
-        "Al"
+        "Al",
+        "Hver"
       ],
       "correct_index": 0,
       "explanation": "Several take \"alle\"."
@@ -137,7 +145,8 @@
       "options": [
         "Alt",
         "Alle",
-        "Al"
+        "Al",
+        "Hver"
       ],
       "correct_index": 2,
       "explanation": "\"Mad\" is an en-word that you can't count: \"al\"."
@@ -147,7 +156,8 @@
       "options": [
         "Alt",
         "Alle",
-        "Al"
+        "Al",
+        "Hver"
       ],
       "correct_index": 0,
       "explanation": "\"Vand\" is an et-word that you can't count: \"alt\"."
@@ -157,7 +167,8 @@
       "options": [
         "Alle",
         "Hver",
-        "Hvert"
+        "Hvert",
+        "Alt"
       ],
       "correct_index": 2,
       "explanation": "\"Barn\" is an et-word: \"hvert\". \"Alle\" needs several."
@@ -167,7 +178,8 @@
       "options": [
         "Alle",
         "Hvert",
-        "Hver"
+        "Hver",
+        "Alt"
       ],
       "correct_index": 2,
       "explanation": "\"Dag\" is an en-word: \"hver\"."
@@ -177,7 +189,8 @@
       "options": [
         "hel",
         "hele",
-        "alle"
+        "alle",
+        "alt"
       ],
       "correct_index": 1,
       "explanation": "One whole day is \"hele dagen\"."
@@ -187,7 +200,8 @@
       "options": [
         "Både",
         "Begge",
-        "Hver"
+        "Hver",
+        "Alt"
       ],
       "correct_index": 1,
       "explanation": "Both of two is \"begge\". \"Både\" needs \"og\" after it."
@@ -197,7 +211,8 @@
       "options": [
         "Hvert",
         "Ethvert",
-        "Enhver"
+        "Enhver",
+        "Hver"
       ],
       "correct_index": 2,
       "explanation": "A person is \"enhver\". The other two need an et-word."
@@ -207,7 +222,8 @@
       "options": [
         "ingen ikke",
         "ikke nogle",
-        "ikke nogen"
+        "ikke nogen",
+        "ikke noget"
       ],
       "correct_index": 2,
       "explanation": "Not anybody is \"ikke nogen\". One negation is enough."
@@ -217,7 +233,8 @@
       "options": [
         "nogle",
         "nogen",
-        "noget"
+        "noget",
+        "hver"
       ],
       "correct_index": 2,
       "explanation": "Anything is \"noget\"."
@@ -227,7 +244,8 @@
       "options": [
         "noget",
         "nogle",
-        "hver"
+        "hver",
+        "nogen"
       ],
       "correct_index": 1,
       "explanation": "A few days is \"nogle dage\"."
@@ -237,7 +255,8 @@
       "options": [
         "Al",
         "Alle",
-        "Alt"
+        "Alt",
+        "Hver"
       ],
       "correct_index": 1,
       "explanation": "Several people take \"alle\"."
@@ -247,7 +266,8 @@
       "options": [
         "Alle",
         "Hver",
-        "Hvert"
+        "Hvert",
+        "Alt"
       ],
       "correct_index": 2,
       "explanation": "\"Hus\" is an et-word, and one at a time: \"hvert\"."
@@ -257,7 +277,8 @@
       "options": [
         "noget",
         "nogle",
-        "nogen"
+        "nogen",
+        "hver"
       ],
       "correct_index": 2,
       "explanation": "One person that you don't know is \"nogen\"."

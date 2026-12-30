@@ -77,7 +77,8 @@
       "options": [
         "des",
         "der",
-        "dem"
+        "dem",
+        "den"
       ],
       "correct_index": 0,
       "explanation": "\"Der Film\" gives \"des Films\"."
@@ -87,7 +88,8 @@
       "options": [
         "des",
         "der",
-        "die"
+        "die",
+        "den"
       ],
       "correct_index": 1,
       "explanation": "\"Die Tür\" gives \"der Tür\"."
@@ -97,7 +99,8 @@
       "options": [
         "meinem",
         "meines",
-        "mein"
+        "mein",
+        "meiner"
       ],
       "correct_index": 1,
       "explanation": "\"Der Vater\" gives \"meines Vaters\"."
@@ -107,7 +110,8 @@
       "options": [
         "das",
         "des",
-        "der"
+        "der",
+        "dem"
       ],
       "correct_index": 1,
       "explanation": "\"Das Kind\" gives \"des Kindes\"."
@@ -117,7 +121,8 @@
       "options": [
         "Jahr",
         "Jahres",
-        "Jahren"
+        "Jahren",
+        "Jahre"
       ],
       "correct_index": 1,
       "explanation": "With \"des\" the noun gets -es: des Jahres."
@@ -127,7 +132,8 @@
       "options": [
         "Annas",
         "der Anna",
-        "Anna's"
+        "von Anna",
+        "Anna"
       ],
       "correct_index": 0,
       "explanation": "After a name just -s, without an apostrophe."
@@ -137,7 +143,8 @@
       "options": [
         "der",
         "dem",
-        "des"
+        "des",
+        "den"
       ],
       "correct_index": 2,
       "explanation": "\"Das Wetter\" gives \"wegen des Wetters\"."
@@ -147,7 +154,8 @@
       "options": [
         "die",
         "der",
-        "des"
+        "des",
+        "den"
       ],
       "correct_index": 1,
       "explanation": "\"Die Woche\" gives \"während der Woche\"."
@@ -157,7 +165,8 @@
       "options": [
         "der",
         "des",
-        "den"
+        "den",
+        "dem"
       ],
       "correct_index": 0,
       "explanation": "The plural gives \"der Kinder\"."
@@ -167,7 +176,8 @@
       "options": [
         "der",
         "des",
-        "dem"
+        "dem",
+        "den"
       ],
       "correct_index": 1,
       "explanation": "\"Der Regen\" gives \"trotz des Regens\"."
@@ -177,7 +187,8 @@
       "options": [
         "meines",
         "meine",
-        "meiner"
+        "meiner",
+        "meinem"
       ],
       "correct_index": 2,
       "explanation": "\"Die Schwester\" gives \"meiner Schwester\"."
@@ -187,7 +198,8 @@
       "options": [
         "eines",
         "einer",
-        "einem"
+        "einem",
+        "einen"
       ],
       "correct_index": 0,
       "explanation": "\"Das Auto\" gives \"statt eines Autos\"."
@@ -197,7 +209,8 @@
       "options": [
         "meines",
         "meinen",
-        "meinem"
+        "meinem",
+        "meiner"
       ],
       "correct_index": 2,
       "explanation": "\"Von\" takes the dative: von meinem Bruder."
@@ -207,7 +220,8 @@
       "options": [
         "neuer",
         "neuen",
-        "neues"
+        "neues",
+        "neue"
       ],
       "correct_index": 1,
       "explanation": "After \"des\" the adjective ends in -en."
@@ -217,7 +231,8 @@
       "options": [
         "Hauses",
         "Häuser",
-        "Haus"
+        "Haus",
+        "Häusern"
       ],
       "correct_index": 0,
       "explanation": "With \"des\" the noun gets -es: des Hauses."
@@ -227,7 +242,8 @@
       "options": [
         "Trotz",
         "Wegen",
-        "Innerhalb"
+        "Innerhalb",
+        "Während"
       ],
       "correct_index": 2,
       "explanation": "\"Within\" is \"innerhalb\"."
@@ -237,7 +253,8 @@
       "options": [
         "den",
         "des",
-        "der"
+        "der",
+        "dem"
       ],
       "correct_index": 2,
       "explanation": "The plural gives \"der Leute\"."
@@ -247,7 +264,8 @@
       "options": [
         "jungen",
         "junge",
-        "junger"
+        "junger",
+        "junges"
       ],
       "correct_index": 0,
       "explanation": "After \"der\" in the genitive the adjective ends in -en."
@@ -257,7 +275,8 @@
       "options": [
         "Paul",
         "Des Paul",
-        "Pauls"
+        "Pauls",
+        "Paulen"
       ],
       "correct_index": 2,
       "explanation": "After a name just -s, without an apostrophe."
@@ -267,7 +286,8 @@
       "options": [
         "unseres",
         "unserem",
-        "unser"
+        "unser",
+        "unserer"
       ],
       "correct_index": 0,
       "explanation": "\"Das Haus\" gives \"unseres Hauses\"."
@@ -277,7 +297,8 @@
       "options": [
         "Wegen",
         "Während",
-        "Statt"
+        "Statt",
+        "Innerhalb"
       ],
       "correct_index": 1,
       "explanation": "\"During\" is \"während\"."

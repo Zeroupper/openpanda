@@ -57,7 +57,8 @@
       "options": [
         "Jeg",
         "Mig",
-        "I"
+        "I",
+        "Min"
       ],
       "correct_index": 0,
       "explanation": "The English \"I\" is \"jeg\"; \"mig\" is \"me\". The Danish word \"I\" means \"you\" to several people."
@@ -67,7 +68,8 @@
       "options": [
         "I",
         "jer",
-        "du"
+        "du",
+        "dig"
       ],
       "correct_index": 0,
       "explanation": "\"Børn\" (children) are several people, so \"you\" is \"I\". It looks like the English \"I\", but it means \"you all\". \"Du\" is for one person, and \"jer\" is \"you\" as the object: \"Jeg ser jer\" (I see you)."
@@ -77,7 +79,8 @@
       "options": [
         "dig",
         "I",
-        "du"
+        "du",
+        "din"
       ],
       "correct_index": 2,
       "explanation": "\"You\" to one person is \"du\"; to several people it is \"I\". \"Dig\" is \"you\" as the object: \"Jeg ser dig\" (I see you)."
@@ -87,7 +90,8 @@
       "options": [
         "Vi",
         "De",
-        "Dem"
+        "Dem",
+        "Deres"
       ],
       "correct_index": 1,
       "explanation": "\"They\" is \"de\"; \"dem\" is \"them\", and \"vi\" is \"we\"."
@@ -97,7 +101,8 @@
       "options": [
         "Hende",
         "Hun",
-        "Han"
+        "Han",
+        "Hendes"
       ],
       "correct_index": 1,
       "explanation": "\"She\" is \"hun\"; \"hende\" is \"her\"."
@@ -107,7 +112,8 @@
       "options": [
         "Ham",
         "Han",
-        "Hun"
+        "Hun",
+        "Hans"
       ],
       "correct_index": 1,
       "explanation": "\"He\" is \"han\"; \"ham\" is \"him\"."
@@ -117,7 +123,8 @@
       "options": [
         "være",
         "ar",
-        "er"
+        "er",
+        "har"
       ],
       "correct_index": 2,
       "explanation": "The present of \"to be\" is \"er\" for every person."
@@ -127,7 +134,8 @@
       "options": [
         "være",
         "er",
-        "har"
+        "har",
+        "ar"
       ],
       "correct_index": 1,
       "explanation": "\"Is\" is \"er\"."
@@ -137,7 +145,8 @@
       "options": [
         "Han",
         "Det",
-        "Den"
+        "Den",
+        "De"
       ],
       "correct_index": 2,
       "explanation": "\"En bog\" is an en-word, so \"it\" is \"den\"."
@@ -147,7 +156,8 @@
       "options": [
         "Den",
         "De",
-        "Det"
+        "Det",
+        "Han"
       ],
       "correct_index": 2,
       "explanation": "\"Et brev\" is an et-word, so \"it\" is \"det\"."
@@ -157,7 +167,8 @@
       "options": [
         "Den",
         "Der",
-        "Det"
+        "Det",
+        "De"
       ],
       "correct_index": 2,
       "explanation": "For the weather it is always \"det\"."
@@ -167,7 +178,8 @@
       "options": [
         "De",
         "Den",
-        "Det"
+        "Det",
+        "Han"
       ],
       "correct_index": 2,
       "explanation": "For the weather it is always \"det\"."
@@ -177,7 +189,8 @@
       "options": [
         "De",
         "Vi",
-        "I"
+        "I",
+        "Os"
       ],
       "correct_index": 1,
       "explanation": "Lars and I together are \"vi\"."
@@ -187,7 +200,8 @@
       "options": [
         "Den",
         "De",
-        "Det"
+        "Det",
+        "Han"
       ],
       "correct_index": 0,
       "explanation": "\"En bil\" is an en-word, so \"it\" is \"den\"."
@@ -197,7 +211,8 @@
       "options": [
         "De",
         "Den",
-        "Det"
+        "Det",
+        "Dem"
       ],
       "correct_index": 1,
       "explanation": "\"En kat\" is an en-word, so \"it\" is \"den\"."
@@ -206,8 +221,9 @@
       "prompt": "Er ___ dansk, Anna?",
       "options": [
         "du",
-        "hun",
-        "I"
+        "dit",
+        "I",
+        "dig"
       ],
       "correct_index": 0,
       "explanation": "You are talking to one person, Anna: \"du\". To several people it would be \"I\"."
@@ -217,7 +233,8 @@
       "options": [
         "Han",
         "Det",
-        "Den"
+        "Den",
+        "De"
       ],
       "correct_index": 2,
       "explanation": "En cykel, so \"den\". \"Han\" is for a male person or animal."
@@ -227,7 +244,8 @@
       "options": [
         "de",
         "du",
-        "I"
+        "I",
+        "jer"
       ],
       "correct_index": 2,
       "explanation": "You are talking to two people: \"I\"."
@@ -237,7 +255,8 @@
       "options": [
         "Den",
         "Det",
-        "De"
+        "De",
+        "Han"
       ],
       "correct_index": 1,
       "explanation": "Et hus, so \"det\"."
@@ -247,7 +266,8 @@
       "options": [
         "Den",
         "De",
-        "I"
+        "I",
+        "Dem"
       ],
       "correct_index": 1,
       "explanation": "Several that you talk about: \"de\"."

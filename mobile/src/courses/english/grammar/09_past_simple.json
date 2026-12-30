@@ -61,7 +61,8 @@
       "options": [
         "go",
         "went",
-        "goes"
+        "goes",
+        "gone"
       ],
       "correct_index": 1,
       "explanation": "Múlt idő rendhagyó ige: go → went."
@@ -71,7 +72,8 @@
       "options": [
         "buy",
         "bought",
-        "buys"
+        "buys",
+        "buying"
       ],
       "correct_index": 1,
       "explanation": "Múlt idő rendhagyó ige: buy → bought."
@@ -81,7 +83,8 @@
       "options": [
         "eat",
         "ate",
-        "eats"
+        "eats",
+        "eaten"
       ],
       "correct_index": 1,
       "explanation": "Múlt idő rendhagyó ige: eat → ate."
@@ -91,7 +94,8 @@
       "options": [
         "have",
         "had",
-        "has"
+        "has",
+        "having"
       ],
       "correct_index": 1,
       "explanation": "Múlt idő rendhagyó ige: have → had."
@@ -101,7 +105,8 @@
       "options": [
         "come",
         "came",
-        "comes"
+        "comes",
+        "coming"
       ],
       "correct_index": 1,
       "explanation": "Múlt idő rendhagyó ige: come → came."
@@ -111,7 +116,8 @@
       "options": [
         "finish",
         "finished",
-        "finishes"
+        "finishes",
+        "finishing"
       ],
       "correct_index": 1,
       "explanation": "Múlt idő szabályos ige: -ed végződés."
@@ -121,7 +127,8 @@
       "options": [
         "close",
         "closed",
-        "closes"
+        "closes",
+        "closing"
       ],
       "correct_index": 1,
       "explanation": "Múlt idő szabályos ige: -ed végződés."
@@ -131,7 +138,8 @@
       "options": [
         "play",
         "played",
-        "plays"
+        "plays",
+        "playing"
       ],
       "correct_index": 1,
       "explanation": "Múlt idő szabályos ige: -ed végződés."
@@ -141,7 +149,8 @@
       "options": [
         "work",
         "worked",
-        "works"
+        "works",
+        "working"
       ],
       "correct_index": 1,
       "explanation": "Múlt idő szabályos ige: -ed végződés."
@@ -151,7 +160,8 @@
       "options": [
         "watched",
         "watch",
-        "watches"
+        "watches",
+        "watching"
       ],
       "correct_index": 1,
       "explanation": "Did után az ige alapalakba kerül, nem múlt alakba."
@@ -161,7 +171,8 @@
       "options": [
         "eat",
         "ate",
-        "eaten"
+        "eaten",
+        "eats"
       ],
       "correct_index": 0,
       "explanation": "Did után az ige alapalakba kerül: eat, nem ate."
@@ -171,7 +182,8 @@
       "options": [
         "go",
         "went",
-        "gone"
+        "gone",
+        "goes"
       ],
       "correct_index": 0,
       "explanation": "Did után az ige alapalakba kerül: go, nem went."
@@ -181,7 +193,8 @@
       "options": [
         "find",
         "found",
-        "finds"
+        "finds",
+        "finding"
       ],
       "correct_index": 0,
       "explanation": "Did not után az ige alapalakba kerül: find, nem found."
@@ -191,7 +204,8 @@
       "options": [
         "receive",
         "received",
-        "receives"
+        "receives",
+        "receiving"
       ],
       "correct_index": 0,
       "explanation": "Did not után az ige alapalakba kerül: receive, nem received."
@@ -201,7 +215,8 @@
       "options": [
         "clean",
         "cleaned",
-        "cleans"
+        "cleans",
+        "cleaning"
       ],
       "correct_index": 1,
       "explanation": "Múlt idő szabályos ige: -ed végződés."
@@ -211,7 +226,8 @@
       "options": [
         "stay",
         "stayed",
-        "stays"
+        "stays",
+        "staying"
       ],
       "correct_index": 1,
       "explanation": "Múlt idő szabályos ige: -ed végződés."
@@ -221,7 +237,8 @@
       "options": [
         "read",
         "readed",
-        "reads"
+        "reads",
+        "reading"
       ],
       "correct_index": 0,
       "explanation": "Múlt idő rendhagyó ige: read (múltban is read, de másként ejtik)."
@@ -231,7 +248,8 @@
       "options": [
         "call",
         "called",
-        "calls"
+        "calls",
+        "calling"
       ],
       "correct_index": 1,
       "explanation": "Múlt idő szabályos ige: -ed végződés."
@@ -241,7 +259,8 @@
       "options": [
         "open",
         "opened",
-        "opens"
+        "opens",
+        "opening"
       ],
       "correct_index": 1,
       "explanation": "Múlt idő szabályos ige: -ed végződés."
@@ -251,7 +270,8 @@
       "options": [
         "come",
         "came",
-        "comes"
+        "comes",
+        "coming"
       ],
       "correct_index": 0,
       "explanation": "Did után az ige alapalakba kerül: come, nem came."
@@ -261,7 +281,8 @@
       "options": [
         "start",
         "started",
-        "starts"
+        "starts",
+        "starting"
       ],
       "correct_index": 1,
       "explanation": "Múlt idő szabályos ige: -ed végződés."
@@ -271,7 +292,8 @@
       "options": [
         "give",
         "gave",
-        "gives"
+        "gives",
+        "given"
       ],
       "correct_index": 1,
       "explanation": "Múlt idő rendhagyó ige: give → gave."
@@ -281,7 +303,8 @@
       "options": [
         "live",
         "lived",
-        "lives"
+        "lives",
+        "living"
       ],
       "correct_index": 1,
       "explanation": "Múlt idő szabályos ige: -ed végződés."
@@ -291,7 +314,8 @@
       "options": [
         "know",
         "knew",
-        "knows"
+        "knows",
+        "known"
       ],
       "correct_index": 0,
       "explanation": "Did után az ige alapalakba kerül: know, nem knew."
@@ -301,7 +325,8 @@
       "options": [
         "find",
         "found",
-        "finds"
+        "finds",
+        "finding"
       ],
       "correct_index": 1,
       "explanation": "Múlt idő rendhagyó ige: find → found."
@@ -311,7 +336,8 @@
       "options": [
         "visit",
         "visited",
-        "visits"
+        "visits",
+        "visiting"
       ],
       "correct_index": 1,
       "explanation": "Múlt idő szabályos ige: -ed végződés."
@@ -321,7 +347,8 @@
       "options": [
         "leave",
         "left",
-        "leaves"
+        "leaves",
+        "leaving"
       ],
       "correct_index": 1,
       "explanation": "Múlt idő rendhagyó ige: leave → left."
@@ -331,7 +358,8 @@
       "options": [
         "make",
         "made",
-        "makes"
+        "makes",
+        "making"
       ],
       "correct_index": 0,
       "explanation": "Did után az ige alapalakba kerül: make, nem made."
@@ -341,7 +369,8 @@
       "options": [
         "book",
         "booked",
-        "books"
+        "books",
+        "booking"
       ],
       "correct_index": 1,
       "explanation": "Múlt idő szabályos ige: -ed végződés."
@@ -351,7 +380,8 @@
       "options": [
         "understand",
         "understood",
-        "understands"
+        "understands",
+        "understanding"
       ],
       "correct_index": 1,
       "explanation": "Múlt idő rendhagyó ige: understand → understood."
@@ -361,7 +391,8 @@
       "options": [
         "offer",
         "offered",
-        "offers"
+        "offers",
+        "offering"
       ],
       "correct_index": 0,
       "explanation": "Did után az ige alapalakba kerül: offer, nem offered."
@@ -371,7 +402,8 @@
       "options": [
         "raise",
         "raised",
-        "raises"
+        "raises",
+        "raising"
       ],
       "correct_index": 1,
       "explanation": "Múlt idő szabályos ige: -ed végződés."
@@ -381,7 +413,8 @@
       "options": [
         "receive",
         "received",
-        "receives"
+        "receives",
+        "receiving"
       ],
       "correct_index": 1,
       "explanation": "Múlt idő szabályos ige: -ed végződés."
@@ -391,7 +424,8 @@
       "options": [
         "hold",
         "held",
-        "holds"
+        "holds",
+        "holding"
       ],
       "correct_index": 1,
       "explanation": "Múlt idő rendhagyó ige: hold → held."
@@ -401,7 +435,8 @@
       "options": [
         "drink",
         "drank",
-        "drinks"
+        "drinks",
+        "drunk"
       ],
       "correct_index": 1,
       "explanation": "Múlt idő rendhagyó ige: drink → drank."
@@ -411,7 +446,8 @@
       "options": [
         "follow",
         "followed",
-        "follows"
+        "follows",
+        "following"
       ],
       "correct_index": 0,
       "explanation": "Did után az ige alapalakba kerül: follow, nem followed."
@@ -421,7 +457,8 @@
       "options": [
         "learn",
         "learned",
-        "learns"
+        "learns",
+        "learning"
       ],
       "correct_index": 1,
       "explanation": "Múlt idő szabályos ige: -ed végződés."
@@ -431,7 +468,8 @@
       "options": [
         "send",
         "sent",
-        "sends"
+        "sends",
+        "sending"
       ],
       "correct_index": 1,
       "explanation": "Múlt idő rendhagyó ige: send → sent."
@@ -441,7 +479,8 @@
       "options": [
         "build",
         "built",
-        "builds"
+        "builds",
+        "building"
       ],
       "correct_index": 1,
       "explanation": "Múlt idő rendhagyó ige: build → built."
@@ -451,7 +490,8 @@
       "options": [
         "attend",
         "attended",
-        "attends"
+        "attends",
+        "attending"
       ],
       "correct_index": 0,
       "explanation": "Did után az ige alapalakba kerül: attend, nem attended."
@@ -461,7 +501,8 @@
       "options": [
         "find",
         "found",
-        "finds"
+        "finds",
+        "finding"
       ],
       "correct_index": 1,
       "explanation": "Múlt idő rendhagyó ige: find → found."
@@ -471,7 +512,8 @@
       "options": [
         "put",
         "putted",
-        "puts"
+        "puts",
+        "putting"
       ],
       "correct_index": 0,
       "explanation": "Múlt idő rendhagyó ige: put → put (ugyanaz az alak)."
@@ -481,7 +523,8 @@
       "options": [
         "open",
         "opened",
-        "opens"
+        "opens",
+        "opening"
       ],
       "correct_index": 1,
       "explanation": "Múlt idő szabályos ige: -ed végződés."
@@ -491,7 +534,8 @@
       "options": [
         "discuss",
         "discussed",
-        "discusses"
+        "discusses",
+        "discussing"
       ],
       "correct_index": 1,
       "explanation": "Múlt idő szabályos ige: -ed végződés."
@@ -501,7 +545,8 @@
       "options": [
         "earn",
         "earned",
-        "earns"
+        "earns",
+        "earning"
       ],
       "correct_index": 0,
       "explanation": "Did után az ige alapalakba kerül: earn, nem earned."
@@ -511,7 +556,8 @@
       "options": [
         "hear",
         "heard",
-        "hears"
+        "hears",
+        "hearing"
       ],
       "correct_index": 1,
       "explanation": "Múlt idő rendhagyó ige: hear → heard."
@@ -521,7 +567,8 @@
       "options": [
         "go",
         "went",
-        "goes"
+        "goes",
+        "gone"
       ],
       "correct_index": 1,
       "explanation": "A 'go' rendhagyó ige múlt ideje 'went'."
@@ -531,7 +578,8 @@
       "options": [
         "read",
         "readed",
-        "reads"
+        "reads",
+        "reading"
       ],
       "correct_index": 0,
       "explanation": "Kérdésben 'did' után az ige alapalakban van: 'read'."
@@ -541,7 +589,8 @@
       "options": [
         "buyed",
         "bought",
-        "buy"
+        "buy",
+        "buying"
       ],
       "correct_index": 1,
       "explanation": "A 'buy' rendhagyó ige múlt ideje 'bought'."
@@ -551,7 +600,8 @@
       "options": [
         "made",
         "make",
-        "makes"
+        "makes",
+        "making"
       ],
       "correct_index": 1,
       "explanation": "Tagadásban 'did not' után az ige alapalakban van: 'make'."

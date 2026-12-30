@@ -75,7 +75,8 @@
       "options": [
         "uno",
         "un",
-        "una"
+        "una",
+        "un'"
       ],
       "correct_index": 1,
       "explanation": "\"Cane\" is masculine: un cane."
@@ -85,7 +86,8 @@
       "options": [
         "un",
         "un'",
-        "una"
+        "una",
+        "uno"
       ],
       "correct_index": 2,
       "explanation": "\"Camicia\" is feminine: una camicia."
@@ -95,7 +97,8 @@
       "options": [
         "una",
         "uno",
-        "un"
+        "un",
+        "un'"
       ],
       "correct_index": 1,
       "explanation": "\"Lo studente\", so \"uno studente\"."
@@ -105,7 +108,8 @@
       "options": [
         "un'",
         "uno",
-        "un"
+        "un",
+        "una"
       ],
       "correct_index": 0,
       "explanation": "\"Idea\" is feminine and starts with a vowel: un'idea."
@@ -115,7 +119,8 @@
       "options": [
         "uno",
         "un'",
-        "un"
+        "un",
+        "una"
       ],
       "correct_index": 2,
       "explanation": "Masculine nouns never get the apostrophe: un amico."
@@ -125,7 +130,8 @@
       "options": [
         "uno",
         "un'",
-        "un"
+        "un",
+        "una"
       ],
       "correct_index": 1,
       "explanation": "Feminine and a vowel: un'amica."
@@ -135,7 +141,8 @@
       "options": [
         "un",
         "uno",
-        "una"
+        "una",
+        "un'"
       ],
       "correct_index": 1,
       "explanation": "\"Lo zaino\", so \"uno zaino\"."
@@ -145,7 +152,8 @@
       "options": [
         "uno",
         "una",
-        "un"
+        "un",
+        "un'"
       ],
       "correct_index": 2,
       "explanation": "\"Caffè\" is masculine: un caffè."
@@ -155,7 +163,8 @@
       "options": [
         "un",
         "uno",
-        "una"
+        "una",
+        "un'"
       ],
       "correct_index": 2,
       "explanation": "\"Sedia\" is feminine: una sedia."
@@ -165,7 +174,8 @@
       "options": [
         "un",
         "uno",
-        "un'"
+        "un'",
+        "una"
       ],
       "correct_index": 2,
       "explanation": "\"Arancia\" is feminine and starts with a vowel: un'arancia."
@@ -175,7 +185,8 @@
       "options": [
         "uno",
         "un",
-        "un'"
+        "un'",
+        "una"
       ],
       "correct_index": 1,
       "explanation": "\"Albero\" is masculine, so there is no apostrophe: un albero."
@@ -185,7 +196,8 @@
       "options": [
         "delle",
         "dei",
-        "degli"
+        "degli",
+        "dello"
       ],
       "correct_index": 1,
       "explanation": "\"I libri\", so \"dei libri\"."
@@ -195,7 +207,8 @@
       "options": [
         "degli",
         "delle",
-        "dei"
+        "dei",
+        "della"
       ],
       "correct_index": 1,
       "explanation": "\"Le mele\", so \"delle mele\"."
@@ -205,7 +218,8 @@
       "options": [
         "del",
         "della",
-        "dello"
+        "dello",
+        "delle"
       ],
       "correct_index": 0,
       "explanation": "\"Il pane\", so \"del pane\"."
@@ -215,7 +229,8 @@
       "options": [
         "dello",
         "dell'",
-        "del"
+        "del",
+        "della"
       ],
       "correct_index": 1,
       "explanation": "\"L'acqua\", so \"dell'acqua\"."
@@ -225,7 +240,8 @@
       "options": [
         "degli",
         "delle",
-        "dei"
+        "dei",
+        "dello"
       ],
       "correct_index": 0,
       "explanation": "\"Gli amici\", so \"degli amici\"."
@@ -235,7 +251,8 @@
       "options": [
         "uno",
         "una",
-        "un"
+        "un",
+        "un'"
       ],
       "correct_index": 0,
       "explanation": "Sp- is s and another consonant: uno specchio."
@@ -245,7 +262,8 @@
       "options": [
         "una",
         "un",
-        "uno"
+        "uno",
+        "un'"
       ],
       "correct_index": 0,
       "explanation": "\"Città\" is feminine: una città."
@@ -255,7 +273,8 @@
       "options": [
         "un",
         "uno",
-        "una"
+        "una",
+        "un'"
       ],
       "correct_index": 0,
       "explanation": "\"Problema\" is masculine: un problema."
@@ -265,7 +284,8 @@
       "options": [
         "dello",
         "del",
-        "della"
+        "della",
+        "dell'"
       ],
       "correct_index": 2,
       "explanation": "\"La birra\", so \"della birra\"."
@@ -275,7 +295,8 @@
       "options": [
         "un'",
         "uno",
-        "un"
+        "un",
+        "una"
       ],
       "correct_index": 0,
       "explanation": "\"Ora\" is feminine and starts with a vowel: un'ora."

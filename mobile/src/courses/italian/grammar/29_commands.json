@@ -101,9 +101,10 @@
     {
       "prompt": "Marco, ___ qui! (aspettare)",
       "options": [
-        "aspetti",
+        "aspettano",
         "aspette",
-        "aspetta"
+        "aspetta",
+        "aspettare"
       ],
       "correct_index": 2,
       "explanation": "To a friend verbs in -are take -a: aspetta."
@@ -113,7 +114,8 @@
       "options": [
         "chiuda",
         "chiudi",
-        "chiude"
+        "chiude",
+        "chiudere"
       ],
       "correct_index": 1,
       "explanation": "To a friend verbs in -ere take -i: chiudi."
@@ -123,7 +125,8 @@
       "options": [
         "apri",
         "apra",
-        "apre"
+        "apre",
+        "aprire"
       ],
       "correct_index": 0,
       "explanation": "To a friend verbs in -ire take -i: apri."
@@ -133,7 +136,8 @@
       "options": [
         "finisca",
         "finisci",
-        "fini"
+        "fini",
+        "finire"
       ],
       "correct_index": 1,
       "explanation": "\"Finire\" keeps its -isc-: finisci."
@@ -143,7 +147,8 @@
       "options": [
         "corra",
         "correre",
-        "corri"
+        "corri",
+        "correndo"
       ],
       "correct_index": 1,
       "explanation": "\"Don't\" to one friend takes the infinitive: non correre."
@@ -153,7 +158,8 @@
       "options": [
         "grida",
         "gridare voi",
-        "gridate"
+        "gridate",
+        "gridi"
       ],
       "correct_index": 2,
       "explanation": "\"Don't\" to several people takes the normal form: non gridate."
@@ -163,7 +169,8 @@
       "options": [
         "aspettiate",
         "aspettate",
-        "aspetta"
+        "aspetta",
+        "aspettare"
       ],
       "correct_index": 1,
       "explanation": "To several people: aspettate."
@@ -173,7 +180,8 @@
       "options": [
         "andiamo",
         "andate",
-        "vadiamo"
+        "vadiamo",
+        "vanno"
       ],
       "correct_index": 0,
       "explanation": "\"Let's go\" is \"andiamo\"."
@@ -183,7 +191,8 @@
       "options": [
         "vieni",
         "veni",
-        "viene"
+        "viene",
+        "venire"
       ],
       "correct_index": 0,
       "explanation": "To a friend: vieni."
@@ -191,9 +200,10 @@
     {
       "prompt": "Luca, ___ gentile! (essere)",
       "options": [
-        "sia",
-        "sei",
-        "sii"
+        "siate",
+        "siete",
+        "sii",
+        "essere"
       ],
       "correct_index": 2,
       "explanation": "Essere: sii."
@@ -202,8 +212,9 @@
       "prompt": "Giulia, ___ pazienza! (avere)",
       "options": [
         "abbi",
-        "hai",
-        "abbia"
+        "avete",
+        "abbiate",
+        "avere"
       ],
       "correct_index": 0,
       "explanation": "Avere: abbi."
@@ -213,7 +224,8 @@
       "options": [
         "scusate",
         "scusi",
-        "scusa"
+        "scusa",
+        "scusare"
       ],
       "correct_index": 1,
       "explanation": "Polite: verbs in -are take -i: scusi."
@@ -223,7 +235,8 @@
       "options": [
         "viene",
         "venga",
-        "vieni"
+        "vieni",
+        "venire"
       ],
       "correct_index": 1,
       "explanation": "Polite: venga."
@@ -233,7 +246,8 @@
       "options": [
         "Dammi",
         "Mi da",
-        "Dami"
+        "Dami",
+        "Darmi"
       ],
       "correct_index": 0,
       "explanation": "Da' and \"mi\" become \"dammi\"."
@@ -243,7 +257,8 @@
       "options": [
         "siedi ti",
         "siediti",
-        "sederti"
+        "sederti",
+        "siedi"
       ],
       "correct_index": 1,
       "explanation": "\"Ti\" hangs on: siediti."
@@ -253,7 +268,8 @@
       "options": [
         "mangia",
         "mangiare",
-        "mangi"
+        "mangiato",
+        "mangiando"
       ],
       "correct_index": 1,
       "explanation": "\"Don't\" to one friend takes the infinitive: non mangiare."
@@ -263,7 +279,8 @@
       "options": [
         "Dimi",
         "Dimmi",
-        "Mi dici"
+        "Dimme",
+        "Dirmi"
       ],
       "correct_index": 1,
       "explanation": "Di' and \"mi\" become \"dimmi\"."
@@ -273,7 +290,8 @@
       "options": [
         "lavatevi",
         "lavate vi",
-        "lavati"
+        "lavati",
+        "si lavano"
       ],
       "correct_index": 0,
       "explanation": "\"Vi\" hangs on: lavatevi."
@@ -283,7 +301,8 @@
       "options": [
         "entri",
         "entra",
-        "entrate"
+        "entrate",
+        "entrare"
       ],
       "correct_index": 0,
       "explanation": "Polite: verbs in -are take -i: entri."
@@ -291,9 +310,10 @@
     {
       "prompt": "Luca, ___ la verdura! (mangiare)",
       "options": [
-        "mangi",
+        "mangiano",
         "mangia",
-        "mangiare"
+        "mangiare",
+        "mangiando"
       ],
       "correct_index": 1,
       "explanation": "To a friend verbs in -are take -a: mangia."
@@ -303,7 +323,8 @@
       "options": [
         "provalo",
         "provarlo",
-        "lo prova"
+        "lo prova",
+        "provala"
       ],
       "correct_index": 0,
       "explanation": "\"Lo\" hangs on: provalo."

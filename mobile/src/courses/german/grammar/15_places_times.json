@@ -85,7 +85,8 @@
       "options": [
         "in",
         "zu",
-        "nach"
+        "nach",
+        "am"
       ],
       "correct_index": 2,
       "explanation": "To a city it is \"nach\"."
@@ -95,7 +96,8 @@
       "options": [
         "bei",
         "nach",
-        "zu"
+        "zu",
+        "auf"
       ],
       "correct_index": 1,
       "explanation": "To a country it is \"nach\"."
@@ -105,7 +107,8 @@
       "options": [
         "in",
         "nach",
-        "zu"
+        "zu",
+        "auf"
       ],
       "correct_index": 0,
       "explanation": "You live \"in\" a city."
@@ -115,7 +118,8 @@
       "options": [
         "aus",
         "nach",
-        "in"
+        "in",
+        "zu"
       ],
       "correct_index": 0,
       "explanation": "The place you are from takes \"aus\"."
@@ -125,7 +129,8 @@
       "options": [
         "nach",
         "zum",
-        "im"
+        "im",
+        "bei"
       ],
       "correct_index": 1,
       "explanation": "To a person it is \"zu\". Der Arzt: zum Arzt."
@@ -135,7 +140,8 @@
       "options": [
         "nach",
         "zu",
-        "bei"
+        "bei",
+        "auf"
       ],
       "correct_index": 1,
       "explanation": "\"At home\" is \"zu Hause\"."
@@ -145,7 +151,8 @@
       "options": [
         "nach",
         "zu",
-        "in"
+        "in",
+        "bei"
       ],
       "correct_index": 0,
       "explanation": "Going home is \"nach Hause\"."
@@ -155,7 +162,8 @@
       "options": [
         "im",
         "am",
-        "um"
+        "um",
+        "in"
       ],
       "correct_index": 2,
       "explanation": "The clock takes \"um\"."
@@ -165,7 +173,8 @@
       "options": [
         "Um",
         "Im",
-        "Am"
+        "Am",
+        "In"
       ],
       "correct_index": 2,
       "explanation": "Days take \"am\"."
@@ -175,7 +184,8 @@
       "options": [
         "Um",
         "Im",
-        "Am"
+        "Am",
+        "An"
       ],
       "correct_index": 1,
       "explanation": "Seasons take \"im\"."
@@ -185,7 +195,8 @@
       "options": [
         "um",
         "im",
-        "am"
+        "am",
+        "an"
       ],
       "correct_index": 1,
       "explanation": "Months take \"im\"."
@@ -195,7 +206,8 @@
       "options": [
         "Im",
         "Am",
-        "Um"
+        "Um",
+        "In"
       ],
       "correct_index": 1,
       "explanation": "Parts of the day take \"am\"."
@@ -205,7 +217,8 @@
       "options": [
         "in",
         "zu",
-        "bei"
+        "bei",
+        "nach"
       ],
       "correct_index": 2,
       "explanation": "At a person's place it is \"bei\"."
@@ -215,7 +228,8 @@
       "options": [
         "ins",
         "zum",
-        "im"
+        "im",
+        "in"
       ],
       "correct_index": 2,
       "explanation": "Inside a place: in + dem is \"im\"."
@@ -225,7 +239,8 @@
       "options": [
         "nach",
         "in",
-        "zu"
+        "zu",
+        "im"
       ],
       "correct_index": 1,
       "explanation": "Inside a place it is \"in\"."
@@ -235,7 +250,8 @@
       "options": [
         "im",
         "zum",
-        "nach"
+        "nach",
+        "in"
       ],
       "correct_index": 1,
       "explanation": "To a building it is \"zu\". Der Bahnhof: zum Bahnhof."
@@ -245,7 +261,8 @@
       "options": [
         "nach",
         "zur",
-        "zum"
+        "zum",
+        "im"
       ],
       "correct_index": 1,
       "explanation": "To a building it is \"zu\". Die Post: zur Post."
@@ -255,7 +272,8 @@
       "options": [
         "An",
         "In",
-        "Um"
+        "Um",
+        "Am"
       ],
       "correct_index": 1,
       "explanation": "The night is the exception: in der Nacht."
@@ -265,7 +283,8 @@
       "options": [
         "mit",
         "bei",
-        "nach"
+        "nach",
+        "um"
       ],
       "correct_index": 0,
       "explanation": "You go \"with\" the bus: mit dem Bus."
@@ -275,7 +294,8 @@
       "options": [
         "zu",
         "bis",
-        "nach"
+        "nach",
+        "um"
       ],
       "correct_index": 1,
       "explanation": "\"From nine to five\" is \"von neun bis fünf\"."
@@ -285,7 +305,8 @@
       "options": [
         "Am",
         "Um",
-        "Im"
+        "Im",
+        "In"
       ],
       "correct_index": 0,
       "explanation": "It is \"am Wochenende\"."

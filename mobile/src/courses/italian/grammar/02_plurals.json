@@ -91,7 +91,8 @@
       "options": [
         "libri",
         "libre",
-        "libros"
+        "libros",
+        "libra"
       ],
       "correct_index": 0,
       "explanation": "Nouns in -o get -i: libri."
@@ -101,7 +102,8 @@
       "options": [
         "casas",
         "casi",
-        "case"
+        "case",
+        "casa"
       ],
       "correct_index": 2,
       "explanation": "Nouns in -a get -e: case."
@@ -111,7 +113,8 @@
       "options": [
         "notta",
         "notte",
-        "notti"
+        "notti",
+        "nottes"
       ],
       "correct_index": 2,
       "explanation": "Nouns in -e get -i: notti."
@@ -121,7 +124,8 @@
       "options": [
         "Gli",
         "Le",
-        "I"
+        "I",
+        "Il"
       ],
       "correct_index": 2,
       "explanation": "\"Il ragazzo\" becomes \"i ragazzi\"."
@@ -131,7 +135,8 @@
       "options": [
         "I",
         "Le",
-        "Gli"
+        "Gli",
+        "Lo"
       ],
       "correct_index": 2,
       "explanation": "\"Lo studente\" becomes \"gli studenti\"."
@@ -141,7 +146,8 @@
       "options": [
         "Le",
         "Gli",
-        "I"
+        "I",
+        "L'"
       ],
       "correct_index": 1,
       "explanation": "Masculine and a vowel: gli amici."
@@ -151,7 +157,8 @@
       "options": [
         "I",
         "Gli",
-        "Le"
+        "Le",
+        "La"
       ],
       "correct_index": 2,
       "explanation": "\"La ragazza\" becomes \"le ragazze\"."
@@ -161,7 +168,8 @@
       "options": [
         "Le",
         "Gli",
-        "I"
+        "I",
+        "L'"
       ],
       "correct_index": 0,
       "explanation": "Feminine plural is always \"le\": le isole."
@@ -171,7 +179,8 @@
       "options": [
         "film",
         "filmi",
-        "films"
+        "films",
+        "filmo"
       ],
       "correct_index": 0,
       "explanation": "Foreign words do not change: i film."
@@ -181,7 +190,8 @@
       "options": [
         "cittài",
         "città",
-        "citte"
+        "citte",
+        "cittè"
       ],
       "correct_index": 1,
       "explanation": "A word with an accent at the end does not change: due città."
@@ -191,7 +201,8 @@
       "options": [
         "uomi",
         "uome",
-        "uomini"
+        "uomini",
+        "uomo"
       ],
       "correct_index": 2,
       "explanation": "\"Uomo\" is irregular: gli uomini."
@@ -201,7 +212,8 @@
       "options": [
         "uove",
         "uova",
-        "uovi"
+        "uovi",
+        "uovo"
       ],
       "correct_index": 1,
       "explanation": "\"Uovo\" becomes \"uova\" in the plural."
@@ -211,7 +223,8 @@
       "options": [
         "mane",
         "mani",
-        "mano"
+        "mano",
+        "mana"
       ],
       "correct_index": 1,
       "explanation": "\"La mano\" becomes \"le mani\"."
@@ -221,7 +234,8 @@
       "options": [
         "chiava",
         "chiavi",
-        "chiave"
+        "chiave",
+        "chiavo"
       ],
       "correct_index": 1,
       "explanation": "Nouns in -e get -i: chiavi."
@@ -231,7 +245,8 @@
       "options": [
         "I",
         "Gli",
-        "Le"
+        "Le",
+        "Lo"
       ],
       "correct_index": 1,
       "explanation": "\"Lo zaino\" becomes \"gli zaini\"."
@@ -241,7 +256,8 @@
       "options": [
         "Le",
         "I",
-        "Gli"
+        "Gli",
+        "Lo"
       ],
       "correct_index": 1,
       "explanation": "\"Il libro\" becomes \"i libri\"."
@@ -251,7 +267,8 @@
       "options": [
         "Le",
         "I",
-        "Gli"
+        "Gli",
+        "L'"
       ],
       "correct_index": 0,
       "explanation": "\"Uovo\" is masculine, but its plural is feminine: le uova."
@@ -261,7 +278,8 @@
       "options": [
         "caffè",
         "caffi",
-        "caffes"
+        "caffes",
+        "caffei"
       ],
       "correct_index": 0,
       "explanation": "The accent at the end means no change: due caffè."
@@ -271,7 +289,8 @@
       "options": [
         "mela",
         "meli",
-        "mele"
+        "mele",
+        "melas"
       ],
       "correct_index": 2,
       "explanation": "Nouns in -a get -e: mele."
@@ -281,7 +300,8 @@
       "options": [
         "Le",
         "I",
-        "Gli"
+        "Gli",
+        "La"
       ],
       "correct_index": 0,
       "explanation": "\"Foto\" is feminine and does not change: le foto."
@@ -291,7 +311,8 @@
       "options": [
         "fratelle",
         "fratello",
-        "fratelli"
+        "fratelli",
+        "fratella"
       ],
       "correct_index": 2,
       "explanation": "\"Fratello\" ends in -o: tre fratelli."

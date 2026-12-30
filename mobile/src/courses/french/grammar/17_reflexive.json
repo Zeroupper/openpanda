@@ -74,7 +74,8 @@
       "options": [
         "me",
         "te",
-        "se"
+        "se",
+        "m'"
       ],
       "correct_index": 0,
       "explanation": "Je goes with \"me\"."
@@ -84,7 +85,8 @@
       "options": [
         "me",
         "te",
-        "se"
+        "se",
+        "t'"
       ],
       "correct_index": 1,
       "explanation": "Tu goes with \"te\"."
@@ -94,7 +96,8 @@
       "options": [
         "s'",
         "t'",
-        "se"
+        "se",
+        "m'"
       ],
       "correct_index": 0,
       "explanation": "Before a vowel \"se\" becomes \"s'\"."
@@ -104,7 +107,8 @@
       "options": [
         "nous",
         "vous",
-        "se"
+        "se",
+        "s'"
       ],
       "correct_index": 0,
       "explanation": "Nous goes with \"nous\"."
@@ -114,7 +118,8 @@
       "options": [
         "nous",
         "vous",
-        "se"
+        "se",
+        "te"
       ],
       "correct_index": 1,
       "explanation": "Vous goes with \"vous\"."
@@ -124,7 +129,8 @@
       "options": [
         "se",
         "nous",
-        "les"
+        "les",
+        "s'"
       ],
       "correct_index": 0,
       "explanation": "They go with \"se\"."
@@ -134,7 +140,8 @@
       "options": [
         "nous",
         "me",
-        "se"
+        "se",
+        "s'"
       ],
       "correct_index": 2,
       "explanation": "\"On\" goes with \"se\"."
@@ -144,7 +151,8 @@
       "options": [
         "me couche",
         "me coucher",
-        "couche me"
+        "couche me",
+        "se couche"
       ],
       "correct_index": 0,
       "explanation": "The little word stands right before the verb."
@@ -153,8 +161,9 @@
       "prompt": "Je dois ___ lever. (I)",
       "options": [
         "se",
-        "le",
-        "me"
+        "moi",
+        "me",
+        "m'"
       ],
       "correct_index": 2,
       "explanation": "It still agrees with \"je\": me lever."
@@ -162,9 +171,10 @@
     {
       "prompt": "Nous allons ___ promener. (we)",
       "options": [
-        "vous",
+        "leur",
         "nous",
-        "se"
+        "se",
+        "me"
       ],
       "correct_index": 1,
       "explanation": "It still agrees with \"nous\": nous promener."
@@ -174,7 +184,8 @@
       "options": [
         "les",
         "ses",
-        "des"
+        "des",
+        "ces"
       ],
       "correct_index": 0,
       "explanation": "With the body French says \"the\": les mains."
@@ -184,7 +195,8 @@
       "options": [
         "se",
         "tu",
-        "te"
+        "te",
+        "t'"
       ],
       "correct_index": 2,
       "explanation": "Tu goes with \"te\"."
@@ -194,7 +206,8 @@
       "options": [
         "toi",
         "te",
-        "tu"
+        "tu",
+        "t'"
       ],
       "correct_index": 0,
       "explanation": "In a command \"te\" becomes \"toi\" and goes behind: dépêche-toi."
@@ -204,7 +217,8 @@
       "options": [
         "nous",
         "toi",
-        "vous"
+        "vous",
+        "te"
       ],
       "correct_index": 2,
       "explanation": "The polite command: asseyez-vous."
@@ -214,7 +228,8 @@
       "options": [
         "se",
         "leur",
-        "les"
+        "les",
+        "s'"
       ],
       "correct_index": 0,
       "explanation": "They go with \"se\": they marry each other."
@@ -224,7 +239,8 @@
       "options": [
         "m'",
         "s'",
-        "me"
+        "me",
+        "t'"
       ],
       "correct_index": 0,
       "explanation": "Before a vowel \"me\" becomes \"m'\"."
@@ -234,7 +250,8 @@
       "options": [
         "me",
         "se",
-        "s'"
+        "s'",
+        "te"
       ],
       "correct_index": 1,
       "explanation": "Elle goes with \"se\"."
@@ -244,7 +261,8 @@
       "options": [
         "te",
         "t'",
-        "s'"
+        "s'",
+        "m'"
       ],
       "correct_index": 1,
       "explanation": "Before a vowel \"te\" becomes \"t'\"."
@@ -254,7 +272,8 @@
       "options": [
         "se la voiture",
         "me la voiture",
-        "la voiture"
+        "la voiture",
+        "à la voiture"
       ],
       "correct_index": 2,
       "explanation": "You wash something else, so there is no \"me\"."
@@ -264,7 +283,8 @@
       "options": [
         "se",
         "vous",
-        "nous"
+        "nous",
+        "te"
       ],
       "correct_index": 1,
       "explanation": "It still agrees with \"vous\": vous reposer."

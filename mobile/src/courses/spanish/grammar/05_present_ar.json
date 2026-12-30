@@ -49,7 +49,8 @@
       "options": [
         "hablar",
         "habla",
-        "hablo"
+        "hablo",
+        "hablas"
       ],
       "correct_index": 2,
       "explanation": "\"Yo\" ends in -o: hablo."
@@ -59,7 +60,8 @@
       "options": [
         "canta",
         "cantas",
-        "canto"
+        "canto",
+        "cantan"
       ],
       "correct_index": 1,
       "explanation": "\"Tú\" ends in -as: cantas."
@@ -69,7 +71,8 @@
       "options": [
         "trabaja",
         "trabajas",
-        "trabajan"
+        "trabajan",
+        "trabajo"
       ],
       "correct_index": 0,
       "explanation": "\"María\" is she, so the ending is -a: trabaja."
@@ -79,7 +82,8 @@
       "options": [
         "preparamos",
         "prepara",
-        "preparan"
+        "preparan",
+        "preparo"
       ],
       "correct_index": 0,
       "explanation": "\"Nosotros\" ends in -amos: preparamos."
@@ -89,7 +93,8 @@
       "options": [
         "caminan",
         "camina",
-        "caminamos"
+        "caminamos",
+        "camino"
       ],
       "correct_index": 0,
       "explanation": "\"Ellos\" ends in -an: caminan."
@@ -99,7 +104,8 @@
       "options": [
         "hablas",
         "habla",
-        "hablan"
+        "hablan",
+        "hablo"
       ],
       "correct_index": 1,
       "explanation": "\"Usted\" takes the same ending as he and she: habla."
@@ -109,7 +115,8 @@
       "options": [
         "escuchan",
         "escucha",
-        "escuchamos"
+        "escuchamos",
+        "escucho"
       ],
       "correct_index": 0,
       "explanation": "\"Mis padres\" are they: escuchan."
@@ -119,7 +126,8 @@
       "options": [
         "¿Haces trabajar aquí?",
         "¿Trabajas aquí?",
-        "¿Haces trabajas aquí?"
+        "¿Haces trabajas aquí?",
+        "¿Eres trabajas aquí?"
       ],
       "correct_index": 1,
       "explanation": "Spanish has no word for \"do\" in a question."
@@ -129,7 +137,8 @@
       "options": [
         "compra",
         "compro",
-        "compras"
+        "compras",
+        "compran"
       ],
       "correct_index": 1,
       "explanation": "\"Yo\" ends in -o: compro."
@@ -139,7 +148,8 @@
       "options": [
         "tomo",
         "tomamos",
-        "toman"
+        "toman",
+        "toma"
       ],
       "correct_index": 1,
       "explanation": "Ana and I are \"we\": tomamos."
@@ -149,7 +159,8 @@
       "options": [
         "llegas",
         "llegan",
-        "llega"
+        "llega",
+        "llego"
       ],
       "correct_index": 2,
       "explanation": "The train is \"it\", so -a: llega."
@@ -159,7 +170,8 @@
       "options": [
         "viaja",
         "viajan",
-        "viajas"
+        "viajas",
+        "viajo"
       ],
       "correct_index": 1,
       "explanation": "\"Ustedes\" ends in -an: viajan."
@@ -169,7 +181,8 @@
       "options": [
         "busca",
         "buscas",
-        "busco"
+        "busco",
+        "buscan"
       ],
       "correct_index": 1,
       "explanation": "\"Tú\" ends in -as: buscas."
@@ -179,7 +192,8 @@
       "options": [
         "cocina",
         "cocinar",
-        "cocino"
+        "cocino",
+        "cocinan"
       ],
       "correct_index": 2,
       "explanation": "\"Yo\" ends in -o, also after \"no\": cocino."
@@ -189,7 +203,8 @@
       "options": [
         "canta",
         "cantan",
-        "canto"
+        "canto",
+        "cantas"
       ],
       "correct_index": 0,
       "explanation": "She takes -a."
@@ -199,7 +214,8 @@
       "options": [
         "hablemos",
         "hablan",
-        "hablamos"
+        "hablamos",
+        "habla"
       ],
       "correct_index": 2,
       "explanation": "We takes -amos."
@@ -209,7 +225,8 @@
       "options": [
         "estudia",
         "estudian",
-        "estudiamos"
+        "estudiamos",
+        "estudio"
       ],
       "correct_index": 1,
       "explanation": "They takes -an."
@@ -219,7 +236,8 @@
       "options": [
         "trabajas",
         "trabajan",
-        "trabaja"
+        "trabaja",
+        "trabajo"
       ],
       "correct_index": 0,
       "explanation": "\"Tú\" takes -as."
@@ -229,7 +247,8 @@
       "options": [
         "esperar el autobús",
         "espero el autobús",
-        "soy espero el autobús"
+        "soy espero el autobús",
+        "espera el autobús"
       ],
       "correct_index": 1,
       "explanation": "\"Espero\" is enough. There is no extra word for \"am\"."
@@ -239,7 +258,8 @@
       "options": [
         "trabajan",
         "trabaja",
-        "trabajamos"
+        "trabajamos",
+        "trabajas"
       ],
       "correct_index": 0,
       "explanation": "They takes -an."

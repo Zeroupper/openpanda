@@ -57,7 +57,8 @@
       "options": [
         "Ved",
         "Kender",
-        "Kan"
+        "Kan",
+        "Tror"
       ],
       "correct_index": 0,
       "explanation": "A fact takes \"vide\"."
@@ -67,7 +68,8 @@
       "options": [
         "Ved",
         "Kender",
-        "Kan"
+        "Kan",
+        "Tror"
       ],
       "correct_index": 1,
       "explanation": "A person takes \"kende\"."
@@ -77,7 +79,8 @@
       "options": [
         "kender",
         "kan",
-        "ved"
+        "ved",
+        "tror"
       ],
       "correct_index": 2,
       "explanation": "A fact takes \"vide\"."
@@ -87,7 +90,8 @@
       "options": [
         "kan",
         "ved",
-        "tror"
+        "tror",
+        "synes"
       ],
       "correct_index": 0,
       "explanation": "Languages take \"kan\"."
@@ -97,7 +101,8 @@
       "options": [
         "ved",
         "kender",
-        "tror"
+        "tror",
+        "synes"
       ],
       "correct_index": 1,
       "explanation": "A place takes \"kende\"."
@@ -107,7 +112,8 @@
       "options": [
         "vidst",
         "kunnet",
-        "kendt"
+        "kendt",
+        "troet"
       ],
       "correct_index": 2,
       "explanation": "People take \"kende\"."
@@ -117,7 +123,8 @@
       "options": [
         "ved",
         "kender til at",
-        "tænker"
+        "tænker",
+        "synes"
       ],
       "correct_index": 0,
       "explanation": "\"I don't know\" is \"det ved jeg ikke\"."
@@ -127,7 +134,8 @@
       "options": [
         "går",
         "rejser",
-        "kører"
+        "kører",
+        "cykler"
       ],
       "correct_index": 1,
       "explanation": "\"Gå\" is on foot and \"køre\" is on wheels."
@@ -137,7 +145,8 @@
       "options": [
         "køre",
         "rejse",
-        "gå"
+        "gå",
+        "flyve"
       ],
       "correct_index": 2,
       "explanation": "\"Gå\" is on foot."
@@ -147,7 +156,8 @@
       "options": [
         "kører",
         "går",
-        "flyver"
+        "flyver",
+        "sejler"
       ],
       "correct_index": 0,
       "explanation": "\"Køre\" is by car."
@@ -157,7 +167,8 @@
       "options": [
         "går",
         "tager",
-        "ved"
+        "ved",
+        "kender"
       ],
       "correct_index": 1,
       "explanation": "\"Tage\" is for going somewhere in general."
@@ -167,7 +178,8 @@
       "options": [
         "rejser",
         "kører",
-        "går"
+        "går",
+        "flyver"
       ],
       "correct_index": 2,
       "explanation": "\"Gå i skole\" is to be a pupil."
@@ -177,7 +189,8 @@
       "options": [
         "tror",
         "synes",
-        "kender"
+        "kender",
+        "kan"
       ],
       "correct_index": 0,
       "explanation": "A guess takes \"tror\"."
@@ -187,7 +200,8 @@
       "options": [
         "tror",
         "synes",
-        "ved"
+        "ved",
+        "kender"
       ],
       "correct_index": 1,
       "explanation": "Your opinion takes \"synes\"."
@@ -197,7 +211,8 @@
       "options": [
         "synes",
         "tror",
-        "tænker"
+        "tænker",
+        "ved"
       ],
       "correct_index": 2,
       "explanation": "\"Tænke på\" is to have in mind."
@@ -207,7 +222,8 @@
       "options": [
         "synes",
         "tror",
-        "ved"
+        "ved",
+        "kender"
       ],
       "correct_index": 0,
       "explanation": "Asking for an opinion takes \"synes om\"."
@@ -217,7 +233,8 @@
       "options": [
         "synes",
         "tror",
-        "kender"
+        "kender",
+        "kan"
       ],
       "correct_index": 1,
       "explanation": "You have not seen it, so it is a guess."
@@ -227,7 +244,8 @@
       "options": [
         "tror",
         "tænker på",
-        "synes"
+        "synes",
+        "kender"
       ],
       "correct_index": 2,
       "explanation": "You have seen it, so it is an opinion."
@@ -237,7 +255,8 @@
       "options": [
         "Jeg ved, at han er syg",
         "Jeg kender, at han er syg",
-        "Jeg kan, at han er syg"
+        "Jeg kan, at han er syg",
+        "Jeg tror, at han er syg"
       ],
       "correct_index": 0,
       "explanation": "A fact takes \"vide\"."
@@ -247,7 +266,8 @@
       "options": [
         "Ved du København?",
         "Kender du København?",
-        "Kan du København?"
+        "Kan du København?",
+        "Tror du København?"
       ],
       "correct_index": 1,
       "explanation": "A place takes \"kende\"."

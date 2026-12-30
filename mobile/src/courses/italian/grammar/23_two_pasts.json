@@ -55,7 +55,8 @@
       "options": [
         "mangio",
         "mangiavo",
-        "ho mangiato"
+        "ho mangiato",
+        "mangerò"
       ],
       "correct_index": 1,
       "explanation": "In the background: mangiavo."
@@ -65,7 +66,8 @@
       "options": [
         "ho comprato",
         "compravo",
-        "compro"
+        "compro",
+        "comprerò"
       ],
       "correct_index": 0,
       "explanation": "It happened once: ho comprato."
@@ -75,7 +77,8 @@
       "options": [
         "aveva",
         "ha",
-        "ha avuto"
+        "avere",
+        "avrà"
       ],
       "correct_index": 0,
       "explanation": "How things were: aveva."
@@ -85,7 +88,8 @@
       "options": [
         "apriva",
         "è aperta",
-        "apre"
+        "apre",
+        "aprirà"
       ],
       "correct_index": 1,
       "explanation": "Suddenly something happened: si è aperta."
@@ -93,9 +97,10 @@
     {
       "prompt": "Da bambini, ogni estate ___ dai nonni. (andare, we)",
       "options": [
-        "siamo andati",
+        "andare",
         "andiamo",
-        "andavamo"
+        "andavamo",
+        "andremo"
       ],
       "correct_index": 2,
       "explanation": "A habit in the past: andavamo."
@@ -105,7 +110,8 @@
       "options": [
         "andiamo",
         "siamo andati",
-        "andavamo"
+        "andavamo",
+        "andremo"
       ],
       "correct_index": 1,
       "explanation": "Once, last summer: siamo andati."
@@ -114,8 +120,9 @@
       "prompt": "Quando sono uscito, ___. (piovere)",
       "options": [
         "piove",
-        "è piovuto",
-        "pioveva"
+        "piovere",
+        "pioveva",
+        "pioverà"
       ],
       "correct_index": 2,
       "explanation": "The rain is the background: pioveva."
@@ -125,7 +132,8 @@
       "options": [
         "per",
         "in",
-        "da"
+        "da",
+        "fa"
       ],
       "correct_index": 0,
       "explanation": "How long it lasted, and it is over: per due anni."
@@ -134,8 +142,9 @@
       "prompt": "Ieri sera ___ la televisione quando è arrivata Lucia. (guardare, I)",
       "options": [
         "guardavo",
-        "ho guardato",
-        "guardo"
+        "guardare",
+        "guardo",
+        "guarderò"
       ],
       "correct_index": 0,
       "explanation": "It was going on: guardavo."
@@ -145,7 +154,8 @@
       "options": [
         "è durato",
         "durava",
-        "durerà"
+        "durerà",
+        "dura"
       ],
       "correct_index": 0,
       "explanation": "A clear length of time, now over: è durato."
@@ -155,7 +165,8 @@
       "options": [
         "sono",
         "ero",
-        "sono stato"
+        "sono stato",
+        "sarò"
       ],
       "correct_index": 1,
       "explanation": "How you were at that moment: ero."
@@ -165,7 +176,8 @@
       "options": [
         "preparava",
         "ha preparata",
-        "prepara"
+        "prepara",
+        "preparerà"
       ],
       "correct_index": 0,
       "explanation": "Two things going on at once: preparava."
@@ -175,7 +187,8 @@
       "options": [
         "ho incontrato",
         "incontro",
-        "incontravo"
+        "incontravo",
+        "incontrerò"
       ],
       "correct_index": 0,
       "explanation": "It happened once: ho incontrato."
@@ -185,7 +198,8 @@
       "options": [
         "è tornato",
         "torna",
-        "tornava"
+        "tornava",
+        "tornerà"
       ],
       "correct_index": 2,
       "explanation": "A habit in the past: tornava."
@@ -195,7 +209,8 @@
       "options": [
         "torna",
         "tornava",
-        "è tornato"
+        "è tornato",
+        "tornerà"
       ],
       "correct_index": 2,
       "explanation": "Once, yesterday: è tornato."
@@ -205,7 +220,8 @@
       "options": [
         "ha avuto",
         "avuto",
-        "aveva"
+        "aveva",
+        "avrà"
       ],
       "correct_index": 2,
       "explanation": "A description: aveva."
@@ -215,7 +231,8 @@
       "options": [
         "è rotto",
         "rompe",
-        "rompeva"
+        "rompeva",
+        "romperà"
       ],
       "correct_index": 0,
       "explanation": "It happened in the middle: si è rotto."
@@ -225,7 +242,8 @@
       "options": [
         "Durante",
         "Mentre",
-        "Quando mai"
+        "Quando mai",
+        "Dopo"
       ],
       "correct_index": 1,
       "explanation": "\"While\" with a verb is \"mentre\"."
@@ -235,7 +253,8 @@
       "options": [
         "vengo",
         "sono venuto",
-        "venivo"
+        "venivo",
+        "verrò"
       ],
       "correct_index": 1,
       "explanation": "\"For the first time\" is one event: sono venuto."
@@ -245,7 +264,8 @@
       "options": [
         "ho imparato",
         "imparerò",
-        "imparo"
+        "imparo",
+        "imparassi"
       ],
       "correct_index": 0,
       "explanation": "Something you achieved: ho imparato."
@@ -255,7 +275,8 @@
       "options": [
         "fai",
         "facevi",
-        "hai fatto"
+        "hai fatto",
+        "farai"
       ],
       "correct_index": 1,
       "explanation": "What was going on at that moment: facevi."

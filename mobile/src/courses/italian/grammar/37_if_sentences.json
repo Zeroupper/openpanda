@@ -64,7 +64,8 @@
       "options": [
         "avrei",
         "avessi",
-        "avrò"
+        "avrò",
+        "avere"
       ],
       "correct_index": 1,
       "explanation": "A dream: se avessi."
@@ -74,7 +75,8 @@
       "options": [
         "compro",
         "comprerei",
-        "comprassi"
+        "comprassi",
+        "comprerò"
       ],
       "correct_index": 1,
       "explanation": "The other half takes the conditional: comprerei."
@@ -84,7 +86,8 @@
       "options": [
         "pioverebbe",
         "piova",
-        "piove"
+        "piove",
+        "piovesse"
       ],
       "correct_index": 2,
       "explanation": "It may well happen: se piove."
@@ -94,7 +97,8 @@
       "options": [
         "sarei",
         "fossi",
-        "sono"
+        "sono",
+        "sarò"
       ],
       "correct_index": 1,
       "explanation": "\"If I were you\" is \"se fossi in te\"."
@@ -104,7 +108,8 @@
       "options": [
         "studiasse",
         "studia",
-        "studierebbe"
+        "studierebbe",
+        "studierà"
       ],
       "correct_index": 0,
       "explanation": "A dream: se studiasse."
@@ -114,7 +119,8 @@
       "options": [
         "vincerai",
         "vincessi",
-        "vinceresti"
+        "vinceresti",
+        "vinci"
       ],
       "correct_index": 1,
       "explanation": "A dream: se vincessi."
@@ -124,7 +130,8 @@
       "options": [
         "fossero",
         "sarebbero",
-        "sono"
+        "sono",
+        "saranno"
       ],
       "correct_index": 0,
       "explanation": "A dream: se fossero."
@@ -134,7 +141,8 @@
       "options": [
         "abitassimo",
         "abitiamo",
-        "abiteremmo"
+        "abiteremmo",
+        "abiteremo"
       ],
       "correct_index": 0,
       "explanation": "A dream: se abitassimo."
@@ -144,7 +152,8 @@
       "options": [
         "mangeresti",
         "mangia",
-        "mangiassi"
+        "mangiassi",
+        "mangiare"
       ],
       "correct_index": 1,
       "explanation": "It may well be so, then comes a command: mangia."
@@ -154,7 +163,8 @@
       "options": [
         "avessi",
         "avrei",
-        "ero"
+        "ero",
+        "avevo"
       ],
       "correct_index": 1,
       "explanation": "The other half takes \"avrei\": ti avrei aiutato."
@@ -164,7 +174,8 @@
       "options": [
         "avrai",
         "avessi",
-        "avresti"
+        "avresti",
+        "hai"
       ],
       "correct_index": 1,
       "explanation": "Too late: se avessi studiato."
@@ -174,7 +185,8 @@
       "options": [
         "avessimo",
         "saremmo",
-        "fossimo"
+        "fossimo",
+        "avremmo"
       ],
       "correct_index": 2,
       "explanation": "\"Partire\" goes with \"essere\": se fossimo partiti."
@@ -184,7 +196,8 @@
       "options": [
         "dormivi",
         "dormissi",
-        "dormirei"
+        "dormirei",
+        "dormirò"
       ],
       "correct_index": 2,
       "explanation": "The other half takes the conditional: dormirei."
@@ -194,7 +207,8 @@
       "options": [
         "dirai",
         "dicessi",
-        "diresti"
+        "diresti",
+        "dici"
       ],
       "correct_index": 1,
       "explanation": "A dream: se dicessi."
@@ -204,7 +218,8 @@
       "options": [
         "farà",
         "farebbe",
-        "facesse"
+        "facesse",
+        "fa"
       ],
       "correct_index": 2,
       "explanation": "A dream: se facesse."
@@ -214,7 +229,8 @@
       "options": [
         "chiamassi",
         "chiamavo",
-        "chiamo"
+        "chiamo",
+        "chiamare"
       ],
       "correct_index": 2,
       "explanation": "It may well happen: ti chiamo."
@@ -224,7 +240,8 @@
       "options": [
         "vorreste",
         "voleste",
-        "volete"
+        "volete",
+        "vorrete"
       ],
       "correct_index": 1,
       "explanation": "A dream: se voleste."
@@ -234,7 +251,8 @@
       "options": [
         "uscirebbe",
         "uscisse",
-        "esca"
+        "esca",
+        "uscirà"
       ],
       "correct_index": 0,
       "explanation": "The other half takes the conditional: uscirebbe."
@@ -244,7 +262,8 @@
       "options": [
         "avessi",
         "sarei",
-        "fossi"
+        "fossi",
+        "ero"
       ],
       "correct_index": 2,
       "explanation": "\"Essere\" goes with \"essere\": se non fossi stato."
@@ -254,7 +273,8 @@
       "options": [
         "vuoi",
         "vorresti",
-        "volessi"
+        "volessi",
+        "volere"
       ],
       "correct_index": 0,
       "explanation": "It may well be so: se vuoi."
@@ -264,7 +284,8 @@
       "options": [
         "consumassero",
         "consumano",
-        "consumerebbero"
+        "consumerebbero",
+        "consumeranno"
       ],
       "correct_index": 0,
       "explanation": "A dream: se consumassero."

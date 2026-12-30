@@ -53,7 +53,8 @@
       "options": [
         "drinks",
         "is drinking",
-        "drink"
+        "drink",
+        "drinking"
       ],
       "correct_index": 0,
       "explanation": "Szokásra utal az 'every morning', ezért egyszerű jelen kell, és 'he' után -s végzés."
@@ -63,7 +64,8 @@
       "options": [
         "play",
         "playing",
-        "plays"
+        "plays",
+        "played"
       ],
       "correct_index": 1,
       "explanation": "Az 'right now' jelzi, hogy éppen most folyik a cselekvés, így folyamatos jelen."
@@ -73,7 +75,8 @@
       "options": [
         "goes",
         "is going",
-        "go"
+        "go",
+        "going"
       ],
       "correct_index": 0,
       "explanation": "Rendszeres szokás, ezért egyszerű jelen, és 'she' után -s kerül."
@@ -83,7 +86,8 @@
       "options": [
         "cook",
         "are cooking",
-        "cooks"
+        "cooks",
+        "is cooking"
       ],
       "correct_index": 1,
       "explanation": "Az 'at the moment' jelzi az éppen zajló cselekvést, így folyamatos jelen."
@@ -93,7 +97,8 @@
       "options": [
         "watch",
         "am watching",
-        "watches"
+        "watches",
+        "watching"
       ],
       "correct_index": 0,
       "explanation": "Az 'every evening' rendszeres szokást fejez ki, ezért egyszerű jelen."
@@ -103,7 +108,8 @@
       "options": [
         "listen",
         "are listening",
-        "listens"
+        "listens",
+        "is listening"
       ],
       "correct_index": 1,
       "explanation": "Az 'now' jelzi az éppen zajló cselekvést, így folyamatos jelen szükséges."
@@ -113,7 +119,8 @@
       "options": [
         "rises",
         "is rising",
-        "rise"
+        "rise",
+        "rising"
       ],
       "correct_index": 0,
       "explanation": "Általános igazság, nem időhöz kötött, ezért egyszerű jelen."
@@ -123,7 +130,8 @@
       "options": [
         "does",
         "is doing",
-        "do"
+        "do",
+        "doing"
       ],
       "correct_index": 1,
       "explanation": "A 'now' mutatja, hogy éppen zajlik a cselekvés, így folyamatos jelen kell."
@@ -133,7 +141,8 @@
       "options": [
         "are",
         "is",
-        "am"
+        "am",
+        "be"
       ],
       "correct_index": 0,
       "explanation": "Általános igazság, többes szám, ezért 'are'."
@@ -143,7 +152,8 @@
       "options": [
         "relax",
         "are relaxing",
-        "relaxes"
+        "relaxes",
+        "relaxing"
       ],
       "correct_index": 0,
       "explanation": "Az 'usually' jelzi a szokást, ezért egyszerű jelen kell."
@@ -153,7 +163,8 @@
       "options": [
         "reads",
         "is reading",
-        "read"
+        "read",
+        "reading"
       ],
       "correct_index": 1,
       "explanation": "Az 'at the moment' jelzi az éppen zajló cselekvést, így folyamatos jelen."
@@ -163,7 +174,8 @@
       "options": [
         "speak",
         "am speaking",
-        "speaks"
+        "speaks",
+        "speaking"
       ],
       "correct_index": 0,
       "explanation": "Általános képesség, nem specifikus időhöz kötött, ezért egyszerű jelen."
@@ -173,7 +185,8 @@
       "options": [
         "have",
         "are having",
-        "has"
+        "has",
+        "having"
       ],
       "correct_index": 1,
       "explanation": "Az 'right now' az éppen zajló cselekvést jelzi, így folyamatos jelen szükséges."
@@ -183,7 +196,8 @@
       "options": [
         "arrives",
         "is arriving",
-        "arrive"
+        "arrive",
+        "arriving"
       ],
       "correct_index": 0,
       "explanation": "Az 'every day' rendszeres szokást fejez ki, ezért egyszerű jelen kell, 'arrives' alakkal."
@@ -193,7 +207,8 @@
       "options": [
         "is",
         "are",
-        "am"
+        "am",
+        "be"
       ],
       "correct_index": 0,
       "explanation": "Személyleírás, szinguláris harmadik személyben 'is' használatos."
@@ -203,7 +218,8 @@
       "options": [
         "play",
         "are playing",
-        "plays"
+        "plays",
+        "playing"
       ],
       "correct_index": 1,
       "explanation": "Az 'now' jelzi az éppen zajló cselekvést, így folyamatos jelen."
@@ -213,7 +229,8 @@
       "options": [
         "exercises",
         "is exercising",
-        "exercise"
+        "exercise",
+        "exercising"
       ],
       "correct_index": 0,
       "explanation": "Az 'five times a week' rendszeres szokást fejez ki, ezért egyszerű jelen."
@@ -223,7 +240,8 @@
       "options": [
         "clean",
         "am cleaning",
-        "cleans"
+        "cleans",
+        "is cleaning"
       ],
       "correct_index": 1,
       "explanation": "A 'now' jelzi, hogy éppen zajlik a cselekvés, így folyamatos jelen kell."
@@ -233,7 +251,8 @@
       "options": [
         "like",
         "are liking",
-        "likes"
+        "likes",
+        "liking"
       ],
       "correct_index": 0,
       "explanation": "Általános igazság az állatok viselkedéséről, ezért egyszerű jelen."
@@ -243,7 +262,8 @@
       "options": [
         "are",
         "is",
-        "am"
+        "am",
+        "be"
       ],
       "correct_index": 0,
       "explanation": "Személyhez 'you' után 'are' használatos, még akkor is, ha jellegzetes állapot."
@@ -253,7 +273,8 @@
       "options": [
         "goes",
         "is going",
-        "go"
+        "go",
+        "going"
       ],
       "correct_index": 0,
       "explanation": "Az 'twice a week' rendszeres szokást fejez ki, ezért egyszerű jelen kell."
@@ -263,7 +284,8 @@
       "options": [
         "watch",
         "are watching",
-        "watches"
+        "watches",
+        "is watching"
       ],
       "correct_index": 1,
       "explanation": "Az 'right now' az éppen zajló cselekvést jelzi, így folyamatos jelen."
@@ -273,7 +295,8 @@
       "options": [
         "is",
         "are",
-        "am"
+        "am",
+        "be"
       ],
       "correct_index": 0,
       "explanation": "Időjárás leírása, szinguláris semleges neműhöz 'is' használatos."
@@ -283,7 +306,8 @@
       "options": [
         "are",
         "is",
-        "am"
+        "am",
+        "be"
       ],
       "correct_index": 0,
       "explanation": "Személyi állapot, többes szám, ezért 'are'."
@@ -293,7 +317,8 @@
       "options": [
         "wash",
         "is washing",
-        "washes"
+        "washes",
+        "washing"
       ],
       "correct_index": 1,
       "explanation": "Az 'right now' az éppen zajló cselekvést jelzi, így folyamatos jelen."
@@ -303,7 +328,8 @@
       "options": [
         "live",
         "are living",
-        "lives"
+        "lives",
+        "living"
       ],
       "correct_index": 0,
       "explanation": "Általános igazság, habitális tény, ezért egyszerű jelen."
@@ -313,7 +339,8 @@
       "options": [
         "am",
         "is",
-        "are"
+        "are",
+        "be"
       ],
       "correct_index": 0,
       "explanation": "Szingulár első személy, 'am' használatos; az 'always' szokást jelent."
@@ -323,7 +350,8 @@
       "options": [
         "calls",
         "is calling",
-        "call"
+        "call",
+        "are calling"
       ],
       "correct_index": 1,
       "explanation": "Az 'now' jelzi az éppen zajló cselekvést, így folyamatos jelen."
@@ -333,7 +361,8 @@
       "options": [
         "are",
         "is",
-        "am"
+        "am",
+        "be"
       ],
       "correct_index": 0,
       "explanation": "Többes szám, rendszeres viselkedés, 'are' használatos."
@@ -343,7 +372,8 @@
       "options": [
         "eat",
         "are eating",
-        "eats"
+        "eats",
+        "is eating"
       ],
       "correct_index": 1,
       "explanation": "Az 'at the moment' az éppen zajló cselekvést jelzi, így folyamatos jelen."
@@ -353,7 +383,8 @@
       "options": [
         "listens",
         "is listening",
-        "listen"
+        "listen",
+        "listening"
       ],
       "correct_index": 0,
       "explanation": "Az 'every day' rendszeres szokást fejez ki, ezért egyszerű jelen, 'listens' alakkal."
@@ -363,7 +394,8 @@
       "options": [
         "write",
         "am writing",
-        "writes"
+        "writes",
+        "are writing"
       ],
       "correct_index": 1,
       "explanation": "Az 'right now' az éppen zajló cselekvést jelzi, így folyamatos jelen."
@@ -373,7 +405,8 @@
       "options": [
         "wakes up",
         "is waking up",
-        "wake up"
+        "wake up",
+        "waking up"
       ],
       "correct_index": 0,
       "explanation": "Az 'usually' rendszeres szokást jelent, ezért egyszerű jelen."
@@ -383,7 +416,8 @@
       "options": [
         "drink",
         "are drinking",
-        "drinks"
+        "drinks",
+        "drinking"
       ],
       "correct_index": 1,
       "explanation": "Az 'now' az éppen zajló cselekvést jelzi, így folyamatos jelen szükséges."
@@ -393,7 +427,8 @@
       "options": [
         "runs",
         "is running",
-        "run"
+        "run",
+        "running"
       ],
       "correct_index": 0,
       "explanation": "Az 'every morning' szokást fejez ki, ezért egyszerű jelen kell."
@@ -403,7 +438,8 @@
       "options": [
         "do",
         "am doing",
-        "does"
+        "does",
+        "is doing"
       ],
       "correct_index": 1,
       "explanation": "Az 'at the moment' az éppen zajló cselekvést jelzi, így folyamatos jelen."
@@ -413,7 +449,8 @@
       "options": [
         "fly",
         "are flying",
-        "flies"
+        "flies",
+        "flying"
       ],
       "correct_index": 0,
       "explanation": "Általános természeti viselkedés, ezért egyszerű jelen."
@@ -423,7 +460,8 @@
       "options": [
         "are",
         "is",
-        "am"
+        "am",
+        "be"
       ],
       "correct_index": 0,
       "explanation": "Személyi jellemzés, 'you' után 'are' használatos."
@@ -433,7 +471,8 @@
       "options": [
         "plays",
         "is playing",
-        "play"
+        "play",
+        "playing"
       ],
       "correct_index": 1,
       "explanation": "Az 'right now' az éppen zajló cselekvést jelzi, így folyamatos jelen."
@@ -443,7 +482,8 @@
       "options": [
         "is",
         "are",
-        "am"
+        "am",
+        "be"
       ],
       "correct_index": 0,
       "explanation": "Szingulár harmadik személy, 'is' használatos az 'usually' szokásjelöléssel."
@@ -451,9 +491,10 @@
     {
       "prompt": "We ___ now.",
       "options": [
-        "leave",
+        "to leave",
         "are leaving",
-        "leaves"
+        "leaves",
+        "is leaving"
       ],
       "correct_index": 1,
       "explanation": "Az 'now' az éppen zajló cselekvést jelzi, így folyamatos jelen szükséges."
@@ -463,7 +504,8 @@
       "options": [
         "shop",
         "am shopping",
-        "shops"
+        "shops",
+        "shopping"
       ],
       "correct_index": 0,
       "explanation": "Az 'usually' szokást fejez ki, ezért egyszerű jelen."
@@ -473,7 +515,8 @@
       "options": [
         "is",
         "are",
-        "am"
+        "am",
+        "be"
       ],
       "correct_index": 0,
       "explanation": "Szingulár harmadik személy, 'is' használatos az állapot leírásához."
@@ -483,7 +526,8 @@
       "options": [
         "play",
         "are playing",
-        "plays"
+        "plays",
+        "is playing"
       ],
       "correct_index": 1,
       "explanation": "Az 'at the moment' az éppen zajló cselekvést jelzi, így folyamatos jelen."
@@ -493,7 +537,8 @@
       "options": [
         "is",
         "are",
-        "am"
+        "am",
+        "be"
       ],
       "correct_index": 0,
       "explanation": "Szingulár harmadik személy szokásos állapot, 'is' használatos."
@@ -503,7 +548,8 @@
       "options": [
         "eat",
         "am eating",
-        "eats"
+        "eats",
+        "are eating"
       ],
       "correct_index": 1,
       "explanation": "Az 'right now' az éppen zajló cselekvést jelzi, így folyamatos jelen."
@@ -513,7 +559,8 @@
       "options": [
         "swims",
         "is swimming",
-        "swim"
+        "swim",
+        "swimming"
       ],
       "correct_index": 0,
       "explanation": "Az 'three times a week' rendszeres szokást fejez ki, ezért egyszerű jelen."
@@ -523,7 +570,8 @@
       "options": [
         "are",
         "is",
-        "am"
+        "am",
+        "be"
       ],
       "correct_index": 0,
       "explanation": "Többes szám, személyi állapot, 'are' használatos."
@@ -533,7 +581,8 @@
       "options": [
         "brushes",
         "is brushing",
-        "brush"
+        "brush",
+        "brushing"
       ],
       "correct_index": 1,
       "explanation": "Az 'now' az éppen zajló cselekvést jelzi, így folyamatos jelen szükséges."
@@ -543,7 +592,8 @@
       "options": [
         "plays",
         "is playing",
-        "play"
+        "play",
+        "playing"
       ],
       "correct_index": 0,
       "explanation": "'Every weekend' szokásra utal, ezért egyszerű jelennel és he után -s végződéssel kell használni."

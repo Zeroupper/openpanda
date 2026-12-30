@@ -79,7 +79,8 @@
       "options": [
         "qui",
         "dont",
-        "que"
+        "que",
+        "où"
       ],
       "correct_index": 0,
       "explanation": "The verb comes right after it: qui."
@@ -89,7 +90,8 @@
       "options": [
         "que",
         "dont",
-        "qui"
+        "qui",
+        "où"
       ],
       "correct_index": 0,
       "explanation": "A person comes after it: que."
@@ -99,7 +101,8 @@
       "options": [
         "que",
         "où",
-        "qui"
+        "qui",
+        "dont"
       ],
       "correct_index": 2,
       "explanation": "The verb comes right after it: qui."
@@ -109,7 +112,8 @@
       "options": [
         "qui",
         "dont",
-        "que"
+        "que",
+        "où"
       ],
       "correct_index": 2,
       "explanation": "A person comes after it: que."
@@ -119,7 +123,8 @@
       "options": [
         "que",
         "qui",
-        "où"
+        "où",
+        "dont"
       ],
       "correct_index": 2,
       "explanation": "A place: où."
@@ -129,7 +134,8 @@
       "options": [
         "qui",
         "où",
-        "que"
+        "que",
+        "dont"
       ],
       "correct_index": 1,
       "explanation": "Also for a time: où."
@@ -139,7 +145,8 @@
       "options": [
         "où",
         "que",
-        "dont"
+        "dont",
+        "qui"
       ],
       "correct_index": 2,
       "explanation": "\"Parler de\": dont."
@@ -149,7 +156,8 @@
       "options": [
         "qui",
         "que",
-        "dont"
+        "dont",
+        "où"
       ],
       "correct_index": 0,
       "explanation": "A person after \"avec\": qui."
@@ -159,7 +167,8 @@
       "options": [
         "ce qui",
         "ce que",
-        "que"
+        "que",
+        "ce dont"
       ],
       "correct_index": 1,
       "explanation": "\"What\", and a person after it: ce que."
@@ -169,7 +178,8 @@
       "options": [
         "Ce que",
         "Que",
-        "Ce qui"
+        "Ce qui",
+        "Qui"
       ],
       "correct_index": 2,
       "explanation": "\"What\", and the verb right after it: ce qui."
@@ -179,7 +189,8 @@
       "options": [
         "dont",
         "que",
-        "qui"
+        "qui",
+        "où"
       ],
       "correct_index": 0,
       "explanation": "\"Avoir besoin de\": ce dont."
@@ -189,7 +200,8 @@
       "options": [
         "que",
         "lequel",
-        "laquelle"
+        "laquelle",
+        "dont"
       ],
       "correct_index": 2,
       "explanation": "A thing after \"sur\", feminine: laquelle."
@@ -199,7 +211,8 @@
       "options": [
         "où",
         "qui",
-        "que"
+        "que",
+        "dont"
       ],
       "correct_index": 0,
       "explanation": "A place: où."
@@ -209,7 +222,8 @@
       "options": [
         "qui",
         "que",
-        "dont"
+        "dont",
+        "où"
       ],
       "correct_index": 1,
       "explanation": "A person comes after it: que."
@@ -219,7 +233,8 @@
       "options": [
         "que",
         "qui",
-        "qu'"
+        "qu'",
+        "dont"
       ],
       "correct_index": 1,
       "explanation": "The verb comes right after it, and \"qui\" never changes."
@@ -229,7 +244,8 @@
       "options": [
         "qui",
         "dont",
-        "que"
+        "que",
+        "où"
       ],
       "correct_index": 1,
       "explanation": "\"Whose\" is \"dont\"."
@@ -239,7 +255,8 @@
       "options": [
         "offertes",
         "offerts",
-        "offert"
+        "offert",
+        "offerte"
       ],
       "correct_index": 0,
       "explanation": "\"Les fleurs\" stands before \"a\", so the participle agrees."
@@ -249,7 +266,8 @@
       "options": [
         "laquelle",
         "lequel",
-        "que"
+        "que",
+        "lesquels"
       ],
       "correct_index": 1,
       "explanation": "A thing after \"avec\", masculine: lequel."
@@ -259,7 +277,8 @@
       "options": [
         "ce que",
         "qui",
-        "ce qui"
+        "ce qui",
+        "ce dont"
       ],
       "correct_index": 2,
       "explanation": "\"What\", and the verb right after it: ce qui."
@@ -269,7 +288,8 @@
       "options": [
         "dont",
         "qui",
-        "qu'"
+        "qu'",
+        "que"
       ],
       "correct_index": 2,
       "explanation": "A person comes after it, and before a vowel it is \"qu'\"."

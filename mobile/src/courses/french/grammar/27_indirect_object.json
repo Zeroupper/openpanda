@@ -58,7 +58,8 @@
       "options": [
         "le",
         "lui",
-        "leur"
+        "leur",
+        "l'"
       ],
       "correct_index": 1,
       "explanation": "\"To him\" is \"lui\"."
@@ -68,7 +69,8 @@
       "options": [
         "lui",
         "elle",
-        "la"
+        "la",
+        "le"
       ],
       "correct_index": 0,
       "explanation": "\"To her\" is also \"lui\"."
@@ -78,7 +80,8 @@
       "options": [
         "lui",
         "les",
-        "leur"
+        "leur",
+        "eux"
       ],
       "correct_index": 2,
       "explanation": "\"To them\" is \"leur\"."
@@ -88,7 +91,8 @@
       "options": [
         "m'",
         "me",
-        "moi"
+        "moi",
+        "mon"
       ],
       "correct_index": 1,
       "explanation": "\"To me\" is \"me\"."
@@ -98,7 +102,8 @@
       "options": [
         "t'",
         "te",
-        "toi"
+        "toi",
+        "tu"
       ],
       "correct_index": 1,
       "explanation": "\"To you\" is \"te\"."
@@ -108,7 +113,8 @@
       "options": [
         "le",
         "lui",
-        "l'"
+        "l'",
+        "leur"
       ],
       "correct_index": 1,
       "explanation": "You answer \"to\" somebody: lui."
@@ -118,7 +124,8 @@
       "options": [
         "leur",
         "les",
-        "leurs"
+        "leurs",
+        "eux"
       ],
       "correct_index": 0,
       "explanation": "\"To them\" is \"leur\", without an -s."
@@ -128,7 +135,8 @@
       "options": [
         "moi",
         "je",
-        "me"
+        "me",
+        "mon"
       ],
       "correct_index": 0,
       "explanation": "After \"pour\": moi."
@@ -138,7 +146,8 @@
       "options": [
         "nous",
         "on",
-        "notre"
+        "notre",
+        "nos"
       ],
       "correct_index": 0,
       "explanation": "After \"avec\": nous."
@@ -148,7 +157,8 @@
       "options": [
         "leur",
         "ils",
-        "eux"
+        "eux",
+        "les"
       ],
       "correct_index": 2,
       "explanation": "After \"chez\": eux."
@@ -158,7 +168,8 @@
       "options": [
         "lui",
         "le",
-        "il"
+        "il",
+        "son"
       ],
       "correct_index": 0,
       "explanation": "After \"avec\": lui."
@@ -168,7 +179,8 @@
       "options": [
         "leur",
         "lui",
-        "le"
+        "le",
+        "l'"
       ],
       "correct_index": 2,
       "explanation": "You see somebody, without \"à\": le."
@@ -178,7 +190,8 @@
       "options": [
         "lui",
         "l'",
-        "la"
+        "la",
+        "elle"
       ],
       "correct_index": 0,
       "explanation": "You ask \"to\" somebody: lui."
@@ -188,7 +201,8 @@
       "options": [
         "eux",
         "les",
-        "leur"
+        "leur",
+        "ils"
       ],
       "correct_index": 1,
       "explanation": "You listen to them, but in French without \"à\": les."
@@ -198,7 +212,8 @@
       "options": [
         "les",
         "leur",
-        "leurs"
+        "leurs",
+        "eux"
       ],
       "correct_index": 1,
       "explanation": "You explain \"to\" somebody: leur."
@@ -208,7 +223,8 @@
       "options": [
         "Me",
         "Moi",
-        "Mon"
+        "Mon",
+        "Ma"
       ],
       "correct_index": 1,
       "explanation": "To stress it: moi."
@@ -218,7 +234,8 @@
       "options": [
         "toi",
         "tu",
-        "te"
+        "te",
+        "ton"
       ],
       "correct_index": 0,
       "explanation": "After \"que\": toi."
@@ -228,7 +245,8 @@
       "options": [
         "m'",
         "moi",
-        "me"
+        "me",
+        "mon"
       ],
       "correct_index": 1,
       "explanation": "In a command it goes behind: donne-moi."
@@ -238,7 +256,8 @@
       "options": [
         "votre",
         "vous",
-        "te"
+        "te",
+        "vos"
       ],
       "correct_index": 1,
       "explanation": "\"Plaire à\": ça vous plaît."
@@ -248,7 +267,8 @@
       "options": [
         "toi",
         "te",
-        "ton"
+        "ton",
+        "tu"
       ],
       "correct_index": 0,
       "explanation": "After \"à\", for what belongs to you: à toi."

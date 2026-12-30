@@ -69,7 +69,8 @@
       "options": [
         "Blümer",
         "Blumes",
-        "Blumen"
+        "Blumen",
+        "Blume"
       ],
       "correct_index": 2,
       "explanation": "Nouns in -e add -n: die Blumen."
@@ -79,7 +80,8 @@
       "options": [
         "Kinds",
         "Kinder",
-        "Kinden"
+        "Kinden",
+        "Kinde"
       ],
       "correct_index": 1,
       "explanation": "\"Kind\" adds -er: die Kinder."
@@ -89,7 +91,8 @@
       "options": [
         "Hause",
         "Hauses",
-        "Häuser"
+        "Häuser",
+        "Häusen"
       ],
       "correct_index": 2,
       "explanation": "\"Haus\" adds -er and gets an umlaut: die Häuser."
@@ -99,7 +102,8 @@
       "options": [
         "Auto",
         "Autos",
-        "Autoen"
+        "Autoen",
+        "Äuto"
       ],
       "correct_index": 1,
       "explanation": "Words with another vowel than -e at the end mostly add -s: die Autos."
@@ -109,7 +113,8 @@
       "options": [
         "Der",
         "Das",
-        "Die"
+        "Die",
+        "Den"
       ],
       "correct_index": 2,
       "explanation": "In the plural \"the\" is always \"die\"."
@@ -119,7 +124,8 @@
       "options": [
         "Tags",
         "Tage",
-        "Täger"
+        "Täger",
+        "Tagen"
       ],
       "correct_index": 1,
       "explanation": "\"Tag\" adds -e: die Tage."
@@ -129,7 +135,8 @@
       "options": [
         "Frauen",
         "Fraus",
-        "Fräue"
+        "Fräue",
+        "Frau"
       ],
       "correct_index": 0,
       "explanation": "\"Frau\" adds -en: die Frauen."
@@ -139,7 +146,8 @@
       "options": [
         "Lehrer",
         "Lehrers",
-        "Lehreren"
+        "Lehreren",
+        "Lehre"
       ],
       "correct_index": 0,
       "explanation": "Masculine nouns in -er add nothing: die Lehrer."
@@ -149,7 +157,8 @@
       "options": [
         "Freundins",
         "Freundinnen",
-        "Freundinen"
+        "Freundinen",
+        "Freunden"
       ],
       "correct_index": 1,
       "explanation": "Nouns in -in add -nen: die Freundinnen."
@@ -159,7 +168,8 @@
       "options": [
         "Mädchen",
         "Mädchens",
-        "Mädchene"
+        "Mädchene",
+        "Mädchener"
       ],
       "correct_index": 0,
       "explanation": "Nouns in -chen add nothing: die Mädchen."
@@ -169,7 +179,8 @@
       "options": [
         "Stuhls",
         "Stuhlen",
-        "Stühle"
+        "Stühle",
+        "Stuhle"
       ],
       "correct_index": 2,
       "explanation": "\"Stuhl\" adds -e and gets an umlaut: die Stühle."
@@ -179,7 +190,8 @@
       "options": [
         "Hunds",
         "Hunden",
-        "Hunde"
+        "Hunde",
+        "Hund"
       ],
       "correct_index": 2,
       "explanation": "\"Hund\" adds -e: zwei Hunde."
@@ -189,7 +201,8 @@
       "options": [
         "Apfels",
         "Apfeln",
-        "Äpfel"
+        "Äpfel",
+        "Äpfeln"
       ],
       "correct_index": 2,
       "explanation": "\"Apfel\" only gets an umlaut: fünf Äpfel."
@@ -199,7 +212,8 @@
       "options": [
         "Buchen",
         "Bücher",
-        "Buchs"
+        "Buchs",
+        "Buch"
       ],
       "correct_index": 1,
       "explanation": "\"Buch\" adds -er and gets an umlaut: viele Bücher."
@@ -209,7 +223,8 @@
       "options": [
         "Fensters",
         "Fenstern",
-        "Fenster"
+        "Fenster",
+        "Fenstere"
       ],
       "correct_index": 2,
       "explanation": "Neuter nouns in -er add nothing: zwei Fenster."
@@ -219,7 +234,8 @@
       "options": [
         "Brudern",
         "Brüder",
-        "Bruders"
+        "Bruders",
+        "Bruder"
       ],
       "correct_index": 1,
       "explanation": "\"Bruder\" only gets an umlaut: drei Brüder."
@@ -229,7 +245,8 @@
       "options": [
         "Bäume",
         "Baums",
-        "Baumen"
+        "Baumen",
+        "Baum"
       ],
       "correct_index": 0,
       "explanation": "\"Baum\" adds -e and gets an umlaut: viele Bäume."
@@ -239,7 +256,8 @@
       "options": [
         "Tassen",
         "Tasses",
-        "Tässe"
+        "Tässe",
+        "Tasse"
       ],
       "correct_index": 0,
       "explanation": "Nouns in -e add -n: vier Tassen."
@@ -249,7 +267,8 @@
       "options": [
         "Zimmern",
         "Zimmer",
-        "Zimmers"
+        "Zimmers",
+        "Zimmere"
       ],
       "correct_index": 1,
       "explanation": "Neuter nouns in -er add nothing: fünfzig Zimmer."
@@ -259,7 +278,8 @@
       "options": [
         "Foten",
         "Fotos",
-        "Fotoe"
+        "Fotoe",
+        "Foto"
       ],
       "correct_index": 1,
       "explanation": "\"Foto\" adds -s: viele Fotos."
@@ -269,7 +289,8 @@
       "options": [
         "Die",
         "Der",
-        "Das"
+        "Das",
+        "Den"
       ],
       "correct_index": 0,
       "explanation": "One book is \"das Buch\", but the plural is always \"die\"."

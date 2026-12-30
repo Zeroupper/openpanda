@@ -61,7 +61,8 @@
       "options": [
         "Mis",
         "Yo",
-        "Mi"
+        "Mi",
+        "Mí"
       ],
       "correct_index": 2,
       "explanation": "One house: mi."
@@ -71,7 +72,8 @@
       "options": [
         "Mi",
         "Míos",
-        "Mis"
+        "Mis",
+        "Yo"
       ],
       "correct_index": 2,
       "explanation": "Several brothers: mis."
@@ -81,7 +83,8 @@
       "options": [
         "tus",
         "tu",
-        "tú"
+        "tú",
+        "tuyo"
       ],
       "correct_index": 1,
       "explanation": "One car: tu, without an accent. \"Tú\" is \"you\"."
@@ -91,7 +94,8 @@
       "options": [
         "tus",
         "tú",
-        "tu"
+        "tu",
+        "tuyo"
       ],
       "correct_index": 0,
       "explanation": "Several keys: tus."
@@ -101,7 +105,8 @@
       "options": [
         "sus",
         "su",
-        "ella"
+        "ella",
+        "suya"
       ],
       "correct_index": 1,
       "explanation": "\"Her\" with one thing or person is \"su\"."
@@ -111,7 +116,8 @@
       "options": [
         "sus",
         "él",
-        "su"
+        "su",
+        "suyos"
       ],
       "correct_index": 0,
       "explanation": "\"His\" with several things is \"sus\"."
@@ -121,7 +127,8 @@
       "options": [
         "Nuestro",
         "Nuestra",
-        "Nuestras"
+        "Nuestras",
+        "Nosotros"
       ],
       "correct_index": 1,
       "explanation": "\"Escuela\" is feminine singular: nuestra."
@@ -131,7 +138,8 @@
       "options": [
         "Nuestro",
         "Nuestras",
-        "Nuestros"
+        "Nuestros",
+        "Nosotros"
       ],
       "correct_index": 2,
       "explanation": "\"Amigos\" is masculine plural: nuestros."
@@ -141,7 +149,8 @@
       "options": [
         "Ana's libro",
         "el libro de Ana",
-        "el Ana libro"
+        "el Ana libro",
+        "el libro Ana"
       ],
       "correct_index": 1,
       "explanation": "Spanish has no 's: the book of Ana."
@@ -151,7 +160,8 @@
       "options": [
         "de",
         "a",
-        "en"
+        "en",
+        "con"
       ],
       "correct_index": 0,
       "explanation": "Whose something is takes \"de\"."
@@ -161,7 +171,8 @@
       "options": [
         "nuestros",
         "su",
-        "sus"
+        "sus",
+        "suya"
       ],
       "correct_index": 1,
       "explanation": "\"Their\" with one house is \"su\": it agrees with the thing."
@@ -171,7 +182,8 @@
       "options": [
         "Nuestros",
         "Nuestra",
-        "Nuestro"
+        "Nuestro",
+        "Nuestras"
       ],
       "correct_index": 1,
       "explanation": "\"Hija\" is feminine singular: nuestra."
@@ -181,7 +193,8 @@
       "options": [
         "sus",
         "su",
-        "tu"
+        "tu",
+        "suyo"
       ],
       "correct_index": 1,
       "explanation": "To a stranger you say \"su\"; \"tu\" is for friends."
@@ -191,7 +204,8 @@
       "options": [
         "él",
         "su",
-        "sus"
+        "sus",
+        "suya"
       ],
       "correct_index": 1,
       "explanation": "\"His\" with one person is \"su\"."
@@ -201,7 +215,8 @@
       "options": [
         "tú",
         "tus",
-        "tu"
+        "tu",
+        "tuyo"
       ],
       "correct_index": 2,
       "explanation": "One book: \"tu\". \"Tú\" with the accent is \"you\"."
@@ -211,7 +226,8 @@
       "options": [
         "mi",
         "mis",
-        "míos"
+        "míos",
+        "yo"
       ],
       "correct_index": 1,
       "explanation": "Several shoes: \"mis\"."
@@ -221,7 +237,8 @@
       "options": [
         "mi hermana's carro",
         "el carro de mi hermana",
-        "el carro mi hermana"
+        "el carro mi hermana",
+        "el carro a mi hermana"
       ],
       "correct_index": 1,
       "explanation": "There is no 's: you say \"de\"."
@@ -231,7 +248,8 @@
       "options": [
         "mi",
         "mis",
-        "mío"
+        "mío",
+        "yo"
       ],
       "correct_index": 1,
       "explanation": "Several: \"mis\"."
@@ -241,7 +259,8 @@
       "options": [
         "sus",
         "su",
-        "suyos"
+        "suyos",
+        "ellos"
       ],
       "correct_index": 1,
       "explanation": "One dog: \"su\", also with several owners."
@@ -251,7 +270,8 @@
       "options": [
         "Nuestros",
         "Nuestras",
-        "Nuestro"
+        "Nuestro",
+        "Nosotros"
       ],
       "correct_index": 0,
       "explanation": "Several, and \"profesores\" is masculine."

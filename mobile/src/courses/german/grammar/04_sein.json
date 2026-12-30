@@ -52,7 +52,8 @@
       "options": [
         "bist",
         "bin",
-        "ist"
+        "ist",
+        "sind"
       ],
       "correct_index": 1,
       "explanation": "Ich bin."
@@ -62,7 +63,8 @@
       "options": [
         "bin",
         "bist",
-        "ist"
+        "ist",
+        "seid"
       ],
       "correct_index": 1,
       "explanation": "Du bist."
@@ -72,7 +74,8 @@
       "options": [
         "bist",
         "sind",
-        "ist"
+        "ist",
+        "bin"
       ],
       "correct_index": 2,
       "explanation": "Lena is \"she\": sie ist."
@@ -82,7 +85,8 @@
       "options": [
         "sind",
         "seid",
-        "ist"
+        "ist",
+        "bin"
       ],
       "correct_index": 0,
       "explanation": "Wir sind."
@@ -92,7 +96,8 @@
       "options": [
         "seid",
         "sind",
-        "bist"
+        "bist",
+        "ist"
       ],
       "correct_index": 0,
       "explanation": "Ihr seid."
@@ -102,7 +107,8 @@
       "options": [
         "seid",
         "sind",
-        "ist"
+        "ist",
+        "bist"
       ],
       "correct_index": 1,
       "explanation": "Two people are \"they\": sie sind."
@@ -112,7 +118,8 @@
       "options": [
         "ist",
         "seid",
-        "sind"
+        "sind",
+        "bist"
       ],
       "correct_index": 2,
       "explanation": "The polite \"Sie\" takes the form of \"they\": Sie sind."
@@ -122,7 +129,8 @@
       "options": [
         "ist",
         "sind",
-        "bist"
+        "bist",
+        "seid"
       ],
       "correct_index": 0,
       "explanation": "One thing: ist."
@@ -132,7 +140,8 @@
       "options": [
         "ist",
         "seid",
-        "sind"
+        "sind",
+        "bist"
       ],
       "correct_index": 2,
       "explanation": "The shoes are \"they\": sind."
@@ -142,7 +151,8 @@
       "options": [
         "sind",
         "seid",
-        "bist"
+        "bist",
+        "ist"
       ],
       "correct_index": 1,
       "explanation": "Ihr seid."
@@ -152,7 +162,8 @@
       "options": [
         "sind",
         "seid",
-        "bin"
+        "bin",
+        "ist"
       ],
       "correct_index": 0,
       "explanation": "\"My brother and I\" is \"we\": wir sind."
@@ -162,7 +173,8 @@
       "options": [
         "bist",
         "sind",
-        "seid"
+        "seid",
+        "ist"
       ],
       "correct_index": 2,
       "explanation": "\"You and Paul\" is \"you\" for several: ihr seid."
@@ -172,7 +184,8 @@
       "options": [
         "Es",
         "Er",
-        "Sie"
+        "Sie",
+        "Ihn"
       ],
       "correct_index": 1,
       "explanation": "\"Der Film\" is masculine, so \"it\" is \"er\"."
@@ -182,7 +195,8 @@
       "options": [
         "Sie",
         "Es",
-        "Er"
+        "Er",
+        "Ihr"
       ],
       "correct_index": 0,
       "explanation": "\"Die Lampe\" is feminine, so \"it\" is \"sie\"."
@@ -192,7 +206,8 @@
       "options": [
         "Sie",
         "Er",
-        "Es"
+        "Es",
+        "Ihm"
       ],
       "correct_index": 2,
       "explanation": "\"Das Auto\" is neuter, so \"it\" is \"es\"."
@@ -202,7 +217,8 @@
       "options": [
         "sind",
         "seid",
-        "ist"
+        "ist",
+        "bist"
       ],
       "correct_index": 0,
       "explanation": "The children are \"they\": sind."
@@ -212,7 +228,8 @@
       "options": [
         "ist",
         "sind",
-        "bist"
+        "bist",
+        "seid"
       ],
       "correct_index": 0,
       "explanation": "It is Monday: heute ist Montag."
@@ -222,7 +239,8 @@
       "options": [
         "Bin",
         "Bist",
-        "Ist"
+        "Ist",
+        "Seid"
       ],
       "correct_index": 1,
       "explanation": "Du bist, and in a question the verb comes first."
@@ -232,7 +250,8 @@
       "options": [
         "sind",
         "bist",
-        "ist"
+        "ist",
+        "seid"
       ],
       "correct_index": 2,
       "explanation": "\"What time is it?\" is \"Wie spät ist es?\"."
@@ -242,7 +261,8 @@
       "options": [
         "Es",
         "Sie",
-        "Er"
+        "Er",
+        "Ihn"
       ],
       "correct_index": 2,
       "explanation": "\"Der Tisch\" is masculine, so \"it\" is \"er\"."
@@ -252,7 +272,8 @@
       "options": [
         "seid",
         "ist",
-        "sind"
+        "sind",
+        "bist"
       ],
       "correct_index": 2,
       "explanation": "Parents are \"they\": sind."

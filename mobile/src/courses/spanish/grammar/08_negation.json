@@ -63,7 +63,8 @@
       "options": [
         "no como",
         "como no",
-        "no comer"
+        "no comer",
+        "no comes"
       ],
       "correct_index": 0,
       "explanation": "\"No\" goes in front of the verb."
@@ -73,7 +74,8 @@
       "options": [
         "ella no trabaja",
         "ella trabaja no",
-        "ella no hace trabajar"
+        "ella no hace trabajar",
+        "ella no trabajar"
       ],
       "correct_index": 0,
       "explanation": "No word for \"does\": just \"no\" and the verb."
@@ -83,7 +85,8 @@
       "options": [
         "alguien",
         "nada",
-        "algo"
+        "algo",
+        "nadie"
       ],
       "correct_index": 1,
       "explanation": "After \"no\", \"anything\" is \"nada\"."
@@ -93,7 +96,8 @@
       "options": [
         "algo",
         "alguien",
-        "nadie"
+        "nadie",
+        "nada"
       ],
       "correct_index": 2,
       "explanation": "After \"no\", \"anybody\" is \"nadie\"."
@@ -103,7 +107,8 @@
       "options": [
         "Nada",
         "Nunca",
-        "Nadie"
+        "Nadie",
+        "Tampoco"
       ],
       "correct_index": 1,
       "explanation": "\"Never\" is \"nunca\"; in front of the verb it needs no \"no\"."
@@ -113,7 +118,8 @@
       "options": [
         "Nadie",
         "Nada",
-        "Nunca"
+        "Nunca",
+        "Tampoco"
       ],
       "correct_index": 0,
       "explanation": "\"Nobody\" is \"nadie\"."
@@ -123,7 +129,8 @@
       "options": [
         "tengo no",
         "tengo",
-        "no tengo"
+        "no tengo",
+        "no tener"
       ],
       "correct_index": 2,
       "explanation": "The first \"no\" answers, the verb needs its own."
@@ -133,7 +140,8 @@
       "options": [
         "nadie",
         "siempre",
-        "nunca"
+        "nunca",
+        "nada"
       ],
       "correct_index": 2,
       "explanation": "After \"no\", \"ever\" is \"nunca\"."
@@ -143,7 +151,8 @@
       "options": [
         "nada",
         "también",
-        "tampoco"
+        "tampoco",
+        "nadie"
       ],
       "correct_index": 2,
       "explanation": "\"Not either\" is \"tampoco\"; \"también\" is only for positive sentences."
@@ -153,7 +162,8 @@
       "options": [
         "tener",
         "tiene que",
-        "tengo"
+        "tengo",
+        "tenido"
       ],
       "correct_index": 2,
       "explanation": "The verb keeps its normal form after \"no\": no tengo."
@@ -163,7 +173,8 @@
       "options": [
         "No hay nada",
         "No nada hay",
-        "Hay no nada"
+        "Hay no nada",
+        "Nada no hay"
       ],
       "correct_index": 0,
       "explanation": "\"No\" comes before the verb, \"nada\" after it."
@@ -173,7 +184,8 @@
       "options": [
         "no entiendo",
         "entiendo no",
-        "no hago entender"
+        "no hago entender",
+        "no entender"
       ],
       "correct_index": 0,
       "explanation": "No word for \"do\": just \"no\" and the verb."
@@ -183,7 +195,8 @@
       "options": [
         "no está",
         "no es",
-        "está no"
+        "está no",
+        "no estar"
       ],
       "correct_index": 0,
       "explanation": "\"No\" goes before the verb, and a place takes \"estar\"."
@@ -193,7 +206,8 @@
       "options": [
         "nadie",
         "nada",
-        "alguien"
+        "alguien",
+        "algo"
       ],
       "correct_index": 0,
       "explanation": "A person is \"nadie\"; \"nada\" is for things."
@@ -203,7 +217,8 @@
       "options": [
         "no hacemos tener tiempo",
         "tenemos no tiempo",
-        "no tenemos tiempo"
+        "no tenemos tiempo",
+        "no tener tiempo"
       ],
       "correct_index": 2,
       "explanation": "\"No\" stands right before the verb, and there is no \"do\"."
@@ -213,7 +228,8 @@
       "options": [
         "nada",
         "no",
-        "nadie"
+        "nadie",
+        "nunca"
       ],
       "correct_index": 1,
       "explanation": "Not is \"no\"."
@@ -223,7 +239,8 @@
       "options": [
         "nadie",
         "nunca",
-        "nada"
+        "nada",
+        "algo"
       ],
       "correct_index": 0,
       "explanation": "Anybody after \"no\" is \"nadie\"."
@@ -233,7 +250,8 @@
       "options": [
         "nadie",
         "nada",
-        "nunca"
+        "nunca",
+        "algo"
       ],
       "correct_index": 1,
       "explanation": "Anything after \"no\" is \"nada\"."
@@ -243,7 +261,8 @@
       "options": [
         "nada",
         "nunca",
-        "nadie"
+        "nadie",
+        "tampoco"
       ],
       "correct_index": 1,
       "explanation": "Never is \"nunca\"."
@@ -253,7 +272,8 @@
       "options": [
         "ninguno",
         "ningún",
-        "ninguna"
+        "ninguna",
+        "nada"
       ],
       "correct_index": 1,
       "explanation": "Before a masculine noun \"ninguno\" becomes \"ningún\"."

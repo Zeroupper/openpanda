@@ -83,7 +83,8 @@
       "options": [
         "wird",
         "hat",
-        "ist"
+        "ist",
+        "werden"
       ],
       "correct_index": 0,
       "explanation": "It is happening now: \"werden\"."
@@ -93,7 +94,8 @@
       "options": [
         "wird",
         "werden",
-        "hat"
+        "hat",
+        "ist"
       ],
       "correct_index": 0,
       "explanation": "One language: es wird gesprochen."
@@ -103,7 +105,8 @@
       "options": [
         "werden",
         "haben",
-        "wird"
+        "wird",
+        "sein"
       ],
       "correct_index": 0,
       "explanation": "Several letters: sie werden geschrieben."
@@ -113,7 +116,8 @@
       "options": [
         "hat",
         "wurde",
-        "würde"
+        "würde",
+        "wurden"
       ],
       "correct_index": 1,
       "explanation": "\"Was built\" is \"wurde gebaut\"."
@@ -123,7 +127,8 @@
       "options": [
         "werden",
         "geworden",
-        "worden"
+        "worden",
+        "wurde"
       ],
       "correct_index": 2,
       "explanation": "\"Has been\" is \"ist ... worden\", without ge-."
@@ -133,7 +138,8 @@
       "options": [
         "mit",
         "von",
-        "bei"
+        "bei",
+        "aus"
       ],
       "correct_index": 1,
       "explanation": "\"By\" is \"von\"."
@@ -143,7 +149,8 @@
       "options": [
         "werden",
         "wird",
-        "worden"
+        "worden",
+        "wurde"
       ],
       "correct_index": 0,
       "explanation": "After a modal verb \"werden\" stays in the basic form."
@@ -153,7 +160,8 @@
       "options": [
         "meinem",
         "meinen",
-        "mein"
+        "mein",
+        "meiner"
       ],
       "correct_index": 0,
       "explanation": "\"Von\" takes the dative: von meinem Vater."
@@ -163,7 +171,8 @@
       "options": [
         "würden",
         "wurden",
-        "wurde"
+        "wurde",
+        "haben"
       ],
       "correct_index": 1,
       "explanation": "Several trees in the past: sie wurden."
@@ -173,7 +182,8 @@
       "options": [
         "sprechen",
         "spricht",
-        "wird gesprochen"
+        "wird gesprochen",
+        "gesprochen"
       ],
       "correct_index": 1,
       "explanation": "With \"man\" the verb is like with \"er\": man spricht."
@@ -183,7 +193,8 @@
       "options": [
         "unterschreibt",
         "unterschreiben",
-        "unterschrieben"
+        "unterschrieben",
+        "untergeschrieben"
       ],
       "correct_index": 2,
       "explanation": "The passive takes the second form: unterschrieben."
@@ -193,7 +204,8 @@
       "options": [
         "wurden",
         "geworden",
-        "worden"
+        "worden",
+        "werden"
       ],
       "correct_index": 2,
       "explanation": "\"Has been\" is \"ist ... worden\", without ge-."
@@ -203,7 +215,8 @@
       "options": [
         "wurdest",
         "hast",
-        "würdest"
+        "würdest",
+        "wurde"
       ],
       "correct_index": 0,
       "explanation": "\"When were you born?\" is \"Wann wurdest du geboren?\"."
@@ -213,7 +226,8 @@
       "options": [
         "wird",
         "werden",
-        "wurden"
+        "wurden",
+        "hat"
       ],
       "correct_index": 0,
       "explanation": "It happens every day: er wird geöffnet."
@@ -223,7 +237,8 @@
       "options": [
         "wird",
         "werden",
-        "haben"
+        "haben",
+        "wurde"
       ],
       "correct_index": 1,
       "explanation": "Several windows: sie werden geputzt."
@@ -233,7 +248,8 @@
       "options": [
         "wird",
         "worden",
-        "werden"
+        "werden",
+        "wurde"
       ],
       "correct_index": 2,
       "explanation": "After a modal verb \"werden\" stays in the basic form."
@@ -243,7 +259,8 @@
       "options": [
         "meiner",
         "meine",
-        "meinem"
+        "meinem",
+        "meinen"
       ],
       "correct_index": 0,
       "explanation": "\"Von\" takes the dative: von meiner Oma."
@@ -253,7 +270,8 @@
       "options": [
         "geoffen",
         "geöffnet",
-        "geöffnen"
+        "geöffnen",
+        "geöffnt"
       ],
       "correct_index": 1,
       "explanation": "\"Öffnen\" is regular: geöffnet."
@@ -263,7 +281,8 @@
       "options": [
         "würde",
         "wurde",
-        "habe"
+        "habe",
+        "wurden"
       ],
       "correct_index": 1,
       "explanation": "\"I was not asked\" is \"ich wurde nicht gefragt\"."
@@ -273,7 +292,8 @@
       "options": [
         "hat",
         "ist",
-        "wird"
+        "wird",
+        "sind"
       ],
       "correct_index": 1,
       "explanation": "\"Has been paid\" is \"ist bezahlt worden\"."
@@ -283,7 +303,8 @@
       "options": [
         "Man",
         "Es",
-        "Wird"
+        "Wird",
+        "Wer"
       ],
       "correct_index": 0,
       "explanation": "\"People, you, one\" is \"man\"."

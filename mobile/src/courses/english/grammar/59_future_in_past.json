@@ -49,7 +49,8 @@
       "options": [
         "was going to",
         "will",
-        "am going to"
+        "am going to",
+        "was going"
       ],
       "correct_index": 0,
       "explanation": "Meghiúsult terv a múltban: 'was going to'."
@@ -59,7 +60,8 @@
       "options": [
         "leave",
         "leaving",
-        "to leave"
+        "to leave",
+        "left"
       ],
       "correct_index": 2,
       "explanation": "'be about to' + alapalak."
@@ -69,7 +71,8 @@
       "options": [
         "due for",
         "about of",
-        "bound"
+        "bound",
+        "bounded"
       ],
       "correct_index": 2,
       "explanation": "'be bound to' = biztosan."
@@ -79,7 +82,8 @@
       "options": [
         "on the point",
         "bound of",
-        "due"
+        "due",
+        "about of"
       ],
       "correct_index": 2,
       "explanation": "'be due to' = menetrend szerint."
@@ -89,7 +93,8 @@
       "options": [
         "to visiting",
         "visit",
-        "to visit"
+        "to visit",
+        "visits"
       ],
       "correct_index": 2,
       "explanation": "Hivatalos terv: 'is to' + alapalak."
@@ -99,7 +104,8 @@
       "options": [
         "would",
         "is going to",
-        "will"
+        "will",
+        "would to"
       ],
       "correct_index": 0,
       "explanation": "Jövő a múltból nézve: 'would'."
@@ -109,7 +115,8 @@
       "options": [
         "about",
         "due of",
-        "bound"
+        "bound",
+        "about for"
       ],
       "correct_index": 0,
       "explanation": "'was about to' = éppen készült."
@@ -119,7 +126,8 @@
       "options": [
         "to leave",
         "leave",
-        "leaving"
+        "leaving",
+        "left"
       ],
       "correct_index": 2,
       "explanation": "'on the point of' + -ing."
@@ -129,7 +137,8 @@
       "options": [
         "not",
         "to not to",
-        "not to"
+        "not to",
+        "don't"
       ],
       "correct_index": 2,
       "explanation": "'be not to' = tilos."
@@ -139,7 +148,8 @@
       "options": [
         "were",
         "would",
-        "was"
+        "was",
+        "are"
       ],
       "correct_index": 0,
       "explanation": "Meghiúsult terv: 'were to have' + harmadik alak."
@@ -149,7 +159,8 @@
       "options": [
         "would",
         "is going to",
-        "will"
+        "will",
+        "would to"
       ],
       "correct_index": 0,
       "explanation": "A múlt idejű 'said' után 'would'."
@@ -159,7 +170,8 @@
       "options": [
         "is going to",
         "was going to",
-        "will"
+        "will",
+        "was going"
       ],
       "correct_index": 1,
       "explanation": "A múltból nézett jövő: 'was going to'."
@@ -169,7 +181,8 @@
       "options": [
         "are",
         "be",
-        "will"
+        "will",
+        "is"
       ],
       "correct_index": 0,
       "explanation": "'if we are to' = ha sikert akarunk."
@@ -179,7 +192,8 @@
       "options": [
         "due of",
         "about for",
-        "bound"
+        "bound",
+        "bound for"
       ],
       "correct_index": 2,
       "explanation": "'be bound to' = biztosan."
@@ -189,7 +203,8 @@
       "options": [
         "for in",
         "to",
-        "in"
+        "in",
+        "at"
       ],
       "correct_index": 2,
       "explanation": "'due in' + hónap = júniusra várják."
@@ -199,7 +214,8 @@
       "options": [
         "am about",
         "was about",
-        "was bound for"
+        "was bound for",
+        "were about"
       ],
       "correct_index": 1,
       "explanation": "'was about to' = éppen készült."
@@ -209,7 +225,8 @@
       "options": [
         "I was about leaving",
         "I am about to leave",
-        "I was about to leave"
+        "I was about to leave",
+        "I was about leave"
       ],
       "correct_index": 2,
       "explanation": "'was about to' + alapalak."
@@ -219,7 +236,8 @@
       "options": [
         "are never to",
         "will never",
-        "would never"
+        "would never",
+        "never would to"
       ],
       "correct_index": 2,
       "explanation": "A múltból nézett jövő: 'would'."
@@ -229,7 +247,8 @@
       "options": [
         "that he be",
         "being",
-        "to be"
+        "to be",
+        "be"
       ],
       "correct_index": 2,
       "explanation": "'be sure to' = biztosan."
@@ -239,7 +258,8 @@
       "options": [
         "be opened",
         "to open it",
-        "to be opened"
+        "to be opened",
+        "to being opened"
       ],
       "correct_index": 2,
       "explanation": "Hivatalos terv, szenvedő: 'is to be' + harmadik alak."

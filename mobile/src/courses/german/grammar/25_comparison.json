@@ -67,7 +67,8 @@
       "options": [
         "mehr alt",
         "alter",
-        "älter"
+        "älter",
+        "am ältesten"
       ],
       "correct_index": 2,
       "explanation": "\"Alt\" gets an umlaut and -er: älter."
@@ -77,7 +78,8 @@
       "options": [
         "schneller",
         "am schnellsten",
-        "mehr schnell"
+        "mehr schnell",
+        "schnell"
       ],
       "correct_index": 0,
       "explanation": "Add -er: schneller."
@@ -87,7 +89,8 @@
       "options": [
         "wie",
         "als",
-        "dann"
+        "dann",
+        "dass"
       ],
       "correct_index": 1,
       "explanation": "\"Than\" is \"als\"."
@@ -97,7 +100,8 @@
       "options": [
         "denn",
         "als",
-        "wie"
+        "wie",
+        "dass"
       ],
       "correct_index": 2,
       "explanation": "\"As ... as\" is \"so ... wie\"."
@@ -107,7 +111,8 @@
       "options": [
         "güter",
         "besser",
-        "guter"
+        "guter",
+        "gut"
       ],
       "correct_index": 1,
       "explanation": "\"Gut\" is irregular: besser."
@@ -117,7 +122,8 @@
       "options": [
         "kälter",
         "kalter",
-        "mehr kalt"
+        "mehr kalt",
+        "am kältesten"
       ],
       "correct_index": 0,
       "explanation": "\"Kalt\" gets an umlaut and -er: kälter."
@@ -127,7 +133,8 @@
       "options": [
         "am schneller",
         "am schnellsten",
-        "schnellsten"
+        "schnellsten",
+        "schneller"
       ],
       "correct_index": 1,
       "explanation": "\"Fastest\" is \"am schnellsten\"."
@@ -137,7 +144,8 @@
       "options": [
         "am meisten",
         "mehr",
-        "vieler"
+        "vieler",
+        "viel"
       ],
       "correct_index": 1,
       "explanation": "\"Viel\" is irregular: mehr."
@@ -147,7 +155,8 @@
       "options": [
         "gerner",
         "lieber",
-        "besser gern"
+        "besser gern",
+        "am liebsten"
       ],
       "correct_index": 1,
       "explanation": "\"Gern\" is irregular: lieber."
@@ -157,7 +166,8 @@
       "options": [
         "am lieber",
         "am gernsten",
-        "am liebsten"
+        "am liebsten",
+        "liebsten"
       ],
       "correct_index": 2,
       "explanation": "\"Gern\" becomes \"am liebsten\"."
@@ -167,7 +177,8 @@
       "options": [
         "höcher",
         "höher",
-        "hocher"
+        "hocher",
+        "am höchsten"
       ],
       "correct_index": 1,
       "explanation": "\"Hoch\" loses its c: höher."
@@ -177,7 +188,8 @@
       "options": [
         "am teuer",
         "teurer",
-        "mehr teuer"
+        "mehr teuer",
+        "am teuersten"
       ],
       "correct_index": 1,
       "explanation": "\"Teuer\" loses an e: teurer."
@@ -187,7 +199,8 @@
       "options": [
         "interessantest",
         "mehr interessant",
-        "interessanter"
+        "interessanter",
+        "am interessantesten"
       ],
       "correct_index": 2,
       "explanation": "Long words also get -er: interessanter."
@@ -197,7 +210,8 @@
       "options": [
         "am langsten",
         "am länger",
-        "am längsten"
+        "am längsten",
+        "längsten"
       ],
       "correct_index": 2,
       "explanation": "\"Lang\" gets an umlaut: am längsten."
@@ -207,7 +221,8 @@
       "options": [
         "als",
         "wie",
-        "dass"
+        "dass",
+        "denn"
       ],
       "correct_index": 1,
       "explanation": "\"Not as ... as\" is \"nicht so ... wie\"."
@@ -217,7 +232,8 @@
       "options": [
         "junger",
         "jünger",
-        "mehr jung"
+        "mehr jung",
+        "am jüngsten"
       ],
       "correct_index": 1,
       "explanation": "\"Jung\" gets an umlaut and -er: jünger."
@@ -227,7 +243,8 @@
       "options": [
         "am gutesten",
         "am besten",
-        "am besser"
+        "am besser",
+        "besten"
       ],
       "correct_index": 1,
       "explanation": "\"Gut\" is irregular: am besten."
@@ -237,7 +254,8 @@
       "options": [
         "gutter",
         "besser",
-        "mehr gut"
+        "mehr gut",
+        "am besten"
       ],
       "correct_index": 1,
       "explanation": "\"Gut\" is irregular: besser."
@@ -247,7 +265,8 @@
       "options": [
         "billigst",
         "billiger",
-        "mehr billig"
+        "mehr billig",
+        "am billigsten"
       ],
       "correct_index": 1,
       "explanation": "Add -er: billiger."
@@ -257,7 +276,8 @@
       "options": [
         "dann",
         "wie",
-        "als"
+        "als",
+        "dass"
       ],
       "correct_index": 1,
       "explanation": "\"As ... as\" is \"so ... wie\"."
@@ -267,7 +287,8 @@
       "options": [
         "vielere",
         "mehr",
-        "meisten"
+        "meisten",
+        "viel"
       ],
       "correct_index": 1,
       "explanation": "\"Viel\" is irregular: mehr Leute."

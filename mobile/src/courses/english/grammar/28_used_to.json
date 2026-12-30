@@ -39,7 +39,8 @@
       "options": [
         "used",
         "use",
-        "am used"
+        "am used",
+        "uses"
       ],
       "correct_index": 0,
       "explanation": "Múltbeli szokás: 'used to + alapige'."
@@ -49,7 +50,8 @@
       "options": [
         "have",
         "has",
-        "having"
+        "having",
+        "had"
       ],
       "correct_index": 0,
       "explanation": "'used to' után alapalak."
@@ -59,7 +61,8 @@
       "options": [
         "didn't",
         "don't",
-        "weren't"
+        "weren't",
+        "haven't"
       ],
       "correct_index": 0,
       "explanation": "Tagadás: 'didn't use to'."
@@ -69,7 +72,8 @@
       "options": [
         "used",
         "uses",
-        "use"
+        "use",
+        "using"
       ],
       "correct_index": 0,
       "explanation": "A 'used to' múltbeli szokást fejez ki, ezért 'used to' szükséges."
@@ -79,7 +83,8 @@
       "options": [
         "used",
         "use",
-        "uses"
+        "uses",
+        "using"
       ],
       "correct_index": 0,
       "explanation": "Múltbeli szokás, ezért 'used to' helyes."
@@ -89,7 +94,8 @@
       "options": [
         "Did",
         "Do",
-        "Does"
+        "Does",
+        "Were"
       ],
       "correct_index": 0,
       "explanation": "Kérdésben 'did' segédige szükséges múltbeli szokások megkérdezésére."
@@ -99,7 +105,8 @@
       "options": [
         "use",
         "used",
-        "using"
+        "using",
+        "uses"
       ],
       "correct_index": 0,
       "explanation": "Tagadásban 'didn't use to' szerkezet van, 'use' alapalakban."
@@ -109,7 +116,8 @@
       "options": [
         "used",
         "use",
-        "uses"
+        "uses",
+        "using"
       ],
       "correct_index": 0,
       "explanation": "Múltbeli szokás vagy foglalkozás, ezért 'used to'."
@@ -119,7 +127,8 @@
       "options": [
         "used",
         "use",
-        "using"
+        "using",
+        "uses"
       ],
       "correct_index": 0,
       "explanation": "'Used to' fejezi ki a már nem fennálló múltbeli szokást."
@@ -129,7 +138,8 @@
       "options": [
         "use",
         "used",
-        "uses"
+        "uses",
+        "using"
       ],
       "correct_index": 0,
       "explanation": "Tagadásban 'didn't use to' szerkezet, 'use' alapalakban."
@@ -139,7 +149,8 @@
       "options": [
         "Did",
         "Does",
-        "Do"
+        "Do",
+        "Were"
       ],
       "correct_index": 0,
       "explanation": "Kérdésben 'did' szükséges múltbeli szokás megkérdezésére."
@@ -149,7 +160,8 @@
       "options": [
         "used",
         "use",
-        "uses"
+        "uses",
+        "using"
       ],
       "correct_index": 0,
       "explanation": "Múltbeli jellemzés vagy szokás, ezért 'used to'."
@@ -159,7 +171,8 @@
       "options": [
         "use",
         "used",
-        "using"
+        "using",
+        "uses"
       ],
       "correct_index": 0,
       "explanation": "Tagadásban 'didn't use to' szerkezet, 'use' alapalakban."
@@ -169,7 +182,8 @@
       "options": [
         "Did",
         "Does",
-        "Do"
+        "Do",
+        "Were"
       ],
       "correct_index": 0,
       "explanation": "Kérdésben 'did' segédige helyes múltbeli szokások megkérdezésére."
@@ -179,7 +193,8 @@
       "options": [
         "used",
         "use",
-        "uses"
+        "uses",
+        "using"
       ],
       "correct_index": 0,
       "explanation": "Múltbeli szokás, amely már nem létezik, ezért 'used to'."
@@ -189,7 +204,8 @@
       "options": [
         "use",
         "used",
-        "using"
+        "using",
+        "uses"
       ],
       "correct_index": 0,
       "explanation": "Tagadásban 'didn't use to' szerkezet, 'use' alapalakban."
@@ -199,7 +215,8 @@
       "options": [
         "used",
         "use",
-        "uses"
+        "uses",
+        "using"
       ],
       "correct_index": 0,
       "explanation": "'Used to' fejezi ki a múltbeli életkörülményt, ami már megváltozott."
@@ -209,7 +226,8 @@
       "options": [
         "use",
         "used",
-        "using"
+        "using",
+        "uses"
       ],
       "correct_index": 0,
       "explanation": "Tagadásban 'didn't use to' szerkezet, 'use' alapalakban."
@@ -219,7 +237,8 @@
       "options": [
         "Did",
         "Does",
-        "Do"
+        "Do",
+        "Was"
       ],
       "correct_index": 0,
       "explanation": "Kérdésben 'did' segédige szükséges múltbeli szokások megkérdezésére."
@@ -229,7 +248,8 @@
       "options": [
         "used",
         "use",
-        "using"
+        "using",
+        "uses"
       ],
       "correct_index": 0,
       "explanation": "Múltbeli szokás vagy tevékenység, ezért 'used to'."
@@ -239,7 +259,8 @@
       "options": [
         "use",
         "used",
-        "uses"
+        "uses",
+        "using"
       ],
       "correct_index": 0,
       "explanation": "Tagadásban 'didn't use to' szerkezet, 'use' alapalakban."
@@ -249,7 +270,8 @@
       "options": [
         "Did",
         "Do",
-        "Does"
+        "Does",
+        "Were"
       ],
       "correct_index": 0,
       "explanation": "Kérdésben 'did' szükséges múltbeli szokás megkérdezésére."
@@ -259,7 +281,8 @@
       "options": [
         "used",
         "use",
-        "uses"
+        "uses",
+        "using"
       ],
       "correct_index": 0,
       "explanation": "'Used to' fejezi ki a múltbeli fizikai jellegzetességet, ami megváltozott."
@@ -269,7 +292,8 @@
       "options": [
         "use",
         "used",
-        "using"
+        "using",
+        "uses"
       ],
       "correct_index": 0,
       "explanation": "Tagadásban 'didn't use to' szerkezet, 'use' alapalakban."
@@ -279,7 +303,8 @@
       "options": [
         "Did",
         "Does",
-        "Do"
+        "Do",
+        "Were"
       ],
       "correct_index": 0,
       "explanation": "Kérdésben 'did' segédige helyes múltbeli szokások megkérdezésére."
@@ -289,7 +314,8 @@
       "options": [
         "used",
         "use",
-        "using"
+        "using",
+        "uses"
       ],
       "correct_index": 0,
       "explanation": "Múltbeli szokás, amely már nem igaz, ezért 'used to'."
@@ -299,7 +325,8 @@
       "options": [
         "use",
         "used",
-        "uses"
+        "uses",
+        "using"
       ],
       "correct_index": 0,
       "explanation": "Tagadásban 'didn't use to' szerkezet, 'use' alapalakban."
@@ -309,7 +336,8 @@
       "options": [
         "Did",
         "Do",
-        "Does"
+        "Does",
+        "Were"
       ],
       "correct_index": 0,
       "explanation": "Kérdésben 'did' szükséges múltbeli szokások megkérdezésére."
@@ -319,7 +347,8 @@
       "options": [
         "used",
         "use",
-        "uses"
+        "uses",
+        "using"
       ],
       "correct_index": 0,
       "explanation": "'Used to' fejezi ki a múltbeli állapotot, ami már nem fennáll."
@@ -329,7 +358,8 @@
       "options": [
         "use",
         "used",
-        "using"
+        "using",
+        "uses"
       ],
       "correct_index": 0,
       "explanation": "Tagadásban 'didn't use to' szerkezet, 'use' alapalakban."
@@ -339,7 +369,8 @@
       "options": [
         "Did",
         "Does",
-        "Do"
+        "Do",
+        "Was"
       ],
       "correct_index": 0,
       "explanation": "Kérdésben 'did' segédige helyes múltbeli szokások megkérdezésére."
@@ -349,7 +380,8 @@
       "options": [
         "used",
         "use",
-        "uses"
+        "uses",
+        "using"
       ],
       "correct_index": 0,
       "explanation": "Múltbeli szokás, amely ismétlődő volt, ezért 'used to'."
@@ -359,7 +391,8 @@
       "options": [
         "use",
         "used",
-        "using"
+        "using",
+        "uses"
       ],
       "correct_index": 0,
       "explanation": "Tagadásban 'didn't use to' szerkezet, 'use' alapalakban."
@@ -369,7 +402,8 @@
       "options": [
         "Did",
         "Does",
-        "Do"
+        "Do",
+        "Was"
       ],
       "correct_index": 0,
       "explanation": "Kérdésben 'did' szükséges múltbeli szokások megkérdezésére."
@@ -379,7 +413,8 @@
       "options": [
         "used",
         "use",
-        "uses"
+        "uses",
+        "using"
       ],
       "correct_index": 0,
       "explanation": "'Used to' fejezi ki a múltbeli szokást, amely már nem gyakorlódik."
@@ -389,7 +424,8 @@
       "options": [
         "use",
         "used",
-        "using"
+        "using",
+        "uses"
       ],
       "correct_index": 0,
       "explanation": "Tagadásban 'didn't use to' szerkezet, 'use' alapalakban."
@@ -399,7 +435,8 @@
       "options": [
         "Did",
         "Do",
-        "Does"
+        "Does",
+        "Were"
       ],
       "correct_index": 0,
       "explanation": "Kérdésben 'did' szükséges múltbeli szokások megkérdezésére."
@@ -409,7 +446,8 @@
       "options": [
         "used",
         "use",
-        "uses"
+        "uses",
+        "using"
       ],
       "correct_index": 0,
       "explanation": "Múltbeli szokás vagy tevékenység, ezért 'used to'."
@@ -419,7 +457,8 @@
       "options": [
         "use",
         "used",
-        "using"
+        "using",
+        "uses"
       ],
       "correct_index": 0,
       "explanation": "Tagadásban 'didn't use to' szerkezet, 'use' alapalakban."
@@ -429,7 +468,8 @@
       "options": [
         "Did",
         "Do",
-        "Does"
+        "Does",
+        "Were"
       ],
       "correct_index": 0,
       "explanation": "Kérdésben 'did' szükséges múltbeli szokások megkérdezésére."
@@ -439,7 +479,8 @@
       "options": [
         "used",
         "use",
-        "using"
+        "using",
+        "uses"
       ],
       "correct_index": 0,
       "explanation": "'Used to' fejezi ki a múltbeli preferenciát, amely már megváltozott."
@@ -449,7 +490,8 @@
       "options": [
         "use",
         "used",
-        "uses"
+        "uses",
+        "using"
       ],
       "correct_index": 0,
       "explanation": "Tagadásban 'didn't use to' szerkezet, 'use' alapalakban."
@@ -459,7 +501,8 @@
       "options": [
         "Did",
         "Does",
-        "Do"
+        "Do",
+        "Were"
       ],
       "correct_index": 0,
       "explanation": "Kérdésben 'did' szükséges múltbeli szokások megkérdezésére."
@@ -469,7 +512,8 @@
       "options": [
         "used",
         "use",
-        "uses"
+        "uses",
+        "using"
       ],
       "correct_index": 0,
       "explanation": "Múltbeli foglalkozás vagy szokás, ezért 'used to'."
@@ -479,7 +523,8 @@
       "options": [
         "use",
         "used",
-        "using"
+        "using",
+        "uses"
       ],
       "correct_index": 0,
       "explanation": "Tagadásban 'didn't use to' szerkezet, 'use' alapalakban."
@@ -489,7 +534,8 @@
       "options": [
         "Did",
         "Does",
-        "Do"
+        "Do",
+        "Was"
       ],
       "correct_index": 0,
       "explanation": "Kérdésben 'did' szükséges múltbeli szokások megkérdezésére."
@@ -499,7 +545,8 @@
       "options": [
         "used",
         "use",
-        "using"
+        "using",
+        "uses"
       ],
       "correct_index": 0,
       "explanation": "'Used to' fejezi ki a múltbeli napi szokást, amely már nem történik."
@@ -509,7 +556,8 @@
       "options": [
         "use",
         "used",
-        "uses"
+        "uses",
+        "using"
       ],
       "correct_index": 0,
       "explanation": "Tagadásban 'didn't use to' szerkezet, 'use' alapalakban."
@@ -519,7 +567,8 @@
       "options": [
         "used",
         "didn't use",
-        "using"
+        "using",
+        "use"
       ],
       "correct_index": 0,
       "explanation": "Múltbeli szokást vagy állapotot fejez ki, amit már nem igaz, ezért 'used to'."
@@ -529,7 +578,8 @@
       "options": [
         "Do",
         "Did",
-        "Were"
+        "Were",
+        "Does"
       ],
       "correct_index": 1,
       "explanation": "Múltbeli 'used to' kérdésbe 'did' segédigét használjuk, az 'use to' alapalakban marad."

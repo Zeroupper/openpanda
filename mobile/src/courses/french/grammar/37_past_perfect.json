@@ -59,7 +59,8 @@
       "options": [
         "était",
         "avait",
-        "étaient"
+        "étaient",
+        "a"
       ],
       "correct_index": 0,
       "explanation": "\"Partir\" goes with \"être\": était parti."
@@ -69,7 +70,8 @@
       "options": [
         "étais",
         "avait",
-        "avais"
+        "avais",
+        "avaient"
       ],
       "correct_index": 2,
       "explanation": "\"Manger\" goes with \"avoir\": j'avais mangé."
@@ -79,7 +81,8 @@
       "options": [
         "était",
         "avait",
-        "avaient"
+        "avaient",
+        "avais"
       ],
       "correct_index": 1,
       "explanation": "What had happened earlier: avait perdu."
@@ -89,7 +92,8 @@
       "options": [
         "avaient",
         "était",
-        "étaient"
+        "étaient",
+        "avait"
       ],
       "correct_index": 2,
       "explanation": "\"Sortir\" goes with \"être\": étaient sortis."
@@ -99,7 +103,8 @@
       "options": [
         "étions",
         "avaient",
-        "avions"
+        "avions",
+        "avait"
       ],
       "correct_index": 2,
       "explanation": "\"Voir\" goes with \"avoir\": nous n'avions jamais vu."
@@ -109,7 +114,8 @@
       "options": [
         "allé",
         "aller",
-        "allée"
+        "allée",
+        "allées"
       ],
       "correct_index": 2,
       "explanation": "With \"être\" the participle agrees: allée."
@@ -119,7 +125,8 @@
       "options": [
         "avait",
         "aurait",
-        "était"
+        "était",
+        "avais"
       ],
       "correct_index": 0,
       "explanation": "What had happened earlier: avait dormi."
@@ -129,7 +136,8 @@
       "options": [
         "étais",
         "avais",
-        "aurait"
+        "aurait",
+        "avait"
       ],
       "correct_index": 1,
       "explanation": "\"Oublier\" goes with \"avoir\": tu avais oublié."
@@ -139,7 +147,8 @@
       "options": [
         "étaient",
         "avaient",
-        "était"
+        "était",
+        "avait"
       ],
       "correct_index": 0,
       "explanation": "Reflexive verbs go with \"être\": s'étaient endormis."
@@ -149,7 +158,8 @@
       "options": [
         "conseillais",
         "conseiller",
-        "conseillé"
+        "conseillé",
+        "conseillée"
       ],
       "correct_index": 2,
       "explanation": "After \"avais\" comes the participle: conseillé."
@@ -159,7 +169,8 @@
       "options": [
         "aurais",
         "étais",
-        "avais"
+        "avais",
+        "avait"
       ],
       "correct_index": 2,
       "explanation": "\"If only I had known\": si j'avais su."
@@ -169,7 +180,8 @@
       "options": [
         "avait",
         "a eu",
-        "était"
+        "était",
+        "avaient"
       ],
       "correct_index": 0,
       "explanation": "\"Disparaître\" goes with \"avoir\": avait disparu."
@@ -179,7 +191,8 @@
       "options": [
         "avait",
         "avais",
-        "étais"
+        "étais",
+        "aviez"
       ],
       "correct_index": 1,
       "explanation": "What had happened earlier: j'avais fini."
@@ -189,7 +202,8 @@
       "options": [
         "a",
         "avait",
-        "était"
+        "était",
+        "étaient"
       ],
       "correct_index": 2,
       "explanation": "\"Naître\" goes with \"être\": elle était née."
@@ -199,7 +213,8 @@
       "options": [
         "avait",
         "étiez",
-        "aviez"
+        "aviez",
+        "avaient"
       ],
       "correct_index": 2,
       "explanation": "\"Réserver\" goes with \"avoir\": vous aviez."
@@ -209,7 +224,8 @@
       "options": [
         "arriver",
         "arrivé",
-        "arrivés"
+        "arrivés",
+        "arrivée"
       ],
       "correct_index": 2,
       "explanation": "With \"être\" the participle agrees: arrivés."
@@ -219,7 +235,8 @@
       "options": [
         "étais",
         "avais",
-        "aurais"
+        "aurais",
+        "avait"
       ],
       "correct_index": 1,
       "explanation": "\"Prendre\" goes with \"avoir\": je n'avais jamais pris."
@@ -229,7 +246,8 @@
       "options": [
         "acheté",
         "achetés",
-        "achetée"
+        "achetée",
+        "acheter"
       ],
       "correct_index": 2,
       "explanation": "\"La robe\" stands before \"avait\", so the participle agrees: achetée."
@@ -239,7 +257,8 @@
       "options": [
         "avaient",
         "était",
-        "avait"
+        "avait",
+        "avais"
       ],
       "correct_index": 2,
       "explanation": "What had happened earlier: on avait tout mangé."
@@ -249,7 +268,8 @@
       "options": [
         "était",
         "étais",
-        "avais"
+        "avais",
+        "avait"
       ],
       "correct_index": 1,
       "explanation": "Reflexive verbs go with \"être\": je m'étais trompé."

@@ -62,7 +62,8 @@
       "options": [
         "spricht",
         "sprecht",
-        "sprechen"
+        "sprechen",
+        "sprichst"
       ],
       "correct_index": 0,
       "explanation": "\"Sprechen\" changes e to i: er spricht."
@@ -72,7 +73,8 @@
       "options": [
         "spricht",
         "sprechst",
-        "sprichst"
+        "sprichst",
+        "spreche"
       ],
       "correct_index": 2,
       "explanation": "\"Sprechen\" changes e to i: du sprichst."
@@ -82,7 +84,8 @@
       "options": [
         "spreche",
         "spricht",
-        "spriche"
+        "spriche",
+        "sprechen"
       ],
       "correct_index": 0,
       "explanation": "The vowel changes only with \"du\" and \"er/sie/es\": ich spreche."
@@ -92,7 +95,8 @@
       "options": [
         "isst",
         "esst",
-        "essen"
+        "essen",
+        "esse"
       ],
       "correct_index": 0,
       "explanation": "\"Essen\" changes e to i: sie isst."
@@ -102,7 +106,8 @@
       "options": [
         "lese",
         "liest",
-        "lest"
+        "lest",
+        "lesen"
       ],
       "correct_index": 1,
       "explanation": "\"Lesen\" changes e to ie: du liest."
@@ -112,7 +117,8 @@
       "options": [
         "lesen",
         "liest",
-        "lest"
+        "lest",
+        "lese"
       ],
       "correct_index": 2,
       "explanation": "\"Ihr\" never changes the vowel: ihr lest."
@@ -122,7 +128,8 @@
       "options": [
         "sieht",
         "seht",
-        "sehen"
+        "sehen",
+        "sehe"
       ],
       "correct_index": 0,
       "explanation": "\"Sehen\" changes e to ie: er sieht."
@@ -132,7 +139,8 @@
       "options": [
         "fährt",
         "fahren",
-        "fahrt"
+        "fahrt",
+        "fahre"
       ],
       "correct_index": 0,
       "explanation": "\"Fahren\" changes a to ä: er fährt."
@@ -142,7 +150,8 @@
       "options": [
         "fährt",
         "fahren",
-        "fähren"
+        "fähren",
+        "fahrt"
       ],
       "correct_index": 1,
       "explanation": "\"Wir\" never changes the vowel: wir fahren."
@@ -152,7 +161,8 @@
       "options": [
         "schlafen",
         "schläft",
-        "schlaft"
+        "schlaft",
+        "schlafe"
       ],
       "correct_index": 1,
       "explanation": "\"Schlafen\" changes a to ä: es schläft."
@@ -162,7 +172,8 @@
       "options": [
         "helft",
         "helfen",
-        "hilft"
+        "hilft",
+        "helfe"
       ],
       "correct_index": 2,
       "explanation": "\"Helfen\" changes e to i: er hilft."
@@ -172,7 +183,8 @@
       "options": [
         "nimmt",
         "nehmt",
-        "nimt"
+        "nimt",
+        "nehmen"
       ],
       "correct_index": 0,
       "explanation": "\"Nehmen\" is irregular: sie nimmt, with two m."
@@ -182,7 +194,8 @@
       "options": [
         "Nehmst",
         "Nimmst",
-        "Nimmt"
+        "Nimmt",
+        "Nehmen"
       ],
       "correct_index": 1,
       "explanation": "\"Nehmen\" is irregular: du nimmst."
@@ -192,7 +205,8 @@
       "options": [
         "geben",
         "gebt",
-        "gibt"
+        "gibt",
+        "gebe"
       ],
       "correct_index": 2,
       "explanation": "\"Geben\" changes e to i: er gibt."
@@ -202,7 +216,8 @@
       "options": [
         "trägt",
         "tragt",
-        "tragen"
+        "tragen",
+        "trage"
       ],
       "correct_index": 0,
       "explanation": "\"Tragen\" changes a to ä: sie trägt."
@@ -212,7 +227,8 @@
       "options": [
         "vergesse",
         "vergesst",
-        "vergisst"
+        "vergisst",
+        "vergessen"
       ],
       "correct_index": 2,
       "explanation": "\"Vergessen\" changes e to i: du vergisst."
@@ -222,7 +238,8 @@
       "options": [
         "weißt",
         "weiß",
-        "wisse"
+        "wisse",
+        "wissen"
       ],
       "correct_index": 1,
       "explanation": "\"Wissen\" has no ending with \"ich\": ich weiß."
@@ -232,7 +249,8 @@
       "options": [
         "weißt",
         "weiß",
-        "wisst"
+        "wisst",
+        "wissen"
       ],
       "correct_index": 1,
       "explanation": "\"Wissen\" has no ending with \"er\": er weiß."
@@ -242,7 +260,8 @@
       "options": [
         "weißen",
         "wissen",
-        "weiß"
+        "weiß",
+        "wisst"
       ],
       "correct_index": 1,
       "explanation": "In the plural \"wissen\" keeps its vowel: wir wissen."
@@ -252,7 +271,8 @@
       "options": [
         "läuft",
         "laufen",
-        "lauft"
+        "lauft",
+        "laufe"
       ],
       "correct_index": 0,
       "explanation": "\"Laufen\" changes au to äu: er läuft."
@@ -262,7 +282,8 @@
       "options": [
         "wäscht",
         "wascht",
-        "waschen"
+        "waschen",
+        "wasche"
       ],
       "correct_index": 0,
       "explanation": "\"Waschen\" changes a to ä: er wäscht."

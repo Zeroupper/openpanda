@@ -36,11 +36,11 @@ describe.each(courses.map((c) => [c.id, c] as const))("%s course", (_, course) =
     }
   });
 
-  test("grammar exercises have distinct options and a valid solution", () => {
+  test("grammar exercises have four distinct options and a valid solution", () => {
     expect(new Set(grammar.map((l) => l.id)).size).toBe(grammar.length);
     const broken = grammar.flatMap((l) =>
       l.exercises
-        .filter((e) => !e.options[e.correct_index] || new Set(e.options).size < e.options.length)
+        .filter((e) => !e.options[e.correct_index] || e.options.length !== 4 || new Set(e.options).size !== 4)
         .map((e) => `${l.id}: ${e.prompt}`),
     );
     expect(broken).toEqual([]);

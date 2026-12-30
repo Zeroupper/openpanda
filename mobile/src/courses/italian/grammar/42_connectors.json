@@ -69,7 +69,8 @@
       "options": [
         "quindi",
         "ma",
-        "perché"
+        "perché",
+        "se"
       ],
       "correct_index": 1,
       "explanation": "The two halves contrast: ma."
@@ -79,7 +80,8 @@
       "options": [
         "però",
         "quindi",
-        "anche se"
+        "anche se",
+        "ma"
       ],
       "correct_index": 1,
       "explanation": "The second half is the result: quindi."
@@ -89,7 +91,8 @@
       "options": [
         "quindi",
         "però",
-        "perché"
+        "perché",
+        "ma"
       ],
       "correct_index": 2,
       "explanation": "The second half is the reason: perché."
@@ -99,7 +102,8 @@
       "options": [
         "Siccome",
         "Però",
-        "Quindi"
+        "Quindi",
+        "Ma"
       ],
       "correct_index": 0,
       "explanation": "A reason at the start: siccome."
@@ -109,7 +113,8 @@
       "options": [
         "Anche se",
         "Siccome",
-        "Nonostante"
+        "Nonostante",
+        "Perché"
       ],
       "correct_index": 2,
       "explanation": "In front of a noun: nonostante."
@@ -119,7 +124,8 @@
       "options": [
         "Perciò",
         "Durante",
-        "Anche se"
+        "Anche se",
+        "Quindi"
       ],
       "correct_index": 2,
       "explanation": "\"Even though\", with a verb: anche se."
@@ -129,7 +135,8 @@
       "options": [
         "invece",
         "quindi",
-        "siccome"
+        "siccome",
+        "perché"
       ],
       "correct_index": 0,
       "explanation": "\"On the other hand\" is \"invece\"."
@@ -139,7 +146,8 @@
       "options": [
         "neanche",
         "anche",
-        "invece"
+        "invece",
+        "né"
       ],
       "correct_index": 1,
       "explanation": "\"Not only ... but also\" is \"non solo ... ma anche\"."
@@ -149,7 +157,8 @@
       "options": [
         "né",
         "e",
-        "ma"
+        "ma",
+        "o"
       ],
       "correct_index": 0,
       "explanation": "\"Neither ... nor\" is \"né ... né\"."
@@ -159,7 +168,8 @@
       "options": [
         "Inoltre",
         "Prima",
-        "Infine"
+        "Infine",
+        "Dopo"
       ],
       "correct_index": 1,
       "explanation": "\"First ... then\" is \"prima ... poi\"."
@@ -169,7 +179,8 @@
       "options": [
         "tuttavia",
         "per questo",
-        "anche se"
+        "anche se",
+        "perché"
       ],
       "correct_index": 1,
       "explanation": "\"That's why\" is \"per questo\"."
@@ -179,7 +190,8 @@
       "options": [
         "né",
         "o",
-        "e"
+        "e",
+        "ma"
       ],
       "correct_index": 1,
       "explanation": "\"Either ... or\" is \"o ... o\"."
@@ -189,7 +201,8 @@
       "options": [
         "Inoltre",
         "Tuttavia",
-        "Invece"
+        "Invece",
+        "Perché"
       ],
       "correct_index": 0,
       "explanation": "\"Besides\" adds something: inoltre."
@@ -199,7 +212,8 @@
       "options": [
         "tuttavia",
         "perciò",
-        "siccome"
+        "siccome",
+        "quindi"
       ],
       "correct_index": 0,
       "explanation": "A contrast: tuttavia."
@@ -209,7 +223,8 @@
       "options": [
         "Inoltre",
         "Nonostante",
-        "Invece"
+        "Invece",
+        "Quindi"
       ],
       "correct_index": 2,
       "explanation": "\"Instead of\" is \"invece di\"."
@@ -219,7 +234,8 @@
       "options": [
         "però",
         "benché",
-        "perciò"
+        "perciò",
+        "invece"
       ],
       "correct_index": 2,
       "explanation": "The second half is the result: perciò."
@@ -229,7 +245,8 @@
       "options": [
         "però",
         "perché",
-        "quindi"
+        "quindi",
+        "siccome"
       ],
       "correct_index": 0,
       "explanation": "The two halves contrast: però."
@@ -239,7 +256,8 @@
       "options": [
         "Nonostante",
         "A causa",
-        "Grazie"
+        "Grazie",
+        "Perché"
       ],
       "correct_index": 2,
       "explanation": "\"Thanks to\" is \"grazie a\"."
@@ -249,7 +267,8 @@
       "options": [
         "colpa",
         "grazie",
-        "causa"
+        "causa",
+        "fine"
       ],
       "correct_index": 2,
       "explanation": "\"Because of\" something bad is \"a causa di\"."
@@ -259,7 +278,8 @@
       "options": [
         "inoltre",
         "infine",
-        "invece"
+        "invece",
+        "però"
       ],
       "correct_index": 1,
       "explanation": "The last step: infine."
@@ -269,7 +289,8 @@
       "options": [
         "se",
         "di",
-        "che"
+        "che",
+        "perché"
       ],
       "correct_index": 2,
       "explanation": "\"Given that\" is \"dato che\"."

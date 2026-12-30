@@ -51,7 +51,8 @@
       "options": [
         "Have",
         "If",
-        "Had"
+        "Had",
+        "Would"
       ],
       "correct_index": 2,
       "explanation": "'if' nélkül a 'had' kerül előre."
@@ -61,7 +62,8 @@
       "options": [
         "Should",
         "Had",
-        "Would"
+        "Would",
+        "Were"
       ],
       "correct_index": 0,
       "explanation": "Udvarias feltétel: 'should' elöl."
@@ -71,7 +73,8 @@
       "options": [
         "Was",
         "Were",
-        "Would"
+        "Would",
+        "Had"
       ],
       "correct_index": 1,
       "explanation": "Fordított szórendben csak 'were' áll."
@@ -81,7 +84,8 @@
       "options": [
         "leave",
         "left",
-        "leaving"
+        "leaving",
+        "to leave"
       ],
       "correct_index": 1,
       "explanation": "A 'had' után harmadik alak áll."
@@ -91,7 +95,8 @@
       "options": [
         "left to",
         "leave",
-        "to leave"
+        "to leave",
+        "leaves"
       ],
       "correct_index": 2,
       "explanation": "'were' + alany + 'to' + alapalak."
@@ -101,7 +106,8 @@
       "options": [
         "having",
         "had",
-        "have"
+        "have",
+        "to have"
       ],
       "correct_index": 2,
       "explanation": "A 'should' után alapalak áll."
@@ -111,7 +117,8 @@
       "options": [
         "was",
         "be",
-        "been"
+        "been",
+        "being"
       ],
       "correct_index": 2,
       "explanation": "'had it not been for' = ha nem lett volna."
@@ -121,7 +128,8 @@
       "options": [
         "If",
         "Unless",
-        "But"
+        "But",
+        "Without"
       ],
       "correct_index": 2,
       "explanation": "'but for' = valami nélkül."
@@ -131,7 +139,8 @@
       "options": [
         "see",
         "saw",
-        "seen"
+        "seen",
+        "seeing"
       ],
       "correct_index": 2,
       "explanation": "A 'had' után harmadik alak áll, a 'not' az alany mögött van."
@@ -141,7 +150,8 @@
       "options": [
         "Was",
         "It were",
-        "Were it"
+        "Were it",
+        "Had it"
       ],
       "correct_index": 2,
       "explanation": "'were it not for' = ha nem lenne."
@@ -151,7 +161,8 @@
       "options": [
         "is",
         "be",
-        "was"
+        "was",
+        "to be"
       ],
       "correct_index": 1,
       "explanation": "A 'should' után alapalak áll."
@@ -161,7 +172,8 @@
       "options": [
         "would helped",
         "would have helped",
-        "had helped"
+        "had helped",
+        "will have helped"
       ],
       "correct_index": 1,
       "explanation": "Meg nem történt eredmény: 'would have' + harmadik alak."
@@ -171,7 +183,8 @@
       "options": [
         "would accept",
         "accepted",
-        "will accept"
+        "will accept",
+        "had accepted"
       ],
       "correct_index": 0,
       "explanation": "Képzelt eredmény: 'would' + alapalak."
@@ -181,7 +194,8 @@
       "options": [
         "You should see him",
         "Should see you him",
-        "Should you see him"
+        "Should you see him",
+        "Do you should see him"
       ],
       "correct_index": 2,
       "explanation": "A 'should' az alany elé kerül, az 'if' eltűnik."
@@ -191,7 +205,8 @@
       "options": [
         "If had I had time",
         "Had I time had",
-        "Had I had time"
+        "Had I had time",
+        "Have I had time"
       ],
       "correct_index": 2,
       "explanation": "Csak az első 'had' kerül az alany elé."
@@ -201,7 +216,8 @@
       "options": [
         "should",
         "were",
-        "would"
+        "would",
+        "had"
       ],
       "correct_index": 0,
       "explanation": "'should he call' = ha hívna."
@@ -211,7 +227,8 @@
       "options": [
         "take",
         "took",
-        "taken"
+        "taken",
+        "taking"
       ],
       "correct_index": 2,
       "explanation": "A 'had' után harmadik alak áll."
@@ -221,7 +238,8 @@
       "options": [
         "would have made",
         "had made",
-        "will have made"
+        "will have made",
+        "would made"
       ],
       "correct_index": 0,
       "explanation": "Meg nem történt eredmény: 'would have' + harmadik alak."
@@ -231,7 +249,8 @@
       "options": [
         "to raise",
         "raised to",
-        "raise"
+        "raise",
+        "raises"
       ],
       "correct_index": 0,
       "explanation": "'were' + alany + 'to' + alapalak."
@@ -241,7 +260,8 @@
       "options": [
         "tell",
         "told",
-        "telling"
+        "telling",
+        "to tell"
       ],
       "correct_index": 1,
       "explanation": "A 'had' után harmadik alak áll."

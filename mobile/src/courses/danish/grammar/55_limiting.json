@@ -55,7 +55,8 @@
       "options": [
         "først",
         "engang",
-        "næppe"
+        "næppe",
+        "heller"
       ],
       "correct_index": 2,
       "explanation": "Probably not is \"næppe\"."
@@ -65,7 +66,8 @@
       "options": [
         "også",
         "endda",
-        "engang"
+        "engang",
+        "kun"
       ],
       "correct_index": 2,
       "explanation": "Not even is \"ikke engang\"."
@@ -75,7 +77,8 @@
       "options": [
         "noget",
         "ikke",
-        "kun"
+        "kun",
+        "næppe"
       ],
       "correct_index": 1,
       "explanation": "Not either is \"heller ikke\"."
@@ -85,7 +88,8 @@
       "options": [
         "kun",
         "først",
-        "næppe"
+        "næppe",
+        "engang"
       ],
       "correct_index": 1,
       "explanation": "Not until is \"først\"."
@@ -95,7 +99,8 @@
       "options": [
         "Kun",
         "Knap",
-        "Engang"
+        "Engang",
+        "Heller"
       ],
       "correct_index": 1,
       "explanation": "Hardly ... when is \"knap ... før\"."
@@ -105,7 +110,8 @@
       "options": [
         "vi ude var",
         "vi var ude",
-        "var vi ude"
+        "var vi ude",
+        "ude var vi"
       ],
       "correct_index": 2,
       "explanation": "\"Knap\" is the first part, so the verb comes next."
@@ -115,7 +121,8 @@
       "options": [
         "heller ikke",
         "ikke også",
-        "også ikke"
+        "også ikke",
+        "heller også"
       ],
       "correct_index": 0,
       "explanation": "Not either is \"heller ikke\", never \"også ikke\"."
@@ -125,7 +132,8 @@
       "options": [
         "End",
         "Også",
-        "Engang"
+        "Engang",
+        "Kun"
       ],
       "correct_index": 0,
       "explanation": "The formal way to start is \"end ikke\"."
@@ -135,7 +143,8 @@
       "options": [
         "først",
         "kun",
-        "næppe"
+        "næppe",
+        "engang"
       ],
       "correct_index": 1,
       "explanation": "Only is \"kun\"."
@@ -145,7 +154,8 @@
       "options": [
         "fjernt",
         "langt",
-        "væk"
+        "væk",
+        "fjern"
       ],
       "correct_index": 1,
       "explanation": "Far from is \"langt fra\"."
@@ -155,7 +165,8 @@
       "options": [
         "heller",
         "og",
-        "eller"
+        "eller",
+        "men"
       ],
       "correct_index": 2,
       "explanation": "Neither ... nor is \"hverken ... eller\"."
@@ -165,7 +176,8 @@
       "options": [
         "som",
         "end",
-        "uden"
+        "uden",
+        "men"
       ],
       "correct_index": 1,
       "explanation": "Anything but is \"alt andet end\"."
@@ -175,7 +187,8 @@
       "options": [
         "næppe ikke",
         "næsten ikke",
-        "kun ikke"
+        "kun ikke",
+        "ikke næsten"
       ],
       "correct_index": 1,
       "explanation": "Hardly anything is \"næsten ikke noget\". \"Næppe\" is negative on its own."
@@ -185,7 +198,8 @@
       "options": [
         "jeg hørte",
         "hørte jeg",
-        "har hørt jeg"
+        "har hørt jeg",
+        "jeg har hørt"
       ],
       "correct_index": 1,
       "explanation": "\"Først i dag\" is the first part, so the verb comes next."
@@ -195,7 +209,8 @@
       "options": [
         "det blæste",
         "blæste det",
-        "blæse det"
+        "blæse det",
+        "blæser"
       ],
       "correct_index": 1,
       "explanation": "\"Ikke alene\" is the first part, so the verb comes next."
@@ -205,7 +220,8 @@
       "options": [
         "engang",
         "lige",
-        "heller"
+        "heller",
+        "næppe"
       ],
       "correct_index": 1,
       "explanation": "Only just is \"kun lige\"."
@@ -215,7 +231,8 @@
       "options": [
         "Jeg har engang ikke spist",
         "Jeg har ikke selv spist",
-        "Jeg har ikke engang spist"
+        "Jeg har ikke engang spist",
+        "Jeg har ikke også spist"
       ],
       "correct_index": 2,
       "explanation": "Not even is \"ikke engang\". \"Ikke selv\" is not personally."
@@ -225,7 +242,8 @@
       "options": [
         "Ikke også",
         "Også ikke",
-        "Heller ikke"
+        "Heller ikke",
+        "Også"
       ],
       "correct_index": 2,
       "explanation": "Me neither is \"heller ikke jeg\"."
@@ -235,7 +253,8 @@
       "options": [
         "næppe",
         "sjældent",
-        "aldrig"
+        "aldrig",
+        "først"
       ],
       "correct_index": 1,
       "explanation": "\"Kun\" goes with \"sjældent\". The other two are negative on their own."
@@ -245,7 +264,8 @@
       "options": [
         "mange",
         "meget",
-        "lidt"
+        "lidt",
+        "lille"
       ],
       "correct_index": 1,
       "explanation": "Not so much as is \"ikke så meget som\"."

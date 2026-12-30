@@ -39,7 +39,8 @@
       "options": [
         "must",
         "can't",
-        "mustn't"
+        "mustn't",
+        "must to"
       ],
       "correct_index": 0,
       "explanation": "Logikus következtetés: 'must be'."
@@ -49,7 +50,8 @@
       "options": [
         "must",
         "can't",
-        "has to"
+        "has to",
+        "can't to"
       ],
       "correct_index": 1,
       "explanation": "Kizárt lehetőség: 'can't be'."
@@ -59,7 +61,8 @@
       "options": [
         "mustn't",
         "don't have to",
-        "might not"
+        "might not",
+        "mustn't to"
       ],
       "correct_index": 0,
       "explanation": "Tiltás: 'mustn't'."
@@ -69,7 +72,8 @@
       "options": [
         "must",
         "can't",
-        "mustn't"
+        "mustn't",
+        "must to"
       ],
       "correct_index": 0,
       "explanation": "Logikus következtetés: biztos, hogy tudja az választ."
@@ -79,7 +83,8 @@
       "options": [
         "must",
         "can't",
-        "has to"
+        "has to",
+        "can't to"
       ],
       "correct_index": 1,
       "explanation": "Kizárt, hogy alszik, mert halljuk, ahogy énekel."
@@ -89,7 +94,8 @@
       "options": [
         "might",
         "must",
-        "can't"
+        "can't",
+        "might to"
       ],
       "correct_index": 0,
       "explanation": "Lehetséges, de nem biztos; talán későn érkeznek."
@@ -99,7 +105,8 @@
       "options": [
         "have to",
         "has to",
-        "must to"
+        "must to",
+        "having to"
       ],
       "correct_index": 0,
       "explanation": "Külső szabály, ezért 'have to'."
@@ -109,7 +116,8 @@
       "options": [
         "musts",
         "must",
-        "must to"
+        "must to",
+        "has to"
       ],
       "correct_index": 1,
       "explanation": "Erős, külső kötelezettség."
@@ -119,7 +127,8 @@
       "options": [
         "must",
         "has to",
-        "can't"
+        "can't",
+        "can't to"
       ],
       "correct_index": 2,
       "explanation": "Lehetetlen, hogy Sarah legyen, mert Londonban van."
@@ -129,7 +138,8 @@
       "options": [
         "must",
         "musts",
-        "must to"
+        "must to",
+        "has to"
       ],
       "correct_index": 0,
       "explanation": "Törvényi kötelezettség, külső szabály."
@@ -139,7 +149,8 @@
       "options": [
         "can't",
         "must",
-        "mustn't"
+        "mustn't",
+        "must to"
       ],
       "correct_index": 1,
       "explanation": "Logikus következtetés: biztosan fáradt."
@@ -149,7 +160,8 @@
       "options": [
         "don't have to",
         "mustn't",
-        "must"
+        "must",
+        "doesn't have to"
       ],
       "correct_index": 0,
       "explanation": "Nem kötelező, ezért 'don't have to'."
@@ -159,7 +171,8 @@
       "options": [
         "must",
         "can't",
-        "mustn't"
+        "mustn't",
+        "must to"
       ],
       "correct_index": 0,
       "explanation": "Logikus: biztos, hogy hideg."
@@ -169,7 +182,8 @@
       "options": [
         "musts",
         "must",
-        "must to"
+        "must to",
+        "has to"
       ],
       "correct_index": 1,
       "explanation": "Erős kötelezettség a tanár részéről."
@@ -179,7 +193,8 @@
       "options": [
         "can't",
         "mustn't",
-        "must"
+        "must",
+        "must to"
       ],
       "correct_index": 2,
       "explanation": "Logikus következtetés: nincs itt az autója, tehát biztosan elment."
@@ -189,7 +204,8 @@
       "options": [
         "mustn't",
         "must",
-        "can"
+        "can",
+        "mustn't to"
       ],
       "correct_index": 0,
       "explanation": "Tilos, ezért 'mustn't'."
@@ -199,7 +215,8 @@
       "options": [
         "must",
         "can't",
-        "has to"
+        "has to",
+        "can't to"
       ],
       "correct_index": 1,
       "explanation": "Kizárt, hogy betörő; valószínűleg szél."
@@ -209,7 +226,8 @@
       "options": [
         "musts",
         "must to",
-        "must"
+        "must",
+        "has to"
       ],
       "correct_index": 2,
       "explanation": "Erős belső kötelezettség."
@@ -219,7 +237,8 @@
       "options": [
         "must",
         "can't",
-        "mustn't"
+        "mustn't",
+        "must to"
       ],
       "correct_index": 0,
       "explanation": "Logikus: biztosan értenek angolt."
@@ -229,7 +248,8 @@
       "options": [
         "don't have to",
         "mustn't",
-        "must"
+        "must",
+        "doesn't have to"
       ],
       "correct_index": 0,
       "explanation": "Nem kötelező, ezért 'don't have to'."
@@ -239,7 +259,8 @@
       "options": [
         "must",
         "has to",
-        "can't"
+        "can't",
+        "can't to"
       ],
       "correct_index": 2,
       "explanation": "Kizárt, hogy otthon van."
@@ -249,7 +270,8 @@
       "options": [
         "have to",
         "has to",
-        "must to"
+        "must to",
+        "having to"
       ],
       "correct_index": 0,
       "explanation": "Munkahely szabálya, külső kötelezettség."
@@ -259,7 +281,8 @@
       "options": [
         "might",
         "must",
-        "can't"
+        "can't",
+        "might to"
       ],
       "correct_index": 0,
       "explanation": "Nem vagyunk biztosak benne, csak lehetséges: 'might'."
@@ -269,7 +292,8 @@
       "options": [
         "musts",
         "must to",
-        "must"
+        "must",
+        "has to"
       ],
       "correct_index": 2,
       "explanation": "Kötelező előírás."
@@ -279,7 +303,8 @@
       "options": [
         "can't",
         "must",
-        "has to"
+        "has to",
+        "can't to"
       ],
       "correct_index": 0,
       "explanation": "Lehetetlen, hogy elfelejtett; soha nem felejt."
@@ -289,7 +314,8 @@
       "options": [
         "can",
         "must",
-        "mustn't"
+        "mustn't",
+        "can to"
       ],
       "correct_index": 0,
       "explanation": "Engedélyt kaptam, ezért lehet."
@@ -299,7 +325,8 @@
       "options": [
         "can't",
         "mustn't",
-        "must"
+        "must",
+        "must to"
       ],
       "correct_index": 2,
       "explanation": "Biztos következtetés."
@@ -309,7 +336,8 @@
       "options": [
         "mustn't",
         "don't have to",
-        "must"
+        "must",
+        "mustn't to"
       ],
       "correct_index": 0,
       "explanation": "Tilos, ezért 'mustn't'."
@@ -319,7 +347,8 @@
       "options": [
         "might",
         "must",
-        "can't"
+        "can't",
+        "might to"
       ],
       "correct_index": 0,
       "explanation": "Nem vagyunk biztosak benne, csak lehetséges: 'might'."
@@ -329,7 +358,8 @@
       "options": [
         "have to",
         "might",
-        "could"
+        "could",
+        "has to"
       ],
       "correct_index": 0,
       "explanation": "Közlekedési szabály, külső kötelezettség."
@@ -339,7 +369,8 @@
       "options": [
         "can't",
         "must",
-        "has to"
+        "has to",
+        "can't to"
       ],
       "correct_index": 0,
       "explanation": "Kizárt, hogy igaz."
@@ -349,7 +380,8 @@
       "options": [
         "don't have to",
         "mustn't",
-        "must"
+        "must",
+        "doesn't have to"
       ],
       "correct_index": 0,
       "explanation": "Nem kötelező maradni."
@@ -359,7 +391,8 @@
       "options": [
         "can't",
         "mustn't",
-        "must"
+        "must",
+        "must to"
       ],
       "correct_index": 2,
       "explanation": "Logikus következtetés."
@@ -369,7 +402,8 @@
       "options": [
         "mustn't",
         "must",
-        "can"
+        "can",
+        "mustn't to"
       ],
       "correct_index": 0,
       "explanation": "Tilos hazudni; 'mustn't'."
@@ -379,7 +413,8 @@
       "options": [
         "can't",
         "must",
-        "mustn't"
+        "mustn't",
+        "must to"
       ],
       "correct_index": 1,
       "explanation": "Logikus következtetés a múltra: 'must have' + past participle."
@@ -389,7 +424,8 @@
       "options": [
         "musts",
         "must to",
-        "must"
+        "must",
+        "has to"
       ],
       "correct_index": 2,
       "explanation": "Erős kötelezettség az edzőtől."
@@ -399,7 +435,8 @@
       "options": [
         "can't",
         "must",
-        "has to"
+        "has to",
+        "can't to"
       ],
       "correct_index": 0,
       "explanation": "Lehetetlen, hogy eredeti."
@@ -409,7 +446,8 @@
       "options": [
         "have to",
         "might",
-        "could"
+        "could",
+        "has to"
       ],
       "correct_index": 0,
       "explanation": "Törvényi kötelezettség."
@@ -419,7 +457,8 @@
       "options": [
         "can't",
         "mustn't",
-        "must"
+        "must",
+        "must to"
       ],
       "correct_index": 2,
       "explanation": "Logikus következtetés: biztosan haragszik, mert elfelejtettem a születésnapját."
@@ -429,7 +468,8 @@
       "options": [
         "must",
         "musts",
-        "must to"
+        "must to",
+        "has to"
       ],
       "correct_index": 0,
       "explanation": "Szükséges okmány, kötelező."
@@ -439,7 +479,8 @@
       "options": [
         "must",
         "can't",
-        "has to"
+        "has to",
+        "can't to"
       ],
       "correct_index": 1,
       "explanation": "Lehetetlen, hogy látta; kívül volt a városon."
@@ -449,7 +490,8 @@
       "options": [
         "musts",
         "must to",
-        "must"
+        "must",
+        "has to"
       ],
       "correct_index": 2,
       "explanation": "Erős kötelezettség az orvos végzése miatt."
@@ -459,7 +501,8 @@
       "options": [
         "can't",
         "must",
-        "has to"
+        "has to",
+        "can't to"
       ],
       "correct_index": 0,
       "explanation": "Nem lehet John hangja."
@@ -469,7 +512,8 @@
       "options": [
         "musts",
         "must",
-        "must to"
+        "must to",
+        "has to"
       ],
       "correct_index": 1,
       "explanation": "Határidő miatt erős kötelezettség."
@@ -479,7 +523,8 @@
       "options": [
         "mustn't",
         "must",
-        "doesn't have to"
+        "doesn't have to",
+        "don't have to"
       ],
       "correct_index": 2,
       "explanation": "Nem kötelező; 'she' mellett 'doesn't have to'."
@@ -489,7 +534,8 @@
       "options": [
         "must",
         "can't",
-        "mustn't"
+        "mustn't",
+        "must to"
       ],
       "correct_index": 0,
       "explanation": "Biztos logikus következtetés."
@@ -499,7 +545,8 @@
       "options": [
         "might",
         "must",
-        "can't"
+        "can't",
+        "might to"
       ],
       "correct_index": 0,
       "explanation": "Nem vagyunk biztosak benne, csak lehetséges: 'might'."
@@ -509,7 +556,8 @@
       "options": [
         "mustn't",
         "must",
-        "can"
+        "can",
+        "mustn't to"
       ],
       "correct_index": 0,
       "explanation": "Tilos, biztonsági okokból."
@@ -519,7 +567,8 @@
       "options": [
         "can't",
         "must",
-        "has to"
+        "has to",
+        "can't to"
       ],
       "correct_index": 0,
       "explanation": "Lehetetlen; dolgozik a banknál."
@@ -529,7 +578,8 @@
       "options": [
         "must",
         "mustn't",
-        "don't have to"
+        "don't have to",
+        "mustn't to"
       ],
       "correct_index": 1,
       "explanation": "'Mustn't' kifejezi, hogy valami tilos vagy veszélyes."

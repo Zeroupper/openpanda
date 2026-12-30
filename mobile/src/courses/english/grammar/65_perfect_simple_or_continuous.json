@@ -45,7 +45,8 @@
       "options": [
         "have been writing",
         "have written",
-        "am writing"
+        "am writing",
+        "have wrote"
       ],
       "correct_index": 1,
       "explanation": "Mennyiség ('three emails'): simple."
@@ -53,9 +54,10 @@
     {
       "prompt": "My hand hurts. I ___ emails all morning.",
       "options": [
-        "have written",
+        "have been written",
         "have been writing",
-        "am writing"
+        "am writing",
+        "has been writing"
       ],
       "correct_index": 1,
       "explanation": "A hosszan tartó tevékenység nyoma: continuous."
@@ -65,7 +67,8 @@
       "options": [
         "Have you run",
         "Do you run",
-        "Have you been running"
+        "Have you been running",
+        "Are you run"
       ],
       "correct_index": 2,
       "explanation": "Látszik a tevékenység nyoma: continuous."
@@ -75,7 +78,8 @@
       "options": [
         "have been knowing",
         "know",
-        "have known"
+        "have known",
+        "am knowing"
       ],
       "correct_index": 2,
       "explanation": "A 'know' állapotige: nem kap -ing alakot."
@@ -85,7 +89,8 @@
       "options": [
         "have been waiting",
         "are waiting",
-        "wait"
+        "wait",
+        "has been waiting"
       ],
       "correct_index": 0,
       "explanation": "Mióta tart a tevékenység: continuous. A jelen idő magyaros hiba."
@@ -95,7 +100,8 @@
       "options": [
         "have you read",
         "have you been reading",
-        "are you reading"
+        "are you reading",
+        "do you read"
       ],
       "correct_index": 0,
       "explanation": "A 'how many' mennyiségre kérdez: simple."
@@ -105,7 +111,8 @@
       "options": [
         "are you learning",
         "do you learn",
-        "have you been learning"
+        "have you been learning",
+        "have you been learned"
       ],
       "correct_index": 2,
       "explanation": "Mostanáig tartó tevékenység: a „mióta tanulsz” angolul present perfect continuous."
@@ -115,7 +122,8 @@
       "options": [
         "have finished",
         "have been finishing",
-        "am finishing"
+        "am finishing",
+        "have finish"
       ],
       "correct_index": 0,
       "explanation": "Kész eredmény: simple."
@@ -125,7 +133,8 @@
       "options": [
         "have just painted",
         "have just been painted",
-        "am just painting"
+        "am just painting",
+        "have just paint"
       ],
       "correct_index": 0,
       "explanation": "A festés kész, az eredmény számít: simple. A 'been painted' szenvedő alak."
@@ -135,7 +144,8 @@
       "options": [
         "have you been doing",
         "are you done",
-        "do you do"
+        "do you do",
+        "have you been done"
       ],
       "correct_index": 0,
       "explanation": "A nyomból a tevékenységre kérdez: continuous."
@@ -145,7 +155,8 @@
       "options": [
         "has had",
         "has been having",
-        "has"
+        "has",
+        "is having"
       ],
       "correct_index": 0,
       "explanation": "A 'have' itt birtoklás, tehát állapotige: simple."
@@ -155,7 +166,8 @@
       "options": [
         "has broken",
         "has been breaking",
-        "is breaking"
+        "is breaking",
+        "has broke"
       ],
       "correct_index": 0,
       "explanation": "Egyszeri esemény, eredménnyel: simple."
@@ -165,7 +177,8 @@
       "options": [
         "is raining",
         "rains",
-        "has been raining"
+        "has been raining",
+        "has been rained"
       ],
       "correct_index": 2,
       "explanation": "Hétfő óta tart: continuous. A 'since' mellett a jelen idő hibás."
@@ -175,7 +188,8 @@
       "options": [
         "have been going",
         "have been",
-        "am"
+        "am",
+        "have being"
       ],
       "correct_index": 1,
       "explanation": "Hányszor: simple."
@@ -185,7 +199,8 @@
       "options": [
         "Have you been baked",
         "Do you bake",
-        "Have you been baking"
+        "Have you been baking",
+        "Are you been baking"
       ],
       "correct_index": 2,
       "explanation": "A tevékenység nyoma érződik: continuous."
@@ -195,7 +210,8 @@
       "options": [
         "have been building",
         "are building",
-        "have built"
+        "have built",
+        "have build"
       ],
       "correct_index": 2,
       "explanation": "Mennyiség és kész eredmény: simple."
@@ -205,7 +221,8 @@
       "options": [
         "have built",
         "are building",
-        "have been building"
+        "have been building",
+        "have been built"
       ],
       "correct_index": 2,
       "explanation": "Még tart, nincs kész: continuous."
@@ -215,7 +232,8 @@
       "options": [
         "have been losing",
         "have lost",
-        "am losing"
+        "am losing",
+        "have lose"
       ],
       "correct_index": 1,
       "explanation": "Egyszeri esemény, az eredménye most számít: simple."
@@ -225,7 +243,8 @@
       "options": [
         "am looking",
         "have been looking",
-        "look"
+        "look",
+        "have been looked"
       ],
       "correct_index": 1,
       "explanation": "Egy órája tart: continuous. A jelen idő magyaros hiba."
@@ -235,7 +254,8 @@
       "options": [
         "has been being",
         "is",
-        "has been"
+        "has been",
+        "has being"
       ],
       "correct_index": 2,
       "explanation": "A 'be' állapotige: simple. A 'since' miatt nem lehet 'is'."
@@ -245,7 +265,8 @@
       "options": [
         "Have you been waiting",
         "Are you waiting",
-        "Do you wait"
+        "Do you wait",
+        "Have you been waited"
       ],
       "correct_index": 0,
       "explanation": "A várakozás mostanáig tartott: continuous."
@@ -255,7 +276,8 @@
       "options": [
         "have run",
         "have been running",
-        "have ran"
+        "have ran",
+        "am running"
       ],
       "correct_index": 0,
       "explanation": "Mennyiség ('ten kilometres'): simple."
@@ -265,7 +287,8 @@
       "options": [
         "Have you been cried",
         "Have you been crying",
-        "Do you cry"
+        "Do you cry",
+        "Are you been crying"
       ],
       "correct_index": 1,
       "explanation": "Látszik a tevékenység nyoma: continuous."
@@ -275,7 +298,8 @@
       "options": [
         "have been seeing",
         "have seen",
-        "am seeing"
+        "am seeing",
+        "have saw"
       ],
       "correct_index": 1,
       "explanation": "Hányszor: simple."
@@ -285,7 +309,8 @@
       "options": [
         "are talking",
         "talk",
-        "have been talking"
+        "have been talking",
+        "have been talked"
       ],
       "correct_index": 2,
       "explanation": "Az egész estét kitöltő tevékenység: continuous."
@@ -295,7 +320,8 @@
       "options": [
         "has always wanted",
         "has always been wanting",
-        "always wants"
+        "always wants",
+        "is always wanting"
       ],
       "correct_index": 0,
       "explanation": "A 'want' állapotige: simple."
@@ -305,7 +331,8 @@
       "options": [
         "have been finding",
         "have found",
-        "am finding"
+        "am finding",
+        "have find"
       ],
       "correct_index": 1,
       "explanation": "Kész eredmény, hír: simple."
@@ -315,7 +342,8 @@
       "options": [
         "I am waiting for an hour",
         "I have been waiting for an hour",
-        "I am waiting since an hour"
+        "I am waiting since an hour",
+        "I have been waiting since an hour"
       ],
       "correct_index": 1,
       "explanation": "Magyarul jelen idő, angolul present perfect continuous. Időtartam előtt 'for' áll."
@@ -325,7 +353,8 @@
       "options": [
         "How long are you learning English?",
         "Since when do you learn English?",
-        "How long have you been learning English?"
+        "How long have you been learning English?",
+        "How long do you learn English?"
       ],
       "correct_index": 2,
       "explanation": "A múltban kezdődött és most is tart: present perfect continuous."
@@ -335,7 +364,8 @@
       "options": [
         "I have already been reading the book",
         "I have already read the book",
-        "I am already reading the book"
+        "I am already reading the book",
+        "I have already readed the book"
       ],
       "correct_index": 1,
       "explanation": "A „ki-” kész eredményt jelez: simple."

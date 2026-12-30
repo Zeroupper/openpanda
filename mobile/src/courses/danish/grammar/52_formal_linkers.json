@@ -45,7 +45,8 @@
       "options": [
         "Hvorvidt",
         "Såfremt",
-        "Således"
+        "Således",
+        "Hvorimod"
       ],
       "correct_index": 1,
       "explanation": "A formal \"if\" is \"såfremt\"."
@@ -55,7 +56,8 @@
       "options": [
         "hvorvidt",
         "eftersom",
-        "såfremt"
+        "såfremt",
+        "idet"
       ],
       "correct_index": 0,
       "explanation": "A formal \"whether\" is \"hvorvidt\"."
@@ -65,7 +67,8 @@
       "options": [
         "Eftersom",
         "Følgelig",
-        "Hvorimod"
+        "Hvorimod",
+        "Hvorvidt"
       ],
       "correct_index": 0,
       "explanation": "A formal \"since\" is \"eftersom\"."
@@ -75,7 +78,8 @@
       "options": [
         "hvorimod",
         "såfremt",
-        "eftersom"
+        "eftersom",
+        "hvorvidt"
       ],
       "correct_index": 0,
       "explanation": "Whereas is \"hvorimod\"."
@@ -85,7 +89,8 @@
       "options": [
         "dog",
         "skønt",
-        "hvorimod"
+        "hvorimod",
+        "såfremt"
       ],
       "correct_index": 0,
       "explanation": "Inside a main sentence only \"dog\" fits. The others start a side sentence."
@@ -95,7 +100,8 @@
       "options": [
         "selvom",
         "imidlertid",
-        "hvorimod"
+        "hvorimod",
+        "eftersom"
       ],
       "correct_index": 1,
       "explanation": "Inside a main sentence only \"imidlertid\" fits."
@@ -105,7 +111,8 @@
       "options": [
         "dels",
         "både",
-        "enten"
+        "enten",
+        "hverken"
       ],
       "correct_index": 0,
       "explanation": "Partly this, partly that is \"dels ... dels\"."
@@ -115,7 +122,8 @@
       "options": [
         "følgelig",
         "henholdsvis",
-        "således"
+        "således",
+        "dels"
       ],
       "correct_index": 1,
       "explanation": "Respectively is \"henholdsvis\"."
@@ -125,7 +133,8 @@
       "options": [
         "end",
         "desto",
-        "som"
+        "som",
+        "så"
       ],
       "correct_index": 1,
       "explanation": "\"Jo ... desto\" is a formal \"jo ... jo\"."
@@ -135,7 +144,8 @@
       "options": [
         "eftersom",
         "hvorvidt",
-        "følgelig"
+        "følgelig",
+        "såfremt"
       ],
       "correct_index": 2,
       "explanation": "Consequently is \"følgelig\"."
@@ -145,7 +155,8 @@
       "options": [
         "samt",
         "dog",
-        "desuden"
+        "desuden",
+        "hvorimod"
       ],
       "correct_index": 0,
       "explanation": "\"Samt\" joins two things. \"Desuden\" can't join them on its own."
@@ -155,7 +166,8 @@
       "options": [
         "må at butikken",
         "butikken må",
-        "må butikken"
+        "må butikken",
+        "butikken må at"
       ],
       "correct_index": 2,
       "explanation": "\"Følgelig\" is the first part, so the verb comes next."
@@ -165,7 +177,8 @@
       "options": [
         "er der",
         "er det",
-        "der er"
+        "der er",
+        "det der er"
       ],
       "correct_index": 0,
       "explanation": "\"Dog\" is the first part, so the verb comes next. There is takes \"der\"."
@@ -175,7 +188,8 @@
       "options": [
         "ikke komme",
         "kommer ikke",
-        "ikke kommer"
+        "ikke kommer",
+        "ikke at komme"
       ],
       "correct_index": 2,
       "explanation": "In a side sentence \"ikke\" stands before the verb."
@@ -185,7 +199,8 @@
       "options": [
         "såfremt",
         "hvorvidt",
-        "idet"
+        "idet",
+        "følgelig"
       ],
       "correct_index": 2,
       "explanation": "At the same moment is \"idet\"."
@@ -195,7 +210,8 @@
       "options": [
         "til",
         "af",
-        "for"
+        "for",
+        "med"
       ],
       "correct_index": 2,
       "explanation": "Instead of is \"i stedet for\"."
@@ -205,7 +221,8 @@
       "options": [
         "vidt",
         "meget",
-        "langt"
+        "langt",
+        "lidt"
       ],
       "correct_index": 0,
       "explanation": "The phrase is \"for så vidt\"."
@@ -215,7 +232,8 @@
       "options": [
         "herunder",
         "dermed",
-        "således"
+        "således",
+        "hvorimod"
       ],
       "correct_index": 0,
       "explanation": "Including is \"herunder\"."
@@ -225,7 +243,8 @@
       "options": [
         "eftersom",
         "således",
-        "hvorvidt"
+        "hvorvidt",
+        "såfremt"
       ],
       "correct_index": 1,
       "explanation": "Thus is \"således\". The others start a side sentence."
@@ -235,7 +254,8 @@
       "options": [
         "kommer ikke",
         "ikke kommer",
-        "ikke komme"
+        "ikke komme",
+        "komme ikke"
       ],
       "correct_index": 1,
       "explanation": "In a side sentence \"ikke\" stands before the verb."

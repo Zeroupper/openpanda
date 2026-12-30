@@ -49,7 +49,8 @@
       "options": [
         "ejer",
         "ejet",
-        "ejede"
+        "ejede",
+        "eje"
       ],
       "correct_index": 2,
       "explanation": "After \"den\" the regular -et becomes -ede."
@@ -59,7 +60,8 @@
       "options": [
         "vedtagne",
         "vedtager",
-        "vedtaget"
+        "vedtaget",
+        "vedtage"
       ],
       "correct_index": 0,
       "explanation": "After \"det\" the irregular -et becomes -ne."
@@ -69,7 +71,8 @@
       "options": [
         "ødelagt",
         "ødelagte",
-        "ødelægger"
+        "ødelægger",
+        "ødelægge"
       ],
       "correct_index": 1,
       "explanation": "After \"de\" -t becomes -te."
@@ -79,7 +82,8 @@
       "options": [
         "kender",
         "kendte",
-        "kendt"
+        "kendt",
+        "kende"
       ],
       "correct_index": 2,
       "explanation": "After \"en\" there is no ending."
@@ -89,7 +93,8 @@
       "options": [
         "viste",
         "viser",
-        "vist"
+        "vist",
+        "vise"
       ],
       "correct_index": 0,
       "explanation": "After \"den\" -t becomes -te."
@@ -99,7 +104,8 @@
       "options": [
         "nævnt",
         "nævnte",
-        "nævner"
+        "nævner",
+        "nævne"
       ],
       "correct_index": 1,
       "explanation": "After \"den\" -t becomes -te."
@@ -109,7 +115,8 @@
       "options": [
         "vokse",
         "vokset",
-        "voksende"
+        "voksende",
+        "voksede"
       ],
       "correct_index": 2,
       "explanation": "\"-ing\" is -ende."
@@ -119,7 +126,8 @@
       "options": [
         "det af min onkel ejede hus",
         "det hus ejede af min onkel",
-        "det ejede af min onkel hus"
+        "det ejede af min onkel hus",
+        "det af min onkel ejet hus"
       ],
       "correct_index": 0,
       "explanation": "\"Af min onkel\" stands before \"ejede\", and the noun comes last."
@@ -129,7 +137,8 @@
       "options": [
         "anvendte",
         "anvender",
-        "anvendt"
+        "anvendt",
+        "anvende"
       ],
       "correct_index": 0,
       "explanation": "After \"de\" -t becomes -te."
@@ -139,7 +148,8 @@
       "options": [
         "diskuterede",
         "diskuteret",
-        "diskutere"
+        "diskutere",
+        "diskuterer"
       ],
       "correct_index": 1,
       "explanation": "After \"et\" there is no ending."
@@ -149,7 +159,8 @@
       "options": [
         "diskuteret",
         "diskuterede",
-        "diskuterer"
+        "diskuterer",
+        "diskutere"
       ],
       "correct_index": 1,
       "explanation": "After \"det\" the regular -et becomes -ede."
@@ -159,7 +170,8 @@
       "options": [
         "afslutter",
         "afsluttet",
-        "afsluttede"
+        "afsluttede",
+        "afslutte"
       ],
       "correct_index": 2,
       "explanation": "After \"den\" the regular -et becomes -ede."
@@ -169,7 +181,8 @@
       "options": [
         "fundet",
         "fundne",
-        "finder"
+        "finder",
+        "finde"
       ],
       "correct_index": 1,
       "explanation": "After \"de\" the irregular -et becomes -ne."
@@ -179,7 +192,8 @@
       "options": [
         "gøende",
         "gøede",
-        "gøet"
+        "gøet",
+        "gø"
       ],
       "correct_index": 0,
       "explanation": "\"-ing\" is -ende, and it never changes."
@@ -189,7 +203,8 @@
       "options": [
         "som læreren har læst",
         "som handler om læreren",
-        "som læreren har skrevet"
+        "som læreren har skrevet",
+        "som læreren vil læse"
       ],
       "correct_index": 2,
       "explanation": "\"Af læreren\" says who wrote it."
@@ -199,7 +214,8 @@
       "options": [
         "som elsker at synge",
         "som elsker mange",
-        "som mange elsker"
+        "som mange elsker",
+        "som mange hader"
       ],
       "correct_index": 2,
       "explanation": "\"Af mange\" says who loves."
@@ -209,7 +225,8 @@
       "options": [
         "værdsatte",
         "værdsat",
-        "værdsætte"
+        "værdsætte",
+        "værdsætter"
       ],
       "correct_index": 1,
       "explanation": "After \"en\" there is no ending."
@@ -219,7 +236,8 @@
       "options": [
         "værdsatte",
         "værdsætter",
-        "værdsat"
+        "værdsat",
+        "værdsætte"
       ],
       "correct_index": 0,
       "explanation": "After \"den\" it takes -te."
@@ -229,7 +247,8 @@
       "options": [
         "inviteret",
         "inviterede",
-        "inviterer"
+        "inviterer",
+        "invitere"
       ],
       "correct_index": 1,
       "explanation": "After \"de\" the regular -et becomes -ede."
@@ -239,7 +258,8 @@
       "options": [
         "skrevet",
         "skrevne",
-        "skriver"
+        "skriver",
+        "skrive"
       ],
       "correct_index": 1,
       "explanation": "After \"det\" the irregular -et becomes -ne."

@@ -67,7 +67,8 @@
       "options": [
         "meilleur",
         "plus",
-        "plus de"
+        "plus de",
+        "mieux"
       ],
       "correct_index": 1,
       "explanation": "\"Taller\" is \"plus grand\"."
@@ -77,7 +78,8 @@
       "options": [
         "que",
         "de",
-        "comme"
+        "comme",
+        "à"
       ],
       "correct_index": 0,
       "explanation": "\"Than\" is \"que\"."
@@ -87,7 +89,8 @@
       "options": [
         "aussi",
         "comme",
-        "autant"
+        "autant",
+        "même"
       ],
       "correct_index": 0,
       "explanation": "\"As young as\" is \"aussi jeune que\"."
@@ -97,7 +100,8 @@
       "options": [
         "plus bon",
         "meilleur",
-        "mieux"
+        "mieux",
+        "bon"
       ],
       "correct_index": 1,
       "explanation": "\"Good\" becomes \"meilleur\"."
@@ -107,7 +111,8 @@
       "options": [
         "meilleure",
         "mieux",
-        "plus bien"
+        "plus bien",
+        "bien"
       ],
       "correct_index": 1,
       "explanation": "With a verb \"better\" is \"mieux\"."
@@ -117,7 +122,8 @@
       "options": [
         "la plus grande",
         "la plus grand",
-        "le plus grande"
+        "le plus grande",
+        "la grande plus"
       ],
       "correct_index": 0,
       "explanation": "\"Ville\" is feminine: la plus grande."
@@ -127,7 +133,8 @@
       "options": [
         "de",
         "dans",
-        "que"
+        "que",
+        "à"
       ],
       "correct_index": 0,
       "explanation": "After \"the best\", \"in\" is \"de\"."
@@ -137,7 +144,8 @@
       "options": [
         "plus du",
         "plus de",
-        "plus"
+        "plus",
+        "plus des"
       ],
       "correct_index": 1,
       "explanation": "With a noun: plus de."
@@ -147,7 +155,8 @@
       "options": [
         "autant d'",
         "aussi d'",
-        "aussi"
+        "aussi",
+        "autant"
       ],
       "correct_index": 0,
       "explanation": "\"As much\" with a noun is \"autant de\"."
@@ -157,7 +166,8 @@
       "options": [
         "mieux",
         "meilleures",
-        "meilleurs"
+        "meilleurs",
+        "meilleur"
       ],
       "correct_index": 1,
       "explanation": "\"Pommes\" is feminine plural: meilleures."
@@ -167,7 +177,8 @@
       "options": [
         "me",
         "moi",
-        "je"
+        "je",
+        "ma"
       ],
       "correct_index": 1,
       "explanation": "After \"que\": moi."
@@ -177,7 +188,8 @@
       "options": [
         "le plus cher l'hôtel",
         "l'hôtel le plus cher",
-        "l'hôtel plus cher"
+        "l'hôtel plus cher",
+        "l'hôtel le cher plus"
       ],
       "correct_index": 1,
       "explanation": "\"Cher\" comes after the noun, so there are two articles."
@@ -187,7 +199,8 @@
       "options": [
         "peu",
         "moins de",
-        "moins"
+        "moins",
+        "moins que"
       ],
       "correct_index": 2,
       "explanation": "\"Less\" is \"moins\"."
@@ -197,7 +210,8 @@
       "options": [
         "meilleur",
         "mieux",
-        "bon"
+        "bon",
+        "meilleure"
       ],
       "correct_index": 1,
       "explanation": "With a verb \"better\" is \"mieux\"."
@@ -207,7 +221,8 @@
       "options": [
         "plus bonne",
         "mieux",
-        "meilleure"
+        "meilleure",
+        "meilleur"
       ],
       "correct_index": 2,
       "explanation": "\"Best\" with a noun is \"meilleure\"."
@@ -217,7 +232,8 @@
       "options": [
         "moins",
         "moins de",
-        "moins des"
+        "moins des",
+        "moins que"
       ],
       "correct_index": 1,
       "explanation": "With a noun: moins de."
@@ -227,7 +243,8 @@
       "options": [
         "de l'",
         "comme l'",
-        "que l'"
+        "que l'",
+        "que"
       ],
       "correct_index": 2,
       "explanation": "\"Than\" is \"que\"."
@@ -237,7 +254,8 @@
       "options": [
         "aussi",
         "comme",
-        "autant"
+        "autant",
+        "même"
       ],
       "correct_index": 0,
       "explanation": "With an adjective \"as\" is \"aussi\"."
@@ -247,7 +265,8 @@
       "options": [
         "plus",
         "meilleur",
-        "plus de"
+        "plus de",
+        "mieux"
       ],
       "correct_index": 0,
       "explanation": "\"Faster\" is \"plus vite\"."
@@ -257,7 +276,8 @@
       "options": [
         "pire",
         "plus pire",
-        "mauvaise"
+        "mauvaise",
+        "mal"
       ],
       "correct_index": 0,
       "explanation": "\"Worst\" is \"la pire\"."

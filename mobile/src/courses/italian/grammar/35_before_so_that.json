@@ -67,7 +67,8 @@
       "options": [
         "è",
         "sia",
-        "sarà"
+        "sarà",
+        "essere"
       ],
       "correct_index": 1,
       "explanation": "After \"prima che\": sia."
@@ -77,7 +78,8 @@
       "options": [
         "che",
         "di",
-        "a"
+        "a",
+        "da"
       ],
       "correct_index": 1,
       "explanation": "The same person eats and washes: prima di mangiare."
@@ -87,7 +89,8 @@
       "options": [
         "era",
         "sia",
-        "è"
+        "è",
+        "essere"
       ],
       "correct_index": 1,
       "explanation": "After \"benché\": sia."
@@ -97,7 +100,8 @@
       "options": [
         "essere",
         "è",
-        "sia"
+        "sia",
+        "fosse"
       ],
       "correct_index": 1,
       "explanation": "After \"anche se\" nothing changes: è."
@@ -107,7 +111,8 @@
       "options": [
         "restituisca",
         "restituirai",
-        "restituisci"
+        "restituisci",
+        "restituire"
       ],
       "correct_index": 0,
       "explanation": "After \"purché\": restituisca."
@@ -117,7 +122,8 @@
       "options": [
         "dicendo",
         "dire",
-        "dica"
+        "dica",
+        "detto"
       ],
       "correct_index": 1,
       "explanation": "The same person: senza and the infinitive."
@@ -127,7 +133,8 @@
       "options": [
         "vedessi",
         "vedevo",
-        "vedo"
+        "vedo",
+        "vedere"
       ],
       "correct_index": 0,
       "explanation": "After \"senza che\", in the past: vedessi."
@@ -137,7 +144,8 @@
       "options": [
         "capiscano",
         "capiranno",
-        "capiscono"
+        "capiscono",
+        "capire"
       ],
       "correct_index": 0,
       "explanation": "After \"affinché\": capiscano."
@@ -147,7 +155,8 @@
       "options": [
         "inviti",
         "invita",
-        "inviterai"
+        "inviterai",
+        "invitare"
       ],
       "correct_index": 0,
       "explanation": "After \"a meno che non\": inviti."
@@ -157,7 +166,8 @@
       "options": [
         "sia",
         "sono",
-        "fossi"
+        "fossi",
+        "essere"
       ],
       "correct_index": 1,
       "explanation": "\"Because\" goes with the normal form: sono."
@@ -167,7 +177,8 @@
       "options": [
         "capirai",
         "capisci",
-        "capisca"
+        "capisca",
+        "capire"
       ],
       "correct_index": 2,
       "explanation": "\"So that\" goes with the subjunctive: capisca."
@@ -177,7 +188,8 @@
       "options": [
         "arrivi",
         "arrivassi",
-        "arrivo"
+        "arrivo",
+        "arrivare"
       ],
       "correct_index": 2,
       "explanation": "After \"appena\" nothing changes: arrivo."
@@ -187,7 +199,8 @@
       "options": [
         "dorme",
         "dorma",
-        "dormire"
+        "dormire",
+        "dormendo"
       ],
       "correct_index": 0,
       "explanation": "After \"mentre\" nothing changes: dorme."
@@ -197,7 +210,8 @@
       "options": [
         "fa",
         "farà",
-        "faccia"
+        "faccia",
+        "fare"
       ],
       "correct_index": 2,
       "explanation": "After \"sebbene\": faccia."
@@ -207,7 +221,8 @@
       "options": [
         "piovere",
         "piova",
-        "piove"
+        "piove",
+        "pioverà"
       ],
       "correct_index": 1,
       "explanation": "After \"nel caso che\": piova."
@@ -217,7 +232,8 @@
       "options": [
         "arrivi",
         "arriva",
-        "arrivare"
+        "arrivare",
+        "arrivava"
       ],
       "correct_index": 1,
       "explanation": "After \"quando\" nothing changes: arriva."
@@ -227,7 +243,8 @@
       "options": [
         "Benché",
         "Anche se",
-        "Perché"
+        "Perché",
+        "Quando"
       ],
       "correct_index": 0,
       "explanation": "The subjunctive \"sia\" shows it is \"benché\"."
@@ -237,7 +254,8 @@
       "options": [
         "Purché",
         "Anche se",
-        "Benché"
+        "Benché",
+        "Nonostante"
       ],
       "correct_index": 1,
       "explanation": "The normal form \"è\" shows it is \"anche se\"."
@@ -247,7 +265,8 @@
       "options": [
         "torneranno",
         "tornino",
-        "tornano"
+        "tornano",
+        "tornare"
       ],
       "correct_index": 1,
       "explanation": "After \"prima che\": tornino."
@@ -257,7 +276,8 @@
       "options": [
         "benché",
         "perché",
-        "purché"
+        "purché",
+        "quindi"
       ],
       "correct_index": 2,
       "explanation": "\"Provided that\" is \"purché\"."
@@ -267,7 +287,8 @@
       "options": [
         "avessimo",
         "abbiamo avuto",
-        "avevamo"
+        "avevamo",
+        "avere"
       ],
       "correct_index": 2,
       "explanation": "After \"dopo che\" there is no subjunctive: avevamo mangiato."

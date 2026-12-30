@@ -77,7 +77,8 @@
       "options": [
         "wohnst",
         "wohnen",
-        "wohnt"
+        "wohnt",
+        "wohne"
       ],
       "correct_index": 2,
       "explanation": "The verb goes to the end: er wohnt."
@@ -87,7 +88,8 @@
       "options": [
         "ob",
         "wenn",
-        "dass"
+        "dass",
+        "weil"
       ],
       "correct_index": 0,
       "explanation": "A yes or no question takes \"ob\"."
@@ -97,7 +99,8 @@
       "options": [
         "es ist",
         "ist es",
-        "es sein"
+        "es sein",
+        "sein es"
       ],
       "correct_index": 0,
       "explanation": "The verb goes to the end."
@@ -107,7 +110,8 @@
       "options": [
         "angerufen ist",
         "angerufen hat",
-        "hat angerufen"
+        "hat angerufen",
+        "angerufen haben"
       ],
       "correct_index": 1,
       "explanation": "The verb goes to the end, and \"hat\" is the last word."
@@ -117,7 +121,8 @@
       "options": [
         "wer",
         "ob",
-        "was"
+        "was",
+        "wen"
       ],
       "correct_index": 0,
       "explanation": "The answer is a person: wer."
@@ -127,7 +132,8 @@
       "options": [
         "Sie sind",
         "sind Sie",
-        "Sie ist"
+        "Sie ist",
+        "ist Sie"
       ],
       "correct_index": 0,
       "explanation": "The verb goes to the end."
@@ -137,7 +143,8 @@
       "options": [
         "habt",
         "haben",
-        "hat"
+        "hat",
+        "hast"
       ],
       "correct_index": 2,
       "explanation": "After \"dass\" the verb goes to the end: sie hat."
@@ -147,7 +154,8 @@
       "options": [
         "haben",
         "dass hat",
-        "hat"
+        "hat",
+        "hast"
       ],
       "correct_index": 2,
       "explanation": "Without \"dass\" the order stays normal."
@@ -157,7 +165,8 @@
       "options": [
         "soll",
         "will",
-        "darf"
+        "darf",
+        "sollst"
       ],
       "correct_index": 0,
       "explanation": "What somebody wants you to do takes \"sollen\"."
@@ -167,7 +176,8 @@
       "options": [
         "kosten",
         "kostet",
-        "gekostet"
+        "gekostet",
+        "kostest"
       ],
       "correct_index": 1,
       "explanation": "The verb goes to the end: es kostet."
@@ -177,7 +187,8 @@
       "options": [
         "will mitkommen",
         "mitkommen wollen",
-        "mitkommen will"
+        "mitkommen will",
+        "wollen mitkommen"
       ],
       "correct_index": 2,
       "explanation": "With two verbs the one that changes is last: er will."
@@ -187,7 +198,8 @@
       "options": [
         "das",
         "ob",
-        "dass"
+        "dass",
+        "was"
       ],
       "correct_index": 2,
       "explanation": "A fact takes \"dass\"."
@@ -197,7 +209,8 @@
       "options": [
         "ob",
         "wenn",
-        "was"
+        "was",
+        "das"
       ],
       "correct_index": 0,
       "explanation": "\"Whether\" is \"ob\"."
@@ -207,7 +220,8 @@
       "options": [
         "kommt an",
         "ankommt",
-        "ankommen"
+        "ankommen",
+        "ankommst"
       ],
       "correct_index": 1,
       "explanation": "At the end the two parts join up: ankommt."
@@ -217,7 +231,8 @@
       "options": [
         "ich wohnt",
         "ich wohne",
-        "wohne ich"
+        "wohne ich",
+        "wohnt ich"
       ],
       "correct_index": 1,
       "explanation": "The verb goes to the end."
@@ -227,7 +242,8 @@
       "options": [
         "dürfen",
         "wollen",
-        "sollen"
+        "sollen",
+        "sollt"
       ],
       "correct_index": 2,
       "explanation": "What somebody wants you to do takes \"sollen\"."
@@ -237,7 +253,8 @@
       "options": [
         "gemacht hast",
         "gemacht bist",
-        "hast gemacht"
+        "hast gemacht",
+        "gemacht habt"
       ],
       "correct_index": 0,
       "explanation": "The verb goes to the end, and \"hast\" is the last word."
@@ -247,7 +264,8 @@
       "options": [
         "welchen",
         "was",
-        "welcher"
+        "welcher",
+        "welches"
       ],
       "correct_index": 0,
       "explanation": "\"Der Bus\" is the object: welchen Bus."
@@ -257,7 +275,8 @@
       "options": [
         "funktionieren",
         "zu funktionieren",
-        "funktioniert"
+        "funktioniert",
+        "funktionierst"
       ],
       "correct_index": 2,
       "explanation": "The verb goes to the end: es funktioniert."
@@ -267,7 +286,8 @@
       "options": [
         "haben",
         "hat",
-        "habe"
+        "habe",
+        "hast"
       ],
       "correct_index": 2,
       "explanation": "The verb goes to the end: ich habe."
@@ -277,7 +297,8 @@
       "options": [
         "was",
         "wer",
-        "wie"
+        "wie",
+        "wen"
       ],
       "correct_index": 2,
       "explanation": "You ask the way: wie."

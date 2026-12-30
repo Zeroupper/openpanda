@@ -39,7 +39,8 @@
       "options": [
         "was",
         "were",
-        "am"
+        "be",
+        "is"
       ],
       "correct_index": 0,
       "explanation": "'I' után 'was' + ige-ing."
@@ -49,7 +50,8 @@
       "options": [
         "was",
         "were",
-        "are"
+        "be",
+        "am"
       ],
       "correct_index": 1,
       "explanation": "'they' után 'were'."
@@ -59,7 +61,8 @@
       "options": [
         "during",
         "because of",
-        "when"
+        "when",
+        "despite"
       ],
       "correct_index": 2,
       "explanation": "Rövid esemény szakít félbe egy folyamatot: 'when' + past simple. A 'during' és a 'because of' után főnév állna."
@@ -69,7 +72,8 @@
       "options": [
         "was",
         "were",
-        "is"
+        "is",
+        "are"
       ],
       "correct_index": 0,
       "explanation": "Egyes szám 3. személyhez 'was' tartozik."
@@ -79,7 +83,8 @@
       "options": [
         "was",
         "were",
-        "been"
+        "been",
+        "is"
       ],
       "correct_index": 1,
       "explanation": "Többes szám 1. személyhez 'were' tartozik."
@@ -89,7 +94,8 @@
       "options": [
         "was",
         "were",
-        "are"
+        "are",
+        "am"
       ],
       "correct_index": 1,
       "explanation": "'You' után 'were' következik, függetlenül attól, hogy egy vagy több személy."
@@ -99,7 +105,8 @@
       "options": [
         "was",
         "were",
-        "am"
+        "am",
+        "is"
       ],
       "correct_index": 0,
       "explanation": "Egyes szám 1. személyhez 'was' tartozik a múltban."
@@ -109,7 +116,8 @@
       "options": [
         "was",
         "were",
-        "is"
+        "is",
+        "am"
       ],
       "correct_index": 1,
       "explanation": "Többes szám 3. személyhez 'were' tartozik."
@@ -119,7 +127,8 @@
       "options": [
         "during",
         "because of",
-        "when"
+        "when",
+        "despite"
       ],
       "correct_index": 2,
       "explanation": "Rövid esemény szakít félbe egy folyamatot: 'when' + past simple. A 'during' és a 'because of' után főnév állna."
@@ -129,7 +138,8 @@
       "options": [
         "were",
         "was",
-        "are"
+        "are",
+        "am"
       ],
       "correct_index": 0,
       "explanation": "Az első blank a 'were' igét igényli (többes szám)."
@@ -139,7 +149,8 @@
       "options": [
         "during",
         "when",
-        "because of"
+        "because of",
+        "due to"
       ],
       "correct_index": 1,
       "explanation": "Rövid esemény szakít félbe egy folyamatot: 'when' + past simple. A 'during' és a 'because of' után főnév állna."
@@ -149,7 +160,8 @@
       "options": [
         "was",
         "were",
-        "is"
+        "is",
+        "are"
       ],
       "correct_index": 0,
       "explanation": "Egyes szám 3. személyhez 'was' tartozik."
@@ -159,7 +171,8 @@
       "options": [
         "when",
         "during",
-        "because of"
+        "because of",
+        "despite"
       ],
       "correct_index": 0,
       "explanation": "Rövid esemény szakít félbe egy folyamatot: 'when' + past simple. A 'during' és a 'because of' után főnév állna."
@@ -169,7 +182,8 @@
       "options": [
         "was",
         "were",
-        "is"
+        "is",
+        "are"
       ],
       "correct_index": 0,
       "explanation": "Egyes szám 3. személyhez tagadott formában is 'was' tartozik."
@@ -179,7 +193,8 @@
       "options": [
         "was",
         "were",
-        "are"
+        "are",
+        "am"
       ],
       "correct_index": 1,
       "explanation": "'You' után 'were' következik."
@@ -189,7 +204,8 @@
       "options": [
         "when",
         "during",
-        "because of"
+        "because of",
+        "due to"
       ],
       "correct_index": 0,
       "explanation": "Rövid esemény szakít félbe egy folyamatot: 'when' + past simple. A 'during' és a 'because of' után főnév állna."
@@ -199,7 +215,8 @@
       "options": [
         "was",
         "were",
-        "is"
+        "is",
+        "am"
       ],
       "correct_index": 1,
       "explanation": "Többes szám 3. személyhez 'were' tartozik."
@@ -209,7 +226,8 @@
       "options": [
         "during",
         "because of",
-        "when"
+        "when",
+        "despite"
       ],
       "correct_index": 2,
       "explanation": "Rövid esemény szakít félbe egy folyamatot: 'when' + past simple. A 'during' és a 'because of' után főnév állna."
@@ -219,7 +237,8 @@
       "options": [
         "was",
         "were",
-        "am"
+        "am",
+        "is"
       ],
       "correct_index": 0,
       "explanation": "Egyes szám 1. személyhez 'was' tartozik."
@@ -229,7 +248,8 @@
       "options": [
         "was",
         "were",
-        "is"
+        "is",
+        "are"
       ],
       "correct_index": 0,
       "explanation": "Egyes szám 3. személyhez 'was' tartozik."
@@ -239,7 +259,8 @@
       "options": [
         "was",
         "are",
-        "were"
+        "were",
+        "am"
       ],
       "correct_index": 2,
       "explanation": "Az első blank 'were' igét igényli (többes szám 1. személy)."
@@ -249,7 +270,8 @@
       "options": [
         "when",
         "during",
-        "because of"
+        "because of",
+        "due to"
       ],
       "correct_index": 0,
       "explanation": "Rövid esemény szakít félbe egy folyamatot: 'when' + past simple. A 'during' és a 'because of' után főnév állna."
@@ -259,7 +281,8 @@
       "options": [
         "was",
         "were",
-        "are"
+        "are",
+        "am"
       ],
       "correct_index": 1,
       "explanation": "'You' után 'were' követi."
@@ -269,7 +292,8 @@
       "options": [
         "during",
         "because of",
-        "when"
+        "when",
+        "despite"
       ],
       "correct_index": 2,
       "explanation": "Rövid esemény szakít félbe egy folyamatot: 'when' + past simple. A 'during' és a 'because of' után főnév állna."
@@ -279,7 +303,8 @@
       "options": [
         "when",
         "during",
-        "because of"
+        "because of",
+        "due to"
       ],
       "correct_index": 0,
       "explanation": "Rövid esemény szakít félbe egy folyamatot: 'when' + past simple. A 'during' és a 'because of' után főnév állna."
@@ -289,7 +314,8 @@
       "options": [
         "was",
         "were",
-        "is"
+        "is",
+        "are"
       ],
       "correct_index": 0,
       "explanation": "Egyes szám 3. személyhez tagadott formában is 'was' tartozik."
@@ -299,7 +325,8 @@
       "options": [
         "during",
         "because of",
-        "when"
+        "when",
+        "despite"
       ],
       "correct_index": 2,
       "explanation": "Rövid esemény szakít félbe egy folyamatot: 'when' + past simple. A 'during' és a 'because of' után főnév állna."
@@ -309,7 +336,8 @@
       "options": [
         "was",
         "were",
-        "is"
+        "is",
+        "are"
       ],
       "correct_index": 0,
       "explanation": "Egyes szám 3. személyhez 'was' tartozik."
@@ -319,7 +347,8 @@
       "options": [
         "during",
         "when",
-        "because of"
+        "because of",
+        "due to"
       ],
       "correct_index": 1,
       "explanation": "Rövid esemény szakít félbe egy folyamatot: 'when' + past simple. A 'during' és a 'because of' után főnév állna."
@@ -329,7 +358,8 @@
       "options": [
         "during",
         "because of",
-        "when"
+        "when",
+        "despite"
       ],
       "correct_index": 2,
       "explanation": "Rövid esemény szakít félbe egy folyamatot: 'when' + past simple. A 'during' és a 'because of' után főnév állna."
@@ -339,7 +369,8 @@
       "options": [
         "were",
         "was",
-        "are"
+        "are",
+        "am"
       ],
       "correct_index": 0,
       "explanation": "Többes szám 3. személyhez 'were' tartozik."
@@ -349,7 +380,8 @@
       "options": [
         "were",
         "was",
-        "am"
+        "am",
+        "is"
       ],
       "correct_index": 1,
       "explanation": "Egyes szám 1. személyhez 'was' tartozik a múltban."
@@ -359,7 +391,8 @@
       "options": [
         "during",
         "because of",
-        "when"
+        "when",
+        "despite"
       ],
       "correct_index": 2,
       "explanation": "Rövid esemény szakít félbe egy folyamatot: 'when' + past simple. A 'during' és a 'because of' után főnév állna."
@@ -369,7 +402,8 @@
       "options": [
         "when",
         "during",
-        "because of"
+        "because of",
+        "due to"
       ],
       "correct_index": 0,
       "explanation": "Rövid esemény szakít félbe egy folyamatot: 'when' + past simple. A 'during' és a 'because of' után főnév állna."
@@ -379,7 +413,8 @@
       "options": [
         "during",
         "when",
-        "because of"
+        "because of",
+        "despite"
       ],
       "correct_index": 1,
       "explanation": "Rövid esemény szakít félbe egy folyamatot: 'when' + past simple. A 'during' és a 'because of' után főnév állna."
@@ -389,7 +424,8 @@
       "options": [
         "was",
         "were",
-        "is"
+        "is",
+        "am"
       ],
       "correct_index": 1,
       "explanation": "Többes szám 1. személyhez 'were' tartozik."
@@ -399,7 +435,8 @@
       "options": [
         "while",
         "during",
-        "because of"
+        "because of",
+        "despite"
       ],
       "correct_index": 0,
       "explanation": "Két egyszerre zajló folyamatot a 'while' köt össze. A 'during' után főnév állna."
@@ -409,7 +446,8 @@
       "options": [
         "was",
         "were",
-        "are"
+        "are",
+        "am"
       ],
       "correct_index": 1,
       "explanation": "Többes szám 3. személyhez 'were' tartozik."
@@ -419,7 +457,8 @@
       "options": [
         "was",
         "were",
-        "am"
+        "be",
+        "is"
       ],
       "correct_index": 0,
       "explanation": "Egyes szám 1. személyhez 'was' tartozik a múltban."
@@ -429,7 +468,8 @@
       "options": [
         "when",
         "during",
-        "because of"
+        "because of",
+        "due to"
       ],
       "correct_index": 0,
       "explanation": "Rövid esemény szakít félbe egy folyamatot: 'when' + past simple. A 'during' és a 'because of' után főnév állna."
@@ -439,7 +479,8 @@
       "options": [
         "during",
         "when",
-        "because of"
+        "because of",
+        "despite"
       ],
       "correct_index": 1,
       "explanation": "Rövid esemény szakít félbe egy folyamatot: 'when' + past simple. A 'during' és a 'because of' után főnév állna."
@@ -449,7 +490,8 @@
       "options": [
         "during",
         "because of",
-        "when"
+        "when",
+        "due to"
       ],
       "correct_index": 2,
       "explanation": "Rövid esemény szakít félbe egy folyamatot: 'when' + past simple. A 'during' és a 'because of' után főnév állna."
@@ -459,7 +501,8 @@
       "options": [
         "when",
         "during",
-        "because of"
+        "because of",
+        "despite"
       ],
       "correct_index": 0,
       "explanation": "Rövid esemény szakít félbe egy folyamatot: 'when' + past simple. A 'during' és a 'because of' után főnév állna."
@@ -469,7 +512,8 @@
       "options": [
         "were",
         "was",
-        "is"
+        "is",
+        "are"
       ],
       "correct_index": 1,
       "explanation": "Egyes szám 3. személyhez 'was' tartozik."
@@ -479,7 +523,8 @@
       "options": [
         "was",
         "are",
-        "were"
+        "were",
+        "am"
       ],
       "correct_index": 2,
       "explanation": "Többes szám 3. személyhez 'were' tartozik."
@@ -489,7 +534,8 @@
       "options": [
         "was",
         "were",
-        "am"
+        "am",
+        "is"
       ],
       "correct_index": 0,
       "explanation": "Egyes szám 1. személyhez 'was' tartozik a múltban."
@@ -499,7 +545,8 @@
       "options": [
         "during",
         "when",
-        "because of"
+        "because of",
+        "due to"
       ],
       "correct_index": 1,
       "explanation": "Rövid esemény szakít félbe egy folyamatot: 'when' + past simple. A 'during' és a 'because of' után főnév állna."
@@ -509,7 +556,8 @@
       "options": [
         "wash",
         "was washing",
-        "am washing"
+        "am washing",
+        "were washing"
       ],
       "correct_index": 1,
       "explanation": "'While' után folyamatos múlt kell: was/were + ige-ing."
@@ -519,7 +567,8 @@
       "options": [
         "were",
         "was",
-        "are"
+        "are",
+        "am"
       ],
       "correct_index": 0,
       "explanation": "Többes szám 'they' után 'were' a helyes forma."
@@ -529,7 +578,8 @@
       "options": [
         "Was",
         "Were",
-        "Did"
+        "Did",
+        "Are"
       ],
       "correct_index": 1,
       "explanation": "'You' mellett mindig 'were': 'Were you sleeping?'"

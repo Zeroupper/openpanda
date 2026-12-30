@@ -67,7 +67,8 @@
       "options": [
         "Quand",
         "Où",
-        "Qui"
+        "Qui",
+        "Quel"
       ],
       "correct_index": 1,
       "explanation": "The answer is a place: où."
@@ -77,7 +78,8 @@
       "options": [
         "Où",
         "Qui",
-        "Quand"
+        "Quand",
+        "Quoi"
       ],
       "correct_index": 1,
       "explanation": "The answer is a person: qui."
@@ -87,7 +89,8 @@
       "options": [
         "Qui",
         "Où",
-        "Quand"
+        "Quand",
+        "Quoi"
       ],
       "correct_index": 2,
       "explanation": "The answer is a time: quand."
@@ -97,7 +100,8 @@
       "options": [
         "Comment",
         "Quoi",
-        "Qui"
+        "Qui",
+        "Quel"
       ],
       "correct_index": 0,
       "explanation": "French asks \"how\": comment tu t'appelles ?"
@@ -107,7 +111,8 @@
       "options": [
         "Quand",
         "Comment",
-        "Pourquoi"
+        "Pourquoi",
+        "Qui"
       ],
       "correct_index": 2,
       "explanation": "The answer is a reason: pourquoi."
@@ -117,7 +122,8 @@
       "options": [
         "Combien",
         "Quoi",
-        "Quel"
+        "Quel",
+        "Qui"
       ],
       "correct_index": 0,
       "explanation": "A price: combien."
@@ -127,7 +133,8 @@
       "options": [
         "Qu'est-ce que",
         "Quel",
-        "Est-ce que"
+        "Est-ce que",
+        "Quoi"
       ],
       "correct_index": 2,
       "explanation": "A question with yes or no: est-ce que."
@@ -137,7 +144,8 @@
       "options": [
         "Est-ce que",
         "Qu'est-ce que",
-        "Quoi"
+        "Quoi",
+        "Que"
       ],
       "correct_index": 1,
       "explanation": "\"What\" in front is \"qu'est-ce que\"."
@@ -147,7 +155,8 @@
       "options": [
         "que",
         "quoi",
-        "est-ce que"
+        "est-ce que",
+        "quel"
       ],
       "correct_index": 1,
       "explanation": "After the verb \"what\" is \"quoi\"."
@@ -157,7 +166,8 @@
       "options": [
         "Quels",
         "Quel",
-        "Quelle"
+        "Quelle",
+        "Quelles"
       ],
       "correct_index": 2,
       "explanation": "\"Heure\" is feminine: quelle heure."
@@ -167,7 +177,8 @@
       "options": [
         "quels",
         "quel",
-        "quelle"
+        "quelle",
+        "quelles"
       ],
       "correct_index": 1,
       "explanation": "\"Âge\" is masculine: quel âge."
@@ -177,7 +188,8 @@
       "options": [
         "Quel",
         "Quelles",
-        "Quels"
+        "Quels",
+        "Quelle"
       ],
       "correct_index": 2,
       "explanation": "\"Livres\" is masculine plural: quels livres."
@@ -187,7 +199,8 @@
       "options": [
         "Comment",
         "Quand",
-        "Où"
+        "Où",
+        "Quoi"
       ],
       "correct_index": 0,
       "explanation": "\"How are you?\" is \"comment allez-vous ?\"."
@@ -197,7 +210,8 @@
       "options": [
         "des",
         "les",
-        "d'"
+        "d'",
+        "de"
       ],
       "correct_index": 2,
       "explanation": "\"Combien\" takes \"de\", here \"d'\"."
@@ -207,7 +221,8 @@
       "options": [
         "quoi",
         "où",
-        "qui"
+        "qui",
+        "que"
       ],
       "correct_index": 2,
       "explanation": "The answer is a person: avec qui."
@@ -217,7 +232,8 @@
       "options": [
         "quand",
         "qui",
-        "où"
+        "où",
+        "ou"
       ],
       "correct_index": 2,
       "explanation": "\"Where from\" is \"d'où\"."
@@ -227,7 +243,8 @@
       "options": [
         "Où",
         "Ou",
-        "Qui"
+        "Qui",
+        "Quoi"
       ],
       "correct_index": 0,
       "explanation": "\"Where\" has an accent: où. \"Ou\" means \"or\"."
@@ -237,7 +254,8 @@
       "options": [
         "qui",
         "où",
-        "ou"
+        "ou",
+        "est"
       ],
       "correct_index": 2,
       "explanation": "\"Or\" has no accent: ou."
@@ -247,7 +265,8 @@
       "options": [
         "vous",
         "tu",
-        "est"
+        "est",
+        "il"
       ],
       "correct_index": 0,
       "explanation": "In this formal question the person follows the verb: parlez-vous."
@@ -257,7 +276,8 @@
       "options": [
         "Quels",
         "Quelle",
-        "Quelles"
+        "Quelles",
+        "Quel"
       ],
       "correct_index": 2,
       "explanation": "\"Chaussures\" is feminine plural: quelles chaussures."

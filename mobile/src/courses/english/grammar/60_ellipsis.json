@@ -59,7 +59,8 @@
       "options": [
         "am",
         "do",
-        "like"
+        "like",
+        "does"
       ],
       "correct_index": 1,
       "explanation": "A 'like' jelen idő, segédigéje 'do'."
@@ -69,7 +70,8 @@
       "options": [
         "am",
         "have",
-        "do"
+        "do",
+        "is"
       ],
       "correct_index": 0,
       "explanation": "A 'be' ismétlődik: 'am'."
@@ -79,7 +81,8 @@
       "options": [
         "Either",
         "So",
-        "Neither"
+        "Neither",
+        "Too"
       ],
       "correct_index": 2,
       "explanation": "Tagadásra: 'neither can I'."
@@ -89,7 +92,8 @@
       "options": [
         "did",
         "does",
-        "went"
+        "went",
+        "has"
       ],
       "correct_index": 0,
       "explanation": "Múlt idő segédigéje: 'did'."
@@ -99,7 +103,8 @@
       "options": [
         "not",
         "no",
-        "don't"
+        "don't",
+        "none"
       ],
       "correct_index": 0,
       "explanation": "A 'remélem, nem' megfelelője: 'I hope not'."
@@ -109,7 +114,8 @@
       "options": [
         "so",
         "yes it",
-        "it"
+        "it",
+        "yes"
       ],
       "correct_index": 0,
       "explanation": "A 'think' után 'so' helyettesíti a mondatot."
@@ -119,7 +125,8 @@
       "options": [
         "it to",
         "to",
-        "so"
+        "so",
+        "to it"
       ],
       "correct_index": 1,
       "explanation": "A 'to' marad, az ige elhagyható."
@@ -129,7 +136,8 @@
       "options": [
         "do",
         "don't",
-        "am not"
+        "am not",
+        "not"
       ],
       "correct_index": 1,
       "explanation": "Tagadás 'either' mellett: 'I don't either'."
@@ -139,7 +147,8 @@
       "options": [
         "run it",
         "am",
-        "do"
+        "do",
+        "does"
       ],
       "correct_index": 2,
       "explanation": "Az ige helyett segédige: 'do'."
@@ -149,7 +158,8 @@
       "options": [
         "it",
         "ones",
-        "one"
+        "one",
+        "some"
       ],
       "correct_index": 2,
       "explanation": "Egyes számú főnév helyett 'one'."
@@ -159,7 +169,8 @@
       "options": [
         "one",
         "ones",
-        "them"
+        "them",
+        "it"
       ],
       "correct_index": 1,
       "explanation": "Többes számú főnév helyett 'ones'."
@@ -169,7 +180,8 @@
       "options": [
         "still",
         "already",
-        "yet"
+        "yet",
+        "ever"
       ],
       "correct_index": 2,
       "explanation": "'not yet' = még nem."
@@ -179,7 +191,8 @@
       "options": [
         "that so",
         "it so",
-        "so"
+        "so",
+        "yes"
       ],
       "correct_index": 2,
       "explanation": "'do so' = megtette."
@@ -189,7 +202,8 @@
       "options": [
         "have",
         "has",
-        "is"
+        "is",
+        "does"
       ],
       "correct_index": 1,
       "explanation": "A 'haven't' párja: 'has'."
@@ -199,7 +213,8 @@
       "options": [
         "so",
         "it",
-        "yes"
+        "yes",
+        "that"
       ],
       "correct_index": 0,
       "explanation": "'I'm afraid so' = sajnos igen."
@@ -209,7 +224,8 @@
       "options": [
         "to",
         "to it",
-        "so"
+        "so",
+        "to so"
       ],
       "correct_index": 0,
       "explanation": "A 'to' marad, az ige elhagyható."
@@ -219,7 +235,8 @@
       "options": [
         "Neither do I",
         "Neither I do",
-        "So don't I"
+        "So don't I",
+        "Neither am I"
       ],
       "correct_index": 0,
       "explanation": "'neither' + segédige + alany."
@@ -229,7 +246,8 @@
       "options": [
         "was",
         "would",
-        "did"
+        "did",
+        "has"
       ],
       "correct_index": 2,
       "explanation": "Múltbeli tény: 'did' a 'came' helyett."
@@ -239,7 +257,8 @@
       "options": [
         "cans",
         "can",
-        "is"
+        "is",
+        "do"
       ],
       "correct_index": 1,
       "explanation": "Az ismétlődő ige helyett a segédige marad."
@@ -249,7 +268,8 @@
       "options": [
         "to",
         "so",
-        "it"
+        "it",
+        "to it"
       ],
       "correct_index": 0,
       "explanation": "A 'to' marad, az ige elhagyható."

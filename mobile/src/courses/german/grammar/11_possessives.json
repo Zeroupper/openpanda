@@ -67,7 +67,8 @@
       "options": [
         "meine",
         "mein",
-        "meinen"
+        "meinen",
+        "meinem"
       ],
       "correct_index": 1,
       "explanation": "\"Der Vater\", so \"mein Vater\"."
@@ -77,7 +78,8 @@
       "options": [
         "Meinen",
         "Mein",
-        "Meine"
+        "Meine",
+        "Meinem"
       ],
       "correct_index": 2,
       "explanation": "\"Die Mutter\", so \"meine Mutter\"."
@@ -87,7 +89,8 @@
       "options": [
         "dein",
         "deinen",
-        "deine"
+        "deine",
+        "deinem"
       ],
       "correct_index": 0,
       "explanation": "\"Das Fahrrad\", so \"dein Fahrrad\"."
@@ -97,7 +100,8 @@
       "options": [
         "ihre",
         "seine",
-        "sein"
+        "sein",
+        "seinen"
       ],
       "correct_index": 1,
       "explanation": "The owner is Paul, and it is \"die Frau\": seine Frau."
@@ -107,7 +111,8 @@
       "options": [
         "ihre",
         "sein",
-        "ihr"
+        "ihr",
+        "ihren"
       ],
       "correct_index": 2,
       "explanation": "The owner is Anna, and it is \"der Mann\": ihr Mann."
@@ -117,7 +122,8 @@
       "options": [
         "seine",
         "ihr",
-        "ihre"
+        "ihre",
+        "ihren"
       ],
       "correct_index": 2,
       "explanation": "The owner is Lisa, and it is \"die Tasche\": ihre Tasche."
@@ -127,7 +133,8 @@
       "options": [
         "Unser",
         "Unseren",
-        "Unsere"
+        "Unsere",
+        "Unserer"
       ],
       "correct_index": 2,
       "explanation": "The plural takes -e: unsere Eltern."
@@ -137,7 +144,8 @@
       "options": [
         "Unsere",
         "Unser",
-        "Unseren"
+        "Unseren",
+        "Unserem"
       ],
       "correct_index": 1,
       "explanation": "\"Der Hund\", so \"unser Hund\"."
@@ -147,7 +155,8 @@
       "options": [
         "euren",
         "eure",
-        "euer"
+        "euer",
+        "eurem"
       ],
       "correct_index": 1,
       "explanation": "The plural takes -e, and \"euer\" loses an e: eure Schuhe."
@@ -157,7 +166,8 @@
       "options": [
         "Ihre",
         "dein",
-        "Ihr"
+        "Ihr",
+        "Ihren"
       ],
       "correct_index": 2,
       "explanation": "The polite \"your\" is \"Ihr\". Der Schlüssel: Ihr Schlüssel."
@@ -167,7 +177,8 @@
       "options": [
         "deine",
         "Ihr",
-        "Ihre"
+        "Ihre",
+        "Ihren"
       ],
       "correct_index": 2,
       "explanation": "The polite \"your\" is \"Ihr\". Die Adresse: Ihre Adresse."
@@ -177,7 +188,8 @@
       "options": [
         "euren",
         "ihren",
-        "seinen"
+        "seinen",
+        "ihre"
       ],
       "correct_index": 1,
       "explanation": "The owners are the children: ihr, here with -en."
@@ -187,7 +199,8 @@
       "options": [
         "meinen",
         "meine",
-        "mein"
+        "mein",
+        "meinem"
       ],
       "correct_index": 0,
       "explanation": "One key, \"der Schlüssel\", is the object: meinen Schlüssel."
@@ -197,7 +210,8 @@
       "options": [
         "ihren",
         "sein",
-        "seinen"
+        "seinen",
+        "seine"
       ],
       "correct_index": 2,
       "explanation": "\"Der Hund\" is the object: seinen Hund."
@@ -207,7 +221,8 @@
       "options": [
         "sein",
         "ihr",
-        "ihre"
+        "ihre",
+        "ihren"
       ],
       "correct_index": 1,
       "explanation": "\"Their\" is \"ihr\", and it is \"das Haus\": ihr Haus."
@@ -217,7 +232,8 @@
       "options": [
         "eure",
         "euer",
-        "dein"
+        "dein",
+        "euren"
       ],
       "correct_index": 1,
       "explanation": "To several friends it is \"euer\". Das Auto: euer Auto."
@@ -227,7 +243,8 @@
       "options": [
         "Sein",
         "Ihre",
-        "Seine"
+        "Seine",
+        "Seinen"
       ],
       "correct_index": 2,
       "explanation": "\"His\" is \"sein\", and it is \"die Schwester\": seine Schwester."
@@ -237,7 +254,8 @@
       "options": [
         "sein",
         "seinen",
-        "ihren"
+        "ihren",
+        "seine"
       ],
       "correct_index": 1,
       "explanation": "\"Das Kind\" takes \"sein\". Der Ball is the object: seinen Ball."
@@ -247,7 +265,8 @@
       "options": [
         "deinen",
         "deine",
-        "dein"
+        "dein",
+        "deinem"
       ],
       "correct_index": 2,
       "explanation": "\"Der Bruder\" is not the object here: dein Bruder."
@@ -257,7 +276,8 @@
       "options": [
         "meinen",
         "mein",
-        "meine"
+        "meine",
+        "meiner"
       ],
       "correct_index": 2,
       "explanation": "\"Die Oma\" stays the same as an object: meine Oma."
@@ -267,7 +287,8 @@
       "options": [
         "unser",
         "unseren",
-        "unsere"
+        "unsere",
+        "unserer"
       ],
       "correct_index": 2,
       "explanation": "\"Die Wohnung\", so \"unsere Wohnung\"."

@@ -64,7 +64,8 @@
       "options": [
         "pourtant",
         "parce que",
-        "donc"
+        "donc",
+        "car"
       ],
       "correct_index": 2,
       "explanation": "We stay because of the rain: donc."
@@ -74,7 +75,8 @@
       "options": [
         "donc",
         "pourtant",
-        "parce qu'"
+        "parce qu'",
+        "car"
       ],
       "correct_index": 1,
       "explanation": "You wouldn't expect it: pourtant."
@@ -84,7 +86,8 @@
       "options": [
         "Donc",
         "Car",
-        "Comme"
+        "Comme",
+        "Sinon"
       ],
       "correct_index": 2,
       "explanation": "\"As\", at the beginning, is \"comme\"."
@@ -94,7 +97,8 @@
       "options": [
         "parce que",
         "grâce à",
-        "à cause de"
+        "à cause de",
+        "au lieu de"
       ],
       "correct_index": 1,
       "explanation": "Something good: grâce à."
@@ -104,7 +108,8 @@
       "options": [
         "parce que",
         "grâce",
-        "à cause"
+        "à cause",
+        "au lieu"
       ],
       "correct_index": 2,
       "explanation": "Something bad: à cause de."
@@ -114,7 +119,8 @@
       "options": [
         "Enfin",
         "Sinon",
-        "D'abord"
+        "D'abord",
+        "Pourtant"
       ],
       "correct_index": 2,
       "explanation": "\"First\" is \"d'abord\"."
@@ -124,7 +130,8 @@
       "options": [
         "donc",
         "sinon",
-        "grâce à"
+        "grâce à",
+        "parce que"
       ],
       "correct_index": 1,
       "explanation": "\"Otherwise\" is \"sinon\"."
@@ -134,7 +141,8 @@
       "options": [
         "à cause de",
         "donc",
-        "parce que"
+        "parce que",
+        "pourtant"
       ],
       "correct_index": 2,
       "explanation": "Before a sentence: parce que."
@@ -144,7 +152,8 @@
       "options": [
         "par exemple",
         "par contre",
-        "donc"
+        "donc",
+        "sinon"
       ],
       "correct_index": 0,
       "explanation": "One of many: par exemple."
@@ -154,7 +163,8 @@
       "options": [
         "donc",
         "quand même",
-        "sinon"
+        "sinon",
+        "parce que"
       ],
       "correct_index": 1,
       "explanation": "\"All the same\" is \"quand même\"."
@@ -164,7 +174,8 @@
       "options": [
         "donc",
         "par contre",
-        "par exemple"
+        "par exemple",
+        "parce que"
       ],
       "correct_index": 1,
       "explanation": "The other way round: par contre."
@@ -174,7 +185,8 @@
       "options": [
         "sinon",
         "pourtant",
-        "en plus"
+        "en plus",
+        "car"
       ],
       "correct_index": 2,
       "explanation": "\"What's more\" is \"en plus\"."
@@ -184,7 +196,8 @@
       "options": [
         "c'est pourquoi",
         "pourtant",
-        "parce qu'"
+        "parce qu'",
+        "sinon"
       ],
       "correct_index": 0,
       "explanation": "\"That is why\" is \"c'est pourquoi\"."
@@ -194,7 +207,8 @@
       "options": [
         "d'abord",
         "enfin",
-        "par contre"
+        "par contre",
+        "sinon"
       ],
       "correct_index": 1,
       "explanation": "The last thing: enfin."
@@ -204,7 +218,8 @@
       "options": [
         "Parce que",
         "Car",
-        "Alors"
+        "Alors",
+        "Grâce à"
       ],
       "correct_index": 2,
       "explanation": "\"Then\", as an answer, is \"alors\"."
@@ -214,7 +229,8 @@
       "options": [
         "donc",
         "pourtant",
-        "car"
+        "car",
+        "parce que"
       ],
       "correct_index": 0,
       "explanation": "I can't because of that: donc."
@@ -224,7 +240,8 @@
       "options": [
         "donc",
         "pourtant",
-        "car"
+        "car",
+        "sinon"
       ],
       "correct_index": 2,
       "explanation": "\"Because\" is here \"car\"."
@@ -234,7 +251,8 @@
       "options": [
         "Grâce",
         "Au lieu",
-        "À cause"
+        "À cause",
+        "Afin"
       ],
       "correct_index": 1,
       "explanation": "\"Instead of\" is \"au lieu de\"."
@@ -244,7 +262,8 @@
       "options": [
         "car",
         "donc",
-        "cependant"
+        "cependant",
+        "parce que"
       ],
       "correct_index": 2,
       "explanation": "\"However\" is \"cependant\"."
@@ -254,7 +273,8 @@
       "options": [
         "car",
         "puis",
-        "sinon"
+        "sinon",
+        "parce que"
       ],
       "correct_index": 1,
       "explanation": "One thing after the other: puis."

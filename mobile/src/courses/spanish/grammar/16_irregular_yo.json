@@ -55,7 +55,8 @@
       "options": [
         "hazo",
         "hace",
-        "hago"
+        "hago",
+        "haces"
       ],
       "correct_index": 2,
       "explanation": "\"Hacer\" is \"hago\" with \"yo\"."
@@ -65,7 +66,8 @@
       "options": [
         "salo",
         "salgo",
-        "sale"
+        "sale",
+        "sales"
       ],
       "correct_index": 1,
       "explanation": "\"Salir\" is \"salgo\" with \"yo\"."
@@ -75,7 +77,8 @@
       "options": [
         "sé",
         "sabo",
-        "sabe"
+        "sabe",
+        "sabes"
       ],
       "correct_index": 0,
       "explanation": "\"Saber\" is \"sé\" with \"yo\"."
@@ -85,7 +88,8 @@
       "options": [
         "conoco",
         "conoce",
-        "conozco"
+        "conozco",
+        "conoces"
       ],
       "correct_index": 2,
       "explanation": "\"Conocer\" is \"conozco\" with \"yo\"."
@@ -95,7 +99,8 @@
       "options": [
         "veo",
         "ve",
-        "vo"
+        "vo",
+        "ves"
       ],
       "correct_index": 0,
       "explanation": "\"Ver\" is \"veo\" with \"yo\"."
@@ -105,7 +110,8 @@
       "options": [
         "do",
         "doy",
-        "da"
+        "da",
+        "das"
       ],
       "correct_index": 1,
       "explanation": "\"Dar\" is \"doy\" with \"yo\"."
@@ -115,7 +121,8 @@
       "options": [
         "pongo",
         "pono",
-        "pone"
+        "pone",
+        "pones"
       ],
       "correct_index": 0,
       "explanation": "\"Poner\" is \"pongo\" with \"yo\"."
@@ -125,7 +132,8 @@
       "options": [
         "trae",
         "traigo",
-        "trao"
+        "trao",
+        "traes"
       ],
       "correct_index": 1,
       "explanation": "\"Traer\" is \"traigo\" with \"yo\"."
@@ -135,7 +143,8 @@
       "options": [
         "digo",
         "dice",
-        "dizo"
+        "dizo",
+        "dices"
       ],
       "correct_index": 0,
       "explanation": "\"Decir\" is \"digo\" with \"yo\"."
@@ -145,7 +154,8 @@
       "options": [
         "viene",
         "vengo",
-        "veno"
+        "veno",
+        "vienes"
       ],
       "correct_index": 1,
       "explanation": "\"Venir\" is \"vengo\" with \"yo\"."
@@ -155,7 +165,8 @@
       "options": [
         "hago",
         "haces",
-        "hace"
+        "hace",
+        "hacen"
       ],
       "correct_index": 2,
       "explanation": "Only \"yo\" is irregular: ella hace."
@@ -165,7 +176,8 @@
       "options": [
         "salgo",
         "salges",
-        "sales"
+        "sales",
+        "sale"
       ],
       "correct_index": 2,
       "explanation": "Only \"yo\" has the g: tú sales."
@@ -175,7 +187,8 @@
       "options": [
         "conocemos",
         "conozcemos",
-        "conozco"
+        "conozco",
+        "conocen"
       ],
       "correct_index": 0,
       "explanation": "Only \"yo\" has -zco: conocemos."
@@ -185,7 +198,8 @@
       "options": [
         "traduco",
         "traduzco",
-        "traduce"
+        "traduce",
+        "traduces"
       ],
       "correct_index": 1,
       "explanation": "\"Traducir\" is \"traduzco\" with \"yo\"."
@@ -195,7 +209,8 @@
       "options": [
         "oigo",
         "oye",
-        "oyo"
+        "oyo",
+        "oyes"
       ],
       "correct_index": 0,
       "explanation": "Oír: \"yo oigo\"."
@@ -205,7 +220,8 @@
       "options": [
         "hago",
         "hace",
-        "hazo"
+        "hazo",
+        "haces"
       ],
       "correct_index": 0,
       "explanation": "Hacer: \"yo hago\"."
@@ -215,7 +231,8 @@
       "options": [
         "pone",
         "pono",
-        "pongo"
+        "pongo",
+        "pones"
       ],
       "correct_index": 2,
       "explanation": "Poner: \"yo pongo\"."
@@ -225,7 +242,8 @@
       "options": [
         "digas",
         "dices",
-        "digo"
+        "digo",
+        "dice"
       ],
       "correct_index": 1,
       "explanation": "Only \"yo\" has the -g-: tú dices."
@@ -235,7 +253,8 @@
       "options": [
         "sabo",
         "sé",
-        "sabe"
+        "sabe",
+        "sabes"
       ],
       "correct_index": 1,
       "explanation": "Saber: \"yo sé\"."
@@ -245,7 +264,8 @@
       "options": [
         "vo",
         "veo",
-        "ve"
+        "ve",
+        "ves"
       ],
       "correct_index": 1,
       "explanation": "Ver: \"yo veo\"."

@@ -39,7 +39,8 @@
       "options": [
         "my",
         "me",
-        "mine's"
+        "mine's",
+        "mine"
       ],
       "correct_index": 0,
       "explanation": "Birtokos névmás főnév előtt: 'my'."
@@ -49,7 +50,8 @@
       "options": [
         "Peter",
         "Peters",
-        "Peter's"
+        "Peter's",
+        "Peters'"
       ],
       "correct_index": 2,
       "explanation": "Emberi birtokos: Peter + 's."
@@ -59,7 +61,8 @@
       "options": [
         "their",
         "there",
-        "theirs"
+        "theirs",
+        "them"
       ],
       "correct_index": 0,
       "explanation": "Birtokos névmás főnév előtt: 'their'."
@@ -69,7 +72,8 @@
       "options": [
         "my",
         "me",
-        "I"
+        "I",
+        "mine"
       ],
       "correct_index": 0,
       "explanation": "A birtokos névmás 'my' a főnév előtt áll."
@@ -79,7 +83,8 @@
       "options": [
         "your",
         "you",
-        "yours"
+        "yours",
+        "you're"
       ],
       "correct_index": 0,
       "explanation": "A birtokos névmás 'your' áll a főnév előtt."
@@ -89,7 +94,8 @@
       "options": [
         "his",
         "him",
-        "he"
+        "he",
+        "he's"
       ],
       "correct_index": 0,
       "explanation": "A birtokos névmás 'his' a főnév előtt áll."
@@ -99,7 +105,8 @@
       "options": [
         "her",
         "hers",
-        "she"
+        "she",
+        "she's"
       ],
       "correct_index": 0,
       "explanation": "A birtokos névmás 'her' a főnév előtt áll."
@@ -109,7 +116,8 @@
       "options": [
         "our",
         "ours",
-        "we"
+        "we",
+        "us"
       ],
       "correct_index": 0,
       "explanation": "A birtokos névmás 'our' a főnév előtt áll."
@@ -119,7 +127,8 @@
       "options": [
         "their",
         "theirs",
-        "them"
+        "them",
+        "they"
       ],
       "correct_index": 0,
       "explanation": "A birtokos névmás 'their' a főnév előtt áll."
@@ -129,7 +138,8 @@
       "options": [
         "your",
         "yours",
-        "you"
+        "you",
+        "you're"
       ],
       "correct_index": 0,
       "explanation": "A birtokos névmás 'your' a főnév előtt áll."
@@ -139,7 +149,8 @@
       "options": [
         "My",
         "Me",
-        "I"
+        "I",
+        "Mine"
       ],
       "correct_index": 0,
       "explanation": "A birtokos névmás 'My' a főnév előtt áll mondatkezdéskor."
@@ -149,7 +160,8 @@
       "options": [
         "my",
         "mine",
-        "me"
+        "me",
+        "I"
       ],
       "correct_index": 0,
       "explanation": "A birtokos névmás 'my' a főnév 'boss' előtt áll."
@@ -159,7 +171,8 @@
       "options": [
         "your",
         "you",
-        "yours"
+        "yours",
+        "you're"
       ],
       "correct_index": 0,
       "explanation": "A birtokos névmás 'your' a főnév előtt áll."
@@ -169,7 +182,8 @@
       "options": [
         "its",
         "it",
-        "it's"
+        "it's",
+        "its'"
       ],
       "correct_index": 0,
       "explanation": "A birtokos névmás 'its' az állat birtoklására utal."
@@ -179,7 +193,8 @@
       "options": [
         "His",
         "Him",
-        "He"
+        "He",
+        "He's"
       ],
       "correct_index": 0,
       "explanation": "A birtokos névmás 'His' a főnév előtt áll."
@@ -189,7 +204,8 @@
       "options": [
         "yours",
         "your",
-        "you"
+        "you",
+        "your's"
       ],
       "correct_index": 0,
       "explanation": "A 'yours' a birtokos névmás abszolút formája mondatvégi pozícióban."
@@ -199,7 +215,8 @@
       "options": [
         "his",
         "him",
-        "he"
+        "he",
+        "he's"
       ],
       "correct_index": 0,
       "explanation": "A birtokos névmás 'his' a főnév előtt áll."
@@ -209,7 +226,8 @@
       "options": [
         "their",
         "theirs",
-        "them"
+        "them",
+        "they"
       ],
       "correct_index": 0,
       "explanation": "A birtokos névmás 'their' a főnév előtt áll."
@@ -219,7 +237,8 @@
       "options": [
         "our",
         "ours",
-        "we"
+        "we",
+        "us"
       ],
       "correct_index": 0,
       "explanation": "A birtokos névmás 'our' a főnév előtt áll."
@@ -229,7 +248,8 @@
       "options": [
         "her",
         "hers",
-        "she"
+        "she",
+        "she's"
       ],
       "correct_index": 0,
       "explanation": "A birtokos névmás 'her' a főnév előtt áll."
@@ -239,7 +259,8 @@
       "options": [
         "My",
         "Me",
-        "I"
+        "I",
+        "Mine"
       ],
       "correct_index": 0,
       "explanation": "A birtokos névmás 'My' a főnév előtt áll."
@@ -249,7 +270,8 @@
       "options": [
         "their",
         "theirs",
-        "them"
+        "them",
+        "they"
       ],
       "correct_index": 0,
       "explanation": "A birtokos névmás 'their' a főnév előtt áll."
@@ -259,7 +281,8 @@
       "options": [
         "your",
         "yours",
-        "you"
+        "you",
+        "you're"
       ],
       "correct_index": 0,
       "explanation": "A birtokos névmás 'your' a főnév előtt áll."
@@ -269,7 +292,8 @@
       "options": [
         "Her",
         "Hers",
-        "She"
+        "She",
+        "She's"
       ],
       "correct_index": 0,
       "explanation": "A birtokos névmás 'Her' a főnév előtt áll."
@@ -279,7 +303,8 @@
       "options": [
         "his",
         "him",
-        "he"
+        "he",
+        "he's"
       ],
       "correct_index": 0,
       "explanation": "A birtokos névmás 'his' a főnév előtt áll."
@@ -289,7 +314,8 @@
       "options": [
         "our",
         "ours",
-        "we"
+        "we",
+        "us"
       ],
       "correct_index": 0,
       "explanation": "A birtokos névmás 'our' a főnév előtt áll."
@@ -299,7 +325,8 @@
       "options": [
         "Their",
         "Theirs",
-        "Them"
+        "Them",
+        "They"
       ],
       "correct_index": 0,
       "explanation": "A birtokos névmás 'Their' a főnév előtt áll mondatkezdéskor."
@@ -309,7 +336,8 @@
       "options": [
         "yours",
         "your",
-        "you"
+        "you",
+        "your's"
       ],
       "correct_index": 0,
       "explanation": "A 'yours' az abszolút birtokos névmás mondatvégi pozícióban."
@@ -319,7 +347,8 @@
       "options": [
         "his",
         "him",
-        "he"
+        "he",
+        "he's"
       ],
       "correct_index": 0,
       "explanation": "A birtokos névmás 'his' a főnév előtt áll."
@@ -329,7 +358,8 @@
       "options": [
         "Her",
         "Hers",
-        "She"
+        "She",
+        "She's"
       ],
       "correct_index": 0,
       "explanation": "A birtokos névmás 'Her' a főnév előtt áll."
@@ -339,7 +369,8 @@
       "options": [
         "our",
         "ours",
-        "we"
+        "we",
+        "us"
       ],
       "correct_index": 0,
       "explanation": "A birtokos névmás 'our' a főnév előtt áll."
@@ -349,7 +380,8 @@
       "options": [
         "their",
         "theirs",
-        "them"
+        "them",
+        "they"
       ],
       "correct_index": 0,
       "explanation": "A birtokos névmás 'their' a főnév előtt áll."
@@ -359,7 +391,8 @@
       "options": [
         "its",
         "it",
-        "it's"
+        "it's",
+        "its'"
       ],
       "correct_index": 0,
       "explanation": "A birtokos névmás 'its' az állat birtoklására utal."
@@ -369,7 +402,8 @@
       "options": [
         "His",
         "Him",
-        "He"
+        "He",
+        "He's"
       ],
       "correct_index": 0,
       "explanation": "A birtokos névmás 'His' a főnév előtt áll."
@@ -379,7 +413,8 @@
       "options": [
         "my",
         "me",
-        "I"
+        "I",
+        "mine"
       ],
       "correct_index": 0,
       "explanation": "A birtokos névmás 'my' a főnév előtt áll."
@@ -389,7 +424,8 @@
       "options": [
         "yours",
         "your",
-        "you"
+        "you",
+        "your's"
       ],
       "correct_index": 0,
       "explanation": "A 'yours' az abszolút birtokos névmás mondatvégi pozícióban."
@@ -399,7 +435,8 @@
       "options": [
         "his",
         "him",
-        "he"
+        "he",
+        "he's"
       ],
       "correct_index": 0,
       "explanation": "A birtokos névmás 'his' a főnév előtt áll."
@@ -409,7 +446,8 @@
       "options": [
         "our",
         "ours",
-        "we"
+        "we",
+        "us"
       ],
       "correct_index": 0,
       "explanation": "A birtokos névmás 'our' a főnév előtt áll."
@@ -419,7 +457,8 @@
       "options": [
         "her",
         "hers",
-        "she"
+        "she",
+        "she's"
       ],
       "correct_index": 0,
       "explanation": "A birtokos névmás 'her' a főnév előtt áll."
@@ -429,7 +468,8 @@
       "options": [
         "Their",
         "Theirs",
-        "Them"
+        "Them",
+        "They"
       ],
       "correct_index": 0,
       "explanation": "A birtokos névmás 'Their' a főnév előtt áll."
@@ -439,7 +479,8 @@
       "options": [
         "Their",
         "Theirs",
-        "Them"
+        "Them",
+        "They"
       ],
       "correct_index": 0,
       "explanation": "A birtokos névmás 'Their' a főnév előtt áll közös birtoklás esetén."
@@ -449,7 +490,8 @@
       "options": [
         "his",
         "him",
-        "he"
+        "he",
+        "he's"
       ],
       "correct_index": 0,
       "explanation": "A 'his' az abszolút birtokos névmás mondatvégi pozícióban."
@@ -459,7 +501,8 @@
       "options": [
         "our",
         "ours",
-        "we"
+        "we",
+        "us"
       ],
       "correct_index": 0,
       "explanation": "A birtokos névmás 'our' a főnév előtt áll."
@@ -469,7 +512,8 @@
       "options": [
         "their",
         "theirs",
-        "them"
+        "them",
+        "they"
       ],
       "correct_index": 0,
       "explanation": "A birtokos névmás 'their' a főnév előtt áll."
@@ -479,7 +523,8 @@
       "options": [
         "its",
         "it",
-        "it's"
+        "it's",
+        "its'"
       ],
       "correct_index": 0,
       "explanation": "A birtokos névmás 'its' az állat birtoklására utal."
@@ -489,7 +534,8 @@
       "options": [
         "my",
         "me",
-        "I"
+        "I",
+        "mine"
       ],
       "correct_index": 0,
       "explanation": "A birtokos névmás 'my' a főnév előtt áll."
@@ -499,7 +545,8 @@
       "options": [
         "her",
         "hers",
-        "she"
+        "she",
+        "she's"
       ],
       "correct_index": 0,
       "explanation": "A birtokos névmás 'her' a főnév előtt áll."
@@ -509,7 +556,8 @@
       "options": [
         "his",
         "him",
-        "he"
+        "he",
+        "he's"
       ],
       "correct_index": 0,
       "explanation": "A birtokos névmás 'his' a főnév előtt áll."
@@ -519,7 +567,8 @@
       "options": [
         "hers",
         "her",
-        "she"
+        "she",
+        "her's"
       ],
       "correct_index": 0,
       "explanation": "A 'hers' az abszolút birtokos névmás mondatvégi pozícióban."
@@ -529,7 +578,8 @@
       "options": [
         "theirs",
         "their",
-        "them"
+        "them",
+        "they"
       ],
       "correct_index": 1,
       "explanation": "Több tanár ('the teachers'), főnév előtt: 'their'."

@@ -49,9 +49,10 @@
     {
       "prompt": "They demanded that he ___ at once.",
       "options": [
-        "left",
+        "to leave",
         "leaves",
-        "leave"
+        "leave",
+        "leaving"
       ],
       "correct_index": 2,
       "explanation": "A 'demand that' után alapalak áll, -s nélkül."
@@ -61,7 +62,8 @@
       "options": [
         "see",
         "saw",
-        "sees"
+        "to see",
+        "seeing"
       ],
       "correct_index": 0,
       "explanation": "A 'suggest that' után alapalak áll."
@@ -69,9 +71,10 @@
     {
       "prompt": "It is essential that everyone ___ on time.",
       "options": [
-        "is",
+        "to be",
         "be",
-        "will be"
+        "been",
+        "being"
       ],
       "correct_index": 1,
       "explanation": "Fontosság után alapalak: 'be'."
@@ -79,9 +82,10 @@
     {
       "prompt": "The doctor recommended that he ___ smoking.",
       "options": [
-        "stops",
+        "to stop",
         "stop",
-        "stopped to"
+        "stopped to",
+        "stopping"
       ],
       "correct_index": 1,
       "explanation": "A 'recommend that' után alapalak áll."
@@ -90,8 +94,9 @@
       "prompt": "I insist that he ___ told immediately.",
       "options": [
         "be",
-        "will be",
-        "is"
+        "been",
+        "to be",
+        "being"
       ],
       "correct_index": 0,
       "explanation": "Követelés: 'be' + harmadik alak."
@@ -101,7 +106,8 @@
       "options": [
         "not mention",
         "not mentions",
-        "doesn't mention"
+        "to not mention",
+        "not mentioning"
       ],
       "correct_index": 0,
       "explanation": "Tagadás: 'not' + alapalak."
@@ -109,9 +115,10 @@
     {
       "prompt": "The rules require that each player ___ a helmet.",
       "options": [
-        "wears",
+        "wore",
         "wear",
-        "wearing"
+        "wearing",
+        "to wear"
       ],
       "correct_index": 1,
       "explanation": "A 'require that' után alapalak áll."
@@ -121,7 +128,8 @@
       "options": [
         "be",
         "is",
-        "was"
+        "been",
+        "to be"
       ],
       "correct_index": 0,
       "explanation": "Kérés: 'be' + harmadik alak."
@@ -131,7 +139,8 @@
       "options": [
         "Come",
         "Coming",
-        "Comes"
+        "Comes",
+        "Came"
       ],
       "correct_index": 0,
       "explanation": "Állandó kifejezés: 'come what may'."
@@ -141,7 +150,8 @@
       "options": [
         "may",
         "is",
-        "can"
+        "can",
+        "does"
       ],
       "correct_index": 0,
       "explanation": "Állandó kifejezés: 'be that as it may'."
@@ -149,9 +159,10 @@
     {
       "prompt": "It is important that he ___ the truth.",
       "options": [
-        "knows",
+        "known",
         "know",
-        "knowing"
+        "knowing",
+        "to know"
       ],
       "correct_index": 1,
       "explanation": "Fontosság után alapalak áll."
@@ -161,7 +172,8 @@
       "options": [
         "is",
         "be",
-        "was"
+        "been",
+        "to be"
       ],
       "correct_index": 1,
       "explanation": "Javaslat: 'be' + harmadik alak."
@@ -171,7 +183,8 @@
       "options": [
         "not smoking",
         "don't to smoke",
-        "not smoke"
+        "not smoke",
+        "no smoke"
       ],
       "correct_index": 2,
       "explanation": "Tagadás: 'not' + alapalak."
@@ -181,7 +194,8 @@
       "options": [
         "come",
         "coming",
-        "comes"
+        "comes",
+        "to come"
       ],
       "correct_index": 0,
       "explanation": "Követelés múltban is alapalakkal."
@@ -191,7 +205,8 @@
       "options": [
         "wait",
         "waited",
-        "waits"
+        "to wait",
+        "waiting"
       ],
       "correct_index": 0,
       "explanation": "Tanács: alapalak."
@@ -201,7 +216,8 @@
       "options": [
         "be",
         "was",
-        "is"
+        "is",
+        "been"
       ],
       "correct_index": 0,
       "explanation": "Állandó kifejezés: 'if need be' = ha kell."
@@ -211,7 +227,8 @@
       "options": [
         "saves",
         "save",
-        "saved"
+        "saved",
+        "saving"
       ],
       "correct_index": 1,
       "explanation": "Kívánság: alapalak."
@@ -221,7 +238,8 @@
       "options": [
         "is",
         "was",
-        "were"
+        "were",
+        "be"
       ],
       "correct_index": 2,
       "explanation": "Állandó kifejezés: 'as it were' = mintegy."
@@ -231,7 +249,8 @@
       "options": [
         "I suggest that he goes to",
         "I suggest that he go",
-        "I suggest him to go"
+        "I suggest him to go",
+        "I suggest that he going"
       ],
       "correct_index": 1,
       "explanation": "A 'suggest that' után alapalak áll; személy + 'to' nem lehet."
@@ -241,7 +260,8 @@
       "options": [
         "been",
         "is",
-        "be"
+        "be",
+        "to be"
       ],
       "correct_index": 2,
       "explanation": "Fontosság után alapalak: 'be'."

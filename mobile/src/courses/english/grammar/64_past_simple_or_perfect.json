@@ -55,7 +55,8 @@
       "options": [
         "wrote",
         "has written",
-        "has wrote"
+        "has wrote",
+        "written"
       ],
       "correct_index": 0,
       "explanation": "Shakespeare élete lezárult: past simple."
@@ -65,7 +66,8 @@
       "options": [
         "has written",
         "wrote",
-        "has wrote"
+        "has wrote",
+        "writes"
       ],
       "correct_index": 0,
       "explanation": "A 'so far' mostanáig tartó időszak: present perfect."
@@ -75,7 +77,8 @@
       "options": [
         "has lived",
         "lived",
-        "lives"
+        "lives",
+        "have lived"
       ],
       "correct_index": 1,
       "explanation": "Az élete lezárult: past simple."
@@ -85,7 +88,8 @@
       "options": [
         "lived",
         "is living",
-        "has lived"
+        "has lived",
+        "have lived"
       ],
       "correct_index": 2,
       "explanation": "Még él, az időszak most is tart: present perfect."
@@ -95,7 +99,8 @@
       "options": [
         "went",
         "have gone",
-        "have been"
+        "have went",
+        "gone"
       ],
       "correct_index": 0,
       "explanation": "A tapasztalat után jön a részlet: past simple."
@@ -105,7 +110,8 @@
       "options": [
         "did you know",
         "have you known",
-        "do you know"
+        "do you know",
+        "are you knowing"
       ],
       "correct_index": 1,
       "explanation": "Az ismeretség most is tart. A magyar „mióta ismered” jelen idő, az angol present perfect."
@@ -115,7 +121,8 @@
       "options": [
         "have you bought",
         "did you buy",
-        "have you buy"
+        "have you buy",
+        "did you bought"
       ],
       "correct_index": 1,
       "explanation": "A 'when' konkrét időpontra kérdez: past simple."
@@ -125,7 +132,8 @@
       "options": [
         "worked",
         "have worked",
-        "have been working"
+        "have been working",
+        "am working"
       ],
       "correct_index": 0,
       "explanation": "Már nem ott dolgozik, lezárult: past simple."
@@ -135,7 +143,8 @@
       "options": [
         "have worked",
         "worked",
-        "work"
+        "work",
+        "am working"
       ],
       "correct_index": 0,
       "explanation": "Most is ott dolgozik: present perfect. A 'work' magyaros hiba."
@@ -145,7 +154,8 @@
       "options": [
         "has been",
         "goes",
-        "has gone"
+        "has gone",
+        "has went"
       ],
       "correct_index": 2,
       "explanation": "Még nincs itt: 'has gone'. A 'has been' azt jelentené, hogy már visszajött."
@@ -155,7 +165,8 @@
       "options": [
         "Have you gone",
         "Do you be",
-        "Have you been"
+        "Have you been",
+        "Did you been"
       ],
       "correct_index": 2,
       "explanation": "Már visszajött a nyaralásból: 'have been'."
@@ -164,8 +175,9 @@
       "prompt": "This is the best pizza I ___.",
       "options": [
         "have ever eaten",
-        "ever ate",
-        "had ever eaten"
+        "ever eaten",
+        "had ever eaten",
+        "have ever ate"
       ],
       "correct_index": 0,
       "explanation": "'This is the best... ' után az egész eddigi életről van szó: present perfect."
@@ -175,7 +187,8 @@
       "options": [
         "has chosen",
         "has chose",
-        "chose"
+        "chose",
+        "choosed"
       ],
       "correct_index": 2,
       "explanation": "Lezárult eseményről kérdez részletet: past simple."
@@ -185,7 +198,8 @@
       "options": [
         "eat",
         "am eating",
-        "have eaten"
+        "have eaten",
+        "have ate"
       ],
       "correct_index": 2,
       "explanation": "'It's the first time' után present perfect áll, bár magyarul jelen idő."
@@ -195,7 +209,8 @@
       "options": [
         "didn't see each other",
         "don't see each other",
-        "haven't seen each other"
+        "haven't seen each other",
+        "haven't saw each other"
       ],
       "correct_index": 2,
       "explanation": "A 'since' a nyártól mostanáig tart: present perfect."
@@ -205,7 +220,8 @@
       "options": [
         "have taken",
         "took",
-        "have took"
+        "have took",
+        "taken"
       ],
       "correct_index": 1,
       "explanation": "A kép készítésének részletei (honnan): past simple."
@@ -215,7 +231,8 @@
       "options": [
         "have been married",
         "were married",
-        "are married"
+        "are married",
+        "has been married"
       ],
       "correct_index": 0,
       "explanation": "Most is házasok: present perfect."
@@ -225,7 +242,8 @@
       "options": [
         "have been married",
         "are married",
-        "were married"
+        "were married",
+        "was married"
       ],
       "correct_index": 2,
       "explanation": "Lezárult házasság: past simple."
@@ -233,9 +251,10 @@
     {
       "prompt": "Someone has broken the window! – I know. Tom ___ it with a ball.",
       "options": [
-        "has done",
+        "has do",
         "has did",
-        "did"
+        "did",
+        "done"
       ],
       "correct_index": 2,
       "explanation": "A hír után a részlet (ki, hogyan): past simple."
@@ -245,7 +264,8 @@
       "options": [
         "have you taken",
         "did you take",
-        "do you take"
+        "do you take",
+        "have you took"
       ],
       "correct_index": 0,
       "explanation": "A 'so far' mostanáig tart: present perfect."
@@ -255,7 +275,8 @@
       "options": [
         "Have you ever met",
         "Did you ever meet",
-        "Do you ever meet"
+        "Do you ever meet",
+        "Did you ever met"
       ],
       "correct_index": 1,
       "explanation": "Einstein már nem él, a lehetőség lezárult: past simple."
@@ -265,7 +286,8 @@
       "options": [
         "have had",
         "had",
-        "have"
+        "have",
+        "am having"
       ],
       "correct_index": 0,
       "explanation": "Most is megvan: present perfect. A 'have' magyaros hiba."
@@ -275,7 +297,8 @@
       "options": [
         "have had",
         "had",
-        "have"
+        "have",
+        "was having"
       ],
       "correct_index": 1,
       "explanation": "A 'when I was a child' lezárult időszak: past simple."
@@ -285,7 +308,8 @@
       "options": [
         "was flying",
         "has flown",
-        "has flew"
+        "has flew",
+        "have flown"
       ],
       "correct_index": 1,
       "explanation": "Élettapasztalat, időpont nélkül: present perfect. A 'fly' harmadik alakja 'flown'."
@@ -295,7 +319,8 @@
       "options": [
         "have you got up",
         "did you get up",
-        "have you get up"
+        "have you get up",
+        "did you got up"
       ],
       "correct_index": 1,
       "explanation": "A 'what time' konkrét időpont: past simple."
@@ -305,7 +330,8 @@
       "options": [
         "have won",
         "won",
-        "have win"
+        "have win",
+        "winned"
       ],
       "correct_index": 1,
       "explanation": "Lezárult meccs részlete: past simple."
@@ -315,7 +341,8 @@
       "options": [
         "How long do you live here?",
         "Since when do you live here?",
-        "How long have you lived here?"
+        "How long have you lived here?",
+        "How long are you living here?"
       ],
       "correct_index": 2,
       "explanation": "Magyarul jelen idő, angolul present perfect, mert a múltban kezdődött és tart."
@@ -325,7 +352,8 @@
       "options": [
         "I know him for five years",
         "I have known him for five years",
-        "I knew him since five years"
+        "I knew him since five years",
+        "I have known him since five years"
       ],
       "correct_index": 1,
       "explanation": "A mostanáig tartó állapot present perfect, az időtartam előtt 'for' áll."
@@ -335,7 +363,8 @@
       "options": [
         "I have met him five years ago",
         "I have known him five years ago",
-        "I met him five years ago"
+        "I met him five years ago",
+        "I met him since five years"
       ],
       "correct_index": 2,
       "explanation": "Egyszeri esemény, az 'ago' konkrét időpont: past simple."
@@ -345,7 +374,8 @@
       "options": [
         "I lived in London for two years",
         "I have lived in London for two years",
-        "I live in London for two years"
+        "I live in London for two years",
+        "I have been living in London for two years"
       ],
       "correct_index": 0,
       "explanation": "Lezárult időszak: past simple. A present perfect azt jelentené, hogy most is ott él."

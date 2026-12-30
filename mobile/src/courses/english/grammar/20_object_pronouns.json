@@ -39,7 +39,8 @@
       "options": [
         "me",
         "I",
-        "my"
+        "my",
+        "myself"
       ],
       "correct_index": 0,
       "explanation": "Ige után tárgyeset: 'me'."
@@ -49,7 +50,8 @@
       "options": [
         "they",
         "them",
-        "their"
+        "their",
+        "themselves"
       ],
       "correct_index": 1,
       "explanation": "Ige után tárgyeset: 'them'."
@@ -59,7 +61,8 @@
       "options": [
         "he",
         "him",
-        "his"
+        "his",
+        "himself"
       ],
       "correct_index": 1,
       "explanation": "Elöljáró után tárgyeset: 'him'."
@@ -69,7 +72,8 @@
       "options": [
         "he",
         "him",
-        "his"
+        "his",
+        "himself"
       ],
       "correct_index": 1,
       "explanation": "Ige után tárgyesetű névmás áll."
@@ -79,7 +83,8 @@
       "options": [
         "I",
         "me",
-        "my"
+        "my",
+        "myself"
       ],
       "correct_index": 1,
       "explanation": "Elöljáró után tárgyesetű névmás szükséges."
@@ -89,7 +94,8 @@
       "options": [
         "they",
         "them",
-        "their"
+        "their",
+        "themselves"
       ],
       "correct_index": 1,
       "explanation": "Ige után tárgyesetű névmás áll."
@@ -99,7 +105,8 @@
       "options": [
         "he",
         "him",
-        "his"
+        "his",
+        "himself"
       ],
       "correct_index": 1,
       "explanation": "Elöljáró után tárgyesetű névmás szükséges."
@@ -109,7 +116,8 @@
       "options": [
         "she",
         "her",
-        "hers"
+        "hers",
+        "herself"
       ],
       "correct_index": 1,
       "explanation": "Ige után tárgyesetű névmás áll."
@@ -119,7 +127,8 @@
       "options": [
         "they",
         "them",
-        "their"
+        "their",
+        "themselves"
       ],
       "correct_index": 1,
       "explanation": "Elöljáró után tárgyesetű névmás szükséges."
@@ -129,7 +138,8 @@
       "options": [
         "I",
         "me",
-        "my"
+        "my",
+        "myself"
       ],
       "correct_index": 1,
       "explanation": "Ige után tárgyesetű névmás áll."
@@ -139,7 +149,8 @@
       "options": [
         "you",
         "your",
-        "yours"
+        "yours",
+        "yourself"
       ],
       "correct_index": 0,
       "explanation": "Elöljáró után tárgyesetű névmás szükséges."
@@ -149,7 +160,8 @@
       "options": [
         "I",
         "me",
-        "my"
+        "my",
+        "myself"
       ],
       "correct_index": 1,
       "explanation": "Ige után tárgyesetű névmás áll."
@@ -159,7 +171,8 @@
       "options": [
         "I",
         "me",
-        "my"
+        "my",
+        "mine"
       ],
       "correct_index": 1,
       "explanation": "Elöljáró után tárgyesetű névmás szükséges."
@@ -169,7 +182,8 @@
       "options": [
         "he",
         "him",
-        "his"
+        "his",
+        "himself"
       ],
       "correct_index": 1,
       "explanation": "Ige után tárgyesetű névmás áll."
@@ -179,7 +193,8 @@
       "options": [
         "I",
         "me",
-        "my"
+        "my",
+        "myself"
       ],
       "correct_index": 1,
       "explanation": "Elöljáró után tárgyesetű névmás szükséges."
@@ -189,7 +204,8 @@
       "options": [
         "I",
         "me",
-        "my"
+        "my",
+        "myself"
       ],
       "correct_index": 1,
       "explanation": "Ige után tárgyesetű névmás áll."
@@ -199,7 +215,8 @@
       "options": [
         "he",
         "him",
-        "his"
+        "his",
+        "himself"
       ],
       "correct_index": 1,
       "explanation": "Elöljáró után tárgyesetű névmás szükséges."
@@ -209,7 +226,8 @@
       "options": [
         "they",
         "them",
-        "their"
+        "their",
+        "themselves"
       ],
       "correct_index": 1,
       "explanation": "Ige után tárgyesetű névmás áll."
@@ -219,7 +237,8 @@
       "options": [
         "I",
         "me",
-        "my"
+        "my",
+        "myself"
       ],
       "correct_index": 1,
       "explanation": "Ige után tárgyesetű névmás áll."
@@ -229,7 +248,8 @@
       "options": [
         "she",
         "her",
-        "hers"
+        "hers",
+        "herself"
       ],
       "correct_index": 1,
       "explanation": "Elöljáró után tárgyesetű névmás szükséges."
@@ -239,7 +259,8 @@
       "options": [
         "I",
         "me",
-        "my"
+        "my",
+        "myself"
       ],
       "correct_index": 1,
       "explanation": "Ige után tárgyesetű névmás áll."
@@ -249,7 +270,8 @@
       "options": [
         "we",
         "us",
-        "our"
+        "our",
+        "ours"
       ],
       "correct_index": 1,
       "explanation": "Elöljáró után tárgyesetű névmás szükséges."
@@ -259,7 +281,8 @@
       "options": [
         "he",
         "him",
-        "his"
+        "his",
+        "himself"
       ],
       "correct_index": 1,
       "explanation": "Ige után tárgyesetű névmás áll."
@@ -269,7 +292,8 @@
       "options": [
         "I",
         "me",
-        "my"
+        "my",
+        "myself"
       ],
       "correct_index": 1,
       "explanation": "Elöljáró után tárgyesetű névmás szükséges."
@@ -279,7 +303,8 @@
       "options": [
         "we",
         "us",
-        "our"
+        "our",
+        "ourselves"
       ],
       "correct_index": 1,
       "explanation": "Ige után tárgyesetű névmás áll."
@@ -289,7 +314,8 @@
       "options": [
         "he",
         "him",
-        "his"
+        "his",
+        "himself"
       ],
       "correct_index": 1,
       "explanation": "Elöljáró után tárgyesetű névmás szükséges."
@@ -299,7 +325,8 @@
       "options": [
         "they",
         "them",
-        "their"
+        "their",
+        "themselves"
       ],
       "correct_index": 1,
       "explanation": "Ige után tárgyesetű névmás áll."
@@ -309,7 +336,8 @@
       "options": [
         "we",
         "us",
-        "our"
+        "our",
+        "ourselves"
       ],
       "correct_index": 1,
       "explanation": "Elöljáró után tárgyesetű névmás szükséges."
@@ -319,7 +347,8 @@
       "options": [
         "she",
         "her",
-        "hers"
+        "hers",
+        "herself"
       ],
       "correct_index": 1,
       "explanation": "Elöljáró után tárgyesetű névmás szükséges."
@@ -329,7 +358,8 @@
       "options": [
         "I",
         "me",
-        "my"
+        "my",
+        "myself"
       ],
       "correct_index": 1,
       "explanation": "Ige után tárgyesetű névmás áll."
@@ -339,7 +369,8 @@
       "options": [
         "I",
         "me",
-        "my"
+        "my",
+        "myself"
       ],
       "correct_index": 1,
       "explanation": "Ige után tárgyesetű névmás áll."
@@ -349,7 +380,8 @@
       "options": [
         "he",
         "him",
-        "his"
+        "his",
+        "himself"
       ],
       "correct_index": 1,
       "explanation": "Elöljáró után tárgyesetű névmás szükséges."
@@ -359,7 +391,8 @@
       "options": [
         "they",
         "them",
-        "their"
+        "their",
+        "themselves"
       ],
       "correct_index": 1,
       "explanation": "Ige után tárgyesetű névmás áll."
@@ -369,7 +402,8 @@
       "options": [
         "she",
         "her",
-        "hers"
+        "hers",
+        "herself"
       ],
       "correct_index": 1,
       "explanation": "Elöljáró után tárgyesetű névmás szükséges."
@@ -379,7 +413,8 @@
       "options": [
         "I",
         "me",
-        "my"
+        "my",
+        "myself"
       ],
       "correct_index": 1,
       "explanation": "Ige után tárgyesetű névmás áll."
@@ -389,7 +424,8 @@
       "options": [
         "he",
         "him",
-        "his"
+        "his",
+        "himself"
       ],
       "correct_index": 1,
       "explanation": "Elöljáró után tárgyesetű névmás szükséges."
@@ -399,7 +435,8 @@
       "options": [
         "I",
         "me",
-        "my"
+        "my",
+        "myself"
       ],
       "correct_index": 1,
       "explanation": "Ige után tárgyesetű névmás áll."
@@ -409,7 +446,8 @@
       "options": [
         "she",
         "her",
-        "hers"
+        "hers",
+        "herself"
       ],
       "correct_index": 1,
       "explanation": "Elöljáró után tárgyesetű névmás szükséges."
@@ -419,7 +457,8 @@
       "options": [
         "they",
         "them",
-        "their"
+        "their",
+        "themselves"
       ],
       "correct_index": 1,
       "explanation": "Ige után tárgyesetű névmás áll."
@@ -429,7 +468,8 @@
       "options": [
         "I",
         "me",
-        "my"
+        "my",
+        "myself"
       ],
       "correct_index": 1,
       "explanation": "Elöljáró után tárgyesetű névmás szükséges."
@@ -439,7 +479,8 @@
       "options": [
         "we",
         "us",
-        "our"
+        "our",
+        "ourselves"
       ],
       "correct_index": 1,
       "explanation": "Ige után tárgyesetű névmás áll."
@@ -449,7 +490,8 @@
       "options": [
         "he",
         "him",
-        "his"
+        "his",
+        "himself"
       ],
       "correct_index": 1,
       "explanation": "Elöljáró után tárgyesetű névmás szükséges."
@@ -459,7 +501,8 @@
       "options": [
         "she",
         "her",
-        "hers"
+        "hers",
+        "herself"
       ],
       "correct_index": 1,
       "explanation": "Ige után tárgyesetű névmás áll."
@@ -469,7 +512,8 @@
       "options": [
         "I",
         "me",
-        "my"
+        "my",
+        "myself"
       ],
       "correct_index": 1,
       "explanation": "Elöljáró után tárgyesetű névmás szükséges."
@@ -479,7 +523,8 @@
       "options": [
         "we",
         "us",
-        "our"
+        "our",
+        "ourselves"
       ],
       "correct_index": 1,
       "explanation": "Ige után tárgyesetű névmás áll."
@@ -489,7 +534,8 @@
       "options": [
         "they",
         "them",
-        "their"
+        "their",
+        "themselves"
       ],
       "correct_index": 1,
       "explanation": "Elöljáró után tárgyesetű névmás szükséges."
@@ -499,7 +545,8 @@
       "options": [
         "I",
         "me",
-        "my"
+        "my",
+        "myself"
       ],
       "correct_index": 1,
       "explanation": "Ige után tárgyesetű névmás áll."
@@ -509,7 +556,8 @@
       "options": [
         "he",
         "him",
-        "his"
+        "his",
+        "himself"
       ],
       "correct_index": 1,
       "explanation": "Elöljáró után tárgyesetű névmás szükséges."
@@ -519,7 +567,8 @@
       "options": [
         "he",
         "him",
-        "his"
+        "his",
+        "he's"
       ],
       "correct_index": 1,
       "explanation": "Az ige után tárgyesetű névmás (him) áll, nem alanyeset (he)."
@@ -529,7 +578,8 @@
       "options": [
         "she",
         "her",
-        "hers"
+        "hers",
+        "herself"
       ],
       "correct_index": 1,
       "explanation": "Az elöljáró (to) után tárgyesetű névmás (her) áll, nem alanyeset (she)."

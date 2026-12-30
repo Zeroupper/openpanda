@@ -53,7 +53,8 @@
       "options": [
         "havde været",
         "var",
-        "blev"
+        "blev",
+        "har"
       ],
       "correct_index": 1,
       "explanation": "\"Begynde\" is a change: var begyndt."
@@ -63,7 +64,8 @@
       "options": [
         "ikke havde",
         "havde ikke",
-        "ikke var"
+        "ikke var",
+        "ikke være"
       ],
       "correct_index": 0,
       "explanation": "Earlier: havde sovet, with \"ikke\" before the verb."
@@ -73,7 +75,8 @@
       "options": [
         "var",
         "havde",
-        "blev"
+        "blev",
+        "har"
       ],
       "correct_index": 0,
       "explanation": "It moved away: var kørt."
@@ -83,7 +86,8 @@
       "options": [
         "er",
         "var",
-        "bliver"
+        "bliver",
+        "være"
       ],
       "correct_index": 1,
       "explanation": "One step back: er becomes var."
@@ -93,7 +97,8 @@
       "options": [
         "om",
         "hvis",
-        "at"
+        "at",
+        "når"
       ],
       "correct_index": 0,
       "explanation": "\"Whether\" is \"om\", not \"hvis\"."
@@ -103,7 +108,8 @@
       "options": [
         "jeg boede",
         "boede jeg",
-        "jeg bor ikke"
+        "jeg bor ikke",
+        "bor jeg"
       ],
       "correct_index": 0,
       "explanation": "Inside a sentence the person comes before the verb."
@@ -113,7 +119,8 @@
       "options": [
         "havde læst",
         "var læst",
-        "har læst"
+        "har læst",
+        "havde læse"
       ],
       "correct_index": 0,
       "explanation": "One step back: har becomes havde."
@@ -123,7 +130,8 @@
       "options": [
         "om",
         "når om",
-        "hvis"
+        "hvis",
+        "hvad"
       ],
       "correct_index": 0,
       "explanation": "\"Whether\" is \"om\"."
@@ -133,7 +141,8 @@
       "options": [
         "var",
         "havde",
-        "har"
+        "har",
+        "er"
       ],
       "correct_index": 1,
       "explanation": "Earlier than the walk: havde spist."
@@ -143,7 +152,8 @@
       "options": [
         "Jeg spurgte, hvis hun var syg",
         "Jeg spurgte, om hun var syg",
-        "Jeg spurgte, om var hun syg"
+        "Jeg spurgte, om var hun syg",
+        "Jeg spurgte, at hun var syg"
       ],
       "correct_index": 1,
       "explanation": "\"Om\", then the person, then the verb."
@@ -153,7 +163,8 @@
       "options": [
         "er",
         "er den",
-        "den er"
+        "den er",
+        "være"
       ],
       "correct_index": 0,
       "explanation": "\"What the time is\": hvad klokken er."
@@ -163,7 +174,8 @@
       "options": [
         "var",
         "blev",
-        "havde"
+        "havde",
+        "har"
       ],
       "correct_index": 0,
       "explanation": "Leaving takes \"var\"."
@@ -173,7 +185,8 @@
       "options": [
         "var været",
         "har været",
-        "havde været"
+        "havde været",
+        "havde være"
       ],
       "correct_index": 2,
       "explanation": "\"Være\" takes \"havde\"."
@@ -183,7 +196,8 @@
       "options": [
         "kommer bussen",
         "bussen kom",
-        "kom bussen"
+        "kom bussen",
+        "bussen komme"
       ],
       "correct_index": 1,
       "explanation": "Inside a sentence the person or thing comes before the verb."
@@ -193,7 +207,8 @@
       "options": [
         "set",
         "ser",
-        "så"
+        "så",
+        "se"
       ],
       "correct_index": 0,
       "explanation": "After \"havde\" comes \"set\"."
@@ -203,7 +218,8 @@
       "options": [
         "vil",
         "ville",
-        "ville at"
+        "ville at",
+        "har"
       ],
       "correct_index": 1,
       "explanation": "One step back: vil becomes ville."
@@ -213,7 +229,8 @@
       "options": [
         "arbejde",
         "arbejdede",
-        "arbejdet"
+        "arbejdet",
+        "arbejder"
       ],
       "correct_index": 2,
       "explanation": "After \"havde\" comes \"arbejdet\"."
@@ -223,7 +240,8 @@
       "options": [
         "var",
         "blev",
-        "er"
+        "er",
+        "har"
       ],
       "correct_index": 0,
       "explanation": "\"Flytte\" to a new place takes \"være\", and here it is before the past: \"var\"."
@@ -233,7 +251,8 @@
       "options": [
         "har",
         "er vi",
-        "var"
+        "var",
+        "være"
       ],
       "correct_index": 2,
       "explanation": "He asked in the past, so \"var\". And the person comes before the verb."
@@ -243,7 +262,8 @@
       "options": [
         "har",
         "havde",
-        "var"
+        "var",
+        "er"
       ],
       "correct_index": 1,
       "explanation": "Before another past, and \"glemme\" takes \"have\"."

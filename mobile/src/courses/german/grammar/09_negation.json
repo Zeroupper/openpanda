@@ -77,7 +77,8 @@
       "options": [
         "kein",
         "nicht",
-        "nein"
+        "nein",
+        "keine"
       ],
       "correct_index": 1,
       "explanation": "A verb is made negative with \"nicht\"."
@@ -87,7 +88,8 @@
       "options": [
         "nicht",
         "nein",
-        "keine"
+        "keine",
+        "kein"
       ],
       "correct_index": 2,
       "explanation": "Before a noun without an article it is \"kein\". Plural: keine."
@@ -97,7 +99,8 @@
       "options": [
         "kein",
         "nicht",
-        "nein"
+        "nein",
+        "nichts"
       ],
       "correct_index": 1,
       "explanation": "Before an adjective it is \"nicht\"."
@@ -107,7 +110,8 @@
       "options": [
         "Nicht",
         "Kein",
-        "Nein"
+        "Nein",
+        "Doch"
       ],
       "correct_index": 2,
       "explanation": "The answer \"no\" is \"nein\"."
@@ -117,7 +121,8 @@
       "options": [
         "nicht",
         "nein",
-        "kein"
+        "kein",
+        "keinen"
       ],
       "correct_index": 2,
       "explanation": "Before a noun without an article it is \"kein\": kein Bier."
@@ -127,7 +132,8 @@
       "options": [
         "nein",
         "kein",
-        "nicht"
+        "nicht",
+        "nichts"
       ],
       "correct_index": 2,
       "explanation": "Before a place it is \"nicht\"."
@@ -137,7 +143,8 @@
       "options": [
         "keine",
         "nicht",
-        "kein"
+        "kein",
+        "keinen"
       ],
       "correct_index": 2,
       "explanation": "\"Ein Auto\" becomes \"kein Auto\"."
@@ -147,7 +154,8 @@
       "options": [
         "niemand",
         "nicht",
-        "nichts"
+        "nichts",
+        "kein"
       ],
       "correct_index": 2,
       "explanation": "\"Nothing\" is \"nichts\"."
@@ -157,7 +165,8 @@
       "options": [
         "Nie",
         "Niemand",
-        "Nichts"
+        "Nichts",
+        "Kein"
       ],
       "correct_index": 1,
       "explanation": "A person: niemand."
@@ -167,7 +176,8 @@
       "options": [
         "nie",
         "niemand",
-        "nichts"
+        "nichts",
+        "nein"
       ],
       "correct_index": 0,
       "explanation": "\"Never\" is \"nie\"."
@@ -177,7 +187,8 @@
       "options": [
         "nichts",
         "noch nicht",
-        "nicht mehr"
+        "nicht mehr",
+        "niemand"
       ],
       "correct_index": 2,
       "explanation": "He used to and has stopped: nicht mehr."
@@ -187,7 +198,8 @@
       "options": [
         "nicht mehr",
         "nie",
-        "noch nicht"
+        "noch nicht",
+        "kein"
       ],
       "correct_index": 2,
       "explanation": "It will learn it: noch nicht."
@@ -197,7 +209,8 @@
       "options": [
         "Nein",
         "Ja",
-        "Doch"
+        "Doch",
+        "Nicht"
       ],
       "correct_index": 2,
       "explanation": "\"Yes\" to a question with \"not\" or \"no\" is \"doch\"."
@@ -207,7 +220,8 @@
       "options": [
         "Nein",
         "Doch",
-        "Ja"
+        "Ja",
+        "Nicht"
       ],
       "correct_index": 2,
       "explanation": "There is no \"not\" in the question, so it is \"ja\"."
@@ -217,7 +231,8 @@
       "options": [
         "nein",
         "nicht",
-        "kein"
+        "kein",
+        "keine"
       ],
       "correct_index": 1,
       "explanation": "A verb is made negative with \"nicht\"."
@@ -227,7 +242,8 @@
       "options": [
         "nicht",
         "kein",
-        "keinen"
+        "keinen",
+        "nein"
       ],
       "correct_index": 0,
       "explanation": "Before \"mein\" it is \"nicht\"."
@@ -237,7 +253,8 @@
       "options": [
         "nicht",
         "keine",
-        "kein"
+        "kein",
+        "keinen"
       ],
       "correct_index": 1,
       "explanation": "Before a noun without an article it is \"kein\". Die Zeit: keine Zeit."
@@ -247,7 +264,8 @@
       "options": [
         "Nein",
         "Doch",
-        "Ja"
+        "Ja",
+        "Nicht"
       ],
       "correct_index": 1,
       "explanation": "\"Yes\" to a question with \"no\" is \"doch\"."
@@ -257,7 +275,8 @@
       "options": [
         "nein",
         "nicht",
-        "kein"
+        "kein",
+        "nichts"
       ],
       "correct_index": 1,
       "explanation": "\"Das Buch\" keeps its article, so it is \"nicht\", at the end."
@@ -267,7 +286,8 @@
       "options": [
         "kein",
         "keinen",
-        "nicht"
+        "nicht",
+        "keine"
       ],
       "correct_index": 1,
       "explanation": "\"Einen Hund\" becomes \"keinen Hund\"."
@@ -277,7 +297,8 @@
       "options": [
         "kein",
         "nichts",
-        "nicht"
+        "nicht",
+        "nein"
       ],
       "correct_index": 2,
       "explanation": "A verb is made negative with \"nicht\"."

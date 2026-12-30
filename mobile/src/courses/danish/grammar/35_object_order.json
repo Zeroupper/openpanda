@@ -53,7 +53,8 @@
       "options": [
         "en bog min bror",
         "min bror en bog",
-        "til min bror en bog"
+        "til min bror en bog",
+        "min bror til en bog"
       ],
       "correct_index": 1,
       "explanation": "The person first, then the thing, and no \"til\"."
@@ -63,7 +64,8 @@
       "options": [
         "min bror til",
         "min bror",
-        "til min bror"
+        "til min bror",
+        "hos min bror"
       ],
       "correct_index": 2,
       "explanation": "When the thing comes first, the person needs \"til\" in front."
@@ -73,7 +75,8 @@
       "options": [
         "ikke den",
         "den ikke",
-        "ikke"
+        "ikke",
+        "den ingen"
       ],
       "correct_index": 1,
       "explanation": "\"Den\" is short and jumps in front of \"ikke\". It cannot be left out."
@@ -83,7 +86,8 @@
       "options": [
         "ikke nøglen",
         "ikke den nøglen",
-        "nøglen ikke"
+        "nøglen ikke",
+        "ingen nøglen"
       ],
       "correct_index": 0,
       "explanation": "A noun stays behind \"ikke\". Only pronouns jump."
@@ -93,7 +97,8 @@
       "options": [
         "ikke set ham",
         "ham ikke set",
-        "set ham ikke"
+        "set ham ikke",
+        "set ikke ham"
       ],
       "correct_index": 0,
       "explanation": "With two verbs \"ham\" stays behind the second one."
@@ -103,7 +108,8 @@
       "options": [
         "pengene ham",
         "ham pengene",
-        "til ham pengene"
+        "til ham pengene",
+        "han pengene"
       ],
       "correct_index": 1,
       "explanation": "The person first, then the thing, and no \"til\"."
@@ -113,7 +119,8 @@
       "options": [
         "den ham",
         "ham den",
-        "til ham den"
+        "til ham den",
+        "han den"
       ],
       "correct_index": 1,
       "explanation": "Two pronouns: the person comes first."
@@ -122,8 +129,9 @@
       "prompt": "Nøglerne? Jeg gav ___. (not to her)",
       "options": [
         "dem hende ikke",
-        "ikke hende dem",
-        "hende dem ikke"
+        "ikke dem hende",
+        "hende dem ikke",
+        "dem ikke hende"
       ],
       "correct_index": 2,
       "explanation": "Both pronouns jump in front of \"ikke\", the person first."
@@ -133,7 +141,8 @@
       "options": [
         "nøglen hende ikke",
         "hende nøglen ikke",
-        "hende ikke nøglen"
+        "hende ikke nøglen",
+        "hun ikke nøglen"
       ],
       "correct_index": 2,
       "explanation": "\"Hende\" jumps in front of \"ikke\", the noun stays behind it."
@@ -143,7 +152,8 @@
       "options": [
         "til mig regningen",
         "regningen mig",
-        "mig regningen"
+        "mig regningen",
+        "jeg regningen"
       ],
       "correct_index": 2,
       "explanation": "The person first, then the thing."
@@ -153,7 +163,8 @@
       "options": [
         "ikke ham kender",
         "kender ham ikke",
-        "ikke kender ham"
+        "ikke kender ham",
+        "kender ikke ham"
       ],
       "correct_index": 2,
       "explanation": "After \"at\" the word \"ikke\" stands before the verb, so nothing jumps."
@@ -163,7 +174,8 @@
       "options": [
         "vores",
         "til os",
-        "os"
+        "os",
+        "vi"
       ],
       "correct_index": 2,
       "explanation": "The person comes first here, so there is no \"til\"."
@@ -173,7 +185,8 @@
       "options": [
         "os til",
         "os",
-        "til os"
+        "til os",
+        "til vi"
       ],
       "correct_index": 2,
       "explanation": "The thing comes first, so the person needs \"til\"."
@@ -183,7 +196,8 @@
       "options": [
         "ikke os",
         "os ikke",
-        "ikke vi"
+        "ikke vi",
+        "vi ikke"
       ],
       "correct_index": 1,
       "explanation": "\"Os\" belongs to \"skynde sig\" and jumps in front of \"ikke\"."
@@ -193,7 +207,8 @@
       "options": [
         "ikke mig",
         "mig ikke",
-        "ikke"
+        "ikke",
+        "jeg ikke"
       ],
       "correct_index": 1,
       "explanation": "\"Mig\" belongs to the verb, and goes in front of \"ikke\"."
@@ -203,7 +218,8 @@
       "options": [
         "ikke sig",
         "sig ikke",
-        "ikke hende"
+        "ikke hende",
+        "hun ikke"
       ],
       "correct_index": 1,
       "explanation": "\"Sig\" is short and jumps in front of \"ikke\"."
@@ -213,7 +229,8 @@
       "options": [
         "hende fortalt det",
         "fortalt det hende",
-        "fortalt hende det"
+        "fortalt hende det",
+        "fortalt hun det"
       ],
       "correct_index": 2,
       "explanation": "Two verbs: both stay behind \"fortalt\", the person first."
@@ -223,7 +240,8 @@
       "options": [
         "til min kusine cyklen",
         "cyklen min kusine",
-        "min kusine cyklen"
+        "min kusine cyklen",
+        "min kusine til cyklen"
       ],
       "correct_index": 2,
       "explanation": "The person first, then the thing, and no \"til\"."
@@ -233,7 +251,8 @@
       "options": [
         "mig den",
         "til mig den",
-        "den mig"
+        "den mig",
+        "jeg den"
       ],
       "correct_index": 0,
       "explanation": "Two pronouns: the person comes first."
@@ -243,7 +262,8 @@
       "options": [
         "vist brevet hende",
         "hende vist brevet",
-        "vist hende brevet"
+        "vist hende brevet",
+        "vist hun brevet"
       ],
       "correct_index": 2,
       "explanation": "Behind the second verb, the person first."
@@ -253,7 +273,8 @@
       "options": [
         "ikke hele brevet",
         "hele ikke brevet",
-        "hele brevet ikke"
+        "hele brevet ikke",
+        "ingen hele brevet"
       ],
       "correct_index": 0,
       "explanation": "A noun with its words stays behind \"ikke\"."
@@ -263,7 +284,8 @@
       "options": [
         "til børnene en is",
         "en is børnene",
-        "børnene en is"
+        "børnene en is",
+        "børnene til en is"
       ],
       "correct_index": 2,
       "explanation": "The person first, then the thing."

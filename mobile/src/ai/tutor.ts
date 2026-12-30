@@ -40,7 +40,7 @@ export async function tutorLesson(record: string, signal?: AbortSignal): Promise
 - "title": the subject in 2-5 ${known} words.
 - "about": 2-4 short sentences in simple ${known}: the rule, with one ${target} example.
 - "mistakes": the numbers of the open mistakes that this rule explains; empty if none.
-- "questions": ${candidates} questions on exactly this, easiest first. "question": a ${target} sentence with one gap written as ___. "options": 3 ${target} ways to fill it, exactly one correct; the wrong ones are mistakes this student would make. ${gapRules} Vary the position of the correct option.
+- "questions": ${candidates} questions on exactly this, easiest first. "question": a ${target} sentence with one gap written as ___. "options": 4 ${target} ways to fill it, exactly one correct; the wrong ones are mistakes this student would make. ${gapRules} Vary the position of the correct option.
 - "sentences": 3 short ${target} sentences that use the same rule, with words the student got wrong where they fit. Normal written sentences, each with only one natural word order. "meaning": the ${known} translation. "wrong": 4 single ${target} words that are NOT part of the sentence, as tempting mistakes: another form of a word in it, a look-alike, a wrong preposition. None may fit into the sentence and leave it a correct translation of "meaning": where that does not tell the gender or person, do not offer the other one.
 If the record says what the student learns for, take the sentences from that part of life. Never go above the student's level. Return JSON only.`,
     user: record,

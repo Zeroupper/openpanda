@@ -53,7 +53,8 @@
       "options": [
         "being",
         "be",
-        "been"
+        "been",
+        "having"
       ],
       "correct_index": 0,
       "explanation": "Éppen zajlik: 'is being' + harmadik alak."
@@ -63,7 +64,8 @@
       "options": [
         "been",
         "be",
-        "being"
+        "being",
+        "was"
       ],
       "correct_index": 0,
       "explanation": "'has been' + harmadik alak."
@@ -73,7 +75,8 @@
       "options": [
         "will",
         "will be",
-        "will been"
+        "will been",
+        "will being"
       ],
       "correct_index": 1,
       "explanation": "Jövő: 'will be' + harmadik alak."
@@ -83,7 +86,8 @@
       "options": [
         "to be",
         "been",
-        "be"
+        "be",
+        "being"
       ],
       "correct_index": 2,
       "explanation": "A 'must' után 'be' + harmadik alak áll."
@@ -93,7 +97,8 @@
       "options": [
         "was being",
         "was been",
-        "is being"
+        "is being",
+        "was be"
       ],
       "correct_index": 0,
       "explanation": "Múltban éppen zajlott: 'was being'."
@@ -103,7 +108,8 @@
       "options": [
         "has been",
         "had been",
-        "had being"
+        "had being",
+        "had be"
       ],
       "correct_index": 1,
       "explanation": "Egy múltbeli pont előtt: 'had been'."
@@ -113,7 +119,8 @@
       "options": [
         "shouting",
         "being shouted",
-        "been shouted"
+        "been shouted",
+        "be shouted"
       ],
       "correct_index": 1,
       "explanation": "Itt a 'like' után szenvedő -ing alak áll: 'being' + harmadik alak."
@@ -123,7 +130,8 @@
       "options": [
         "being",
         "be",
-        "been"
+        "been",
+        "is"
       ],
       "correct_index": 1,
       "explanation": "A 'to' után 'be' + harmadik alak áll."
@@ -133,7 +141,8 @@
       "options": [
         "paid",
         "be paid",
-        "been paid"
+        "been paid",
+        "being paid"
       ],
       "correct_index": 2,
       "explanation": "Múltbeli módbeli: 'should have been' + harmadik alak."
@@ -143,7 +152,8 @@
       "options": [
         "was given",
         "was giving",
-        "gave"
+        "gave",
+        "given"
       ],
       "correct_index": 0,
       "explanation": "Ő kapta: szenvedő, 'was given'."
@@ -153,7 +163,8 @@
       "options": [
         "were told",
         "were telling",
-        "told"
+        "told",
+        "were tell"
       ],
       "correct_index": 0,
       "explanation": "Nekünk mondták: szenvedő, 'were told'."
@@ -163,7 +174,8 @@
       "options": [
         "are built",
         "build",
-        "are building"
+        "are building",
+        "are build"
       ],
       "correct_index": 0,
       "explanation": "Rendszeres, szenvedő: 'are built'."
@@ -173,7 +185,8 @@
       "options": [
         "has been",
         "was",
-        "is being"
+        "is being",
+        "has being"
       ],
       "correct_index": 0,
       "explanation": "A 'since' a mostanig tart: 'has been'."
@@ -183,7 +196,8 @@
       "options": [
         "be doing",
         "done",
-        "be done"
+        "be done",
+        "been done"
       ],
       "correct_index": 2,
       "explanation": "A 'can' után 'be' + harmadik alak áll."
@@ -193,7 +207,8 @@
       "options": [
         "being washed",
         "been washed",
-        "washed being"
+        "washed being",
+        "be washed"
       ],
       "correct_index": 0,
       "explanation": "Éppen zajlik: 'is being washed'."
@@ -203,7 +218,8 @@
       "options": [
         "isn't been caught",
         "hasn't caught",
-        "hasn't been caught"
+        "hasn't been caught",
+        "hasn't be caught"
       ],
       "correct_index": 2,
       "explanation": "A 'yet' miatt 'hasn't been' + harmadik alak."
@@ -213,7 +229,8 @@
       "options": [
         "done",
         "did",
-        "do"
+        "do",
+        "doing"
       ],
       "correct_index": 0,
       "explanation": "'to be' + harmadik alak."
@@ -223,7 +240,8 @@
       "options": [
         "of",
         "by",
-        "from"
+        "from",
+        "with"
       ],
       "correct_index": 1,
       "explanation": "A cselekvőt 'by' vezeti be."
@@ -233,7 +251,8 @@
       "options": [
         "It has being repaired",
         "It is repairing",
-        "It is being repaired"
+        "It is being repaired",
+        "It is been repaired"
       ],
       "correct_index": 2,
       "explanation": "Éppen zajló szenvedő: 'is being' + harmadik alak."
@@ -243,7 +262,8 @@
       "options": [
         "being",
         "been",
-        "be"
+        "be",
+        "to be"
       ],
       "correct_index": 2,
       "explanation": "A 'may' után 'be' + harmadik alak áll."

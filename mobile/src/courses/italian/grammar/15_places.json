@@ -77,7 +77,8 @@
       "options": [
         "in",
         "da",
-        "a"
+        "a",
+        "di"
       ],
       "correct_index": 2,
       "explanation": "Cities take \"a\": a Milano."
@@ -87,7 +88,8 @@
       "options": [
         "di",
         "in",
-        "a"
+        "a",
+        "da"
       ],
       "correct_index": 1,
       "explanation": "Countries take \"in\": in Italia."
@@ -97,7 +99,8 @@
       "options": [
         "a",
         "in",
-        "di"
+        "di",
+        "da"
       ],
       "correct_index": 0,
       "explanation": "\"To\" a city is also \"a\": a Parigi."
@@ -107,7 +110,8 @@
       "options": [
         "a",
         "in",
-        "di"
+        "di",
+        "da"
       ],
       "correct_index": 1,
       "explanation": "\"To\" a country is also \"in\": in Francia."
@@ -116,8 +120,9 @@
       "prompt": "Sono ___ casa.",
       "options": [
         "a",
-        "di",
-        "da"
+        "per",
+        "da",
+        "con"
       ],
       "correct_index": 0,
       "explanation": "\"At home\" is \"a casa\"."
@@ -127,7 +132,8 @@
       "options": [
         "da",
         "a",
-        "di"
+        "di",
+        "in"
       ],
       "correct_index": 1,
       "explanation": "\"To school\" is \"a scuola\"."
@@ -137,7 +143,8 @@
       "options": [
         "in",
         "da",
-        "a"
+        "a",
+        "di"
       ],
       "correct_index": 0,
       "explanation": "\"At the office\" is \"in ufficio\"."
@@ -147,7 +154,8 @@
       "options": [
         "da",
         "in",
-        "a"
+        "a",
+        "di"
       ],
       "correct_index": 0,
       "explanation": "To a person's place is \"da\"."
@@ -157,7 +165,8 @@
       "options": [
         "nel",
         "dal",
-        "al"
+        "al",
+        "dallo"
       ],
       "correct_index": 1,
       "explanation": "To a person's place is \"da\", and da + il is \"dal\"."
@@ -167,7 +176,8 @@
       "options": [
         "da",
         "a",
-        "di"
+        "di",
+        "in"
       ],
       "correct_index": 2,
       "explanation": "\"Essere\" takes \"di\": sono di Londra."
@@ -177,7 +187,8 @@
       "options": [
         "in",
         "di",
-        "dalla"
+        "dalla",
+        "da"
       ],
       "correct_index": 2,
       "explanation": "\"Venire\" takes \"da\", and countries keep their article: dalla Spagna."
@@ -187,7 +198,8 @@
       "options": [
         "a",
         "in",
-        "con"
+        "con",
+        "di"
       ],
       "correct_index": 1,
       "explanation": "\"By train\" is \"in treno\"."
@@ -197,7 +209,8 @@
       "options": [
         "in",
         "con",
-        "a"
+        "a",
+        "da"
       ],
       "correct_index": 2,
       "explanation": "\"On foot\" is \"a piedi\"."
@@ -207,7 +220,8 @@
       "options": [
         "da",
         "a",
-        "in"
+        "in",
+        "di"
       ],
       "correct_index": 2,
       "explanation": "\"In the kitchen\" is \"in cucina\"."
@@ -217,7 +231,8 @@
       "options": [
         "a",
         "in",
-        "di"
+        "di",
+        "da"
       ],
       "correct_index": 1,
       "explanation": "\"To the mountains\" is \"in montagna\"."
@@ -227,7 +242,8 @@
       "options": [
         "da",
         "a",
-        "in"
+        "in",
+        "di"
       ],
       "correct_index": 1,
       "explanation": "\"To bed\" is \"a letto\"."
@@ -237,7 +253,8 @@
       "options": [
         "in",
         "da",
-        "a"
+        "a",
+        "di"
       ],
       "correct_index": 1,
       "explanation": "At a person's place is \"da\"."
@@ -247,7 +264,8 @@
       "options": [
         "in",
         "di",
-        "a"
+        "a",
+        "da"
       ],
       "correct_index": 2,
       "explanation": "Cities take \"a\": a Bologna."
@@ -257,7 +275,8 @@
       "options": [
         "con",
         "in",
-        "a"
+        "a",
+        "da"
       ],
       "correct_index": 1,
       "explanation": "\"By car\" is \"in macchina\"."
@@ -267,7 +286,8 @@
       "options": [
         "a",
         "in",
-        "da"
+        "da",
+        "di"
       ],
       "correct_index": 1,
       "explanation": "\"On vacation\" is \"in vacanza\"."
@@ -277,7 +297,8 @@
       "options": [
         "qui",
         "chi",
-        "dove"
+        "dove",
+        "quando"
       ],
       "correct_index": 2,
       "explanation": "\"Where are you from?\" is \"di dove sei?\"."

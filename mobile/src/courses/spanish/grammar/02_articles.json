@@ -67,7 +67,8 @@
       "options": [
         "una",
         "unos",
-        "un"
+        "un",
+        "unas"
       ],
       "correct_index": 2,
       "explanation": "\"Perro\" is masculine and it is one dog: un perro."
@@ -77,7 +78,8 @@
       "options": [
         "un",
         "una",
-        "unas"
+        "unas",
+        "unos"
       ],
       "correct_index": 1,
       "explanation": "\"Camisa\" is feminine and it is one shirt: una camisa."
@@ -87,7 +89,8 @@
       "options": [
         "Los",
         "El",
-        "Las"
+        "Las",
+        "La"
       ],
       "correct_index": 0,
       "explanation": "\"Niños\" is masculine plural: los niños."
@@ -97,7 +100,8 @@
       "options": [
         "Los",
         "Las",
-        "La"
+        "La",
+        "El"
       ],
       "correct_index": 1,
       "explanation": "\"Sillas\" is feminine plural: las sillas."
@@ -107,7 +111,8 @@
       "options": [
         "flors",
         "floras",
-        "flores"
+        "flores",
+        "flor"
       ],
       "correct_index": 2,
       "explanation": "After a consonant add -es: flores."
@@ -117,7 +122,8 @@
       "options": [
         "lápices",
         "lápizes",
-        "lápizs"
+        "lápizs",
+        "lápiz"
       ],
       "correct_index": 0,
       "explanation": "A final -z becomes -ces: lápices."
@@ -127,7 +133,8 @@
       "options": [
         "casa",
         "casaes",
-        "casas"
+        "casas",
+        "casos"
       ],
       "correct_index": 2,
       "explanation": "After a vowel add only -s: casas."
@@ -137,7 +144,8 @@
       "options": [
         "ciudades",
         "ciudadas",
-        "ciudads"
+        "ciudads",
+        "ciudad"
       ],
       "correct_index": 0,
       "explanation": "After a consonant add -es: ciudades."
@@ -147,7 +155,8 @@
       "options": [
         "la doctora",
         "una doctora",
-        "doctora"
+        "doctora",
+        "doctor"
       ],
       "correct_index": 2,
       "explanation": "Spanish has no article in front of a job on its own."
@@ -157,7 +166,8 @@
       "options": [
         "una",
         "unas",
-        "un"
+        "un",
+        "unos"
       ],
       "correct_index": 0,
       "explanation": "\"Mesa\" is feminine and it is one table: una mesa."
@@ -167,7 +177,8 @@
       "options": [
         "Las",
         "El",
-        "Los"
+        "Los",
+        "La"
       ],
       "correct_index": 2,
       "explanation": "\"Día\" is masculine, so in the plural: los días."
@@ -177,7 +188,8 @@
       "options": [
         "Las",
         "La",
-        "Los"
+        "Los",
+        "El"
       ],
       "correct_index": 0,
       "explanation": "\"Mano\" is feminine, so in the plural: las manos."
@@ -187,7 +199,8 @@
       "options": [
         "unas",
         "un",
-        "una"
+        "una",
+        "unos"
       ],
       "correct_index": 1,
       "explanation": "\"Café\" is masculine: un café."
@@ -197,7 +210,8 @@
       "options": [
         "las trenes",
         "los trenes",
-        "los trens"
+        "los trens",
+        "los tren"
       ],
       "correct_index": 1,
       "explanation": "\"Tren\" is masculine and ends in a consonant: los trenes."
@@ -207,7 +221,8 @@
       "options": [
         "unas",
         "unos",
-        "un"
+        "un",
+        "una"
       ],
       "correct_index": 1,
       "explanation": "\"Amigos\" is masculine plural: unos amigos."
@@ -217,7 +232,8 @@
       "options": [
         "unas manzanas",
         "una manzanas",
-        "unos manzanas"
+        "unos manzanas",
+        "una manzana"
       ],
       "correct_index": 0,
       "explanation": "\"Manzana\" is feminine, and there are several: \"unas\"."
@@ -227,7 +243,8 @@
       "options": [
         "El",
         "Los",
-        "Las"
+        "Las",
+        "La"
       ],
       "correct_index": 1,
       "explanation": "Several, and \"gato\" is masculine: \"los\"."
@@ -237,7 +254,8 @@
       "options": [
         "panos",
         "pans",
-        "panes"
+        "panes",
+        "pan"
       ],
       "correct_index": 2,
       "explanation": "\"Pan\" ends in -n, so you add -es."
@@ -247,7 +265,8 @@
       "options": [
         "una profesor",
         "profesor",
-        "el profesor"
+        "el profesor",
+        "profesora"
       ],
       "correct_index": 1,
       "explanation": "No \"un\" with just the job."
@@ -257,7 +276,8 @@
       "options": [
         "una",
         "unas",
-        "un"
+        "un",
+        "unos"
       ],
       "correct_index": 0,
       "explanation": "One, and feminine: \"una\"."

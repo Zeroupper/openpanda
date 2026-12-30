@@ -63,7 +63,8 @@
       "options": [
         "hablé",
         "hablará",
-        "hablaré"
+        "hablaré",
+        "hablaba"
       ],
       "correct_index": 2,
       "explanation": "\"Yo\" ends in -é on the whole infinitive: hablaré."
@@ -73,7 +74,8 @@
       "options": [
         "comprarán",
         "compraban",
-        "compraron"
+        "compraron",
+        "compren"
       ],
       "correct_index": 0,
       "explanation": "Next year is the future, and \"they\" ends in -án."
@@ -83,7 +85,8 @@
       "options": [
         "gustó",
         "gustará",
-        "gustaría"
+        "gustaría",
+        "gusta"
       ],
       "correct_index": 2,
       "explanation": "\"Would\" is -ía: me gustaría."
@@ -93,7 +96,8 @@
       "options": [
         "tendría",
         "teneré",
-        "tendré"
+        "tendré",
+        "tuve"
       ],
       "correct_index": 2,
       "explanation": "\"Tener\" has the short stem tendr-."
@@ -103,7 +107,8 @@
       "options": [
         "hacerías",
         "harás",
-        "harías"
+        "harías",
+        "hiciste"
       ],
       "correct_index": 2,
       "explanation": "\"Would\" is -ías, on the short stem har-."
@@ -113,7 +118,8 @@
       "options": [
         "pudimos",
         "podremos",
-        "poderemos"
+        "poderemos",
+        "podamos"
       ],
       "correct_index": 1,
       "explanation": "\"Poder\" has the short stem podr-."
@@ -123,7 +129,8 @@
       "options": [
         "dirá",
         "decirá",
-        "dijo"
+        "dijo",
+        "dirán"
       ],
       "correct_index": 0,
       "explanation": "\"Decir\" has the short stem dir-."
@@ -133,7 +140,8 @@
       "options": [
         "Estará",
         "Estuvo",
-        "Estaba"
+        "Estaba",
+        "Estar"
       ],
       "correct_index": 0,
       "explanation": "A guess about now takes the future."
@@ -143,7 +151,8 @@
       "options": [
         "Podría",
         "Pudo",
-        "Puedo"
+        "Puedo",
+        "Poder"
       ],
       "correct_index": 0,
       "explanation": "A polite question takes the conditional: podría."
@@ -153,7 +162,8 @@
       "options": [
         "vendrán",
         "venirán",
-        "vinieron"
+        "vinieron",
+        "venían"
       ],
       "correct_index": 0,
       "explanation": "\"Venir\" has the short stem vendr-."
@@ -163,7 +173,8 @@
       "options": [
         "decería",
         "diría",
-        "dije"
+        "dije",
+        "digo"
       ],
       "correct_index": 1,
       "explanation": "\"Would\" is -ía, on the short stem dir-."
@@ -173,7 +184,8 @@
       "options": [
         "saldrá",
         "salió",
-        "salirá"
+        "salirá",
+        "salir"
       ],
       "correct_index": 0,
       "explanation": "\"Salir\" has the short stem saldr-."
@@ -183,7 +195,8 @@
       "options": [
         "llamaría",
         "llamaré",
-        "llama"
+        "llama",
+        "llamar"
       ],
       "correct_index": 0,
       "explanation": "What somebody said they would do takes the conditional."
@@ -193,7 +206,8 @@
       "options": [
         "haberá",
         "habrá",
-        "habrán"
+        "habrán",
+        "había"
       ],
       "correct_index": 1,
       "explanation": "\"Haber\" has the short stem habr-, and \"there will be\" never changes."
@@ -203,7 +217,8 @@
       "options": [
         "hará",
         "hizo",
-        "hacerá"
+        "hacerá",
+        "hacía"
       ],
       "correct_index": 0,
       "explanation": "Hacer has the short stem har-."
@@ -213,7 +228,8 @@
       "options": [
         "eres",
         "serás",
-        "será"
+        "será",
+        "fuiste"
       ],
       "correct_index": 1,
       "explanation": "\"Tú\" takes -ás."
@@ -223,7 +239,8 @@
       "options": [
         "comeramos",
         "comeremos",
-        "comerán"
+        "comerán",
+        "comimos"
       ],
       "correct_index": 1,
       "explanation": "We takes -emos after the whole verb."
@@ -233,7 +250,8 @@
       "options": [
         "leía",
         "leeré",
-        "leería"
+        "leería",
+        "leer"
       ],
       "correct_index": 2,
       "explanation": "Would is -ía after the whole verb."
@@ -243,7 +261,8 @@
       "options": [
         "dirán",
         "dicen",
-        "decirán"
+        "decirán",
+        "dijeron"
       ],
       "correct_index": 0,
       "explanation": "Decir has the short stem dir-."
@@ -253,7 +272,8 @@
       "options": [
         "gustaba",
         "gustará",
-        "gustaría"
+        "gustaría",
+        "gustó"
       ],
       "correct_index": 2,
       "explanation": "Would is -ía after the whole verb."

@@ -57,7 +57,8 @@
       "options": [
         "leggevo",
         "leggavo",
-        "leggeva"
+        "leggeva",
+        "leggevi"
       ],
       "correct_index": 0,
       "explanation": "Leggere: leggevo."
@@ -67,7 +68,8 @@
       "options": [
         "abitavate",
         "abitavamo",
-        "abitevamo"
+        "abitevamo",
+        "abitavano"
       ],
       "correct_index": 1,
       "explanation": "Abitare: abitavamo."
@@ -77,7 +79,8 @@
       "options": [
         "cucinava",
         "cucinavano",
-        "cucineva"
+        "cucineva",
+        "cucinavo"
       ],
       "correct_index": 0,
       "explanation": "Cucinare: cucinava."
@@ -87,7 +90,8 @@
       "options": [
         "stavo",
         "ero",
-        "era"
+        "era",
+        "eri"
       ],
       "correct_index": 1,
       "explanation": "Essere: io ero."
@@ -97,7 +101,8 @@
       "options": [
         "eri",
         "era",
-        "esevi"
+        "esevi",
+        "ero"
       ],
       "correct_index": 0,
       "explanation": "Essere: tu eri."
@@ -107,7 +112,8 @@
       "options": [
         "faceva",
         "fava",
-        "facieva"
+        "facieva",
+        "facevo"
       ],
       "correct_index": 0,
       "explanation": "Fare: faceva."
@@ -117,7 +123,8 @@
       "options": [
         "avevano",
         "avavano",
-        "aveva"
+        "aveva",
+        "avevate"
       ],
       "correct_index": 0,
       "explanation": "Avere: loro avevano."
@@ -127,7 +134,8 @@
       "options": [
         "facevano",
         "era",
-        "faceva"
+        "faceva",
+        "facevi"
       ],
       "correct_index": 2,
       "explanation": "The weather is \"fare\": faceva freddo."
@@ -137,7 +145,8 @@
       "options": [
         "studievi",
         "studiavi",
-        "studiava"
+        "studiava",
+        "studiavo"
       ],
       "correct_index": 1,
       "explanation": "Studiare: tu studiavi."
@@ -147,7 +156,8 @@
       "options": [
         "dormivano",
         "dormevano",
-        "dormiva"
+        "dormiva",
+        "dormivate"
       ],
       "correct_index": 0,
       "explanation": "Dormire: loro dormivano."
@@ -157,7 +167,8 @@
       "options": [
         "eravate",
         "eravamo",
-        "esevate"
+        "esevate",
+        "erano"
       ],
       "correct_index": 0,
       "explanation": "Essere: voi eravate."
@@ -167,7 +178,8 @@
       "options": [
         "capivo",
         "capiscevo",
-        "capevo"
+        "capevo",
+        "capiva"
       ],
       "correct_index": 0,
       "explanation": "Capire: capivo, with no -isc-."
@@ -177,7 +189,8 @@
       "options": [
         "beva",
         "beveva",
-        "bereva"
+        "bereva",
+        "bevevo"
       ],
       "correct_index": 1,
       "explanation": "Bere: beveva."
@@ -187,7 +200,8 @@
       "options": [
         "diva",
         "direva",
-        "diceva"
+        "diceva",
+        "dicevo"
       ],
       "correct_index": 2,
       "explanation": "Dire: diceva."
@@ -197,7 +211,8 @@
       "options": [
         "andavano",
         "andevamo",
-        "andavamo"
+        "andavamo",
+        "andavo"
       ],
       "correct_index": 2,
       "explanation": "Andare: andavamo."
@@ -207,7 +222,8 @@
       "options": [
         "ero",
         "aveva",
-        "avevo"
+        "avevo",
+        "avevi"
       ],
       "correct_index": 2,
       "explanation": "Italian \"has\" years: avevo vent'anni."
@@ -217,7 +233,8 @@
       "options": [
         "aveva",
         "era",
-        "ero"
+        "ero",
+        "erano"
       ],
       "correct_index": 1,
       "explanation": "Essere: la casa era."
@@ -227,7 +244,8 @@
       "options": [
         "giocavo",
         "giochavo",
-        "giocevo"
+        "giocevo",
+        "giocava"
       ],
       "correct_index": 0,
       "explanation": "Giocare: giocavo."
@@ -237,7 +255,8 @@
       "options": [
         "giocevano",
         "giocavano",
-        "giocava"
+        "giocava",
+        "giocavate"
       ],
       "correct_index": 1,
       "explanation": "Loro takes -vano: giocavano."
@@ -247,7 +266,8 @@
       "options": [
         "Era",
         "Eravano",
-        "Erano"
+        "Erano",
+        "Ero"
       ],
       "correct_index": 2,
       "explanation": "The time is plural: erano le otto."
@@ -257,7 +277,8 @@
       "options": [
         "ameva",
         "amavo",
-        "amava"
+        "amava",
+        "amavano"
       ],
       "correct_index": 2,
       "explanation": "Amare: lei amava."

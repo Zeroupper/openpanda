@@ -67,7 +67,8 @@
       "options": [
         "Cette",
         "Ce",
-        "Cet"
+        "Cet",
+        "Ces"
       ],
       "correct_index": 1,
       "explanation": "\"Livre\" is masculine: ce livre."
@@ -77,7 +78,8 @@
       "options": [
         "Cet",
         "Ce",
-        "Cette"
+        "Cette",
+        "Ces"
       ],
       "correct_index": 2,
       "explanation": "\"Maison\" is feminine: cette maison."
@@ -87,7 +89,8 @@
       "options": [
         "Ce",
         "Cet",
-        "Cette"
+        "Cette",
+        "Ces"
       ],
       "correct_index": 1,
       "explanation": "Masculine before a silent h: cet homme."
@@ -97,17 +100,19 @@
       "options": [
         "Cet",
         "Ces",
-        "Ses"
+        "Cette",
+        "Ce"
       ],
       "correct_index": 1,
-      "explanation": "\"These\" is \"ces\". \"Ses\" means \"his\" or \"her\"."
+      "explanation": "\"These\" is \"ces\"."
     },
     {
       "prompt": "___ école est grande.",
       "options": [
         "Ce",
         "Cette",
-        "Cet"
+        "Cet",
+        "Ces"
       ],
       "correct_index": 1,
       "explanation": "\"École\" is feminine: cette école."
@@ -117,7 +122,8 @@
       "options": [
         "Cet",
         "Cette",
-        "Ce"
+        "Ce",
+        "Ces"
       ],
       "correct_index": 0,
       "explanation": "Masculine before a silent h: cet hôtel."
@@ -127,7 +133,8 @@
       "options": [
         "Cettes",
         "Ces",
-        "Cette"
+        "Cette",
+        "Cet"
       ],
       "correct_index": 1,
       "explanation": "The plural is always \"ces\"."
@@ -137,7 +144,8 @@
       "options": [
         "Ce",
         "Celle",
-        "Celui"
+        "Celui",
+        "Ceux"
       ],
       "correct_index": 2,
       "explanation": "\"Gâteau\" is masculine: celui-ci."
@@ -147,7 +155,8 @@
       "options": [
         "Cette",
         "Celui",
-        "Celle"
+        "Celle",
+        "Celles"
       ],
       "correct_index": 2,
       "explanation": "\"Robe\" is feminine: celle-là."
@@ -157,7 +166,8 @@
       "options": [
         "cette",
         "celle",
-        "celui"
+        "celui",
+        "celles"
       ],
       "correct_index": 1,
       "explanation": "\"Voiture\" is feminine: celle de Paul."
@@ -167,7 +177,8 @@
       "options": [
         "celles",
         "ceux",
-        "ces"
+        "ces",
+        "celui"
       ],
       "correct_index": 1,
       "explanation": "\"Livres\" is masculine plural: ceux de Julie."
@@ -177,7 +188,8 @@
       "options": [
         "ce",
         "cette",
-        "ça"
+        "ça",
+        "cet"
       ],
       "correct_index": 2,
       "explanation": "For something without a name: ça."
@@ -187,7 +199,8 @@
       "options": [
         "Ce",
         "Cet",
-        "Cette"
+        "Cette",
+        "Ces"
       ],
       "correct_index": 0,
       "explanation": "\"This evening\" is \"ce soir\"."
@@ -197,7 +210,8 @@
       "options": [
         "Ce",
         "Cette",
-        "Cet"
+        "Cet",
+        "Ces"
       ],
       "correct_index": 1,
       "explanation": "\"Année\" is feminine: cette année."
@@ -207,7 +221,8 @@
       "options": [
         "Cet",
         "Ces",
-        "Ce"
+        "Ce",
+        "Celui"
       ],
       "correct_index": 0,
       "explanation": "Before a vowel: cet après-midi."
@@ -217,7 +232,8 @@
       "options": [
         "ci",
         "ça",
-        "là"
+        "là",
+        "ce"
       ],
       "correct_index": 0,
       "explanation": "Near is -ci, far is -là."
@@ -227,7 +243,8 @@
       "options": [
         "Ceux",
         "Celles",
-        "Ces"
+        "Ces",
+        "Celle"
       ],
       "correct_index": 1,
       "explanation": "\"Fleurs\" is feminine plural: celles."
@@ -237,7 +254,8 @@
       "options": [
         "Celui",
         "Ça",
-        "Ce"
+        "Ce",
+        "Cette"
       ],
       "correct_index": 1,
       "explanation": "\"It doesn't matter\" is \"ça ne fait rien\"."
@@ -247,7 +265,8 @@
       "options": [
         "Ce",
         "Cet",
-        "Cette"
+        "Cette",
+        "Ces"
       ],
       "correct_index": 1,
       "explanation": "Masculine before a vowel: cet arbre."
@@ -257,7 +276,8 @@
       "options": [
         "Ces",
         "Celles",
-        "Ceux"
+        "Ceux",
+        "Celui"
       ],
       "correct_index": 2,
       "explanation": "The ones who live here, masculine plural: ceux qui."

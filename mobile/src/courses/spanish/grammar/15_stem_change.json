@@ -57,7 +57,8 @@
       "options": [
         "quiere",
         "quiero",
-        "quero"
+        "quero",
+        "quieres"
       ],
       "correct_index": 1,
       "explanation": "\"Querer\" changes e to ie, and \"yo\" ends in -o: quiero."
@@ -67,7 +68,8 @@
       "options": [
         "Puede",
         "Podes",
-        "Puedes"
+        "Puedes",
+        "Puedo"
       ],
       "correct_index": 2,
       "explanation": "\"Poder\" changes o to ue, and \"tú\" ends in -es: puedes."
@@ -77,7 +79,8 @@
       "options": [
         "pueden",
         "podemos",
-        "puedemos"
+        "puedemos",
+        "puedo"
       ],
       "correct_index": 1,
       "explanation": "\"Nosotros\" keeps the vowel of the infinitive: podemos."
@@ -87,7 +90,8 @@
       "options": [
         "empiezan",
         "empeza",
-        "empieza"
+        "empieza",
+        "empiezo"
       ],
       "correct_index": 2,
       "explanation": "\"Empezar\" changes e to ie: empieza."
@@ -97,7 +101,8 @@
       "options": [
         "dorme",
         "duermen",
-        "duerme"
+        "duerme",
+        "duermo"
       ],
       "correct_index": 2,
       "explanation": "\"Dormir\" changes o to ue: duerme."
@@ -107,7 +112,8 @@
       "options": [
         "pido",
         "pedo",
-        "piedo"
+        "piedo",
+        "pide"
       ],
       "correct_index": 0,
       "explanation": "\"Pedir\" changes e to i, not to ie: pido."
@@ -117,7 +123,8 @@
       "options": [
         "cuestan",
         "costan",
-        "cuesta"
+        "cuesta",
+        "costa"
       ],
       "correct_index": 0,
       "explanation": "Several shoes, and \"costar\" changes o to ue: cuestan."
@@ -127,7 +134,8 @@
       "options": [
         "entienden",
         "entendemos",
-        "entiendemos"
+        "entiendemos",
+        "entiendo"
       ],
       "correct_index": 1,
       "explanation": "\"Nosotros\" keeps the vowel of the infinitive: entendemos."
@@ -137,7 +145,8 @@
       "options": [
         "jugan",
         "juegan",
-        "juega"
+        "juega",
+        "juego"
       ],
       "correct_index": 1,
       "explanation": "\"Jugar\" changes u to ue: juegan."
@@ -147,7 +156,8 @@
       "options": [
         "vuelven",
         "volven",
-        "vuelve"
+        "vuelve",
+        "vuelvo"
       ],
       "correct_index": 0,
       "explanation": "\"Volver\" changes o to ue: vuelven."
@@ -157,7 +167,8 @@
       "options": [
         "prefiere",
         "prefieres",
-        "preferes"
+        "preferes",
+        "prefiero"
       ],
       "correct_index": 1,
       "explanation": "\"Preferir\" changes e to ie: prefieres."
@@ -167,7 +178,8 @@
       "options": [
         "sirve",
         "serve",
-        "sierve"
+        "sierve",
+        "sirvo"
       ],
       "correct_index": 0,
       "explanation": "\"Servir\" changes e to i, not to ie: sirve."
@@ -177,7 +189,8 @@
       "options": [
         "encontro",
         "encuentro",
-        "encuentra"
+        "encuentra",
+        "encuentras"
       ],
       "correct_index": 1,
       "explanation": "\"Encontrar\" changes o to ue, and \"yo\" ends in -o: encuentro."
@@ -187,7 +200,8 @@
       "options": [
         "cerramos",
         "cierramos",
-        "cierran"
+        "cierran",
+        "cierro"
       ],
       "correct_index": 0,
       "explanation": "\"Nosotros\" keeps the vowel of the infinitive: cerramos."
@@ -197,7 +211,8 @@
       "options": [
         "podo",
         "puedo",
-        "puede"
+        "puede",
+        "puedes"
       ],
       "correct_index": 1,
       "explanation": "Poder: o becomes ue, so \"puedo\"."
@@ -207,7 +222,8 @@
       "options": [
         "queremos",
         "queren",
-        "quieren"
+        "quieren",
+        "quiere"
       ],
       "correct_index": 2,
       "explanation": "Querer: e becomes ie, so \"quieren\"."
@@ -217,7 +233,8 @@
       "options": [
         "duermimos",
         "dormimos",
-        "duermen"
+        "duermen",
+        "duerme"
       ],
       "correct_index": 1,
       "explanation": "No change with \"nosotros\"."
@@ -227,7 +244,8 @@
       "options": [
         "pensa",
         "piensa",
-        "piensas"
+        "piensas",
+        "pienso"
       ],
       "correct_index": 1,
       "explanation": "Pensar: e becomes ie, and \"usted\" takes -a."
@@ -237,7 +255,8 @@
       "options": [
         "pides",
         "pide",
-        "pedes"
+        "pedes",
+        "pido"
       ],
       "correct_index": 0,
       "explanation": "Pedir: e becomes i, so \"pides\"."
@@ -247,7 +266,8 @@
       "options": [
         "conta",
         "cuenta",
-        "cuento"
+        "cuento",
+        "cuentan"
       ],
       "correct_index": 1,
       "explanation": "Contar: o becomes ue, so \"cuenta\"."

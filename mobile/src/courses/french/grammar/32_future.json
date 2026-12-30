@@ -54,7 +54,8 @@
       "options": [
         "parlera",
         "parleras",
-        "parlerai"
+        "parlerai",
+        "parlerez"
       ],
       "correct_index": 2,
       "explanation": "Je takes -ai: parlerai."
@@ -64,7 +65,8 @@
       "options": [
         "finira",
         "finirez",
-        "finiras"
+        "finiras",
+        "finirai"
       ],
       "correct_index": 2,
       "explanation": "Tu takes -as: finiras."
@@ -74,7 +76,8 @@
       "options": [
         "prendrera",
         "prendra",
-        "prendras"
+        "prendras",
+        "prendrai"
       ],
       "correct_index": 1,
       "explanation": "Verbs in -re lose their e: prendra."
@@ -84,7 +87,8 @@
       "options": [
         "êtrons",
         "serons",
-        "seront"
+        "seront",
+        "serez"
       ],
       "correct_index": 1,
       "explanation": "Être: nous serons."
@@ -94,7 +98,8 @@
       "options": [
         "aurai",
         "avoirai",
-        "aura"
+        "aura",
+        "auras"
       ],
       "correct_index": 0,
       "explanation": "Avoir: j'aurai."
@@ -104,7 +109,8 @@
       "options": [
         "iront",
         "irons",
-        "alleront"
+        "alleront",
+        "ira"
       ],
       "correct_index": 0,
       "explanation": "Aller: ils iront."
@@ -114,7 +120,8 @@
       "options": [
         "fera",
         "feras",
-        "fairas"
+        "fairas",
+        "ferez"
       ],
       "correct_index": 1,
       "explanation": "Faire: tu feras."
@@ -124,7 +131,8 @@
       "options": [
         "viendras",
         "venira",
-        "viendra"
+        "viendra",
+        "viendront"
       ],
       "correct_index": 2,
       "explanation": "Venir: elle viendra."
@@ -134,7 +142,8 @@
       "options": [
         "voira",
         "verras",
-        "verra"
+        "verra",
+        "verrons"
       ],
       "correct_index": 2,
       "explanation": "Voir: on verra."
@@ -144,7 +153,8 @@
       "options": [
         "pourrez",
         "pourront",
-        "pouvrez"
+        "pouvrez",
+        "pourra"
       ],
       "correct_index": 0,
       "explanation": "Pouvoir: vous pourrez."
@@ -154,7 +164,8 @@
       "options": [
         "arriveras",
         "arriverais",
-        "arriver"
+        "arriver",
+        "arrivera"
       ],
       "correct_index": 0,
       "explanation": "After \"quand\" French has the future too."
@@ -164,7 +175,8 @@
       "options": [
         "pleut",
         "pleuvrait",
-        "pleuvra"
+        "pleuvra",
+        "pleuvoir"
       ],
       "correct_index": 0,
       "explanation": "After \"si\" there is never a future."
@@ -174,7 +186,8 @@
       "options": [
         "devras",
         "devra",
-        "devoiras"
+        "devoiras",
+        "devrai"
       ],
       "correct_index": 0,
       "explanation": "Devoir: tu devras."
@@ -184,7 +197,8 @@
       "options": [
         "enverra",
         "envoyerai",
-        "enverrai"
+        "enverrai",
+        "enverras"
       ],
       "correct_index": 2,
       "explanation": "Envoyer: j'enverrai."
@@ -194,7 +208,8 @@
       "options": [
         "fera",
         "ferai",
-        "faisais"
+        "faisais",
+        "feras"
       ],
       "correct_index": 1,
       "explanation": "\"Si\" with the present, then the future: ferai."
@@ -204,7 +219,8 @@
       "options": [
         "parlera",
         "parlerons",
-        "parleront"
+        "parleront",
+        "parleras"
       ],
       "correct_index": 2,
       "explanation": "They take -ont: parleront."
@@ -214,7 +230,8 @@
       "options": [
         "savoiras",
         "sauras",
-        "saura"
+        "saura",
+        "saurez"
       ],
       "correct_index": 1,
       "explanation": "Savoir: tu sauras."
@@ -224,7 +241,8 @@
       "options": [
         "répondreons",
         "répondrons",
-        "répondront"
+        "répondront",
+        "répondrez"
       ],
       "correct_index": 1,
       "explanation": "Verbs in -re lose their e: répondrons."
@@ -234,7 +252,8 @@
       "options": [
         "feras",
         "faira",
-        "fera"
+        "fera",
+        "feront"
       ],
       "correct_index": 2,
       "explanation": "Faire: il fera."
@@ -244,7 +263,8 @@
       "options": [
         "oubliera",
         "oublierai",
-        "oubliai"
+        "oubliai",
+        "oublieras"
       ],
       "correct_index": 1,
       "explanation": "Je takes -ai: oublierai."

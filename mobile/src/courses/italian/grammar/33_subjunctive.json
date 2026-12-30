@@ -73,7 +73,8 @@
       "options": [
         "verrai",
         "venga",
-        "vieni"
+        "vieni",
+        "venire"
       ],
       "correct_index": 1,
       "explanation": "After \"voglio che\" comes the subjunctive: venga."
@@ -83,7 +84,8 @@
       "options": [
         "sta",
         "stava",
-        "stia"
+        "stia",
+        "stare"
       ],
       "correct_index": 2,
       "explanation": "After \"spero che\": stia."
@@ -93,7 +95,8 @@
       "options": [
         "facciate",
         "fareste",
-        "fate"
+        "fate",
+        "fare"
       ],
       "correct_index": 0,
       "explanation": "After \"voglio che\": facciate."
@@ -103,7 +106,8 @@
       "options": [
         "pioveva",
         "piove",
-        "piova"
+        "piova",
+        "piovere"
       ],
       "correct_index": 2,
       "explanation": "After \"spero che\": piova."
@@ -113,7 +117,8 @@
       "options": [
         "resti",
         "resta",
-        "restare"
+        "restare",
+        "resterai"
       ],
       "correct_index": 0,
       "explanation": "Verbs in -are take -i: resti."
@@ -123,7 +128,8 @@
       "options": [
         "supero",
         "superi",
-        "superare"
+        "superare",
+        "superato"
       ],
       "correct_index": 2,
       "explanation": "The same person hopes and passes, so the infinitive: superare."
@@ -133,7 +139,8 @@
       "options": [
         "diventare",
         "che divento",
-        "diventi"
+        "diventi",
+        "diventa"
       ],
       "correct_index": 0,
       "explanation": "The same person wants and becomes, so the infinitive: diventare."
@@ -143,7 +150,8 @@
       "options": [
         "dirò",
         "dico",
-        "dica"
+        "dica",
+        "dire"
       ],
       "correct_index": 2,
       "explanation": "After \"vuole che\": dica."
@@ -153,7 +161,8 @@
       "options": [
         "può",
         "poteva",
-        "possa"
+        "possa",
+        "potere"
       ],
       "correct_index": 2,
       "explanation": "After \"spero che\": possa."
@@ -163,7 +172,8 @@
       "options": [
         "c'è",
         "ci sia",
-        "c'era"
+        "c'era",
+        "esserci"
       ],
       "correct_index": 1,
       "explanation": "After \"speriamo che\": ci sia."
@@ -173,7 +183,8 @@
       "options": [
         "apra",
         "apro",
-        "aprirei"
+        "aprirei",
+        "aprirò"
       ],
       "correct_index": 0,
       "explanation": "Verbs in -ire take -a: apra."
@@ -183,7 +194,8 @@
       "options": [
         "siate",
         "siete",
-        "sarete"
+        "sarete",
+        "essere"
       ],
       "correct_index": 0,
       "explanation": "After \"desidero che\": siate."
@@ -193,7 +205,8 @@
       "options": [
         "avevi",
         "hai",
-        "abbia"
+        "abbia",
+        "avere"
       ],
       "correct_index": 2,
       "explanation": "After \"spero che\": abbia."
@@ -203,7 +216,8 @@
       "options": [
         "partiremo",
         "partiamo",
-        "partivamo"
+        "partivamo",
+        "partire"
       ],
       "correct_index": 1,
       "explanation": "With \"noi\" it looks like the present: partiamo."
@@ -213,7 +227,8 @@
       "options": [
         "dormi",
         "dorma",
-        "dorme"
+        "dorme",
+        "dormire"
       ],
       "correct_index": 1,
       "explanation": "Verbs in -ire take -a: dorma."
@@ -223,7 +238,8 @@
       "options": [
         "finiranno",
         "finiscono",
-        "finiscano"
+        "finiscano",
+        "finire"
       ],
       "correct_index": 2,
       "explanation": "After \"voglio che\": finiscano."
@@ -233,7 +249,8 @@
       "options": [
         "era",
         "è",
-        "sia"
+        "sia",
+        "essere"
       ],
       "correct_index": 2,
       "explanation": "Something finished takes \"sia\" and the participle: sia arrivata."
@@ -243,7 +260,8 @@
       "options": [
         "abbia",
         "hai",
-        "avevi"
+        "avevi",
+        "avere"
       ],
       "correct_index": 0,
       "explanation": "Something finished takes \"abbia\" and the participle: abbia dormito."
@@ -253,7 +271,8 @@
       "options": [
         "vado",
         "vada",
-        "andare"
+        "andare",
+        "andrò"
       ],
       "correct_index": 1,
       "explanation": "After \"vuole che\": vada."
@@ -263,7 +282,8 @@
       "options": [
         "chiami",
         "chiamerà",
-        "chiama"
+        "chiama",
+        "chiamare"
       ],
       "correct_index": 0,
       "explanation": "After \"aspetto che\", verbs in -are take -i: chiami."
@@ -273,7 +293,8 @@
       "options": [
         "sanno",
         "sapranno",
-        "sappiano"
+        "sappiano",
+        "sapere"
       ],
       "correct_index": 2,
       "explanation": "After \"vogliamo che\": sappiano."

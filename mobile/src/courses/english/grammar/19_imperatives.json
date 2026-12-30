@@ -39,7 +39,8 @@
       "options": [
         "Close",
         "Closes",
-        "To close"
+        "To close",
+        "Closing"
       ],
       "correct_index": 0,
       "explanation": "Felszólítás: alapalak, alany nélkül."
@@ -49,7 +50,8 @@
       "options": [
         "Don't",
         "Not",
-        "No"
+        "No",
+        "Doesn't"
       ],
       "correct_index": 0,
       "explanation": "Tagadó felszólítás: 'Don't + alapige'."
@@ -59,7 +61,8 @@
       "options": [
         "Sit",
         "Sits",
-        "Sitting"
+        "Sitting",
+        "Sat"
       ],
       "correct_index": 0,
       "explanation": "Felszólítás alapalakkal."
@@ -69,7 +72,8 @@
       "options": [
         "give",
         "gives",
-        "giving"
+        "giving",
+        "gave"
       ],
       "correct_index": 0,
       "explanation": "A felszólító módban az ige alapalakját használjuk alany nélkül."
@@ -79,7 +83,8 @@
       "options": [
         "Wash",
         "Washes",
-        "Washing"
+        "Washing",
+        "Washed"
       ],
       "correct_index": 0,
       "explanation": "A felszólító mód az ige alapalakjával kezdődik."
@@ -89,7 +94,8 @@
       "options": [
         "talk",
         "talks",
-        "talking"
+        "talking",
+        "talked"
       ],
       "correct_index": 0,
       "explanation": "A tagadó felszólításban 'Don't' után az ige alapalakja következik."
@@ -99,7 +105,8 @@
       "options": [
         "open",
         "opens",
-        "opened"
+        "opened",
+        "opening"
       ],
       "correct_index": 0,
       "explanation": "A felszólító mód alapalakot igényel alany nélkül."
@@ -109,7 +116,8 @@
       "options": [
         "Bring",
         "Brings",
-        "Brought"
+        "Brought",
+        "Bringing"
       ],
       "correct_index": 0,
       "explanation": "A felszólító mód az ige alapalakjával indul."
@@ -119,7 +127,8 @@
       "options": [
         "leave",
         "leaves",
-        "left"
+        "left",
+        "leaving"
       ],
       "correct_index": 0,
       "explanation": "Tagadó felszólítás: Don't + alapalak."
@@ -129,7 +138,8 @@
       "options": [
         "Turn off",
         "Turns off",
-        "Turning off"
+        "Turning off",
+        "Turned off"
       ],
       "correct_index": 0,
       "explanation": "Az imperatívusz alapalakot használ."
@@ -139,7 +149,8 @@
       "options": [
         "help",
         "helps",
-        "helped"
+        "helped",
+        "helping"
       ],
       "correct_index": 0,
       "explanation": "A felszólító módban az alapalak használata kötelező."
@@ -149,7 +160,8 @@
       "options": [
         "forget",
         "forgets",
-        "forgetting"
+        "forgetting",
+        "forgot"
       ],
       "correct_index": 0,
       "explanation": "Don't + alapalak a tagadó felszólítás képzése."
@@ -159,7 +171,8 @@
       "options": [
         "Take",
         "Takes",
-        "Taken"
+        "Taken",
+        "Taking"
       ],
       "correct_index": 0,
       "explanation": "A felszólító mód az ige alapalakjából áll."
@@ -169,7 +182,8 @@
       "options": [
         "Listen",
         "Listens",
-        "Listened"
+        "Listened",
+        "Listening"
       ],
       "correct_index": 0,
       "explanation": "Felszólító mód = alapalak alany nélkül."
@@ -179,7 +193,8 @@
       "options": [
         "forget",
         "forgets",
-        "forgot"
+        "forgot",
+        "forgetting"
       ],
       "correct_index": 0,
       "explanation": "Tagadó felszólítás: Don't + alapalak."
@@ -189,7 +204,8 @@
       "options": [
         "look",
         "looks",
-        "looking"
+        "looking",
+        "looked"
       ],
       "correct_index": 0,
       "explanation": "Az imperatívusz alapalakot igényel."
@@ -199,7 +215,8 @@
       "options": [
         "Write",
         "Writes",
-        "Writing"
+        "Writing",
+        "Wrote"
       ],
       "correct_index": 0,
       "explanation": "Felszólító mód: alapalak alany nélkül."
@@ -209,7 +226,8 @@
       "options": [
         "run",
         "runs",
-        "ran"
+        "ran",
+        "running"
       ],
       "correct_index": 0,
       "explanation": "Tagadó felszólítás: Don't + alapalak."
@@ -219,7 +237,8 @@
       "options": [
         "remove",
         "removes",
-        "removed"
+        "removed",
+        "removing"
       ],
       "correct_index": 0,
       "explanation": "Az imperatívusz az ige alapformáját használja."
@@ -229,7 +248,8 @@
       "options": [
         "Prepare",
         "Prepares",
-        "Preparing"
+        "Preparing",
+        "Prepared"
       ],
       "correct_index": 0,
       "explanation": "Felszólító mód = alapalak alany nélkül."
@@ -239,7 +259,8 @@
       "options": [
         "talk",
         "talks",
-        "talked"
+        "talked",
+        "talking"
       ],
       "correct_index": 0,
       "explanation": "Tagadó felszólítás képzése: Don't + alapalak."
@@ -249,7 +270,8 @@
       "options": [
         "let",
         "lets",
-        "letting"
+        "letting",
+        "to let"
       ],
       "correct_index": 0,
       "explanation": "Az imperatívusz alapalakot igényel."
@@ -259,7 +281,8 @@
       "options": [
         "Handle",
         "Handles",
-        "Handled"
+        "Handled",
+        "Handling"
       ],
       "correct_index": 0,
       "explanation": "Felszólító mód: alapalak alany nélkül."
@@ -269,7 +292,8 @@
       "options": [
         "lose",
         "loses",
-        "losing"
+        "losing",
+        "lost"
       ],
       "correct_index": 0,
       "explanation": "Tagadó felszólítás: Don't + alapalak."
@@ -279,7 +303,8 @@
       "options": [
         "read",
         "reads",
-        "reading"
+        "reading",
+        "to read"
       ],
       "correct_index": 0,
       "explanation": "Az imperatívusz az ige alapformájával indul."
@@ -289,7 +314,8 @@
       "options": [
         "Set",
         "Sets",
-        "Setting"
+        "Setting",
+        "To set"
       ],
       "correct_index": 0,
       "explanation": "Felszólító mód = alapalak alany nélkül."
@@ -299,7 +325,8 @@
       "options": [
         "leave",
         "leaves",
-        "left"
+        "left",
+        "leaving"
       ],
       "correct_index": 0,
       "explanation": "Tagadó felszólítás: Don't + alapalak."
@@ -309,7 +336,8 @@
       "options": [
         "take",
         "takes",
-        "taking"
+        "taking",
+        "took"
       ],
       "correct_index": 0,
       "explanation": "Az imperatívusz alapalakot igényel."
@@ -319,7 +347,8 @@
       "options": [
         "Turn",
         "Turns",
-        "Turned"
+        "Turned",
+        "Turning"
       ],
       "correct_index": 0,
       "explanation": "Felszólító mód: alapalak alany nélkül."
@@ -329,7 +358,8 @@
       "options": [
         "touch",
         "touches",
-        "touched"
+        "touched",
+        "touching"
       ],
       "correct_index": 0,
       "explanation": "Tagadó felszólítás: Don't + alapalak."
@@ -339,7 +369,8 @@
       "options": [
         "turn",
         "turns",
-        "turning"
+        "turning",
+        "turned"
       ],
       "correct_index": 0,
       "explanation": "Az imperatívusz az ige alapformájával kezdődik."
@@ -349,7 +380,8 @@
       "options": [
         "Bring",
         "Brings",
-        "Bringing"
+        "Bringing",
+        "Brought"
       ],
       "correct_index": 0,
       "explanation": "Felszólító mód = alapalak alany nélkül."
@@ -359,7 +391,8 @@
       "options": [
         "run",
         "runs",
-        "running"
+        "running",
+        "ran"
       ],
       "correct_index": 0,
       "explanation": "Tagadó felszólítás: Don't + alapalak."
@@ -369,7 +402,8 @@
       "options": [
         "wash",
         "washes",
-        "washed"
+        "washed",
+        "washing"
       ],
       "correct_index": 0,
       "explanation": "Az imperatívusz alapalakot igényel."
@@ -379,7 +413,8 @@
       "options": [
         "Does",
         "Do",
-        "Doing"
+        "Doing",
+        "Did"
       ],
       "correct_index": 1,
       "explanation": "Felszólításban az ige alapalakja áll: 'Do me a favour'."
@@ -389,7 +424,8 @@
       "options": [
         "add",
         "adds",
-        "adding"
+        "adding",
+        "added"
       ],
       "correct_index": 0,
       "explanation": "Tagadó felszólítás: Don't + alapalak."
@@ -399,7 +435,8 @@
       "options": [
         "let",
         "lets",
-        "letting"
+        "letting",
+        "to let"
       ],
       "correct_index": 0,
       "explanation": "Az imperatívusz az ige alapformájával indul."
@@ -409,7 +446,8 @@
       "options": [
         "Puts",
         "Put",
-        "Putting"
+        "Putting",
+        "To put"
       ],
       "correct_index": 1,
       "explanation": "Felszólító mód = alapalak alany nélkül."
@@ -419,7 +457,8 @@
       "options": [
         "step",
         "steps",
-        "stepped"
+        "stepped",
+        "stepping"
       ],
       "correct_index": 0,
       "explanation": "Tagadó felszólítás: Don't + alapalak."
@@ -429,7 +468,8 @@
       "options": [
         "send",
         "sends",
-        "sending"
+        "sending",
+        "sent"
       ],
       "correct_index": 0,
       "explanation": "Az imperatívusz alapalakot igényel."
@@ -439,7 +479,8 @@
       "options": [
         "Meets",
         "Meet",
-        "Meeting"
+        "Meeting",
+        "Met"
       ],
       "correct_index": 1,
       "explanation": "Felszólító mód: alapalak alany nélkül."
@@ -449,7 +490,8 @@
       "options": [
         "have",
         "has",
-        "having"
+        "having",
+        "had"
       ],
       "correct_index": 0,
       "explanation": "Tagadó felszólítás: Don't + alapalak."
@@ -459,7 +501,8 @@
       "options": [
         "water",
         "waters",
-        "watered"
+        "watered",
+        "watering"
       ],
       "correct_index": 0,
       "explanation": "Az imperatívusz az ige alapformájával kezdődik."
@@ -469,7 +512,8 @@
       "options": [
         "Take",
         "Takes",
-        "Took"
+        "Took",
+        "Taking"
       ],
       "correct_index": 0,
       "explanation": "Felszólító mód = alapalak alany nélkül."
@@ -479,7 +523,8 @@
       "options": [
         "leave",
         "leaves",
-        "leaving"
+        "leaving",
+        "left"
       ],
       "correct_index": 0,
       "explanation": "Tagadó felszólítás: Don't + alapalak."
@@ -489,7 +534,8 @@
       "options": [
         "contact",
         "contacts",
-        "contacting"
+        "contacting",
+        "contacted"
       ],
       "correct_index": 0,
       "explanation": "Az imperatívusz alapalakot igényel."
@@ -499,7 +545,8 @@
       "options": [
         "Finishes",
         "Finish",
-        "Finished"
+        "Finished",
+        "Finishing"
       ],
       "correct_index": 1,
       "explanation": "Felszólító mód: alapalak alany nélkül."
@@ -509,7 +556,8 @@
       "options": [
         "block",
         "blocks",
-        "blocking"
+        "blocking",
+        "blocked"
       ],
       "correct_index": 0,
       "explanation": "Tagadó felszólítás: Don't + alapalak."
@@ -519,7 +567,8 @@
       "options": [
         "Check",
         "Checks",
-        "Checking"
+        "Checking",
+        "Checked"
       ],
       "correct_index": 0,
       "explanation": "A felszólító mód az alapalakkal kezdődik, alany nélkül."
@@ -529,7 +578,8 @@
       "options": [
         "speaking",
         "speak",
-        "speaks"
+        "speaks",
+        "spoke"
       ],
       "correct_index": 1,
       "explanation": "A tagadó felszólítás 'Don't + alapige' szerkezettel képződik."

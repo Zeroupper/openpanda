@@ -47,7 +47,8 @@
       "options": [
         "in",
         "on",
-        "at"
+        "at",
+        "to"
       ],
       "correct_index": 1,
       "explanation": "Felületen lévő tárgy 'on' elöljáróval."
@@ -57,7 +58,8 @@
       "options": [
         "on",
         "at",
-        "to"
+        "to",
+        "of"
       ],
       "correct_index": 1,
       "explanation": "Konkrét ponthoz érkezéskor 'at'."
@@ -67,7 +69,8 @@
       "options": [
         "on",
         "at",
-        "in"
+        "in",
+        "to"
       ],
       "correct_index": 2,
       "explanation": "Év előtt 'in' elöljáró."
@@ -77,7 +80,8 @@
       "options": [
         "at",
         "on",
-        "in"
+        "in",
+        "to"
       ],
       "correct_index": 1,
       "explanation": "Felület 'on' elöljáróval."
@@ -87,7 +91,8 @@
       "options": [
         "in",
         "at",
-        "on"
+        "on",
+        "of"
       ],
       "correct_index": 1,
       "explanation": "Pontos időpont 'at' elöljáróval."
@@ -97,7 +102,8 @@
       "options": [
         "on",
         "at",
-        "in"
+        "in",
+        "to"
       ],
       "correct_index": 2,
       "explanation": "Zárt tér 'in' elöljáróval."
@@ -105,9 +111,10 @@
     {
       "prompt": "The cat is sleeping ___ my lap.",
       "options": [
-        "in",
+        "to",
         "on",
-        "at"
+        "at",
+        "of"
       ],
       "correct_index": 1,
       "explanation": "Felület 'on' elöljáróval."
@@ -117,7 +124,8 @@
       "options": [
         "on",
         "in",
-        "at"
+        "at",
+        "to"
       ],
       "correct_index": 2,
       "explanation": "Pontos időpont 'at' elöljáróval."
@@ -127,7 +135,8 @@
       "options": [
         "on",
         "at",
-        "in"
+        "in",
+        "to"
       ],
       "correct_index": 2,
       "explanation": "Város nevei előtt 'in'."
@@ -137,7 +146,8 @@
       "options": [
         "to",
         "on",
-        "in"
+        "in",
+        "of"
       ],
       "correct_index": 2,
       "explanation": "Szoba sarkában (zárt tér belseje) 'in the corner'."
@@ -147,7 +157,8 @@
       "options": [
         "at",
         "on",
-        "in"
+        "in",
+        "to"
       ],
       "correct_index": 2,
       "explanation": "Hónap előtt 'in' elöljáró."
@@ -157,7 +168,8 @@
       "options": [
         "at",
         "in",
-        "on"
+        "on",
+        "of"
       ],
       "correct_index": 2,
       "explanation": "Nap és napszak kombináció 'on'."
@@ -167,7 +179,8 @@
       "options": [
         "on",
         "in",
-        "at"
+        "at",
+        "to"
       ],
       "correct_index": 0,
       "explanation": "Felületen lévő tárgy 'on'."
@@ -177,7 +190,8 @@
       "options": [
         "on",
         "in",
-        "to"
+        "to",
+        "of"
       ],
       "correct_index": 1,
       "explanation": "Zárt tér 'in' elöljáróval."
@@ -187,7 +201,8 @@
       "options": [
         "at",
         "on",
-        "in"
+        "in",
+        "to"
       ],
       "correct_index": 2,
       "explanation": "Évszak előtt 'in' elöljáró."
@@ -197,7 +212,8 @@
       "options": [
         "in",
         "on",
-        "at"
+        "at",
+        "of"
       ],
       "correct_index": 2,
       "explanation": "Óra előtt 'at' elöljáró."
@@ -207,7 +223,8 @@
       "options": [
         "in",
         "on",
-        "at"
+        "at",
+        "to"
       ],
       "correct_index": 1,
       "explanation": "Nap előtt 'on' elöljáró."
@@ -217,7 +234,8 @@
       "options": [
         "on",
         "to",
-        "in"
+        "in",
+        "of"
       ],
       "correct_index": 2,
       "explanation": "Zárt vagy nagy tér 'in' elöljáróval."
@@ -227,7 +245,8 @@
       "options": [
         "in",
         "on",
-        "at"
+        "at",
+        "to"
       ],
       "correct_index": 2,
       "explanation": "Konkrét pont 'at' elöljáróval."
@@ -237,7 +256,8 @@
       "options": [
         "on",
         "at",
-        "in"
+        "in",
+        "of"
       ],
       "correct_index": 2,
       "explanation": "Napszak előtt 'in' elöljáró."
@@ -247,7 +267,8 @@
       "options": [
         "on",
         "to",
-        "in"
+        "in",
+        "of"
       ],
       "correct_index": 2,
       "explanation": "Épület belseje 'in' elöljáróval."
@@ -257,7 +278,8 @@
       "options": [
         "at",
         "in",
-        "on"
+        "on",
+        "to"
       ],
       "correct_index": 2,
       "explanation": "Emelet 'on' elöljáróval."
@@ -267,7 +289,8 @@
       "options": [
         "in",
         "on",
-        "at"
+        "at",
+        "of"
       ],
       "correct_index": 1,
       "explanation": "Nap előtt 'on' elöljáró."
@@ -277,7 +300,8 @@
       "options": [
         "on",
         "in",
-        "at"
+        "at",
+        "to"
       ],
       "correct_index": 2,
       "explanation": "Állandó kifejezés: 'at night' (de: 'in the morning / evening')."
@@ -287,7 +311,8 @@
       "options": [
         "on",
         "in",
-        "at"
+        "at",
+        "to"
       ],
       "correct_index": 2,
       "explanation": "Konkrét pont 'at' elöljáróval."
@@ -297,7 +322,8 @@
       "options": [
         "at",
         "in",
-        "on"
+        "on",
+        "of"
       ],
       "correct_index": 2,
       "explanation": "Falfelület 'on' elöljáróval."
@@ -307,7 +333,8 @@
       "options": [
         "at",
         "on",
-        "in"
+        "in",
+        "to"
       ],
       "correct_index": 2,
       "explanation": "Évszak előtt 'in' elöljáró."
@@ -317,7 +344,8 @@
       "options": [
         "on",
         "in",
-        "at"
+        "at",
+        "to"
       ],
       "correct_index": 2,
       "explanation": "Pontos időpont 'at' elöljáróval."
@@ -327,7 +355,8 @@
       "options": [
         "on",
         "in",
-        "to"
+        "to",
+        "of"
       ],
       "correct_index": 1,
       "explanation": "Város része 'in' elöljáróval."
@@ -337,7 +366,8 @@
       "options": [
         "at",
         "in",
-        "on"
+        "on",
+        "to"
       ],
       "correct_index": 2,
       "explanation": "Nap és napszak kombináció 'on'."
@@ -347,7 +377,8 @@
       "options": [
         "in",
         "at",
-        "to"
+        "to",
+        "of"
       ],
       "correct_index": 0,
       "explanation": "Fa belseje 'in' elöljáróval."
@@ -357,7 +388,8 @@
       "options": [
         "in",
         "on",
-        "at"
+        "at",
+        "to"
       ],
       "correct_index": 2,
       "explanation": "Pontos időpont 'at' elöljáróval."
@@ -367,7 +399,8 @@
       "options": [
         "in",
         "on",
-        "at"
+        "at",
+        "to"
       ],
       "correct_index": 1,
       "explanation": "Felület 'on' elöljáróval."
@@ -377,7 +410,8 @@
       "options": [
         "on",
         "at",
-        "in"
+        "in",
+        "of"
       ],
       "correct_index": 2,
       "explanation": "Év előtt 'in' elöljáró."
@@ -387,7 +421,8 @@
       "options": [
         "on",
         "in",
-        "to"
+        "to",
+        "of"
       ],
       "correct_index": 1,
       "explanation": "Épület belseje 'in' elöljáróval."
@@ -397,7 +432,8 @@
       "options": [
         "in",
         "on",
-        "at"
+        "at",
+        "to"
       ],
       "correct_index": 0,
       "explanation": "Edény belsejében lévő tárgy 'in'."
@@ -407,7 +443,8 @@
       "options": [
         "on",
         "in",
-        "at"
+        "at",
+        "to"
       ],
       "correct_index": 2,
       "explanation": "Óra előtt 'at' elöljáró."
@@ -417,7 +454,8 @@
       "options": [
         "at",
         "in",
-        "on"
+        "on",
+        "to"
       ],
       "correct_index": 2,
       "explanation": "Asztal felülete 'on' elöljáróval."
@@ -427,7 +465,8 @@
       "options": [
         "on",
         "at",
-        "in"
+        "in",
+        "of"
       ],
       "correct_index": 2,
       "explanation": "Hónap előtt 'in' elöljáró."
@@ -437,7 +476,8 @@
       "options": [
         "between",
         "on",
-        "at"
+        "at",
+        "to"
       ],
       "correct_index": 2,
       "explanation": "Konkrét pont 'at' elöljáróval."
@@ -447,7 +487,8 @@
       "options": [
         "at",
         "in",
-        "on"
+        "on",
+        "of"
       ],
       "correct_index": 2,
       "explanation": "Nap és napszak kombináció 'on'."
@@ -457,7 +498,8 @@
       "options": [
         "on",
         "at",
-        "in"
+        "in",
+        "to"
       ],
       "correct_index": 2,
       "explanation": "Fiók belseje 'in' elöljáróval."
@@ -467,7 +509,8 @@
       "options": [
         "at",
         "in",
-        "on"
+        "on",
+        "of"
       ],
       "correct_index": 0,
       "explanation": "Pontos óra előtt 'at'."
@@ -477,7 +520,8 @@
       "options": [
         "at",
         "on",
-        "in"
+        "in",
+        "to"
       ],
       "correct_index": 2,
       "explanation": "Évszak előtt 'in' elöljáró."
@@ -487,7 +531,8 @@
       "options": [
         "in",
         "on",
-        "at"
+        "at",
+        "to"
       ],
       "correct_index": 2,
       "explanation": "Eseménynél 'at' áll: 'at the conference', 'at the party'."
@@ -497,7 +542,8 @@
       "options": [
         "on",
         "in",
-        "at"
+        "at",
+        "to"
       ],
       "correct_index": 0,
       "explanation": "Felületen van, ezért 'on'."
@@ -507,7 +553,8 @@
       "options": [
         "at",
         "on",
-        "in"
+        "in",
+        "of"
       ],
       "correct_index": 1,
       "explanation": "Napok és napszakkal bővített napok előtt 'on' áll."
@@ -517,7 +564,8 @@
       "options": [
         "on",
         "to",
-        "in"
+        "in",
+        "of"
       ],
       "correct_index": 2,
       "explanation": "Zárt térben vannak, ezért 'in'."
@@ -527,7 +575,8 @@
       "options": [
         "on / in",
         "in / on",
-        "at / in"
+        "at / in",
+        "on / to"
       ],
       "correct_index": 0,
       "explanation": "Az 'on' a felületre utal (asztal), az 'in' pedig a zárt térre (szoba)."
@@ -537,7 +586,8 @@
       "options": [
         "at / on",
         "in / at",
-        "on / at"
+        "on / at",
+        "at / in"
       ],
       "correct_index": 0,
       "explanation": "Az 'at' a pontos időpontra (3 p.m.), az 'on' pedig a napra (Friday) utal."

@@ -73,7 +73,8 @@
       "options": [
         "Viene",
         "Ven",
-        "Vienes"
+        "Vienes",
+        "Vengo"
       ],
       "correct_index": 1,
       "explanation": "\"Venir\" is short for a friend: ven."
@@ -83,7 +84,8 @@
       "options": [
         "Abres",
         "Abre",
-        "Abras"
+        "Abras",
+        "Abrir"
       ],
       "correct_index": 1,
       "explanation": "To a friend, take the form of he and she: abre."
@@ -93,7 +95,8 @@
       "options": [
         "habla",
         "hables",
-        "hablas"
+        "hablas",
+        "hablar"
       ],
       "correct_index": 1,
       "explanation": "After \"no\", -ar verbs take -es."
@@ -103,7 +106,8 @@
       "options": [
         "comes",
         "comas",
-        "come"
+        "come",
+        "comer"
       ],
       "correct_index": 1,
       "explanation": "After \"no\", -er verbs take -as."
@@ -113,7 +117,8 @@
       "options": [
         "Hace",
         "Haz",
-        "Haces"
+        "Haces",
+        "Hacer"
       ],
       "correct_index": 1,
       "explanation": "\"Hacer\" is short for a friend: haz."
@@ -123,7 +128,8 @@
       "options": [
         "Di",
         "Dé",
-        "Dice"
+        "Dice",
+        "Decir"
       ],
       "correct_index": 0,
       "explanation": "\"Decir\" is short for a friend: di."
@@ -133,7 +139,8 @@
       "options": [
         "Espere",
         "Esperes",
-        "Espera"
+        "Espera",
+        "Esperar"
       ],
       "correct_index": 0,
       "explanation": "To \"usted\" the vowel changes: espere."
@@ -143,7 +150,8 @@
       "options": [
         "Llamarme",
         "Llámame",
-        "Me llama"
+        "Me llama",
+        "Llamas me"
       ],
       "correct_index": 1,
       "explanation": "The pronoun hangs on to the end, and the accent keeps the stress."
@@ -153,7 +161,8 @@
       "options": [
         "llamesme",
         "llámame",
-        "me llames"
+        "me llames",
+        "me llamas"
       ],
       "correct_index": 2,
       "explanation": "After \"no\" the pronoun stands in front."
@@ -163,7 +172,8 @@
       "options": [
         "Tiene",
         "Ten",
-        "Tienes"
+        "Tienes",
+        "Tener"
       ],
       "correct_index": 1,
       "explanation": "\"Tener\" is short for a friend: ten."
@@ -173,7 +183,8 @@
       "options": [
         "lávate",
         "lávese",
-        "lávense"
+        "lávense",
+        "lavar"
       ],
       "correct_index": 2,
       "explanation": "To several people: laven, with \"se\" at the end."
@@ -183,7 +194,8 @@
       "options": [
         "vas",
         "ve",
-        "vayas"
+        "vayas",
+        "ir"
       ],
       "correct_index": 2,
       "explanation": "\"Ir\" is irregular after \"no\": no vayas."
@@ -193,7 +205,8 @@
       "options": [
         "Sal",
         "Sale",
-        "Salgas"
+        "Salgas",
+        "Salir"
       ],
       "correct_index": 0,
       "explanation": "\"Salir\" is short: sal."
@@ -203,7 +216,8 @@
       "options": [
         "pasen",
         "pasa",
-        "pasan"
+        "pasan",
+        "pasar"
       ],
       "correct_index": 0,
       "explanation": "To several people the vowel changes: pasen."
@@ -213,7 +227,8 @@
       "options": [
         "Cerrar",
         "Cierras",
-        "Cierra"
+        "Cierra",
+        "Cierro"
       ],
       "correct_index": 2,
       "explanation": "The simple command is the form of \"ella\"."
@@ -223,7 +238,8 @@
       "options": [
         "corre",
         "corres",
-        "corras"
+        "corras",
+        "correr"
       ],
       "correct_index": 2,
       "explanation": "With \"no\" the vowel switches: -as."
@@ -233,7 +249,8 @@
       "options": [
         "Pones",
         "Pone",
-        "Pon"
+        "Pon",
+        "Poner"
       ],
       "correct_index": 2,
       "explanation": "Poner has the short form \"pon\"."
@@ -243,7 +260,8 @@
       "options": [
         "escribas",
         "escribe",
-        "escriba"
+        "escriba",
+        "escribir"
       ],
       "correct_index": 2,
       "explanation": "Polite, to one person: the vowel switches to -a."
@@ -252,8 +270,9 @@
       "prompt": "¡___ bueno, hijo! (be)",
       "options": [
         "Está",
-        "Eres",
-        "Sé"
+        "Son",
+        "Sé",
+        "Ser"
       ],
       "correct_index": 2,
       "explanation": "Ser has the short form \"sé\"."
@@ -263,7 +282,8 @@
       "options": [
         "haz",
         "haces",
-        "hagas"
+        "hagas",
+        "hacer"
       ],
       "correct_index": 2,
       "explanation": "With \"no\" you take the form of \"yo hago\": \"hagas\"."

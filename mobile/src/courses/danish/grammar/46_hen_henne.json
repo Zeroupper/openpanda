@@ -53,7 +53,8 @@
       "options": [
         "henne",
         "hen",
-        "her"
+        "her",
+        "herhen"
       ],
       "correct_index": 1,
       "explanation": "You are going somewhere: the short form."
@@ -63,7 +64,8 @@
       "options": [
         "henne",
         "herhen",
-        "hen"
+        "hen",
+        "derhen"
       ],
       "correct_index": 0,
       "explanation": "You are there already: the form with -e."
@@ -73,7 +75,8 @@
       "options": [
         "hen",
         "derhenne",
-        "henne"
+        "henne",
+        "herhenne"
       ],
       "correct_index": 0,
       "explanation": "Movement takes the short form."
@@ -83,7 +86,8 @@
       "options": [
         "hen",
         "henne",
-        "derhen"
+        "derhen",
+        "herhen"
       ],
       "correct_index": 1,
       "explanation": "He is there already: the form with -e."
@@ -93,7 +97,8 @@
       "options": [
         "omme",
         "ovre",
-        "over"
+        "over",
+        "derovre"
       ],
       "correct_index": 2,
       "explanation": "Movement takes the short form."
@@ -103,7 +108,8 @@
       "options": [
         "over",
         "ovre",
-        "hen"
+        "hen",
+        "om"
       ],
       "correct_index": 1,
       "explanation": "She is there already: over becomes \"ovre\"."
@@ -113,7 +119,8 @@
       "options": [
         "deroppe",
         "oppe",
-        "op"
+        "op",
+        "heroppe"
       ],
       "correct_index": 2,
       "explanation": "Movement takes the short form."
@@ -123,7 +130,8 @@
       "options": [
         "oppe",
         "derop",
-        "op"
+        "op",
+        "opad"
       ],
       "correct_index": 0,
       "explanation": "You are there: the form with -e."
@@ -133,7 +141,8 @@
       "options": [
         "derhenne",
         "derhen",
-        "henne"
+        "henne",
+        "herhenne"
       ],
       "correct_index": 1,
       "explanation": "Movement takes the short form."
@@ -143,7 +152,8 @@
       "options": [
         "hen",
         "derhen",
-        "derhenne"
+        "derhenne",
+        "herhen"
       ],
       "correct_index": 2,
       "explanation": "It is standing there: the form with -e."
@@ -153,7 +163,8 @@
       "options": [
         "fremme",
         "fremad",
-        "frem"
+        "frem",
+        "fremover"
       ],
       "correct_index": 0,
       "explanation": "To have arrived is \"være fremme\"."
@@ -163,7 +174,8 @@
       "options": [
         "omme",
         "hen",
-        "om"
+        "om",
+        "omkring"
       ],
       "correct_index": 0,
       "explanation": "They are there: om becomes \"omme\"."
@@ -173,7 +185,8 @@
       "options": [
         "omme",
         "om",
-        "henne"
+        "henne",
+        "inde"
       ],
       "correct_index": 1,
       "explanation": "Movement takes the short form."
@@ -183,7 +196,8 @@
       "options": [
         "nede",
         "ned",
-        "dernede"
+        "dernede",
+        "nedenunder"
       ],
       "correct_index": 1,
       "explanation": "Movement takes the short form."
@@ -193,7 +207,8 @@
       "options": [
         "nede",
         "derned",
-        "ned"
+        "ned",
+        "nedad"
       ],
       "correct_index": 0,
       "explanation": "It is there: the form with -e."
@@ -203,7 +218,8 @@
       "options": [
         "herhen",
         "henne",
-        "herhenne"
+        "herhenne",
+        "hen"
       ],
       "correct_index": 0,
       "explanation": "Movement towards me: the short form."
@@ -213,7 +229,8 @@
       "options": [
         "ud",
         "ude",
-        "derud"
+        "derud",
+        "udad"
       ],
       "correct_index": 1,
       "explanation": "Being there takes the form with -e."
@@ -223,7 +240,8 @@
       "options": [
         "ud",
         "derude",
-        "ude"
+        "ude",
+        "udefra"
       ],
       "correct_index": 0,
       "explanation": "Going somewhere takes the short form."
@@ -233,7 +251,8 @@
       "options": [
         "fremme",
         "væk",
-        "borte"
+        "borte",
+        "henne"
       ],
       "correct_index": 1,
       "explanation": "Throwing is movement. \"Borte\" is that it is gone already."
@@ -243,7 +262,8 @@
       "options": [
         "bort",
         "borte",
-        "hen"
+        "hen",
+        "derhen"
       ],
       "correct_index": 1,
       "explanation": "They are gone already: the form with -e."
@@ -253,7 +273,8 @@
       "options": [
         "inde",
         "ind",
-        "herinde"
+        "herinde",
+        "indefra"
       ],
       "correct_index": 1,
       "explanation": "Movement takes the short form."

@@ -41,7 +41,8 @@
       "options": [
         "left",
         "will leave",
-        "leaving"
+        "leaving",
+        "leaves"
       ],
       "correct_index": 0,
       "explanation": "'it's time' + alany + múlt idő."
@@ -51,7 +52,8 @@
       "options": [
         "will know",
         "knew",
-        "had know"
+        "had know",
+        "knowing"
       ],
       "correct_index": 1,
       "explanation": "Nem igaz: 'as if' + múlt idő."
@@ -61,7 +63,8 @@
       "options": [
         "getting",
         "got",
-        "will get"
+        "will get",
+        "gets"
       ],
       "correct_index": 1,
       "explanation": "'it's high time' + alany + múlt idő."
@@ -71,7 +74,8 @@
       "options": [
         "to go",
         "went",
-        "going"
+        "going",
+        "gone"
       ],
       "correct_index": 0,
       "explanation": "Alany nélkül 'to' + alapalak."
@@ -81,7 +85,8 @@
       "options": [
         "had seen",
         "has saw",
-        "has seeing"
+        "has seeing",
+        "seeing"
       ],
       "correct_index": 0,
       "explanation": "Korábbi, nem valós esemény: 'had' + harmadik alak."
@@ -91,7 +96,8 @@
       "options": [
         "will",
         "can to",
-        "could"
+        "could",
+        "could to"
       ],
       "correct_index": 2,
       "explanation": "Képzelt helyzet: múlt alak, 'could'."
@@ -101,7 +107,8 @@
       "options": [
         "finding out",
         "will find out",
-        "found out"
+        "found out",
+        "to find out"
       ],
       "correct_index": 2,
       "explanation": "Képzelt helyzet, 'would' mellett: múlt idő."
@@ -111,7 +118,8 @@
       "options": [
         "don't",
         "didn't",
-        "won't"
+        "won't",
+        "not"
       ],
       "correct_index": 1,
       "explanation": "'would sooner' + alany + múlt idő."
@@ -121,7 +129,8 @@
       "options": [
         "would be",
         "were",
-        "will be"
+        "will be",
+        "been"
       ],
       "correct_index": 1,
       "explanation": "Nem igaz: 'as though' + 'were'."
@@ -131,7 +140,8 @@
       "options": [
         "will lose",
         "lost",
-        "had lose"
+        "had lose",
+        "losing"
       ],
       "correct_index": 1,
       "explanation": "Képzelt helyzet, 'would' mellett: múlt idő."
@@ -141,7 +151,8 @@
       "options": [
         "were",
         "will be",
-        "being"
+        "being",
+        "been"
       ],
       "correct_index": 0,
       "explanation": "'it's about time' + alany + múlt idő."
@@ -151,7 +162,8 @@
       "options": [
         "would happen",
         "had happened",
-        "has happen"
+        "has happen",
+        "happen"
       ],
       "correct_index": 1,
       "explanation": "Korábbi eseményről: 'had' + harmadik alak."
@@ -161,7 +173,8 @@
       "options": [
         "doing",
         "did",
-        "will do"
+        "will do",
+        "done"
       ],
       "correct_index": 1,
       "explanation": "'it's time' + alany + múlt idő."
@@ -171,7 +184,8 @@
       "options": [
         "had told",
         "would tell",
-        "told"
+        "told",
+        "telling"
       ],
       "correct_index": 0,
       "explanation": "Múltbeli dologról: 'would rather' + 'had' + harmadik alak."
@@ -181,7 +195,8 @@
       "options": [
         "were",
         "being",
-        "will be"
+        "will be",
+        "been"
       ],
       "correct_index": 0,
       "explanation": "Nem igaz: 'as if' + 'were'."
@@ -191,7 +206,8 @@
       "options": [
         "It's time you went to bed",
         "It's time you will go to bed",
-        "It's time you going to bed"
+        "It's time you going to bed",
+        "It's time you to go to bed"
       ],
       "correct_index": 0,
       "explanation": "'it's time' + alany + múlt idő."
@@ -201,7 +217,8 @@
       "options": [
         "It's as if I were dreaming",
         "It's as if I will be dreaming",
-        "It's as if I would dream"
+        "It's as if I would dream",
+        "It's as if I be dreaming"
       ],
       "correct_index": 0,
       "explanation": "Képzelt mostani helyzet: 'as if' + 'were' + -ing."
@@ -211,7 +228,8 @@
       "options": [
         "were",
         "being",
-        "will be"
+        "will be",
+        "been"
       ],
       "correct_index": 0,
       "explanation": "Képzelt helyzet: 'were'."
@@ -221,7 +239,8 @@
       "options": [
         "were",
         "will be",
-        "would be"
+        "would be",
+        "being"
       ],
       "correct_index": 0,
       "explanation": "Képzelt helyzet: 'if' + 'were'."
@@ -231,7 +250,8 @@
       "options": [
         "for us facing",
         "us to face",
-        "for us to face"
+        "for us to face",
+        "for us face"
       ],
       "correct_index": 2,
       "explanation": "'it's time for' + személy + 'to'."

@@ -115,7 +115,8 @@
       "options": [
         "fato",
         "faciuto",
-        "fatto"
+        "fatto",
+        "facuto"
       ],
       "correct_index": 2,
       "explanation": "Fare: fatto."
@@ -125,7 +126,8 @@
       "options": [
         "dito",
         "dicuto",
-        "detto"
+        "detto",
+        "diciuto"
       ],
       "correct_index": 2,
       "explanation": "Dire: detto."
@@ -135,7 +137,8 @@
       "options": [
         "vesto",
         "visto",
-        "visso"
+        "visso",
+        "vedito"
       ],
       "correct_index": 1,
       "explanation": "Vedere: visto. \"Veduto\" also exists, but is less common."
@@ -145,7 +148,8 @@
       "options": [
         "scrito",
         "scrivuto",
-        "scritto"
+        "scritto",
+        "scrivito"
       ],
       "correct_index": 2,
       "explanation": "Scrivere: scritto."
@@ -155,7 +159,8 @@
       "options": [
         "leggiuto",
         "leto",
-        "letto"
+        "letto",
+        "leggito"
       ],
       "correct_index": 2,
       "explanation": "Leggere: letto."
@@ -165,7 +170,8 @@
       "options": [
         "prenduto",
         "presto",
-        "preso"
+        "preso",
+        "prendito"
       ],
       "correct_index": 2,
       "explanation": "Prendere: preso."
@@ -175,7 +181,8 @@
       "options": [
         "chiusto",
         "chiuduto",
-        "chiuso"
+        "chiuso",
+        "chiudito"
       ],
       "correct_index": 2,
       "explanation": "Chiudere: chiuso."
@@ -185,7 +192,8 @@
       "options": [
         "aperto",
         "apruto",
-        "aprito"
+        "aprito",
+        "aperito"
       ],
       "correct_index": 0,
       "explanation": "Aprire: aperto."
@@ -195,7 +203,8 @@
       "options": [
         "misso",
         "messo",
-        "mettuto"
+        "mettuto",
+        "mettito"
       ],
       "correct_index": 1,
       "explanation": "Mettere: messo."
@@ -205,7 +214,8 @@
       "options": [
         "perto",
         "perso",
-        "perdito"
+        "perdito",
+        "persato"
       ],
       "correct_index": 1,
       "explanation": "Perdere: perso. \"Perduto\" also exists."
@@ -215,7 +225,8 @@
       "options": [
         "bevito",
         "beruto",
-        "bevuto"
+        "bevuto",
+        "bevato"
       ],
       "correct_index": 2,
       "explanation": "Bere: bevuto."
@@ -225,7 +236,8 @@
       "options": [
         "vento",
         "venito",
-        "venuto"
+        "venuto",
+        "vinuto"
       ],
       "correct_index": 2,
       "explanation": "Venire: venuto."
@@ -235,7 +247,8 @@
       "options": [
         "rimaso",
         "rimanuto",
-        "rimasto"
+        "rimasto",
+        "rimanito"
       ],
       "correct_index": 2,
       "explanation": "Rimanere: rimasto."
@@ -245,7 +258,8 @@
       "options": [
         "chieduto",
         "chieso",
-        "chiesto"
+        "chiesto",
+        "chiedito"
       ],
       "correct_index": 2,
       "explanation": "Chiedere: chiesto."
@@ -255,7 +269,8 @@
       "options": [
         "risponduto",
         "risposto",
-        "risposo"
+        "risposo",
+        "rispondito"
       ],
       "correct_index": 1,
       "explanation": "Rispondere: risposto."
@@ -265,7 +280,8 @@
       "options": [
         "spenduto",
         "speso",
-        "spesto"
+        "spesto",
+        "spendito"
       ],
       "correct_index": 1,
       "explanation": "Spendere: speso."
@@ -275,7 +291,8 @@
       "options": [
         "rompito",
         "rotto",
-        "romputo"
+        "romputo",
+        "rompato"
       ],
       "correct_index": 1,
       "explanation": "Rompere: rotto."
@@ -285,7 +302,8 @@
       "options": [
         "deciso",
         "decisto",
-        "deciduto"
+        "deciduto",
+        "decidito"
       ],
       "correct_index": 0,
       "explanation": "Decidere: deciso."
@@ -295,7 +313,8 @@
       "options": [
         "scegliuto",
         "sceglito",
-        "scelto"
+        "scelto",
+        "scegliato"
       ],
       "correct_index": 2,
       "explanation": "Scegliere: scelto."
@@ -305,7 +324,8 @@
       "options": [
         "offrito",
         "offerto",
-        "offruto"
+        "offruto",
+        "offerito"
       ],
       "correct_index": 1,
       "explanation": "Offrire: offerto."
@@ -315,7 +335,8 @@
       "options": [
         "vinto",
         "vincuto",
-        "vinciuto"
+        "vinciuto",
+        "vincito"
       ],
       "correct_index": 0,
       "explanation": "Vincere: vinto."

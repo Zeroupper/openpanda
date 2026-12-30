@@ -53,7 +53,8 @@
       "options": [
         "es",
         "son",
-        "está"
+        "está",
+        "están"
       ],
       "correct_index": 2,
       "explanation": "A place takes \"estar\": está."
@@ -63,7 +64,8 @@
       "options": [
         "soy",
         "está",
-        "estoy"
+        "estoy",
+        "es"
       ],
       "correct_index": 2,
       "explanation": "How you feel now takes \"estar\", and \"yo\" takes \"estoy\"."
@@ -73,7 +75,8 @@
       "options": [
         "es",
         "están",
-        "está"
+        "está",
+        "son"
       ],
       "correct_index": 2,
       "explanation": "Where a city is takes \"estar\": está."
@@ -83,7 +86,8 @@
       "options": [
         "estás",
         "es",
-        "está"
+        "está",
+        "están"
       ],
       "correct_index": 1,
       "explanation": "A job takes \"ser\": es."
@@ -93,7 +97,8 @@
       "options": [
         "están",
         "es",
-        "está"
+        "está",
+        "son"
       ],
       "correct_index": 2,
       "explanation": "Open or closed is a state: está."
@@ -103,7 +108,8 @@
       "options": [
         "están",
         "estamos",
-        "somos"
+        "somos",
+        "son"
       ],
       "correct_index": 1,
       "explanation": "A place takes \"estar\", and \"nosotros\" takes \"estamos\"."
@@ -113,7 +119,8 @@
       "options": [
         "estás",
         "está",
-        "eres"
+        "eres",
+        "es"
       ],
       "correct_index": 0,
       "explanation": "Asking how somebody is doing takes \"estar\": estás."
@@ -123,7 +130,8 @@
       "options": [
         "es",
         "está",
-        "están"
+        "están",
+        "son"
       ],
       "correct_index": 0,
       "explanation": "Whose something is takes \"ser\": es."
@@ -133,7 +141,8 @@
       "options": [
         "son",
         "está",
-        "están"
+        "están",
+        "es"
       ],
       "correct_index": 2,
       "explanation": "Being ill is a state, and \"los niños\" are several: están."
@@ -143,7 +152,8 @@
       "options": [
         "soy",
         "estoy",
-        "es"
+        "es",
+        "está"
       ],
       "correct_index": 0,
       "explanation": "Where you come from takes \"ser\": soy."
@@ -153,7 +163,8 @@
       "options": [
         "es",
         "están",
-        "está"
+        "está",
+        "son"
       ],
       "correct_index": 2,
       "explanation": "It is cold right now, a state: está."
@@ -163,7 +174,8 @@
       "options": [
         "está",
         "es",
-        "son"
+        "son",
+        "están"
       ],
       "correct_index": 1,
       "explanation": "Days take \"ser\": es."
@@ -173,7 +185,8 @@
       "options": [
         "está",
         "son",
-        "están"
+        "están",
+        "es"
       ],
       "correct_index": 2,
       "explanation": "A place takes \"estar\", and keys are several: están."
@@ -183,7 +196,8 @@
       "options": [
         "está",
         "es",
-        "son"
+        "son",
+        "están"
       ],
       "correct_index": 1,
       "explanation": "What somebody is like in general takes \"ser\": es."
@@ -193,7 +207,8 @@
       "options": [
         "está",
         "son",
-        "están"
+        "están",
+        "es"
       ],
       "correct_index": 2,
       "explanation": "Where things are takes \"estar\", and shoes are several."
@@ -203,7 +218,8 @@
       "options": [
         "estoy",
         "está",
-        "soy"
+        "soy",
+        "es"
       ],
       "correct_index": 0,
       "explanation": "How you feel right now takes \"estar\": \"estoy\"."
@@ -213,7 +229,8 @@
       "options": [
         "está",
         "están",
-        "es"
+        "es",
+        "son"
       ],
       "correct_index": 0,
       "explanation": "A state takes \"estar\", and there is one shop."
@@ -223,7 +240,8 @@
       "options": [
         "están",
         "es",
-        "son"
+        "son",
+        "estás"
       ],
       "correct_index": 1,
       "explanation": "A colour is what it is like: \"ser\", and one car takes \"es\"."
@@ -233,7 +251,8 @@
       "options": [
         "están",
         "está",
-        "son"
+        "son",
+        "es"
       ],
       "correct_index": 0,
       "explanation": "Being ready takes \"estar\", and \"ustedes\" takes \"están\"."
@@ -243,7 +262,8 @@
       "options": [
         "somos",
         "son",
-        "estamos"
+        "estamos",
+        "están"
       ],
       "correct_index": 0,
       "explanation": "Where you come from takes \"ser\"."

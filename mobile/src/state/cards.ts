@@ -83,30 +83,29 @@ export function wordLanguage({ topic }: { topic: string }) {
   return topic.endsWith(directionCode.toKnown) ? target : known;
 }
 
-/** Its meaning to pick out of three. */
+/** Its meaning to pick out of four. */
 export function wordChoice(card: Card): ChoiceTask {
   const { word, question, answer, accepted } = promptOf(card);
+  const likeness = (w: Word) => 2 * Number(w.pos === word.pos) + Number(w.level === word.level);
   const others = shuffle(
     useApp
       .getState()
       .book.words.filter(
-        (w) =>
-          w.level === word.level &&
-          w.pos === word.pos &&
-          !w.known.some((k) => word.known.includes(k)) &&
-          !accepted.includes(w.target),
+        (w) => !w.known.some((k) => word.known.includes(k)) && !accepted.includes(w.target),
       ),
-  )
-    .slice(0, 2)
-    .map((w) => promptOf({ wordId: w.id, direction: card.direction }).answer);
-  const options = [answer, ...others];
+  ).sort((a, b) => likeness(b) - likeness(a));
+  const options = new Set([answer]);
+  for (const { id } of others) {
+    if (options.size === 4) break;
+    options.add(promptOf({ wordId: id, direction: card.direction }).answer);
+  }
   return {
     kind: "choice",
     topic: topics.word + cardKey(card),
     item: "",
     word,
     question,
-    options,
+    options: [...options],
     correctIndex: 0,
     explanation: `${question} = ${answer}`,
   };

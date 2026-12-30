@@ -45,7 +45,8 @@
       "options": [
         "can't have",
         "mustn't have",
-        "must have"
+        "must have",
+        "should have"
       ],
       "correct_index": 2,
       "explanation": "Biztos következtetés: 'must have'."
@@ -55,7 +56,8 @@
       "options": [
         "must have",
         "should have",
-        "can't have"
+        "can't have",
+        "should"
       ],
       "correct_index": 1,
       "explanation": "Szemrehányás: 'should have' = kellett volna."
@@ -65,7 +67,8 @@
       "options": [
         "must have",
         "can't have",
-        "should have"
+        "should have",
+        "can't"
       ],
       "correct_index": 1,
       "explanation": "Kizárt: 'can't have'."
@@ -75,7 +78,8 @@
       "options": [
         "must have",
         "might have",
-        "can't have"
+        "can't have",
+        "might"
       ],
       "correct_index": 1,
       "explanation": "Bizonytalan: 'might have' = talán."
@@ -85,7 +89,8 @@
       "options": [
         "eat",
         "ate",
-        "eaten"
+        "eaten",
+        "eating"
       ],
       "correct_index": 2,
       "explanation": "A 'have' után harmadik alak áll."
@@ -95,7 +100,8 @@
       "options": [
         "had",
         "has",
-        "have"
+        "have",
+        "having"
       ],
       "correct_index": 2,
       "explanation": "Módbeli ige után alapalak áll: 'have', nem 'has' vagy 'had'."
@@ -105,7 +111,8 @@
       "options": [
         "can't have",
         "shouldn't have",
-        "mustn't have"
+        "mustn't have",
+        "shouldn't"
       ],
       "correct_index": 1,
       "explanation": "Megbánás: 'shouldn't have' = nem kellett volna."
@@ -115,7 +122,8 @@
       "options": [
         "be",
         "been",
-        "were"
+        "were",
+        "being"
       ],
       "correct_index": 1,
       "explanation": "A 'have' után harmadik alak áll: 'been'."
@@ -125,7 +133,8 @@
       "options": [
         "should",
         "must have",
-        "could have"
+        "could have",
+        "could"
       ],
       "correct_index": 2,
       "explanation": "Elszalasztott lehetőség: 'could have'."
@@ -135,7 +144,8 @@
       "options": [
         "must be been",
         "must have been",
-        "must have be"
+        "must have be",
+        "must being"
       ],
       "correct_index": 1,
       "explanation": "Következtetés a múltról: 'must have been'."
@@ -145,7 +155,8 @@
       "options": [
         "can't have",
         "should have",
-        "must have"
+        "must have",
+        "can't"
       ],
       "correct_index": 0,
       "explanation": "Kizárt: 'can't have'."
@@ -155,7 +166,8 @@
       "options": [
         "must have",
         "could have",
-        "can have"
+        "can have",
+        "could"
       ],
       "correct_index": 1,
       "explanation": "Meglett volna a lehetőség: 'could have'."
@@ -165,7 +177,8 @@
       "options": [
         "must have",
         "can't have",
-        "should have"
+        "should have",
+        "must"
       ],
       "correct_index": 0,
       "explanation": "Következtetés az okról: 'must have been' + -ing."
@@ -175,7 +188,8 @@
       "options": [
         "should have",
         "can't have",
-        "must have"
+        "must have",
+        "should"
       ],
       "correct_index": 0,
       "explanation": "Megbánás: 'should have'."
@@ -185,7 +199,8 @@
       "options": [
         "may have",
         "can't have",
-        "must have"
+        "must have",
+        "may"
       ],
       "correct_index": 0,
       "explanation": "Két lehetőség is van, tehát bizonytalan: 'may have'."
@@ -195,7 +210,8 @@
       "options": [
         "could have",
         "can't have",
-        "must have"
+        "must have",
+        "could"
       ],
       "correct_index": 0,
       "explanation": "Megtörténhetett volna: 'could have'."
@@ -205,7 +221,8 @@
       "options": [
         "have",
         "has",
-        "had"
+        "had",
+        "having"
       ],
       "correct_index": 0,
       "explanation": "Módbeli ige után alapalak áll: 'have'."
@@ -215,7 +232,8 @@
       "options": [
         "He must have left",
         "He should have left",
-        "He must leave"
+        "He must leave",
+        "He must has left"
       ],
       "correct_index": 0,
       "explanation": "Következtetés a múltról: 'must have' + harmadik alak."
@@ -225,7 +243,8 @@
       "options": [
         "You had to tell me",
         "You must have told me",
-        "You should have told me"
+        "You should have told me",
+        "You should told me"
       ],
       "correct_index": 2,
       "explanation": "'should have' + harmadik alak = kellett volna."
@@ -235,7 +254,8 @@
       "options": [
         "should have",
         "must have",
-        "can't have"
+        "can't have",
+        "can't"
       ],
       "correct_index": 2,
       "explanation": "Kizárt: 'can't have'."

@@ -636,5 +636,6 @@
   "Report this AI answer?": "Vil du anmelde dette AI-svar?",
   "If it is offensive or harmful, send it to us. We get the last answer of the AI, which can repeat what you wrote, but not who you are.": "Hvis det er stødende eller skadeligt, så send det til os. Vi får AI’ens seneste svar, som kan gentage det, du skrev, men ikke hvem du er.",
   "Report": "Anmeld",
-  "Thanks! We’ll look at it.": "Tak! Vi kigger på det."
+  "Thanks! We’ll look at it.": "Tak! Vi kigger på det.",
+  "Words: {0}": "Ord: {0}"
 }

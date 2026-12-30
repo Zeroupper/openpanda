@@ -49,7 +49,8 @@
       "options": [
         "fødder",
         "fod",
-        "fods"
+        "fods",
+        "foden"
       ],
       "correct_index": 2,
       "explanation": "A fixed phrase with the old -s: \"til fods\"."
@@ -59,7 +60,8 @@
       "options": [
         "livs",
         "liv",
-        "live"
+        "live",
+        "livet"
       ],
       "correct_index": 2,
       "explanation": "Alive is \"i live\", with the old -e."
@@ -69,7 +71,8 @@
       "options": [
         "bord",
         "bords",
-        "bordene"
+        "bordene",
+        "borde"
       ],
       "correct_index": 1,
       "explanation": "A fixed phrase with the old -s: \"til bords\"."
@@ -79,7 +82,8 @@
       "options": [
         "sengs",
         "sengene",
-        "senge"
+        "senge",
+        "sengen"
       ],
       "correct_index": 0,
       "explanation": "A fixed phrase with the old -s: \"til sengs\"."
@@ -89,7 +93,8 @@
       "options": [
         "søer",
         "sø",
-        "søs"
+        "søs",
+        "søen"
       ],
       "correct_index": 2,
       "explanation": "A fixed phrase with the old -s: \"til søs\"."
@@ -99,7 +104,8 @@
       "options": [
         "levet",
         "lever",
-        "leve"
+        "leve",
+        "levede"
       ],
       "correct_index": 2,
       "explanation": "A wish takes the plain verb, without -r."
@@ -109,7 +115,8 @@
       "options": [
         "bevare",
         "bevaret",
-        "bevarer"
+        "bevarer",
+        "bevarede"
       ],
       "correct_index": 0,
       "explanation": "A wish takes the plain verb, without -r."
@@ -119,7 +126,8 @@
       "options": [
         "koster",
         "koste",
-        "kostet"
+        "kostet",
+        "kostede"
       ],
       "correct_index": 1,
       "explanation": "The fixed phrase is \"koste hvad det vil\"."
@@ -129,7 +137,8 @@
       "options": [
         "tid",
         "tide",
-        "tiden"
+        "tiden",
+        "tids"
       ],
       "correct_index": 1,
       "explanation": "About time is \"på tide\", with the old -e."
@@ -139,7 +148,8 @@
       "options": [
         "tiden",
         "tide",
-        "tid"
+        "tid",
+        "tids"
       ],
       "correct_index": 2,
       "explanation": "With \"god\" there is no -e: \"i god tid\"."
@@ -149,7 +159,8 @@
       "options": [
         "tide",
         "tider",
-        "tids"
+        "tids",
+        "tid"
       ],
       "correct_index": 0,
       "explanation": "In time is \"i tide\", with the old -e."
@@ -159,7 +170,8 @@
       "options": [
         "ad",
         "til",
-        "om"
+        "om",
+        "i"
       ],
       "correct_index": 0,
       "explanation": "One at a time is \"én ad gangen\"."
@@ -169,7 +181,8 @@
       "options": [
         "låns",
         "låne",
-        "lån"
+        "lån",
+        "lånet"
       ],
       "correct_index": 0,
       "explanation": "A fixed phrase with the old -s: \"til låns\"."
@@ -179,7 +192,8 @@
       "options": [
         "salgs",
         "salg",
-        "sælge"
+        "sælge",
+        "sælger"
       ],
       "correct_index": 1,
       "explanation": "This one has no -s: \"til salg\"."
@@ -189,7 +203,8 @@
       "options": [
         "skader",
         "skade",
-        "skades"
+        "skades",
+        "skaden"
       ],
       "correct_index": 1,
       "explanation": "To get hurt is \"komme til skade\"."
@@ -199,7 +214,8 @@
       "options": [
         "var",
         "er",
-        "være"
+        "være",
+        "været"
       ],
       "correct_index": 2,
       "explanation": "The fixed phrase \"det være sig\" takes the plain verb."
@@ -209,7 +225,8 @@
       "options": [
         "uden at",
         "udenad",
-        "udad"
+        "udad",
+        "ud ad"
       ],
       "correct_index": 1,
       "explanation": "By heart is \"udenad\", in one word."
@@ -219,7 +236,8 @@
       "options": [
         "veje",
         "vejen",
-        "vejs"
+        "vejs",
+        "vej"
       ],
       "correct_index": 1,
       "explanation": "What is the matter is \"hvad er der i vejen\"."
@@ -229,7 +247,8 @@
       "options": [
         "vejen",
         "vej",
-        "vejs"
+        "vejs",
+        "veje"
       ],
       "correct_index": 2,
       "explanation": "The fixed phrase is \"til vejs ende\", with the old -s."
@@ -239,7 +258,8 @@
       "options": [
         "samme",
         "ens",
-        "selv"
+        "selv",
+        "samtidig"
       ],
       "correct_index": 0,
       "explanation": "At once is \"med det samme\"."
@@ -249,7 +269,8 @@
       "options": [
         "fanges",
         "fange",
-        "fanget"
+        "fanget",
+        "fangen"
       ],
       "correct_index": 1,
       "explanation": "The fixed phrase is \"tage til fange\"."

@@ -65,7 +65,8 @@
       "options": [
         "some",
         "any",
-        "much"
+        "much",
+        "a little"
       ],
       "correct_index": 0,
       "explanation": "Állító mondatban megszámlálhatóval 'some'."
@@ -75,7 +76,8 @@
       "options": [
         "many",
         "any",
-        "a"
+        "a",
+        "few"
       ],
       "correct_index": 1,
       "explanation": "Kérdésben, megszámlálhatatlan főnévvel ('milk') 'any' áll."
@@ -85,7 +87,8 @@
       "options": [
         "much",
         "some",
-        "many"
+        "many",
+        "a little"
       ],
       "correct_index": 2,
       "explanation": "Tagadásban megszámlálhatóval 'many'."
@@ -95,7 +98,8 @@
       "options": [
         "some",
         "many",
-        "a"
+        "a",
+        "few"
       ],
       "correct_index": 0,
       "explanation": "Állító mondatban megszámlálhatatlannal 'some'."
@@ -105,7 +109,8 @@
       "options": [
         "many",
         "any",
-        "a"
+        "a",
+        "few"
       ],
       "correct_index": 1,
       "explanation": "Kérdésben 'any'."
@@ -115,7 +120,8 @@
       "options": [
         "much",
         "many",
-        "a lot"
+        "a lot",
+        "any"
       ],
       "correct_index": 1,
       "explanation": "Állító mondatban megszámlálhatóval 'many'."
@@ -125,7 +131,8 @@
       "options": [
         "any",
         "some",
-        "many"
+        "many",
+        "few"
       ],
       "correct_index": 0,
       "explanation": "Tagadásban 'any'."
@@ -135,7 +142,8 @@
       "options": [
         "many",
         "some",
-        "a"
+        "a",
+        "few"
       ],
       "correct_index": 1,
       "explanation": "Állító mondatban megszámlálhatatlannal 'some'."
@@ -145,7 +153,8 @@
       "options": [
         "much",
         "many",
-        "any"
+        "any",
+        "some"
       ],
       "correct_index": 1,
       "explanation": "Kérdésben megszámlálhatóval 'many'."
@@ -155,7 +164,8 @@
       "options": [
         "many",
         "much",
-        "some"
+        "some",
+        "few"
       ],
       "correct_index": 1,
       "explanation": "Tagadásban megszámlálhatatlannal 'much'."
@@ -165,7 +175,8 @@
       "options": [
         "much",
         "any",
-        "many"
+        "many",
+        "a little"
       ],
       "correct_index": 2,
       "explanation": "Állító mondatban többes számú szóval 'many'."
@@ -175,7 +186,8 @@
       "options": [
         "much",
         "a",
-        "any"
+        "any",
+        "a little"
       ],
       "correct_index": 2,
       "explanation": "Kérdésben 'any'."
@@ -185,7 +197,8 @@
       "options": [
         "some",
         "any",
-        "many"
+        "many",
+        "few"
       ],
       "correct_index": 1,
       "explanation": "Tagadásban 'any'."
@@ -195,7 +208,8 @@
       "options": [
         "many",
         "some",
-        "much"
+        "much",
+        "few"
       ],
       "correct_index": 2,
       "explanation": "Tagadásban, megszámlálhatatlan főnévvel ('experience') 'much' áll."
@@ -205,7 +219,8 @@
       "options": [
         "many",
         "much",
-        "some"
+        "some",
+        "any"
       ],
       "correct_index": 1,
       "explanation": "Kérdésben nem számolható szóval 'much'."
@@ -215,7 +230,8 @@
       "options": [
         "any",
         "much",
-        "some"
+        "some",
+        "a little"
       ],
       "correct_index": 0,
       "explanation": "Tagadásban 'any'."
@@ -225,7 +241,8 @@
       "options": [
         "much",
         "some",
-        "any"
+        "any",
+        "a little"
       ],
       "correct_index": 1,
       "explanation": "Állító mondatban többes számú szóval 'some'."
@@ -235,7 +252,8 @@
       "options": [
         "many",
         "a",
-        "much"
+        "much",
+        "few"
       ],
       "correct_index": 2,
       "explanation": "Kérdésben nem számolható szóval 'much'."
@@ -245,7 +263,8 @@
       "options": [
         "many",
         "any",
-        "some"
+        "some",
+        "few"
       ],
       "correct_index": 2,
       "explanation": "Állító mondatban nem számolható szóval 'some'."
@@ -255,7 +274,8 @@
       "options": [
         "some",
         "much",
-        "any"
+        "any",
+        "a little"
       ],
       "correct_index": 2,
       "explanation": "Tagadásban 'any'."
@@ -265,7 +285,8 @@
       "options": [
         "much",
         "many",
-        "some"
+        "some",
+        "any"
       ],
       "correct_index": 1,
       "explanation": "Kérdésben megszámlálhatóval 'many'."
@@ -275,7 +296,8 @@
       "options": [
         "much",
         "many",
-        "a"
+        "a",
+        "few"
       ],
       "correct_index": 0,
       "explanation": "Tagadásban, megszámlálhatatlan főnévvel ('salt') 'much' áll."
@@ -285,7 +307,8 @@
       "options": [
         "much",
         "any",
-        "a"
+        "a",
+        "a little"
       ],
       "correct_index": 1,
       "explanation": "Kérdésben 'any'."
@@ -295,7 +318,8 @@
       "options": [
         "many",
         "any",
-        "some"
+        "some",
+        "few"
       ],
       "correct_index": 1,
       "explanation": "Tagadásban 'any'."
@@ -305,7 +329,8 @@
       "options": [
         "many",
         "much",
-        "some"
+        "some",
+        "few"
       ],
       "correct_index": 1,
       "explanation": "Tagadásban, megszámlálhatatlan főnévvel ('homework') 'much' áll."
@@ -315,7 +340,8 @@
       "options": [
         "much",
         "any",
-        "a"
+        "a",
+        "a little"
       ],
       "correct_index": 1,
       "explanation": "Kérdésben 'any'."
@@ -325,7 +351,8 @@
       "options": [
         "much",
         "a",
-        "many"
+        "many",
+        "a little"
       ],
       "correct_index": 2,
       "explanation": "Tagadásban 'dollars' - megszámlálható, így 'many'."
@@ -335,7 +362,8 @@
       "options": [
         "many",
         "some",
-        "any"
+        "any",
+        "few"
       ],
       "correct_index": 1,
       "explanation": "Állító mondatban nem számolható szóval 'some'."
@@ -345,7 +373,8 @@
       "options": [
         "much",
         "any",
-        "a"
+        "a",
+        "a little"
       ],
       "correct_index": 1,
       "explanation": "Kérdésben 'any'."
@@ -355,7 +384,8 @@
       "options": [
         "many",
         "a",
-        "much"
+        "much",
+        "few"
       ],
       "correct_index": 2,
       "explanation": "Tagadásban nem számolható szóval 'much'."
@@ -365,7 +395,8 @@
       "options": [
         "much",
         "many",
-        "any"
+        "any",
+        "a little"
       ],
       "correct_index": 1,
       "explanation": "Állító mondatban többes számú szóval 'many'."
@@ -375,7 +406,8 @@
       "options": [
         "many",
         "much",
-        "few"
+        "few",
+        "a few"
       ],
       "correct_index": 1,
       "explanation": "Kérdésben nem számolható szóval 'much'."
@@ -385,7 +417,8 @@
       "options": [
         "many",
         "a",
-        "much"
+        "much",
+        "few"
       ],
       "correct_index": 2,
       "explanation": "Tagadásban nem számolható szóval 'much'."
@@ -395,7 +428,8 @@
       "options": [
         "some",
         "many",
-        "much"
+        "much",
+        "few"
       ],
       "correct_index": 0,
       "explanation": "Állító mondatban 'some' mindkettővel használható."
@@ -405,7 +439,8 @@
       "options": [
         "many",
         "much",
-        "some"
+        "some",
+        "any"
       ],
       "correct_index": 1,
       "explanation": "Kérdésben nem számolható szóval 'much'."
@@ -415,7 +450,8 @@
       "options": [
         "some",
         "any",
-        "much"
+        "much",
+        "a little"
       ],
       "correct_index": 1,
       "explanation": "Tagadásban 'any'."
@@ -425,7 +461,8 @@
       "options": [
         "much",
         "many",
-        "any"
+        "any",
+        "a little"
       ],
       "correct_index": 1,
       "explanation": "Állító mondatban többes számú szóval 'many'."
@@ -435,7 +472,8 @@
       "options": [
         "many",
         "much",
-        "a"
+        "a",
+        "few"
       ],
       "correct_index": 1,
       "explanation": "Kérdésben nem számolható szóval 'much'."
@@ -445,7 +483,8 @@
       "options": [
         "many",
         "a",
-        "much"
+        "much",
+        "few"
       ],
       "correct_index": 2,
       "explanation": "Tagadásban nem számolható szóval 'much'."
@@ -455,7 +494,8 @@
       "options": [
         "much",
         "any",
-        "many"
+        "many",
+        "a little"
       ],
       "correct_index": 2,
       "explanation": "Állító mondatban többes számú szóval 'many'."
@@ -465,7 +505,8 @@
       "options": [
         "much",
         "any",
-        "a"
+        "a",
+        "a little"
       ],
       "correct_index": 1,
       "explanation": "Kérdésben 'any'."
@@ -475,7 +516,8 @@
       "options": [
         "many",
         "a",
-        "much"
+        "much",
+        "few"
       ],
       "correct_index": 2,
       "explanation": "Tagadásban nem számolható szóval 'much'."
@@ -485,7 +527,8 @@
       "options": [
         "much",
         "some",
-        "any"
+        "any",
+        "a little"
       ],
       "correct_index": 1,
       "explanation": "Állító mondatban többes számú szóval 'some'."
@@ -495,7 +538,8 @@
       "options": [
         "much",
         "many",
-        "any"
+        "any",
+        "some"
       ],
       "correct_index": 1,
       "explanation": "Kérdésben megszámlálhatóval 'many'."
@@ -505,7 +549,8 @@
       "options": [
         "many",
         "a",
-        "much"
+        "much",
+        "few"
       ],
       "correct_index": 2,
       "explanation": "Tagadásban nem számolható szóval 'much'."
@@ -515,7 +560,8 @@
       "options": [
         "much",
         "any",
-        "many"
+        "many",
+        "a little"
       ],
       "correct_index": 2,
       "explanation": "Állító mondatban többes számú szóval 'many'."
@@ -525,7 +571,8 @@
       "options": [
         "many",
         "any",
-        "a"
+        "a",
+        "few"
       ],
       "correct_index": 1,
       "explanation": "Kérdésben 'any'."
@@ -535,7 +582,8 @@
       "options": [
         "many",
         "some",
-        "any"
+        "any",
+        "few"
       ],
       "correct_index": 2,
       "explanation": "Tagadásban 'any'."
@@ -545,7 +593,8 @@
       "options": [
         "some",
         "many",
-        "a"
+        "a",
+        "few"
       ],
       "correct_index": 0,
       "explanation": "Udvarias kérésben (Can I have…) 'some' áll, nem 'any'."
@@ -555,7 +604,8 @@
       "options": [
         "many",
         "much",
-        "some"
+        "some",
+        "any"
       ],
       "correct_index": 1,
       "explanation": "'Sugar' nem megszámlálható, ezért 'much'-ot használunk a kérdésben."

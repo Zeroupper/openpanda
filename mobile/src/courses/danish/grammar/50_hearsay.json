@@ -45,7 +45,8 @@
       "options": [
         "skal",
         "bør",
-        "må"
+        "må",
+        "vil"
       ],
       "correct_index": 0,
       "explanation": "What people say takes \"skal\". \"Må\" is your own conclusion."
@@ -55,7 +56,8 @@
       "options": [
         "vil",
         "skal",
-        "må"
+        "må",
+        "gider"
       ],
       "correct_index": 2,
       "explanation": "Your own conclusion takes \"må\"."
@@ -65,7 +67,8 @@
       "options": [
         "må",
         "skal",
-        "bør"
+        "bør",
+        "vil"
       ],
       "correct_index": 1,
       "explanation": "\"Siger folk\": what people say takes \"skal\"."
@@ -75,7 +78,8 @@
       "options": [
         "Ifølge",
         "Tilsyneladende",
-        "Angiveligt"
+        "Angiveligt",
+        "Sigende"
       ],
       "correct_index": 0,
       "explanation": "Only \"ifølge\" can take a noun after it."
@@ -85,7 +89,8 @@
       "options": [
         "sigende",
         "ifølge",
-        "angiveligt"
+        "angiveligt",
+        "åbenbar"
       ],
       "correct_index": 2,
       "explanation": "Allegedly is \"angiveligt\". \"Ifølge\" needs a source after it."
@@ -95,7 +100,8 @@
       "options": [
         "tilsyneladende",
         "sigende",
-        "ifølge"
+        "ifølge",
+        "angivelig"
       ],
       "correct_index": 0,
       "explanation": "It seems so: \"tilsyneladende\"."
@@ -105,7 +111,8 @@
       "options": [
         "kan",
         "bør",
-        "skal"
+        "skal",
+        "gider"
       ],
       "correct_index": 0,
       "explanation": "\"Det kan godt være\" is it may be."
@@ -115,7 +122,8 @@
       "options": [
         "kunne",
         "ville",
-        "burde"
+        "burde",
+        "turde"
       ],
       "correct_index": 2,
       "explanation": "Ought to is \"burde\"."
@@ -125,7 +133,8 @@
       "options": [
         "skal",
         "må",
-        "bør"
+        "bør",
+        "vil"
       ],
       "correct_index": 0,
       "explanation": "\"Har jeg hørt\": what people say takes \"skal\"."
@@ -135,7 +144,8 @@
       "options": [
         "vil",
         "bør",
-        "må"
+        "må",
+        "kan"
       ],
       "correct_index": 0,
       "explanation": "What somebody claims about himself takes \"vil have\"."
@@ -145,7 +155,8 @@
       "options": [
         "skal",
         "kan",
-        "må"
+        "må",
+        "bør"
       ],
       "correct_index": 1,
       "explanation": "Impossible is \"kan umuligt\"."
@@ -155,7 +166,8 @@
       "options": [
         "skal",
         "må",
-        "bør"
+        "bør",
+        "gider"
       ],
       "correct_index": 1,
       "explanation": "Your own conclusion takes \"må\"."
@@ -165,7 +177,8 @@
       "options": [
         "Ifølge",
         "Efter",
-        "Om"
+        "Om",
+        "Med"
       ],
       "correct_index": 1,
       "explanation": "The phrase is \"efter sigende\"."
@@ -175,7 +188,8 @@
       "options": [
         "ifølge",
         "åben",
-        "åbenbart"
+        "åbenbart",
+        "sigende"
       ],
       "correct_index": 2,
       "explanation": "Evidently is \"åbenbart\"."
@@ -185,7 +199,8 @@
       "options": [
         "må",
         "skal",
-        "bør"
+        "bør",
+        "vil"
       ],
       "correct_index": 1,
       "explanation": "The paper says it, not you: \"skal\"."
@@ -195,7 +210,8 @@
       "options": [
         "Hun må være syg",
         "Hun skal være syg",
-        "Hun siger at være syg"
+        "Hun siger at være syg",
+        "Hun siges være syg"
       ],
       "correct_index": 1,
       "explanation": "What people say takes \"skal\"."
@@ -205,7 +221,8 @@
       "options": [
         "Han må være syg",
         "Han bør være syg",
-        "Han skal være syg"
+        "Han skal være syg",
+        "Han vil være syg"
       ],
       "correct_index": 0,
       "explanation": "Your own conclusion takes \"må\". \"Skal\" is what people say."
@@ -215,7 +232,8 @@
       "options": [
         "skal",
         "bør",
-        "kan"
+        "kan",
+        "gider"
       ],
       "correct_index": 2,
       "explanation": "Impossible is \"kan ikke have\"."
@@ -225,7 +243,8 @@
       "options": [
         "vil",
         "må",
-        "gider"
+        "gider",
+        "tør"
       ],
       "correct_index": 1,
       "explanation": "Your own conclusion takes \"må\"."
@@ -235,7 +254,8 @@
       "options": [
         "må",
         "bør",
-        "kan"
+        "kan",
+        "gider"
       ],
       "correct_index": 2,
       "explanation": "Possible, but not sure: \"kan\"."

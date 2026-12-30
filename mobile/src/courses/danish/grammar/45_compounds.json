@@ -53,7 +53,8 @@
       "options": [
         "den",
         "en",
-        "et"
+        "et",
+        "to"
       ],
       "correct_index": 2,
       "explanation": "The last part decides: et hus, et sommerhus."
@@ -63,7 +64,8 @@
       "options": [
         "det",
         "et",
-        "en"
+        "en",
+        "mit"
       ],
       "correct_index": 2,
       "explanation": "The last part decides: en lampe, en bordlampe."
@@ -73,7 +75,8 @@
       "options": [
         "et køkkenbord",
         "en køkkenbord",
-        "et køkken bord"
+        "et køkken bord",
+        "et køkkensbord"
       ],
       "correct_index": 0,
       "explanation": "One word, and \"et\" because of \"bord\"."
@@ -83,7 +86,8 @@
       "options": [
         "en arbejdsplads",
         "en arbejde plads",
-        "en arbejdeplads"
+        "en arbejdeplads",
+        "et arbejdsplads"
       ],
       "correct_index": 0,
       "explanation": "One word, with -s- in between and without the -e."
@@ -93,7 +97,8 @@
       "options": [
         "en fødselsdaggave",
         "en fødselsdagsgave",
-        "en fødselsdag gave"
+        "en fødselsdag gave",
+        "et fødselsdagsgave"
       ],
       "correct_index": 1,
       "explanation": "\"Fødselsdag\" takes -s- before the next part, and it is all one word."
@@ -103,7 +108,8 @@
       "options": [
         "en barnbog",
         "en børnebog",
-        "en børn bog"
+        "en børn bog",
+        "et børnebog"
       ],
       "correct_index": 1,
       "explanation": "\"Børn\" plus -e- plus \"bog\", in one word."
@@ -113,7 +119,8 @@
       "options": [
         "et",
         "en",
-        "noget"
+        "noget",
+        "den"
       ],
       "correct_index": 1,
       "explanation": "Words on -hed are en-words."
@@ -123,7 +130,8 @@
       "options": [
         "en",
         "det",
-        "et"
+        "et",
+        "den"
       ],
       "correct_index": 0,
       "explanation": "Most words on -else are en-words, and \"god\" without -t shows it."
@@ -133,7 +141,8 @@
       "options": [
         "et",
         "den",
-        "en"
+        "en",
+        "nogle"
       ],
       "correct_index": 0,
       "explanation": "Venskab is an et-word, which \"godt\" shows too."
@@ -143,7 +152,8 @@
       "options": [
         "frihed",
         "fridom",
-        "friskab"
+        "friskab",
+        "frining"
       ],
       "correct_index": 0,
       "explanation": "From an adjective you mostly make a noun with -hed."
@@ -153,7 +163,8 @@
       "options": [
         "underviselse",
         "undervisning",
-        "undervished"
+        "undervished",
+        "undervisdom"
       ],
       "correct_index": 1,
       "explanation": "This one takes -ning."
@@ -163,7 +174,8 @@
       "options": [
         "en bevægelse",
         "et bevægelse",
-        "en bevægning"
+        "en bevægning",
+        "en bevæghed"
       ],
       "correct_index": 0,
       "explanation": "This one takes -else, and it is an en-word."
@@ -173,7 +185,8 @@
       "options": [
         "en sygdom",
         "et sygdom",
-        "en sygskab"
+        "en sygskab",
+        "en syghed"
       ],
       "correct_index": 0,
       "explanation": "It takes -dom, and it is an en-word."
@@ -183,7 +196,8 @@
       "options": [
         "en bageri",
         "et bageri",
-        "en bagning"
+        "en bagning",
+        "en bagelse"
       ],
       "correct_index": 1,
       "explanation": "A place takes -eri and is an et-word. \"Bagning\" is the baking."
@@ -193,7 +207,8 @@
       "options": [
         "togetstationen",
         "tog stationen",
-        "togstationen"
+        "togstationen",
+        "togsstationen"
       ],
       "correct_index": 2,
       "explanation": "One word, and only the last part takes the ending."
@@ -203,7 +218,8 @@
       "options": [
         "to somrehuse",
         "to sommerhuse",
-        "to sommere huse"
+        "to sommere huse",
+        "to sommerhuser"
       ],
       "correct_index": 1,
       "explanation": "Only the last part takes the plural."
@@ -213,7 +229,8 @@
       "options": [
         "en vinglas",
         "et glasvin",
-        "et vinglas"
+        "et vinglas",
+        "et vinsglas"
       ],
       "correct_index": 2,
       "explanation": "The thing itself comes last: a glass. \"Et\" because of \"glas\"."
@@ -223,7 +240,8 @@
       "options": [
         "en købning",
         "en køber",
-        "et køber"
+        "et køber",
+        "en købelse"
       ],
       "correct_index": 1,
       "explanation": "A person takes -er and \"en\"."
@@ -233,7 +251,8 @@
       "options": [
         "ikkemulig",
         "imulig",
-        "umulig"
+        "umulig",
+        "inmulig"
       ],
       "correct_index": 2,
       "explanation": "Danish turns an adjective around with u-."
@@ -243,7 +262,8 @@
       "options": [
         "uarbejde",
         "arbejdsfri",
-        "arbejdsløs"
+        "arbejdsløs",
+        "arbejdeløs"
       ],
       "correct_index": 2,
       "explanation": "Without something is -løs. \"Arbejdsfri\" is having time off."
@@ -253,7 +273,8 @@
       "options": [
         "min",
         "mine",
-        "mit"
+        "mit",
+        "mig"
       ],
       "correct_index": 0,
       "explanation": "The last part decides: en bog, min skolebog."

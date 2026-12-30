@@ -89,7 +89,8 @@
       "options": [
         "Chi",
         "Dove",
-        "Quando"
+        "Quando",
+        "Come"
       ],
       "correct_index": 1,
       "explanation": "The answer is a place: dove."
@@ -99,7 +100,8 @@
       "options": [
         "Chi",
         "Dove",
-        "Che cosa"
+        "Che cosa",
+        "Quando"
       ],
       "correct_index": 0,
       "explanation": "The answer is a person: chi."
@@ -109,7 +111,8 @@
       "options": [
         "Quando",
         "Chi",
-        "Dove"
+        "Dove",
+        "Quanto"
       ],
       "correct_index": 0,
       "explanation": "The answer is a time: quando."
@@ -119,7 +122,8 @@
       "options": [
         "Che cosa",
         "Chi",
-        "Come"
+        "Come",
+        "Dove"
       ],
       "correct_index": 2,
       "explanation": "Italian asks \"how do you call yourself\": come ti chiami?"
@@ -129,7 +133,8 @@
       "options": [
         "Perché",
         "Quando",
-        "Come"
+        "Come",
+        "Dove"
       ],
       "correct_index": 0,
       "explanation": "The answer is a reason: perché."
@@ -139,7 +144,8 @@
       "options": [
         "Quanto",
         "Quanta",
-        "Quanti"
+        "Quanti",
+        "Quante"
       ],
       "correct_index": 0,
       "explanation": "With a verb \"quanto\" does not change: quanto costa?"
@@ -149,7 +155,8 @@
       "options": [
         "Quanti",
         "Quanto",
-        "Quante"
+        "Quante",
+        "Quanta"
       ],
       "correct_index": 0,
       "explanation": "\"Figli\" is masculine plural: quanti figli?"
@@ -159,7 +166,8 @@
       "options": [
         "Quante",
         "Quanti",
-        "Quanta"
+        "Quanta",
+        "Quanto"
       ],
       "correct_index": 0,
       "explanation": "\"Mele\" is feminine plural: quante mele?"
@@ -169,7 +177,8 @@
       "options": [
         "Quante",
         "Quanta",
-        "Quanto"
+        "Quanto",
+        "Quanti"
       ],
       "correct_index": 1,
       "explanation": "\"Acqua\" is feminine and singular: quanta acqua?"
@@ -179,7 +188,8 @@
       "options": [
         "Quale",
         "Dove",
-        "Come"
+        "Come",
+        "Chi"
       ],
       "correct_index": 2,
       "explanation": "\"How are you?\" is \"come stai?\"."
@@ -189,7 +199,8 @@
       "options": [
         "A",
         "Da",
-        "Di"
+        "Di",
+        "In"
       ],
       "correct_index": 2,
       "explanation": "\"Where are you from?\" is \"di dove sei?\"."
@@ -199,7 +210,8 @@
       "options": [
         "dove",
         "chi",
-        "che"
+        "che",
+        "quando"
       ],
       "correct_index": 1,
       "explanation": "The answer is a person: con chi?"
@@ -209,7 +221,8 @@
       "options": [
         "Che cosa",
         "Chi",
-        "Quando"
+        "Quando",
+        "Dove"
       ],
       "correct_index": 0,
       "explanation": "The answer is a thing: che cosa."
@@ -219,7 +232,8 @@
       "options": [
         "Dov'è",
         "Dove",
-        "Dov'e"
+        "Dov'e",
+        "Dove sono"
       ],
       "correct_index": 0,
       "explanation": "\"Where is\" is \"dov'è\", with an accent."
@@ -229,7 +243,8 @@
       "options": [
         "ora",
         "volta",
-        "tempo"
+        "tempo",
+        "giorno"
       ],
       "correct_index": 0,
       "explanation": "\"At what time?\" is \"a che ora?\"."
@@ -239,7 +254,8 @@
       "options": [
         "tempi",
         "ore",
-        "orologi"
+        "orologi",
+        "volte"
       ],
       "correct_index": 1,
       "explanation": "\"What time is it?\" is \"che ore sono?\"."
@@ -249,7 +265,8 @@
       "options": [
         "Quali",
         "Quanti",
-        "Qual"
+        "Qual",
+        "Quanto"
       ],
       "correct_index": 2,
       "explanation": "One number: qual è. It has no apostrophe."
@@ -259,7 +276,8 @@
       "options": [
         "Qual",
         "Quali",
-        "Quale"
+        "Quale",
+        "Quanta"
       ],
       "correct_index": 1,
       "explanation": "Several books: quali libri?"
@@ -269,7 +287,8 @@
       "options": [
         "volte",
         "anni",
-        "ore"
+        "ore",
+        "mesi"
       ],
       "correct_index": 1,
       "explanation": "Age is counted in years: quanti anni hai?"
@@ -279,7 +298,8 @@
       "options": [
         "dove",
         "quale",
-        "chi"
+        "chi",
+        "quando"
       ],
       "correct_index": 2,
       "explanation": "The answer is a person: per chi?"
@@ -289,7 +309,8 @@
       "options": [
         "Dov'è",
         "Chi è",
-        "Com'è"
+        "Com'è",
+        "Cos'è"
       ],
       "correct_index": 2,
       "explanation": "\"What is it like?\" is \"com'è?\"."

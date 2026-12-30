@@ -71,7 +71,8 @@
       "options": [
         "store",
         "stor",
-        "stort"
+        "stort",
+        "største"
       ],
       "correct_index": 1,
       "explanation": "An en-word takes the plain form."
@@ -81,7 +82,8 @@
       "options": [
         "stort",
         "stor",
-        "store"
+        "store",
+        "største"
       ],
       "correct_index": 0,
       "explanation": "An et-word takes -t."
@@ -91,7 +93,8 @@
       "options": [
         "stor",
         "stort",
-        "store"
+        "store",
+        "størst"
       ],
       "correct_index": 2,
       "explanation": "Several things take -e."
@@ -101,7 +104,8 @@
       "options": [
         "gamle",
         "gammelt",
-        "gammel"
+        "gammel",
+        "gammelte"
       ],
       "correct_index": 1,
       "explanation": "\"Et hus\" takes -t, after \"er\" as well."
@@ -111,7 +115,8 @@
       "options": [
         "nyt",
         "ny",
-        "nye"
+        "nye",
+        "nyet"
       ],
       "correct_index": 1,
       "explanation": "\"En bil\" takes the plain form."
@@ -121,7 +126,8 @@
       "options": [
         "røde",
         "rød",
-        "rødt"
+        "rødt",
+        "rødte"
       ],
       "correct_index": 0,
       "explanation": "Several things take -e."
@@ -131,7 +137,8 @@
       "options": [
         "grønt",
         "grøn",
-        "grønne"
+        "grønne",
+        "grønte"
       ],
       "correct_index": 0,
       "explanation": "\"Et æble\" takes -t."
@@ -141,7 +148,8 @@
       "options": [
         "kold",
         "kolde",
-        "koldt"
+        "koldt",
+        "koldet"
       ],
       "correct_index": 2,
       "explanation": "\"Vand\" is an et-word: koldt."
@@ -151,7 +159,8 @@
       "options": [
         "varm",
         "varmt",
-        "varme"
+        "varme",
+        "varmet"
       ],
       "correct_index": 0,
       "explanation": "\"Kaffe\" is an en-word: varm."
@@ -161,7 +170,8 @@
       "options": [
         "dansk",
         "danske",
-        "danskt"
+        "danskt",
+        "danskte"
       ],
       "correct_index": 0,
       "explanation": "\"Dansk\" takes no -t."
@@ -171,7 +181,8 @@
       "options": [
         "små",
         "lillet",
-        "lille"
+        "lille",
+        "lilt"
       ],
       "correct_index": 2,
       "explanation": "\"Lille\" does not change for one thing."
@@ -181,7 +192,8 @@
       "options": [
         "lille",
         "små",
-        "lilleer"
+        "lilleer",
+        "småe"
       ],
       "correct_index": 1,
       "explanation": "For several, \"small\" is \"små\"."
@@ -191,7 +203,8 @@
       "options": [
         "godt",
         "god",
-        "gode"
+        "gode",
+        "godte"
       ],
       "correct_index": 0,
       "explanation": "\"Vejr\" is an et-word: godt."
@@ -201,7 +214,8 @@
       "options": [
         "træt",
         "trætte",
-        "trættet"
+        "trættet",
+        "trætten"
       ],
       "correct_index": 1,
       "explanation": "Several people take -e, and the t is doubled."
@@ -211,7 +225,8 @@
       "options": [
         "blåt",
         "blåe",
-        "blå"
+        "blå",
+        "blået"
       ],
       "correct_index": 2,
       "explanation": "An en-word takes the plain form."
@@ -221,7 +236,8 @@
       "options": [
         "sort",
         "sorte",
-        "sortt"
+        "sortt",
+        "sorten"
       ],
       "correct_index": 0,
       "explanation": "\"Sort\" already ends in -t."
@@ -231,7 +247,8 @@
       "options": [
         "godt",
         "god",
-        "gode"
+        "gode",
+        "goden"
       ],
       "correct_index": 1,
       "explanation": "\"En bog\" takes the plain form."
@@ -240,8 +257,9 @@
       "prompt": "Hun har ___ hår. (long)",
       "options": [
         "lang",
-        "lange",
-        "langt"
+        "længe",
+        "langt",
+        "langte"
       ],
       "correct_index": 2,
       "explanation": "\"Hår\" is an et-word: langt."
@@ -251,7 +269,8 @@
       "options": [
         "gode",
         "godt",
-        "god"
+        "god",
+        "goder"
       ],
       "correct_index": 2,
       "explanation": "\"Maden\" ends in -en, so no ending on the adjective, also after \"er\"."
@@ -261,7 +280,8 @@
       "options": [
         "nye",
         "ny",
-        "nyt"
+        "nyt",
+        "nyet"
       ],
       "correct_index": 2,
       "explanation": "Et køkken, so -t."

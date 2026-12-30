@@ -78,7 +78,8 @@
       "options": [
         "Volerei",
         "Vorrò",
-        "Vorrei"
+        "Vorrei",
+        "Vorrebbe"
       ],
       "correct_index": 2,
       "explanation": "\"I would like\" is \"vorrei\"."
@@ -88,7 +89,8 @@
       "options": [
         "Poteresti",
         "Potreste",
-        "Potresti"
+        "Potresti",
+        "Potrei"
       ],
       "correct_index": 2,
       "explanation": "\"Could you\" is \"potresti\"."
@@ -98,7 +100,8 @@
       "options": [
         "dovrei",
         "dovresti",
-        "dovevi"
+        "dovevi",
+        "dovrebbe"
       ],
       "correct_index": 1,
       "explanation": "\"You should\" is \"dovresti\"."
@@ -108,7 +111,8 @@
       "options": [
         "dicerei",
         "dirò",
-        "direi"
+        "direi",
+        "direbbe"
       ],
       "correct_index": 2,
       "explanation": "What I would do: direi."
@@ -118,7 +122,8 @@
       "options": [
         "piacerebbe",
         "piacerà",
-        "piacesse"
+        "piacesse",
+        "piacerei"
       ],
       "correct_index": 0,
       "explanation": "\"I would like to\" is \"mi piacerebbe\"."
@@ -128,7 +133,8 @@
       "options": [
         "veniremmo",
         "verremmo",
-        "verremo"
+        "verremo",
+        "verrebbe"
       ],
       "correct_index": 1,
       "explanation": "\"We would\" has two m: verremmo."
@@ -138,7 +144,8 @@
       "options": [
         "farai",
         "facevi",
-        "faresti"
+        "faresti",
+        "farei"
       ],
       "correct_index": 2,
       "explanation": "What you would do: faresti."
@@ -148,7 +155,8 @@
       "options": [
         "saranno",
         "sarebbe",
-        "sarebbero"
+        "sarebbero",
+        "sarei"
       ],
       "correct_index": 2,
       "explanation": "They would be: sarebbero."
@@ -158,7 +166,8 @@
       "options": [
         "comprerà",
         "comprerebbe",
-        "comprarebbe"
+        "comprarebbe",
+        "comprerei"
       ],
       "correct_index": 1,
       "explanation": "The a becomes e: comprerebbe."
@@ -168,7 +177,8 @@
       "options": [
         "Sarei",
         "Avrei",
-        "Avrò"
+        "Avrò",
+        "Avrebbe"
       ],
       "correct_index": 1,
       "explanation": "\"Preferire\" goes with \"avere\": avrei preferito."
@@ -178,7 +188,8 @@
       "options": [
         "Avrei",
         "Sarei",
-        "Sarò"
+        "Sarò",
+        "Sarebbe"
       ],
       "correct_index": 1,
       "explanation": "\"Venire\" goes with \"essere\": sarei venuta."
@@ -188,7 +199,8 @@
       "options": [
         "sarà",
         "sarebbe",
-        "avrebbe"
+        "avrebbe",
+        "sarei"
       ],
       "correct_index": 1,
       "explanation": "After \"ha detto\", \"would\" is \"sarebbe venuta\"."
@@ -198,7 +210,8 @@
       "options": [
         "volereste",
         "vorresti",
-        "vorreste"
+        "vorreste",
+        "vorrei"
       ],
       "correct_index": 2,
       "explanation": "You would like: vorreste."
@@ -208,7 +221,8 @@
       "options": [
         "potrebbe",
         "potrebbi",
-        "potesse"
+        "potesse",
+        "potrei"
       ],
       "correct_index": 0,
       "explanation": "\"Could you\" to a stranger is \"potrebbe\"."
@@ -218,7 +232,8 @@
       "options": [
         "facerei",
         "farai",
-        "farei"
+        "farei",
+        "farebbe"
       ],
       "correct_index": 2,
       "explanation": "I would never do it: farei."
@@ -228,7 +243,8 @@
       "options": [
         "viaggierei",
         "viaggiarei",
-        "viaggerei"
+        "viaggerei",
+        "viaggerebbe"
       ],
       "correct_index": 2,
       "explanation": "Verbs in -giare lose the i: viaggerei."
@@ -238,7 +254,8 @@
       "options": [
         "mangerebbe",
         "mangerebbero",
-        "mangierebbero"
+        "mangierebbero",
+        "mangerei"
       ],
       "correct_index": 1,
       "explanation": "Verbs in -giare lose the i: mangerebbero."
@@ -248,7 +265,8 @@
       "options": [
         "Potremo",
         "Potremmo",
-        "Poteremmo"
+        "Poteremmo",
+        "Potrebbe"
       ],
       "correct_index": 1,
       "explanation": "\"We could\" has two m: potremmo."
@@ -258,7 +276,8 @@
       "options": [
         "avrei",
         "averei",
-        "avrò"
+        "avrò",
+        "avrebbe"
       ],
       "correct_index": 0,
       "explanation": "Short stem: avrei."
@@ -268,7 +287,8 @@
       "options": [
         "Avresti",
         "Saresti",
-        "Avrai"
+        "Avrai",
+        "Avrei"
       ],
       "correct_index": 0,
       "explanation": "\"Should have\" is \"avresti dovuto\"."
@@ -278,7 +298,8 @@
       "options": [
         "sarebbe",
         "avrebbe",
-        "avrà"
+        "avrà",
+        "avrei"
       ],
       "correct_index": 1,
       "explanation": "\"Aiutare\" goes with \"avere\": avrebbe aiutato."

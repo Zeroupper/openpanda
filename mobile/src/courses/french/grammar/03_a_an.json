@@ -67,7 +67,8 @@
       "options": [
         "une",
         "des",
-        "un"
+        "un",
+        "de"
       ],
       "correct_index": 2,
       "explanation": "\"Chien\" is masculine: un chien."
@@ -77,7 +78,8 @@
       "options": [
         "une",
         "des",
-        "un"
+        "un",
+        "de"
       ],
       "correct_index": 0,
       "explanation": "\"Chemise\" is feminine: une chemise."
@@ -87,7 +89,8 @@
       "options": [
         "des",
         "un",
-        "une"
+        "une",
+        "de"
       ],
       "correct_index": 2,
       "explanation": "\"Idée\" is feminine: une idée."
@@ -97,7 +100,8 @@
       "options": [
         "une",
         "un",
-        "des"
+        "des",
+        "de"
       ],
       "correct_index": 1,
       "explanation": "\"Café\" is masculine: un café."
@@ -107,7 +111,8 @@
       "options": [
         "les",
         "des",
-        "un"
+        "un",
+        "une"
       ],
       "correct_index": 1,
       "explanation": "Friends, not all of them: des amis."
@@ -117,7 +122,8 @@
       "options": [
         "des",
         "un",
-        "une"
+        "une",
+        "de l'"
       ],
       "correct_index": 2,
       "explanation": "\"Chaise\" is feminine: une chaise."
@@ -127,7 +133,8 @@
       "options": [
         "de la",
         "des",
-        "du"
+        "du",
+        "de"
       ],
       "correct_index": 2,
       "explanation": "\"Pain\" is masculine and you don't count it: du pain."
@@ -137,7 +144,8 @@
       "options": [
         "de la",
         "de l'",
-        "du"
+        "du",
+        "des"
       ],
       "correct_index": 1,
       "explanation": "\"Eau\" starts with a vowel: de l'eau."
@@ -147,7 +155,8 @@
       "options": [
         "de l'",
         "de la",
-        "du"
+        "du",
+        "de"
       ],
       "correct_index": 1,
       "explanation": "\"Salade\" is feminine: de la salade."
@@ -157,7 +166,8 @@
       "options": [
         "médecin",
         "la médecin",
-        "une médecin"
+        "une médecin",
+        "de médecin"
       ],
       "correct_index": 0,
       "explanation": "There is no \"a\" in front of a job."
@@ -167,7 +177,8 @@
       "options": [
         "des",
         "un",
-        "une"
+        "une",
+        "de"
       ],
       "correct_index": 1,
       "explanation": "\"Problème\" is masculine: un problème."
@@ -177,7 +188,8 @@
       "options": [
         "des",
         "un",
-        "une"
+        "une",
+        "de"
       ],
       "correct_index": 0,
       "explanation": "More than one: des enfants."
@@ -187,7 +199,8 @@
       "options": [
         "du",
         "de la",
-        "des"
+        "des",
+        "de"
       ],
       "correct_index": 0,
       "explanation": "\"Fromage\" is masculine: du fromage."
@@ -197,7 +210,8 @@
       "options": [
         "un",
         "des",
-        "une"
+        "une",
+        "de"
       ],
       "correct_index": 2,
       "explanation": "\"Ville\" is feminine: une ville."
@@ -207,7 +221,8 @@
       "options": [
         "des",
         "un",
-        "une"
+        "une",
+        "de"
       ],
       "correct_index": 2,
       "explanation": "\"Robe\" is feminine: une robe."
@@ -217,7 +232,8 @@
       "options": [
         "une",
         "du",
-        "des"
+        "des",
+        "un"
       ],
       "correct_index": 2,
       "explanation": "You count apples: des pommes."
@@ -227,7 +243,8 @@
       "options": [
         "de l'",
         "du",
-        "de la"
+        "de la",
+        "des"
       ],
       "correct_index": 0,
       "explanation": "\"Huile\" starts with an h that you don't hear: de l'huile."
@@ -237,7 +254,8 @@
       "options": [
         "un",
         "une",
-        "des"
+        "des",
+        "de"
       ],
       "correct_index": 0,
       "explanation": "\"Hôtel\" is masculine: un hôtel."
@@ -247,7 +265,8 @@
       "options": [
         "de l'",
         "de la",
-        "du"
+        "du",
+        "de"
       ],
       "correct_index": 1,
       "explanation": "\"Viande\" is feminine: de la viande."
@@ -257,7 +276,8 @@
       "options": [
         "un",
         "des",
-        "une"
+        "une",
+        "de"
       ],
       "correct_index": 0,
       "explanation": "\"Arbre\" is masculine: un arbre."

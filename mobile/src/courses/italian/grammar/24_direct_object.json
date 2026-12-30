@@ -73,7 +73,8 @@
       "options": [
         "li",
         "lo",
-        "la"
+        "la",
+        "le"
       ],
       "correct_index": 1,
       "explanation": "\"Il latte\" is masculine: lo."
@@ -83,7 +84,8 @@
       "options": [
         "la",
         "le",
-        "lo"
+        "lo",
+        "li"
       ],
       "correct_index": 0,
       "explanation": "\"La ragazza\" is feminine: la."
@@ -93,7 +95,8 @@
       "options": [
         "li",
         "le",
-        "la"
+        "la",
+        "lo"
       ],
       "correct_index": 1,
       "explanation": "\"Le mele\" is feminine plural: le."
@@ -103,7 +106,8 @@
       "options": [
         "li",
         "gli",
-        "le"
+        "le",
+        "lo"
       ],
       "correct_index": 0,
       "explanation": "\"I libri\" is masculine plural: li."
@@ -113,7 +117,8 @@
       "options": [
         "gli",
         "la",
-        "lo"
+        "lo",
+        "li"
       ],
       "correct_index": 2,
       "explanation": "\"Him\" is \"lo\"."
@@ -123,7 +128,8 @@
       "options": [
         "mi",
         "te",
-        "ti"
+        "ti",
+        "tu"
       ],
       "correct_index": 2,
       "explanation": "\"You\" is \"ti\": ti amo."
@@ -133,7 +139,8 @@
       "options": [
         "ti",
         "ci",
-        "vi"
+        "vi",
+        "voi"
       ],
       "correct_index": 2,
       "explanation": "Several people: vi."
@@ -143,7 +150,8 @@
       "options": [
         "Vi",
         "Noi",
-        "Ci"
+        "Ci",
+        "Ti"
       ],
       "correct_index": 2,
       "explanation": "\"Us\" is \"ci\"."
@@ -153,7 +161,8 @@
       "options": [
         "vedere",
         "vederlo",
-        "vedo"
+        "vedo",
+        "vedi"
       ],
       "correct_index": 0,
       "explanation": "The film is already named, so no \"lo\" is needed: vedere questo film."
@@ -163,7 +172,8 @@
       "options": [
         "vederla",
         "vedere lo",
-        "vederlo"
+        "vederlo",
+        "lo vedere"
       ],
       "correct_index": 2,
       "explanation": "\"Il film\" is \"lo\", and it hangs on: vederlo."
@@ -173,7 +183,8 @@
       "options": [
         "La",
         "Lo",
-        "Le"
+        "Le",
+        "Li"
       ],
       "correct_index": 0,
       "explanation": "\"La pizza\" is feminine: la."
@@ -183,7 +194,8 @@
       "options": [
         "la ho",
         "lo",
-        "l'ho"
+        "l'ho",
+        "lui ho"
       ],
       "correct_index": 2,
       "explanation": "\"Lo ho\" becomes \"l'ho\"."
@@ -193,7 +205,8 @@
       "options": [
         "chiusa",
         "chiuso",
-        "chiuse"
+        "chiuse",
+        "chiusi"
       ],
       "correct_index": 0,
       "explanation": "With \"la\" the ending agrees: l'ho chiusa."
@@ -203,7 +216,8 @@
       "options": [
         "persi",
         "perse",
-        "perso"
+        "perso",
+        "persa"
       ],
       "correct_index": 1,
       "explanation": "With \"le\" the ending agrees: perse."
@@ -213,7 +227,8 @@
       "options": [
         "comprato",
         "comprati",
-        "comprate"
+        "comprate",
+        "comprata"
       ],
       "correct_index": 1,
       "explanation": "With \"li\" the ending agrees: comprati."
@@ -223,7 +238,8 @@
       "options": [
         "La",
         "Lo",
-        "Ti"
+        "Ti",
+        "Le"
       ],
       "correct_index": 0,
       "explanation": "The polite \"you\" is \"La\", also for a man."
@@ -233,7 +249,8 @@
       "options": [
         "Lo",
         "La",
-        "Li"
+        "Li",
+        "Le"
       ],
       "correct_index": 1,
       "explanation": "\"La cena\" is feminine: la."
@@ -243,7 +260,8 @@
       "options": [
         "ti",
         "tu",
-        "te"
+        "te",
+        "vi"
       ],
       "correct_index": 0,
       "explanation": "\"You\" in front of the verb is \"ti\"."
@@ -253,7 +271,8 @@
       "options": [
         "le",
         "gli",
-        "li"
+        "li",
+        "lo"
       ],
       "correct_index": 2,
       "explanation": "\"I fratelli\" is masculine plural: li."
@@ -263,7 +282,8 @@
       "options": [
         "lo",
         "gli",
-        "li"
+        "li",
+        "le"
       ],
       "correct_index": 2,
       "explanation": "\"Them\" is \"li\". \"Gli\" means \"to him\" or \"to them\"."
@@ -273,7 +293,8 @@
       "options": [
         "Lo",
         "Li",
-        "La"
+        "La",
+        "Le"
       ],
       "correct_index": 0,
       "explanation": "\"Il conto\" is masculine: lo."

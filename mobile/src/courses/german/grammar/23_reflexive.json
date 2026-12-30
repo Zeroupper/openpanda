@@ -63,7 +63,8 @@
       "options": [
         "mir",
         "sich",
-        "mich"
+        "mich",
+        "dich"
       ],
       "correct_index": 2,
       "explanation": "Ich freue mich."
@@ -73,7 +74,8 @@
       "options": [
         "sich",
         "dir",
-        "dich"
+        "dich",
+        "euch"
       ],
       "correct_index": 2,
       "explanation": "Du beeilst dich."
@@ -83,7 +85,8 @@
       "options": [
         "ihm",
         "ihn",
-        "sich"
+        "sich",
+        "er"
       ],
       "correct_index": 2,
       "explanation": "Er beeilt sich."
@@ -93,7 +96,8 @@
       "options": [
         "sich",
         "uns",
-        "unser"
+        "unser",
+        "euch"
       ],
       "correct_index": 1,
       "explanation": "Wir treffen uns."
@@ -103,7 +107,8 @@
       "options": [
         "sich",
         "ihr",
-        "euch"
+        "euch",
+        "euer"
       ],
       "correct_index": 2,
       "explanation": "Ihr trefft euch."
@@ -113,7 +118,8 @@
       "options": [
         "sich",
         "sie",
-        "ihnen"
+        "ihnen",
+        "ihr"
       ],
       "correct_index": 0,
       "explanation": "They: sie freuen sich."
@@ -123,7 +129,8 @@
       "options": [
         "Sie",
         "sich",
-        "Ihnen"
+        "Ihnen",
+        "Ihr"
       ],
       "correct_index": 1,
       "explanation": "The polite \"Sie\" takes \"sich\"."
@@ -133,7 +140,8 @@
       "options": [
         "mir",
         "sich",
-        "mich"
+        "mich",
+        "mein"
       ],
       "correct_index": 0,
       "explanation": "\"Die Hände\" is the object, so it is \"mir\"."
@@ -143,7 +151,8 @@
       "options": [
         "mir",
         "mein",
-        "mich"
+        "mich",
+        "sich"
       ],
       "correct_index": 2,
       "explanation": "There is no other object, so it is \"mich\"."
@@ -153,7 +162,8 @@
       "options": [
         "dich",
         "dir",
-        "sich"
+        "sich",
+        "du"
       ],
       "correct_index": 1,
       "explanation": "\"Die Zähne\" is the object, so it is \"dir\"."
@@ -163,7 +173,8 @@
       "options": [
         "ihr",
         "sich",
-        "sie"
+        "sie",
+        "ihn"
       ],
       "correct_index": 1,
       "explanation": "Sie (she) fühlt sich."
@@ -173,7 +184,8 @@
       "options": [
         "war",
         "bin",
-        "habe"
+        "habe",
+        "hat"
       ],
       "correct_index": 2,
       "explanation": "In the past these verbs take \"haben\"."
@@ -183,7 +195,8 @@
       "options": [
         "sich",
         "dich",
-        "dir"
+        "dir",
+        "dein"
       ],
       "correct_index": 1,
       "explanation": "Du erinnerst dich."
@@ -193,7 +206,8 @@
       "options": [
         "wir",
         "sich",
-        "uns"
+        "uns",
+        "unser"
       ],
       "correct_index": 2,
       "explanation": "Wir ruhen uns aus."
@@ -203,7 +217,8 @@
       "options": [
         "mir",
         "mich",
-        "sich"
+        "sich",
+        "ich"
       ],
       "correct_index": 1,
       "explanation": "It still agrees with \"ich\": ich muss mich beeilen."
@@ -213,7 +228,8 @@
       "options": [
         "ihr",
         "sich",
-        "euch"
+        "euch",
+        "euer"
       ],
       "correct_index": 2,
       "explanation": "Ihr entschuldigt euch."
@@ -223,7 +239,8 @@
       "options": [
         "dich",
         "sich",
-        "dir"
+        "dir",
+        "du"
       ],
       "correct_index": 0,
       "explanation": "Du interessierst dich."
@@ -233,7 +250,8 @@
       "options": [
         "dich",
         "dir",
-        "sich"
+        "sich",
+        "dein"
       ],
       "correct_index": 1,
       "explanation": "\"Die Haare\" is the object, so it is \"dir\"."
@@ -243,7 +261,8 @@
       "options": [
         "dich",
         "dir",
-        "sich"
+        "sich",
+        "du"
       ],
       "correct_index": 0,
       "explanation": "Du ärgerst dich."
@@ -253,7 +272,8 @@
       "options": [
         "sich",
         "ihnen",
-        "sie"
+        "sie",
+        "ihr"
       ],
       "correct_index": 0,
       "explanation": "\"Each other\" is also \"sich\"."
@@ -263,7 +283,8 @@
       "options": [
         "mich",
         "sich",
-        "mir"
+        "mir",
+        "mein"
       ],
       "correct_index": 2,
       "explanation": "\"Die Jacke\" is the object, so it is \"mir\"."

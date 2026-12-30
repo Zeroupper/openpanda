@@ -67,7 +67,8 @@
       "options": [
         "C'è",
         "Ci sono",
-        "È"
+        "È",
+        "Sono"
       ],
       "correct_index": 0,
       "explanation": "One dog: c'è."
@@ -77,7 +78,8 @@
       "options": [
         "Ci sono",
         "Sono",
-        "C'è"
+        "C'è",
+        "È"
       ],
       "correct_index": 0,
       "explanation": "Several people: ci sono."
@@ -87,7 +89,8 @@
       "options": [
         "ci sono",
         "c'è",
-        "sono"
+        "sono",
+        "è"
       ],
       "correct_index": 1,
       "explanation": "Milk is not counted, so it is singular: non c'è latte."
@@ -97,7 +100,8 @@
       "options": [
         "C'è",
         "Ci sono",
-        "È"
+        "È",
+        "Sono"
       ],
       "correct_index": 0,
       "explanation": "One bank: c'è una banca?"
@@ -107,7 +111,8 @@
       "options": [
         "c'è un",
         "è",
-        "sono"
+        "sono",
+        "ci sono"
       ],
       "correct_index": 1,
       "explanation": "You say where the cat is: è."
@@ -117,7 +122,8 @@
       "options": [
         "ci sono delle",
         "sono",
-        "è"
+        "è",
+        "c'è"
       ],
       "correct_index": 1,
       "explanation": "You say where the shoes are: sono."
@@ -127,7 +133,8 @@
       "options": [
         "ci sono",
         "c'è",
-        "è"
+        "è",
+        "sono"
       ],
       "correct_index": 0,
       "explanation": "Two windows: ci sono."
@@ -137,7 +144,8 @@
       "options": [
         "c'è",
         "ci sono",
-        "è"
+        "è",
+        "c'è un"
       ],
       "correct_index": 1,
       "explanation": "Several students: ci sono."
@@ -147,7 +155,8 @@
       "options": [
         "sotto",
         "sopra",
-        "dietro"
+        "dietro",
+        "accanto"
       ],
       "correct_index": 0,
       "explanation": "\"Under\" is \"sotto\"."
@@ -157,7 +166,8 @@
       "options": [
         "alla",
         "della",
-        "la"
+        "la",
+        "dalla"
       ],
       "correct_index": 0,
       "explanation": "\"Next to\" is \"accanto a\", and a + la is \"alla\"."
@@ -167,7 +177,8 @@
       "options": [
         "sotto",
         "tra",
-        "sopra"
+        "sopra",
+        "dietro"
       ],
       "correct_index": 1,
       "explanation": "\"Between\" is \"tra\" or \"fra\"."
@@ -177,7 +188,8 @@
       "options": [
         "alla",
         "della",
-        "nella"
+        "nella",
+        "dalla"
       ],
       "correct_index": 0,
       "explanation": "\"In front of\" is \"davanti a\", and a + la is \"alla\"."
@@ -187,7 +199,8 @@
       "options": [
         "sono",
         "c'è",
-        "ci sono"
+        "ci sono",
+        "è"
       ],
       "correct_index": 1,
       "explanation": "One supermarket: c'è."
@@ -197,7 +210,8 @@
       "options": [
         "Ci sono",
         "C'è",
-        "È"
+        "È",
+        "Siamo"
       ],
       "correct_index": 0,
       "explanation": "Several problems: ci sono."
@@ -207,7 +221,8 @@
       "options": [
         "c'è",
         "è",
-        "ci sono"
+        "ci sono",
+        "sono"
       ],
       "correct_index": 2,
       "explanation": "Several tickets: non ci sono."
@@ -217,7 +232,8 @@
       "options": [
         "ci sono",
         "sono",
-        "c'è"
+        "c'è",
+        "è"
       ],
       "correct_index": 2,
       "explanation": "\"The sun is shining\" is \"c'è il sole\"."
@@ -227,7 +243,8 @@
       "options": [
         "sono",
         "è",
-        "ci sono"
+        "ci sono",
+        "c'è"
       ],
       "correct_index": 0,
       "explanation": "You ask where they are, and glasses are plural: sono."
@@ -237,7 +254,8 @@
       "options": [
         "tra",
         "sopra",
-        "dietro"
+        "dietro",
+        "sotto"
       ],
       "correct_index": 2,
       "explanation": "\"Behind\" is \"dietro\"."
@@ -247,7 +265,8 @@
       "options": [
         "ci sono",
         "è",
-        "c'è"
+        "c'è",
+        "sono"
       ],
       "correct_index": 0,
       "explanation": "Three museums: ci sono."
@@ -257,7 +276,8 @@
       "options": [
         "C'è",
         "Ci sono",
-        "Sono"
+        "Sono",
+        "È"
       ],
       "correct_index": 0,
       "explanation": "\"Qualcuno\" is singular: c'è qualcuno?"

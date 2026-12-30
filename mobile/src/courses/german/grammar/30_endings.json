@@ -83,7 +83,8 @@
       "options": [
         "alten",
         "alte",
-        "altem"
+        "altem",
+        "altes"
       ],
       "correct_index": 0,
       "explanation": "After \"dem\" it is always -en."
@@ -93,7 +94,8 @@
       "options": [
         "kleine",
         "kleinen",
-        "kleiner"
+        "kleiner",
+        "kleines"
       ],
       "correct_index": 1,
       "explanation": "After \"einer\" in the dative it is always -en."
@@ -103,7 +105,8 @@
       "options": [
         "jungen",
         "jungem",
-        "junger"
+        "junger",
+        "junge"
       ],
       "correct_index": 0,
       "explanation": "After \"ihrem\" it is always -en."
@@ -113,7 +116,8 @@
       "options": [
         "starkes",
         "starker",
-        "starken"
+        "starken",
+        "starke"
       ],
       "correct_index": 2,
       "explanation": "\"Den Kaffee\" without the article: starken Kaffee."
@@ -123,7 +127,8 @@
       "options": [
         "Kalter",
         "Kalte",
-        "Kaltes"
+        "Kaltes",
+        "Kalten"
       ],
       "correct_index": 2,
       "explanation": "\"Das Wasser\" without the article: kaltes Wasser."
@@ -133,7 +138,8 @@
       "options": [
         "Frische",
         "Frischer",
-        "Frisches"
+        "Frisches",
+        "Frischen"
       ],
       "correct_index": 0,
       "explanation": "\"Die Milch\" without the article: frische Milch."
@@ -143,7 +149,8 @@
       "options": [
         "netten",
         "nette",
-        "netter"
+        "netter",
+        "nettes"
       ],
       "correct_index": 1,
       "explanation": "After \"viele\" it is -e: nette Leute."
@@ -153,7 +160,8 @@
       "options": [
         "neuen",
         "neues",
-        "neue"
+        "neue",
+        "neuer"
       ],
       "correct_index": 2,
       "explanation": "After a number it is -e: zwei neue Hemden."
@@ -163,7 +171,8 @@
       "options": [
         "frischem",
         "frischer",
-        "frischen"
+        "frischen",
+        "frisches"
       ],
       "correct_index": 0,
       "explanation": "\"Mit dem Käse\" without the article: mit frischem Käse."
@@ -173,7 +182,8 @@
       "options": [
         "warmem",
         "warmer",
-        "warmen"
+        "warmen",
+        "warme"
       ],
       "correct_index": 1,
       "explanation": "\"Mit der Milch\" without the article: mit warmer Milch."
@@ -183,7 +193,8 @@
       "options": [
         "alte",
         "alten",
-        "alter"
+        "alter",
+        "altes"
       ],
       "correct_index": 1,
       "explanation": "After \"der\" in the dative it is always -en."
@@ -193,7 +204,8 @@
       "options": [
         "gute",
         "gutem",
-        "guten"
+        "guten",
+        "guter"
       ],
       "correct_index": 2,
       "explanation": "After \"meinen\" in the dative it is always -en."
@@ -203,7 +215,8 @@
       "options": [
         "Guter",
         "Gute",
-        "Gutes"
+        "Gutes",
+        "Guten"
       ],
       "correct_index": 0,
       "explanation": "\"Der Wein\" without the article: guter Wein."
@@ -213,7 +226,8 @@
       "options": [
         "weißen",
         "weiße",
-        "weißem"
+        "weißem",
+        "weißes"
       ],
       "correct_index": 0,
       "explanation": "After \"dem\" it is always -en."
@@ -223,7 +237,8 @@
       "options": [
         "lange",
         "langer",
-        "langen"
+        "langen",
+        "langes"
       ],
       "correct_index": 0,
       "explanation": "\"Die Haare\" without the article: lange Haare."
@@ -233,7 +248,8 @@
       "options": [
         "letzte",
         "letzten",
-        "letztem"
+        "letztem",
+        "letztes"
       ],
       "correct_index": 1,
       "explanation": "After \"dem\" it is always -en."
@@ -243,7 +259,8 @@
       "options": [
         "große",
         "großen",
-        "großer"
+        "großer",
+        "großes"
       ],
       "correct_index": 1,
       "explanation": "\"Alle\" works like \"die\" in the plural: -en."
@@ -253,7 +270,8 @@
       "options": [
         "kleiner",
         "kleine",
-        "kleinen"
+        "kleinen",
+        "kleines"
       ],
       "correct_index": 1,
       "explanation": "After \"einige\" it is -e: kleine Fragen."
@@ -263,7 +281,8 @@
       "options": [
         "schönen",
         "schönes",
-        "schöner"
+        "schöner",
+        "schöne"
       ],
       "correct_index": 1,
       "explanation": "\"Das Wetter\" without the article: schönes Wetter."
@@ -273,7 +292,8 @@
       "options": [
         "italienische",
         "italienischen",
-        "italienischem"
+        "italienischem",
+        "italienisches"
       ],
       "correct_index": 1,
       "explanation": "After \"diesem\" it is always -en."
@@ -283,7 +303,8 @@
       "options": [
         "freundlicher",
         "freundlichen",
-        "freundliche"
+        "freundliche",
+        "freundlichem"
       ],
       "correct_index": 1,
       "explanation": "\"Mit den Grüßen\" without the article: mit freundlichen Grüßen."

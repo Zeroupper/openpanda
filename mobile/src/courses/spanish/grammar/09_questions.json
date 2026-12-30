@@ -63,7 +63,8 @@
       "options": [
         "Dónde",
         "Cuándo",
-        "Quién"
+        "Quién",
+        "Qué"
       ],
       "correct_index": 0,
       "explanation": "The answer is a place: dónde."
@@ -73,7 +74,8 @@
       "options": [
         "Dónde",
         "Cuánto",
-        "Cuándo"
+        "Cuándo",
+        "Quién"
       ],
       "correct_index": 2,
       "explanation": "The answer is a time: cuándo."
@@ -83,7 +85,8 @@
       "options": [
         "Quién",
         "Dónde",
-        "Cuándo"
+        "Cuándo",
+        "Cuánto"
       ],
       "correct_index": 0,
       "explanation": "The answer is a person: quién."
@@ -93,7 +96,8 @@
       "options": [
         "Cuántos",
         "Cuándo",
-        "Cuánto"
+        "Cuánto",
+        "Cómo"
       ],
       "correct_index": 2,
       "explanation": "A price is \"cuánto\"; it does not change in front of a verb."
@@ -103,7 +107,8 @@
       "options": [
         "Cómo",
         "Quién",
-        "Cuál"
+        "Cuál",
+        "Qué"
       ],
       "correct_index": 0,
       "explanation": "\"How\" is \"cómo\"."
@@ -113,7 +118,8 @@
       "options": [
         "Cuándo",
         "Porque",
-        "Por qué"
+        "Por qué",
+        "Dónde"
       ],
       "correct_index": 2,
       "explanation": "\"Why\" is two words with an accent; \"porque\" is \"because\"."
@@ -123,7 +129,8 @@
       "options": [
         "Cuántos",
         "Cuánto",
-        "Cuántas"
+        "Cuántas",
+        "Cuánta"
       ],
       "correct_index": 0,
       "explanation": "\"Hermanos\" is masculine plural: cuántos."
@@ -133,7 +140,8 @@
       "options": [
         "Cuántos",
         "Cuántas",
-        "Cuánto"
+        "Cuánto",
+        "Cuánta"
       ],
       "correct_index": 1,
       "explanation": "\"Horas\" is feminine plural: cuántas."
@@ -143,7 +151,8 @@
       "options": [
         "De",
         "En",
-        "A"
+        "A",
+        "Por"
       ],
       "correct_index": 0,
       "explanation": "\"From\" goes in front in Spanish: ¿de dónde?"
@@ -153,7 +162,8 @@
       "options": [
         "Quién",
         "Qué",
-        "Dónde"
+        "Dónde",
+        "Cuándo"
       ],
       "correct_index": 1,
       "explanation": "The answer is a thing or an action: qué."
@@ -163,7 +173,8 @@
       "options": [
         "dónde",
         "qué",
-        "quién"
+        "quién",
+        "cuándo"
       ],
       "correct_index": 2,
       "explanation": "The answer is a person: con quién."
@@ -173,7 +184,8 @@
       "options": [
         "¿Eres comer carne?",
         "¿Comes carne?",
-        "¿Haces comer carne?"
+        "¿Haces comer carne?",
+        "¿Haces comes carne?"
       ],
       "correct_index": 1,
       "explanation": "Spanish has no word for \"do\": the verb alone is enough."
@@ -183,7 +195,8 @@
       "options": [
         "Cuánto",
         "Cuántas",
-        "Cuánta"
+        "Cuánta",
+        "Cuántos"
       ],
       "correct_index": 2,
       "explanation": "\"Agua\" is feminine: cuánta."
@@ -193,7 +206,8 @@
       "options": [
         "vez",
         "hora",
-        "tiempo"
+        "tiempo",
+        "día"
       ],
       "correct_index": 1,
       "explanation": "You ask for the time of day with \"hora\"."
@@ -203,7 +217,8 @@
       "options": [
         "Cuándo",
         "Quién",
-        "Dónde"
+        "Dónde",
+        "Cuánto"
       ],
       "correct_index": 0,
       "explanation": "The answer is a day: \"cuándo\"."
@@ -213,7 +228,8 @@
       "options": [
         "Cuándo",
         "Dónde",
-        "Cuánto"
+        "Cuánto",
+        "Quién"
       ],
       "correct_index": 1,
       "explanation": "The answer is a place: \"dónde\"."
@@ -223,7 +239,8 @@
       "options": [
         "Cuánta",
         "Cuántos",
-        "Cuántas"
+        "Cuántas",
+        "Cuánto"
       ],
       "correct_index": 2,
       "explanation": "\"Personas\" is feminine and several: \"cuántas\"."
@@ -233,7 +250,8 @@
       "options": [
         "Quién",
         "Qué",
-        "Cómo"
+        "Cómo",
+        "Cuál"
       ],
       "correct_index": 2,
       "explanation": "Asking for a name is \"cómo te llamas\"."
@@ -243,7 +261,8 @@
       "options": [
         "quién",
         "cuándo",
-        "qué"
+        "qué",
+        "dónde"
       ],
       "correct_index": 0,
       "explanation": "The answer is a person: \"quién\"."
@@ -253,7 +272,8 @@
       "options": [
         "Quiénes",
         "Cuáles",
-        "Quién"
+        "Quién",
+        "Qué"
       ],
       "correct_index": 0,
       "explanation": "Several people: \"quiénes\"."

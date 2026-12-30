@@ -61,7 +61,8 @@
       "options": [
         "spist",
         "spiste",
-        "spiset"
+        "spiset",
+        "spise"
       ],
       "correct_index": 0,
       "explanation": "The form after \"har\" is \"spist\"."
@@ -71,7 +72,8 @@
       "options": [
         "arbejdt",
         "arbejdet",
-        "arbejdede"
+        "arbejdede",
+        "arbejder"
       ],
       "correct_index": 1,
       "explanation": "\"Arbejde\" becomes \"arbejdet\"."
@@ -81,7 +83,8 @@
       "options": [
         "har",
         "er",
-        "bliver"
+        "bliver",
+        "gør"
       ],
       "correct_index": 1,
       "explanation": "It has moved away, so use \"er\"."
@@ -91,7 +94,8 @@
       "options": [
         "blev",
         "har",
-        "er"
+        "er",
+        "gør"
       ],
       "correct_index": 2,
       "explanation": "Going somewhere takes \"er\"."
@@ -101,7 +105,8 @@
       "options": [
         "er",
         "har",
-        "blev"
+        "blev",
+        "bliver"
       ],
       "correct_index": 1,
       "explanation": "Seeing is no movement: har."
@@ -111,7 +116,8 @@
       "options": [
         "er",
         "har",
-        "bliver"
+        "bliver",
+        "gør"
       ],
       "correct_index": 0,
       "explanation": "\"Blive\" is a change and takes \"er\"."
@@ -121,7 +127,8 @@
       "options": [
         "bliver",
         "har",
-        "er"
+        "er",
+        "blev"
       ],
       "correct_index": 1,
       "explanation": "Buying takes \"har\"."
@@ -131,7 +138,8 @@
       "options": [
         "har",
         "gør",
-        "er"
+        "er",
+        "blev"
       ],
       "correct_index": 2,
       "explanation": "Coming takes \"er\"."
@@ -141,7 +149,8 @@
       "options": [
         "skrevet",
         "skrivet",
-        "skrev"
+        "skrev",
+        "skrive"
       ],
       "correct_index": 0,
       "explanation": "\"Skrive\" becomes \"skrevet\"."
@@ -151,7 +160,8 @@
       "options": [
         "værede",
         "været",
-        "var"
+        "var",
+        "være"
       ],
       "correct_index": 1,
       "explanation": "\"Være\" becomes \"været\"."
@@ -161,7 +171,8 @@
       "options": [
         "gjort",
         "gøret",
-        "gjorde"
+        "gjorde",
+        "gøre"
       ],
       "correct_index": 0,
       "explanation": "\"Gøre\" becomes \"gjort\"."
@@ -171,7 +182,8 @@
       "options": [
         "har set",
         "er set",
-        "så"
+        "så",
+        "ser"
       ],
       "correct_index": 2,
       "explanation": "\"I går\" is a finished time: use the past."
@@ -181,7 +193,8 @@
       "options": [
         "er været",
         "har været",
-        "var"
+        "var",
+        "er"
       ],
       "correct_index": 2,
       "explanation": "\"Sidste år\" is a finished time: use the past."
@@ -191,7 +204,8 @@
       "options": [
         "findet",
         "fandt",
-        "fundet"
+        "fundet",
+        "finde"
       ],
       "correct_index": 2,
       "explanation": "\"Finde\" becomes \"fundet\"."
@@ -201,7 +215,8 @@
       "options": [
         "gaven",
         "givet",
-        "gav"
+        "gav",
+        "give"
       ],
       "correct_index": 1,
       "explanation": "\"Give\" becomes \"givet\"."
@@ -211,7 +226,8 @@
       "options": [
         "har",
         "er",
-        "blev"
+        "blev",
+        "gør"
       ],
       "correct_index": 1,
       "explanation": "He has left for another place: er."
@@ -221,7 +237,8 @@
       "options": [
         "sagt",
         "sagde",
-        "siget"
+        "siget",
+        "sige"
       ],
       "correct_index": 0,
       "explanation": "\"Sige\" becomes \"sagt\"."
@@ -231,7 +248,8 @@
       "options": [
         "bor",
         "boede",
-        "boet"
+        "boet",
+        "bo"
       ],
       "correct_index": 2,
       "explanation": "After \"har\" comes \"boet\"."
@@ -241,7 +259,8 @@
       "options": [
         "er",
         "var har",
-        "har"
+        "har",
+        "blev"
       ],
       "correct_index": 0,
       "explanation": "\"Blive\" takes \"er\"."
@@ -251,7 +270,8 @@
       "options": [
         "tabte",
         "tabt",
-        "taber"
+        "taber",
+        "tabe"
       ],
       "correct_index": 1,
       "explanation": "After \"har\" comes \"tabt\"."

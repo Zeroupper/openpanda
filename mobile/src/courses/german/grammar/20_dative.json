@@ -76,7 +76,8 @@
       "options": [
         "den",
         "der",
-        "dem"
+        "dem",
+        "das"
       ],
       "correct_index": 2,
       "explanation": "\"Mit\" takes the dative. Der Bus: mit dem Bus."
@@ -86,7 +87,8 @@
       "options": [
         "die",
         "der",
-        "dem"
+        "dem",
+        "den"
       ],
       "correct_index": 1,
       "explanation": "\"Aus\" takes the dative. Die Schule: aus der Schule."
@@ -96,7 +98,8 @@
       "options": [
         "dem",
         "das",
-        "der"
+        "der",
+        "den"
       ],
       "correct_index": 0,
       "explanation": "\"Mit\" takes the dative. Das Kind: mit dem Kind."
@@ -106,7 +109,8 @@
       "options": [
         "meinem",
         "meine",
-        "meinen"
+        "meinen",
+        "meiner"
       ],
       "correct_index": 2,
       "explanation": "\"Bei\" takes the dative. The plural: bei meinen Eltern."
@@ -116,7 +120,8 @@
       "options": [
         "der",
         "dem",
-        "die"
+        "die",
+        "den"
       ],
       "correct_index": 0,
       "explanation": "\"Mit\" takes the dative. Die Lehrerin: mit der Lehrerin."
@@ -126,7 +131,8 @@
       "options": [
         "bei der",
         "beim",
-        "zur"
+        "zur",
+        "im"
       ],
       "correct_index": 1,
       "explanation": "Bei + dem is \"beim\"."
@@ -136,7 +142,8 @@
       "options": [
         "dein",
         "deinen",
-        "deinem"
+        "deinem",
+        "deine"
       ],
       "correct_index": 2,
       "explanation": "\"Mit\" takes the dative. Der Hund: mit deinem Hund."
@@ -146,7 +153,8 @@
       "options": [
         "einem",
         "eine",
-        "einer"
+        "einer",
+        "einen"
       ],
       "correct_index": 2,
       "explanation": "\"Seit\" takes the dative. Die Woche: seit einer Woche."
@@ -156,7 +164,8 @@
       "options": [
         "einem",
         "einer",
-        "ein"
+        "ein",
+        "einen"
       ],
       "correct_index": 0,
       "explanation": "\"Seit\" takes the dative. Das Jahr: seit einem Jahr."
@@ -166,7 +175,8 @@
       "options": [
         "meiner",
         "meine",
-        "meinem"
+        "meinem",
+        "meinen"
       ],
       "correct_index": 0,
       "explanation": "\"Von\" takes the dative. Die Freundin: von meiner Freundin."
@@ -176,7 +186,8 @@
       "options": [
         "zum",
         "zur",
-        "zu"
+        "zu",
+        "ins"
       ],
       "correct_index": 1,
       "explanation": "Zu + der is \"zur\". Die Bäckerei: zur Bäckerei."
@@ -186,7 +197,8 @@
       "options": [
         "zur",
         "zu",
-        "zum"
+        "zum",
+        "in"
       ],
       "correct_index": 2,
       "explanation": "Zu + dem is \"zum\". Der Flughafen: zum Flughafen."
@@ -196,7 +208,8 @@
       "options": [
         "Kinder",
         "Kinders",
-        "Kindern"
+        "Kindern",
+        "Kind"
       ],
       "correct_index": 2,
       "explanation": "In the dative plural the noun gets an extra -n: Kindern."
@@ -206,7 +219,8 @@
       "options": [
         "der",
         "das",
-        "dem"
+        "dem",
+        "den"
       ],
       "correct_index": 2,
       "explanation": "\"Nach\" takes the dative. Das Essen: nach dem Essen."
@@ -216,7 +230,8 @@
       "options": [
         "sein",
         "seinem",
-        "seinen"
+        "seinen",
+        "seiner"
       ],
       "correct_index": 1,
       "explanation": "\"Mit\" takes the dative. Das Fahrrad: mit seinem Fahrrad."
@@ -226,7 +241,8 @@
       "options": [
         "ihrer",
         "ihrem",
-        "ihre"
+        "ihre",
+        "ihren"
       ],
       "correct_index": 0,
       "explanation": "\"Bei\" takes the dative. Die Mutter: bei ihrer Mutter."
@@ -236,7 +252,8 @@
       "options": [
         "aus dem",
         "aus das",
-        "aus der"
+        "aus der",
+        "aus den"
       ],
       "correct_index": 0,
       "explanation": "\"Aus\" takes the dative. Das Internet: aus dem Internet."
@@ -246,7 +263,8 @@
       "options": [
         "den",
         "der",
-        "die"
+        "die",
+        "dem"
       ],
       "correct_index": 0,
       "explanation": "\"Von\" takes the dative. The plural: von den Großeltern."
@@ -256,7 +274,8 @@
       "options": [
         "dem",
         "der",
-        "die"
+        "die",
+        "den"
       ],
       "correct_index": 1,
       "explanation": "\"Nach\" takes the dative. Die Arbeit: nach der Arbeit."
@@ -266,7 +285,8 @@
       "options": [
         "aus",
         "von der",
-        "vom"
+        "vom",
+        "von den"
       ],
       "correct_index": 2,
       "explanation": "Von + dem is \"vom\". Der Zahnarzt: vom Zahnarzt."
@@ -276,7 +296,8 @@
       "options": [
         "ein",
         "einen",
-        "einem"
+        "einem",
+        "einer"
       ],
       "correct_index": 1,
       "explanation": "\"Für\" does not take the dative, but the accusative: für einen Freund."

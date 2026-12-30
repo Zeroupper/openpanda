@@ -39,7 +39,8 @@
       "options": [
         "listening",
         "to listen",
-        "listen"
+        "listen",
+        "listened"
       ],
       "correct_index": 0,
       "explanation": "'enjoy' után -ing alak."
@@ -49,7 +50,8 @@
       "options": [
         "buying",
         "to buy",
-        "buy"
+        "buy",
+        "bought"
       ],
       "correct_index": 1,
       "explanation": "'want' után 'to + alapige'."
@@ -59,7 +61,8 @@
       "options": [
         "to paint",
         "painting",
-        "paint"
+        "paint",
+        "painted"
       ],
       "correct_index": 1,
       "explanation": "'finish' után -ing alak."
@@ -69,7 +72,8 @@
       "options": [
         "playing",
         "play",
-        "played"
+        "played",
+        "plays"
       ],
       "correct_index": 0,
       "explanation": "Az 'love' ige után -ing alak következik."
@@ -79,7 +83,8 @@
       "options": [
         "catch",
         "catching",
-        "to catch"
+        "to catch",
+        "caught"
       ],
       "correct_index": 2,
       "explanation": "A 'need' ige után 'to' + alapige áll."
@@ -89,7 +94,8 @@
       "options": [
         "opening",
         "to open",
-        "open"
+        "open",
+        "opened"
       ],
       "correct_index": 0,
       "explanation": "A 'mind' ige után -ing alak következik."
@@ -99,7 +105,8 @@
       "options": [
         "waking up",
         "wake up",
-        "woke up"
+        "woke up",
+        "wakes up"
       ],
       "correct_index": 0,
       "explanation": "A 'hate' ige után -ing alak következik."
@@ -109,7 +116,8 @@
       "options": [
         "becoming",
         "to become",
-        "become"
+        "become",
+        "became"
       ],
       "correct_index": 1,
       "explanation": "A 'would like' után 'to' + alapige áll."
@@ -119,7 +127,8 @@
       "options": [
         "eat",
         "eating",
-        "to eat"
+        "to eat",
+        "ate"
       ],
       "correct_index": 1,
       "explanation": "stop + -ing = abbahagy valamit. (stop + to = megáll, hogy valamit tegyen.)"
@@ -129,7 +138,8 @@
       "options": [
         "buying",
         "to buy",
-        "buy"
+        "buy",
+        "bought"
       ],
       "correct_index": 1,
       "explanation": "A 'decide' ige után 'to' + alapige áll."
@@ -139,7 +149,8 @@
       "options": [
         "see",
         "seeing",
-        "to see"
+        "to see",
+        "saw"
       ],
       "correct_index": 2,
       "explanation": "A 'hope' ige után 'to' + alapige áll."
@@ -149,7 +160,8 @@
       "options": [
         "run",
         "ran",
-        "running"
+        "running",
+        "runs"
       ],
       "correct_index": 2,
       "explanation": "A 'like' ige után -ing alak következik."
@@ -159,7 +171,8 @@
       "options": [
         "going",
         "to go",
-        "go"
+        "go",
+        "went"
       ],
       "correct_index": 1,
       "explanation": "A 'plan' ige után 'to' + alapige áll."
@@ -169,7 +182,8 @@
       "options": [
         "completing",
         "to complete",
-        "complete"
+        "complete",
+        "completed"
       ],
       "correct_index": 0,
       "explanation": "A 'finish' ige után -ing alak következik."
@@ -179,7 +193,8 @@
       "options": [
         "becoming",
         "to become",
-        "become"
+        "become",
+        "became"
       ],
       "correct_index": 1,
       "explanation": "A 'want' ige után 'to' + alapige áll."
@@ -189,7 +204,8 @@
       "options": [
         "to walk",
         "walk",
-        "walking"
+        "walking",
+        "walked"
       ],
       "correct_index": 2,
       "explanation": "Az 'enjoy' ige után -ing alak következik."
@@ -199,7 +215,8 @@
       "options": [
         "having",
         "to have",
-        "have"
+        "have",
+        "had"
       ],
       "correct_index": 1,
       "explanation": "A 'need' ige után 'to' + alapige áll."
@@ -209,7 +226,8 @@
       "options": [
         "sit",
         "sat",
-        "sitting"
+        "sitting",
+        "sits"
       ],
       "correct_index": 2,
       "explanation": "A 'hate' ige után -ing alak következik."
@@ -219,7 +237,8 @@
       "options": [
         "drinking",
         "to drink",
-        "drink"
+        "drink",
+        "drunk"
       ],
       "correct_index": 1,
       "explanation": "A 'would like' után 'to' + alapige áll."
@@ -229,7 +248,8 @@
       "options": [
         "to smoke",
         "smoking",
-        "smoke"
+        "smoke",
+        "smoked"
       ],
       "correct_index": 1,
       "explanation": "A 'stop' ige után -ing alak következik."
@@ -239,7 +259,8 @@
       "options": [
         "finding",
         "to find",
-        "find"
+        "find",
+        "found"
       ],
       "correct_index": 1,
       "explanation": "A 'decide' ige után 'to' + alapige áll."
@@ -249,7 +270,8 @@
       "options": [
         "meeting",
         "to meet",
-        "meet"
+        "meet",
+        "met"
       ],
       "correct_index": 1,
       "explanation": "A 'hope' ige után 'to' + alapige áll."
@@ -259,7 +281,8 @@
       "options": [
         "visit",
         "visiting",
-        "visited"
+        "visited",
+        "visits"
       ],
       "correct_index": 1,
       "explanation": "A 'like' ige után -ing alak következik."
@@ -269,7 +292,8 @@
       "options": [
         "to marry",
         "marrying",
-        "marry"
+        "marry",
+        "married"
       ],
       "correct_index": 0,
       "explanation": "A 'plan' ige után 'to' + alapige áll."
@@ -279,7 +303,8 @@
       "options": [
         "spending time",
         "spend time",
-        "spent time"
+        "spent time",
+        "spends time"
       ],
       "correct_index": 0,
       "explanation": "Az 'love' ige után -ing alak következik."
@@ -289,7 +314,8 @@
       "options": [
         "to wait",
         "waiting",
-        "wait"
+        "wait",
+        "waited"
       ],
       "correct_index": 1,
       "explanation": "A 'mind' ige után -ing alak következik."
@@ -299,7 +325,8 @@
       "options": [
         "studying",
         "to study",
-        "study"
+        "study",
+        "studied"
       ],
       "correct_index": 1,
       "explanation": "A 'want' ige után 'to' + alapige áll."
@@ -309,7 +336,8 @@
       "options": [
         "reading",
         "to read",
-        "read"
+        "read",
+        "reads"
       ],
       "correct_index": 0,
       "explanation": "Az 'enjoy' ige után -ing alak következik."
@@ -319,7 +347,8 @@
       "options": [
         "buying",
         "to buy",
-        "buy"
+        "buy",
+        "bought"
       ],
       "correct_index": 1,
       "explanation": "A 'need' ige után 'to' + alapige áll."
@@ -327,9 +356,10 @@
     {
       "prompt": "They hate ___ in winter.",
       "options": [
-        "travel",
+        "to traveling",
         "traveled",
-        "traveling"
+        "traveling",
+        "travels"
       ],
       "correct_index": 2,
       "explanation": "A 'hate' ige után -ing alak következik."
@@ -339,7 +369,8 @@
       "options": [
         "to live",
         "living",
-        "live"
+        "live",
+        "lived"
       ],
       "correct_index": 0,
       "explanation": "A 'would like' után 'to' + alapige áll."
@@ -349,7 +380,8 @@
       "options": [
         "run",
         "running",
-        "ran"
+        "ran",
+        "runs"
       ],
       "correct_index": 1,
       "explanation": "A 'stop' ige után -ing alak következik."
@@ -359,7 +391,8 @@
       "options": [
         "to leave",
         "leaving",
-        "leave"
+        "leave",
+        "left"
       ],
       "correct_index": 0,
       "explanation": "A 'decide' ige után 'to' + alapige áll."
@@ -369,7 +402,8 @@
       "options": [
         "passing",
         "to pass",
-        "pass"
+        "pass",
+        "passed"
       ],
       "correct_index": 1,
       "explanation": "A 'hope' ige után 'to' + alapige áll."
@@ -379,7 +413,8 @@
       "options": [
         "listen",
         "listening",
-        "listened"
+        "listened",
+        "listens"
       ],
       "correct_index": 1,
       "explanation": "A 'like' ige után -ing alak következik."
@@ -389,7 +424,8 @@
       "options": [
         "buying",
         "to buy",
-        "buy"
+        "buy",
+        "bought"
       ],
       "correct_index": 1,
       "explanation": "A 'plan' ige után 'to' + alapige áll."
@@ -399,7 +435,8 @@
       "options": [
         "relaxing",
         "relax",
-        "relaxed"
+        "relaxed",
+        "relaxes"
       ],
       "correct_index": 0,
       "explanation": "Az 'love' ige után -ing alak következik."
@@ -409,7 +446,8 @@
       "options": [
         "to wash",
         "washing",
-        "wash"
+        "wash",
+        "washed"
       ],
       "correct_index": 1,
       "explanation": "A 'mind' ige után -ing alak következik."
@@ -419,7 +457,8 @@
       "options": [
         "visiting",
         "to visit",
-        "visit"
+        "visit",
+        "visited"
       ],
       "correct_index": 1,
       "explanation": "A 'want' ige után 'to' + alapige áll."
@@ -429,7 +468,8 @@
       "options": [
         "exploring",
         "to explore",
-        "explore"
+        "explore",
+        "explored"
       ],
       "correct_index": 0,
       "explanation": "Az 'enjoy' ige után -ing alak következik."
@@ -439,7 +479,8 @@
       "options": [
         "doing",
         "to do",
-        "do"
+        "do",
+        "did"
       ],
       "correct_index": 1,
       "explanation": "A 'need' ige után 'to' + alapige áll."
@@ -449,7 +490,8 @@
       "options": [
         "sit",
         "sat",
-        "sitting"
+        "sitting",
+        "sits"
       ],
       "correct_index": 2,
       "explanation": "A 'hate' ige után -ing alak következik."
@@ -459,7 +501,8 @@
       "options": [
         "having",
         "to have",
-        "have"
+        "have",
+        "had"
       ],
       "correct_index": 1,
       "explanation": "A 'would like' után 'to' + alapige áll."
@@ -469,7 +512,8 @@
       "options": [
         "shop",
         "shopping",
-        "shopped"
+        "shopped",
+        "shops"
       ],
       "correct_index": 1,
       "explanation": "A 'stop' ige után -ing alak következik."
@@ -479,7 +523,8 @@
       "options": [
         "taking",
         "to take",
-        "take"
+        "take",
+        "took"
       ],
       "correct_index": 1,
       "explanation": "A 'decide' ige után 'to' + alapige áll."
@@ -489,7 +534,8 @@
       "options": [
         "seeing",
         "to see",
-        "see"
+        "see",
+        "saw"
       ],
       "correct_index": 1,
       "explanation": "A 'hope' ige után 'to' + alapige áll."
@@ -499,7 +545,8 @@
       "options": [
         "play",
         "playing",
-        "played"
+        "played",
+        "plays"
       ],
       "correct_index": 1,
       "explanation": "A 'like' ige után -ing alak következik."
@@ -509,7 +556,8 @@
       "options": [
         "taking",
         "to take",
-        "take"
+        "take",
+        "took"
       ],
       "correct_index": 1,
       "explanation": "A 'plan' ige után 'to' + alapige áll."
@@ -519,7 +567,8 @@
       "options": [
         "playing",
         "play",
-        "played"
+        "played",
+        "plays"
       ],
       "correct_index": 0,
       "explanation": "'Love' után -ing alak áll, nem 'to + alapige'."
@@ -529,7 +578,8 @@
       "options": [
         "telling",
         "tell",
-        "to tell"
+        "to tell",
+        "told"
       ],
       "correct_index": 2,
       "explanation": "'Would like' után 'to + alapige' áll, nem -ing alak."

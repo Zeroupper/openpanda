@@ -53,7 +53,8 @@
       "options": [
         "arbejdte",
         "arbejder",
-        "arbejdede"
+        "arbejdede",
+        "arbejdet"
       ],
       "correct_index": 2,
       "explanation": "\"Arbejde\" takes -ede: arbejdede."
@@ -63,7 +64,8 @@
       "options": [
         "spiste",
         "spiser",
-        "spisede"
+        "spisede",
+        "spist"
       ],
       "correct_index": 0,
       "explanation": "\"Spise\" takes -te: spiste."
@@ -73,7 +75,8 @@
       "options": [
         "købede",
         "købte",
-        "køber"
+        "køber",
+        "købt"
       ],
       "correct_index": 1,
       "explanation": "\"Købe\" takes -te: købte."
@@ -83,7 +86,8 @@
       "options": [
         "boede",
         "bor",
-        "bote"
+        "bote",
+        "boet"
       ],
       "correct_index": 0,
       "explanation": "\"Bo\" takes -ede: boede."
@@ -93,7 +97,8 @@
       "options": [
         "læste",
         "læsede",
-        "læser"
+        "læser",
+        "læst"
       ],
       "correct_index": 0,
       "explanation": "\"Læse\" takes -te: læste."
@@ -103,7 +108,8 @@
       "options": [
         "vente",
         "ventede",
-        "ventte"
+        "ventte",
+        "ventet"
       ],
       "correct_index": 1,
       "explanation": "\"Vente\" takes -ede: ventede."
@@ -113,7 +119,8 @@
       "options": [
         "spillede",
         "spilte",
-        "spiller"
+        "spiller",
+        "spillet"
       ],
       "correct_index": 0,
       "explanation": "\"Spille\" takes -ede: spillede."
@@ -123,7 +130,8 @@
       "options": [
         "svarte",
         "svarer",
-        "svarede"
+        "svarede",
+        "svaret"
       ],
       "correct_index": 2,
       "explanation": "\"Svare\" takes -ede: svarede."
@@ -133,7 +141,8 @@
       "options": [
         "talte",
         "taler",
-        "talede"
+        "talede",
+        "talt"
       ],
       "correct_index": 0,
       "explanation": "\"Tale\" takes -te: talte."
@@ -143,7 +152,8 @@
       "options": [
         "Kørte",
         "Kørede",
-        "Gjorde køre"
+        "Gjorde køre",
+        "Kørt"
       ],
       "correct_index": 0,
       "explanation": "There is no \"did\": the verb itself comes first."
@@ -153,7 +163,8 @@
       "options": [
         "Ringede du?",
         "Du ringede gjorde?",
-        "Gjorde du ringe?"
+        "Gjorde du ringe?",
+        "Har du ringede?"
       ],
       "correct_index": 0,
       "explanation": "The verb in the past comes first."
@@ -163,7 +174,8 @@
       "options": [
         "åbnede",
         "åbnte",
-        "åbner"
+        "åbner",
+        "åbnet"
       ],
       "correct_index": 0,
       "explanation": "\"Åbne\" takes -ede: åbnede."
@@ -173,7 +185,8 @@
       "options": [
         "leger",
         "legede",
-        "legte"
+        "legte",
+        "leget"
       ],
       "correct_index": 1,
       "explanation": "\"Lege\" takes -ede: legede."
@@ -183,7 +196,8 @@
       "options": [
         "takkede",
         "takker",
-        "takte"
+        "takte",
+        "takket"
       ],
       "correct_index": 0,
       "explanation": "\"Takke\" takes -ede: takkede."
@@ -193,7 +207,8 @@
       "options": [
         "visede",
         "viser",
-        "viste"
+        "viste",
+        "vist"
       ],
       "correct_index": 2,
       "explanation": "\"Vise\" takes -te: viste."
@@ -203,7 +218,8 @@
       "options": [
         "Hun betalte ikke",
         "Hun ikke betalte",
-        "Hun gjorde ikke betale"
+        "Hun gjorde ikke betale",
+        "Hun betaler ikke"
       ],
       "correct_index": 0,
       "explanation": "The verb in the past, then \"ikke\"."
@@ -213,7 +229,8 @@
       "options": [
         "danset",
         "danser",
-        "dansede"
+        "dansede",
+        "danste"
       ],
       "correct_index": 2,
       "explanation": "Yesterday takes the past: danse, dansede."
@@ -223,7 +240,8 @@
       "options": [
         "bestilte",
         "bestilt",
-        "bestiller"
+        "bestiller",
+        "bestillede"
       ],
       "correct_index": 0,
       "explanation": "Bestille takes -te: bestilte."
@@ -233,7 +251,8 @@
       "options": [
         "lavet",
         "laver",
-        "lavede"
+        "lavede",
+        "lavte"
       ],
       "correct_index": 2,
       "explanation": "Yesterday takes the past: lave, lavede."
@@ -243,7 +262,8 @@
       "options": [
         "Han gjorde ikke svare",
         "Han svarede ikke",
-        "Han ikke svarede"
+        "Han ikke svarede",
+        "Han svaret ikke"
       ],
       "correct_index": 1,
       "explanation": "No \"did\": the verb is in the past and \"ikke\" follows."

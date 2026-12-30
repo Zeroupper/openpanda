@@ -51,7 +51,8 @@
       "options": [
         "had been",
         "would be",
-        "is"
+        "is",
+        "be"
       ],
       "correct_index": 2,
       "explanation": "A 'says' jelen idejű: nincs igeidő-eltolás."
@@ -61,7 +62,8 @@
       "options": [
         "must have",
         "have",
-        "had to"
+        "had to",
+        "had"
       ],
       "correct_index": 2,
       "explanation": "A kötelezettséget jelentő 'must' múltja 'had to'."
@@ -71,7 +73,8 @@
       "options": [
         "may have",
         "must have",
-        "might"
+        "might",
+        "might to"
       ],
       "correct_index": 2,
       "explanation": "A 'may' függő beszédben 'might'."
@@ -81,7 +84,8 @@
       "options": [
         "should",
         "should have",
-        "had should"
+        "had should",
+        "should to"
       ],
       "correct_index": 0,
       "explanation": "A 'should' nem változik."
@@ -91,7 +95,8 @@
       "options": [
         "would buy",
         "will buy",
-        "would bought"
+        "would bought",
+        "would to buy"
       ],
       "correct_index": 0,
       "explanation": "A második feltételes nem változik."
@@ -101,7 +106,8 @@
       "options": [
         "had known",
         "has known",
-        "would know"
+        "would know",
+        "had knew"
       ],
       "correct_index": 0,
       "explanation": "A harmadik feltételes nem változik."
@@ -111,7 +117,8 @@
       "options": [
         "claimed",
         "pointed out",
-        "assured"
+        "assured",
+        "said"
       ],
       "correct_index": 2,
       "explanation": "Az 'assure' után közvetlenül személy áll; a 'claim' és 'point out' után nem."
@@ -121,7 +128,8 @@
       "options": [
         "assures",
         "claims",
-        "denies"
+        "denies",
+        "says"
       ],
       "correct_index": 1,
       "explanation": "claim + 'to' = azt állítja magáról. A 'deny' után -ing áll."
@@ -131,7 +139,8 @@
       "options": [
         "said",
         "pointed",
-        "told"
+        "told",
+        "claimed"
       ],
       "correct_index": 1,
       "explanation": "point out = rámutat, felhívja a figyelmet."
@@ -141,7 +150,8 @@
       "options": [
         "denied",
         "refused",
-        "claimed"
+        "claimed",
+        "told"
       ],
       "correct_index": 0,
       "explanation": "deny + -ing = tagadja, hogy megtette. A 'refuse' után 'to' áll."
@@ -151,7 +161,8 @@
       "options": [
         "refused",
         "denied",
-        "admitted"
+        "admitted",
+        "avoided"
       ],
       "correct_index": 0,
       "explanation": "refuse + 'to' = nem hajlandó. A 'deny' és 'admit' után -ing áll."
@@ -161,7 +172,8 @@
       "options": [
         "had",
         "has",
-        "would"
+        "would",
+        "have"
       ],
       "correct_index": 0,
       "explanation": "A past perfect nem tolható tovább."
@@ -171,7 +183,8 @@
       "options": [
         "to us that",
         "us that",
-        "us to"
+        "us to",
+        "us"
       ],
       "correct_index": 0,
       "explanation": "explain + 'to' + személy + 'that'."
@@ -181,7 +194,8 @@
       "options": [
         "thought",
         "reminded",
-        "occurred"
+        "occurred",
+        "remembered"
       ],
       "correct_index": 2,
       "explanation": "It occurred to me = eszembe jutott."
@@ -191,7 +205,8 @@
       "options": [
         "seeing",
         "me to see",
-        "to see"
+        "to see",
+        "see"
       ],
       "correct_index": 2,
       "explanation": "demand + 'to' + alapalak; személy nem állhat közte."
@@ -201,7 +216,8 @@
       "options": [
         "to",
         "about",
-        "that"
+        "that",
+        "of"
       ],
       "correct_index": 2,
       "explanation": "Teljes mondat előtt 'that' áll."
@@ -211,7 +227,8 @@
       "options": [
         "to say",
         "saying",
-        "said"
+        "said",
+        "says"
       ],
       "correct_index": 1,
       "explanation": "be quoted as + -ing."
@@ -221,7 +238,8 @@
       "options": [
         "calling",
         "us to call",
-        "to call"
+        "to call",
+        "call"
       ],
       "correct_index": 2,
       "explanation": "threaten + 'to' + alapalak."
@@ -231,7 +249,8 @@
       "options": [
         "to take",
         "taking",
-        "us to take"
+        "us to take",
+        "took"
       ],
       "correct_index": 1,
       "explanation": "suggest + -ing, soha nem 'to'."
@@ -241,7 +260,8 @@
       "options": [
         "to not touching",
         "not to touch",
-        "don't touch"
+        "don't touch",
+        "not touch"
       ],
       "correct_index": 1,
       "explanation": "warn + személy + 'not to'."
@@ -251,7 +271,8 @@
       "options": [
         "of that",
         "that",
-        "what"
+        "what",
+        "which"
       ],
       "correct_index": 1,
       "explanation": "Főnév (claim, statement, promise) után 'that' vezeti be a tartalmat."
@@ -261,7 +282,8 @@
       "options": [
         "She admitted to have lied",
         "She admitted having lied",
-        "She admitted have lied"
+        "She admitted have lied",
+        "She admitted to lie"
       ],
       "correct_index": 1,
       "explanation": "admit + -ing, korábbi eseményre 'having' + harmadik alak."
@@ -271,7 +293,8 @@
       "options": [
         "He claims to be rich",
         "He claims being rich",
-        "He claims him rich"
+        "He claims him rich",
+        "He claims that rich"
       ],
       "correct_index": 0,
       "explanation": "claim + 'to' + alapalak, vagy 'claim that'."
@@ -281,7 +304,8 @@
       "options": [
         "He assured that everything was fine",
         "He assured me that everything was fine",
-        "He assured to me everything was fine"
+        "He assured to me everything was fine",
+        "He assured me everything to be fine"
       ],
       "correct_index": 1,
       "explanation": "Az 'assure' után kötelező a személy, elöljáró nélkül."

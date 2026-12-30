@@ -67,7 +67,8 @@
       "options": [
         "bin",
         "werde",
-        "habe"
+        "habe",
+        "ist"
       ],
       "correct_index": 0,
       "explanation": "\"Gehen\" takes you somewhere, so it is \"sein\"."
@@ -77,7 +78,8 @@
       "options": [
         "haben",
         "sind",
-        "seid"
+        "seid",
+        "sein"
       ],
       "correct_index": 1,
       "explanation": "\"Fahren\" to a place takes \"sein\"."
@@ -87,7 +89,8 @@
       "options": [
         "wird",
         "ist",
-        "hat"
+        "hat",
+        "haben"
       ],
       "correct_index": 2,
       "explanation": "No movement and no change: \"haben\"."
@@ -97,7 +100,8 @@
       "options": [
         "ist",
         "haben",
-        "hat"
+        "hat",
+        "sind"
       ],
       "correct_index": 0,
       "explanation": "\"Ankommen\" takes you somewhere, so it is \"sein\"."
@@ -107,7 +111,8 @@
       "options": [
         "wirst",
         "hast",
-        "bist"
+        "bist",
+        "ist"
       ],
       "correct_index": 2,
       "explanation": "Getting up is a change, so it is \"sein\"."
@@ -117,7 +122,8 @@
       "options": [
         "ist",
         "wird",
-        "hat"
+        "hat",
+        "haben"
       ],
       "correct_index": 2,
       "explanation": "No movement and no change: \"haben\"."
@@ -127,7 +133,8 @@
       "options": [
         "haben",
         "hat",
-        "ist"
+        "ist",
+        "sind"
       ],
       "correct_index": 2,
       "explanation": "Falling asleep is a change, so it is \"sein\"."
@@ -137,7 +144,8 @@
       "options": [
         "habe",
         "werde",
-        "bin"
+        "bin",
+        "hat"
       ],
       "correct_index": 0,
       "explanation": "Sleeping itself is no change: \"haben\"."
@@ -147,7 +155,8 @@
       "options": [
         "werden",
         "haben",
-        "sind"
+        "sind",
+        "seid"
       ],
       "correct_index": 2,
       "explanation": "\"Bleiben\" is an exception and takes \"sein\"."
@@ -157,7 +166,8 @@
       "options": [
         "haben",
         "ist",
-        "hat"
+        "hat",
+        "sind"
       ],
       "correct_index": 1,
       "explanation": "\"Passieren\" is an exception and takes \"sein\"."
@@ -167,7 +177,8 @@
       "options": [
         "geflohen",
         "geflogen",
-        "gefliegt"
+        "gefliegt",
+        "fliegen"
       ],
       "correct_index": 1,
       "explanation": "\"Fliegen\" becomes \"geflogen\"."
@@ -177,7 +188,8 @@
       "options": [
         "geliefen",
         "gelauft",
-        "gelaufen"
+        "gelaufen",
+        "laufen"
       ],
       "correct_index": 2,
       "explanation": "\"Laufen\" keeps its vowel: gelaufen."
@@ -187,7 +199,8 @@
       "options": [
         "gekommt",
         "gekamen",
-        "gekommen"
+        "gekommen",
+        "kommen"
       ],
       "correct_index": 2,
       "explanation": "\"Kommen\" becomes \"gekommen\"."
@@ -197,7 +210,8 @@
       "options": [
         "gewar",
         "gesein",
-        "gewesen"
+        "gewesen",
+        "sein"
       ],
       "correct_index": 2,
       "explanation": "\"Sein\" becomes \"gewesen\"."
@@ -207,7 +221,8 @@
       "options": [
         "habt",
         "seid",
-        "sind"
+        "sind",
+        "werdet"
       ],
       "correct_index": 1,
       "explanation": "\"Kommen\" takes you somewhere, so it is \"sein\": ihr seid."
@@ -217,7 +232,8 @@
       "options": [
         "sind",
         "hat",
-        "ist"
+        "ist",
+        "haben"
       ],
       "correct_index": 2,
       "explanation": "\"To be born\" is \"geboren sein\": er ist geboren."
@@ -227,7 +243,8 @@
       "options": [
         "hat",
         "ist",
-        "sind"
+        "sind",
+        "haben"
       ],
       "correct_index": 1,
       "explanation": "\"Laufen\" takes you somewhere, so it is \"sein\"."
@@ -237,7 +254,8 @@
       "options": [
         "bin",
         "werde",
-        "habe"
+        "habe",
+        "hat"
       ],
       "correct_index": 2,
       "explanation": "\"Das Fenster\" is an object: \"haben\"."
@@ -247,7 +265,8 @@
       "options": [
         "gefallt",
         "gefielen",
-        "gefallen"
+        "gefallen",
+        "fallen"
       ],
       "correct_index": 2,
       "explanation": "\"Fallen\" keeps its vowel: gefallen."
@@ -257,7 +276,8 @@
       "options": [
         "wirst",
         "hast",
-        "bist"
+        "bist",
+        "ist"
       ],
       "correct_index": 2,
       "explanation": "\"Werden\" is a change, so it is \"sein\"."
@@ -267,7 +287,8 @@
       "options": [
         "gegeht",
         "gegangen",
-        "gegingen"
+        "gegingen",
+        "gehen"
       ],
       "correct_index": 1,
       "explanation": "\"Gehen\" becomes \"gegangen\"."

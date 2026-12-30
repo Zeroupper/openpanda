@@ -83,7 +83,8 @@
       "options": [
         "come",
         "che",
-        "di"
+        "di",
+        "da"
       ],
       "correct_index": 2,
       "explanation": "Before a name \"than\" is \"di\"."
@@ -93,7 +94,8 @@
       "options": [
         "che",
         "dell'",
-        "del"
+        "del",
+        "di"
       ],
       "correct_index": 1,
       "explanation": "\"Than\" is \"di\", and di + l' is \"dell'\"."
@@ -103,7 +105,8 @@
       "options": [
         "molto",
         "più",
-        "meno"
+        "meno",
+        "tanto"
       ],
       "correct_index": 1,
       "explanation": "\"More\" is \"più\"."
@@ -113,7 +116,8 @@
       "options": [
         "poco",
         "più",
-        "meno"
+        "meno",
+        "molto"
       ],
       "correct_index": 2,
       "explanation": "\"Less\" is \"meno\"."
@@ -123,7 +127,8 @@
       "options": [
         "di",
         "come",
-        "che"
+        "che",
+        "da"
       ],
       "correct_index": 1,
       "explanation": "\"As ... as\" is \"come\"."
@@ -133,7 +138,8 @@
       "options": [
         "che",
         "di",
-        "come"
+        "come",
+        "da"
       ],
       "correct_index": 0,
       "explanation": "Between two adjectives \"than\" is \"che\"."
@@ -143,7 +149,8 @@
       "options": [
         "come",
         "che",
-        "di"
+        "di",
+        "da"
       ],
       "correct_index": 1,
       "explanation": "Between two verbs \"than\" is \"che\"."
@@ -153,7 +160,8 @@
       "options": [
         "lo",
         "il",
-        "un"
+        "un",
+        "la"
       ],
       "correct_index": 1,
       "explanation": "\"The most\" takes the article: il più caro."
@@ -163,7 +171,8 @@
       "options": [
         "più bene",
         "migliore",
-        "migliori"
+        "migliori",
+        "meglio"
       ],
       "correct_index": 1,
       "explanation": "After \"to be\", for a thing: migliore."
@@ -173,7 +182,8 @@
       "options": [
         "migliore",
         "più bene",
-        "meglio"
+        "meglio",
+        "buono"
       ],
       "correct_index": 2,
       "explanation": "With a verb: meglio."
@@ -183,7 +193,8 @@
       "options": [
         "del",
         "che",
-        "di"
+        "di",
+        "dal"
       ],
       "correct_index": 0,
       "explanation": "Di + il is \"del\": del tuo."
@@ -193,7 +204,8 @@
       "options": [
         "che",
         "della",
-        "nella"
+        "dalla",
+        "di"
       ],
       "correct_index": 1,
       "explanation": "After \"the most\", \"in\" or \"of\" is \"di\": della mia vita."
@@ -203,7 +215,8 @@
       "options": [
         "buonissimo",
         "buonissima",
-        "più buona di"
+        "più buona di",
+        "buonissime"
       ],
       "correct_index": 1,
       "explanation": "\"Pizza\" is feminine: buonissima."
@@ -213,7 +226,8 @@
       "options": [
         "migliore",
         "più buono",
-        "meglio"
+        "meglio",
+        "buono"
       ],
       "correct_index": 2,
       "explanation": "With a verb: meglio."
@@ -223,7 +237,8 @@
       "options": [
         "di",
         "che",
-        "come"
+        "come",
+        "da"
       ],
       "correct_index": 1,
       "explanation": "Before a preposition \"than\" is \"che\"."
@@ -233,7 +248,8 @@
       "options": [
         "più bene",
         "meglio",
-        "migliore"
+        "migliore",
+        "migliori"
       ],
       "correct_index": 2,
       "explanation": "With a noun: la mia migliore amica."
@@ -243,7 +259,8 @@
       "options": [
         "più",
         "tanto",
-        "molto"
+        "molto",
+        "meno"
       ],
       "correct_index": 0,
       "explanation": "\"More\" is \"più\"."
@@ -253,7 +270,8 @@
       "options": [
         "io",
         "me",
-        "mi"
+        "mi",
+        "mio"
       ],
       "correct_index": 1,
       "explanation": "After \"di\" it is \"me\"."
@@ -263,7 +281,8 @@
       "options": [
         "più male",
         "peggiore",
-        "peggio"
+        "peggio",
+        "peggiori"
       ],
       "correct_index": 1,
       "explanation": "With a noun: peggiore."
@@ -273,7 +292,8 @@
       "options": [
         "che",
         "dei",
-        "di"
+        "di",
+        "da"
       ],
       "correct_index": 0,
       "explanation": "Between two things you have \"than\" is \"che\"."
@@ -283,7 +303,8 @@
       "options": [
         "l'",
         "un",
-        "il"
+        "il",
+        "lo"
       ],
       "correct_index": 0,
       "explanation": "\"The most\" takes the article: l'esercizio più difficile."

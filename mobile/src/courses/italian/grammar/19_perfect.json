@@ -67,7 +67,8 @@
       "options": [
         "hai",
         "ho",
-        "ha"
+        "ha",
+        "sono"
       ],
       "correct_index": 1,
       "explanation": "Io ho mangiato."
@@ -77,7 +78,8 @@
       "options": [
         "mangiata",
         "mangiato",
-        "mangiuto"
+        "mangiuto",
+        "mangiare"
       ],
       "correct_index": 1,
       "explanation": "Verbs in -are take -ato: mangiato."
@@ -87,7 +89,8 @@
       "options": [
         "venduto",
         "vendito",
-        "vendato"
+        "vendato",
+        "vendere"
       ],
       "correct_index": 0,
       "explanation": "Verbs in -ere take -uto: venduto."
@@ -97,7 +100,8 @@
       "options": [
         "dormuto",
         "dormito",
-        "dormato"
+        "dormato",
+        "dormire"
       ],
       "correct_index": 1,
       "explanation": "Verbs in -ire take -ito: dormito."
@@ -107,7 +111,8 @@
       "options": [
         "comprate",
         "comprata",
-        "comprato"
+        "comprato",
+        "comprare"
       ],
       "correct_index": 2,
       "explanation": "With \"avere\" the participle keeps its -o."
@@ -117,7 +122,8 @@
       "options": [
         "siete",
         "abbiamo",
-        "avete"
+        "avete",
+        "hanno"
       ],
       "correct_index": 2,
       "explanation": "\"Lavorare\" goes with \"avere\": avete lavorato."
@@ -127,7 +133,8 @@
       "options": [
         "sono",
         "ha",
-        "hanno"
+        "hanno",
+        "avete"
       ],
       "correct_index": 2,
       "explanation": "\"Giocare\" goes with \"avere\": hanno giocato."
@@ -137,7 +144,8 @@
       "options": [
         "Non",
         "No",
-        "Niente"
+        "Niente",
+        "Nessuno"
       ],
       "correct_index": 0,
       "explanation": "\"Non\" goes in front of \"avere\"."
@@ -147,7 +155,8 @@
       "options": [
         "mai",
         "ancora",
-        "già"
+        "già",
+        "più"
       ],
       "correct_index": 2,
       "explanation": "\"Already\" is \"già\"."
@@ -157,7 +166,8 @@
       "options": [
         "ancora",
         "mai",
-        "già"
+        "già",
+        "niente"
       ],
       "correct_index": 0,
       "explanation": "\"Not yet\" is \"non ... ancora\"."
@@ -167,7 +177,8 @@
       "options": [
         "già",
         "niente",
-        "mai"
+        "mai",
+        "nessuno"
       ],
       "correct_index": 2,
       "explanation": "\"Never\" is \"non ... mai\"."
@@ -177,7 +188,8 @@
       "options": [
         "è",
         "ha",
-        "hai"
+        "hai",
+        "hanno"
       ],
       "correct_index": 1,
       "explanation": "\"Telefonare\" goes with \"avere\": ha telefonato."
@@ -187,7 +199,8 @@
       "options": [
         "lasciato",
         "lasciuto",
-        "lasciate"
+        "lasciate",
+        "lasciare"
       ],
       "correct_index": 0,
       "explanation": "With \"avere\" the participle keeps its -o."
@@ -197,7 +210,8 @@
       "options": [
         "sentito",
         "sentuto",
-        "sentita"
+        "sentita",
+        "sentire"
       ],
       "correct_index": 0,
       "explanation": "Verbs in -ire take -ito, and the -o stays: sentito."
@@ -207,7 +221,8 @@
       "options": [
         "avete",
         "siamo",
-        "abbiamo"
+        "abbiamo",
+        "hanno"
       ],
       "correct_index": 2,
       "explanation": "\"Parlare\" goes with \"avere\": abbiamo parlato."
@@ -217,7 +232,8 @@
       "options": [
         "guardata",
         "guardato",
-        "guardati"
+        "guardati",
+        "guardare"
       ],
       "correct_index": 1,
       "explanation": "With \"avere\" the participle keeps its -o."
@@ -227,7 +243,8 @@
       "options": [
         "finuto",
         "finito",
-        "finiti"
+        "finiti",
+        "finita"
       ],
       "correct_index": 1,
       "explanation": "Verbs in -ire take -ito, and the -o stays: finito."
@@ -237,7 +254,8 @@
       "options": [
         "dimenticato",
         "dimentico",
-        "dimenticuto"
+        "dimenticuto",
+        "dimenticare"
       ],
       "correct_index": 0,
       "explanation": "Verbs in -are take -ato: dimenticato."
@@ -247,7 +265,8 @@
       "options": [
         "hai",
         "ha",
-        "sei"
+        "sei",
+        "avete"
       ],
       "correct_index": 0,
       "explanation": "\"Comprare\" goes with \"avere\": hai comprato."
@@ -257,7 +276,8 @@
       "options": [
         "capuito",
         "capito",
-        "capita"
+        "capita",
+        "capire"
       ],
       "correct_index": 1,
       "explanation": "\"Capire\" has no -isc- here: capito."
@@ -267,7 +287,8 @@
       "options": [
         "siamo",
         "abbiamo",
-        "hanno"
+        "hanno",
+        "avete"
       ],
       "correct_index": 1,
       "explanation": "\"Guardare\" goes with \"avere\": abbiamo guardato."

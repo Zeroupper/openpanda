@@ -637,5 +637,6 @@
   "Report this AI answer?": "Jelented ezt az AI-választ?",
   "If it is offensive or harmful, send it to us. We get the last answer of the AI, which can repeat what you wrote, but not who you are.": "Ha sértő vagy káros, küldd el nekünk. Az AI legutóbbi válaszát kapjuk meg, amelyben benne lehet, amit írtál, de azt nem, hogy ki vagy.",
   "Report": "Jelentés",
-  "Thanks! We’ll look at it.": "Köszönjük! Megnézzük."
+  "Thanks! We’ll look at it.": "Köszönjük! Megnézzük.",
+  "Words: {0}": "Szavak: {0}"
 }

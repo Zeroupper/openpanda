@@ -77,7 +77,8 @@
       "options": [
         "Parles",
         "Parle",
-        "Parlez"
+        "Parlez",
+        "Parler"
       ],
       "correct_index": 1,
       "explanation": "Verbs in -er lose the -s: parle."
@@ -87,7 +88,8 @@
       "options": [
         "Attendre",
         "Attends",
-        "Attendez"
+        "Attendez",
+        "Attend"
       ],
       "correct_index": 2,
       "explanation": "To a stranger, the \"vous\" form: attendez."
@@ -97,7 +99,8 @@
       "options": [
         "Allons",
         "Allez",
-        "Aller"
+        "Aller",
+        "Allions"
       ],
       "correct_index": 0,
       "explanation": "\"Let's\" is the \"nous\" form: allons."
@@ -107,7 +110,8 @@
       "options": [
         "Soyez",
         "Sois",
-        "Es"
+        "Es",
+        "Être"
       ],
       "correct_index": 1,
       "explanation": "Être: sois."
@@ -117,7 +121,8 @@
       "options": [
         "aie",
         "ayez",
-        "avez"
+        "avez",
+        "avoir"
       ],
       "correct_index": 1,
       "explanation": "Avoir: ayez."
@@ -127,7 +132,8 @@
       "options": [
         "Vas",
         "Va",
-        "Allez"
+        "Allez",
+        "Aller"
       ],
       "correct_index": 1,
       "explanation": "\"Go\" is \"va\", without an -s."
@@ -137,7 +143,8 @@
       "options": [
         "moi",
         "me",
-        "mon"
+        "mon",
+        "m'"
       ],
       "correct_index": 0,
       "explanation": "Behind the verb \"me\" becomes \"moi\"."
@@ -147,7 +154,8 @@
       "options": [
         "Ne me regarde",
         "Me ne regarde",
-        "Ne regarde-moi"
+        "Ne regarde-moi",
+        "Ne regarde me"
       ],
       "correct_index": 0,
       "explanation": "With \"not\" the little word goes in front again."
@@ -157,7 +165,8 @@
       "options": [
         "Fait",
         "Faites",
-        "Fais"
+        "Fais",
+        "Faire"
       ],
       "correct_index": 2,
       "explanation": "The \"tu\" form: fais."
@@ -167,7 +176,8 @@
       "options": [
         "rangez",
         "ranger",
-        "range"
+        "range",
+        "rangent"
       ],
       "correct_index": 0,
       "explanation": "To several: rangez."
@@ -177,7 +187,8 @@
       "options": [
         "Dépêches",
         "Dépêche",
-        "Dépêchez"
+        "Dépêchez",
+        "Dépêcher"
       ],
       "correct_index": 1,
       "explanation": "Verbs in -er lose the -s: dépêche-toi."
@@ -187,7 +198,8 @@
       "options": [
         "Ferme",
         "Fermer",
-        "Fermez"
+        "Fermez",
+        "Fermes"
       ],
       "correct_index": 2,
       "explanation": "\"S'il vous plaît\" goes with the \"vous\" form."
@@ -197,7 +209,8 @@
       "options": [
         "le",
         "lui",
-        "la"
+        "la",
+        "l'"
       ],
       "correct_index": 0,
       "explanation": "\"Gâteau\" is masculine: mange-le."
@@ -207,7 +220,8 @@
       "options": [
         "être",
         "sois",
-        "es"
+        "es",
+        "soyez"
       ],
       "correct_index": 1,
       "explanation": "Être: ne sois pas."
@@ -217,7 +231,8 @@
       "options": [
         "Soyez",
         "Sois",
-        "Êtes"
+        "Êtes",
+        "Être"
       ],
       "correct_index": 0,
       "explanation": "Être: soyez."
@@ -227,7 +242,8 @@
       "options": [
         "elle",
         "lui",
-        "la"
+        "la",
+        "l'"
       ],
       "correct_index": 1,
       "explanation": "\"To her\" is \"lui\": donne-lui."
@@ -237,7 +253,8 @@
       "options": [
         "Mettez",
         "Met",
-        "Mets"
+        "Mets",
+        "Mettre"
       ],
       "correct_index": 2,
       "explanation": "The \"tu\" form: mets."
@@ -247,7 +264,8 @@
       "options": [
         "oubliez",
         "oublie",
-        "oublies"
+        "oublies",
+        "oublier"
       ],
       "correct_index": 1,
       "explanation": "Verbs in -er lose the -s: n'oublie pas."
@@ -257,7 +275,8 @@
       "options": [
         "Prends",
         "Prenons",
-        "Prenez"
+        "Prenez",
+        "Prendre"
       ],
       "correct_index": 1,
       "explanation": "\"Let's\" is the \"nous\" form: prenons."
@@ -267,7 +286,8 @@
       "options": [
         "Prendre",
         "Prends",
-        "Prenez"
+        "Prenez",
+        "Prend"
       ],
       "correct_index": 2,
       "explanation": "To a stranger, the \"vous\" form: prenez."

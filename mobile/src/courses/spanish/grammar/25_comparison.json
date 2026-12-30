@@ -59,7 +59,8 @@
       "options": [
         "que",
         "de",
-        "como"
+        "como",
+        "más"
       ],
       "correct_index": 0,
       "explanation": "\"Than\" is \"que\"."
@@ -69,7 +70,8 @@
       "options": [
         "como",
         "de",
-        "que"
+        "que",
+        "tan"
       ],
       "correct_index": 0,
       "explanation": "\"Tan\" goes with \"como\"."
@@ -79,7 +81,8 @@
       "options": [
         "mejor",
         "bueno",
-        "más bien"
+        "más bien",
+        "buen"
       ],
       "correct_index": 0,
       "explanation": "\"Better\" is \"mejor\"."
@@ -89,7 +92,8 @@
       "options": [
         "mayor",
         "menor",
-        "más pequeño"
+        "más pequeño",
+        "menos"
       ],
       "correct_index": 1,
       "explanation": "She has fewer years: menor."
@@ -99,7 +103,8 @@
       "options": [
         "tan",
         "más",
-        "tanto"
+        "tanto",
+        "mucho"
       ],
       "correct_index": 1,
       "explanation": "\"Faster than\" is \"más rápido que\"."
@@ -109,7 +114,8 @@
       "options": [
         "tantos",
         "tantas",
-        "tan"
+        "tan",
+        "tanto"
       ],
       "correct_index": 0,
       "explanation": "A noun follows, masculine plural: tantos."
@@ -119,7 +125,8 @@
       "options": [
         "mayor",
         "tan",
-        "más"
+        "más",
+        "mejor"
       ],
       "correct_index": 2,
       "explanation": "\"The most expensive\" is \"el más caro\"."
@@ -129,7 +136,8 @@
       "options": [
         "al",
         "del",
-        "que el"
+        "que el",
+        "que"
       ],
       "correct_index": 1,
       "explanation": "After \"the best\", \"in\" is \"de\": del mundo."
@@ -139,7 +147,8 @@
       "options": [
         "menor",
         "menos",
-        "más poco"
+        "más poco",
+        "peor"
       ],
       "correct_index": 1,
       "explanation": "\"Less\" is \"menos\"."
@@ -149,7 +158,8 @@
       "options": [
         "menor",
         "mayor",
-        "mejor"
+        "mejor",
+        "más"
       ],
       "correct_index": 1,
       "explanation": "\"Older\" is \"mayor\"; \"mejor\" is \"better\"."
@@ -159,7 +169,8 @@
       "options": [
         "tan",
         "tanto",
-        "tantos"
+        "tantos",
+        "tantas"
       ],
       "correct_index": 1,
       "explanation": "A noun follows, masculine singular: tanto."
@@ -169,7 +180,8 @@
       "options": [
         "más mal",
         "peor",
-        "mejor"
+        "mejor",
+        "malo"
       ],
       "correct_index": 1,
       "explanation": "\"Worse\" is \"peor\"."
@@ -179,7 +191,8 @@
       "options": [
         "tan",
         "tanto",
-        "más"
+        "más",
+        "mucha"
       ],
       "correct_index": 0,
       "explanation": "Before \"bien\" it is \"tan ... como\"."
@@ -189,7 +202,8 @@
       "options": [
         "una",
         "el",
-        "la"
+        "la",
+        "las"
       ],
       "correct_index": 2,
       "explanation": "\"The tallest\" with a girl: la más alta."
@@ -199,7 +213,8 @@
       "options": [
         "más",
         "tan",
-        "mayor"
+        "mayor",
+        "tanto"
       ],
       "correct_index": 0,
       "explanation": "More is \"más\"."
@@ -209,7 +224,8 @@
       "options": [
         "menos",
         "tan",
-        "menor"
+        "menor",
+        "poco"
       ],
       "correct_index": 0,
       "explanation": "Less is \"menos\"."
@@ -219,7 +235,8 @@
       "options": [
         "que",
         "como",
-        "de"
+        "de",
+        "más"
       ],
       "correct_index": 1,
       "explanation": "\"Tan ... como\" is as ... as."
@@ -229,7 +246,8 @@
       "options": [
         "como",
         "que",
-        "de"
+        "de",
+        "a"
       ],
       "correct_index": 2,
       "explanation": "Before a number it is \"más de\"."
@@ -239,7 +257,8 @@
       "options": [
         "lo",
         "el",
-        "un"
+        "un",
+        "la"
       ],
       "correct_index": 1,
       "explanation": "The worst is \"el peor\", and \"día\" is masculine."
@@ -249,7 +268,8 @@
       "options": [
         "tanto",
         "tanta",
-        "tan"
+        "tan",
+        "tantos"
       ],
       "correct_index": 1,
       "explanation": "\"Paciencia\" is feminine: \"tanta\"."

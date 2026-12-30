@@ -59,7 +59,8 @@
       "options": [
         "ich gehe",
         "gehen ich",
-        "gehe ich"
+        "gehe ich",
+        "ich gehen"
       ],
       "correct_index": 2,
       "explanation": "The verb is second, so the person comes after it."
@@ -69,7 +70,8 @@
       "options": [
         "sieht wir",
         "sehen wir",
-        "wir sehen"
+        "wir sehen",
+        "wir sieht"
       ],
       "correct_index": 1,
       "explanation": "\"Am Abend\" is the first part, the verb the second."
@@ -79,7 +81,8 @@
       "options": [
         "fahrt er",
         "er fährt",
-        "fährt er"
+        "fährt er",
+        "fahren er"
       ],
       "correct_index": 2,
       "explanation": "\"Morgen\" is the first part, the verb the second."
@@ -89,7 +92,8 @@
       "options": [
         "ich schläft",
         "schlafe ich",
-        "ich schlafe"
+        "ich schlafe",
+        "schläft ich"
       ],
       "correct_index": 2,
       "explanation": "\"Aber\" does not count, so the order stays normal."
@@ -99,7 +103,8 @@
       "options": [
         "beginnt",
         "beginnen",
-        "zu beginnen"
+        "zu beginnen",
+        "beginnst"
       ],
       "correct_index": 0,
       "explanation": "One film: beginnt. It is the second part."
@@ -109,7 +114,8 @@
       "options": [
         "spielst",
         "spielen",
-        "spielt"
+        "spielt",
+        "spiele"
       ],
       "correct_index": 2,
       "explanation": "\"Mein kleiner Bruder\" is one part: er spielt."
@@ -119,7 +125,8 @@
       "options": [
         "trinkt wir",
         "wir trinken",
-        "trinken wir"
+        "trinken wir",
+        "wir trinkt"
       ],
       "correct_index": 2,
       "explanation": "\"Dann\" is the first part, the verb the second."
@@ -129,7 +136,8 @@
       "options": [
         "macht Lisa",
         "Lisa machen",
-        "Lisa macht"
+        "Lisa macht",
+        "machen Lisa"
       ],
       "correct_index": 2,
       "explanation": "\"Und\" does not count, so the order stays normal."
@@ -139,7 +147,8 @@
       "options": [
         "morgen nach Köln",
         "Köln nach morgen",
-        "nach morgen Köln"
+        "nach morgen Köln",
+        "Köln morgen nach"
       ],
       "correct_index": 0,
       "explanation": "Time comes before place."
@@ -149,7 +158,8 @@
       "options": [
         "heute ins Kino",
         "Kino ins heute",
-        "ins heute Kino"
+        "ins heute Kino",
+        "Kino heute ins"
       ],
       "correct_index": 0,
       "explanation": "Time comes before place."
@@ -159,7 +169,8 @@
       "options": [
         "geht",
         "gehen",
-        "gehe"
+        "gehe",
+        "gehst"
       ],
       "correct_index": 2,
       "explanation": "Ich gehe. \"Jetzt\" is first, the verb second."
@@ -169,7 +180,8 @@
       "options": [
         "fahren",
         "fahrt",
-        "fährt"
+        "fährt",
+        "fahre"
       ],
       "correct_index": 0,
       "explanation": "Many people are \"they\": fahren."
@@ -179,7 +191,8 @@
       "options": [
         "geht sie",
         "sie geht",
-        "sie gehen"
+        "sie gehen",
+        "gehst sie"
       ],
       "correct_index": 0,
       "explanation": "\"Manchmal\" is the first part, the verb the second."
@@ -189,7 +202,8 @@
       "options": [
         "habe ich",
         "hat ich",
-        "ich habe"
+        "ich habe",
+        "ich hat"
       ],
       "correct_index": 0,
       "explanation": "\"Leider\" is the first part, the verb the second."
@@ -199,7 +213,8 @@
       "options": [
         "esst wir",
         "wir essen",
-        "essen wir"
+        "essen wir",
+        "wir esst"
       ],
       "correct_index": 2,
       "explanation": "\"Zum Frühstück\" is one part, the verb comes next."
@@ -209,7 +224,8 @@
       "options": [
         "ist er",
         "er sein",
-        "er ist"
+        "er ist",
+        "er sind"
       ],
       "correct_index": 2,
       "explanation": "\"Denn\" does not count, so the order stays normal."
@@ -219,7 +235,8 @@
       "options": [
         "regnet",
         "zu regnen",
-        "regnen"
+        "regnen",
+        "geregnet"
       ],
       "correct_index": 0,
       "explanation": "\"Vielleicht\" is first, the verb second: es regnet."
@@ -229,7 +246,8 @@
       "options": [
         "wohnt",
         "wohnst",
-        "wohnen"
+        "wohnen",
+        "wohne"
       ],
       "correct_index": 0,
       "explanation": "It is the aunt who lives there: sie wohnt."
@@ -239,7 +257,8 @@
       "options": [
         "kennt ich",
         "kenne ich",
-        "ich kenne"
+        "ich kenne",
+        "ich kennt"
       ],
       "correct_index": 1,
       "explanation": "Even the object can come first. The verb stays second."
@@ -249,7 +268,8 @@
       "options": [
         "möchtest du",
         "möchten du",
-        "du möchtest"
+        "du möchtest",
+        "du möchten"
       ],
       "correct_index": 0,
       "explanation": "It is a question, so the verb comes first after \"oder\"."
@@ -259,7 +279,8 @@
       "options": [
         "kaufen",
         "kauft",
-        "kaufe"
+        "kaufe",
+        "kaufst"
       ],
       "correct_index": 2,
       "explanation": "Ich kaufe ein. The verb is second."

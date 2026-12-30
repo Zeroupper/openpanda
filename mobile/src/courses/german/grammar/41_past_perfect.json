@@ -63,7 +63,8 @@
       "options": [
         "Wenn",
         "Wann",
-        "Als"
+        "Als",
+        "Ob"
       ],
       "correct_index": 2,
       "explanation": "One time in the past is \"als\"."
@@ -73,7 +74,8 @@
       "options": [
         "Wann",
         "Als",
-        "Wenn"
+        "Wenn",
+        "Ob"
       ],
       "correct_index": 2,
       "explanation": "Again and again, in the present, is \"wenn\"."
@@ -83,7 +85,8 @@
       "options": [
         "abfuhr",
         "abfahren",
-        "abgefahren"
+        "abgefahren",
+        "abgefahrt"
       ],
       "correct_index": 2,
       "explanation": "\"Had left\" is \"war\" and the second form."
@@ -93,7 +96,8 @@
       "options": [
         "würde",
         "hatte",
-        "war"
+        "war",
+        "wurde"
       ],
       "correct_index": 1,
       "explanation": "\"Schlafen\" takes \"haben\": ich hatte geschlafen."
@@ -103,7 +107,8 @@
       "options": [
         "Nach",
         "Danach",
-        "Nachdem"
+        "Nachdem",
+        "Bis"
       ],
       "correct_index": 2,
       "explanation": "\"After\" before a whole sentence is \"nachdem\"."
@@ -113,7 +118,8 @@
       "options": [
         "als",
         "bis",
-        "nachdem"
+        "nachdem",
+        "seitdem"
       ],
       "correct_index": 1,
       "explanation": "\"Until\" is \"bis\"."
@@ -123,7 +129,8 @@
       "options": [
         "als",
         "wenn",
-        "wann"
+        "wann",
+        "ob"
       ],
       "correct_index": 1,
       "explanation": "Again and again is \"wenn\", also in the past."
@@ -133,7 +140,8 @@
       "options": [
         "Während",
         "Nachdem",
-        "Bis"
+        "Bis",
+        "Bevor"
       ],
       "correct_index": 0,
       "explanation": "\"While\" is \"während\"."
@@ -143,7 +151,8 @@
       "options": [
         "hatten",
         "wurden",
-        "waren"
+        "waren",
+        "war"
       ],
       "correct_index": 2,
       "explanation": "\"Gehen\" takes \"sein\": sie waren gegangen."
@@ -153,7 +162,8 @@
       "options": [
         "Bevor",
         "Sobald",
-        "Während"
+        "Während",
+        "Bis"
       ],
       "correct_index": 1,
       "explanation": "\"As soon as\" is \"sobald\"."
@@ -163,7 +173,8 @@
       "options": [
         "hatte",
         "war",
-        "hat er"
+        "hat er",
+        "würde"
       ],
       "correct_index": 0,
       "explanation": "\"Had said\" is \"gesagt hatte\"."
@@ -173,7 +184,8 @@
       "options": [
         "als",
         "wenn",
-        "wann"
+        "wann",
+        "nachdem"
       ],
       "correct_index": 2,
       "explanation": "A question about the time is \"wann\"."
@@ -183,7 +195,8 @@
       "options": [
         "Ob",
         "Wenn",
-        "Als"
+        "Als",
+        "Wann"
       ],
       "correct_index": 2,
       "explanation": "One time in the past is \"als\"."
@@ -193,7 +206,8 @@
       "options": [
         "vergaß",
         "vergisst",
-        "vergessen"
+        "vergessen",
+        "vergesst"
       ],
       "correct_index": 2,
       "explanation": "\"Had forgotten\" is \"hatte\" and the second form."
@@ -203,7 +217,8 @@
       "options": [
         "Nachdem",
         "Seitdem",
-        "Vor"
+        "Vor",
+        "Bis"
       ],
       "correct_index": 1,
       "explanation": "\"Since\" before a whole sentence is \"seitdem\"."
@@ -213,7 +228,8 @@
       "options": [
         "wurden",
         "hatten",
-        "waren"
+        "waren",
+        "hatte"
       ],
       "correct_index": 1,
       "explanation": "\"Verkaufen\" takes \"haben\": wir hatten verkauft."
@@ -223,7 +239,8 @@
       "options": [
         "nachdem",
         "vor",
-        "bevor"
+        "bevor",
+        "bis"
       ],
       "correct_index": 2,
       "explanation": "\"Before\" before a whole sentence is \"bevor\"."
@@ -233,7 +250,8 @@
       "options": [
         "Als",
         "Wenn",
-        "Wann"
+        "Wann",
+        "Nachdem"
       ],
       "correct_index": 1,
       "explanation": "The future takes \"wenn\"."
@@ -243,7 +261,8 @@
       "options": [
         "sein",
         "war",
-        "gewesen"
+        "gewesen",
+        "gewar"
       ],
       "correct_index": 2,
       "explanation": "\"Had been\" is \"war gewesen\"."
@@ -253,7 +272,8 @@
       "options": [
         "Wenn",
         "Bis",
-        "Als"
+        "Als",
+        "Wann"
       ],
       "correct_index": 2,
       "explanation": "One time in the past is \"als\"."
@@ -263,7 +283,8 @@
       "options": [
         "war",
         "hatte",
-        "wurde"
+        "wurde",
+        "hatten"
       ],
       "correct_index": 1,
       "explanation": "\"Leben\" takes \"haben\": ich hatte gelebt."

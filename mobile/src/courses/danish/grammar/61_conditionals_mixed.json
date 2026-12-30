@@ -53,7 +53,8 @@
       "options": [
         "ville",
         "havde",
-        "har"
+        "har",
+        "er"
       ],
       "correct_index": 0,
       "explanation": "The result is about now: \"ville være\"."
@@ -63,7 +64,8 @@
       "options": [
         "havde",
         "ville",
-        "vil"
+        "vil",
+        "har"
       ],
       "correct_index": 1,
       "explanation": "The result is about yesterday: \"ville have spurgt\"."
@@ -73,7 +75,8 @@
       "options": [
         "Hvis",
         "Ville",
-        "Havde"
+        "Havde",
+        "Har"
       ],
       "correct_index": 2,
       "explanation": "Without \"hvis\" the verb comes first."
@@ -83,7 +86,8 @@
       "options": [
         "Skulle",
         "Hvis",
-        "Havde"
+        "Havde",
+        "Har"
       ],
       "correct_index": 0,
       "explanation": "\"Skulle der ...\" is \"should there ...\"."
@@ -93,7 +97,8 @@
       "options": [
         "medmindre",
         "forudsat",
-        "ellers"
+        "ellers",
+        "hvorvidt"
       ],
       "correct_index": 1,
       "explanation": "\"Forudsat at\" is \"provided that\"."
@@ -103,7 +108,8 @@
       "options": [
         "forudsat",
         "i så fald",
-        "medmindre"
+        "medmindre",
+        "ellers"
       ],
       "correct_index": 2,
       "explanation": "\"Medmindre\" is \"unless\"."
@@ -113,7 +119,8 @@
       "options": [
         "I så fald",
         "Medmindre",
-        "Forudsat"
+        "Forudsat",
+        "Hvorvidt"
       ],
       "correct_index": 0,
       "explanation": "\"I så fald\" is \"in that case\"."
@@ -123,7 +130,8 @@
       "options": [
         "hvis",
         "ellers",
-        "medmindre"
+        "medmindre",
+        "forudsat"
       ],
       "correct_index": 1,
       "explanation": "\"Ellers\" is \"otherwise\"."
@@ -133,7 +141,8 @@
       "options": [
         "kogte",
         "havde kogt",
-        "koger"
+        "koger",
+        "koge"
       ],
       "correct_index": 2,
       "explanation": "Always true, so the present in both halves."
@@ -143,17 +152,19 @@
       "options": [
         "var",
         "er",
-        "har været"
+        "har været",
+        "blive"
       ],
       "correct_index": 0,
       "explanation": "Imagined, so the past."
     },
     {
-      "prompt": "Hvis vi ikke var faret vild, ___ vi hjemme nu.",
+      "prompt": "Hvis vi ikke var faret vild, ___ hjemme nu.",
       "options": [
-        "er",
-        "ville være",
-        "har været"
+        "er vi",
+        "ville vi være",
+        "har vi været",
+        "bliver vi"
       ],
       "correct_index": 1,
       "explanation": "The result is about now and it is not true."
@@ -163,7 +174,8 @@
       "options": [
         "hente",
         "hentede",
-        "hentet"
+        "hentet",
+        "henter"
       ],
       "correct_index": 2,
       "explanation": "\"Ville have\" takes \"hentet\"."
@@ -173,7 +185,8 @@
       "options": [
         "ville",
         "havde",
-        "er"
+        "er",
+        "var"
       ],
       "correct_index": 0,
       "explanation": "\"Uden\" can stand for the whole condition."
@@ -183,7 +196,8 @@
       "options": [
         "grund af",
         "betingelse af",
-        "trods af"
+        "trods af",
+        "skyld af"
       ],
       "correct_index": 1,
       "explanation": "\"På betingelse af at\" is \"on condition that\"."
@@ -193,7 +207,8 @@
       "options": [
         "har",
         "er",
-        "havde"
+        "havde",
+        "ville"
       ],
       "correct_index": 2,
       "explanation": "\"Havde mødt\" is short for \"ville have mødt\"."
@@ -203,7 +218,8 @@
       "options": [
         "kommer",
         "kom",
-        "var kommet"
+        "var kommet",
+        "havde kommet"
       ],
       "correct_index": 0,
       "explanation": "A real possibility takes the present."
@@ -213,7 +229,8 @@
       "options": [
         "medmindre",
         "hvad enten",
-        "forudsat"
+        "forudsat",
+        "ellers"
       ],
       "correct_index": 1,
       "explanation": "\"Hvad enten ... eller ej\" is \"whether ... or not\"."
@@ -223,7 +240,8 @@
       "options": [
         "sover",
         "har sovet",
-        "sov"
+        "sov",
+        "sove"
       ],
       "correct_index": 2,
       "explanation": "Result about now, and not true: the past \"sov\"."
@@ -233,7 +251,8 @@
       "options": [
         "Havde jeg vidst det, var jeg blevet",
         "Hvis jeg vidste det, bliver jeg",
-        "Har jeg vidst det, ville jeg blive"
+        "Har jeg vidst det, ville jeg blive",
+        "Havde jeg vidst det, bliver jeg"
       ],
       "correct_index": 0,
       "explanation": "Too late: \"havde vidst\", and \"blive\" goes with \"være\"."
@@ -243,7 +262,8 @@
       "options": [
         "Hvis jeg sov, havde jeg ikke været træt nu",
         "Hvis jeg havde sovet, ville jeg ikke være træt nu",
-        "Hvis jeg har sovet, er jeg ikke træt nu"
+        "Hvis jeg har sovet, er jeg ikke træt nu",
+        "Hvis jeg sover, er jeg ikke træt nu"
       ],
       "correct_index": 1,
       "explanation": "The condition is past and the result is now."
@@ -253,7 +273,8 @@
       "options": [
         "Medmindre du ikke protesterer, begynder vi",
         "Forudsat at du protesterer, begynder vi",
-        "Medmindre du protesterer, begynder vi"
+        "Medmindre du protesterer, begynder vi",
+        "Hvis du protesterer, begynder vi"
       ],
       "correct_index": 2,
       "explanation": "\"Medmindre\" already has the \"not\" in it."
@@ -263,7 +284,8 @@
       "options": [
         "ville",
         "havde",
-        "har"
+        "har",
+        "er"
       ],
       "correct_index": 0,
       "explanation": "\"Ville have gjort\" is \"would have made\"."
@@ -273,7 +295,8 @@
       "options": [
         "Hvis",
         "Var",
-        "Er"
+        "Er",
+        "Når"
       ],
       "correct_index": 1,
       "explanation": "Without \"hvis\" the verb comes first, in the past."
@@ -283,7 +306,8 @@
       "options": [
         "havde fulgt",
         "ville følge",
-        "følger"
+        "følger",
+        "fulgte"
       ],
       "correct_index": 2,
       "explanation": "\"Så længe\" about something real takes the present."

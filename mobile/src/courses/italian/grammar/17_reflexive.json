@@ -69,7 +69,8 @@
       "options": [
         "ti",
         "si",
-        "mi"
+        "mi",
+        "me"
       ],
       "correct_index": 2,
       "explanation": "Io goes with \"mi\"."
@@ -79,7 +80,8 @@
       "options": [
         "mi",
         "ti",
-        "si"
+        "si",
+        "te"
       ],
       "correct_index": 1,
       "explanation": "Tu goes with \"ti\"."
@@ -89,7 +91,8 @@
       "options": [
         "la",
         "ti",
-        "si"
+        "si",
+        "se"
       ],
       "correct_index": 2,
       "explanation": "She goes with \"si\"."
@@ -99,7 +102,8 @@
       "options": [
         "si",
         "ci",
-        "vi"
+        "vi",
+        "noi"
       ],
       "correct_index": 1,
       "explanation": "Noi goes with \"ci\"."
@@ -109,7 +113,8 @@
       "options": [
         "vi",
         "si",
-        "ci"
+        "ci",
+        "voi"
       ],
       "correct_index": 0,
       "explanation": "Voi goes with \"vi\"."
@@ -119,7 +124,8 @@
       "options": [
         "ci",
         "li",
-        "si"
+        "si",
+        "gli"
       ],
       "correct_index": 2,
       "explanation": "They go with \"si\"."
@@ -129,7 +135,8 @@
       "options": [
         "alzomi",
         "alzarmi",
-        "alzarsi"
+        "alzarsi",
+        "mi alzare"
       ],
       "correct_index": 1,
       "explanation": "After \"devo\", \"mi\" hangs on to the infinitive: alzarmi."
@@ -139,7 +146,8 @@
       "options": [
         "mie",
         "le",
-        "i"
+        "i",
+        "miei"
       ],
       "correct_index": 1,
       "explanation": "With \"mi lavo\" the hands take only the article: le mani."
@@ -149,7 +157,8 @@
       "options": [
         "mi",
         "ti",
-        "si"
+        "si",
+        "lo"
       ],
       "correct_index": 2,
       "explanation": "He goes with \"si\"."
@@ -159,7 +168,8 @@
       "options": [
         "si",
         "lo",
-        "ti"
+        "ti",
+        "mi"
       ],
       "correct_index": 0,
       "explanation": "He goes with \"si\"."
@@ -169,7 +179,8 @@
       "options": [
         "addormenta",
         "addormento",
-        "addormenti"
+        "addormenti",
+        "addormentano"
       ],
       "correct_index": 1,
       "explanation": "Io takes -o: mi addormento."
@@ -179,7 +190,8 @@
       "options": [
         "vedete",
         "vedono",
-        "vediamo"
+        "vediamo",
+        "vedo"
       ],
       "correct_index": 2,
       "explanation": "Noi takes -iamo: ci vediamo."
@@ -189,7 +201,8 @@
       "options": [
         "mette",
         "metti",
-        "metta"
+        "metta",
+        "metto"
       ],
       "correct_index": 0,
       "explanation": "He takes -e: si mette."
@@ -199,7 +212,8 @@
       "options": [
         "sedersi",
         "siediti",
-        "sederti"
+        "sederti",
+        "ti sedere"
       ],
       "correct_index": 2,
       "explanation": "You, one friend: \"ti\" hangs on to the infinitive."
@@ -209,7 +223,8 @@
       "options": [
         "Io",
         "Mi",
-        "Me"
+        "Me",
+        "Ti"
       ],
       "correct_index": 1,
       "explanation": "\"Myself\" in front of the verb is \"mi\"."
@@ -219,7 +234,8 @@
       "options": [
         "ti",
         "se",
-        "si"
+        "si",
+        "la"
       ],
       "correct_index": 2,
       "explanation": "She goes with \"si\", also after \"non\"."
@@ -229,7 +245,8 @@
       "options": [
         "si",
         "ci",
-        "vi"
+        "vi",
+        "li"
       ],
       "correct_index": 0,
       "explanation": "They go with \"si\"."
@@ -239,7 +256,8 @@
       "options": [
         "ci",
         "vi",
-        "ti"
+        "ti",
+        "voi"
       ],
       "correct_index": 1,
       "explanation": "Voi goes with \"vi\"."
@@ -249,7 +267,8 @@
       "options": [
         "ti",
         "si",
-        "mi"
+        "mi",
+        "me"
       ],
       "correct_index": 2,
       "explanation": "\"Preoccupo\" is \"I\", so \"mi\"."
@@ -259,7 +278,8 @@
       "options": [
         "ci",
         "vi",
-        "si"
+        "si",
+        "noi"
       ],
       "correct_index": 0,
       "explanation": "\"My wife and I\" is \"we\": ci."
@@ -269,7 +289,8 @@
       "options": [
         "il",
         "lo",
-        "mio"
+        "mio",
+        "la"
       ],
       "correct_index": 0,
       "explanation": "Clothes take only the article: il cappotto."

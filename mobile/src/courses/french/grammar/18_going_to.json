@@ -59,7 +59,8 @@
       "options": [
         "suis",
         "viens",
-        "vais"
+        "vais",
+        "ai"
       ],
       "correct_index": 2,
       "explanation": "\"Going to\" is \"aller\" and the infinitive: je vais partir."
@@ -69,7 +70,8 @@
       "options": [
         "pleuvoir",
         "pleut",
-        "plu"
+        "plu",
+        "pleuvait"
       ],
       "correct_index": 0,
       "explanation": "After \"il va\" the verb stays in the infinitive."
@@ -79,7 +81,8 @@
       "options": [
         "venons",
         "allons",
-        "avons"
+        "avons",
+        "sommes"
       ],
       "correct_index": 1,
       "explanation": "\"Going to\": nous allons acheter."
@@ -89,7 +92,8 @@
       "options": [
         "à",
         "pour",
-        "de"
+        "de",
+        "d'"
       ],
       "correct_index": 2,
       "explanation": "\"To have just done\" is \"venir de\"."
@@ -99,7 +103,8 @@
       "options": [
         "va",
         "vient",
-        "est"
+        "est",
+        "a"
       ],
       "correct_index": 1,
       "explanation": "\"To have just done\" is \"venir de\": elle vient d'arriver."
@@ -109,7 +114,8 @@
       "options": [
         "pour",
         "de",
-        "à"
+        "à",
+        "d'"
       ],
       "correct_index": 1,
       "explanation": "\"Right now\" is \"être en train de\"."
@@ -119,7 +125,8 @@
       "options": [
         "vais pas",
         "pas vais",
-        "vais ne pas"
+        "vais ne pas",
+        "pas aller"
       ],
       "correct_index": 0,
       "explanation": "\"Ne … pas\" goes around \"aller\": je ne vais pas venir."
@@ -129,7 +136,8 @@
       "options": [
         "viennent",
         "vont",
-        "sont"
+        "sont",
+        "ont"
       ],
       "correct_index": 1,
       "explanation": "\"Going to\": ils vont se marier."
@@ -139,7 +147,8 @@
       "options": [
         "au train",
         "en train",
-        "en cours"
+        "en cours",
+        "au cours"
       ],
       "correct_index": 1,
       "explanation": "\"He's sleeping right now\": il est en train de dormir."
@@ -149,7 +158,8 @@
       "options": [
         "fait",
         "faire",
-        "fais"
+        "fais",
+        "faites"
       ],
       "correct_index": 1,
       "explanation": "After \"tu vas\" the verb stays in the infinitive."
@@ -159,7 +169,8 @@
       "options": [
         "en",
         "de",
-        "à"
+        "à",
+        "pour"
       ],
       "correct_index": 1,
       "explanation": "\"It has just left\": il vient de partir."
@@ -169,7 +180,8 @@
       "options": [
         "vas",
         "es",
-        "viens"
+        "viens",
+        "as"
       ],
       "correct_index": 0,
       "explanation": "\"You are going to fall\": tu vas tomber."
@@ -179,7 +191,8 @@
       "options": [
         "venez",
         "êtes",
-        "allez"
+        "allez",
+        "avez"
       ],
       "correct_index": 2,
       "explanation": "\"Going to\": vous allez aimer."
@@ -189,7 +202,8 @@
       "options": [
         "suis",
         "vais",
-        "viens"
+        "viens",
+        "ai"
       ],
       "correct_index": 2,
       "explanation": "You have just eaten: je viens de déjeuner."
@@ -199,7 +213,8 @@
       "options": [
         "va",
         "allons",
-        "vont"
+        "vont",
+        "vas"
       ],
       "correct_index": 0,
       "explanation": "\"On\" has the verb of \"he\": on va prendre."
@@ -209,7 +224,8 @@
       "options": [
         "as",
         "vas",
-        "es"
+        "es",
+        "viens"
       ],
       "correct_index": 2,
       "explanation": "It is \"être en train de\": tu es."
@@ -219,7 +235,8 @@
       "options": [
         "va",
         "vient",
-        "est"
+        "est",
+        "fait"
       ],
       "correct_index": 0,
       "explanation": "It is about to happen: il va neiger."
@@ -229,7 +246,8 @@
       "options": [
         "reposer",
         "reposes",
-        "reposé"
+        "reposé",
+        "repose"
       ],
       "correct_index": 0,
       "explanation": "After \"tu vas\" the verb stays in the infinitive."
@@ -239,7 +257,8 @@
       "options": [
         "sont",
         "vont",
-        "viennent"
+        "viennent",
+        "ont"
       ],
       "correct_index": 2,
       "explanation": "\"To have just done\": ils viennent de."
@@ -249,7 +268,8 @@
       "options": [
         "vient",
         "va",
-        "est"
+        "est",
+        "a"
       ],
       "correct_index": 0,
       "explanation": "It has just come out: elle vient de sortir."

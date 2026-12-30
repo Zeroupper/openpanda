@@ -69,7 +69,8 @@
       "options": [
         "als",
         "oder",
-        "und"
+        "und",
+        "noch"
       ],
       "correct_index": 0,
       "explanation": "\"Both ... and\" is \"sowohl ... als auch\"."
@@ -79,7 +80,8 @@
       "options": [
         "nicht",
         "entweder",
-        "weder"
+        "weder",
+        "sowohl"
       ],
       "correct_index": 2,
       "explanation": "\"Neither ... nor\" is \"weder ... noch\"."
@@ -89,7 +91,8 @@
       "options": [
         "noch",
         "oder",
-        "und"
+        "und",
+        "als"
       ],
       "correct_index": 1,
       "explanation": "\"Either ... or\" is \"entweder ... oder\"."
@@ -99,7 +102,8 @@
       "options": [
         "aber",
         "und",
-        "sondern"
+        "sondern",
+        "oder"
       ],
       "correct_index": 2,
       "explanation": "\"Not only ... but also\" is \"nicht nur ... sondern auch\"."
@@ -109,7 +113,8 @@
       "options": [
         "als",
         "sondern",
-        "aber"
+        "aber",
+        "noch"
       ],
       "correct_index": 2,
       "explanation": "\"Zwar\" goes with \"aber\"."
@@ -119,7 +124,8 @@
       "options": [
         "so",
         "als",
-        "desto"
+        "desto",
+        "je"
       ],
       "correct_index": 2,
       "explanation": "\"The more ... the better\" is \"je ... desto\"."
@@ -129,7 +135,8 @@
       "options": [
         "er sein",
         "ist er",
-        "er ist"
+        "er ist",
+        "sein er"
       ],
       "correct_index": 1,
       "explanation": "After \"desto\" and the comparative comes the verb."
@@ -139,7 +146,8 @@
       "options": [
         "Desto",
         "Wie",
-        "Je"
+        "Je",
+        "Als"
       ],
       "correct_index": 2,
       "explanation": "The first part starts with \"je\"."
@@ -149,7 +157,8 @@
       "options": [
         "und",
         "noch",
-        "oder"
+        "oder",
+        "als"
       ],
       "correct_index": 1,
       "explanation": "\"Neither ... nor\" is \"weder ... noch\"."
@@ -159,7 +168,8 @@
       "options": [
         "weder",
         "entweder",
-        "sowohl"
+        "sowohl",
+        "zwar"
       ],
       "correct_index": 1,
       "explanation": "\"Either ... or\" is \"entweder ... oder\"."
@@ -169,7 +179,8 @@
       "options": [
         "andererseits",
         "sondern",
-        "entweder"
+        "entweder",
+        "weder"
       ],
       "correct_index": 0,
       "explanation": "\"Einerseits\" goes with \"andererseits\"."
@@ -179,7 +190,8 @@
       "options": [
         "weder",
         "nicht nur",
-        "sowohl"
+        "sowohl",
+        "entweder"
       ],
       "correct_index": 2,
       "explanation": "\"Both ... and\" is \"sowohl ... als auch\"."
@@ -189,7 +201,8 @@
       "options": [
         "liest",
         "lesen",
-        "gelesen"
+        "gelesen",
+        "lese"
       ],
       "correct_index": 0,
       "explanation": "After \"je\" the verb goes to the end: man liest."
@@ -199,7 +212,8 @@
       "options": [
         "nervös",
         "nervöser",
-        "am nervösesten"
+        "am nervösesten",
+        "nervösen"
       ],
       "correct_index": 1,
       "explanation": "After \"desto\" comes the comparative."
@@ -209,7 +223,8 @@
       "options": [
         "zwar",
         "entweder",
-        "weder"
+        "weder",
+        "sowohl"
       ],
       "correct_index": 0,
       "explanation": "\"It's true that ... but\" is \"zwar ... aber\"."
@@ -219,7 +234,8 @@
       "options": [
         "keinen Wein",
         "nicht Wein",
-        "Wein"
+        "Wein",
+        "kein Wein"
       ],
       "correct_index": 2,
       "explanation": "\"Weder ... noch\" is already negative."
@@ -229,7 +245,8 @@
       "options": [
         "auch",
         "aber",
-        "noch"
+        "noch",
+        "und"
       ],
       "correct_index": 0,
       "explanation": "\"Not only ... but also\" is \"nicht nur ... sondern auch\"."
@@ -239,7 +256,8 @@
       "options": [
         "trinkt",
         "trinken",
-        "trinke"
+        "trinke",
+        "trinkst"
       ],
       "correct_index": 2,
       "explanation": "After \"desto mehr Tee\" comes the verb: ich trinke."
@@ -249,7 +267,8 @@
       "options": [
         "Sowohl",
         "Weder",
-        "Entweder"
+        "Entweder",
+        "Zwar"
       ],
       "correct_index": 1,
       "explanation": "\"Neither ... nor\" is \"weder ... noch\"."
@@ -259,7 +278,8 @@
       "options": [
         "am teuersten",
         "teurer",
-        "teuer"
+        "teuer",
+        "teuren"
       ],
       "correct_index": 1,
       "explanation": "After \"je\" comes the comparative."
@@ -269,7 +289,8 @@
       "options": [
         "auch",
         "aber",
-        "nur"
+        "nur",
+        "oder"
       ],
       "correct_index": 0,
       "explanation": "\"Not only ... but also\" is \"nicht nur ... sondern auch\"."

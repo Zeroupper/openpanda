@@ -62,7 +62,8 @@
       "options": [
         "a",
         "ai",
-        "as"
+        "as",
+        "ont"
       ],
       "correct_index": 1,
       "explanation": "J'ai."
@@ -72,7 +73,8 @@
       "options": [
         "a",
         "ai",
-        "as"
+        "as",
+        "avez"
       ],
       "correct_index": 2,
       "explanation": "Tu as."
@@ -82,7 +84,8 @@
       "options": [
         "as",
         "ont",
-        "a"
+        "a",
+        "ai"
       ],
       "correct_index": 2,
       "explanation": "Elle a."
@@ -92,7 +95,8 @@
       "options": [
         "avons",
         "ont",
-        "avez"
+        "avez",
+        "a"
       ],
       "correct_index": 0,
       "explanation": "Nous avons."
@@ -102,7 +106,8 @@
       "options": [
         "avez",
         "avons",
-        "ont"
+        "ont",
+        "as"
       ],
       "correct_index": 0,
       "explanation": "Vous avez."
@@ -112,7 +117,8 @@
       "options": [
         "sont",
         "ont",
-        "a"
+        "a",
+        "avons"
       ],
       "correct_index": 1,
       "explanation": "They have: ils ont."
@@ -122,7 +128,8 @@
       "options": [
         "est",
         "a",
-        "ont"
+        "ont",
+        "as"
       ],
       "correct_index": 1,
       "explanation": "French \"has\" years: elle a six ans."
@@ -132,7 +139,8 @@
       "options": [
         "ai",
         "es",
-        "suis"
+        "suis",
+        "a"
       ],
       "correct_index": 0,
       "explanation": "Hunger is something you have: j'ai faim."
@@ -142,7 +150,8 @@
       "options": [
         "as",
         "es",
-        "a"
+        "a",
+        "ai"
       ],
       "correct_index": 0,
       "explanation": "Thirst is something you have: tu as soif."
@@ -152,7 +161,8 @@
       "options": [
         "as",
         "a",
-        "es"
+        "es",
+        "ai"
       ],
       "correct_index": 0,
       "explanation": "French \"has\" an age: quel âge as-tu ?"
@@ -162,7 +172,8 @@
       "options": [
         "a",
         "est",
-        "fait"
+        "fait",
+        "ont"
       ],
       "correct_index": 0,
       "explanation": "Fear is something you have: il a peur."
@@ -172,7 +183,8 @@
       "options": [
         "sommes",
         "avons",
-        "êtes"
+        "êtes",
+        "sont"
       ],
       "correct_index": 0,
       "explanation": "\"Tired\" is an adjective, so it is \"to be\": nous sommes."
@@ -182,7 +194,8 @@
       "options": [
         "ont",
         "sont",
-        "font"
+        "font",
+        "avons"
       ],
       "correct_index": 0,
       "explanation": "People \"have\" cold: ils ont froid."
@@ -192,7 +205,8 @@
       "options": [
         "d'",
         "pour",
-        "à"
+        "à",
+        "de"
       ],
       "correct_index": 0,
       "explanation": "\"Avoir besoin\" goes with \"de\", here \"d'\"."
@@ -202,7 +216,8 @@
       "options": [
         "de",
         "pour",
-        "à"
+        "à",
+        "d'"
       ],
       "correct_index": 0,
       "explanation": "\"Avoir envie\" goes with \"de\"."
@@ -212,7 +227,8 @@
       "options": [
         "a",
         "ont",
-        "est"
+        "est",
+        "as"
       ],
       "correct_index": 0,
       "explanation": "French \"has\" years: il a trente ans."
@@ -222,7 +238,8 @@
       "options": [
         "fais",
         "as",
-        "es"
+        "es",
+        "a"
       ],
       "correct_index": 1,
       "explanation": "\"To be right\" is \"avoir raison\": tu as raison."
@@ -232,7 +249,8 @@
       "options": [
         "est",
         "as",
-        "a"
+        "a",
+        "sont"
       ],
       "correct_index": 0,
       "explanation": "\"Tall\" is an adjective, so it is \"to be\": elle est."
@@ -242,7 +260,8 @@
       "options": [
         "ont",
         "a",
-        "avons"
+        "avons",
+        "as"
       ],
       "correct_index": 1,
       "explanation": "\"On\" has the verb of \"he\": on a."
@@ -252,7 +271,8 @@
       "options": [
         "ont",
         "sont",
-        "a"
+        "a",
+        "avons"
       ],
       "correct_index": 0,
       "explanation": "They have: ils ont."

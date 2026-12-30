@@ -55,7 +55,8 @@
       "options": [
         "he",
         "ha",
-        "tengo"
+        "tengo",
+        "soy"
       ],
       "correct_index": 0,
       "explanation": "\"Have\" as a helper is \"haber\", and \"yo\" takes \"he\"."
@@ -65,7 +66,8 @@
       "options": [
         "comer",
         "comido",
-        "comiendo"
+        "comiendo",
+        "comiste"
       ],
       "correct_index": 1,
       "explanation": "-er verbs take -ido."
@@ -75,7 +77,8 @@
       "options": [
         "escrito",
         "escribido",
-        "escribiendo"
+        "escribiendo",
+        "escribe"
       ],
       "correct_index": 0,
       "explanation": "\"Escribir\" is irregular: escrito."
@@ -85,7 +88,8 @@
       "options": [
         "habemos",
         "hemos",
-        "tenemos"
+        "tenemos",
+        "somos"
       ],
       "correct_index": 1,
       "explanation": "\"Haber\" is \"hemos\" with \"we\"."
@@ -95,7 +99,8 @@
       "options": [
         "veído",
         "visto",
-        "vido"
+        "vido",
+        "viendo"
       ],
       "correct_index": 1,
       "explanation": "\"Ver\" is irregular: visto."
@@ -105,7 +110,8 @@
       "options": [
         "hacido",
         "hecho",
-        "haciendo"
+        "haciendo",
+        "haces"
       ],
       "correct_index": 1,
       "explanation": "\"Hacer\" is irregular: hecho."
@@ -115,7 +121,8 @@
       "options": [
         "son",
         "han",
-        "hay"
+        "hay",
+        "están"
       ],
       "correct_index": 1,
       "explanation": "\"Haber\" is \"han\" with \"they\"."
@@ -125,7 +132,8 @@
       "options": [
         "no la he visto",
         "no he la visto",
-        "la no he visto"
+        "la no he visto",
+        "no he visto la"
       ],
       "correct_index": 0,
       "explanation": "First \"no\", then the pronoun, then \"he visto\" together."
@@ -135,7 +143,8 @@
       "options": [
         "abrido",
         "abierto",
-        "abierta"
+        "abierta",
+        "abriendo"
       ],
       "correct_index": 1,
       "explanation": "\"Abrir\" is irregular, and after \"haber\" the word never changes."
@@ -145,7 +154,8 @@
       "options": [
         "viajando",
         "viajado",
-        "viajadas"
+        "viajadas",
+        "viajar"
       ],
       "correct_index": 1,
       "explanation": "After \"haber\" the -do word never changes."
@@ -155,7 +165,8 @@
       "options": [
         "rompido",
         "roto",
-        "rompiendo"
+        "rompiendo",
+        "romper"
       ],
       "correct_index": 1,
       "explanation": "\"Romper\" is irregular: roto."
@@ -165,7 +176,8 @@
       "options": [
         "decido",
         "dicho",
-        "diciendo"
+        "diciendo",
+        "decir"
       ],
       "correct_index": 1,
       "explanation": "\"Decir\" is irregular: dicho."
@@ -175,7 +187,8 @@
       "options": [
         "ha",
         "has",
-        "eres"
+        "eres",
+        "estás"
       ],
       "correct_index": 1,
       "explanation": "\"Haber\" is \"has\" with \"tú\"."
@@ -185,7 +198,8 @@
       "options": [
         "han",
         "hemos",
-        "estamos"
+        "estamos",
+        "somos"
       ],
       "correct_index": 1,
       "explanation": "\"Haber\" is \"hemos\" with \"we\"."
@@ -195,7 +209,8 @@
       "options": [
         "leer",
         "leyó",
-        "leído"
+        "leído",
+        "leyendo"
       ],
       "correct_index": 2,
       "explanation": "\"Haber\" plus -ído: leído."
@@ -205,7 +220,8 @@
       "options": [
         "puesto",
         "puso",
-        "ponido"
+        "ponido",
+        "poner"
       ],
       "correct_index": 0,
       "explanation": "Poner is irregular: \"puesto\"."
@@ -215,7 +231,8 @@
       "options": [
         "ha",
         "han",
-        "hemos"
+        "hemos",
+        "son"
       ],
       "correct_index": 1,
       "explanation": "\"Ustedes\" takes \"han\"."
@@ -225,7 +242,8 @@
       "options": [
         "veído",
         "visto",
-        "vi"
+        "vi",
+        "ver"
       ],
       "correct_index": 1,
       "explanation": "Ver is irregular: \"visto\"."
@@ -235,7 +253,8 @@
       "options": [
         "saliendo",
         "salió",
-        "salido"
+        "salido",
+        "salir"
       ],
       "correct_index": 2,
       "explanation": "\"Haber\" plus -ido."
@@ -245,7 +264,8 @@
       "options": [
         "ha",
         "he",
-        "tengo"
+        "tengo",
+        "soy"
       ],
       "correct_index": 1,
       "explanation": "Have is \"haber\" here, not \"tener\"."

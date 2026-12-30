@@ -63,7 +63,8 @@
       "options": [
         "petits",
         "petit",
-        "petite"
+        "petite",
+        "petites"
       ],
       "correct_index": 2,
       "explanation": "\"Maison\" is feminine: petite."
@@ -73,7 +74,8 @@
       "options": [
         "noirs",
         "noir",
-        "noires"
+        "noires",
+        "noire"
       ],
       "correct_index": 0,
       "explanation": "\"Chats\" is masculine plural: noirs."
@@ -83,7 +85,8 @@
       "options": [
         "vert",
         "verte",
-        "verts"
+        "verts",
+        "vertes"
       ],
       "correct_index": 1,
       "explanation": "\"Robe\" is feminine: verte."
@@ -93,7 +96,8 @@
       "options": [
         "grands",
         "grandes",
-        "grande"
+        "grande",
+        "grand"
       ],
       "correct_index": 1,
       "explanation": "Feminine plural: grandes."
@@ -103,7 +107,8 @@
       "options": [
         "heureux",
         "heureuxe",
-        "heureuse"
+        "heureuse",
+        "heureuses"
       ],
       "correct_index": 2,
       "explanation": "\"Heureux\" becomes \"heureuse\"."
@@ -113,7 +118,8 @@
       "options": [
         "bonne",
         "bone",
-        "bon"
+        "bon",
+        "bonnes"
       ],
       "correct_index": 0,
       "explanation": "\"Bon\" becomes \"bonne\"."
@@ -123,7 +129,8 @@
       "options": [
         "blance",
         "blanc",
-        "blanche"
+        "blanche",
+        "blanches"
       ],
       "correct_index": 2,
       "explanation": "\"Blanc\" becomes \"blanche\"."
@@ -133,7 +140,8 @@
       "options": [
         "vieux",
         "vieil",
-        "vieille"
+        "vieille",
+        "vieils"
       ],
       "correct_index": 1,
       "explanation": "Before a masculine noun with a vowel: vieil homme."
@@ -143,7 +151,8 @@
       "options": [
         "vieux",
         "vieil",
-        "vieille"
+        "vieille",
+        "vieilles"
       ],
       "correct_index": 2,
       "explanation": "Feminine: vieille voiture."
@@ -153,7 +162,8 @@
       "options": [
         "nouvel",
         "nouvelle",
-        "nouveau"
+        "nouveau",
+        "nouvels"
       ],
       "correct_index": 0,
       "explanation": "Before a masculine noun with a vowel: nouvel ordinateur."
@@ -163,7 +173,8 @@
       "options": [
         "une voiture rouge",
         "un voiture rouge",
-        "une rouge voiture"
+        "une rouge voiture",
+        "une voiture rouges"
       ],
       "correct_index": 0,
       "explanation": "Colours come after the noun."
@@ -173,7 +184,8 @@
       "options": [
         "un restaurant bon",
         "un bon restaurant",
-        "une bonne restaurant"
+        "une bonne restaurant",
+        "un bonne restaurant"
       ],
       "correct_index": 1,
       "explanation": "\"Bon\" comes before the noun."
@@ -183,7 +195,8 @@
       "options": [
         "gentile",
         "gentil",
-        "gentille"
+        "gentille",
+        "gentils"
       ],
       "correct_index": 2,
       "explanation": "\"Gentil\" becomes \"gentille\"."
@@ -193,7 +206,8 @@
       "options": [
         "longe",
         "long",
-        "longue"
+        "longue",
+        "longues"
       ],
       "correct_index": 2,
       "explanation": "\"Long\" becomes \"longue\"."
@@ -203,7 +217,8 @@
       "options": [
         "beaux",
         "belle",
-        "belles"
+        "belles",
+        "beau"
       ],
       "correct_index": 2,
       "explanation": "\"Fleurs\" is feminine plural: belles."
@@ -213,7 +228,8 @@
       "options": [
         "intéressant",
         "intéressants",
-        "intéressante"
+        "intéressante",
+        "intéressantes"
       ],
       "correct_index": 0,
       "explanation": "\"Livre\" is masculine: intéressant."
@@ -223,7 +239,8 @@
       "options": [
         "ouvertes",
         "ouvert",
-        "ouverte"
+        "ouverte",
+        "ouverts"
       ],
       "correct_index": 2,
       "explanation": "\"Porte\" is feminine: ouverte."
@@ -233,7 +250,8 @@
       "options": [
         "jeunes",
         "jeun",
-        "jeune"
+        "jeune",
+        "jeuns"
       ],
       "correct_index": 2,
       "explanation": "\"Jeune\" already has an -e."
@@ -243,7 +261,8 @@
       "options": [
         "beau",
         "bel",
-        "belle"
+        "belle",
+        "belles"
       ],
       "correct_index": 2,
       "explanation": "\"Surprise\" is feminine: belle."
@@ -253,7 +272,8 @@
       "options": [
         "fatiguées",
         "fatigué",
-        "fatigués"
+        "fatigués",
+        "fatiguée"
       ],
       "correct_index": 2,
       "explanation": "\"Enfants\" is masculine plural: fatigués."

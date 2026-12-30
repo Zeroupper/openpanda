@@ -83,7 +83,8 @@
       "options": [
         "si",
         "loro",
-        "ci"
+        "ci",
+        "lui"
       ],
       "correct_index": 0,
       "explanation": "\"People\" is \"si\"."
@@ -93,7 +94,8 @@
       "options": [
         "lo",
         "ti",
-        "si"
+        "si",
+        "la"
       ],
       "correct_index": 2,
       "explanation": "\"How do you say\" is \"come si dice\"."
@@ -103,7 +105,8 @@
       "options": [
         "parlano",
         "parlate",
-        "parla"
+        "parla",
+        "parlare"
       ],
       "correct_index": 0,
       "explanation": "Four languages are plural: si parlano."
@@ -113,7 +116,8 @@
       "options": [
         "parlano",
         "parlare",
-        "parla"
+        "parla",
+        "parlate"
       ],
       "correct_index": 2,
       "explanation": "One language: si parla."
@@ -123,7 +127,8 @@
       "options": [
         "vendere",
         "vende",
-        "vendono"
+        "vendono",
+        "vendete"
       ],
       "correct_index": 2,
       "explanation": "Books are plural: si vendono."
@@ -133,7 +138,8 @@
       "options": [
         "puoi",
         "può",
-        "possono"
+        "possono",
+        "potere"
       ],
       "correct_index": 1,
       "explanation": "With a verb it stays singular: non si può fumare."
@@ -143,7 +149,8 @@
       "options": [
         "scritta",
         "scritto",
-        "scrivuto"
+        "scrivuto",
+        "scritti"
       ],
       "correct_index": 1,
       "explanation": "\"Romanzo\" is masculine: scritto."
@@ -153,7 +160,8 @@
       "options": [
         "stata",
         "state",
-        "stato"
+        "stato",
+        "stati"
       ],
       "correct_index": 0,
       "explanation": "\"Casa\" is feminine: è stata venduta."
@@ -163,7 +171,8 @@
       "options": [
         "per",
         "da",
-        "di"
+        "di",
+        "con"
       ],
       "correct_index": 1,
       "explanation": "\"By\" is \"da\"."
@@ -173,7 +182,8 @@
       "options": [
         "è stato",
         "ha stato",
-        "è stata"
+        "è stata",
+        "ha"
       ],
       "correct_index": 2,
       "explanation": "Passive in the past, feminine: è stata scritta."
@@ -183,7 +193,8 @@
       "options": [
         "si",
         "ci",
-        "loro"
+        "loro",
+        "gli"
       ],
       "correct_index": 1,
       "explanation": "\"Si si\" becomes \"ci si\"."
@@ -193,7 +204,8 @@
       "options": [
         "hanno",
         "viene",
-        "vengono"
+        "vengono",
+        "va"
       ],
       "correct_index": 2,
       "explanation": "Something that happens regularly: vengono controllati."
@@ -203,7 +215,8 @@
       "options": [
         "fa",
         "ha",
-        "va"
+        "va",
+        "è"
       ],
       "correct_index": 2,
       "explanation": "\"Must be done\" is \"va fatto\"."
@@ -213,7 +226,8 @@
       "options": [
         "aperto",
         "aperti",
-        "aperte"
+        "aperte",
+        "aperta"
       ],
       "correct_index": 2,
       "explanation": "\"Finestre\" is feminine plural: aperte."
@@ -223,7 +237,8 @@
       "options": [
         "dal",
         "del",
-        "nel"
+        "nel",
+        "con"
       ],
       "correct_index": 0,
       "explanation": "Da + il is \"dal\": by the earthquake."
@@ -233,7 +248,8 @@
       "options": [
         "cenate",
         "cenano",
-        "cena"
+        "cena",
+        "cenare"
       ],
       "correct_index": 2,
       "explanation": "Nobody in particular, no plural thing: si cena."
@@ -243,7 +259,8 @@
       "options": [
         "affitta",
         "affittano",
-        "affittare"
+        "affittare",
+        "affittate"
       ],
       "correct_index": 0,
       "explanation": "One room: si affitta."
@@ -253,7 +270,8 @@
       "options": [
         "vede",
         "vedono",
-        "vedere"
+        "vedere",
+        "vediamo"
       ],
       "correct_index": 1,
       "explanation": "Many tourists are plural: si vedono."
@@ -263,7 +281,8 @@
       "options": [
         "scoperto",
         "scoperta",
-        "scoprita"
+        "scoprita",
+        "scoperte"
       ],
       "correct_index": 1,
       "explanation": "\"America\" is feminine: scoperta."
@@ -273,7 +292,8 @@
       "options": [
         "siamo",
         "è",
-        "sono"
+        "sono",
+        "siete"
       ],
       "correct_index": 1,
       "explanation": "The verb is singular, only the adjective is plural: si è stanchi."
@@ -283,7 +303,8 @@
       "options": [
         "vengono",
         "ha",
-        "viene"
+        "viene",
+        "vanno"
       ],
       "correct_index": 2,
       "explanation": "One thing that happens regularly: viene fatto."

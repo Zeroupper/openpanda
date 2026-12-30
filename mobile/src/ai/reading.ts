@@ -29,7 +29,7 @@ export async function readingExercise(
     system: `${teacher()} Write a reading exercise. You MUST write everything in ${target} except where noted.
 - "title": a short ${target} title.
 - "text": the reading passage, written entirely in ${target}, at CEFR ${level.toUpperCase()} level, ${words[level]} words long. NEVER write the text in ${known}.
-- "questions": exactly 3 comprehension questions in ${target}, each with 3 ${target} options, of which the text makes exactly one right.
+- "questions": exactly 3 comprehension questions in ${target}, each with 4 ${target} options, of which the text makes exactly one right.
 - "glossary": the 8-12 hardest ${target} words from the text; "target" is the word as it stands in the text, "known" is its ${known} translation.
 Return JSON only.`,
     user: `Topic: ${topic}\nLevel: ${level}`,

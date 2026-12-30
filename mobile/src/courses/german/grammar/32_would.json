@@ -63,7 +63,8 @@
       "options": [
         "wurde",
         "würde",
-        "werde"
+        "werde",
+        "würden"
       ],
       "correct_index": 1,
       "explanation": "\"Would\" is \"würde\", with ü and e."
@@ -73,7 +74,8 @@
       "options": [
         "wäre",
         "war",
-        "hätte"
+        "hätte",
+        "wären"
       ],
       "correct_index": 0,
       "explanation": "\"Would be\" is \"wäre\"."
@@ -83,7 +85,8 @@
       "options": [
         "hätte",
         "würde",
-        "hatte"
+        "hatte",
+        "hätten"
       ],
       "correct_index": 0,
       "explanation": "\"Would have\" is \"hätte\", with ä."
@@ -93,7 +96,8 @@
       "options": [
         "Könnten",
         "Kannten",
-        "Konnten"
+        "Konnten",
+        "Könnte"
       ],
       "correct_index": 0,
       "explanation": "\"Could\" as a polite question is \"könnten\", with ö."
@@ -103,7 +107,8 @@
       "options": [
         "solltest",
         "sollten",
-        "sollte"
+        "sollte",
+        "solltet"
       ],
       "correct_index": 0,
       "explanation": "\"Should\" as advice is \"solltest\"."
@@ -113,7 +118,8 @@
       "options": [
         "wurde",
         "wäre",
-        "würde"
+        "würde",
+        "würden"
       ],
       "correct_index": 2,
       "explanation": "\"If I were you, I would\": würde."
@@ -123,7 +129,8 @@
       "options": [
         "Wurdest",
         "Würdest",
-        "Wirst"
+        "Wirst",
+        "Würde"
       ],
       "correct_index": 1,
       "explanation": "\"Would you\" is \"würdest du\"."
@@ -133,7 +140,8 @@
       "options": [
         "haben",
         "hätten",
-        "hatten"
+        "hatten",
+        "hätte"
       ],
       "correct_index": 1,
       "explanation": "\"Would have\" is \"hätten\", with ä."
@@ -143,7 +151,8 @@
       "options": [
         "würden",
         "wäret",
-        "würdet"
+        "würdet",
+        "wurdet"
       ],
       "correct_index": 2,
       "explanation": "\"Would you\", for several friends, is \"würdet ihr\"."
@@ -153,7 +162,8 @@
       "options": [
         "zu kaufen",
         "kaufen",
-        "gekauft"
+        "gekauft",
+        "kaufe"
       ],
       "correct_index": 1,
       "explanation": "After \"würde\" the verb stays in the basic form."
@@ -163,7 +173,8 @@
       "options": [
         "hätte",
         "war",
-        "wäre"
+        "wäre",
+        "wären"
       ],
       "correct_index": 2,
       "explanation": "\"Would be\" is \"wäre\"."
@@ -173,7 +184,8 @@
       "options": [
         "solltet",
         "solltest",
-        "würdest"
+        "würdest",
+        "sollten"
       ],
       "correct_index": 1,
       "explanation": "\"Should\" as advice is \"solltest\"."
@@ -183,7 +195,8 @@
       "options": [
         "Dürfte",
         "Dürften",
-        "Durfte"
+        "Durfte",
+        "Durften"
       ],
       "correct_index": 0,
       "explanation": "\"May I\", very politely, is \"dürfte ich\"."
@@ -193,7 +206,8 @@
       "options": [
         "wurden",
         "würden",
-        "würdet"
+        "würdet",
+        "würde"
       ],
       "correct_index": 1,
       "explanation": "They: sie würden."
@@ -203,7 +217,8 @@
       "options": [
         "konnten",
         "kannten",
-        "könnten"
+        "könnten",
+        "könnte"
       ],
       "correct_index": 2,
       "explanation": "A suggestion is \"könnten\", with ö."
@@ -213,7 +228,8 @@
       "options": [
         "Würden",
         "Hätten",
-        "Hatten"
+        "Hatten",
+        "Hätte"
       ],
       "correct_index": 1,
       "explanation": "\"Would you have\" is \"hätten Sie\"."
@@ -223,7 +239,8 @@
       "options": [
         "wäre",
         "war",
-        "wären"
+        "wären",
+        "hätte"
       ],
       "correct_index": 0,
       "explanation": "One glass: es wäre."
@@ -233,7 +250,8 @@
       "options": [
         "wäre",
         "hätte",
-        "würde"
+        "würde",
+        "wurde"
       ],
       "correct_index": 2,
       "explanation": "With another verb \"would\" is \"würde\"."
@@ -243,7 +261,8 @@
       "options": [
         "musste",
         "müsse",
-        "müsste"
+        "müsste",
+        "müssten"
       ],
       "correct_index": 2,
       "explanation": "\"Would have to\" is \"müsste\", with ü."
@@ -253,7 +272,8 @@
       "options": [
         "hätte",
         "war",
-        "wäre"
+        "wäre",
+        "würde"
       ],
       "correct_index": 2,
       "explanation": "\"Would be\" is \"wäre\"."
@@ -263,7 +283,8 @@
       "options": [
         "würde",
         "wäre",
-        "würdet"
+        "würdet",
+        "wurde"
       ],
       "correct_index": 0,
       "explanation": "With another verb \"would\" is \"würde\"."

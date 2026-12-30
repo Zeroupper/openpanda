@@ -60,7 +60,8 @@
       "options": [
         "gegessen",
         "geessen",
-        "geesst"
+        "geesst",
+        "essen"
       ],
       "correct_index": 0,
       "explanation": "\"Essen\" is irregular: gegessen."
@@ -70,7 +71,8 @@
       "options": [
         "getrunken",
         "getranken",
-        "getrinkt"
+        "getrinkt",
+        "trinken"
       ],
       "correct_index": 0,
       "explanation": "\"Trinken\" becomes \"getrunken\"."
@@ -80,7 +82,8 @@
       "options": [
         "gesahen",
         "geseht",
-        "gesehen"
+        "gesehen",
+        "sehen"
       ],
       "correct_index": 2,
       "explanation": "\"Sehen\" keeps its vowel: gesehen."
@@ -90,7 +93,8 @@
       "options": [
         "gelesen",
         "gelasen",
-        "gelest"
+        "gelest",
+        "lesen"
       ],
       "correct_index": 0,
       "explanation": "\"Lesen\" keeps its vowel: gelesen."
@@ -100,7 +104,8 @@
       "options": [
         "geschreibt",
         "geschreiben",
-        "geschrieben"
+        "geschrieben",
+        "schreiben"
       ],
       "correct_index": 2,
       "explanation": "\"Schreiben\" changes ei to ie: geschrieben."
@@ -110,7 +115,8 @@
       "options": [
         "gefindet",
         "gefunden",
-        "gefanden"
+        "gefanden",
+        "finden"
       ],
       "correct_index": 1,
       "explanation": "\"Finden\" becomes \"gefunden\"."
@@ -120,7 +126,8 @@
       "options": [
         "gehelft",
         "geholfen",
-        "gehilfen"
+        "gehilfen",
+        "helfen"
       ],
       "correct_index": 1,
       "explanation": "\"Helfen\" becomes \"geholfen\"."
@@ -130,7 +137,8 @@
       "options": [
         "genehmt",
         "genimmt",
-        "genommen"
+        "genommen",
+        "nehmen"
       ],
       "correct_index": 2,
       "explanation": "\"Nehmen\" becomes \"genommen\"."
@@ -140,7 +148,8 @@
       "options": [
         "gesprecht",
         "gesprochen",
-        "gesprachen"
+        "gesprachen",
+        "sprechen"
       ],
       "correct_index": 1,
       "explanation": "\"Sprechen\" becomes \"gesprochen\"."
@@ -150,7 +159,8 @@
       "options": [
         "geschlaft",
         "geschliefen",
-        "geschlafen"
+        "geschlafen",
+        "schlafen"
       ],
       "correct_index": 2,
       "explanation": "\"Schlafen\" keeps its vowel: geschlafen."
@@ -160,7 +170,8 @@
       "options": [
         "gebracht",
         "gebrungen",
-        "gebringt"
+        "gebringt",
+        "bringen"
       ],
       "correct_index": 0,
       "explanation": "\"Bringen\" becomes \"gebracht\"."
@@ -170,7 +181,8 @@
       "options": [
         "gedanken",
         "gedenkt",
-        "gedacht"
+        "gedacht",
+        "denken"
       ],
       "correct_index": 2,
       "explanation": "\"Denken\" becomes \"gedacht\"."
@@ -180,7 +192,8 @@
       "options": [
         "versteht",
         "geverstanden",
-        "verstanden"
+        "verstanden",
+        "verstehen"
       ],
       "correct_index": 2,
       "explanation": "\"Verstehen\" becomes \"verstanden\", without ge-."
@@ -190,7 +203,8 @@
       "options": [
         "vergessen",
         "vergesst",
-        "gevergessen"
+        "gevergessen",
+        "vergisst"
       ],
       "correct_index": 0,
       "explanation": "\"Vergessen\" stays the same, without ge-."
@@ -200,7 +214,8 @@
       "options": [
         "bekommt",
         "bekommen",
-        "gebekommen"
+        "gebekommen",
+        "bekam"
       ],
       "correct_index": 1,
       "explanation": "\"Bekommen\" stays the same, without ge-."
@@ -210,7 +225,8 @@
       "options": [
         "gewissen",
         "gewisst",
-        "gewusst"
+        "gewusst",
+        "wissen"
       ],
       "correct_index": 2,
       "explanation": "\"Wissen\" becomes \"gewusst\"."
@@ -220,7 +236,8 @@
       "options": [
         "beginnt",
         "begonnen",
-        "gebeginnt"
+        "gebeginnt",
+        "beginnen"
       ],
       "correct_index": 1,
       "explanation": "\"Beginnen\" becomes \"begonnen\", without ge-."
@@ -230,7 +247,8 @@
       "options": [
         "geschließt",
         "geschließen",
-        "geschlossen"
+        "geschlossen",
+        "schließen"
       ],
       "correct_index": 2,
       "explanation": "\"Schließen\" becomes \"geschlossen\"."
@@ -240,7 +258,8 @@
       "options": [
         "gegebt",
         "gegeben",
-        "gegaben"
+        "gegaben",
+        "geben"
       ],
       "correct_index": 1,
       "explanation": "\"Geben\" keeps its vowel: gegeben."
@@ -250,7 +269,8 @@
       "options": [
         "gewuschen",
         "gewascht",
-        "gewaschen"
+        "gewaschen",
+        "waschen"
       ],
       "correct_index": 2,
       "explanation": "\"Waschen\" keeps its vowel: gewaschen."
@@ -260,7 +280,8 @@
       "options": [
         "gekannen",
         "gekennt",
-        "gekannt"
+        "gekannt",
+        "kennen"
       ],
       "correct_index": 2,
       "explanation": "\"Kennen\" becomes \"gekannt\"."

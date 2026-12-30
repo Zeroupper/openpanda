@@ -63,7 +63,8 @@
       "options": [
         "le",
         "lo",
-        "la"
+        "la",
+        "los"
       ],
       "correct_index": 1,
       "explanation": "\"El boleto\" is masculine: lo."
@@ -73,7 +74,8 @@
       "options": [
         "le",
         "lo",
-        "la"
+        "la",
+        "las"
       ],
       "correct_index": 2,
       "explanation": "\"La leche\" is feminine: la."
@@ -83,7 +85,8 @@
       "options": [
         "los",
         "las",
-        "lo"
+        "lo",
+        "les"
       ],
       "correct_index": 0,
       "explanation": "\"Los tomates\" is masculine plural: los."
@@ -93,7 +96,8 @@
       "options": [
         "las",
         "la",
-        "los"
+        "los",
+        "les"
       ],
       "correct_index": 0,
       "explanation": "\"Mis hermanas\" is feminine plural: las."
@@ -103,7 +107,8 @@
       "options": [
         "tú",
         "ti",
-        "te"
+        "te",
+        "tu"
       ],
       "correct_index": 2,
       "explanation": "\"You\" as the object is \"te\"."
@@ -113,7 +118,8 @@
       "options": [
         "Mi",
         "Me",
-        "Yo"
+        "Yo",
+        "Mí"
       ],
       "correct_index": 1,
       "explanation": "\"Me\" as the object is \"me\"."
@@ -123,7 +129,8 @@
       "options": [
         "a",
         "en",
-        "de"
+        "de",
+        "con"
       ],
       "correct_index": 0,
       "explanation": "A person as the object takes \"a\"."
@@ -133,7 +140,8 @@
       "options": [
         "lo tener",
         "tengo lo",
-        "lo tengo"
+        "lo tengo",
+        "tengo el lo"
       ],
       "correct_index": 2,
       "explanation": "The pronoun goes in front of the verb with its ending."
@@ -143,7 +151,8 @@
       "options": [
         "comprarla",
         "lo comprar",
-        "comprarlo"
+        "comprarlo",
+        "comprarle"
       ],
       "correct_index": 2,
       "explanation": "At the end of the infinitive, and \"carro\" is masculine."
@@ -153,7 +162,8 @@
       "options": [
         "no la veo",
         "no veo la",
-        "la no veo"
+        "la no veo",
+        "no ella veo"
       ],
       "correct_index": 0,
       "explanation": "First \"no\", then the pronoun, then the verb."
@@ -163,7 +173,8 @@
       "options": [
         "se",
         "nos",
-        "nosotros"
+        "nosotros",
+        "nuestros"
       ],
       "correct_index": 1,
       "explanation": "\"Us\" is \"nos\"."
@@ -173,7 +184,8 @@
       "options": [
         "comprarlas",
         "las comprar",
-        "comprarlos"
+        "comprarlos",
+        "comprarles"
       ],
       "correct_index": 0,
       "explanation": "\"Las flores\" is feminine plural, at the end of the infinitive."
@@ -183,7 +195,8 @@
       "options": [
         "a",
         "en",
-        "de"
+        "de",
+        "por"
       ],
       "correct_index": 0,
       "explanation": "A pet you love is treated like a person: a mi perro."
@@ -193,7 +206,8 @@
       "options": [
         "la",
         "le",
-        "lo"
+        "lo",
+        "las"
       ],
       "correct_index": 0,
       "explanation": "\"La película\" is feminine: la."
@@ -203,7 +217,8 @@
       "options": [
         "Le",
         "La",
-        "Lo"
+        "Lo",
+        "Los"
       ],
       "correct_index": 2,
       "explanation": "\"Vino\" is masculine: \"lo\"."
@@ -213,7 +228,8 @@
       "options": [
         "la",
         "los",
-        "las"
+        "las",
+        "les"
       ],
       "correct_index": 2,
       "explanation": "\"Llaves\" is feminine and several: \"las\"."
@@ -223,7 +239,8 @@
       "options": [
         "se",
         "lo",
-        "la"
+        "la",
+        "los"
       ],
       "correct_index": 1,
       "explanation": "Him is \"lo\"."
@@ -233,7 +250,8 @@
       "options": [
         "mí",
         "yo",
-        "me"
+        "me",
+        "mi"
       ],
       "correct_index": 2,
       "explanation": "\"Me\" stands before the verb."
@@ -243,7 +261,8 @@
       "options": [
         "a",
         "de",
-        "en"
+        "en",
+        "con"
       ],
       "correct_index": 0,
       "explanation": "A person as object takes \"a\"."
@@ -253,7 +272,8 @@
       "options": [
         "voy a los ver",
         "voy a verlos",
-        "voy a ver los"
+        "voy a ver los",
+        "voy a verlas"
       ],
       "correct_index": 1,
       "explanation": "It hangs on to the infinitive, in one word."

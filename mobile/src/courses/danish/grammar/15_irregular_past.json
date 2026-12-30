@@ -57,7 +57,8 @@
       "options": [
         "værede",
         "er",
-        "var"
+        "var",
+        "været"
       ],
       "correct_index": 2,
       "explanation": "\"Være\" becomes \"var\"."
@@ -67,7 +68,8 @@
       "options": [
         "går",
         "gik",
-        "gåede"
+        "gåede",
+        "gået"
       ],
       "correct_index": 1,
       "explanation": "\"Gå\" becomes \"gik\"."
@@ -77,7 +79,8 @@
       "options": [
         "sede",
         "så",
-        "ser"
+        "ser",
+        "set"
       ],
       "correct_index": 1,
       "explanation": "\"Se\" becomes \"så\"."
@@ -87,7 +90,8 @@
       "options": [
         "sagde",
         "siger",
-        "sigede"
+        "sigede",
+        "sagt"
       ],
       "correct_index": 0,
       "explanation": "\"Sige\" becomes \"sagde\"."
@@ -97,7 +101,8 @@
       "options": [
         "kom",
         "kommede",
-        "kommer"
+        "kommer",
+        "kommet"
       ],
       "correct_index": 0,
       "explanation": "\"Komme\" becomes \"kom\"."
@@ -107,7 +112,8 @@
       "options": [
         "havede",
         "har",
-        "havde"
+        "havde",
+        "haft"
       ],
       "correct_index": 2,
       "explanation": "\"Have\" becomes \"havde\"."
@@ -117,7 +123,8 @@
       "options": [
         "gør",
         "gjorde",
-        "gørede"
+        "gørede",
+        "gjort"
       ],
       "correct_index": 1,
       "explanation": "\"Gøre\" becomes \"gjorde\"."
@@ -127,7 +134,8 @@
       "options": [
         "fik",
         "får",
-        "fåede"
+        "fåede",
+        "fået"
       ],
       "correct_index": 0,
       "explanation": "\"Få\" becomes \"fik\"."
@@ -137,7 +145,8 @@
       "options": [
         "tager",
         "tagede",
-        "tog"
+        "tog",
+        "taget"
       ],
       "correct_index": 2,
       "explanation": "\"Tage\" becomes \"tog\"."
@@ -147,7 +156,8 @@
       "options": [
         "givede",
         "giver",
-        "gav"
+        "gav",
+        "givet"
       ],
       "correct_index": 2,
       "explanation": "\"Give\" becomes \"gav\"."
@@ -157,7 +167,8 @@
       "options": [
         "blev",
         "blivede",
-        "bliver"
+        "bliver",
+        "blevet"
       ],
       "correct_index": 0,
       "explanation": "\"Blive\" becomes \"blev\"."
@@ -167,7 +178,8 @@
       "options": [
         "ved",
         "vidste",
-        "vedte"
+        "vedte",
+        "vidst"
       ],
       "correct_index": 1,
       "explanation": "\"Vide\" becomes \"vidste\"."
@@ -177,7 +189,8 @@
       "options": [
         "drikker",
         "drak",
-        "drikkede"
+        "drikkede",
+        "drukket"
       ],
       "correct_index": 1,
       "explanation": "\"Drikke\" becomes \"drak\", like drank."
@@ -187,7 +200,8 @@
       "options": [
         "kande",
         "kunne",
-        "kan"
+        "kan",
+        "kunnet"
       ],
       "correct_index": 1,
       "explanation": "\"Kan\" becomes \"kunne\"."
@@ -197,7 +211,8 @@
       "options": [
         "skulle",
         "skalte",
-        "skal"
+        "skal",
+        "skullet"
       ],
       "correct_index": 0,
       "explanation": "\"Skal\" becomes \"skulle\"."
@@ -207,7 +222,8 @@
       "options": [
         "siddede",
         "sidder",
-        "sad"
+        "sad",
+        "siddet"
       ],
       "correct_index": 2,
       "explanation": "\"Sidde\" becomes \"sad\"."
@@ -217,7 +233,8 @@
       "options": [
         "skrev",
         "skriver",
-        "skrivede"
+        "skrivede",
+        "skrevet"
       ],
       "correct_index": 0,
       "explanation": "\"Skrive\" becomes \"skrev\"."
@@ -227,7 +244,8 @@
       "options": [
         "sov",
         "sovede",
-        "sover"
+        "sover",
+        "sovet"
       ],
       "correct_index": 0,
       "explanation": "\"Sove\" becomes \"sov\"."
@@ -237,7 +255,8 @@
       "options": [
         "sidder",
         "sat",
-        "sad"
+        "sad",
+        "siddede"
       ],
       "correct_index": 2,
       "explanation": "The past of \"sidde\" is \"sad\"."
@@ -247,7 +266,8 @@
       "options": [
         "syngede",
         "sang",
-        "synger"
+        "synger",
+        "sunget"
       ],
       "correct_index": 1,
       "explanation": "The past of \"synge\" is \"sang\"."

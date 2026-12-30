@@ -67,7 +67,8 @@
       "options": [
         "vais",
         "suis",
-        "ai"
+        "ai",
+        "est"
       ],
       "correct_index": 1,
       "explanation": "\"Aller\" takes \"être\": je suis allé."
@@ -77,7 +78,8 @@
       "options": [
         "arrivée",
         "arrivés",
-        "arrivé"
+        "arrivé",
+        "arriver"
       ],
       "correct_index": 0,
       "explanation": "Marie is a woman, so the participle gets -e."
@@ -87,7 +89,8 @@
       "options": [
         "vont",
         "ont",
-        "sont"
+        "sont",
+        "sommes"
       ],
       "correct_index": 2,
       "explanation": "\"Partir\" takes \"être\": ils sont partis."
@@ -97,7 +100,8 @@
       "options": [
         "venu",
         "venues",
-        "venus"
+        "venus",
+        "venir"
       ],
       "correct_index": 2,
       "explanation": "Two men, so the participle gets -s."
@@ -107,7 +111,8 @@
       "options": [
         "sorties",
         "sortis",
-        "sortie"
+        "sortie",
+        "sorti"
       ],
       "correct_index": 0,
       "explanation": "Several women: -es."
@@ -117,7 +122,8 @@
       "options": [
         "va",
         "a",
-        "est"
+        "est",
+        "es"
       ],
       "correct_index": 2,
       "explanation": "\"Naître\" takes \"être\": il est né."
@@ -127,7 +133,8 @@
       "options": [
         "tomber",
         "tombé",
-        "tombée"
+        "tombée",
+        "tombés"
       ],
       "correct_index": 2,
       "explanation": "A woman: -ée."
@@ -137,7 +144,8 @@
       "options": [
         "es",
         "ai",
-        "suis"
+        "suis",
+        "est"
       ],
       "correct_index": 2,
       "explanation": "Reflexive verbs take \"être\": je me suis levé."
@@ -147,7 +155,8 @@
       "options": [
         "se",
         "s'est",
-        "s'a"
+        "s'a",
+        "se est"
       ],
       "correct_index": 1,
       "explanation": "Reflexive verbs take \"être\": elle s'est couchée."
@@ -157,7 +166,8 @@
       "options": [
         "êtes",
         "sommes",
-        "avons"
+        "avons",
+        "sont"
       ],
       "correct_index": 1,
       "explanation": "\"Rester\" takes \"être\": nous sommes restés."
@@ -167,7 +177,8 @@
       "options": [
         "étais",
         "ai",
-        "suis"
+        "suis",
+        "a"
       ],
       "correct_index": 1,
       "explanation": "\"Manger\" takes \"avoir\": j'ai mangé."
@@ -177,7 +188,8 @@
       "options": [
         "as",
         "est",
-        "es"
+        "es",
+        "êtes"
       ],
       "correct_index": 2,
       "explanation": "\"Venir\" takes \"être\": tu es venu."
@@ -187,7 +199,8 @@
       "options": [
         "mort",
         "mouru",
-        "morte"
+        "morte",
+        "mourir"
       ],
       "correct_index": 2,
       "explanation": "The participle is \"mort\", for a woman \"morte\"."
@@ -197,7 +210,8 @@
       "options": [
         "ont",
         "se sont",
-        "sont"
+        "sont",
+        "étaient"
       ],
       "correct_index": 0,
       "explanation": "\"Dormir\" takes \"avoir\": ils ont dormi."
@@ -207,7 +221,8 @@
       "options": [
         "ai",
         "suis",
-        "étais"
+        "étais",
+        "a"
       ],
       "correct_index": 0,
       "explanation": "You do it to something, so it takes \"avoir\": j'ai sorti."
@@ -217,7 +232,8 @@
       "options": [
         "rentrer",
         "rentré",
-        "rentrée"
+        "rentrée",
+        "rentrés"
       ],
       "correct_index": 2,
       "explanation": "Julie is a woman: -ée."
@@ -227,7 +243,8 @@
       "options": [
         "devenu",
         "devenue",
-        "devenir"
+        "devenir",
+        "devenus"
       ],
       "correct_index": 1,
       "explanation": "A woman: devenue."
@@ -237,7 +254,8 @@
       "options": [
         "sont",
         "ont",
-        "était"
+        "était",
+        "est"
       ],
       "correct_index": 0,
       "explanation": "Reflexive verbs take \"être\": ils se sont amusés."
@@ -247,7 +265,8 @@
       "options": [
         "ai jamais",
         "suis jamais",
-        "jamais suis"
+        "jamais suis",
+        "ai pas"
       ],
       "correct_index": 1,
       "explanation": "\"Ne … jamais\" goes around \"être\"."
@@ -257,7 +276,8 @@
       "options": [
         "parti",
         "partis",
-        "partie"
+        "partie",
+        "partir"
       ],
       "correct_index": 0,
       "explanation": "\"Train\" is masculine: parti."

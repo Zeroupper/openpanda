@@ -67,7 +67,8 @@
       "options": [
         "Conosci",
         "Sai",
-        "Puoi"
+        "Puoi",
+        "Sei"
       ],
       "correct_index": 1,
       "explanation": "A fact takes \"sapere\": sai."
@@ -77,7 +78,8 @@
       "options": [
         "Conosci",
         "Puoi",
-        "Sai"
+        "Sai",
+        "Stai"
       ],
       "correct_index": 0,
       "explanation": "A person takes \"conoscere\": conosci."
@@ -87,7 +89,8 @@
       "options": [
         "conosco",
         "posso",
-        "so"
+        "so",
+        "sono"
       ],
       "correct_index": 0,
       "explanation": "A place takes \"conoscere\": conosco."
@@ -97,7 +100,8 @@
       "options": [
         "conosco",
         "so",
-        "posso"
+        "posso",
+        "sono"
       ],
       "correct_index": 1,
       "explanation": "A fact takes \"sapere\": so."
@@ -107,7 +111,8 @@
       "options": [
         "conosce",
         "conosci",
-        "sa"
+        "sa",
+        "è"
       ],
       "correct_index": 2,
       "explanation": "A skill takes \"sapere\": sa leggere."
@@ -117,7 +122,8 @@
       "options": [
         "conosco",
         "posso",
-        "so"
+        "so",
+        "sono"
       ],
       "correct_index": 1,
       "explanation": "It is not possible today: posso."
@@ -127,7 +133,8 @@
       "options": [
         "saputo",
         "conosciuto",
-        "potuto"
+        "potuto",
+        "stato"
       ],
       "correct_index": 1,
       "explanation": "Meeting somebody for the first time is \"ho conosciuto\"."
@@ -137,7 +144,8 @@
       "options": [
         "saputo",
         "conosciuto",
-        "potuto"
+        "potuto",
+        "stato"
       ],
       "correct_index": 0,
       "explanation": "Finding something out is \"ho saputo\"."
@@ -146,8 +154,9 @@
       "prompt": "Scusa, non lo ___. (I didn't know)",
       "options": [
         "potevo",
-        "conoscevo",
-        "sapevo"
+        "sapeva",
+        "sapevo",
+        "ero"
       ],
       "correct_index": 2,
       "explanation": "Knowing a fact in the past: sapevo."
@@ -157,7 +166,8 @@
       "options": [
         "Conosci",
         "Sappiamo",
-        "Puoi"
+        "Puoi",
+        "Sai"
       ],
       "correct_index": 0,
       "explanation": "Places take \"conoscere\": conosci."
@@ -167,7 +177,8 @@
       "options": [
         "sapono",
         "sanno",
-        "conoscono"
+        "conoscono",
+        "sappiamo"
       ],
       "correct_index": 1,
       "explanation": "A skill takes \"sapere\", and the form is \"sanno\"."
@@ -177,7 +188,8 @@
       "options": [
         "sappiamo",
         "sapiamo",
-        "conosciamo"
+        "conosciamo",
+        "possiamo"
       ],
       "correct_index": 2,
       "explanation": "People take \"conoscere\": conosciamo."
@@ -187,7 +199,8 @@
       "options": [
         "sapete",
         "sappiate",
-        "conoscete"
+        "conoscete",
+        "potete"
       ],
       "correct_index": 0,
       "explanation": "A fact takes \"sapere\": sapete."
@@ -197,7 +210,8 @@
       "options": [
         "sa",
         "conosce",
-        "conosca"
+        "conosca",
+        "è"
       ],
       "correct_index": 0,
       "explanation": "\"Can you tell me\" is \"mi sa dire\" or \"mi può dire\"."
@@ -207,7 +221,8 @@
       "options": [
         "conoscere",
         "so",
-        "conosco"
+        "conosco",
+        "posso"
       ],
       "correct_index": 1,
       "explanation": "In front of \"se\" it is \"sapere\": so."
@@ -217,7 +232,8 @@
       "options": [
         "conoscevo",
         "sapeva",
-        "sapevo"
+        "sapevo",
+        "ero"
       ],
       "correct_index": 0,
       "explanation": "People take \"conoscere\": conoscevo."
@@ -227,7 +243,8 @@
       "options": [
         "Puoi",
         "Conosci",
-        "Sappi"
+        "Sappi",
+        "Sei"
       ],
       "correct_index": 1,
       "explanation": "You are familiar with it: conosci."
@@ -237,7 +254,8 @@
       "options": [
         "sai",
         "sa",
-        "conosce"
+        "conosce",
+        "so"
       ],
       "correct_index": 1,
       "explanation": "A skill takes \"sapere\": sa fare."
@@ -247,7 +265,8 @@
       "options": [
         "sapevi",
         "conosciuto",
-        "saputo"
+        "saputo",
+        "sapere"
       ],
       "correct_index": 2,
       "explanation": "Finding something out: saputo."
@@ -257,7 +276,8 @@
       "options": [
         "conoscere",
         "potere",
-        "sapere"
+        "sapere",
+        "conosciuto"
       ],
       "correct_index": 0,
       "explanation": "Meeting people is \"conoscere\"."
@@ -267,7 +287,8 @@
       "options": [
         "sapere",
         "sapendo",
-        "potere"
+        "potere",
+        "conoscere"
       ],
       "correct_index": 0,
       "explanation": "\"Let me know\" is \"fammi sapere\"."

@@ -83,7 +83,8 @@
       "options": [
         "che",
         "chi",
-        "cui"
+        "cui",
+        "dove"
       ],
       "correct_index": 0,
       "explanation": "\"Who\" is \"che\"."
@@ -93,7 +94,8 @@
       "options": [
         "chi",
         "che",
-        "cui"
+        "cui",
+        "dove"
       ],
       "correct_index": 1,
       "explanation": "\"That\" is \"che\", and you can't leave it out."
@@ -103,7 +105,8 @@
       "options": [
         "che",
         "cui",
-        "chi"
+        "chi",
+        "dove"
       ],
       "correct_index": 1,
       "explanation": "After a small word: con cui."
@@ -113,7 +116,8 @@
       "options": [
         "che",
         "cui",
-        "dove"
+        "dove",
+        "chi"
       ],
       "correct_index": 1,
       "explanation": "After \"in\": in cui."
@@ -123,7 +127,8 @@
       "options": [
         "cui",
         "dove",
-        "chi"
+        "chi",
+        "quale"
       ],
       "correct_index": 1,
       "explanation": "A place without \"in\": dove."
@@ -133,7 +138,8 @@
       "options": [
         "quello",
         "cui",
-        "quello che"
+        "quello che",
+        "la quale"
       ],
       "correct_index": 2,
       "explanation": "\"What\" is \"quello che\"."
@@ -143,7 +149,8 @@
       "options": [
         "di",
         "per",
-        "che"
+        "che",
+        "da"
       ],
       "correct_index": 1,
       "explanation": "\"The reason why\" is \"il motivo per cui\"."
@@ -153,7 +160,8 @@
       "options": [
         "Chi",
         "Cui",
-        "Che"
+        "Che",
+        "Dove"
       ],
       "correct_index": 0,
       "explanation": "\"Whoever\" is \"chi\"."
@@ -163,7 +171,8 @@
       "options": [
         "cui",
         "la quale",
-        "che"
+        "che",
+        "chi"
       ],
       "correct_index": 0,
       "explanation": "After a small word: a cui."
@@ -173,7 +182,8 @@
       "options": [
         "cui",
         "che",
-        "quali"
+        "quali",
+        "chi"
       ],
       "correct_index": 0,
       "explanation": "\"Whose books\" is \"i cui libri\"."
@@ -183,7 +193,8 @@
       "options": [
         "che",
         "cui",
-        "chi"
+        "chi",
+        "dove"
       ],
       "correct_index": 1,
       "explanation": "After a small word: di cui."
@@ -193,7 +204,8 @@
       "options": [
         "quali",
         "cui",
-        "che"
+        "che",
+        "dove"
       ],
       "correct_index": 2,
       "explanation": "\"Who\" is \"che\", also for several people."
@@ -203,7 +215,8 @@
       "options": [
         "cui",
         "quello che",
-        "quale"
+        "quale",
+        "chi"
       ],
       "correct_index": 1,
       "explanation": "\"What you want\" is \"quello che vuoi\"."
@@ -213,7 +226,8 @@
       "options": [
         "dove",
         "cui",
-        "che"
+        "che",
+        "chi"
       ],
       "correct_index": 1,
       "explanation": "After a small word: su cui."
@@ -223,7 +237,8 @@
       "options": [
         "che",
         "quella",
-        "cui"
+        "cui",
+        "chi"
       ],
       "correct_index": 0,
       "explanation": "\"That\" is \"che\"."
@@ -233,7 +248,8 @@
       "options": [
         "cui",
         "quale",
-        "che"
+        "che",
+        "chi"
       ],
       "correct_index": 0,
       "explanation": "\"Whose house\" is \"la cui casa\"."
@@ -243,7 +259,8 @@
       "options": [
         "cui",
         "quello",
-        "chi"
+        "chi",
+        "dove"
       ],
       "correct_index": 1,
       "explanation": "\"Everything that\" is \"tutto quello che\"."
@@ -253,7 +270,8 @@
       "options": [
         "Chi",
         "Quello",
-        "Che"
+        "Che",
+        "Cui"
       ],
       "correct_index": 0,
       "explanation": "\"He who seeks finds\": chi cerca trova."
@@ -263,7 +281,8 @@
       "options": [
         "cui",
         "che",
-        "dove"
+        "dove",
+        "chi"
       ],
       "correct_index": 2,
       "explanation": "The place where you ate: dove."
@@ -273,7 +292,8 @@
       "options": [
         "che",
         "quale",
-        "cui"
+        "cui",
+        "chi"
       ],
       "correct_index": 2,
       "explanation": "\"Avere bisogno di\": di cui ho bisogno."
@@ -283,7 +303,8 @@
       "options": [
         "che",
         "dove",
-        "cui"
+        "cui",
+        "chi"
       ],
       "correct_index": 0,
       "explanation": "\"That\" is \"che\"."

@@ -53,7 +53,8 @@
       "options": [
         "han",
         "som",
-        "der"
+        "der",
+        "det"
       ],
       "correct_index": 2,
       "explanation": "\"Hvem\" is the one who called, so \"der\" follows. \"Som\" does not follow a question word."
@@ -63,7 +64,8 @@
       "options": [
         "der",
         "du",
-        "der du"
+        "der du",
+        "som du"
       ],
       "correct_index": 1,
       "explanation": "\"Du\" does the calling, so there is no \"der\"."
@@ -73,7 +75,8 @@
       "options": [
         "der",
         "det",
-        "som"
+        "som",
+        "den"
       ],
       "correct_index": 0,
       "explanation": "\"Hvad\" itself is what happened, so \"der\" follows."
@@ -83,7 +86,8 @@
       "options": [
         "der",
         "han",
-        "der han"
+        "der han",
+        "som han"
       ],
       "correct_index": 1,
       "explanation": "\"Han\" does the saying, so there is no \"der\"."
@@ -93,7 +97,8 @@
       "options": [
         "stationen er",
         "der er stationen",
-        "er stationen"
+        "er stationen",
+        "stationen der er"
       ],
       "correct_index": 0,
       "explanation": "Inside a sentence the verb comes after the person or thing."
@@ -103,7 +108,8 @@
       "options": [
         "ikke ringer",
         "ikke ringe",
-        "ringer ikke"
+        "ringer ikke",
+        "ringe ikke"
       ],
       "correct_index": 0,
       "explanation": "Inside a sentence \"ikke\" stands before the verb, which keeps its -r."
@@ -113,7 +119,8 @@
       "options": [
         "er galt",
         "det er galt",
-        "galt er det"
+        "galt er det",
+        "galt er"
       ],
       "correct_index": 0,
       "explanation": "\"Der\" is already the subject, and the verb follows it."
@@ -123,7 +130,8 @@
       "options": [
         "hvad",
         "den",
-        "der"
+        "der",
+        "hvem"
       ],
       "correct_index": 2,
       "explanation": "The bus itself does the driving, so \"der\" follows."
@@ -133,7 +141,8 @@
       "options": [
         "vi skulle tage",
         "der vi skulle tage",
-        "skulle vi tage"
+        "skulle vi tage",
+        "skulle tage vi"
       ],
       "correct_index": 0,
       "explanation": "\"Vi\" is the subject: before the verb, and without \"der\"."
@@ -143,7 +152,8 @@
       "options": [
         "kommer",
         "at komme",
-        "de kommer"
+        "de kommer",
+        "kommer de"
       ],
       "correct_index": 0,
       "explanation": "\"Der\" is the subject, so no \"de\", and the verb is in the present."
@@ -153,7 +163,8 @@
       "options": [
         "der",
         "hvis",
-        "om"
+        "om",
+        "når"
       ],
       "correct_index": 2,
       "explanation": "A hidden yes-or-no question takes \"om\". \"Hvis\" is only the \"if\" of conditions, or whose."
@@ -163,7 +174,8 @@
       "options": [
         "når kommer han",
         "hvornår kommer han",
-        "hvornår han kommer"
+        "hvornår han kommer",
+        "hvornår han komme"
       ],
       "correct_index": 2,
       "explanation": "A question inside a sentence: \"hvornår\", then the person, then the verb."
@@ -173,7 +185,8 @@
       "options": [
         "han har knust",
         "knust",
-        "har knust"
+        "har knust",
+        "knust har"
       ],
       "correct_index": 2,
       "explanation": "\"Der\" is the subject and the verb needs its \"har\"."
@@ -183,7 +196,8 @@
       "options": [
         "hedder den",
         "hedder",
-        "der hedder"
+        "der hedder",
+        "den hedder"
       ],
       "correct_index": 1,
       "explanation": "\"Filmen\" is the subject, so nothing else is added."
@@ -193,7 +207,8 @@
       "options": [
         "Jeg ved ikke, hvem er hun",
         "Jeg ved ikke, hvem hun er",
-        "Jeg ved ikke, hvem der hun er"
+        "Jeg ved ikke, hvem der hun er",
+        "Jeg ved ikke, hvad hun er"
       ],
       "correct_index": 1,
       "explanation": "\"Hun\" is the subject: before the verb, and without \"der\"."
@@ -203,7 +218,8 @@
       "options": [
         "Fortæl mig, hvad der skete",
         "Fortæl mig, hvad skete der",
-        "Fortæl mig, hvad skete"
+        "Fortæl mig, hvad skete",
+        "Fortæl mig, hvad der sker"
       ],
       "correct_index": 0,
       "explanation": "\"Der\" stands between \"hvad\" and the verb."
@@ -213,7 +229,8 @@
       "options": [
         "der",
         "at",
-        "den"
+        "den",
+        "det"
       ],
       "correct_index": 0,
       "explanation": "\"Hvem\" is the one paying, so \"der\" follows."
@@ -223,7 +240,8 @@
       "options": [
         "vi har boet",
         "der har vi boet",
-        "har vi boet"
+        "har vi boet",
+        "vi er boet"
       ],
       "correct_index": 0,
       "explanation": "Inside a sentence \"vi\" stands before \"har\"."
@@ -233,7 +251,8 @@
       "options": [
         "er det",
         "er",
-        "der er"
+        "der er",
+        "er den"
       ],
       "correct_index": 1,
       "explanation": "\"Det\" is already there, so only the verb follows."
@@ -243,7 +262,8 @@
       "options": [
         "der spørger",
         "spørger du",
-        "spørger"
+        "spørger",
+        "at spørge"
       ],
       "correct_index": 2,
       "explanation": "\"Du\" is the subject, so only the verb follows."
@@ -253,7 +273,8 @@
       "options": [
         "det",
         "hvem",
-        "der"
+        "der",
+        "den"
       ],
       "correct_index": 2,
       "explanation": "\"Hvad\" is the subject of \"er\", so \"der\" follows."

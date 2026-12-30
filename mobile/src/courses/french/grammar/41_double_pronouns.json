@@ -67,7 +67,8 @@
       "options": [
         "moi le",
         "me le",
-        "le me"
+        "le me",
+        "me la"
       ],
       "correct_index": 1,
       "explanation": "First \"me\", then \"le\"."
@@ -77,7 +78,8 @@
       "options": [
         "te le",
         "te la",
-        "la te"
+        "la te",
+        "toi la"
       ],
       "correct_index": 1,
       "explanation": "First \"te\", then \"la\"."
@@ -87,7 +89,8 @@
       "options": [
         "me le",
         "lui le",
-        "le lui"
+        "le lui",
+        "la lui"
       ],
       "correct_index": 2,
       "explanation": "With \"lui\" the thing comes first: le lui."
@@ -97,7 +100,8 @@
       "options": [
         "leur les",
         "les leur",
-        "les lui"
+        "les lui",
+        "le leur"
       ],
       "correct_index": 1,
       "explanation": "With \"leur\" the thing comes first: les leur."
@@ -107,7 +111,8 @@
       "options": [
         "me l'",
         "en me",
-        "m'en"
+        "m'en",
+        "moi en"
       ],
       "correct_index": 2,
       "explanation": "\"En\" comes last: m'en."
@@ -117,7 +122,8 @@
       "options": [
         "moi-le",
         "me-le",
-        "le-moi"
+        "le-moi",
+        "le-me"
       ],
       "correct_index": 2,
       "explanation": "In a command the thing comes first: donne-le-moi."
@@ -127,7 +133,8 @@
       "options": [
         "me les",
         "les me",
-        "m'en"
+        "m'en",
+        "me le"
       ],
       "correct_index": 0,
       "explanation": "First \"me\", then \"les\"."
@@ -137,7 +144,8 @@
       "options": [
         "y",
         "en",
-        "le"
+        "le",
+        "lui"
       ],
       "correct_index": 1,
       "explanation": "\"En\" comes last: il y en a."
@@ -147,7 +155,8 @@
       "options": [
         "nous l'",
         "l' nous",
-        "nous la"
+        "nous la",
+        "nous les"
       ],
       "correct_index": 0,
       "explanation": "First \"nous\", then \"la\", before a vowel \"l'\"."
@@ -157,7 +166,8 @@
       "options": [
         "te le",
         "le te",
-        "te la"
+        "te la",
+        "toi le"
       ],
       "correct_index": 0,
       "explanation": "First \"te\", then \"le\"."
@@ -167,7 +177,8 @@
       "options": [
         "moi-les",
         "les-moi",
-        "me-les"
+        "me-les",
+        "les-me"
       ],
       "correct_index": 1,
       "explanation": "In a command the thing comes first: montre-les-moi."
@@ -177,7 +188,8 @@
       "options": [
         "le lui",
         "la lui",
-        "lui l'"
+        "lui l'",
+        "les lui"
       ],
       "correct_index": 0,
       "explanation": "With \"lui\" the thing comes first: je le lui ai prêté."
@@ -187,7 +199,8 @@
       "options": [
         "leur en",
         "en leur",
-        "les leur"
+        "les leur",
+        "lui en"
       ],
       "correct_index": 0,
       "explanation": "\"En\" comes last: leur en."
@@ -197,7 +210,8 @@
       "options": [
         "nous la",
         "nous le",
-        "la nous"
+        "la nous",
+        "nous les"
       ],
       "correct_index": 0,
       "explanation": "First \"nous\", then \"la\"."
@@ -207,7 +221,8 @@
       "options": [
         "moi-en",
         "m'en",
-        "en-moi"
+        "en-moi",
+        "me-en"
       ],
       "correct_index": 1,
       "explanation": "\"Moi\" and \"en\" become \"m'en\"."
@@ -217,7 +232,8 @@
       "options": [
         "lui les",
         "les lui",
-        "la lui"
+        "la lui",
+        "les leur"
       ],
       "correct_index": 1,
       "explanation": "With \"lui\" the thing comes first: les lui."
@@ -227,7 +243,8 @@
       "options": [
         "vous l'",
         "vous le",
-        "l' vous"
+        "l' vous",
+        "vous la"
       ],
       "correct_index": 0,
       "explanation": "First \"vous\", then \"l'\" before a vowel."
@@ -237,7 +254,8 @@
       "options": [
         "te le",
         "te la",
-        "la te"
+        "la te",
+        "toi la"
       ],
       "correct_index": 1,
       "explanation": "First \"te\", then \"la\" for the car."
@@ -247,7 +265,8 @@
       "options": [
         "Donnez",
         "Donner",
-        "Vous donnez"
+        "Vous donnez",
+        "Donnent"
       ],
       "correct_index": 0,
       "explanation": "A command to a stranger: donnez-le-moi."
@@ -257,7 +276,8 @@
       "options": [
         "nous la",
         "nous l'",
-        "l' nous"
+        "l' nous",
+        "nous le"
       ],
       "correct_index": 1,
       "explanation": "First \"nous\", then \"l'\" before a vowel."

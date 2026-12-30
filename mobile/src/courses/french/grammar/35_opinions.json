@@ -79,7 +79,8 @@
       "options": [
         "ait",
         "a",
-        "avoir"
+        "avoir",
+        "ont"
       ],
       "correct_index": 1,
       "explanation": "After \"je pense que\" nothing changes: a."
@@ -89,7 +90,8 @@
       "options": [
         "a",
         "avoir",
-        "ait"
+        "ait",
+        "aies"
       ],
       "correct_index": 2,
       "explanation": "With a \"not\" there is a doubt: ait."
@@ -99,7 +101,8 @@
       "options": [
         "seras",
         "sois",
-        "es"
+        "es",
+        "être"
       ],
       "correct_index": 1,
       "explanation": "A feeling takes the subjunctive: sois."
@@ -109,7 +112,8 @@
       "options": [
         "vienne",
         "viendra",
-        "venir"
+        "venir",
+        "viendras"
       ],
       "correct_index": 1,
       "explanation": "When you are sure there is no subjunctive: viendra."
@@ -119,7 +123,8 @@
       "options": [
         "sera",
         "soit",
-        "est"
+        "est",
+        "être"
       ],
       "correct_index": 1,
       "explanation": "A doubt takes the subjunctive: soit."
@@ -129,7 +134,8 @@
       "options": [
         "soit",
         "sera",
-        "est"
+        "est",
+        "être"
       ],
       "correct_index": 0,
       "explanation": "A fear takes the subjunctive: soit."
@@ -139,7 +145,8 @@
       "options": [
         "pouvez",
         "puissiez",
-        "pourrez"
+        "pourrez",
+        "pouvoir"
       ],
       "correct_index": 1,
       "explanation": "After \"c'est dommage que\": puissiez."
@@ -149,7 +156,8 @@
       "options": [
         "saches",
         "sais",
-        "sauras"
+        "sauras",
+        "savoir"
       ],
       "correct_index": 0,
       "explanation": "After \"il est important que\": saches."
@@ -159,7 +167,8 @@
       "options": [
         "est",
         "être",
-        "soit"
+        "soit",
+        "sont"
       ],
       "correct_index": 0,
       "explanation": "\"Il est vrai que\" is a fact: est."
@@ -169,7 +178,8 @@
       "options": [
         "tromper",
         "trompes",
-        "trompe"
+        "trompe",
+        "trompez"
       ],
       "correct_index": 1,
       "explanation": "After \"je crois que\" nothing changes: tu te trompes."
@@ -179,7 +189,8 @@
       "options": [
         "pleut",
         "pleuve",
-        "pleuvra"
+        "pleuvra",
+        "pleuvoir"
       ],
       "correct_index": 1,
       "explanation": "After \"il est possible que\": pleuve."
@@ -189,7 +200,8 @@
       "options": [
         "être",
         "d'être",
-        "que je sois"
+        "que je sois",
+        "à être"
       ],
       "correct_index": 1,
       "explanation": "The same person, so \"de\" and the infinitive."
@@ -199,7 +211,8 @@
       "options": [
         "partes",
         "pars",
-        "partiras"
+        "partiras",
+        "partir"
       ],
       "correct_index": 0,
       "explanation": "A feeling takes the subjunctive: partes."
@@ -209,7 +222,8 @@
       "options": [
         "soit",
         "est",
-        "être"
+        "être",
+        "sont"
       ],
       "correct_index": 1,
       "explanation": "After \"je trouve que\" nothing changes: est."
@@ -219,7 +233,8 @@
       "options": [
         "est",
         "soit",
-        "sois"
+        "sois",
+        "être"
       ],
       "correct_index": 1,
       "explanation": "With a \"not\" there is a doubt: soit."
@@ -229,7 +244,8 @@
       "options": [
         "font",
         "fassent",
-        "feront"
+        "feront",
+        "faire"
       ],
       "correct_index": 1,
       "explanation": "After \"c'est normal que\": fassent."
@@ -239,7 +255,8 @@
       "options": [
         "comprenne",
         "comprend",
-        "comprendre"
+        "comprendre",
+        "comprennent"
       ],
       "correct_index": 1,
       "explanation": "\"Il est clair que\" is a fact: comprend."
@@ -249,7 +266,8 @@
       "options": [
         "partons",
         "partirons",
-        "partions"
+        "partions",
+        "partir"
       ],
       "correct_index": 2,
       "explanation": "After \"il vaut mieux que\": partions."
@@ -259,7 +277,8 @@
       "options": [
         "Je pense",
         "Mon avis",
-        "À mon avis"
+        "À mon avis",
+        "En mon avis"
       ],
       "correct_index": 2,
       "explanation": "\"In my opinion\" is \"à mon avis\"."
@@ -269,7 +288,8 @@
       "options": [
         "dira",
         "dise",
-        "dit"
+        "dit",
+        "dire"
       ],
       "correct_index": 1,
       "explanation": "A feeling takes the subjunctive: dise."

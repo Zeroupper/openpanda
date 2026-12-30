@@ -39,7 +39,8 @@
       "options": [
         "have",
         "has",
-        "am"
+        "am",
+        "having"
       ],
       "correct_index": 0,
       "explanation": "Első személyben 'have got'."
@@ -49,7 +50,8 @@
       "options": [
         "have",
         "has",
-        "haves"
+        "haves",
+        "having"
       ],
       "correct_index": 1,
       "explanation": "he/she/it után 'has got'."
@@ -59,7 +61,8 @@
       "options": [
         "Have",
         "Has",
-        "Do"
+        "Do",
+        "Does"
       ],
       "correct_index": 0,
       "explanation": "Kérdés 'you'-val: 'Have you got…?'."
@@ -69,7 +72,8 @@
       "options": [
         "has",
         "have",
-        "is"
+        "is",
+        "does"
       ],
       "correct_index": 0,
       "explanation": "He/she/it után 'has got' használatos."
@@ -79,7 +83,8 @@
       "options": [
         "has",
         "have",
-        "are"
+        "are",
+        "having"
       ],
       "correct_index": 1,
       "explanation": "We (többes szám) után 'have got' a helyes."
@@ -89,7 +94,8 @@
       "options": [
         "haven't",
         "hasn't",
-        "don't"
+        "don't",
+        "aren't"
       ],
       "correct_index": 0,
       "explanation": "Többes szám tagadásában 'haven't got'."
@@ -99,7 +105,8 @@
       "options": [
         "Does",
         "Has",
-        "Do"
+        "Do",
+        "Have"
       ],
       "correct_index": 1,
       "explanation": "Kérdésben 'has got' + she után 'Has' kérdőszó."
@@ -109,7 +116,8 @@
       "options": [
         "have",
         "got",
-        "has"
+        "has",
+        "getting"
       ],
       "correct_index": 1,
       "explanation": "I've got = I have got, rövid alakban 'got' jön."
@@ -119,7 +127,8 @@
       "options": [
         "have",
         "has",
-        "had"
+        "had",
+        "are"
       ],
       "correct_index": 0,
       "explanation": "You (te/ti) után 'have got' a forma."
@@ -129,7 +138,8 @@
       "options": [
         "got",
         "have",
-        "has"
+        "has",
+        "getting"
       ],
       "correct_index": 0,
       "explanation": "Tagadásban hasn't után 'got' következik."
@@ -139,7 +149,8 @@
       "options": [
         "Have",
         "Has",
-        "Do"
+        "Do",
+        "Does"
       ],
       "correct_index": 0,
       "explanation": "Kérdésben többes szám után 'Have' kérdőszó."
@@ -149,7 +160,8 @@
       "options": [
         "have",
         "is",
-        "has"
+        "has",
+        "does"
       ],
       "correct_index": 2,
       "explanation": "It (3. személyű egyes szám) után 'has got'."
@@ -159,7 +171,8 @@
       "options": [
         "got",
         "have",
-        "has"
+        "has",
+        "get"
       ],
       "correct_index": 0,
       "explanation": "haven't után 'got' marad a szerkezet végén."
@@ -169,7 +182,8 @@
       "options": [
         "Have",
         "Has",
-        "Do"
+        "Do",
+        "Does"
       ],
       "correct_index": 0,
       "explanation": "You-val kérdésben 'Have got' a helyes kérdőforma."
@@ -179,7 +193,8 @@
       "options": [
         "have",
         "is",
-        "has"
+        "has",
+        "does"
       ],
       "correct_index": 2,
       "explanation": "Mary (3. személyű egyes szám) után 'has got'."
@@ -189,7 +204,8 @@
       "options": [
         "got",
         "have",
-        "has"
+        "has",
+        "get"
       ],
       "correct_index": 0,
       "explanation": "They've got = they have got, rövid alakban 'got' jön."
@@ -199,7 +215,8 @@
       "options": [
         "got",
         "have",
-        "has"
+        "has",
+        "getting"
       ],
       "correct_index": 0,
       "explanation": "hasn't után 'got' követi a szerkezetben."
@@ -209,7 +226,8 @@
       "options": [
         "Have",
         "Has",
-        "Do"
+        "Do",
+        "Am"
       ],
       "correct_index": 0,
       "explanation": "I-vel kérdésben 'Have got' a forma."
@@ -219,7 +237,8 @@
       "options": [
         "have",
         "got",
-        "has"
+        "has",
+        "get"
       ],
       "correct_index": 1,
       "explanation": "She's got = She has got, rövid alakban 'got'."
@@ -229,7 +248,8 @@
       "options": [
         "got",
         "have",
-        "has"
+        "has",
+        "get"
       ],
       "correct_index": 0,
       "explanation": "haven't után 'got' marad az igazi szerkezetben."
@@ -239,7 +259,8 @@
       "options": [
         "Has",
         "Have",
-        "Do"
+        "Do",
+        "Is"
       ],
       "correct_index": 0,
       "explanation": "He-vel kérdésben 'Has got' a kérdőforma."
@@ -249,7 +270,8 @@
       "options": [
         "have",
         "got",
-        "has"
+        "has",
+        "get"
       ],
       "correct_index": 1,
       "explanation": "We've got = We have got, rövid alakban 'got'."
@@ -259,7 +281,8 @@
       "options": [
         "got",
         "have",
-        "has"
+        "has",
+        "getting"
       ],
       "correct_index": 0,
       "explanation": "hasn't után 'got' jön a szerkezetben."
@@ -269,7 +292,8 @@
       "options": [
         "Have",
         "Has",
-        "Do"
+        "Do",
+        "Are"
       ],
       "correct_index": 0,
       "explanation": "We-vel kérdésben 'Have got' a forma."
@@ -279,7 +303,8 @@
       "options": [
         "has",
         "have",
-        "is"
+        "is",
+        "does"
       ],
       "correct_index": 0,
       "explanation": "Tom (3. személyű egyes szám) után 'has got'."
@@ -289,7 +314,8 @@
       "options": [
         "got",
         "have",
-        "has"
+        "has",
+        "get"
       ],
       "correct_index": 0,
       "explanation": "haven't után 'got' következik a szerkezetben."
@@ -299,7 +325,8 @@
       "options": [
         "hasn't",
         "have",
-        "haven't"
+        "haven't",
+        "don't"
       ],
       "correct_index": 2,
       "explanation": "Az 'any' tagadást kíván, 'I' mellett 'haven't got'."
@@ -309,7 +336,8 @@
       "options": [
         "Has",
         "Have",
-        "Do"
+        "Do",
+        "Is"
       ],
       "correct_index": 0,
       "explanation": "It-tel kérdésben 'Has got' a kérdőforma."
@@ -319,7 +347,8 @@
       "options": [
         "have",
         "got",
-        "has"
+        "has",
+        "get"
       ],
       "correct_index": 1,
       "explanation": "You've got = You have got, rövid alakban 'got'."
@@ -329,7 +358,8 @@
       "options": [
         "got",
         "have",
-        "has"
+        "has",
+        "get"
       ],
       "correct_index": 0,
       "explanation": "hasn't után 'got' marad az igazi alakban."
@@ -339,7 +369,8 @@
       "options": [
         "Have",
         "Has",
-        "Do"
+        "Do",
+        "Does"
       ],
       "correct_index": 0,
       "explanation": "They-vel kérdésben 'Have got' a forma."
@@ -349,7 +380,8 @@
       "options": [
         "have",
         "got",
-        "has"
+        "has",
+        "get"
       ],
       "correct_index": 1,
       "explanation": "He's got = He has got, rövid alakban 'got'."
@@ -359,7 +391,8 @@
       "options": [
         "got",
         "have",
-        "has"
+        "has",
+        "get"
       ],
       "correct_index": 0,
       "explanation": "haven't után 'got' követi a szerkezetet."
@@ -369,7 +402,8 @@
       "options": [
         "Have",
         "Has",
-        "Do"
+        "Do",
+        "Are"
       ],
       "correct_index": 0,
       "explanation": "You-val kérdésben 'Have got' a helyes forma."
@@ -379,7 +413,8 @@
       "options": [
         "haven't",
         "hasn't",
-        "has"
+        "has",
+        "doesn't"
       ],
       "correct_index": 1,
       "explanation": "Az 'any' tagadást kíván, 'it' mellett 'hasn't got'."
@@ -389,7 +424,8 @@
       "options": [
         "have",
         "got",
-        "has"
+        "has",
+        "get"
       ],
       "correct_index": 1,
       "explanation": "I've got = I have got, rövid alakban 'got'."
@@ -399,7 +435,8 @@
       "options": [
         "got",
         "have",
-        "has"
+        "has",
+        "having"
       ],
       "correct_index": 1,
       "explanation": "don't után 'have' jön (nem have got szerkezet)."
@@ -409,7 +446,8 @@
       "options": [
         "Has",
         "Have",
-        "Do"
+        "Do",
+        "Is"
       ],
       "correct_index": 0,
       "explanation": "She-vel kérdésben 'Has got' a forma."
@@ -419,7 +457,8 @@
       "options": [
         "got",
         "have",
-        "has"
+        "has",
+        "get"
       ],
       "correct_index": 0,
       "explanation": "haven't után 'got' marad a szerkezetben."
@@ -429,7 +468,8 @@
       "options": [
         "have",
         "hasn't",
-        "has"
+        "has",
+        "haven't"
       ],
       "correct_index": 1,
       "explanation": "He-vel tagadásban 'hasn't got' a helyes forma."
@@ -439,7 +479,8 @@
       "options": [
         "Have",
         "Has",
-        "Do"
+        "Do",
+        "Am"
       ],
       "correct_index": 0,
       "explanation": "I-vel kérdésben 'Have got' a forma."
@@ -449,7 +490,8 @@
       "options": [
         "have",
         "got",
-        "has"
+        "has",
+        "get"
       ],
       "correct_index": 1,
       "explanation": "She's got = She has got, rövid alakban 'got'."
@@ -459,7 +501,8 @@
       "options": [
         "got",
         "have",
-        "has"
+        "has",
+        "get"
       ],
       "correct_index": 0,
       "explanation": "haven't után 'got' jön az igazi szerkezetben."
@@ -469,7 +512,8 @@
       "options": [
         "Has",
         "Have",
-        "Do"
+        "Do",
+        "Is"
       ],
       "correct_index": 0,
       "explanation": "He-vel kérdésben 'Has got' a kérdőforma."
@@ -479,7 +523,8 @@
       "options": [
         "have",
         "got",
-        "has"
+        "has",
+        "get"
       ],
       "correct_index": 1,
       "explanation": "We've got = We have got, rövid alakban 'got'."
@@ -489,7 +534,8 @@
       "options": [
         "got",
         "have",
-        "has"
+        "has",
+        "get"
       ],
       "correct_index": 0,
       "explanation": "hasn't után 'got' követi a szerkezetet."
@@ -499,7 +545,8 @@
       "options": [
         "Have",
         "Has",
-        "Do"
+        "Do",
+        "Does"
       ],
       "correct_index": 0,
       "explanation": "They-vel kérdésben 'Have got' a forma."
@@ -509,7 +556,8 @@
       "options": [
         "got",
         "have",
-        "has"
+        "has",
+        "get"
       ],
       "correct_index": 0,
       "explanation": "haven't után 'got' marad a szerkezetben."
@@ -519,7 +567,8 @@
       "options": [
         "haven't",
         "hasn't",
-        "have"
+        "have",
+        "doesn't"
       ],
       "correct_index": 1,
       "explanation": "She (3. személyű egyes szám) után tagadásban 'hasn't got'."
@@ -529,7 +578,8 @@
       "options": [
         "Have",
         "Has",
-        "Do"
+        "Do",
+        "Does"
       ],
       "correct_index": 0,
       "explanation": "Kérdésben 'you' után 'Have' használunk, nem 'Has'."

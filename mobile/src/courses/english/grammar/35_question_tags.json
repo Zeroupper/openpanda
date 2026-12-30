@@ -39,7 +39,8 @@
       "options": [
         "aren't you",
         "are you",
-        "don't you"
+        "don't you",
+        "do you"
       ],
       "correct_index": 0,
       "explanation": "Állító mondat után tagadó tag: 'aren't you'."
@@ -49,7 +50,8 @@
       "options": [
         "does she",
         "doesn't she",
-        "is she"
+        "is she",
+        "isn't she"
       ],
       "correct_index": 0,
       "explanation": "Tagadó mondat után állító tag: 'does she'."
@@ -59,7 +61,8 @@
       "options": [
         "didn't they",
         "don't they",
-        "weren't they"
+        "weren't they",
+        "did they"
       ],
       "correct_index": 0,
       "explanation": "Past simple tag: 'didn't they'."
@@ -69,7 +72,8 @@
       "options": [
         "isn't he",
         "is he",
-        "doesn't he"
+        "doesn't he",
+        "does he"
       ],
       "correct_index": 0,
       "explanation": "Állító mondat után tagadó tag, és a segédige 'is'."
@@ -79,7 +83,8 @@
       "options": [
         "have you",
         "haven't you",
-        "do you"
+        "do you",
+        "don't you"
       ],
       "correct_index": 0,
       "explanation": "Tagadó mondat után állító tag, és a segédige 'have'."
@@ -89,7 +94,8 @@
       "options": [
         "won't she",
         "will she",
-        "doesn't she"
+        "doesn't she",
+        "isn't she"
       ],
       "correct_index": 0,
       "explanation": "Állító mondat után tagadó tag, és a segédige 'will'."
@@ -99,7 +105,8 @@
       "options": [
         "do they",
         "don't they",
-        "are they"
+        "are they",
+        "aren't they"
       ],
       "correct_index": 0,
       "explanation": "Tagadó mondat után állító tag, és a segédige 'do'."
@@ -109,7 +116,8 @@
       "options": [
         "am I",
         "aren't I",
-        "am not I"
+        "am not I",
+        "do I"
       ],
       "correct_index": 0,
       "explanation": "Tagadó mondat után állító tag, és a segédige 'am'."
@@ -119,7 +127,8 @@
       "options": [
         "haven't we",
         "have we",
-        "haven't they"
+        "haven't they",
+        "don't we"
       ],
       "correct_index": 0,
       "explanation": "Állító mondat után tagadó tag, és a segédige 'have'."
@@ -129,7 +138,8 @@
       "options": [
         "does it",
         "doesn't it",
-        "rains it"
+        "rains it",
+        "is it"
       ],
       "correct_index": 0,
       "explanation": "Tagadó mondat után állító tag, és a segédige 'does'."
@@ -139,7 +149,8 @@
       "options": [
         "can't you",
         "can you",
-        "cannot you"
+        "cannot you",
+        "don't you"
       ],
       "correct_index": 0,
       "explanation": "Állító mondat után tagadó tag, és a segédige 'can'."
@@ -149,7 +160,8 @@
       "options": [
         "did she",
         "didn't she",
-        "does she"
+        "does she",
+        "has she"
       ],
       "correct_index": 0,
       "explanation": "Tagadó mondat után állító tag, és a segédige 'did'."
@@ -159,7 +171,8 @@
       "options": [
         "mustn't we",
         "must we",
-        "don't we"
+        "don't we",
+        "do we"
       ],
       "correct_index": 0,
       "explanation": "Állító mondat után tagadó tag, és a segédige 'must'."
@@ -169,7 +182,8 @@
       "options": [
         "had he",
         "hadn't he",
-        "did he"
+        "did he",
+        "didn't he"
       ],
       "correct_index": 0,
       "explanation": "Tagadó mondat után állító tag, és a segédige 'had'."
@@ -179,7 +193,8 @@
       "options": [
         "wouldn't you",
         "would you",
-        "will you"
+        "will you",
+        "won't you"
       ],
       "correct_index": 0,
       "explanation": "Állító mondat után tagadó tag, és a segédige 'would'."
@@ -189,7 +204,8 @@
       "options": [
         "should they",
         "shouldn't they",
-        "are they"
+        "are they",
+        "aren't they"
       ],
       "correct_index": 0,
       "explanation": "Tagadó mondat után állító tag, és a segédige 'should'."
@@ -199,7 +215,8 @@
       "options": [
         "can I",
         "can't I",
-        "can you"
+        "can you",
+        "do I"
       ],
       "correct_index": 0,
       "explanation": "Tagadó mondat után állító tag, és a segédige 'can'."
@@ -209,7 +226,8 @@
       "options": [
         "has she",
         "hasn't she",
-        "have you"
+        "have you",
+        "does she"
       ],
       "correct_index": 0,
       "explanation": "Tagadó mondat után állító tag, és a segédige 'has'."
@@ -219,7 +237,8 @@
       "options": [
         "did you",
         "didn't you",
-        "have you"
+        "have you",
+        "do you"
       ],
       "correct_index": 0,
       "explanation": "Tagadó mondat után állító tag, és a segédige 'did'."
@@ -229,7 +248,8 @@
       "options": [
         "is he",
         "isn't he",
-        "does he"
+        "does he",
+        "doesn't he"
       ],
       "correct_index": 0,
       "explanation": "Tagadó mondat után állító tag, és a segédige 'is'."
@@ -239,7 +259,8 @@
       "options": [
         "will we",
         "won't we",
-        "are we"
+        "are we",
+        "do we"
       ],
       "correct_index": 0,
       "explanation": "Tagadó mondat után állító tag, és a segédige 'will'."
@@ -249,7 +270,8 @@
       "options": [
         "aren't they",
         "are they",
-        "don't they"
+        "don't they",
+        "do they"
       ],
       "correct_index": 0,
       "explanation": "Állító mondat után tagadó tag, és a segédige 'are'."
@@ -259,7 +281,8 @@
       "options": [
         "haven't you",
         "have you",
-        "haven't we"
+        "haven't we",
+        "don't you"
       ],
       "correct_index": 0,
       "explanation": "Állító mondat után tagadó tag, és a segédige 'have'."
@@ -269,7 +292,8 @@
       "options": [
         "does she",
         "doesn't she",
-        "wants she"
+        "wants she",
+        "is she"
       ],
       "correct_index": 0,
       "explanation": "Tagadó mondat után állító tag, és a segédige 'does'."
@@ -279,7 +303,8 @@
       "options": [
         "aren't I",
         "am I",
-        "am not I"
+        "am not I",
+        "don't I"
       ],
       "correct_index": 0,
       "explanation": "Állító mondat után tagadó utókérdés; az 'I am' párja rendhagyó: 'aren't I?'"
@@ -289,7 +314,8 @@
       "options": [
         "could he",
         "couldn't he",
-        "did he"
+        "did he",
+        "can he"
       ],
       "correct_index": 0,
       "explanation": "Tagadó mondat után állító tag, és a segédige 'could'."
@@ -299,7 +325,8 @@
       "options": [
         "shouldn't you",
         "should you",
-        "don't you"
+        "don't you",
+        "do you"
       ],
       "correct_index": 0,
       "explanation": "Állító mondat után tagadó tag, és a segédige 'should'."
@@ -309,7 +336,8 @@
       "options": [
         "have they",
         "haven't they",
-        "did they"
+        "did they",
+        "do they"
       ],
       "correct_index": 0,
       "explanation": "Tagadó mondat után állító tag, és a segédige 'have'."
@@ -319,7 +347,8 @@
       "options": [
         "will she",
         "won't she",
-        "is she"
+        "is she",
+        "does she"
       ],
       "correct_index": 0,
       "explanation": "Tagadó mondat után állító tag, és a segédige 'will'."
@@ -329,7 +358,8 @@
       "options": [
         "can't we",
         "can we",
-        "don't we"
+        "don't we",
+        "do we"
       ],
       "correct_index": 0,
       "explanation": "Állító mondat után tagadó tag, és a segédige 'can'."
@@ -339,7 +369,8 @@
       "options": [
         "did I",
         "didn't I",
-        "have I"
+        "have I",
+        "do I"
       ],
       "correct_index": 0,
       "explanation": "Tagadó mondat után állító tag, és a segédige 'did'."
@@ -349,7 +380,8 @@
       "options": [
         "hasn't he",
         "has he",
-        "doesn't he"
+        "doesn't he",
+        "isn't he"
       ],
       "correct_index": 0,
       "explanation": "Állító mondat után tagadó tag, és a segédige 'has'."
@@ -359,7 +391,8 @@
       "options": [
         "were you",
         "weren't you",
-        "are you"
+        "are you",
+        "did you"
       ],
       "correct_index": 0,
       "explanation": "Tagadó mondat után állító tag, és a segédige 'were'."
@@ -369,7 +402,8 @@
       "options": [
         "wouldn't she",
         "would she",
-        "doesn't she"
+        "doesn't she",
+        "won't she"
       ],
       "correct_index": 0,
       "explanation": "Állító mondat után tagadó tag, és a segédige 'would'."
@@ -379,7 +413,8 @@
       "options": [
         "are they",
         "aren't they",
-        "don't they"
+        "don't they",
+        "do they"
       ],
       "correct_index": 0,
       "explanation": "Tagadó mondat után állító tag, és a segédige 'are'."
@@ -389,7 +424,8 @@
       "options": [
         "have I",
         "haven't I",
-        "haven't you"
+        "haven't you",
+        "did I"
       ],
       "correct_index": 0,
       "explanation": "Tagadó mondat után állító tag, és a segédige 'have'."
@@ -399,7 +435,8 @@
       "options": [
         "won't you",
         "will you",
-        "aren't you"
+        "aren't you",
+        "don't you"
       ],
       "correct_index": 0,
       "explanation": "Állító mondat után tagadó tag, és a segédige 'will'."
@@ -409,7 +446,8 @@
       "options": [
         "does he",
         "doesn't he",
-        "understands he"
+        "understands he",
+        "is he"
       ],
       "correct_index": 0,
       "explanation": "Tagadó mondat után állító tag, és a segédige 'does'."
@@ -419,7 +457,8 @@
       "options": [
         "haven't we",
         "have we",
-        "haven't they"
+        "haven't they",
+        "aren't we"
       ],
       "correct_index": 0,
       "explanation": "Állító mondat után tagadó tag, és a segédige 'have'."
@@ -429,7 +468,8 @@
       "options": [
         "isn't she",
         "is she",
-        "doesn't she"
+        "doesn't she",
+        "does she"
       ],
       "correct_index": 0,
       "explanation": "Állító mondat után tagadó tag, és a segédige 'is'."
@@ -439,7 +479,8 @@
       "options": [
         "did they",
         "didn't they",
-        "have they"
+        "have they",
+        "do they"
       ],
       "correct_index": 0,
       "explanation": "Tagadó mondat után állító tag, és a segédige 'did'."
@@ -449,7 +490,8 @@
       "options": [
         "can you",
         "can't you",
-        "cannot you"
+        "cannot you",
+        "do you"
       ],
       "correct_index": 0,
       "explanation": "Tagadó mondat után állító tag, és a segédige 'can'."
@@ -459,7 +501,8 @@
       "options": [
         "will I",
         "won't I",
-        "don't I"
+        "don't I",
+        "do I"
       ],
       "correct_index": 0,
       "explanation": "Tagadó mondat után állító tag, és a segédige 'will'."
@@ -469,7 +512,8 @@
       "options": [
         "has he",
         "hasn't he",
-        "have you"
+        "have you",
+        "does he"
       ],
       "correct_index": 0,
       "explanation": "Tagadó mondat után állító tag, és a segédige 'has'."
@@ -479,7 +523,8 @@
       "options": [
         "shouldn't you",
         "should you",
-        "don't you"
+        "don't you",
+        "haven't you"
       ],
       "correct_index": 0,
       "explanation": "Állító mondat után tagadó tag, és a segédige 'should'."
@@ -489,7 +534,8 @@
       "options": [
         "does she",
         "doesn't she",
-        "dislikes she"
+        "dislikes she",
+        "is she"
       ],
       "correct_index": 0,
       "explanation": "Tagadó mondat után állító tag, és a segédige 'does'."
@@ -499,7 +545,8 @@
       "options": [
         "were we",
         "weren't we",
-        "are we"
+        "are we",
+        "did we"
       ],
       "correct_index": 0,
       "explanation": "Tagadó mondat után állító tag, és a segédige 'were'."
@@ -509,7 +556,8 @@
       "options": [
         "won't they",
         "will they",
-        "haven't they"
+        "haven't they",
+        "aren't they"
       ],
       "correct_index": 0,
       "explanation": "Állító mondat után tagadó tag, és a segédige 'will'."
@@ -519,7 +567,8 @@
       "options": [
         "could I",
         "couldn't I",
-        "can I"
+        "can I",
+        "did I"
       ],
       "correct_index": 0,
       "explanation": "Tagadó mondat után állító tag, és a segédige 'could'."
@@ -529,7 +578,8 @@
       "options": [
         "is she",
         "isn't she",
-        "goes she"
+        "goes she",
+        "does she"
       ],
       "correct_index": 0,
       "explanation": "Tagadó mondat után állító tag, és a segédige 'is'."

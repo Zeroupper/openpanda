@@ -63,7 +63,8 @@
       "options": [
         "hablan",
         "hablar",
-        "habla"
+        "habla",
+        "hablamos"
       ],
       "correct_index": 2,
       "explanation": "One language: the verb is singular."
@@ -73,7 +74,8 @@
       "options": [
         "alquilan",
         "alquilar",
-        "alquila"
+        "alquila",
+        "alquilamos"
       ],
       "correct_index": 0,
       "explanation": "Several flats: the verb is plural."
@@ -83,7 +85,8 @@
       "options": [
         "lo",
         "le",
-        "se"
+        "se",
+        "la"
       ],
       "correct_index": 2,
       "explanation": "\"How does one say\" is \"cómo se dice\"."
@@ -93,7 +96,8 @@
       "options": [
         "le",
         "te",
-        "se"
+        "se",
+        "la"
       ],
       "correct_index": 2,
       "explanation": "\"One can't\" is \"no se puede\"."
@@ -103,7 +107,8 @@
       "options": [
         "construyó",
         "construida",
-        "construido"
+        "construido",
+        "construir"
       ],
       "correct_index": 2,
       "explanation": "\"Puente\" is masculine, and the word agrees."
@@ -113,7 +118,8 @@
       "options": [
         "escrito",
         "escrita",
-        "escribió"
+        "escribió",
+        "escribiendo"
       ],
       "correct_index": 1,
       "explanation": "\"Carta\" is feminine, and the word agrees."
@@ -123,7 +129,8 @@
       "options": [
         "olvidaron",
         "olvidé",
-        "olvidó"
+        "olvidó",
+        "olvidar"
       ],
       "correct_index": 0,
       "explanation": "The keys are several, and the verb follows them."
@@ -133,7 +140,8 @@
       "options": [
         "cayó",
         "cayeron",
-        "caí"
+        "caí",
+        "caer"
       ],
       "correct_index": 0,
       "explanation": "One glass, and the verb follows it."
@@ -143,7 +151,8 @@
       "options": [
         "decir",
         "dice",
-        "digo"
+        "digo",
+        "dicen"
       ],
       "correct_index": 1,
       "explanation": "\"People say\" is \"se dice\"."
@@ -153,7 +162,8 @@
       "options": [
         "para",
         "por",
-        "de"
+        "de",
+        "a"
       ],
       "correct_index": 1,
       "explanation": "The person who did it comes after \"por\"."
@@ -163,7 +173,8 @@
       "options": [
         "comen",
         "comer",
-        "comemos"
+        "comemos",
+        "como"
       ],
       "correct_index": 0,
       "explanation": "Several things: the verb is plural."
@@ -173,7 +184,8 @@
       "options": [
         "abrir",
         "abren",
-        "abre"
+        "abre",
+        "abres"
       ],
       "correct_index": 2,
       "explanation": "One bank: the verb is singular."
@@ -183,7 +195,8 @@
       "options": [
         "fueron",
         "se",
-        "fue"
+        "fue",
+        "fuimos"
       ],
       "correct_index": 0,
       "explanation": "Several windows: \"were\" is \"fueron\"."
@@ -193,7 +206,8 @@
       "options": [
         "ir",
         "van",
-        "va"
+        "va",
+        "voy"
       ],
       "correct_index": 2,
       "explanation": "Nobody in particular: \"se\" and the singular."
@@ -203,7 +217,8 @@
       "options": [
         "puedo",
         "pueden",
-        "puede"
+        "puede",
+        "poder"
       ],
       "correct_index": 2,
       "explanation": "People in general: \"se puede\"."
@@ -213,7 +228,8 @@
       "options": [
         "vendemos",
         "venden",
-        "vendo"
+        "vendo",
+        "vender"
       ],
       "correct_index": 1,
       "explanation": "Several cars: \"venden\"."
@@ -223,7 +239,8 @@
       "options": [
         "rompí",
         "rompieron",
-        "rompió"
+        "rompió",
+        "romper"
       ],
       "correct_index": 2,
       "explanation": "One phone: \"rompió\"."
@@ -233,7 +250,8 @@
       "options": [
         "se fue",
         "fue",
-        "fueron"
+        "fueron",
+        "fui"
       ],
       "correct_index": 1,
       "explanation": "Ser + -do: one house, \"fue\"."
@@ -243,7 +261,8 @@
       "options": [
         "ceno",
         "cenar",
-        "cena"
+        "cena",
+        "cenas"
       ],
       "correct_index": 2,
       "explanation": "People in general: \"se cena\"."
@@ -253,7 +272,8 @@
       "options": [
         "enviadas",
         "enviados",
-        "enviado"
+        "enviado",
+        "enviando"
       ],
       "correct_index": 0,
       "explanation": "It agrees with \"cartas\": feminine and several."

@@ -45,7 +45,8 @@
       "options": [
         "that he is",
         "to be",
-        "being"
+        "being",
+        "be"
       ],
       "correct_index": 1,
       "explanation": "'he is said' + 'to' + alapalak."
@@ -55,7 +56,8 @@
       "options": [
         "believe",
         "believing",
-        "believed"
+        "believed",
+        "believes"
       ],
       "correct_index": 2,
       "explanation": "'it is' + harmadik alak + 'that'."
@@ -65,7 +67,8 @@
       "options": [
         "to have left",
         "that she left",
-        "to leave"
+        "to leave",
+        "having left"
       ],
       "correct_index": 0,
       "explanation": "Előbb történt: 'to have' + harmadik alak."
@@ -75,7 +78,8 @@
       "options": [
         "hide",
         "hidden himself",
-        "hiding"
+        "hiding",
+        "hides"
       ],
       "correct_index": 2,
       "explanation": "Éppen zajlik: 'to be' + -ing."
@@ -85,7 +89,8 @@
       "options": [
         "It",
         "There",
-        "He"
+        "He",
+        "This"
       ],
       "correct_index": 0,
       "explanation": "Személytelen: 'it is known that'."
@@ -95,7 +100,8 @@
       "options": [
         "been stolen",
         "be stolen",
-        "stolen"
+        "stolen",
+        "being stolen"
       ],
       "correct_index": 0,
       "explanation": "Előbb történt, szenvedő: 'to have been' + harmadik alak."
@@ -105,7 +111,8 @@
       "options": [
         "rise",
         "rising",
-        "to rise"
+        "to rise",
+        "risen"
       ],
       "correct_index": 2,
       "explanation": "'are expected' + 'to'."
@@ -115,7 +122,8 @@
       "options": [
         "considers",
         "is considered",
-        "is considering"
+        "is considering",
+        "is consider"
       ],
       "correct_index": 1,
       "explanation": "Mások tartják annak: szenvedő."
@@ -125,7 +133,8 @@
       "options": [
         "is said",
         "said",
-        "says"
+        "says",
+        "has said"
       ],
       "correct_index": 0,
       "explanation": "'there is said to be' = állítólag van."
@@ -135,7 +144,8 @@
       "options": [
         "to be",
         "be",
-        "being"
+        "being",
+        "been"
       ],
       "correct_index": 0,
       "explanation": "'be supposed to' = kellene."
@@ -145,7 +155,8 @@
       "options": [
         "to not receiving",
         "not to have received",
-        "not receive"
+        "not receive",
+        "not having received"
       ],
       "correct_index": 1,
       "explanation": "Előbb történt: 'to have' + harmadik alak, elöl 'not'."
@@ -155,7 +166,8 @@
       "options": [
         "assuming",
         "assumed",
-        "assume"
+        "assume",
+        "assumes"
       ],
       "correct_index": 1,
       "explanation": "'it was' + harmadik alak + 'that'."
@@ -165,7 +177,8 @@
       "options": [
         "being",
         "be",
-        "been"
+        "been",
+        "is"
       ],
       "correct_index": 1,
       "explanation": "'is reported to be' + -ing."
@@ -175,7 +188,8 @@
       "options": [
         "having been",
         "that they were",
-        "to have been"
+        "to have been",
+        "have been"
       ],
       "correct_index": 2,
       "explanation": "Előbb történt, szenvedő: 'to have been'."
@@ -185,7 +199,8 @@
       "options": [
         "maybe",
         "probably",
-        "likely"
+        "likely",
+        "possibly"
       ],
       "correct_index": 2,
       "explanation": "'be likely to' = valószínűleg."
@@ -195,7 +210,8 @@
       "options": [
         "have",
         "are",
-        "do"
+        "do",
+        "has"
       ],
       "correct_index": 1,
       "explanation": "Szenvedő: 'are said'."
@@ -205,7 +221,8 @@
       "options": [
         "She says to be clever",
         "She is said to be clever",
-        "She is told to be clever"
+        "She is told to be clever",
+        "It is said her to be clever"
       ],
       "correct_index": 1,
       "explanation": "'is said to be'; az 'is told' utasítást jelent."
@@ -215,7 +232,8 @@
       "options": [
         "He is said to leave",
         "He is said to have left",
-        "He has said to leave"
+        "He has said to leave",
+        "He says to have left"
       ],
       "correct_index": 1,
       "explanation": "Előbb történt: 'to have' + harmadik alak."
@@ -225,7 +243,8 @@
       "options": [
         "suppose",
         "supposing",
-        "supposed"
+        "supposed",
+        "supposes"
       ],
       "correct_index": 2,
       "explanation": "'be supposed to be' = állítólag."
@@ -235,7 +254,8 @@
       "options": [
         "claimed",
         "claim",
-        "claiming"
+        "claiming",
+        "claims"
       ],
       "correct_index": 0,
       "explanation": "'it has been' + harmadik alak + 'that'."

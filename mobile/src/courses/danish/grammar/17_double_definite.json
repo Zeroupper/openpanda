@@ -65,7 +65,8 @@
       "options": [
         "den store hund",
         "store hunden",
-        "den store hunden"
+        "den store hunden",
+        "den stor hund"
       ],
       "correct_index": 0,
       "explanation": "With \"den\" the noun has no ending."
@@ -75,7 +76,8 @@
       "options": [
         "det røde huset",
         "det røde hus",
-        "det rødt hus"
+        "det rødt hus",
+        "den røde hus"
       ],
       "correct_index": 1,
       "explanation": "After \"det\" the adjective takes -e and the noun no ending."
@@ -85,7 +87,8 @@
       "options": [
         "hunden",
         "den hund",
-        "den hunden"
+        "den hunden",
+        "en hund"
       ],
       "correct_index": 0,
       "explanation": "Without an adjective \"the\" is the ending."
@@ -95,7 +98,8 @@
       "options": [
         "en",
         "det",
-        "den"
+        "den",
+        "de"
       ],
       "correct_index": 2,
       "explanation": "\"En by\" takes \"den\"."
@@ -105,7 +109,8 @@
       "options": [
         "de",
         "det",
-        "den"
+        "den",
+        "et"
       ],
       "correct_index": 1,
       "explanation": "\"Et hus\" takes \"det\"."
@@ -115,7 +120,8 @@
       "options": [
         "Den",
         "De",
-        "Det"
+        "Det",
+        "Et"
       ],
       "correct_index": 1,
       "explanation": "Several take \"de\"."
@@ -125,7 +131,8 @@
       "options": [
         "nye",
         "nyt",
-        "ny"
+        "ny",
+        "nyet"
       ],
       "correct_index": 0,
       "explanation": "After \"min\" the adjective takes -e."
@@ -135,7 +142,8 @@
       "options": [
         "stor",
         "stort",
-        "store"
+        "store",
+        "størst"
       ],
       "correct_index": 2,
       "explanation": "After \"det\" it is -e, not -t."
@@ -145,7 +153,8 @@
       "options": [
         "store",
         "stor",
-        "stort"
+        "stort",
+        "største"
       ],
       "correct_index": 2,
       "explanation": "After \"et\" it is -t."
@@ -155,7 +164,8 @@
       "options": [
         "katten",
         "katte",
-        "kat"
+        "kat",
+        "kattene"
       ],
       "correct_index": 2,
       "explanation": "After \"den\" plus an adjective the noun has no ending."
@@ -165,7 +175,8 @@
       "options": [
         "de",
         "den",
-        "det"
+        "det",
+        "en"
       ],
       "correct_index": 1,
       "explanation": "\"En jakke\": den her jakke."
@@ -175,7 +186,8 @@
       "options": [
         "Det",
         "Den",
-        "De"
+        "De",
+        "Et"
       ],
       "correct_index": 0,
       "explanation": "\"Et hus\": det her hus."
@@ -184,8 +196,9 @@
       "prompt": "Jeg vil have ___ der sko.",
       "options": [
         "de",
-        "den",
-        "det"
+        "denne",
+        "det",
+        "en"
       ],
       "correct_index": 0,
       "explanation": "Several: de der sko."
@@ -195,7 +208,8 @@
       "options": [
         "lille",
         "lillen",
-        "små"
+        "små",
+        "lillet"
       ],
       "correct_index": 0,
       "explanation": "One dog: lille."
@@ -205,7 +219,8 @@
       "options": [
         "den ung kvinde",
         "den unge kvinden",
-        "den unge kvinde"
+        "den unge kvinde",
+        "de unge kvinde"
       ],
       "correct_index": 2,
       "explanation": "-e on the adjective, no ending on the noun."
@@ -215,7 +230,8 @@
       "options": [
         "førsten",
         "først",
-        "første"
+        "første",
+        "førstet"
       ],
       "correct_index": 2,
       "explanation": "\"The first book\" is \"den første bog\"."
@@ -225,7 +241,8 @@
       "options": [
         "nye",
         "ny",
-        "nyt"
+        "nyt",
+        "nyet"
       ],
       "correct_index": 0,
       "explanation": "After \"vores\", and in the plural, -e."
@@ -235,7 +252,8 @@
       "options": [
         "de nye bøgerne",
         "de nye bøger",
-        "nye bøgerne"
+        "nye bøgerne",
+        "den nye bøger"
       ],
       "correct_index": 1,
       "explanation": "With an adjective \"de\" stands in front, and \"the\" is not added to the noun again."
@@ -245,7 +263,8 @@
       "options": [
         "manden",
         "mand",
-        "mænd"
+        "mænd",
+        "mande"
       ],
       "correct_index": 1,
       "explanation": "After \"den\" plus an adjective the noun has no ending."
@@ -255,7 +274,8 @@
       "options": [
         "de",
         "den",
-        "det"
+        "det",
+        "et"
       ],
       "correct_index": 2,
       "explanation": "Et træ, so \"det\"."

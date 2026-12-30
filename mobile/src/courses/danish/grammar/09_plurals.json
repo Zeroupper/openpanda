@@ -73,7 +73,8 @@
       "options": [
         "bils",
         "bile",
-        "biler"
+        "biler",
+        "bil"
       ],
       "correct_index": 2,
       "explanation": "\"En bil\" adds -er: biler."
@@ -83,7 +84,8 @@
       "options": [
         "huses",
         "huser",
-        "huse"
+        "huse",
+        "hus"
       ],
       "correct_index": 2,
       "explanation": "\"Et hus\" adds -e: huse."
@@ -93,7 +95,8 @@
       "options": [
         "barn",
         "barner",
-        "børn"
+        "børn",
+        "børner"
       ],
       "correct_index": 2,
       "explanation": "\"Et barn\" is irregular: børn."
@@ -103,7 +106,8 @@
       "options": [
         "mænd",
         "mander",
-        "mande"
+        "mande",
+        "mand"
       ],
       "correct_index": 0,
       "explanation": "\"En mand\" is irregular: mænd."
@@ -113,7 +117,8 @@
       "options": [
         "år",
         "årer",
-        "åre"
+        "åre",
+        "års"
       ],
       "correct_index": 0,
       "explanation": "\"Et år\" does not change."
@@ -123,7 +128,8 @@
       "options": [
         "bøger",
         "bøge",
-        "boger"
+        "boger",
+        "bog"
       ],
       "correct_index": 0,
       "explanation": "\"En bog\" is irregular: bøger."
@@ -133,7 +139,8 @@
       "options": [
         "kvinde",
         "kvindeer",
-        "kvinder"
+        "kvinder",
+        "kvinders"
       ],
       "correct_index": 2,
       "explanation": "After -e only -r is added."
@@ -143,7 +150,8 @@
       "options": [
         "de biler",
         "bileren",
-        "bilerne"
+        "bilerne",
+        "bilene"
       ],
       "correct_index": 2,
       "explanation": "\"The\" in the plural is -ne: bilerne."
@@ -153,7 +161,8 @@
       "options": [
         "huserne",
         "husener",
-        "husene"
+        "husene",
+        "husen"
       ],
       "correct_index": 2,
       "explanation": "Huse + ne: husene."
@@ -163,7 +172,8 @@
       "options": [
         "børnerne",
         "børnene",
-        "barnene"
+        "barnene",
+        "barnet"
       ],
       "correct_index": 1,
       "explanation": "\"Børn\" takes -ene: børnene."
@@ -173,7 +183,8 @@
       "options": [
         "æbler",
         "æbleer",
-        "æble"
+        "æble",
+        "æbles"
       ],
       "correct_index": 0,
       "explanation": "After -e only -r is added."
@@ -183,7 +194,8 @@
       "options": [
         "hunder",
         "hunds",
-        "hunde"
+        "hunde",
+        "hund"
       ],
       "correct_index": 2,
       "explanation": "\"En hund\" adds -e: hunde."
@@ -193,7 +205,8 @@
       "options": [
         "hånder",
         "hånde",
-        "hænder"
+        "hænder",
+        "hånd"
       ],
       "correct_index": 2,
       "explanation": "\"En hånd\" is irregular: hænder."
@@ -203,7 +216,8 @@
       "options": [
         "De piger",
         "Pigerne",
-        "Piger"
+        "Piger",
+        "Pigene"
       ],
       "correct_index": 1,
       "explanation": "Piger + ne: pigerne."
@@ -213,7 +227,8 @@
       "options": [
         "billeter",
         "billette",
-        "billetter"
+        "billetter",
+        "billet"
       ],
       "correct_index": 2,
       "explanation": "The t is doubled: billetter."
@@ -223,7 +238,8 @@
       "options": [
         "æg",
         "ægger",
-        "æge"
+        "æge",
+        "ægget"
       ],
       "correct_index": 0,
       "explanation": "\"Et æg\" does not change."
@@ -233,7 +249,8 @@
       "options": [
         "foder",
         "fødder",
-        "føder"
+        "føder",
+        "fod"
       ],
       "correct_index": 1,
       "explanation": "\"En fod\" is irregular: fødder."
@@ -243,7 +260,8 @@
       "options": [
         "brødre",
         "brors",
-        "brodere"
+        "brodere",
+        "bror"
       ],
       "correct_index": 0,
       "explanation": "Irregular: en bror, to brødre."
@@ -253,7 +271,8 @@
       "options": [
         "glasser",
         "glas",
-        "glase"
+        "glase",
+        "glasset"
       ],
       "correct_index": 1,
       "explanation": "Et glas, to glas: no ending."
@@ -263,7 +282,8 @@
       "options": [
         "bogene",
         "bøgerne",
-        "bøgene"
+        "bøgene",
+        "bogerne"
       ],
       "correct_index": 1,
       "explanation": "Bøger plus -ne."

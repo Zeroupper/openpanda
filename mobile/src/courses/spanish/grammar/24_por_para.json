@@ -60,7 +60,9 @@
       "prompt": "Este regalo es ___ mi madre.",
       "options": [
         "por",
-        "para"
+        "para",
+        "a",
+        "en"
       ],
       "correct_index": 1,
       "explanation": "The person who gets it: para."
@@ -69,7 +71,9 @@
       "prompt": "Gracias ___ todo.",
       "options": [
         "por",
-        "para"
+        "para",
+        "de",
+        "en"
       ],
       "correct_index": 0,
       "explanation": "You thank for a reason: por."
@@ -78,7 +82,9 @@
       "prompt": "Estudio español ___ viajar.",
       "options": [
         "por",
-        "para"
+        "para",
+        "a",
+        "en"
       ],
       "correct_index": 1,
       "explanation": "\"In order to\" is \"para\"."
@@ -87,7 +93,9 @@
       "prompt": "Pagué veinte dólares ___ la camisa.",
       "options": [
         "por",
-        "para"
+        "para",
+        "a",
+        "de"
       ],
       "correct_index": 0,
       "explanation": "An exchange, money for a thing: por."
@@ -96,7 +104,9 @@
       "prompt": "Caminamos ___ la playa. (along)",
       "options": [
         "para",
-        "por"
+        "por",
+        "a",
+        "de"
       ],
       "correct_index": 1,
       "explanation": "Moving along or through a place: por."
@@ -105,7 +115,9 @@
       "prompt": "La tarea es ___ el lunes.",
       "options": [
         "para",
-        "por"
+        "por",
+        "en",
+        "a"
       ],
       "correct_index": 0,
       "explanation": "A deadline: para."
@@ -114,7 +126,9 @@
       "prompt": "Hablamos ___ teléfono.",
       "options": [
         "para",
-        "por"
+        "por",
+        "en",
+        "a"
       ],
       "correct_index": 1,
       "explanation": "The means you use: por."
@@ -123,7 +137,9 @@
       "prompt": "Mañana salimos ___ Lima. (our destination)",
       "options": [
         "por",
-        "para"
+        "para",
+        "en",
+        "de"
       ],
       "correct_index": 1,
       "explanation": "Where you are heading: para."
@@ -132,7 +148,9 @@
       "prompt": "___ Ana, es una buena idea. (in her opinion)",
       "options": [
         "Para",
-        "Por"
+        "Por",
+        "De",
+        "En"
       ],
       "correct_index": 0,
       "explanation": "Somebody's opinion: para Ana."
@@ -141,7 +159,9 @@
       "prompt": "Trabajo ___ la mañana.",
       "options": [
         "para",
-        "por"
+        "por",
+        "con",
+        "de"
       ],
       "correct_index": 1,
       "explanation": "Parts of the day take \"por\"."
@@ -150,7 +170,9 @@
       "prompt": "Llegamos tarde ___ la lluvia.",
       "options": [
         "para",
-        "por"
+        "por",
+        "de",
+        "a"
       ],
       "correct_index": 1,
       "explanation": "The reason: por."
@@ -159,7 +181,9 @@
       "prompt": "Necesito un vaso ___ el agua.",
       "options": [
         "por",
-        "para"
+        "para",
+        "a",
+        "en"
       ],
       "correct_index": 1,
       "explanation": "The use of a thing: para."
@@ -168,7 +192,9 @@
       "prompt": "Viajamos en tren ___ tres horas.",
       "options": [
         "para",
-        "por"
+        "por",
+        "a",
+        "de"
       ],
       "correct_index": 1,
       "explanation": "How long it lasts: por."
@@ -177,7 +203,9 @@
       "prompt": "Hay que comer ___ vivir.",
       "options": [
         "por",
-        "para"
+        "para",
+        "a",
+        "de"
       ],
       "correct_index": 1,
       "explanation": "\"In order to\" is \"para\"."
@@ -187,7 +215,8 @@
       "options": [
         "para",
         "de para",
-        "por"
+        "por",
+        "a"
       ],
       "correct_index": 0,
       "explanation": "What it is meant for: \"para\"."
@@ -197,7 +226,8 @@
       "options": [
         "de",
         "para",
-        "por"
+        "por",
+        "con"
       ],
       "correct_index": 2,
       "explanation": "A part of the day takes \"por\"."
@@ -207,7 +237,8 @@
       "options": [
         "para",
         "de",
-        "sin"
+        "sin",
+        "con"
       ],
       "correct_index": 0,
       "explanation": "In order to is \"para\"."
@@ -217,7 +248,8 @@
       "options": [
         "para",
         "por",
-        "a"
+        "a",
+        "sin"
       ],
       "correct_index": 1,
       "explanation": "Passing through is \"por\"."
@@ -227,7 +259,8 @@
       "options": [
         "por",
         "para",
-        "de"
+        "de",
+        "en"
       ],
       "correct_index": 1,
       "explanation": "A deadline takes \"para\"."
@@ -237,7 +270,8 @@
       "options": [
         "Para",
         "Por",
-        "De"
+        "De",
+        "A"
       ],
       "correct_index": 1,
       "explanation": "The phrase is \"por favor\"."

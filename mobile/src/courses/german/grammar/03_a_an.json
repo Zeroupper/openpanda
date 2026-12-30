@@ -67,7 +67,8 @@
       "options": [
         "einer",
         "ein",
-        "eine"
+        "eine",
+        "einen"
       ],
       "correct_index": 1,
       "explanation": "\"Der Tisch\", so \"ein Tisch\"."
@@ -77,7 +78,8 @@
       "options": [
         "einer",
         "ein",
-        "eine"
+        "eine",
+        "einem"
       ],
       "correct_index": 2,
       "explanation": "\"Die Lampe\", so \"eine Lampe\"."
@@ -87,7 +89,8 @@
       "options": [
         "eine",
         "eines",
-        "ein"
+        "ein",
+        "einen"
       ],
       "correct_index": 2,
       "explanation": "\"Das Buch\", so \"ein Buch\"."
@@ -97,7 +100,8 @@
       "options": [
         "einer",
         "eine",
-        "ein"
+        "ein",
+        "einen"
       ],
       "correct_index": 1,
       "explanation": "\"Die Apotheke\", so \"eine Apotheke\"."
@@ -107,7 +111,8 @@
       "options": [
         "Ein",
         "Einer",
-        "Eine"
+        "Eine",
+        "Einem"
       ],
       "correct_index": 0,
       "explanation": "\"Das Kind\", so \"ein Kind\"."
@@ -117,7 +122,8 @@
       "options": [
         "Ein",
         "Eine",
-        "Einer"
+        "Einer",
+        "Einen"
       ],
       "correct_index": 1,
       "explanation": "\"Die Frau\", so \"eine Frau\"."
@@ -127,7 +133,8 @@
       "options": [
         "eine",
         "ein",
-        "einer"
+        "einer",
+        "einen"
       ],
       "correct_index": 0,
       "explanation": "\"Die Katze\", so \"eine Katze\"."
@@ -137,7 +144,8 @@
       "options": [
         "keine",
         "nicht",
-        "kein"
+        "kein",
+        "keinen"
       ],
       "correct_index": 2,
       "explanation": "\"Das Problem\", so \"kein Problem\"."
@@ -147,7 +155,8 @@
       "options": [
         "nicht",
         "kein",
-        "keine"
+        "keine",
+        "keinen"
       ],
       "correct_index": 2,
       "explanation": "\"Die Idee\", so \"keine gute Idee\"."
@@ -157,7 +166,8 @@
       "options": [
         "kein",
         "keine",
-        "nein"
+        "nein",
+        "keinen"
       ],
       "correct_index": 1,
       "explanation": "In the plural it is always \"keine\"."
@@ -167,7 +177,8 @@
       "options": [
         "nicht",
         "keine",
-        "kein"
+        "kein",
+        "keinen"
       ],
       "correct_index": 2,
       "explanation": "\"Der Bahnhof\", so \"kein Bahnhof\"."
@@ -177,7 +188,8 @@
       "options": [
         "einer",
         "eine",
-        "ein"
+        "ein",
+        "einen"
       ],
       "correct_index": 2,
       "explanation": "\"Das Hotel\", so \"ein Hotel\"."
@@ -187,7 +199,8 @@
       "options": [
         "einer",
         "eine",
-        "ein"
+        "ein",
+        "einen"
       ],
       "correct_index": 1,
       "explanation": "\"Die Bank\", so \"eine Bank\"."
@@ -197,7 +210,8 @@
       "options": [
         "einer",
         "eine",
-        "ein"
+        "ein",
+        "einen"
       ],
       "correct_index": 2,
       "explanation": "\"Der Schlüssel\", so \"ein Schlüssel\"."
@@ -207,7 +221,8 @@
       "options": [
         "ein",
         "eine",
-        "einer"
+        "einer",
+        "einen"
       ],
       "correct_index": 1,
       "explanation": "\"Die Stadt\", so \"eine Stadt\"."
@@ -217,7 +232,8 @@
       "options": [
         "eine",
         "einer",
-        "ein"
+        "ein",
+        "einen"
       ],
       "correct_index": 2,
       "explanation": "\"Das Land\", so \"ein Land\"."
@@ -227,7 +243,8 @@
       "options": [
         "keine",
         "kein",
-        "nicht"
+        "nicht",
+        "keinen"
       ],
       "correct_index": 0,
       "explanation": "In the plural it is always \"keine\"."
@@ -237,7 +254,8 @@
       "options": [
         "Einer",
         "Eine",
-        "Ein"
+        "Ein",
+        "Einen"
       ],
       "correct_index": 2,
       "explanation": "\"Der Vogel\", so \"ein Vogel\"."
@@ -247,7 +265,8 @@
       "options": [
         "kein",
         "nein",
-        "keine"
+        "keine",
+        "keinen"
       ],
       "correct_index": 2,
       "explanation": "\"Die Lehrerin\", so \"keine Lehrerin\"."
@@ -257,7 +276,8 @@
       "options": [
         "eine",
         "einer",
-        "ein"
+        "ein",
+        "einen"
       ],
       "correct_index": 2,
       "explanation": "Nouns in -chen are neuter: das Mädchen, so \"ein Mädchen\"."

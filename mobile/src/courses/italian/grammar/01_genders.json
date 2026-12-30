@@ -91,7 +91,8 @@
       "options": [
         "La",
         "Il",
-        "Lo"
+        "Lo",
+        "L'"
       ],
       "correct_index": 1,
       "explanation": "\"Libro\" ends in -o and is masculine: il libro."
@@ -101,7 +102,8 @@
       "options": [
         "Lo",
         "Il",
-        "La"
+        "La",
+        "L'"
       ],
       "correct_index": 2,
       "explanation": "\"Casa\" ends in -a and is feminine: la casa."
@@ -111,7 +113,8 @@
       "options": [
         "La",
         "Lo",
-        "Il"
+        "Il",
+        "L'"
       ],
       "correct_index": 1,
       "explanation": "S and another consonant takes \"lo\": lo studente."
@@ -121,7 +124,8 @@
       "options": [
         "Lo",
         "La",
-        "L'"
+        "L'",
+        "Il"
       ],
       "correct_index": 2,
       "explanation": "Before a vowel \"la\" becomes \"l'\": l'acqua."
@@ -131,7 +135,8 @@
       "options": [
         "Lo",
         "L'",
-        "Il"
+        "Il",
+        "La"
       ],
       "correct_index": 0,
       "explanation": "Masculine nouns with z take \"lo\": lo zucchero."
@@ -141,7 +146,8 @@
       "options": [
         "Il",
         "L'",
-        "Lo"
+        "Lo",
+        "La"
       ],
       "correct_index": 1,
       "explanation": "Before a vowel \"the\" is \"l'\": l'amico."
@@ -151,7 +157,8 @@
       "options": [
         "La",
         "Il",
-        "Lo"
+        "Lo",
+        "L'"
       ],
       "correct_index": 0,
       "explanation": "Nouns in -zione are feminine: la stazione."
@@ -161,7 +168,8 @@
       "options": [
         "La",
         "Il",
-        "Lo"
+        "Lo",
+        "L'"
       ],
       "correct_index": 0,
       "explanation": "Nouns in -tà are feminine: la città."
@@ -171,7 +179,8 @@
       "options": [
         "Lo",
         "La",
-        "Il"
+        "Il",
+        "L'"
       ],
       "correct_index": 2,
       "explanation": "\"Problema\" ends in -a but is masculine: il problema."
@@ -181,7 +190,8 @@
       "options": [
         "lo",
         "il",
-        "la"
+        "la",
+        "l'"
       ],
       "correct_index": 2,
       "explanation": "\"Mano\" ends in -o but is feminine: la mano."
@@ -191,7 +201,8 @@
       "options": [
         "Lo",
         "L'",
-        "Il"
+        "Il",
+        "La"
       ],
       "correct_index": 0,
       "explanation": "\"Zio\" starts with z: lo zio."
@@ -201,7 +212,8 @@
       "options": [
         "Lo",
         "La",
-        "Il"
+        "Il",
+        "L'"
       ],
       "correct_index": 2,
       "explanation": "\"Ristorante\" is masculine: il ristorante."
@@ -211,7 +223,8 @@
       "options": [
         "Il",
         "La",
-        "Lo"
+        "Lo",
+        "L'"
       ],
       "correct_index": 1,
       "explanation": "\"Notte\" is feminine, as \"lunga\" also shows: la notte."
@@ -221,7 +234,8 @@
       "options": [
         "Lo",
         "Il",
-        "La"
+        "La",
+        "L'"
       ],
       "correct_index": 2,
       "explanation": "\"Foto\" is short for \"fotografia\", so it is feminine: la foto."
@@ -231,7 +245,8 @@
       "options": [
         "Lo",
         "L'",
-        "Il"
+        "Il",
+        "La"
       ],
       "correct_index": 0,
       "explanation": "Sp- is s and another consonant: lo specchio."
@@ -241,7 +256,8 @@
       "options": [
         "Lo",
         "La",
-        "L'"
+        "L'",
+        "Il"
       ],
       "correct_index": 2,
       "explanation": "Before a vowel \"la\" becomes \"l'\": l'isola."
@@ -251,7 +267,8 @@
       "options": [
         "L'",
         "Lo",
-        "Il"
+        "Il",
+        "La"
       ],
       "correct_index": 2,
       "explanation": "S and a vowel is nothing special: il sole."
@@ -261,7 +278,8 @@
       "options": [
         "Il",
         "La",
-        "Lo"
+        "Lo",
+        "L'"
       ],
       "correct_index": 0,
       "explanation": "\"Cinema\" ends in -a but is masculine: il cinema."
@@ -271,7 +289,8 @@
       "options": [
         "Il",
         "La",
-        "Lo"
+        "Lo",
+        "L'"
       ],
       "correct_index": 1,
       "explanation": "\"Zuppa\" is feminine. \"Lo\" is only for masculine nouns: la zuppa."
@@ -281,7 +300,8 @@
       "options": [
         "Il",
         "Lo",
-        "L'"
+        "L'",
+        "La"
       ],
       "correct_index": 2,
       "explanation": "\"Albero\" starts with a vowel: l'albero."
@@ -291,7 +311,8 @@
       "options": [
         "Il",
         "La",
-        "Lo"
+        "Lo",
+        "L'"
       ],
       "correct_index": 1,
       "explanation": "\"Scuola\" is feminine, so the sc- changes nothing: la scuola."

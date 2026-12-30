@@ -68,7 +68,9 @@
       "prompt": "___ libro está en la mesa.",
       "options": [
         "El",
-        "La"
+        "La",
+        "Los",
+        "Las"
       ],
       "correct_index": 0,
       "explanation": "\"Libro\" ends in -o and is masculine: el libro."
@@ -77,7 +79,9 @@
       "prompt": "___ casa es grande.",
       "options": [
         "La",
-        "El"
+        "El",
+        "Los",
+        "Las"
       ],
       "correct_index": 0,
       "explanation": "\"Casa\" ends in -a and is feminine: la casa."
@@ -86,7 +90,9 @@
       "prompt": "___ día es largo.",
       "options": [
         "El",
-        "La"
+        "La",
+        "Los",
+        "Las"
       ],
       "correct_index": 0,
       "explanation": "\"Día\" ends in -a but is masculine: el día."
@@ -95,7 +101,9 @@
       "prompt": "___ mano derecha",
       "options": [
         "el",
-        "la"
+        "la",
+        "los",
+        "las"
       ],
       "correct_index": 1,
       "explanation": "\"Mano\" ends in -o but is feminine: la mano."
@@ -104,7 +112,9 @@
       "prompt": "___ ciudad es bonita.",
       "options": [
         "La",
-        "El"
+        "El",
+        "Los",
+        "Las"
       ],
       "correct_index": 0,
       "explanation": "Nouns in -dad are feminine: la ciudad."
@@ -113,7 +123,9 @@
       "prompt": "___ canción es nueva.",
       "options": [
         "El",
-        "La"
+        "La",
+        "Los",
+        "Las"
       ],
       "correct_index": 1,
       "explanation": "Nouns in -ción are feminine: la canción."
@@ -122,7 +134,9 @@
       "prompt": "___ problema es serio.",
       "options": [
         "La",
-        "El"
+        "El",
+        "Los",
+        "Las"
       ],
       "correct_index": 1,
       "explanation": "\"Problema\" ends in -a but is masculine: el problema."
@@ -131,7 +145,9 @@
       "prompt": "___ foto es bonita.",
       "options": [
         "El",
-        "La"
+        "La",
+        "Los",
+        "Las"
       ],
       "correct_index": 1,
       "explanation": "\"Foto\" is short for \"fotografía\", so it is feminine: la foto."
@@ -140,7 +156,9 @@
       "prompt": "___ mujer habla español.",
       "options": [
         "El",
-        "La"
+        "La",
+        "Los",
+        "Las"
       ],
       "correct_index": 1,
       "explanation": "A woman is feminine: la mujer."
@@ -149,7 +167,9 @@
       "prompt": "___ vaso está vacío.",
       "options": [
         "El",
-        "La"
+        "La",
+        "Los",
+        "Las"
       ],
       "correct_index": 0,
       "explanation": "\"Vaso\" ends in -o and is masculine: el vaso."
@@ -158,7 +178,9 @@
       "prompt": "___ leche está fría.",
       "options": [
         "El",
-        "La"
+        "La",
+        "Los",
+        "Las"
       ],
       "correct_index": 1,
       "explanation": "\"Leche\" is feminine, as \"fría\" also shows: la leche."
@@ -167,7 +189,9 @@
       "prompt": "___ idioma es fácil.",
       "options": [
         "La",
-        "El"
+        "El",
+        "Los",
+        "Las"
       ],
       "correct_index": 1,
       "explanation": "\"Idioma\" ends in -a but is masculine: el idioma."
@@ -176,7 +200,9 @@
       "prompt": "___ universidad es famosa.",
       "options": [
         "El",
-        "La"
+        "La",
+        "Los",
+        "Las"
       ],
       "correct_index": 1,
       "explanation": "Nouns in -dad are feminine: la universidad."
@@ -185,7 +211,9 @@
       "prompt": "___ mapa es viejo.",
       "options": [
         "El",
-        "La"
+        "La",
+        "Los",
+        "Las"
       ],
       "correct_index": 0,
       "explanation": "\"Mapa\" ends in -a but is masculine: el mapa."
@@ -194,7 +222,9 @@
       "prompt": "___ ventana está abierta.",
       "options": [
         "El",
-        "La"
+        "La",
+        "Los",
+        "Las"
       ],
       "correct_index": 1,
       "explanation": "\"Ventana\" ends in -a and is feminine: la ventana."
@@ -204,7 +234,8 @@
       "options": [
         "Lo",
         "La",
-        "El"
+        "El",
+        "Los"
       ],
       "correct_index": 2,
       "explanation": "\"Perro\" ends in -o: \"el\"."
@@ -214,7 +245,8 @@
       "options": [
         "Lo",
         "El",
-        "La"
+        "La",
+        "Las"
       ],
       "correct_index": 2,
       "explanation": "\"Mesa\" ends in -a: \"la\"."
@@ -224,7 +256,8 @@
       "options": [
         "Los",
         "El",
-        "La"
+        "La",
+        "Las"
       ],
       "correct_index": 2,
       "explanation": "Words on -ción and -sión are feminine: \"la\"."
@@ -234,7 +267,8 @@
       "options": [
         "Las",
         "La",
-        "El"
+        "El",
+        "Los"
       ],
       "correct_index": 2,
       "explanation": "\"Clima\" is one of the words on -ma that take \"el\"."
@@ -244,7 +278,8 @@
       "options": [
         "La",
         "Los",
-        "El"
+        "El",
+        "Las"
       ],
       "correct_index": 0,
       "explanation": "Words on -dad and -tad take \"la\"."

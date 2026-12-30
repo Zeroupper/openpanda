@@ -43,7 +43,8 @@
       "options": [
         "There is",
         "There are",
-        "Is there"
+        "Is there",
+        "Are there"
       ],
       "correct_index": 0,
       "explanation": "Egyes szám, így 'there is' a helyes forma."
@@ -53,7 +54,8 @@
       "options": [
         "There is",
         "There are",
-        "Are there"
+        "Are there",
+        "Is there"
       ],
       "correct_index": 1,
       "explanation": "Többes szám, így 'there are' a helyes forma."
@@ -63,7 +65,8 @@
       "options": [
         "Is there",
         "Are there",
-        "There is"
+        "Is it there",
+        "There are"
       ],
       "correct_index": 0,
       "explanation": "Kérdésben egyes szám: 'Is there'."
@@ -73,7 +76,8 @@
       "options": [
         "Is there",
         "Are there",
-        "There are"
+        "There are",
+        "There is"
       ],
       "correct_index": 1,
       "explanation": "Kérdésben többes szám: 'Are there'."
@@ -83,7 +87,8 @@
       "options": [
         "is",
         "are",
-        "be"
+        "be",
+        "am"
       ],
       "correct_index": 0,
       "explanation": "Tagadásban egyes szám: 'is not' vagy 'isn't'."
@@ -93,7 +98,8 @@
       "options": [
         "is",
         "are",
-        "am"
+        "am",
+        "be"
       ],
       "correct_index": 1,
       "explanation": "Tagadásban többes szám: 'are not' vagy 'aren't'."
@@ -102,8 +108,9 @@
       "prompt": "Yes, ___ is a coffee shop on this street.",
       "options": [
         "there",
-        "it",
-        "this"
+        "he",
+        "their",
+        "they"
       ],
       "correct_index": 0,
       "explanation": "A válaszban 'there' szükséges."
@@ -113,7 +120,8 @@
       "options": [
         "it",
         "there",
-        "this"
+        "this",
+        "they"
       ],
       "correct_index": 1,
       "explanation": "A tagadó válaszban 'there' szükséges."
@@ -123,7 +131,8 @@
       "options": [
         "There is",
         "There are",
-        "Are there"
+        "Are there",
+        "Is there"
       ],
       "correct_index": 0,
       "explanation": "Egyes szám: 'there is'."
@@ -133,7 +142,8 @@
       "options": [
         "There is",
         "There are",
-        "Is there"
+        "Is there",
+        "Are there"
       ],
       "correct_index": 1,
       "explanation": "Többes szám: 'there are'."
@@ -143,7 +153,8 @@
       "options": [
         "Is there",
         "Are there",
-        "There is"
+        "Is it there",
+        "There are"
       ],
       "correct_index": 0,
       "explanation": "Kérdésben egyes szám: 'Is there'."
@@ -153,7 +164,8 @@
       "options": [
         "Is there",
         "Are there",
-        "There are"
+        "There are",
+        "There is"
       ],
       "correct_index": 1,
       "explanation": "Kérdésben többes szám: 'Are there'."
@@ -163,7 +175,8 @@
       "options": [
         "some",
         "any",
-        "a"
+        "a",
+        "many"
       ],
       "correct_index": 1,
       "explanation": "Tagadó mondatban 'any' használunk."
@@ -173,7 +186,8 @@
       "options": [
         "some",
         "any",
-        "a"
+        "a",
+        "much"
       ],
       "correct_index": 1,
       "explanation": "Tagadó mondatban többes számnál 'any'."
@@ -183,7 +197,8 @@
       "options": [
         "There is",
         "There are",
-        "Are there"
+        "Are there",
+        "Is there"
       ],
       "correct_index": 0,
       "explanation": "Egyes szám: 'there is'."
@@ -193,7 +208,8 @@
       "options": [
         "There is",
         "There are",
-        "Is there"
+        "Is there",
+        "Are there"
       ],
       "correct_index": 1,
       "explanation": "Többes szám: 'there are'."
@@ -203,7 +219,8 @@
       "options": [
         "Is there",
         "Are there",
-        "There is"
+        "Is it there",
+        "There are"
       ],
       "correct_index": 0,
       "explanation": "Kérdésben egyes szám: 'Is there'."
@@ -213,7 +230,8 @@
       "options": [
         "Is there",
         "Are there",
-        "There are"
+        "There are",
+        "There is"
       ],
       "correct_index": 1,
       "explanation": "Kérdésben többes szám: 'Are there'."
@@ -223,7 +241,8 @@
       "options": [
         "is",
         "are",
-        "be"
+        "be",
+        "am"
       ],
       "correct_index": 0,
       "explanation": "Egyes szám: 'is'."
@@ -233,7 +252,8 @@
       "options": [
         "is",
         "are",
-        "be"
+        "be",
+        "am"
       ],
       "correct_index": 1,
       "explanation": "Többes szám: 'are'."
@@ -243,7 +263,8 @@
       "options": [
         "There is",
         "There are",
-        "Are there"
+        "Are there",
+        "Is there"
       ],
       "correct_index": 0,
       "explanation": "Egyes szám: 'there is'."
@@ -253,7 +274,8 @@
       "options": [
         "There is",
         "There are",
-        "Is there"
+        "Is there",
+        "Are there"
       ],
       "correct_index": 1,
       "explanation": "Többes szám: 'there are'."
@@ -261,9 +283,10 @@
     {
       "prompt": "Is ___ a library in your town?",
       "options": [
-        "it",
+        "he",
         "there",
-        "this"
+        "their",
+        "they"
       ],
       "correct_index": 1,
       "explanation": "Kérdésben 'there' szükséges."
@@ -273,7 +296,8 @@
       "options": [
         "it",
         "there",
-        "this"
+        "this",
+        "they"
       ],
       "correct_index": 1,
       "explanation": "Kérdésben 'there' szükséges."
@@ -283,7 +307,8 @@
       "options": [
         "a",
         "any",
-        "some"
+        "some",
+        "many"
       ],
       "correct_index": 1,
       "explanation": "Tagadás után 'any' használunk."
@@ -293,7 +318,8 @@
       "options": [
         "a",
         "any",
-        "some"
+        "some",
+        "much"
       ],
       "correct_index": 1,
       "explanation": "Tagadás után 'any' használunk."
@@ -303,7 +329,8 @@
       "options": [
         "There is",
         "There are",
-        "Is there"
+        "Is there",
+        "Are there"
       ],
       "correct_index": 0,
       "explanation": "Egyes szám: 'there is'."
@@ -313,7 +340,8 @@
       "options": [
         "There is",
         "There are",
-        "Is there"
+        "Is there",
+        "Are there"
       ],
       "correct_index": 1,
       "explanation": "Többes szám: 'there are'."
@@ -323,7 +351,8 @@
       "options": [
         "Is there",
         "Are there",
-        "There is"
+        "Is it there",
+        "There are"
       ],
       "correct_index": 0,
       "explanation": "Kérdésben egyes szám: 'Is there'."
@@ -333,7 +362,8 @@
       "options": [
         "Is there",
         "Are there",
-        "There are"
+        "There are",
+        "There is"
       ],
       "correct_index": 1,
       "explanation": "Kérdésben többes szám: 'Are there'."
@@ -343,7 +373,8 @@
       "options": [
         "a",
         "an",
-        "–"
+        "–",
+        "any"
       ],
       "correct_index": 1,
       "explanation": "Magánhangzó-hanggal kezdődő szó előtt 'an'."
@@ -353,7 +384,8 @@
       "options": [
         "some",
         "any",
-        "a"
+        "a",
+        "much"
       ],
       "correct_index": 0,
       "explanation": "Igenlő mondatban 'some' használunk."
@@ -363,7 +395,8 @@
       "options": [
         "There is",
         "There are",
-        "Are there"
+        "Are there",
+        "Is there"
       ],
       "correct_index": 0,
       "explanation": "Egyes szám: 'there is'."
@@ -373,7 +406,8 @@
       "options": [
         "There is",
         "There are",
-        "Is there"
+        "Is there",
+        "Are there"
       ],
       "correct_index": 1,
       "explanation": "Többes szám: 'there are'."
@@ -381,9 +415,10 @@
     {
       "prompt": "Is ___ a bathroom on the second floor?",
       "options": [
-        "it",
+        "he",
         "there",
-        "this"
+        "their",
+        "they"
       ],
       "correct_index": 1,
       "explanation": "Kérdésben 'there' szükséges."
@@ -393,7 +428,8 @@
       "options": [
         "it",
         "there",
-        "this"
+        "this",
+        "they"
       ],
       "correct_index": 1,
       "explanation": "Kérdésben 'there' szükséges."
@@ -403,7 +439,8 @@
       "options": [
         "a",
         "an",
-        "some"
+        "some",
+        "many"
       ],
       "correct_index": 0,
       "explanation": "Egyes számú, megszámlálható főnév ('reason') előtt 'a' áll."
@@ -413,7 +450,8 @@
       "options": [
         "a",
         "any",
-        "some"
+        "some",
+        "much"
       ],
       "correct_index": 1,
       "explanation": "Tagadó mondatban 'any' használunk."
@@ -423,7 +461,8 @@
       "options": [
         "There is",
         "There are",
-        "Is there"
+        "Is there",
+        "Are there"
       ],
       "correct_index": 0,
       "explanation": "Egyes szám: 'there is'."
@@ -433,7 +472,8 @@
       "options": [
         "There is",
         "There are",
-        "Is there"
+        "Is there",
+        "Are there"
       ],
       "correct_index": 1,
       "explanation": "Többes szám: 'there are'."
@@ -443,7 +483,8 @@
       "options": [
         "Is there",
         "Are there",
-        "There is"
+        "Is it there",
+        "There are"
       ],
       "correct_index": 0,
       "explanation": "Kérdésben egyes szám: 'Is there'."
@@ -453,7 +494,8 @@
       "options": [
         "Is there",
         "Are there",
-        "There are"
+        "There are",
+        "There is"
       ],
       "correct_index": 1,
       "explanation": "Kérdésben többes szám: 'Are there'."
@@ -463,7 +505,8 @@
       "options": [
         "a",
         "any",
-        "some"
+        "some",
+        "many"
       ],
       "correct_index": 1,
       "explanation": "Tagadásban, megszámlálhatatlan főnévvel 'any' áll."
@@ -473,7 +516,8 @@
       "options": [
         "a",
         "any",
-        "some"
+        "some",
+        "much"
       ],
       "correct_index": 1,
       "explanation": "Tagadó mondatban 'any' használunk."
@@ -483,7 +527,8 @@
       "options": [
         "There is",
         "There are",
-        "Are there"
+        "Are there",
+        "Is there"
       ],
       "correct_index": 0,
       "explanation": "Egyes szám: 'there is'."
@@ -493,7 +538,8 @@
       "options": [
         "There is",
         "There are",
-        "Is there"
+        "Is there",
+        "Are there"
       ],
       "correct_index": 1,
       "explanation": "Többes szám: 'there are'."
@@ -503,7 +549,8 @@
       "options": [
         "Is there",
         "Are there",
-        "There is"
+        "Is it there",
+        "There are"
       ],
       "correct_index": 0,
       "explanation": "Kérdésben egyes szám: 'Is there'."
@@ -513,7 +560,8 @@
       "options": [
         "Is there",
         "Are there",
-        "There are"
+        "There are",
+        "There is"
       ],
       "correct_index": 1,
       "explanation": "Kérdésben többes szám: 'Are there'."
@@ -523,7 +571,8 @@
       "options": [
         "there",
         "is",
-        "are"
+        "are",
+        "they"
       ],
       "correct_index": 0,
       "explanation": "Kérdésben a 'there' az 'is' után áll: 'Is there…?'"
@@ -533,7 +582,8 @@
       "options": [
         "is",
         "are",
-        "am"
+        "am",
+        "be"
       ],
       "correct_index": 1,
       "explanation": "Többes szám (some chairs) után 'are' használatos."

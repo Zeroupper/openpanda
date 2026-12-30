@@ -636,5 +636,6 @@
   "Report this AI answer?": "¿Denunciar esta respuesta de la IA?",
   "If it is offensive or harmful, send it to us. We get the last answer of the AI, which can repeat what you wrote, but not who you are.": "Si es ofensiva o dañina, envíanosla. Recibimos la última respuesta de la IA, que puede repetir lo que escribiste, pero no quién eres.",
   "Report": "Denunciar",
-  "Thanks! We’ll look at it.": "¡Gracias! La revisaremos."
+  "Thanks! We’ll look at it.": "¡Gracias! La revisaremos.",
+  "Words: {0}": "Palabras: {0}"
 }
