@@ -660,5 +660,12 @@
   "Look up": "Nachschlagen",
   "Too short: {0} of {1} words.": "Zu kurz: {0} von {1} Wörtern.",
   "Words: {0} / {1}": "Wörter: {0} / {1}",
-  "Write a short text. Show what you can do.": "Schreib einen kurzen Text. Zeig, was du kannst."
+  "Write a short text. Show what you can do.": "Schreib einen kurzen Text. Zeig, was du kannst.",
+  "French": "Französisch",
+  "Italian": "Italienisch",
+  "Spanish": "Spanisch",
+  "Hungarian": "Ungarisch",
+  "Danish": "Dänisch",
+  "Explanations: {0}": "Erklärungen: {0}",
+  "Search": "Suchen"
 }

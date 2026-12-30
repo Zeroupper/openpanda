@@ -14,8 +14,14 @@ export async function sharedOr<T extends object>(
   signal: AbortSignal,
 ): Promise<T> {
   if (!isSharing()) return write(signal);
-  const { course, db } = useApp.getState();
-  const slot = { course: course.id, level, topic };
+  const { course, db, spoken } = useApp.getState();
+  // The explanations in it are in the language of the learner.
+  const isOwn = spoken.name === course.known.name;
+  const slot = {
+    course: isOwn ? course.id : `${course.id}-${spoken.locale.toLowerCase()}`,
+    level,
+    topic,
+  };
   const seen = seenTasks(db);
   const found = await take<T>(slot, seen).catch(() => undefined);
   signal.throwIfAborted();

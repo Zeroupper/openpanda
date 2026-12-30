@@ -9,6 +9,7 @@ import { Linking, StyleSheet } from "react-native";
 import { courses } from "../src/courses";
 import { useLastAnswer } from "../src/ai/chat";
 import { markExam, writeExam } from "../src/ai/exam";
+import { names } from "../src/ai/names";
 import { tutorLesson, type TutorLesson } from "../src/ai/tutor";
 import { answerTalk, markTalk } from "../src/ai/talk";
 import { SentenceBuilder } from "../src/components/sentence-builder";
@@ -26,10 +27,10 @@ import { courseSetting, saveExam } from "../src/data/settings";
 import { playVerdict } from "../src/device/sounds";
 import { canListen, listen } from "../src/device/microphone";
 import { speak } from "../src/device/speech";
-import { tr, trKnown, trTarget } from "../src/languages/tr";
+import { menuText, tr, trKnown, trTarget } from "../src/languages/tr";
 import {
   allAnswers, fixMistakes, logAnswer, refreshIfNeeded, refreshProgress, restoreProgress, setLevel,
-  setMenuLanguage, switchCourse, useApp,
+  setMenusInTarget, setSpoken, switchCourse, useApp,
 } from "../src/state/app";
 import { formats, type Exam } from "../src/core/exam";
 import { ExamPaper } from "../src/components/exam-paper";
@@ -184,6 +185,7 @@ const routes = [
   "/profile",
   "/api-key",
   "/advanced",
+  "/menu-language",
   "/request-language",
   "/about",
   "/streak",
@@ -218,7 +220,7 @@ describe("the first start", () => {
     });
     asked.mockRestore();
     await press("Back");
-    expect(screen.getAllByText("Which language do you speak?")).toHaveLength(2);
+    expect(screen.getByText("Which language do you speak?")).toBeTruthy();
   });
 
   test("says what the app is, and leads to a course and the tutor", async () => {
@@ -233,6 +235,23 @@ describe("the first start", () => {
     expect(useApp.getState()).toMatchObject({ isNew: false, course: { id: "danish" } });
     expect(screen).toHavePathname("/api-key");
   });
+
+  test("who speaks another language gets it in the menus and from the AI", async () => {
+    useApp.setState({ isNew: true });
+    await open("/");
+    await act(async () => fireEvent.changeText(screen.getByPlaceholderText("Search"), "POLSK"));
+    await press("Polski");
+    const polish = useApp.getState().spoken;
+    expect(polish.name).toBe("Polish");
+    await press(menuText(polish, "Next"));
+    // No course is explained in it, so those in English are offered, and say so.
+    expect(screen.getAllByText(/^Wyjaśnienia: angielski$/)).toHaveLength(courses.length - 1);
+    await press("Duński");
+    await press(menuText(polish, "Start without it"));
+    expect(useApp.getState()).toMatchObject({ course: { id: "danish" }, spoken: { name: "Polish" } });
+    expect(tr("Next")).toBe("Dalej");
+    expect(names()).toMatchObject({ target: "DANISH", known: "POLISH" });
+  });
 });
 
 describe.each(courses.map((c) => c.id))("%s", (id) => {
@@ -241,6 +260,7 @@ describe.each(courses.map((c) => c.id))("%s", (id) => {
     const saved = process.env.PROGRESS_BACKUP;
     if (id === "english" && saved) restoreProgress(course, readFileSync(saved));
     else switchCourse(course);
+    setSpoken(course.known);
   });
 
   test.each(routes)("%s opens", async (route) => {
@@ -455,10 +475,10 @@ describe.each(courses.map((c) => c.id))("%s", (id) => {
   test("the menus can be in the language being learnt", async () => {
     const { course } = useApp.getState();
     const { menus } = course.target;
-    await act(async () => setMenuLanguage(true));
+    await act(async () => setMenusInTarget(true));
     await open("/practice");
     expect(screen.getAllByText(menus?.Practice ?? "Practice")).not.toHaveLength(0);
-    await act(async () => setMenuLanguage(false));
+    await act(async () => setMenusInTarget(false));
     // What they agree to and what is said out loud do not follow it.
     expect(trTarget("Practice")).toBe(menus?.Practice ?? "Practice");
     expect(trKnown("Practice")).toBe(tr("Practice"));

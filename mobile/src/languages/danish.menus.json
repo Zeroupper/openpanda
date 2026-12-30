@@ -660,5 +660,12 @@
   "Look up": "Slå op",
   "Too short: {0} of {1} words.": "For kort: {0} af {1} ord.",
   "Words: {0} / {1}": "Ord: {0} / {1}",
-  "Write a short text. Show what you can do.": "Skriv en kort tekst. Vis, hvad du kan."
+  "Write a short text. Show what you can do.": "Skriv en kort tekst. Vis, hvad du kan.",
+  "French": "fransk",
+  "German": "tysk",
+  "Italian": "italiensk",
+  "Spanish": "spansk",
+  "Hungarian": "ungarsk",
+  "Explanations: {0}": "Forklaringer: {0}",
+  "Search": "Søg"
 }

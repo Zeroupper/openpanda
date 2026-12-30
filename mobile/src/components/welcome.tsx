@@ -4,18 +4,25 @@ import { View } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { capital } from "../core/wrong-words";
 import { courses, type Course } from "../courses";
+import { ownName, phoneLanguage } from "../languages/spoken";
 import { menuText, tr } from "../languages/tr";
-import { previewCourse, switchCourse, useApp } from "../state/app";
+import type { Spoken } from "../languages/types";
+import { setSpoken, switchCourse, useApp } from "../state/app";
 import { Button } from "../ui/button";
 import { Group, ListRow } from "../ui/list";
 import { Bottom, Screen } from "../ui/screen";
 import { Text } from "../ui/text";
 import { useTheme } from "../ui/theme";
 import { Flag } from "./flags";
+import { LanguageList } from "./language-list";
 import { LanguageRequest } from "./language-request";
 import { Mascot } from "./mascot";
 
-const spoken = [...new Set(courses.map((c) => c.known))];
+/** In their own language first. English is what most others can follow. */
+const coursesFor = (spoken: Spoken) => [
+  ...courses.filter((c) => c.known.name === spoken.name),
+  ...courses.filter((c) => c.known.name !== spoken.name && c.known.name === "English"),
+];
 
 type Step = "speak" | "about" | "learn" | "tutor" | "request";
 
@@ -24,7 +31,9 @@ type Step = "speak" | "about" | "learn" | "tutor" | "request";
 export function Welcome({ onSetUpTutor }: { onSetUpTutor: () => void }) {
   const { surface } = useTheme();
   const { top } = useSafeAreaInsets();
-  const { known } = useApp((s) => s.course);
+  const spoken = useApp((s) => s.spoken);
+  // What can be read before a language is picked.
+  const [first] = useState(() => phoneLanguage() ?? courses[1].known);
   const [step, setStep] = useState<Step>("speak");
   const [before, setBefore] = useState<Step>("speak");
   const [course, setCourse] = useState<Course>();
@@ -38,29 +47,21 @@ export function Welcome({ onSetUpTutor }: { onSetUpTutor: () => void }) {
     speak: () => (
       <>
         <Panda />
-        {spoken.map((language) => (
-          <Text key={language.name} variant="title" center>
-            {menuText(language, "Which language do you speak?")}
-          </Text>
-        ))}
-        <Group>
-          {spoken.map((language) => (
-            <ListRow
-              key={language.name}
-              start={<Flag emoji={language.flag} size={26} />}
-              title={capital(menuText(language, language.name))}
-              onPress={() => {
-                previewCourse(courses.find((c) => c.known === language)!);
-                setStep("about");
-              }}
-            />
-          ))}
-        </Group>
+        <Text variant="title" center>
+          {menuText(first, "Which language do you speak?")}
+        </Text>
+        <LanguageList
+          search={menuText(first, "Search")}
+          onPick={(language) => {
+            setSpoken(language);
+            setStep("about");
+          }}
+        />
         <Button
           kind="text"
           label="My language is not here"
           onPress={() => {
-            previewCourse(courses.find((c) => c.known.name === "English")!);
+            setSpoken(courses[1].known);
             request();
           }}
         />
@@ -112,19 +113,22 @@ export function Welcome({ onSetUpTutor }: { onSetUpTutor: () => void }) {
           {tr("What do you want to learn?")}
         </Text>
         <Group>
-          {courses
-            .filter((c) => c.known === known)
-            .map((c) => (
-              <ListRow
-                key={c.id}
-                start={<Flag emoji={c.target.flag} size={26} />}
-                title={capital(tr(c.target.name))}
-                onPress={() => {
-                  setCourse(c);
-                  setStep("tutor");
-                }}
+          {coursesFor(spoken).map((c) => (
+            <ListRow
+              key={c.id}
+              start={<Flag emoji={c.target.flag} size={26} />}
+              title={capital(tr(c.target.name))}
+              about={
+                c.known.name === spoken.name
+                  ? undefined
+                  : tr("Explanations: {0}", tr(c.known.name))
+              }
+              onPress={() => {
+                setCourse(c);
+                setStep("tutor");
+              }}
               />
-            ))}
+          ))}
         </Group>
         <Button kind="text" label={tr("Request a language")} onPress={request} />
         <Bottom>
@@ -160,7 +164,7 @@ export function Welcome({ onSetUpTutor }: { onSetUpTutor: () => void }) {
     request: () => (
       <LanguageRequest
         canCancel
-        known={before === "learn" ? tr(known.name) : undefined}
+        known={before === "learn" ? ownName(spoken) : undefined}
         onDone={() => setStep(before)}
       />
     ),

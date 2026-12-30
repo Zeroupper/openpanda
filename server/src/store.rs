@@ -869,7 +869,7 @@ impl Store {
 
     /// Its id, or of the one there already is like it. Nothing when there are enough.
     pub fn share(&self, new: &NewTask) -> Answer<Option<i64>> {
-        let json = new.checked().filter(|_| valid_course(&new.course)).ok_or(No::BadRequest)?;
+        let json = new.checked().ok_or(No::BadRequest)?;
         let slot = [&new.course, &new.level, &new.topic];
         let sql = "SELECT id, task FROM tasks WHERE course = ? AND level = ? AND topic = ?";
         let others: Vec<(i64, String)> = self.all(sql, slot, |r| Ok((r.get(0)?, r.get(1)?)))?;

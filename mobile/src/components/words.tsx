@@ -1,7 +1,7 @@
 import { useEffect, useState, type ComponentProps } from "react";
 import { ActivityIndicator, Text as NativeText } from "react-native";
 import { isWord, phraseOf, tokensOf, type Place } from "../core/translate";
-import { openGoogleTranslate, translate, translateKnown } from "../device/translate";
+import { eitherOf, openGoogleTranslate, translate, translateKnown } from "../device/translate";
 import { isFixedInKnown, tr } from "../languages/tr";
 import { useApp } from "../state/app";
 import { showWord, useShown, type Shown } from "../state/shown-word";
@@ -61,7 +61,8 @@ export function WordSheet() {
  * the selection stretches it that far; one inside starts again from there. */
 function Selection({ tokens, index, isKnown, meaning, isWhole }: Shown) {
   const { primary, onPrimary } = useTheme();
-  const { target, known } = useApp((s) => s.course);
+  const { course, spoken } = useApp();
+  const { target } = course;
   const end = tokens.length - 1;
   const [[from, to], select] = useState(isWhole ? [0, end] : [index, index]);
   const phrase = phraseOf(tokens.slice(from, to + 1));
@@ -110,8 +111,8 @@ function Selection({ tokens, index, isKnown, meaning, isWhole }: Shown) {
         label={tr("Open in Google Translate")}
         onPress={() =>
           isKnown
-            ? openGoogleTranslate(phrase, known, target)
-            : openGoogleTranslate(phrase, target, known)
+            ? openGoogleTranslate(phrase, eitherOf(spoken, course), target)
+            : openGoogleTranslate(phrase, target, spoken)
         }
       />
     </>
@@ -139,8 +140,8 @@ function useOnline<T>(ask: () => Promise<T | null>) {
 
 /** What is known, in the language being learnt. */
 export function InTarget({ phrase }: { phrase: string }) {
-  const course = useApp((s) => s.course);
-  const found = useOnline(() => translateKnown(phrase, course));
+  const { course, spoken } = useApp();
+  const found = useOnline(() => translateKnown(phrase, course, spoken));
   return (
     <Row gap={4}>
       <Translation text={found && found.text} />
@@ -154,12 +155,14 @@ type MeaningProps = {
   meaning?: string;
 };
 
-/** From the deck, or else from the internet. */
+/** From the deck, or else from the internet. The other way round for who does not
+ * speak the language of the deck. */
 export function Meaning({ phrase, meaning }: MeaningProps) {
-  const { book, course } = useApp();
-  const known = meaning ?? book.byTarget(phrase)?.known.join(", ");
-  const online = useOnline(async () => known ?? translate(phrase, course.target, course.known));
-  return <Translation text={known ?? online} />;
+  const { book, course, spoken } = useApp();
+  const inDeck = meaning ?? book.byTarget(phrase)?.known.join(", ");
+  const known = spoken.name === course.known.name ? inDeck : undefined;
+  const online = useOnline(async () => known ?? translate(phrase, course.target, spoken));
+  return <Translation text={known ?? (online === null ? (inDeck ?? null) : online)} />;
 }
 
 /** Not there yet while undefined. */

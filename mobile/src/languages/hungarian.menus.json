@@ -661,5 +661,11 @@
   "Look up": "Keresés",
   "Too short: {0} of {1} words.": "Túl rövid: {0} szó a kért {1} helyett.",
   "Words: {0} / {1}": "Szavak: {0} / {1}",
-  "Write a short text. Show what you can do.": "Írj egy rövid szöveget. Mutasd meg, mit tudsz."
+  "Write a short text. Show what you can do.": "Írj egy rövid szöveget. Mutasd meg, mit tudsz.",
+  "French": "francia",
+  "German": "német",
+  "Italian": "olasz",
+  "Spanish": "spanyol",
+  "Explanations: {0}": "Magyarázatok: {0}",
+  "Search": "Keresés"
 }

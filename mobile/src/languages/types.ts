@@ -25,19 +25,27 @@ export type NumberWords = {
   hour?: (n: number) => string;
 };
 
-export type Language = {
-  /** In English, for the AI and as the key of its menu translation. */
+/** One the menus can be in, and the AI can explain in. */
+export type Spoken = {
+  /** In English, for the AI and as the key of its menu translation. Stored as
+   * the chosen one: never change it. */
   name: string;
-  flag: string;
+  /** What its speakers call it, if the menus do not say. */
+  ownName?: string;
   /** For speech, e.g. "da-DK". */
   locale: string;
+  /** The menus, by their English text. A missing text stays English. */
+  menus?: Record<string, string>;
+};
+
+/** One that courses are made of. */
+export type Language = Spoken & {
+  flag: string;
   answers: AnswerRules;
   numbers: NumberWords;
   /** Regular endings a word may take in a sentence, if the deck does not list
    * its forms. */
   endings?: string;
-  /** The menus, by their English text. A missing text stays English. */
-  menus?: Record<string, string>;
   /** Needed for a language that is learnt, not only explained in. */
   teaching?: Teaching;
 };

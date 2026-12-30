@@ -11,7 +11,9 @@ import { computeStats, type Stats } from "../core/stats";
 import { wordBook, type WordBook } from "../core/word-book";
 import { courses, setCurrentCourse, type Course, type GrammarLesson } from "../courses";
 import { answerHistory, saveAnswer, saveFixed } from "../data/answers";
-import { setMenusInTarget } from "../languages/tr";
+import { spokenLanguages } from "../languages/spoken";
+import { setMenus } from "../languages/tr";
+import type { Spoken } from "../languages/types";
 import { deleteApiKey, loadApiKey, saveApiKey } from "../data/api-key";
 import { database, restore } from "../data/database";
 import { allLearnedTimes, correctAnswers, reviewStates, reviewsSince } from "../data/reviews";
@@ -30,7 +32,9 @@ const defaultTextScale = 1.3;
 type App = {
   course: Course;
   db: SQLiteDatabase;
-  /** Else they are in the language already known. */
+  /** What the learner speaks: the menus are in it, and the AI explains in it. */
+  spoken: Spoken;
+  /** The menus are in the language being learnt instead. */
   menusInTarget: boolean;
   book: WordBook;
   grammar: GrammarLesson[];
@@ -81,17 +85,22 @@ function progress(db: SQLiteDatabase, book: WordBook) {
   };
 }
 
-function load(course: Course) {
+/** Until one is picked, the one the course is explained in. */
+const savedSpoken = (course: Course) =>
+  spokenLanguages.find((l) => l.name === appSetting("spoken")) ?? course.known;
+
+function load(course: Course, spoken = savedSpoken(course)) {
   setCurrentCourse(course);
   const db = database(course);
   const menusInTarget = courseSetting(db, "menus") === "target";
-  setMenusInTarget(menusInTarget);
+  setMenus(spoken, menusInTarget);
   const { vocabulary, grammar } = course.content();
   const book = wordBook(vocabulary, course);
   const level = courseSetting(db, "level");
   return {
     course,
     db,
+    spoken,
     menusInTarget,
     book,
     grammar,
@@ -122,15 +131,20 @@ export const useApp = create<App>()(() => {
   };
 });
 
-/** Shows the menus of a course that is not picked yet. */
-export const previewCourse = (course: Course) => useApp.setState(load(course));
 
 export function switchCourse(course: Course) {
   setAppSetting("course", course.id);
   useApp.setState((s) => ({ ...load(course), ...savedSettings(), isNew: false, opened: s.opened + 1 }));
 }
 
-export function setMenuLanguage(menusInTarget: boolean) {
+export function setSpoken(language: Spoken) {
+  setAppSetting("spoken", language.name);
+  // Before a course is picked there is none to come back to.
+  if (useApp.getState().isNew) useApp.setState((s) => load(s.course));
+  else setMenusInTarget(false);
+}
+
+export function setMenusInTarget(menusInTarget: boolean) {
   const { db, course } = useApp.getState();
   setCourseSetting(db, "menus", menusInTarget ? "target" : "known");
   switchCourse(course);

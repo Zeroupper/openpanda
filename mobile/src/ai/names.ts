@@ -1,12 +1,13 @@
 import { currentCourse } from "../courses";
+import { spokenLanguage } from "../languages/tr";
 
-/** The languages of the course, the way the prompts write them. */
+/** The language being learnt and the one the learner speaks, the way the prompts write them. */
 export function names() {
-  const { target, known } = currentCourse();
+  const { target } = currentCourse();
   if (!target.teaching) throw new Error(`${target.name} cannot be learnt: it has no teaching`);
   return {
     target: target.name.toUpperCase(),
-    known: known.name.toUpperCase(),
+    known: spokenLanguage().name.toUpperCase(),
     teaching: target.teaching,
   };
 }

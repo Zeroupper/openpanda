@@ -9,10 +9,10 @@ import { setAppSetting } from "../data/settings";
 import { toast } from "../device/dialogs";
 import { hasNaturalVoices, useVoices } from "../device/natural-voice";
 import { pickProgress, saveProgress, shareProgress } from "../device/progress-file";
+import { ownName } from "../languages/spoken";
 import { tr } from "../languages/tr";
 import {
   restoreProgress,
-  setMenuLanguage,
   setTextScale,
   textScales,
   useApp,
@@ -109,35 +109,16 @@ function CourseSetting() {
   );
 }
 
-/** In the known language, or for practice in the one being learnt. */
 function MenuSetting() {
-  const { course, menusInTarget } = useApp();
-  const [open, setOpen] = useState(false);
-  const title = tr("Menu language");
-  const [known, target] = [course.known, course.target].map(({ name, flag }) => `${tr(name)} ${flag}`);
+  const { course, spoken, menusInTarget } = useApp();
   return (
-    <>
-      <ListRow
-        icon="menu"
-        hue="purple"
-        title={title}
-        about={menusInTarget ? target : known}
-        onPress={() => setOpen(true)}
-      />
-      {open && (
-        <PickerSheet
-          title={title}
-          about={tr("Menus in the language you learn are extra practice. Hold any text to see what it means.")}
-          options={[
-            { value: "known", title: known },
-            { value: "target", title: target },
-          ]}
-          selected={menusInTarget ? "target" : "known"}
-          onPick={(value) => setMenuLanguage(value === "target")}
-          onClose={() => setOpen(false)}
-        />
-      )}
-    </>
+    <ListRow
+      icon="menu"
+      hue="purple"
+      title={tr("Menu language")}
+      about={menusInTarget ? `${tr(course.target.name)} ${course.target.flag}` : ownName(spoken)}
+      onPress={() => router.push("/menu-language")}
+    />
   );
 }
 

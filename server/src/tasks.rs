@@ -14,6 +14,7 @@ const EXAM: &str = "exam";
 
 #[derive(Deserialize)]
 pub struct NewTask {
+    /// Also with the language it is explained in: "danish" or "danish-pl-pl".
     pub course: String,
     pub level: String,
     pub topic: String,
@@ -103,7 +104,9 @@ impl NewTask {
                     })
             }
         };
-        let is_slot = ["a1", "a2", "b1"].contains(&self.level.as_str())
+        let is_slot = (2..=30).contains(&self.course.len())
+            && self.course.bytes().all(|b| b.is_ascii_lowercase() || b == b'-')
+            && ["a1", "a2", "b1"].contains(&self.level.as_str())
             && (1..=20).contains(&self.topic.len())
             && self.topic.bytes().all(|b| b.is_ascii_alphabetic());
         let json = serde_json::to_string(&self.task).ok()?;

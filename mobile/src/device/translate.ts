@@ -1,9 +1,19 @@
 import { Linking } from "react-native";
 import { translationIn } from "../core/translate";
 import type { Course } from "../courses";
-import type { Language } from "../languages";
+import type { Spoken } from "../languages";
+import { languageCode } from "../languages/spoken";
 
-const code = (language: Language) => language.locale.split("-")[0];
+type Locale = Pick<Spoken, "locale">;
+
+/** What is explained in one language to a learner who speaks another can be in
+ * either. */
+export const eitherOf = (spoken: Spoken, { known }: Course): Locale =>
+  spoken.name === known.name ? known : { locale: "auto" };
+
+/** Only Chinese needs to say how it is written. */
+const code = (language: Locale) =>
+  language.locale.startsWith("zh") ? language.locale : languageCode(language);
 
 const timeoutMs = 10_000;
 const found = new Map<string, string>();
@@ -12,8 +22,8 @@ const found = new Map<string, string>();
  * a key, but not an official API, so it may refuse. Throws when it does. */
 export async function translate(
   text: string,
-  from: Language,
-  to: Language,
+  from: Locale,
+  to: Locale,
 ): Promise<string | null> {
   const query = `sl=${code(from)}&tl=${code(to)}&q=${encodeURIComponent(text)}`;
   const saved = found.get(query);
@@ -36,14 +46,15 @@ export async function translate(
 /** Of text in the known language. The tutor also quotes the one being learnt:
  * that comes back unchanged, and is translated the other way. `target` is the
  * side to say out loud. */
-export async function translateKnown(text: string, { target, known }: Course) {
-  const translation = await translate(text, known, target);
+export async function translateKnown(text: string, course: Course, spoken: Spoken) {
+  const { target } = course;
+  const translation = await translate(text, eitherOf(spoken, course), target);
   return translation?.toLowerCase() === text.toLowerCase()
-    ? { text: await translate(text, target, known), target: text }
+    ? { text: await translate(text, target, spoken), target: text }
     : { text: translation, target: translation };
 }
 
-export const openGoogleTranslate = (text: string, from: Language, to: Language) =>
+export const openGoogleTranslate = (text: string, from: Locale, to: Locale) =>
   Linking.openURL(
     `https://translate.google.com/?op=translate&sl=${code(from)}&tl=${code(to)}&text=${encodeURIComponent(text)}`,
   );
