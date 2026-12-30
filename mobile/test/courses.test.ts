@@ -59,3 +59,10 @@ test("words asked by the same meaning are accepted for each other", () => {
   expect(book.synonyms(hot)).toEqual(["hot"]);
   expect(book.synonyms(warm)).toEqual(["warm", "hot"]);
 });
+
+test("a word shows the others that are asked in the same way", () => {
+  const danish = courses.find((c) => c.id === "danish")!;
+  const book = wordBook(danish.content().vocabulary, danish);
+  expect(book.askedAlike(book.byTarget("den")!)).toEqual(["den", "det"]);
+  expect(book.askedAlike(book.byTarget("en hund")!)).toEqual(["en hund"]);
+});

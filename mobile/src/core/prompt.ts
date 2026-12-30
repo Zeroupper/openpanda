@@ -9,6 +9,8 @@ export type Prompt = {
   word: Word;
   question: string;
   answer: string;
+  /** Shown once answered: every word the question fits as well. */
+  shown: string;
   accepted: string[];
   questionLanguage: Language;
   answerLanguage: Language;
@@ -24,6 +26,7 @@ export function promptFor(
         word,
         question: word.target,
         answer: word.known.join(", "),
+        shown: word.known.join(", "),
         accepted: word.known,
         questionLanguage: course.target,
         answerLanguage: course.known,
@@ -32,6 +35,7 @@ export function promptFor(
         word,
         question: word.known[0],
         answer: word.target,
+        shown: book.askedAlike(word).join(", "),
         accepted: book.synonyms(word),
         questionLanguage: course.known,
         answerLanguage: course.target,

@@ -34,5 +34,14 @@ export function wordBook(words: Word[], course: Course) {
     synonyms: (w: Word) => [
       ...new Set([w.target, ...(byKnown.get(w.known[0].toLowerCase()) ?? [])]),
     ],
+    /** Every word asked in exactly the same way: "it" is both *den* and *det*. */
+    askedAlike: (w: Word) => [
+      ...new Set([
+        w.target,
+        ...words
+          .filter((o) => o.pos === w.pos && o.known[0].toLowerCase() === w.known[0].toLowerCase())
+          .map((o) => o.target),
+      ]),
+    ],
   };
 }

@@ -154,9 +154,9 @@ export function WordFeedback({ prompt, given, grade, onNext }: FeedbackProps) {
       )}
       <Row gap={4}>
         <Answer variant="headline" style={{ flexShrink: 1 }}>
-          {prompt.answer}
+          {prompt.shown}
         </Answer>
-        {inTarget && <SpeakButton text={prompt.answer} />}
+        {inTarget && <SpeakButton text={prompt.shown} />}
       </Row>
       <Example word={prompt.word} />
     </FeedbackCard>
