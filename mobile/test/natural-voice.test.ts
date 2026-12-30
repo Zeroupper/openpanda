@@ -25,6 +25,7 @@ const mockSizes: Record<string, number> = {
 };
 const mockDownload = jest.fn();
 
+jest.mock("../src/device/keep-awake", () => ({ keepAwake: () => () => {} }));
 jest.mock("expo", () => {
   const files = new Set<string>();
   return {

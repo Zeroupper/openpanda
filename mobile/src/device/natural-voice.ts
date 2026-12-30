@@ -5,6 +5,7 @@ import { create } from "zustand";
 import { currentCourse } from "../courses";
 import { appSetting, setAppSetting } from "../data/settings";
 import { spokenParts } from "../core/sentences";
+import { keepAwake } from "./keep-awake";
 
 type Line = { text: string; language: string; voice: number; speed: number };
 type Native = {
@@ -90,6 +91,7 @@ export function setVoice(voice: Voice) {
 /** Goes on where it was broken off, by whole files. */
 export async function downloadVoices() {
   if (!native || useVoices.getState().progress !== undefined) return;
+  const allowSleep = keepAwake();
   useVoices.setState({ progress: 0 });
   try {
     const missing = missingFiles();
@@ -108,6 +110,7 @@ export async function downloadVoices() {
     useVoices.setState({ isDownloaded: true });
     setVoice("mix");
   } finally {
+    allowSleep();
     useVoices.setState({ progress: undefined });
   }
 }

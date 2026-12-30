@@ -67,6 +67,10 @@ jest.mock("../src/device/speech", () => ({
   stopSpeaking: jest.fn(),
   speeds: { slow: 0.6, normal: 0.9, fast: 1.2 },
 }));
+jest.mock("../src/device/natural-voice", () => ({
+  ...jest.requireActual("../src/device/natural-voice"),
+  downloadVoices: jest.fn(async () => {}),
+}));
 jest.mock("../src/device/sounds", () => ({ playVerdict: jest.fn() }));
 jest.mock("../src/device/microphone", () => ({
   canListen: jest.fn(async () => false),
@@ -237,6 +241,22 @@ describe("the first start", () => {
     expect(isSharing()).toBe(false);
     expect(useApp.getState()).toMatchObject({ isNew: false, course: { id: "danish" } });
     expect(screen).toHavePathname("/api-key");
+  });
+
+  test("natural voices are downloaded only at the end, for who chose them", async () => {
+    const voices = jest.requireMock("../src/device/natural-voice");
+    voices.hasNaturalVoices = true;
+    for (const choice of ["Your phone's voice", "Natural voices"]) {
+      useApp.setState({ isNew: true });
+      await open("/");
+      for (const label of ["English", "Next", "Danish", "Natural voices", choice, "Next", "Start without it"]) {
+        await press(label);
+      }
+      expect(voices.downloadVoices).not.toHaveBeenCalled();
+      await press("Share exercises");
+      expect(voices.downloadVoices).toHaveBeenCalledTimes(choice === "Natural voices" ? 1 : 0);
+    }
+    voices.hasNaturalVoices = false;
   });
 
   test("who speaks another language gets it in the menus and from the AI", async () => {

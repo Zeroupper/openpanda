@@ -176,7 +176,7 @@ export function Welcome({ onSetUpTutor }: { onSetUpTutor: () => void }) {
           />
           <ListRow
             title={tr("Natural voices")}
-            about={tr("Sound better, but are a little slower. {0} MB", downloadMb)}
+            about={`${tr("Sound better, but are a little slower.")}\n${tr("Download the voices ({0} MB)", downloadMb)}`}
             selected={isNatural}
             onPress={() => setNatural(true)}
           />

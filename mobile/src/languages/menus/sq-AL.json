@@ -670,7 +670,7 @@
   "Search": "Kërko",
   "Fast, works without internet": "I shpejtë, punon pa internet",
   "Natural voices": "Zëra natyralë",
-  "Sound better, but are a little slower. {0} MB": "Tingëllojnë më mirë, por janë pak më të ngadaltë. {0} MB",
+  "Sound better, but are a little slower.": "Tingëllojnë më mirë, por janë pak më të ngadaltë.",
   "You can change this later in the profile.": "Këtë mund ta ndryshosh më vonë te profili.",
   "Help each other learn": "Të ndihmojmë njëri-tjetrin të mësojmë",
   "That makes the app better and cheaper for everyone.": "Kështu aplikacioni bëhet më i mirë dhe më i lirë për të gjithë.",

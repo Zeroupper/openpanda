@@ -670,7 +670,7 @@
   "Search": "لټون",
   "Fast, works without internet": "ګړندی دی، له انټرنېټ پرته کار کوي",
   "Natural voices": "طبیعي غږونه",
-  "Sound better, but are a little slower. {0} MB": "ښه اورېدل کېږي، خو لږ ورو دي. {0} MB",
+  "Sound better, but are a little slower.": "ښه اورېدل کېږي، خو لږ ورو دي.",
   "You can change this later in the profile.": "دا وروسته په پروفایل کې بدلولی شئ.",
   "Help each other learn": "په زده کړه کې له یو بل سره مرسته وکړو",
   "That makes the app better and cheaper for everyone.": "دا اپلیکېشن د ټولو لپاره ښه او ارزانه کوي.",

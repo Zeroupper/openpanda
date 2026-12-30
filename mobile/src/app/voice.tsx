@@ -3,7 +3,6 @@ import { useEffect } from "react";
 import { confirm } from "../components/confirm";
 import { currentCourse } from "../courses";
 import { toast } from "../device/dialogs";
-import { keepAwake } from "../device/keep-awake";
 import {
   deleteVoices,
   downloadMb,
@@ -117,9 +116,7 @@ function Choice({ voice, about }: { voice: Voice; about?: string }) {
 
 function Download() {
   const progress = useVoices((s) => s.progress);
-  const isBusy = progress !== undefined;
-  useEffect(() => (isBusy ? keepAwake() : undefined), [isBusy]);
-  if (isBusy) {
+  if (progress !== undefined) {
     return (
       <>
         <ProgressBar value={progress} />
