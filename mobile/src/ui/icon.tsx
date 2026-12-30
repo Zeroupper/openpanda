@@ -1,9 +1,9 @@
 import MaterialIcons from "@expo/vector-icons/MaterialIcons";
-import type { ComponentProps } from "react";
+import { LocaleDirContext } from "expo-router/react-navigation";
+import { use, type ComponentProps } from "react";
 import { View } from "react-native";
 import { speak } from "../device/speech";
 import { tr } from "../languages/tr";
-import { useRightToLeft } from "../state/app";
 import type { Hue } from "./palettes";
 import { Pressable } from "./pressable";
 import { useTheme } from "./theme";
@@ -14,7 +14,7 @@ type IconProps = { name: IconName; size?: number; color?: string };
 
 export function Icon({ name, size = 24, color }: IconProps) {
   const { onSurfaceVariant } = useTheme();
-  const isMirrored = useRightToLeft() && name === "chevron-right";
+  const isMirrored = use(LocaleDirContext) === "rtl" && name === "chevron-right";
   return (
     <MaterialIcons
       name={isMirrored ? "chevron-left" : name}

@@ -15,7 +15,7 @@ import { showText } from "../../state/shown-word";
 import { Row } from "../../ui/card";
 import { Icon, type IconName } from "../../ui/icon";
 import { Pressable } from "../../ui/pressable";
-import { fonts, Text } from "../../ui/text";
+import { lineHeight, Text } from "../../ui/text";
 import { useTheme } from "../../ui/theme";
 
 const tab = (title: string, icon: IconName, news = 0) => ({
@@ -23,6 +23,19 @@ const tab = (title: string, icon: IconName, news = 0) => ({
     title,
     tabBarIcon: ({ color }: { color: unknown }) => (
       <Icon name={icon} size={28} color={color as string} />
+    ),
+    // At one size, or smaller where the word is too long.
+    tabBarLabel: ({ color }: { color: unknown }) => (
+      <Text
+        isSecret
+        weight={700}
+        color={color as string}
+        numberOfLines={1}
+        adjustsFontSizeToFit
+        style={{ fontSize: 13, lineHeight: lineHeight(13, title) }}
+      >
+        {title}
+      </Text>
     ),
     tabBarBadge: news || undefined,
   },
@@ -46,8 +59,6 @@ export default function TabsLayout() {
         tabBarStyle: { backgroundColor: theme.card, borderTopWidth: 0 },
         tabBarActiveTintColor: theme.accent,
         tabBarInactiveTintColor: theme.onSurfaceVariant,
-        tabBarLabelStyle: { fontSize: 13, fontFamily: fonts[700] },
-        tabBarAllowFontScaling: false,
       }}
     >
       <Tabs.Screen name="index" {...tab(tr("Home"), "home")} />

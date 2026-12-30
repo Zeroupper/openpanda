@@ -1,4 +1,4 @@
-import { HeaderHeightContext } from "expo-router/react-navigation";
+import { HeaderHeightContext, LocaleDirContext } from "expo-router/react-navigation";
 import { useState } from "react";
 import { View } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
@@ -175,9 +175,11 @@ export function Welcome({ onSetUpTutor }: { onSetUpTutor: () => void }) {
 
   return (
     <HeaderHeightContext value={0}>
-      <View style={{ flex: 1, paddingTop: top, backgroundColor: surface, direction }}>
-        <Screen scrollKey={step}>{steps[step]()}</Screen>
-      </View>
+      <LocaleDirContext value={direction}>
+        <View style={{ flex: 1, paddingTop: top, backgroundColor: surface, direction }}>
+          <Screen scrollKey={step}>{steps[step]()}</Screen>
+        </View>
+      </LocaleDirContext>
     </HeaderHeightContext>
   );
 }

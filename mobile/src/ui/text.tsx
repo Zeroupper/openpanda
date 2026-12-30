@@ -1,4 +1,4 @@
-import type { ComponentProps } from "react";
+import { Children, isValidElement, type ComponentProps, type PropsWithChildren, type ReactNode } from "react";
 import { Text as NativeText, TextInput, type TextProps } from "react-native";
 import { useApp } from "../state/app";
 import { useHold } from "./pressable";
@@ -21,6 +21,17 @@ const variants = {
   headline: { fontSize: 25, weight: 800 },
   word: { fontSize: 40, weight: 800 },
 } as const;
+
+/** All that is written in it. */
+const written = (node: ReactNode): string =>
+  Children.toArray(node)
+    .map((c) => (isValidElement<PropsWithChildren>(c) ? written(c.props.children) : c))
+    .join("");
+
+/** Thai, Lao, Burmese and Khmer have marks above and below their letters, which
+ * need more room. */
+export const lineHeight = (fontSize: number, text: ReactNode) =>
+  fontSize * (/[\u0e00-\u0eff\u1000-\u109f\u1780-\u17ff]/.test(written(text)) ? 1.75 : 1.35);
 
 /** Whether words are too wide to have something beside them. */
 export const useBigText = () => useApp((s) => s.textScale > 1.4);
@@ -54,7 +65,7 @@ export function Text(props: Props) {
         {
           fontFamily: fonts[weight ?? font.weight],
           fontSize,
-          lineHeight: fontSize * 1.35,
+          lineHeight: lineHeight(fontSize, rest.children),
           color: color ?? onSurface,
         },
         center && { textAlign: "center" },
