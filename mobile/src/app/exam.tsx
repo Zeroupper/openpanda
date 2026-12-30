@@ -13,13 +13,13 @@ import {
   passedLevels,
 } from "../core/exam";
 import { shortDate } from "../core/lesson";
-import { levels, type Level } from "../core/level";
+import { grammarLevels, type GrammarLevel } from "../core/level";
 import { tr } from "../languages/tr";
 import { useApp } from "../state/app";
 import { pastExams, startedExam } from "../state/exams";
 import { Button } from "../ui/button";
 import { Card, Divider, Fill, Row } from "../ui/card";
-import { Chips, levelOptions } from "../ui/choice";
+import { Chips } from "../ui/choice";
 import { Icon } from "../ui/icon";
 import { Pressable } from "../ui/pressable";
 import { Bottom, Screen } from "../ui/screen";
@@ -27,14 +27,18 @@ import { Text } from "../ui/text";
 import { useTheme } from "../ui/theme";
 
 /** What is expected at each level. */
-const abilities: Record<Level, string> = {
+const abilities: Record<GrammarLevel, string> = {
   a1: "You understand everyday words and can say who you are, what you like and what you do.",
   a2: "You manage everyday situations and can talk about your past, your plans and your town.",
   b1: "You manage most situations, can tell a story, and can say what you think and why.",
+  b2: "You can argue for your opinion and talk with native speakers with ease.",
+  c1: "You understand difficult texts and can speak and write precisely about almost anything.",
 };
 
+const options = grammarLevels.map((value) => ({ value, label: value.toUpperCase() }));
+
 /** What the exam consists of, and how it works. */
-function FormatCard({ level }: { level: Level }) {
+function FormatCard({ level }: { level: GrammarLevel }) {
   const { minutes, choices, words, spoken, isAdvanced } = formats[level];
   const contents = [
     tr("{0} grammar questions, {0} vocabulary questions and two texts", choices),
@@ -74,7 +78,7 @@ function FormatCard({ level }: { level: Level }) {
 export default function Exams() {
   const { verdicts } = useTheme();
   const { hasKey, level: current } = useApp();
-  const [picked, setPicked] = useState<Level>();
+  const [picked, setPicked] = useState<GrammarLevel>();
   const level = picked ?? current;
   const [past, setPast] = useState(pastExams);
   useFocusEffect(useCallback(() => setPast(pastExams()), []));
@@ -82,10 +86,10 @@ export default function Exams() {
   return (
     <Screen>
       <Stack.Screen options={{ title: tr("Level exam") }} />
-      <Chips options={levelOptions} selected={[level]} onPress={setPicked} />
+      <Chips options={options} selected={[level]} onPress={setPicked} />
       <Words variant="large">{tr(abilities[level])}</Words>
       <FormatCard level={level} />
-      {levels.map((l) => {
+      {grammarLevels.map((l) => {
         const done = passed.includes(l);
         return (
           <Row key={l} gap={8}>

@@ -1,5 +1,5 @@
 import { formats } from "../core/exam";
-import type { Level } from "../core/level";
+import type { GrammarLevel } from "../core/level";
 import { gapRules } from "./check-questions";
 import { names } from "./names";
 
@@ -9,8 +9,15 @@ const perText = 5;
 /** The checker drops some. */
 const spare = 3;
 
-type Task = { reading: string; listening: string; writing: string[]; speaking: string };
-const tasks: Record<Level, Task> = {
+type Task = {
+  reading: string;
+  listening: string;
+  writing: string[];
+  speaking: string;
+  /** Asks for arguments, not for the learner's own life. */
+  isDemanding?: boolean;
+};
+const tasks: Record<GrammarLevel, Task> = {
   a1: {
     reading: "70-100 words. The first is three short notices or messages, the second a simple personal text",
     listening: "50-70",
@@ -29,14 +36,28 @@ const tasks: Record<Level, Task> = {
     writing: ["an email or a story, with three points it has to cover"],
     speaking: "3-5 sentences",
   },
+  b2: {
+    reading: "280-350 words. The first is an article that explains something, the second a text that argues for an opinion",
+    listening: "200-260",
+    writing: ["an essay, an article or a formal letter that takes a position, with three points it has to cover"],
+    speaking: "4-6 sentences",
+    isDemanding: true,
+  },
+  c1: {
+    reading: "400-500 words. The first is a demanding article or report, the second an essay or a piece of literature",
+    listening: "280-340",
+    writing: ["an essay or a report that weighs up different views and comes to a conclusion, with three points it has to cover"],
+    speaking: "6-8 sentences",
+    isDemanding: true,
+  },
 };
 
 /** The language of "instructions". */
-const instructed = (level: Level) => (formats[level].isAdvanced ? names().target : names().known);
+const instructed = (level: GrammarLevel) => (formats[level].isAdvanced ? names().target : names().known);
 
 /** Deliberately generous: this is a progress check, and a learner who is
  * understood has succeeded at their level. */
-const tolerance: Record<Level, string> = {
+const tolerance: Record<GrammarLevel, string> = {
   a1: `A1 MARKING — be generous. The question is whether a patient listener would
 understand, not whether the sentence is polished.
 - Full marks (100) for an answer that communicates the idea, even with missing
@@ -67,10 +88,28 @@ understand, not whether the sentence is polished.
   point at all.
 - 0-30 for off-topic, empty, or unintelligible answers.
 - Ignore capitalisation and end punctuation entirely.`,
+  b2: `B2 MARKING — as strict as the official exams.
+- Full marks (100) for a clear, well-organised answer that argues its point in varied
+  language; a rare slip is fine.
+- 70-90 for a good answer with a few errors, or with simple language where the
+  level expects variety.
+- 40-60 when errors are frequent, the argument is thin, or a point the task asks
+  for is missing.
+- 0-30 for off-topic, empty, or unintelligible answers.
+- Ignore capitalisation and end punctuation entirely.`,
+  c1: `C1 MARKING — as strict as the official exams.
+- Full marks (100) for a precise, well-structured answer in idiomatic language and the
+  right register, almost without errors.
+- 70-90 for a convincing answer with occasional errors, or with imprecise words
+  or register.
+- 40-60 when the language stays simple, the structure is loose, or a point the
+  task asks for is missing.
+- 0-30 for off-topic, empty, or unintelligible answers.
+- Ignore capitalisation and end punctuation entirely.`,
 };
 
 /** The short test at the end of a week. */
-export function weeklyPrompt(level: Level, canSpeak: boolean): string {
+export function weeklyPrompt(level: GrammarLevel, canSpeak: boolean): string {
   const { target, known, teaching } = names();
   const lv = level.toUpperCase();
   const parts = [
@@ -98,11 +137,11 @@ You get the student's record. Let what they got wrong lately come up again in th
 Never go above ${lv}. Return JSON only, matching the schema exactly.`;
 }
 
-export function examPrompt(level: Level, canSpeak: boolean): string {
+export function examPrompt(level: GrammarLevel, canSpeak: boolean): string {
   const { target, known, teaching } = names();
   const lv = level.toUpperCase();
   const { choices, words, spoken } = formats[level];
-  const { reading, listening, writing, speaking } = tasks[level];
+  const { reading, listening, writing, speaking, isDemanding } = tasks[level];
   const parts = [
     `"grammar"    — ${choices + spare} multiple-choice questions`,
     `"vocabulary" — ${choices + spare} multiple-choice questions`,
@@ -142,19 +181,22 @@ PART DETAILS:
   or the odd one out. Four options each, exactly one correct.
 - reading (both parts): "passage_title" is a short ${target} title, "passage" is
   a ${target} text at ${lv} level, of ${reading}. The questions test
-  comprehension of that text, not general knowledge. Four options each.
+  comprehension of that text, not general knowledge.${isDemanding ? " Some ask what is\n  implied, or what the writer thinks." : ""} Four options each.
 - listening (both parts): "passage" is a natural spoken script of
   ${listening} words that will be READ ALOUD to the student by
   text-to-speech — the student never sees it. Write it to be understood by ear:
-  short sentences, no spelling-dependent jokes, no unusual names.
+  ${isDemanding ? "the way people really talk" : "short sentences"}, no spelling-dependent jokes, no unusual names.
   "passage_title" is a short ${target} title. The questions test what was said.
   Four options each.
 - writing: ${writing.map((task, i) => `task ${i + 1} is ${task}, in at least ${words[i]} words`).join("; ")}.
-  Say in the prompt how many words to write. Give a concrete, personal subject a
-  learner can actually answer, not an abstract essay topic.${
+  Say in the prompt how many words to write. ${
+    isDemanding
+      ? "Give a concrete subject from work, study or society\n  that needs no special knowledge."
+      : "Give a concrete, personal subject a\n  learner can actually answer, not an abstract essay topic."
+  }${
     canSpeak
       ? `
-- speaking: concrete, personal questions, each answered in ${speaking}.
+- speaking: ${isDemanding ? "questions that ask for an opinion with reasons" : "concrete, personal questions"}, each answered in ${speaking}.
   They get a little harder.`
       : ""
   }
@@ -173,7 +215,7 @@ OTHER RULES:
 Return JSON only, matching the schema exactly.`;
 }
 
-export function markingPrompt(level: Level): string {
+export function markingPrompt(level: GrammarLevel): string {
   const { target, known, teaching } = names();
   const lv = level.toUpperCase();
   return `You are marking a CEFR ${lv} ${target} exam written by a ${known} speaker. You

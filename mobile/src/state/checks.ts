@@ -13,7 +13,7 @@ const saved = (): Check[] =>
 
 /** Every time the learner was tested, exams too, oldest first. */
 export const allChecks = (): Check[] =>
-  [...saved(), ...pastExams().map((e) => examCheck(e, e.at))].sort((a, b) => a.at - b.at);
+  [...saved(), ...pastExams().flatMap((e) => examCheck(e, e.at) ?? [])].sort((a, b) => a.at - b.at);
 
 const week = 7 * 24 * 60 * 60_000;
 

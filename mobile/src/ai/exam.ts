@@ -8,7 +8,7 @@ import {
   type Mark,
   type Section,
 } from "../core/exam";
-import type { Level } from "../core/level";
+import type { GrammarLevel } from "../core/level";
 import { tr } from "../languages/tr";
 import { checkQuestions } from "./check-questions";
 import { AiError, chat, integer, list, object, oneOf, text } from "./chat";
@@ -25,7 +25,7 @@ type Options = {
 };
 
 export async function writeExam(
-  level: Level,
+  level: GrammarLevel,
   { canSpeak, weeklyRecord }: Options,
   signal?: AbortSignal,
 ): Promise<Exam> {

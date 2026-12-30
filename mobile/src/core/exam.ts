@@ -1,4 +1,4 @@
-import { levels, type Level } from "./level";
+import { grammarLevels, type GrammarLevel } from "./level";
 
 /** In the order they are sat. */
 export const sections = [
@@ -33,10 +33,12 @@ type Format = {
   isAdvanced: boolean;
 };
 
-export const formats: Record<Level, Format> = {
+export const formats: Record<GrammarLevel, Format> = {
   a1: { minutes: [15, 10, 10, 5], choices: 10, words: [20, 30], shortText: 20, spoken: 3, rate: 0.75, isAdvanced: false },
   a2: { minutes: [20, 15, 15, 5], choices: 12, words: [25, 35], shortText: 25, spoken: 3, rate: 0.8, isAdvanced: false },
   b1: { minutes: [30, 15, 25, 10], choices: 15, words: [100], shortText: 50, spoken: 4, rate: 0.9, isAdvanced: true },
+  b2: { minutes: [40, 20, 40, 10], choices: 15, words: [140], shortText: 70, spoken: 4, rate: 1, isAdvanced: true },
+  c1: { minutes: [45, 20, 45, 10], choices: 15, words: [220], shortText: 90, spoken: 4, rate: 1.05, isAdvanced: true },
 };
 
 /** Sections that share a clock. */
@@ -66,7 +68,7 @@ export type ExamPart = {
 };
 
 export type Exam = {
-  level: Level;
+  level: GrammarLevel;
   parts: ExamPart[];
   /** The short one that ends the week. It does not complete a level. */
   isWeekly?: boolean;
@@ -129,8 +131,8 @@ export function examResult({ exam, marks }: ExamAttempt) {
 
 const mean = (numbers: number[]) => numbers.reduce((sum, n) => sum + n, 0) / numbers.length;
 
-export const passedLevels = (attempts: ExamAttempt[]): Level[] =>
-  levels.filter((level) =>
+export const passedLevels = (attempts: ExamAttempt[]): GrammarLevel[] =>
+  grammarLevels.filter((level) =>
     attempts.some((a) => !a.exam.isWeekly && a.exam.level === level && examResult(a).passed),
   );
 

@@ -39,12 +39,12 @@ Flashcards and grammar also work offline.
 
 | You speak | You learn | Status |
 |---|---|---|
-| Hungarian | English (A1–B1, words and grammar to C1) | Ready |
-| English | Danish (A1–B1, words and grammar to C1) | Ready, not yet reviewed by a native speaker |
-| English | Spanish (A1–B1) | Ready, not yet reviewed by a native speaker |
-| English | Italian (A1–B1) | Ready, not yet reviewed by a native speaker |
-| English | German (A1–B1) | Ready, not yet reviewed by a native speaker |
-| English | French (A1–B1) | Ready, not yet reviewed by a native speaker |
+| Hungarian | English (A1–B1; words, grammar and exams to C1) | Ready |
+| English | Danish (A1–B1; words, grammar and exams to C1) | Ready, not yet reviewed by a native speaker |
+| English | Spanish (A1–B1, exams to C1) | Ready, not yet reviewed by a native speaker |
+| English | Italian (A1–B1, exams to C1) | Ready, not yet reviewed by a native speaker |
+| English | German (A1–B1, exams to C1) | Ready, not yet reviewed by a native speaker |
+| English | French (A1–B1, exams to C1) | Ready, not yet reviewed by a native speaker |
 
 **Want another language? Add it.** It is content, not code:
 

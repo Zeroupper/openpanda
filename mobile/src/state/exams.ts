@@ -1,5 +1,5 @@
 import type { ExamAttempt } from "../core/exam";
-import type { Level } from "../core/level";
+import type { GrammarLevel } from "../core/level";
 import { parseTime, savedExams } from "../data/settings";
 import { useApp } from "./app";
 
@@ -11,12 +11,12 @@ export const pastExams = (): PastExam[] =>
     .map((paper) => JSON.parse(paper) as ExamAttempt)
     .map((a) => ({
       ...a,
-      exam: { ...a.exam, level: a.exam.level.toLowerCase() as Level },
+      exam: { ...a.exam, level: a.exam.level.toLowerCase() as GrammarLevel },
       at: parseTime(a.taken_at) ?? 0,
     }))
     .sort((a, b) => b.at - a.at);
 
-export type ExamChoice = { level: Level; isWeekly?: boolean };
+export type ExamChoice = { level: GrammarLevel; isWeekly?: boolean };
 
 let started: ExamChoice | undefined;
 

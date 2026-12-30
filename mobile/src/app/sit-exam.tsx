@@ -7,6 +7,7 @@ import { ExamPaper } from "../components/exam-paper";
 import { ExamResult } from "../components/exam-result";
 import { useRequest } from "../components/use-request";
 import { isRight, type Exam, type ExamAttempt } from "../core/exam";
+import { levels } from "../core/level";
 import { saveExam } from "../data/settings";
 import { canListen, mayListen } from "../device/microphone";
 import { stopSpeaking } from "../device/speech";
@@ -138,12 +139,14 @@ export default function SitExam() {
   );
 }
 
+/** Mistakes come up again in lessons, so not those from above their levels. */
 function logMarks({ exam, answers, marks }: ExamAttempt) {
+  const isPractised = levels.some((l) => l === exam.level);
   const markOf = new Map(marks.map((m) => [m.id, m]));
   for (const { section, questions } of exam.parts) {
     for (const { id, prompt } of questions) {
       const mark = markOf.get(id);
-      if (!mark) continue;
+      if (!mark || (!isPractised && !isRight(mark))) continue;
       logAnswer({
         skill: "exam",
         topic: `exam:${section}`,

@@ -35,6 +35,25 @@ set of connectors (although, however, in addition).
 B1 VOCABULARY IN SCOPE: any word that is genuinely B1 level or below,
 including common phrasal verbs and collocations. Do not work from a topic
 list; the only test is whether a B1 learner would know the word.`,
+    b2: `B2 GRAMMAR IN SCOPE: everything from B1, plus narrative tenses and the past
+perfect continuous, the future continuous and perfect, third and mixed
+conditionals, wish and if only, modal perfects (must have, should have), the
+passive in all tenses, have something done, reporting verbs and their
+patterns, indirect questions, defining and non-defining relative clauses,
+gerund or infinitive with a change of meaning, would rather and had better,
+articles, connectors of contrast and purpose, dependent prepositions, phrasal
+verbs.
+B2 VOCABULARY IN SCOPE: any word that is genuinely B2 level or below,
+including collocations and idioms. Do not work from a topic list; the only
+test is whether a B2 learner would know the word.`,
+    c1: `C1 GRAMMAR IN SCOPE: everything from B2, plus inversion for emphasis,
+conditionals without if, cleft sentences, participle clauses, passive
+reporting (is said to), the subjunctive, the unreal past, the future in the
+past, ellipsis and substitution, nuances of modal verbs, whoever, whatever and
+no matter how, nominalisation, collocation, idioms and register.
+C1 VOCABULARY IN SCOPE: any word that is genuinely C1 level or below,
+including collocations and idioms. Do not work from a topic list; the only
+test is whether a C1 learner would know the word.`,
   },
   rubric: {
     a1: `A1 expectations: simple present tense, "to be", basic SVO word order, articles (a/an/the), common everyday vocabulary, singular/plural. Focus feedback on these basics. Be lenient and encouraging: short, simple, correct sentences should score high (80-100). Do not expect connectors or complex clauses.`,

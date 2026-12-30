@@ -1,7 +1,8 @@
 import { chat } from "../src/ai/chat";
 import { markExam, writeExam } from "../src/ai/exam";
-import { formats, papers, papersOf, type Exam } from "../src/core/exam";
-import { levels } from "../src/core/level";
+import { examCheck } from "../src/core/check";
+import { formats, papers, papersOf, passedLevels, type Exam } from "../src/core/exam";
+import { grammarLevels } from "../src/core/level";
 
 jest.mock("../src/ai/chat", () => ({
   ...jest.requireActual("../src/ai/chat"),
@@ -75,7 +76,7 @@ test("saying nothing scores nothing, whatever the AI gives", async () => {
   expect((await markExam(exam, {})).marks[0].score).toBe(0);
 });
 
-test.each(levels)("an exam at %s has its papers, clocks and lengths", async (level) => {
+test.each(grammarLevels)("an exam at %s has its papers, clocks and lengths", async (level) => {
   const { words, minutes } = formats[level];
   const write = (section: string, count: number) => ({
     ...empty,
@@ -109,4 +110,18 @@ test.each(levels)("an exam at %s has its papers, clocks and lengths", async (lev
   answer(parts.slice(0, -1));
   await expect(writeExam(level, { canSpeak: true })).rejects.toThrow();
   await expect(writeExam(level, { canSpeak: false })).resolves.toBeTruthy();
+});
+
+test("an exam above the practised levels completes its own level, and no skill is measured by it", () => {
+  const part = { ...empty, section: "speaking" as const, questions: [{ ...own, id: "1" }] };
+  const sat = (level: Exam["level"]) => ({
+    taken_at: "",
+    exam: { level, parts: [part] },
+    answers: {},
+    marks: [{ id: "1", score: 90, explanation: "", expected: "" }],
+    feedback: "",
+  });
+  expect(passedLevels([sat("c1"), sat("b1")])).toEqual(["b1", "c1"]);
+  expect(examCheck(sat("b1"), 1)).toEqual({ at: 1, level: "b1", scores: { speaking: 90 } });
+  expect(examCheck(sat("c1"), 1)).toBeUndefined();
 });

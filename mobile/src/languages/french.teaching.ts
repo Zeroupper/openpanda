@@ -45,6 +45,27 @@ B1 VOCABULARY IN SCOPE: any word that is genuinely B1 level or below,
 including common verb phrases and collocations. Do not work from a topic
 list; the only test is whether a B1 learner would know the word.
 NOT IN SCOPE AT B1: the passé simple, the imperfect subjunctive.`,
+    b2: `B2 GRAMMAR IN SCOPE: everything from B1, plus the present and past subjunctive
+and when it is needed, si-clauses of all types, the past conditional, the
+pluperfect, the future perfect, the sequence of tenses and reported speech,
+the passive and its alternatives, agreement of the past participle, double
+pronouns, y and en, relative clauses with dont, lequel and ce qui/ce que, the
+gerund and the present participle, faire and laisser + infinitive, cause,
+consequence, concession and purpose (bien que, afin que, si bien que), verbs
+with fixed prepositions, nominalisation.
+B2 VOCABULARY IN SCOPE: any word that is genuinely B2 level or below,
+including collocations and idioms. Do not work from a topic list; the only
+test is whether a B2 learner would know the word.`,
+    c1: `C1 GRAMMAR IN SCOPE: everything from B2, plus the passé simple in reading,
+participle and absolute clauses, inversion after ainsi, sans doute and à
+peine, the subjunctive in relative clauses and after quel que and quoi que,
+conditions without si (à moins que, pourvu que, inversion), hearsay with the
+conditional, the ne explétif, cleft sentences and emphasis, reduced and
+combined negation, advanced connectors (néanmoins, quand bien même, d'autant
+plus que), collocation, idioms and register.
+C1 VOCABULARY IN SCOPE: any word that is genuinely C1 level or below,
+including collocations and idioms. Do not work from a topic list; the only
+test is whether a C1 learner would know the word.`,
   },
   rubric: {
     a1: `A1 expectations: the present tense, être and avoir, articles, gender and number agreement, ne … pas, common everyday vocabulary. Focus feedback on these basics. Be lenient and encouraging: short, simple, correct sentences should score high (80-100). Do not expect connectors or subordinate clauses.`,

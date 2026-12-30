@@ -632,6 +632,27 @@ describe.each(courses.map((c) => c.id))("%s", (id) => {
     expect(screen.getByText(tr("Something went wrong, try again."))).toBeTruthy();
   });
 
+  test("mistakes in an exam above the lessons are not practised, right answers count", async () => {
+    const question = { options: ["yes", "no"], correct_index: 0 };
+    const part = { section: "grammar" as const, instructions: "", passage: "", passage_title: "" };
+    const questions = ["1", "2"].map((id) => ({ ...question, id, prompt: `Advanced ${id}` }));
+    jest.mocked(writeExam).mockResolvedValueOnce({ level: "c1", parts: [{ ...part, questions }] });
+    const mark = { expected: "yes", explanation: "" };
+    const marks = [{ ...mark, id: "1", score: 100 }, { ...mark, id: "2", score: 0 }];
+    jest.mocked(markExam).mockResolvedValueOnce({ marks, feedback: "" });
+    const press = (label: string, at = -1) =>
+      act(async () => fireEvent.press(screen.getAllByText(label).at(at)!));
+    await open("/exam");
+    await press("C1");
+    await press(tr("Start exam"));
+    await press(trTarget("Start"));
+    await press("yes", 0);
+    await press("no");
+    await press(trTarget("Submit"));
+    const logged = allAnswers().filter((a) => a.question.startsWith("Advanced"));
+    expect(logged.map((a) => a.question)).toEqual(["Advanced 1"]);
+  });
+
   test("each part of an exam has its own time, and closes when it is over", async () => {
     const part = { instructions: "", passage: "", passage_title: "" };
     const exam: Exam = {

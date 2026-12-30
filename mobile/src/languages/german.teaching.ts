@@ -46,6 +46,28 @@ including common verb phrases and collocations. Do not work from a topic
 list; the only test is whether a B1 learner would know the word.
 NOT IN SCOPE AT B1: the Konjunktiv I other than er sei and er habe, long
 participle phrases before a noun.`,
+    b2: `B2 GRAMMAR IN SCOPE: everything from B1, plus Konjunktiv II in the present and
+past, the passive in all tenses and with modal verbs, passive alternatives
+(sich lassen, sein + zu), relative clauses with prepositions, was and wo,
+participles as adjectives, two-part connectors (je ... desto, weder ... noch),
+subordinate clauses of concession, purpose, result and manner (obwohl, damit,
+sodass, indem), infinitive clauses with um, ohne and anstatt, the genitive and
+its prepositions, verbs, nouns and adjectives with fixed prepositions, da- and
+wo- words, fixed noun-verb phrases, the past perfect, word order in the middle
+field, n-declension.
+B2 VOCABULARY IN SCOPE: any word that is genuinely B2 level or below,
+including collocations and idioms. Do not work from a topic list; the only
+test is whether a B2 learner would know the word.`,
+    c1: `C1 GRAMMAR IN SCOPE: everything from B2, plus Konjunktiv I in reported speech,
+subjective meanings of modal verbs (er soll reich sein, sie muss es gewusst
+haben), extended participle attributes, nominal and verbal style, conditions
+without wenn, unreal comparisons (als ob), modal particles, advanced
+connectors and prepositions (sofern, wohingegen, angesichts, zufolge),
+separable and inseparable prefixes with a change of meaning, impersonal
+passives, fixed noun-verb phrases, idioms and register.
+C1 VOCABULARY IN SCOPE: any word that is genuinely C1 level or below,
+including collocations and idioms. Do not work from a topic list; the only
+test is whether a C1 learner would know the word.`,
   },
   rubric: {
     a1: `A1 expectations: the present tense, sein and haben, articles and gender, the accusative of der and ein, the verb in second place, common everyday vocabulary. Focus feedback on these basics. Be lenient and encouraging: short, simple, correct sentences should score high (80-100). Do not expect connectors or subordinate clauses.`,

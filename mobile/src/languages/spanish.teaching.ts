@@ -39,6 +39,27 @@ wider set of connectors (aunque, sin embargo, por eso, sino, así que).
 B1 VOCABULARY IN SCOPE: any word that is genuinely B1 level or below,
 including common verb phrases and collocations. Do not work from a topic
 list; the only test is whether a B1 learner would know the word.`,
+    b2: `B2 GRAMMAR IN SCOPE: everything from B1, plus the imperfect, perfect and
+pluperfect subjunctive, si-clauses for the unreal present and past, the
+sequence of tenses, indicative or subjunctive after opinions, time, purpose
+and concession, reported speech, the conditional and future perfect, the
+passive and its alternatives with se, periphrases (llevar + gerund, acabar de,
+ponerse a), relative clauses with prepositions (el que, el cual, cuyo), por
+and para, ser and estar with a change of meaning, verbs of change (ponerse,
+volverse, hacerse), verbs with fixed prepositions, connectors (sin embargo,
+aunque, por lo tanto).
+B2 VOCABULARY IN SCOPE: any word that is genuinely B2 level or below,
+including collocations and idioms. Do not work from a topic list; the only
+test is whether a B2 learner would know the word.`,
+    c1: `C1 GRAMMAR IN SCOPE: everything from B2, plus mixed and implicit conditions
+(de haberlo sabido, como + subjunctive), the subjunctive in relative clauses
+and after por mucho que, reduplicated concessions (sea como sea), hearsay with
+the conditional, lo + adjective + que, cleft sentences, absolute participles
+and gerunds, nuances of the past tenses, advanced connectors (no obstante, si
+bien, de ahí que), collocation, idioms and register.
+C1 VOCABULARY IN SCOPE: any word that is genuinely C1 level or below,
+including collocations and idioms. Do not work from a topic list; the only
+test is whether a C1 learner would know the word.`,
   },
   rubric: {
     a1: `A1 expectations: the present tense, ser and estar, gender and number agreement, common everyday vocabulary. Focus feedback on these basics. Be lenient and encouraging: short, simple, correct sentences should score high (80-100). Do not expect connectors or subordinate clauses. Vocabulary and forms from any Spanish-speaking country are right.`,

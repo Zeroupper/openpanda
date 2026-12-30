@@ -44,6 +44,26 @@ B1 VOCABULARY IN SCOPE: any word that is genuinely B1 level or below,
 including common verb phrases and collocations. Do not work from a topic
 list; the only test is whether a B1 learner would know the word.
 NOT IN SCOPE AT B1: the passato remoto.`,
+    b2: `B2 GRAMMAR IN SCOPE: everything from B1, plus all tenses of the congiuntivo
+and when it is needed, the periodo ipotetico of all three types, the sequence
+of tenses, reported speech, the past conditional as future in the past, the
+passive with essere, venire and andare, si impersonale and si passivante,
+combined pronouns, ci and ne, relative clauses with cui and il quale, gerund
+and infinitive clauses, fare and lasciare + infinitive, verbs with fixed
+prepositions, connectors (benché, affinché, tuttavia, purché).
+B2 VOCABULARY IN SCOPE: any word that is genuinely B2 level or below,
+including collocations and idioms. Do not work from a topic list; the only
+test is whether a B2 learner would know the word.`,
+    c1: `C1 GRAMMAR IN SCOPE: everything from B2, plus mixed and implicit conditionals,
+the congiuntivo in main clauses and in relative clauses, the passato remoto
+and trapassato remoto in writing, absolute participles, gerund and infinitive
+perfects, hearsay with the conditional, cleft sentences and dislocation (il
+libro l'ho letto), pronominal verbs (cavarsela, farcela, andarsene), nominal
+style, advanced connectors (qualora, sebbene, laddove), collocation, idioms
+and register.
+C1 VOCABULARY IN SCOPE: any word that is genuinely C1 level or below,
+including collocations and idioms. Do not work from a topic list; the only
+test is whether a C1 learner would know the word.`,
   },
   rubric: {
     a1: `A1 expectations: the present tense, essere and avere, articles, gender and number agreement, common everyday vocabulary. Focus feedback on these basics. Be lenient and encouraging: short, simple, correct sentences should score high (80-100). Do not expect connectors or subordinate clauses.`,

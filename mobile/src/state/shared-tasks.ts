@@ -1,5 +1,5 @@
 import { useLastAnswer } from "../ai/chat";
-import type { Level } from "../core/level";
+import type { GrammarLevel } from "../core/level";
 import { shareTask, sharedTasks, takeTask, type Slot } from "../data/friends-server";
 import { aiModel, isSharing, markSeen, seenTasks } from "../data/settings";
 import { useApp } from "./app";
@@ -9,7 +9,7 @@ import { useApp } from "./app";
  * and a level: nothing of the learner may be in it. */
 export async function sharedOr<T extends object>(
   topic: string,
-  level: Level,
+  level: GrammarLevel,
   write: (signal: AbortSignal) => Promise<T>,
   signal: AbortSignal,
 ): Promise<T> {

@@ -1037,6 +1037,16 @@ mod tests {
         assert_eq!(s.share(&exam(&all[..7], |i| i)), Err(No::BadRequest));
         assert_eq!(s.share(&exam(&[&all[..3], &all[4..]].concat(), |i| i)), Err(No::BadRequest));
         assert_eq!(s.share(&exam(&all, |_| 1)), Err(No::BadRequest));
+
+        let at_c1 = |mut new: NewTask| {
+            new.level = "c1".into();
+            if let Task::Exam { level, .. } = &mut new.task {
+                *level = "c1".into();
+            }
+            new
+        };
+        assert!(s.share(&at_c1(exam(&all, |i| i))).unwrap().is_some());
+        assert_eq!(s.share(&at_c1(text("Food", FOOD))), Err(No::BadRequest));
     }
 
     #[test]

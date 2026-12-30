@@ -67,14 +67,21 @@ export function skillChecks(rounds: Check[]): Check[] {
   });
 }
 
-/** Every marked exam also says how good each skill is. */
-export const examCheck = (attempt: ExamAttempt, at: number): Check => ({
-  at,
-  level: attempt.exam.level,
-  scores: Object.fromEntries(
-    examResult(attempt).sections.map(({ section, percent }) => [sectionSkills[section], percent]),
-  ),
-});
+/** Every marked exam also says how good each skill is, at a level that is
+ * practised. */
+export function examCheck(attempt: ExamAttempt, at: number): Check | undefined {
+  const level = levels.find((l) => l === attempt.exam.level);
+  const { sections } = examResult(attempt);
+  return (
+    level && {
+      at,
+      level,
+      scores: Object.fromEntries(
+        sections.map(({ section, percent }) => [sectionSkills[section], percent]),
+      ),
+    }
+  );
+}
 
 export type Score = { level: Level; percent: number };
 

@@ -1,7 +1,11 @@
-import type { Level } from "../core/level";
+import type { GrammarLevel, Level } from "../core/level";
 
 /** Per level: what the AI may test, and what it looks at when marking. */
-export type Teaching = Record<"syllabus" | "rubric", Record<Level, string>>;
+export type Teaching = {
+  /** Only exams go beyond B1. */
+  syllabus: Record<GrammarLevel, string>;
+  rubric: Record<Level, string>;
+};
 
 /** What to be relaxed about in a typed or spoken answer. */
 export type AnswerRules = {

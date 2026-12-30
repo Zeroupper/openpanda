@@ -39,6 +39,24 @@ alligevel, desuden).
 B1 VOCABULARY IN SCOPE: any word that is genuinely B1 level or below,
 including common phrasal verbs and collocations. Do not work from a topic
 list; the only test is whether a B1 learner would know the word.`,
+    b2: `B2 GRAMMAR IN SCOPE: everything from B1, plus placing pronouns and ikke (Jeg
+gav ham den ikke), at-clauses and their word order, der/som as subject,
+reciprocal and passive -s verbs, sidder/står/ligger og, modal perfects (skulle
+have gjort), nogen/nogle/noget, pairs like vågne/vække, participles as
+adjectives, få + participle, compound nouns, hen/henne, unreal wishes with
+bare.
+B2 VOCABULARY IN SCOPE: any word that is genuinely B2 level or below,
+including collocations and idioms. Do not work from a topic list; the only
+test is whether a B2 learner would know the word.`,
+    c1: `C1 GRAMMAR IN SCOPE: everything from B2, plus the impersonal passive (Der
+arbejdes), hvilket referring to a clause, modals for hearsay (Han skal være
+rig), conditionals by inversion, infinitive perfects, uanset and hvor ... end,
+formal connectors (såfremt, eftersom, imidlertid), fixed verb-noun phrases,
+extended attributes (den af staten ejede skov), næppe and ikke engang in
+front, the particles mon, skam and ellers, idioms and register.
+C1 VOCABULARY IN SCOPE: any word that is genuinely C1 level or below,
+including collocations and idioms. Do not work from a topic list; the only
+test is whether a C1 learner would know the word.`,
   },
   rubric: {
     a1: `A1 expectations: the present tense, være and have, the verb in second place, en/et, the definite ending, common everyday vocabulary. Focus feedback on these basics. Be lenient and encouraging: short, simple, correct sentences should score high (80-100). Do not expect connectors or subordinate clauses.`,
