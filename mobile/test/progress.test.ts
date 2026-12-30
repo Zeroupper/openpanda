@@ -1,6 +1,6 @@
 import { readFileSync } from "node:fs";
 import type { Answer } from "../src/core/answers";
-import { dayOf } from "../src/core/days";
+import { addDays, dayOf } from "../src/core/days";
 import { buildLesson } from "../src/core/lesson";
 import { newState, type Direction } from "../src/core/srs";
 import { computeStats } from "../src/core/stats";
@@ -10,8 +10,9 @@ import { mistakeWindow } from "../src/core/days";
 import { findWeakSpots } from "../src/core/weak-spots";
 import { answerHistory, recentAnswers, saveAnswer, saveFixed } from "../src/data/answers";
 import { backup, database, deleteAll, migrate, restore } from "../src/data/database";
-import { correctAnswers, reviewState, reviewStates, reviewsSince, saveReview } from "../src/data/reviews";
+import { allLearnedTimes, correctAnswers, reviewState, reviewStates, reviewsSince, saveReview } from "../src/data/reviews";
 import {
+  allExerciseTimes,
   courseSetting,
   exerciseTimes,
   finishedLessons,
@@ -150,10 +151,38 @@ test("a word is as strong as its weaker side", () => {
     state(2, "toKnown", 0),
   ];
   const { levels } = computeStats(
-    { words, states, correct: [], reviewsToday: 0, exerciseTimes: [] },
+    { words, states, correct: [], reviewsToday: 0, exerciseTimes: [], learnedTimes: [] },
     Date.now(),
   );
   expect(levels[0].strength).toEqual({ strong: 1, growing: 1, weak: 1 });
+});
+
+test("the streak goes on in another course, and its words earn hearts", () => {
+  const now = Date.now();
+  const [first, second] = courses.map(database);
+  const doneOn = (db: typeof first, daysAgo: number) =>
+    db.runSync("INSERT INTO settings (key, value) VALUES (?, ?)", [
+      `session_done:${daysAgo}`,
+      new Date(addDays(dayOf(now), -daysAgo)).toISOString(),
+    ]);
+  [4, 2, 0].forEach((d) => doneOn(first, d));
+  [3, 1].forEach((d) => doneOn(second, d));
+  for (let id = 0; id < 50; id++) {
+    const db = id % 2 ? first : second;
+    saveReview(db, { ...newState(id, "toTarget"), lastReviewedAt: now }, 5);
+  }
+  const stats = computeStats(
+    {
+      words: [],
+      states: [],
+      correct: [],
+      reviewsToday: 0,
+      exerciseTimes: allExerciseTimes(),
+      learnedTimes: allLearnedTimes(),
+    },
+    now,
+  );
+  expect(stats).toMatchObject({ streak: 5, hearts: 4, exercisesToday: 1, wordsToNextHeart: 50 });
 });
 
 /** `PROGRESS_BACKUP=file.db npm test` checks a real backup. */
@@ -170,6 +199,7 @@ const real = process.env.PROGRESS_BACKUP;
       correct: correctAnswers(db),
       reviewsToday: reviewsSince(db, dayOf(lastExercise)),
       exerciseTimes: exerciseTimes(db),
+      learnedTimes: correctAnswers(db).map((c) => c.firstAt),
     },
     lastExercise,
   );

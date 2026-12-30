@@ -20,7 +20,7 @@ export type Stats = {
   mastered: number;
   due: number;
   reviewsToday: number;
-  /** Exercises completed. Exactly 1 when the day's first one lands. */
+  /** Exercises completed, in every course. Exactly 1 when the day's first one lands. */
   exercisesToday: number;
   /** Midnight at the start of each day with an exercise. */
   activeDays: number[];
@@ -28,7 +28,7 @@ export type Stats = {
   hearts: number;
   /** 0 when the hearts are full. */
   wordsToNextHeart: number;
-  /** When each word was first right. */
+  /** When each word of this course was first right. */
   learnedAt: number[];
   levels: {
     level: GrammarLevel;
@@ -46,8 +46,10 @@ type History = {
   /** Per word: how often it was right on the first try, and when it first was. */
   correct: { wordId: number; count: number; firstAt: number }[];
   reviewsToday: number;
-  /** Of completed exercises. */
+  /** Of completed exercises, in every course. */
   exerciseTimes: number[];
+  /** When each word of every course was first right. */
+  learnedTimes: number[];
 };
 
 export function computeStats(h: History, now: number): Stats {
@@ -76,11 +78,7 @@ export function computeStats(h: History, now: number): Stats {
   const learned = perLevel.reduce((sum, l) => sum + l.learned, 0);
   const known = new Set(h.words.map((w) => w.id));
   const today = dayOf(now);
-  const { streak, hearts } = streakAndHearts(
-    h.exerciseTimes,
-    h.correct.map((c) => c.firstAt),
-    now,
-  );
+  const { streak, hearts } = streakAndHearts(h.exerciseTimes, h.learnedTimes, now);
   return {
     words: h.words.length,
     learned,
@@ -91,7 +89,8 @@ export function computeStats(h: History, now: number): Stats {
     activeDays: [...new Set(h.exerciseTimes.map(dayOf))],
     streak,
     hearts,
-    wordsToNextHeart: hearts >= maxHearts ? 0 : wordsPerHeart - (learned % wordsPerHeart),
+    wordsToNextHeart:
+      hearts >= maxHearts ? 0 : wordsPerHeart - (h.learnedTimes.length % wordsPerHeart),
     learnedAt: h.correct.filter((c) => known.has(c.wordId)).map((c) => c.firstAt),
     levels: perLevel,
   };

@@ -1,8 +1,7 @@
 import * as Notifications from "expo-notifications";
 import { addDays, dayOf } from "../core/days";
 import { currentCourse } from "../courses";
-import { exerciseTimes } from "../data/settings";
-import { database } from "../data/database";
+import { allExerciseTimes } from "../data/settings";
 import { tr } from "../languages/tr";
 
 const hour = 19;
@@ -42,7 +41,7 @@ export async function scheduleReminders() {
       importance: Notifications.AndroidImportance.DEFAULT,
     });
     await Notifications.cancelAllScheduledNotificationsAsync();
-    const last = exerciseTimes(database(course)).reduce((a, b) => Math.max(a, b), 0);
+    const last = allExerciseTimes().reduce((a, b) => Math.max(a, b), 0);
     await Promise.all(
       reminderTimes(Date.now(), last).map((date) =>
         Notifications.scheduleNotificationAsync({

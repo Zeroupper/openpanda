@@ -25,8 +25,8 @@ import {
 } from "../data/friends-server";
 import { openLive } from "../data/live";
 import { deleteProfile, loadProfile, profileIsHere, saveProfile, type Profile } from "../data/profile";
-import { correctAnswers } from "../data/reviews";
-import { appSetting, exerciseTimes } from "../data/settings";
+import { allLearnedTimes } from "../data/reviews";
+import { allExerciseTimes, appSetting, exerciseTimes } from "../data/settings";
 import { pushPhone } from "../device/push";
 import { tr } from "../languages/tr";
 import { myLook, switchCourse, useApp } from "./app";
@@ -71,14 +71,8 @@ const lastPractisedAt = (db: SQLiteDatabase) =>
 /** All courses together. */
 function score(now = Date.now()): Score {
   const all = courses.map(database);
-  const streakIn = (db: (typeof all)[number]) =>
-    streakAndHearts(
-      exerciseTimes(db),
-      correctAnswers(db).map((c) => c.firstAt),
-      now,
-    ).streak;
   return {
-    streak: Math.max(...all.map(streakIn)),
+    streak: streakAndHearts(allExerciseTimes(), allLearnedTimes(), now).streak,
     points: all.reduce((sum, db) => sum + rightSince(db, weekStart(now)), 0),
     week: dateOf(weekStart(now)),
     day: dateOf(Math.max(...all.map(lastPractisedAt))),

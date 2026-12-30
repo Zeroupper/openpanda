@@ -84,6 +84,10 @@ export const exerciseTimes = (db: SQLiteDatabase): number[] =>
     .map((r) => (r.value === "1" ? null : parseTime(r.value)))
     .filter((t) => t !== null);
 
+/** In every course: the streak is of the whole app. */
+export const allExerciseTimes = (): number[] =>
+  courses.flatMap((c) => exerciseTimes(database(c)));
+
 /** The whole marked paper, so it can be reopened. */
 export const saveExam = (db: SQLiteDatabase, takenAt: string, paper: string) =>
   write(db, examAttempt + takenAt, paper);

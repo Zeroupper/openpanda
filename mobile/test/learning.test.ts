@@ -113,6 +113,7 @@ test("learned after one right answer, mastered after three", () => {
       ],
       reviewsToday: 1,
       exerciseTimes: [],
+      learnedTimes: [],
     },
     now,
   );

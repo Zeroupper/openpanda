@@ -18,6 +18,7 @@ import { bare } from "../src/core/check-answer";
 import { promptFor } from "../src/core/prompt";
 import { placeAt } from "../src/core/place-at";
 import { grammarRoundSize, sentenceTiles, type Task } from "../src/core/task";
+import { database } from "../src/data/database";
 import { reviewStates } from "../src/data/reviews";
 import { courseSetting, saveExam } from "../src/data/settings";
 import { playVerdict } from "../src/device/sounds";
@@ -790,8 +791,10 @@ describe("someone new", () => {
 
   beforeEach(() => {
     switchCourse(english);
-    for (const table of ["settings", "answer_log", "review_log", "review_state"]) {
-      useApp.getState().db.runSync(`DELETE FROM ${table}`);
+    for (const db of courses.map(database)) {
+      for (const table of ["settings", "answer_log", "review_log", "review_state"]) {
+        db.runSync(`DELETE FROM ${table}`);
+      }
     }
     switchCourse(english);
   });

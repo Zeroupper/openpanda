@@ -14,11 +14,11 @@ import { answerHistory, saveAnswer, saveFixed } from "../data/answers";
 import { setMenusInTarget } from "../languages/tr";
 import { deleteApiKey, loadApiKey, saveApiKey } from "../data/api-key";
 import { database, restore } from "../data/database";
-import { correctAnswers, reviewStates, reviewsSince } from "../data/reviews";
+import { allLearnedTimes, correctAnswers, reviewStates, reviewsSince } from "../data/reviews";
 import {
+  allExerciseTimes,
   appSetting,
   courseSetting,
-  exerciseTimes,
   finishedLessons,
   setAppSetting,
   setCourseSetting,
@@ -48,7 +48,7 @@ type App = {
   textScale: number;
   /** Of my panda, once it was changed. */
   look?: Look;
-  /** No course was picked yet, and nothing was learnt in the first one. */
+  /** No course was picked yet, and nothing was learnt yet. */
   isNew: boolean;
   /** Changes when everything on screen has to be built again. */
   opened: number;
@@ -73,7 +73,8 @@ function progress(db: SQLiteDatabase, book: WordBook) {
         states: reviews,
         correct: correctAnswers(db),
         reviewsToday: reviewsSince(db, progressDay),
-        exerciseTimes: exerciseTimes(db),
+        exerciseTimes: allExerciseTimes(),
+        learnedTimes: allLearnedTimes(),
       },
       now,
     ),

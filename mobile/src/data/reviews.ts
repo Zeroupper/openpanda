@@ -1,6 +1,8 @@
 import type { SQLiteDatabase } from "expo-sqlite";
 import type { Card } from "../core/session";
 import { directionCode, directionOf, type ReviewState } from "../core/srs";
+import { courses } from "../courses";
+import { database } from "./database";
 
 type StateRow = {
   word_id: number;
@@ -58,6 +60,10 @@ export const correctAnswers = (db: SQLiteDatabase) =>
     `SELECT word_id wordId, COUNT(*) count, MIN(reviewed_at) firstAt
      FROM review_log WHERE quality >= 4 GROUP BY word_id`,
   );
+
+/** When each word of every course was first right. */
+export const allLearnedTimes = (): number[] =>
+  courses.flatMap((c) => correctAnswers(database(c)).map((w) => w.firstAt));
 
 /** In how many sessions each card was missed. */
 export const missCounts = (db: SQLiteDatabase) =>
