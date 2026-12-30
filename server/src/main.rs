@@ -3,6 +3,7 @@
 
 mod push;
 mod store;
+mod tasks;
 
 use axum::{
     Json, Router,
@@ -25,6 +26,7 @@ use std::{
     time::{Duration, Instant},
 };
 use store::{LanguageRequest, NewChallenge, No, Phone, Progress, Push, Report, Score, Store, View, read_tag};
+use tasks::NewTask;
 use tokio::{
     sync::{Notify, Semaphore},
     time::{interval, timeout},
@@ -52,6 +54,8 @@ struct Server {
     calls: Limit,
     /// Of what makes or opens a profile.
     logins: Limit,
+    /// Shared by an address.
+    tasks: Limit,
 }
 
 type App = State<Arc<Server>>;
@@ -466,6 +470,25 @@ async fn report(State(app): App, headers: HeaderMap, Json(r): Json<Report>) -> R
     Ok(StatusCode::NO_CONTENT)
 }
 
+async fn share(State(app): App, headers: HeaderMap, Json(t): Json<NewTask>) -> Reply<Option<i64>> {
+    if !app.tasks.allows(address(&headers)) {
+        return Err(No::TooMany);
+    }
+    app.store().share(&t).map(Json)
+}
+
+async fn shared(
+    State(app): App,
+    Path((course, level, topic)): Path<(String, String, String)>,
+) -> Reply<Vec<i64>> {
+    app.store().shared(&course, &level, &topic).map(Json)
+}
+
+async fn take(State(app): App, Path(id): Path<i64>) -> Result<Response, No> {
+    let task = app.store().take(id)?;
+    Ok(([(header::CONTENT_TYPE, "application/json")], task).into_response())
+}
+
 /// Mail programs open links by themselves, so only the button on it unsubscribes.
 async fn unsubscribe_page() -> Html<&'static str> {
     Html(include_str!("unsubscribe.html"))
@@ -499,6 +522,7 @@ async fn main() -> Result<(), Box<dyn std::error::Error>> {
         uploads: Semaphore::new(UPLOADS_AT_ONCE),
         calls: Limit::new(number("CALLS_PER_MINUTE", 300)),
         logins: Limit::new(number("LOGINS_PER_HOUR", 30)),
+        tasks: Limit::new(number("TASKS_PER_HOUR", 60)),
     });
 
     let pushing = app.clone();
@@ -516,6 +540,7 @@ async fn main() -> Result<(), Box<dyn std::error::Error>> {
             timed.calls.reset();
             if minute % 60 == 0 {
                 timed.logins.reset();
+                timed.tasks.reset();
                 // What went wrong is in the log, and the next hour tries again.
                 let _ = timed.store().clean();
             }
@@ -541,6 +566,9 @@ async fn main() -> Result<(), Box<dyn std::error::Error>> {
         .route("/progress/{course}", put(save_progress).get(progress))
         .route("/languages", post(request_language))
         .route("/reports", post(report))
+        .route("/tasks", post(share))
+        .route("/tasks/{id}", get(take))
+        .route("/tasks/{course}/{level}/{topic}", get(shared))
         .route("/unsubscribe/{token}", get(unsubscribe_page).post(unsubscribe))
         .route("/add/{tag}", get(invite))
         // OpenRouter only returns to web pages. The code it adds is of no use here:

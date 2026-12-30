@@ -1,5 +1,6 @@
 //! Everything the server knows, in one SQLite file.
 
+use crate::tasks::{NewTask, Task};
 use rusqlite::{Connection, OptionalExtension, Result as Sql, Row, params};
 use serde::{Deserialize, Serialize};
 use sha2::{Digest, Sha256};
@@ -18,6 +19,13 @@ const MOST_REPORTED: usize = 64 * 1024;
 const MOST_FRIENDS: i64 = 100;
 const MOST_OPEN_CHALLENGES: i64 = 5;
 const MOST_QUESTIONS: u32 = 20;
+/// About one subject at one level. More would only be more of the same.
+const MOST_TASKS: usize = 30;
+/// Of all subjects together: anyone can make up a course.
+const MOST_TASKS_EVER: i64 = 20_000;
+/// One report removes a new exercise; one that more people did takes a few.
+const NEW_UNTIL_TAKEN: i64 = 10;
+const REPORTS_TO_REMOVE: i64 = 3;
 /// Of all saved progress together: the disk is shared.
 const MOST_PROGRESS: usize = 10 * 1024 * 1024 * 1024;
 
@@ -162,6 +170,23 @@ const REPORTS: &str = "
   COMMIT;
 ";
 
+/// Exercises to share. How often one was taken and reported, but not by whom.
+const TASKS: &str = "
+  BEGIN;
+  CREATE TABLE tasks (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    course TEXT NOT NULL,
+    level TEXT NOT NULL,
+    topic TEXT NOT NULL,
+    task TEXT NOT NULL,
+    taken INTEGER NOT NULL DEFAULT 0,
+    reports INTEGER NOT NULL DEFAULT 0
+  );
+  CREATE INDEX tasks_slot ON tasks (course, level, topic);
+  PRAGMA user_version = 8;
+  COMMIT;
+";
+
 /// Time for 3, 2, 1.
 const COUNTDOWN: i64 = 4000;
 
@@ -297,6 +322,8 @@ pub struct LanguageRequest {
 pub struct Report {
     pub answer: String,
     pub model: String,
+    /// The shared exercise it is in, if it is in one.
+    pub task: Option<i64>,
 }
 
 pub type Words = HashMap<String, (String, String)>;
@@ -388,7 +415,7 @@ impl Store {
         db.set_prepared_statement_cache_capacity(64);
         db.execute_batch(TABLES)?;
         let version: usize = db.query_row("PRAGMA user_version", [], |r| r.get(0))?;
-        for step in [LIVE_CHALLENGES, LOOKS, RACES, PHONES, BY_RIGHT, LANGUAGES, REPORTS].iter().skip(version) {
+        for step in [LIVE_CHALLENGES, LOOKS, RACES, PHONES, BY_RIGHT, LANGUAGES, REPORTS, TASKS].iter().skip(version) {
             db.execute_batch(step)?;
         }
         // From the time, so that it also goes up over a restart.
@@ -832,7 +859,41 @@ impl Store {
             return Err(No::BadRequest);
         }
         self.run("INSERT INTO reports (answer, model, at) VALUES (?, ?, ?)", params![r.answer, r.model, now()])?;
+        if let Some(id) = r.task {
+            self.run("UPDATE tasks SET reports = reports + 1 WHERE id = ?", [id])?;
+            let sql = "DELETE FROM tasks WHERE id = ? AND reports > 0 AND (taken < ? OR reports >= ?)";
+            self.run(sql, [id, NEW_UNTIL_TAKEN, REPORTS_TO_REMOVE])?;
+        }
         Ok(())
+    }
+
+    /// Its id, or of the one there already is like it. Nothing when there are enough.
+    pub fn share(&self, new: &NewTask) -> Answer<Option<i64>> {
+        let json = new.checked().filter(|_| valid_course(&new.course)).ok_or(No::BadRequest)?;
+        let slot = [&new.course, &new.level, &new.topic];
+        let sql = "SELECT id, task FROM tasks WHERE course = ? AND level = ? AND topic = ?";
+        let others: Vec<(i64, String)> = self.all(sql, slot, |r| Ok((r.get(0)?, r.get(1)?)))?;
+        let is_like = |other: &str| serde_json::from_str::<Task>(other).is_ok_and(|t| t.is_like(&new.task));
+        if let Some((id, _)) = others.iter().find(|(_, other)| is_like(other)) {
+            return Ok(Some(*id));
+        }
+        let all = self.one::<i64>("SELECT COUNT(*) FROM tasks", [])?.unwrap_or(0);
+        if others.len() >= MOST_TASKS || all >= MOST_TASKS_EVER {
+            return Ok(None);
+        }
+        let sql = "INSERT INTO tasks (course, level, topic, task) VALUES (?, ?, ?, ?)";
+        self.run(sql, params![new.course, new.level, new.topic, json])?;
+        Ok(Some(self.db.last_insert_rowid()))
+    }
+
+    /// The app picks one its learner has not done: only the phone knows which.
+    pub fn shared(&self, course: &str, level: &str, topic: &str) -> Answer<Vec<i64>> {
+        let sql = "SELECT id FROM tasks WHERE course = ? AND level = ? AND topic = ?";
+        Ok(self.all(sql, [course, level, topic], |r| r.get(0))?)
+    }
+
+    pub fn take(&self, id: i64) -> Answer<String> {
+        self.one("UPDATE tasks SET taken = taken + 1 WHERE id = ? RETURNING task", [id])?.ok_or(No::BadRequest)
     }
 
     /// Forgets the address, with all it asked for.
@@ -903,7 +964,7 @@ mod tests {
     #[test]
     fn a_reported_answer_is_kept_for_a_while() {
         let store = Store::open(":memory:").unwrap();
-        let report = |answer: &str| store.report(&Report { answer: answer.into(), model: "some/model".into() });
+        let report = |answer: &str| store.report(&Report { answer: answer.into(), model: "some/model".into(), task: None });
         assert_eq!(report(""), Err(No::BadRequest));
         assert_eq!(report(&"a".repeat(MOST_REPORTED + 1)), Err(No::BadRequest));
         report("old").unwrap();
@@ -912,6 +973,98 @@ mod tests {
         store.clean().unwrap();
         let left: String = store.db.query_row("SELECT answer FROM reports", [], |r| r.get(0)).unwrap();
         assert_eq!(left, "new");
+    }
+
+    fn text(topic: &str, text: &str) -> NewTask {
+        let task = serde_json::json!({
+            "course": "english", "level": "a2", "topic": topic,
+            "task": {
+                "title": "A day", "text": text, "glossary": [], "secret": "not kept",
+                "questions": [{ "question": "Who?", "options": ["a", "b", "c", "d"], "correct_index": 1, "why": ["", "", "", ""] }],
+            },
+        });
+        serde_json::from_value(task).unwrap()
+    }
+
+    const FOOD: &str = "Tom buys bread and cheese at the market every Saturday morning with his sister.";
+
+    #[test]
+    fn a_shared_task_is_kept_once() {
+        let s = Store::open(":memory:").unwrap();
+        let id = s.share(&text("Food", FOOD)).unwrap().unwrap();
+        // The same with a few other words is not a new one.
+        let like = FOOD.replace("Tom", "Anna").replace("sister", "mother").to_uppercase();
+        assert_eq!(s.share(&text("Food", &like)), Ok(Some(id)));
+        assert!(s.share(&text("Food", "We cook fish by the sea when the weather is warm and dry.")).unwrap().is_some());
+        assert!(s.share(&text("Travel", FOOD)).unwrap().is_some());
+        assert_eq!(s.shared("english", "a2", "Food").unwrap().len(), 2);
+        assert!(s.shared("danish", "a2", "Food").unwrap().is_empty());
+        assert!(s.take(id).unwrap().contains("bread") && !s.take(id).unwrap().contains("secret"));
+    }
+
+    #[test]
+    fn only_whole_tasks_without_links_are_shared() {
+        let s = Store::open(":memory:").unwrap();
+        for bad in ["", "Too short.", &format!("{FOOD} www.example.com"), &format!("{FOOD} anna@example.com")] {
+            assert_eq!(s.share(&text("Food", bad)), Err(No::BadRequest), "{bad}");
+        }
+        assert_eq!(s.share(&text("exam", FOOD)), Err(No::BadRequest));
+        assert_eq!(s.share(&text("my own/topic", FOOD)), Err(No::BadRequest));
+    }
+
+    #[test]
+    fn an_exam_is_shared_whole() {
+        let s = Store::open(":memory:").unwrap();
+        let part = |i: usize, section: &str| {
+            let is_open = section == "writing" || section == "speaking";
+            let has_text = section == "reading" || section == "listening";
+            let options = if is_open { vec![] } else { vec!["a", "b", "c", "d"] };
+            serde_json::json!({
+                "section": section, "instructions": "Do it.", "passage_title": "",
+                "passage": if has_text { FOOD } else { "" },
+                "questions": [{ "id": i.to_string(), "prompt": "What?", "options": options, "correct_index": if is_open { -1 } else { 2 } }],
+            })
+        };
+        let all = ["grammar", "vocabulary", "reading", "reading", "listening", "listening", "writing", "speaking"];
+        let exam = |sections: &[&str], id: fn(usize) -> usize| -> NewTask {
+            let parts: Vec<_> = sections.iter().enumerate().map(|(i, s)| part(id(i), s)).collect();
+            let task = serde_json::json!({ "level": "a1", "parts": parts });
+            let new = serde_json::json!({ "course": "danish", "level": "a1", "topic": "exam", "task": task });
+            serde_json::from_value(new).unwrap()
+        };
+        let id = s.share(&exam(&all, |i| i)).unwrap().unwrap();
+        assert_eq!(s.shared("danish", "a1", "exam").unwrap(), [id]);
+        assert_eq!(s.share(&exam(&all[..7], |i| i)), Err(No::BadRequest));
+        assert_eq!(s.share(&exam(&[&all[..3], &all[4..]].concat(), |i| i)), Err(No::BadRequest));
+        assert_eq!(s.share(&exam(&all, |_| 1)), Err(No::BadRequest));
+    }
+
+    #[test]
+    fn there_are_only_so_many_about_a_topic() {
+        let s = Store::open(":memory:").unwrap();
+        for i in 0..MOST_TASKS {
+            let own: Vec<String> = (0..12).map(|w| format!("word{i}x{w}")).collect();
+            assert!(s.share(&text("Food", &own.join(" "))).unwrap().is_some());
+        }
+        assert_eq!(s.share(&text("Food", FOOD)), Ok(None));
+    }
+
+    #[test]
+    fn a_reported_task_goes() {
+        let s = Store::open(":memory:").unwrap();
+        let report = |id| s.report(&Report { answer: "bad".into(), model: "m".into(), task: Some(id) }).unwrap();
+        let new = s.share(&text("Food", FOOD)).unwrap().unwrap();
+        report(new);
+        assert_eq!(s.take(new), Err(No::BadRequest));
+        let known = s.share(&text("Food", FOOD)).unwrap().unwrap();
+        for _ in 0..NEW_UNTIL_TAKEN {
+            s.take(known).unwrap();
+        }
+        report(known);
+        report(known);
+        assert!(s.take(known).is_ok());
+        report(known);
+        assert!(s.take(known).is_err());
     }
 
     #[test]

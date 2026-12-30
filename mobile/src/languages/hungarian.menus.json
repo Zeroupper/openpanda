@@ -234,6 +234,8 @@
   "That did not work. Your progress has not changed.": "Ez nem sikerült. A haladásod nem változott.",
   "Advanced": "Haladó beállítások",
   "AI model": "AI-modell",
+  "Share exercises": "Feladatok megosztása",
+  "Others can use the texts and exams the AI writes for you, and you theirs. Never your answers or your name.": "Mások is használhatják a szövegeket és vizsgákat, amiket az AI neked ír, te pedig az övéket. A válaszaidat és a nevedet soha.",
   "e.g. {0}": "pl. {0}",
   "Cards per session": "Kártyák körönként",
   "About and licences": "Névjegy és licencek",

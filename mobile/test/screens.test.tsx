@@ -118,6 +118,10 @@ jest.mock("../src/ai/writing", () => ({
     explanation: "Well written.",
   })),
 }));
+jest.mock("../src/state/shared-tasks", () => ({
+  sharedOr: (_topic: string, _level: string, write: (s: AbortSignal) => unknown, signal: AbortSignal) =>
+    write(signal),
+}));
 jest.mock("../src/ai/exam", () => ({ writeExam: jest.fn(), markExam: jest.fn() }));
 jest.mock("../src/ai/tutor", () => ({
   tutorLesson: jest.fn(async () => ({

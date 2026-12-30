@@ -14,6 +14,7 @@ import { tr } from "../languages/tr";
 import { logAnswer, useApp } from "../state/app";
 import { pastExams, startedExam, type ExamChoice } from "../state/exams";
 import { finishExercise } from "../state/exercise";
+import { sharedOr } from "../state/shared-tasks";
 import { learnerRecord } from "../state/week";
 import { Button } from "../ui/button";
 import { ErrorBox } from "../ui/feedback";
@@ -39,14 +40,20 @@ export default function SitExam() {
 
   const write = ({ level, isWeekly }: ExamChoice) =>
     request.run(
-      async (signal) =>
-        writeExam(
-          level,
-          isWeekly
-            ? { canSpeak: await mayListen(), weeklyRecord: learnerRecord() }
-            : { canSpeak: await canListen() },
-          signal,
-        ),
+      async (signal) => {
+        if (isWeekly) {
+          const own = { canSpeak: await mayListen(), weeklyRecord: learnerRecord() };
+          return writeExam(level, own, signal);
+        }
+        // Whole, for others: only this phone may not be able to listen.
+        const write = (s: AbortSignal) => writeExam(level, { canSpeak: true }, s);
+        const [paper, canSpeak] = await Promise.all([
+          sharedOr("exam", level, write, signal),
+          canListen(),
+        ]);
+        const parts = paper.parts.filter((p) => canSpeak || p.section !== "speaking");
+        return { ...paper, parts };
+      },
       setExam,
     );
   useEffect(() => {

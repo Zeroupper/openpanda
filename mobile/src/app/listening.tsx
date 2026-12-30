@@ -8,6 +8,7 @@ import { Words } from "../components/words";
 import { speak, speeds, stopSpeaking } from "../device/speech";
 import { tr } from "../languages/tr";
 import { useApp } from "../state/app";
+import { sharedOr } from "../state/shared-tasks";
 import { Button } from "../ui/button";
 import { Chips } from "../ui/choice";
 import { Screen } from "../ui/screen";
@@ -84,7 +85,12 @@ export default function ListeningPractice() {
           label={tr("Start listening")}
           busyLabel={tr("Writing your text…")}
           request={request}
-          onStart={() => request.run((signal) => readingExercise(topic, level, signal), begin)}
+          onStart={() =>
+            request.run(
+              (signal) => sharedOr(topic, level, (s) => readingExercise(topic, level, s), signal),
+              begin,
+            )
+          }
         />
       )}
     </Screen>

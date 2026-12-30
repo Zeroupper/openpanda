@@ -4,6 +4,8 @@ import { tr } from "../languages/tr";
 export const server = "https://openpanda.2.31.10.195.sslip.io";
 const timeoutMs = 15_000;
 const uploadTimeoutMs = 60_000;
+/** Without the server the AI writes a new one. */
+const taskTimeoutMs = 5_000;
 
 export type Person = { id: number; name: string; tag: string };
 
@@ -91,11 +93,15 @@ type Call = {
   token?: string;
   json?: object;
   file?: Uint8Array<ArrayBuffer>;
+  within?: number;
 };
 
-async function call(path: string, { method = "POST", token, json, file }: Call): Promise<Response> {
+async function call(
+  path: string,
+  { method = "POST", token, json, file, within = file ? uploadTimeoutMs : timeoutMs }: Call,
+): Promise<Response> {
   const abort = new AbortController();
-  const timer = setTimeout(() => abort.abort(), file ? uploadTimeoutMs : timeoutMs);
+  const timer = setTimeout(() => abort.abort(), within);
   let response: Response;
   try {
     response = await fetch(server + path, {
@@ -134,9 +140,30 @@ export type LanguageRequest = {
 export const requestLanguage = (request: LanguageRequest) => call("/languages", { json: request });
 
 /** An answer of the AI that is offensive, and the model it came from. */
-export type Report = { answer: string; model: string };
+export type Report = {
+  answer: string;
+  model: string;
+  /** The shared exercise it is in, if it is in one. */
+  task?: number;
+};
 
 export const sendReport = (report: Report) => call("/reports", { json: report });
+
+/** Where a shared exercise belongs. */
+export type Slot = { course: string; level: string; topic: string };
+
+const getTasks = async (path: string) =>
+  (await call(`/tasks/${path}`, { method: "GET", within: taskTimeoutMs })).json();
+
+/** Their ids. */
+export const sharedTasks = ({ course, level, topic }: Slot): Promise<number[]> =>
+  getTasks(`${course}/${level}/${topic}`);
+
+export const takeTask = <T>(id: number): Promise<T> => getTasks(String(id));
+
+/** Its id, or of the one there already is like it. Null if there are enough. */
+export const shareTask = async (task: Slot & { task: object }): Promise<number | null> =>
+  (await call("/tasks", { json: task })).json();
 
 type Opened = { token: string; view: View };
 

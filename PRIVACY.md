@@ -55,6 +55,20 @@ The flag at the top of a screen with an AI answer sends that answer, and which A
 model wrote it, to our server. The answer can repeat what you wrote. It is kept
 without your name or profile and deleted after 90 days.
 
+## Sharing exercises, unless you turn it off
+
+When the AI writes a reading or listening text or a level exam for you, the app
+sends that exercise to our server, so that other learners can use it, and gets
+theirs for you. It is sent with the language, the level and the topic from our
+list, without your name, profile or anything that says it was yours. Your
+answers, writing, conversations and mistakes are never sent for this, and neither
+are the weekly tests, which are made from your mistakes. We count how often an
+exercise is used and reported, but not by whom. The server uses your IP address
+for a moment to stop abuse and does not store it.
+
+Turn it off under Profile, Advanced, "Share exercises". Nothing is then sent or
+fetched. As nothing links an exercise to you, one that was already shared stays.
+
 ## Deleting your OpenPanda account and data
 
 - In the app: Friends, your profile, "Delete my friends profile". It deletes the

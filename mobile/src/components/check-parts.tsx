@@ -6,6 +6,7 @@ import type { Level } from "../core/level";
 import { shuffle } from "../core/shuffle";
 import type { ChoiceTask } from "../core/task";
 import { tr } from "../languages/tr";
+import { sharedOr } from "../state/shared-tasks";
 import { Button } from "../ui/button";
 import { ErrorBox } from "../ui/feedback";
 import { Bottom, Screen } from "../ui/screen";
@@ -30,7 +31,11 @@ const textCount = 2;
 export function ReadingPart({ level, onMarked, onNext }: Props) {
   async function write(signal: AbortSignal) {
     const subjects = shuffle(textTopics).slice(0, textCount);
-    const texts = await Promise.all(subjects.map((topic) => readingExercise(topic, level, signal)));
+    const texts = await Promise.all(
+      subjects.map((topic) =>
+        sharedOr(topic, level, (s) => readingExercise(topic, level, s), signal),
+      ),
+    );
     return texts.flatMap(({ text, questions }) =>
       questions.map(
         (q): ChoiceTask => ({

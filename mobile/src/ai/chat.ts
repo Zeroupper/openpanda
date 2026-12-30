@@ -1,11 +1,12 @@
 import { create } from "zustand";
 import { aiModel, defaultModel } from "../data/settings";
 import { loadApiKey } from "../data/api-key";
+import type { Report } from "../data/friends-server";
 import { ShownError } from "../core/shown-error";
 import { tr } from "../languages/tr";
 
 /** The last answer of the AI, which can be reported. */
-export const useLastAnswer = create<{ last?: { answer: string; model: string } }>()(() => ({}));
+export const useLastAnswer = create<{ last?: Report }>()(() => ({}));
 
 export class AiError extends ShownError {}
 

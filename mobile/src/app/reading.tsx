@@ -9,6 +9,7 @@ import { wordIn, type Place } from "../core/translate";
 import { prepare, speak, stopSpeaking } from "../device/speech";
 import { tr } from "../languages/tr";
 import { useApp } from "../state/app";
+import { sharedOr } from "../state/shared-tasks";
 import { showWord } from "../state/shown-word";
 import { Button } from "../ui/button";
 import { Screen } from "../ui/screen";
@@ -63,7 +64,12 @@ export default function Reading() {
           label={tr("Get a text")}
           busyLabel={tr("Writing your text…")}
           request={request}
-          onStart={() => request.run((signal) => readingExercise(topic, level, signal), setExercise)}
+          onStart={() =>
+            request.run(
+              (signal) => sharedOr(topic, level, (s) => readingExercise(topic, level, s), signal),
+              setExercise,
+            )
+          }
         />
       )}
     </Screen>

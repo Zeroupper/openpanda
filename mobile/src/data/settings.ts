@@ -4,7 +4,7 @@ import { database } from "./database";
 
 /** Of the whole app. They live in the first course's database, where they have
  * always been. */
-type AppSetting = "course" | "ai_model" | "session_size" | "text_scale" | "panda" | "voice";
+type AppSetting = "course" | "ai_model" | "session_size" | "text_scale" | "panda" | "voice" | "sharing";
 
 /** Of one course. */
 type CourseSetting =
@@ -50,6 +50,10 @@ export function aiModel(): string {
   return !saved || saved === oldDefaultModel ? defaultModel : saved;
 }
 
+/** Whether exercises the AI writes are exchanged with other learners. */
+export const isSharing = () => appSetting("sharing") !== "off";
+export const setSharing = (yes: boolean) => setAppSetting("sharing", yes ? "on" : "off");
+
 /** Stored times are ISO texts, some in local time and with microseconds. */
 export function parseTime(text: string | null): number | null {
   const ms = Date.parse(text?.replace(/(\.\d{3})\d+/, "$1") ?? "");
@@ -59,12 +63,18 @@ export function parseTime(text: string | null): number | null {
 const lessonDone = "grammar_done:";
 const sessionDone = "session_done:";
 const examAttempt = "exam_attempt:";
+const seenTask = "seen_task:";
 
 const values = (db: SQLiteDatabase, prefix: string) =>
   db.getAllSync<{ key: string; value: string }>(
     "SELECT key, value FROM settings WHERE substr(key, 1, ?) = ?",
     [prefix.length, prefix],
   );
+
+/** Shared exercises this learner has had. */
+export const seenTasks = (db: SQLiteDatabase): Set<number> =>
+  new Set(values(db, seenTask).map((r) => Number(r.key.slice(seenTask.length))));
+export const markSeen = (db: SQLiteDatabase, task: number) => write(db, seenTask + task, "1");
 
 export const finishedLessons = (db: SQLiteDatabase): Set<string> =>
   new Set(values(db, lessonDone).map((r) => r.key.slice(lessonDone.length)));
