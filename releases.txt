@@ -1,0 +1,9 @@
+# Released builds and their fingerprint, a hash of the native side.
+# A live update only reaches builds with the same one. After a release,
+# add it with ./record.sh <build>; don't edit by hand.
+android 3.2.0 9db09592589c4e6f458dfdb5e3225d3b94fe2519
+android 3.1.0 4ec83cecf58a82fef8e81aefe2f9cea8109d69a5
+android 3.0.1 b5c1d21364b2b5f657e6ee52c61813ddcca21c07
+android 3.0.0 14b1aebaa93a7ba418c417bca1d78418b0de8a8c
+ios 3.3.0 65cf0027db403cad61cc92f3084481c82153dd08
+ios 3.2.0 af99f3113aa4563b256b2e9f9a844474f1a42283

@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Build a signed release APK and get it onto the connected phone.
-# Only for changes to native code; the rest goes out with `eas update`.
+# Only for changes to native code; the rest goes out with `publish.sh`.
 set -euo pipefail
 cd "$(dirname "$0")/mobile"
 

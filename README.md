@@ -110,13 +110,16 @@ npm install
 npm run android     # on a phone or an emulator
 npm test
 npm run typecheck
-npm run release -- -m "What changed"   # live update to Android phones
+../publish.sh "What changed"   # live update to Android and iPhone
 ../deploy.sh        # signed release APK onto the connected phone
 ```
 
-A live update carries code, content and assets. It reaches only APKs with the
+A live update carries code, content and assets. It reaches only builds with the
 same native side, so a new native package, permission or Expo SDK needs a new
-APK from `deploy.sh`.
+release. `releases.txt` lists the released builds (add each new one with
+`./record.sh <build>`), and `publish.sh` stops if none of them would get the
+update. Always publish with it, not with `eas update`
+or `npm run release`.
 
 | Folder in `mobile/src/` | What is in it |
 |---|---|
