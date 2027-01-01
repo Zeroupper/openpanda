@@ -11,6 +11,7 @@
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "automatic",
     "ios": {
+      "version": "3.3.0",
       "bundleIdentifier": "io.github.zeroupper.openpanda",
       "supportsTablet": false,
       "infoPlist": {
@@ -18,7 +19,7 @@
         "NSMicrophoneUsageDescription": "OpenPanda listens when you practise speaking or dictate an answer.",
         "NSPhotoLibraryUsageDescription": "OpenPanda does not open your photos. The part that saves your progress to a file could."
       },
-      "buildNumber": "3",
+      "buildNumber": "7",
       "config": {
         "usesNonExemptEncryption": false
       }
