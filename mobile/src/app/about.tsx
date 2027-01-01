@@ -1,6 +1,6 @@
 import { Stack } from "expo-router";
 import { Linking, Platform, View } from "react-native";
-import { donate, privacyPolicy } from "../components/links";
+import { donate, issues, privacyPolicy } from "../components/links";
 import { hasNaturalVoices } from "../device/natural-voice";
 import { tr } from "../languages/tr";
 import { useApp } from "../state/app";
@@ -27,6 +27,12 @@ export default function About() {
         icon="open-in-new"
         label={tr("Privacy policy")}
         onPress={() => Linking.openURL(privacyPolicy)}
+      />
+      <Button
+        kind="outlined"
+        icon="feedback"
+        label={tr("Report a bug or suggest an idea")}
+        onPress={() => Linking.openURL(issues)}
       />
       {/* Apple wants tips for the developer to go through in-app purchase. */}
       {Platform.OS === "android" && (
