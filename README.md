@@ -89,7 +89,7 @@ Coming from Fluentine, the old name of the app? OpenPanda installs next to it.
 The [release notes](https://github.com/Zeroupper/openpanda/releases/latest) say
 how to move your progress.
 
-An iPhone version is being prepared.
+iPhone: get it from the [App Store](https://apps.apple.com/app/id6852427302).
 
 ## Development
 
