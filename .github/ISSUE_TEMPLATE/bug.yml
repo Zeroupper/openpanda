@@ -1,0 +1,17 @@
+name: Report a bug
+description: Something in the app does not work, or a word or translation is wrong
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What went wrong?
+      description: What did you do, what happened, and what did you expect? Screenshots help. Never post your OpenRouter key.
+    validations:
+      required: true
+  - type: input
+    id: where
+    attributes:
+      label: Phone and app version
+      description: The version is in the app under Profile, next to "About and licences".
+      placeholder: Pixel 8, Android 16, OpenPanda 3.3.0

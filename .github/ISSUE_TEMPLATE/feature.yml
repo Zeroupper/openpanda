@@ -1,0 +1,10 @@
+name: Suggest an idea
+description: Something new, or something that could be better
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like, and how would it help you learn?
+    validations:
+      required: true

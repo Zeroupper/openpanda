@@ -14,8 +14,11 @@
 OpenPanda is the free, open source, community-driven alternative for AI language
 tutoring.
 
-Fuck the subscriptions. Fuck the learning apps. We're building something
-cheaper, faster and better.
+Learning a language shouldn't take yet another subscription. We're building
+something cheaper, faster and better, together.
+
+Found a bug or have an idea? [Open an
+issue](https://github.com/Zeroupper/openpanda/issues/new/choose).
 
 <img src="store/ios/screenshots/1_home.png" width="24%" alt="Home: the week and where it goes wrong">
 <img src="store/ios/screenshots/2_rp2.png" width="24%" alt="Role-play in a restaurant">
