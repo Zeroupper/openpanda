@@ -16,10 +16,10 @@ export default function About() {
   return (
     <Screen>
       <Stack.Screen options={{ title: tr("About and licences") }} />
-      <Text variant="heading">{course.title}</Text>
+      <Text variant="heading">OpenPanda</Text>
       <Text>
         {tr(
-          "Personal language learning app for levels A1–B1: spaced-repetition flashcards, grammar lessons and AI practice.",
+          "An affordable AI language tutor, driven by its community and as personal as possible. It learns from your mistakes and fits the lessons to your goals.",
         )}
       </Text>
       <Button
