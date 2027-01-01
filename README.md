@@ -4,6 +4,13 @@
 
 **Making a personalized language tutor available to everyone.**
 
+[![Download for Android](https://img.shields.io/badge/Android-Download_APK-3DDC84?logo=android&logoColor=white&style=for-the-badge)](https://github.com/Zeroupper/openpanda/releases/latest)
+[![Download on the App Store](https://img.shields.io/badge/iPhone-App_Store-0D96F6?logo=apple&logoColor=white&style=for-the-badge)](https://apps.apple.com/app/id6852427302)
+[![Support on Ko-fi](https://img.shields.io/badge/Ko--fi-Support_us-FF6433?logo=kofi&logoColor=white&style=for-the-badge)](https://ko-fi.com/openpanda)
+[![AI by OpenRouter](https://img.shields.io/badge/AI-OpenRouter-6467F2?logo=openrouter&logoColor=white&style=for-the-badge)](https://openrouter.ai)
+[![Request a language](https://img.shields.io/badge/Languages-Request_yours-F5A623?style=for-the-badge)](https://github.com/Zeroupper/openpanda/issues/new?template=language.yml)
+[![Open source, MIT licence](https://img.shields.io/badge/Open_source-MIT-2EA44F?logo=opensourceinitiative&logoColor=white&style=for-the-badge)](LICENSE)
+
 OpenPanda is the free, open source, community-driven alternative for AI language
 tutoring.
 
@@ -68,6 +75,8 @@ The app is free. The AI features run on your own
 [OpenRouter](https://openrouter.ai) API key, so you pay OpenRouter for what you
 use. That can get expensive with heavy use or a pricier model. If more people
 find the app useful, we'll optimize it further to bring the cost down.
+
+Want to help? [Support OpenPanda on Ko-fi](https://ko-fi.com/openpanda).
 
 Set the key in the app under Profile → OpenRouter key. It is kept in the
 device's encrypted storage and is never built into the app.
