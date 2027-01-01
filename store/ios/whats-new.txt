@@ -1,7 +1,8 @@
-- New courses: Italian and German
-- Friends: add friends and challenge them to a race
-- Grammar rounds of 20 tasks, now up to C1
-- Hold any word or menu text to translate it
-- A ring around the microphone shows when it is about to stop listening
-- Tutor lessons continue where you left off
-- Ask for a language we don't have yet, right in the app
+- Natural voices: 10 voices that are made on your phone (a 145 MB download, in Profile > Voice)
+- New course: French, from English
+- Menus in 82 languages, most of them machine translated
+- Timed exams from A1 to C1, modelled on real language exams
+- Exercises the AI writes can be reused by others learning the same language. Your answers are never shared, and you can turn it off
+- A panda teacher on the home screen
+- Win back lost hearts by learning new words
+- The streak counts the days of all your courses together
