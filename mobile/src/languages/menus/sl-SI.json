@@ -240,6 +240,7 @@
   "Cards per session": "Kartice na krog",
   "About and licences": "O aplikaciji in licence",
   "Privacy policy": "Pravilnik o zasebnosti",
+  "Support OpenPanda": "Podpri OpenPanda",
   "Agree and save": "Strinjam se in shranim",
   "To correct and answer you, the AI tutor sends what you write and say in its exercises, with your level, goals and mistakes, to OpenRouter and the AI model it runs. Without a key nothing is sent there.": "Da te lahko popravlja in ti odgovarja, učitelj AI pošilja to, kar pišeš in govoriš v njegovih vajah, skupaj s tvojo ravnjo, cilji in napakami, storitvi OpenRouter in modelu AI, ki ga ta poganja. Brez ključa se tja ne pošlje nič.",
   "API key saved.": "Ključ API je shranjen.",

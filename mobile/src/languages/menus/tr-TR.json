@@ -240,6 +240,7 @@
   "Cards per session": "Oturum başına kart",
   "About and licences": "Hakkında ve lisanslar",
   "Privacy policy": "Gizlilik politikası",
+  "Support OpenPanda": "OpenPanda'yı destekle",
   "Agree and save": "Kabul et ve kaydet",
   "To correct and answer you, the AI tutor sends what you write and say in its exercises, with your level, goals and mistakes, to OpenRouter and the AI model it runs. Without a key nothing is sent there.": "Seni düzeltmek ve sana cevap vermek için yapay zekâ öğretmeni, alıştırmalarında yazdıklarını ve söylediklerini seviyen, hedeflerin ve hatalarınla birlikte OpenRouter’a ve orada çalışan yapay zekâ modeline gönderir. Anahtar yoksa oraya hiçbir şey gönderilmez.",
   "API key saved.": "API anahtarı kaydedildi.",

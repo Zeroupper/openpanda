@@ -240,6 +240,7 @@
   "Cards per session": "每次练习的卡片数",
   "About and licences": "关于与许可",
   "Privacy policy": "隐私政策",
+  "Support OpenPanda": "支持 OpenPanda",
   "Agree and save": "同意并保存",
   "To correct and answer you, the AI tutor sends what you write and say in its exercises, with your level, goals and mistakes, to OpenRouter and the AI model it runs. Without a key nothing is sent there.": "为了纠正并回复你，AI 老师会把你在它的练习中写的和说的内容，连同你的级别、目标和错误，发送给 OpenRouter 及其运行的 AI 模型。没有密钥时，不会向那里发送任何内容。",
   "API key saved.": "API 密钥已保存。",

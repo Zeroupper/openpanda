@@ -32,8 +32,8 @@ export default function About() {
       {Platform.OS === "android" && (
         <Button
           kind="outlined"
-          icon="coffee"
-          label="Ko-fi"
+          icon="favorite"
+          label={tr("Support OpenPanda")}
           onPress={() => Linking.openURL(donate)}
         />
       )}

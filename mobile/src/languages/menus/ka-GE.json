@@ -240,6 +240,7 @@
   "Cards per session": "ბარათები ერთ ვარჯიშში",
   "About and licences": "აპის შესახებ და ლიცენზიები",
   "Privacy policy": "კონფიდენციალურობის პოლიტიკა",
+  "Support OpenPanda": "მხარი დაუჭირე OpenPanda-ს",
   "Agree and save": "დათანხმება და შენახვა",
   "To correct and answer you, the AI tutor sends what you write and say in its exercises, with your level, goals and mistakes, to OpenRouter and the AI model it runs. Without a key nothing is sent there.": "შენს გასასწორებლად და პასუხის გასაცემად AI მასწავლებელი მის სავარჯიშოებში შენს დაწერილსა და ნათქვამს, შენს დონესთან, მიზნებთან და შეცდომებთან ერთად, უგზავნის OpenRouter-ს და AI მოდელს, რომელსაც ის ამუშავებს. გასაღების გარეშე იქ არაფერი იგზავნება.",
   "API key saved.": "API გასაღები შენახულია.",

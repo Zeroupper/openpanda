@@ -240,6 +240,7 @@
   "Cards per session": "การ์ดต่อรอบ",
   "About and licences": "เกี่ยวกับแอปและใบอนุญาต",
   "Privacy policy": "นโยบายความเป็นส่วนตัว",
+  "Support OpenPanda": "สนับสนุน OpenPanda",
   "Agree and save": "ยอมรับและบันทึก",
   "To correct and answer you, the AI tutor sends what you write and say in its exercises, with your level, goals and mistakes, to OpenRouter and the AI model it runs. Without a key nothing is sent there.": "เพื่อแก้ไขและตอบคุณ ครู AI จะส่งสิ่งที่คุณเขียนและพูดในแบบฝึกหัดของครู AI พร้อมระดับ เป้าหมาย และข้อผิดพลาดของคุณ ไปยัง OpenRouter และโมเดล AI ที่ OpenRouter ใช้งาน หากไม่มีคีย์ จะไม่มีการส่งอะไรไปที่นั่น",
   "API key saved.": "บันทึกคีย์ API แล้ว",

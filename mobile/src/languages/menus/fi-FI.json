@@ -240,6 +240,7 @@
   "Cards per session": "Kortteja harjoituksessa",
   "About and licences": "Tietoja ja lisenssit",
   "Privacy policy": "Tietosuojakäytäntö",
+  "Support OpenPanda": "Tue OpenPandaa",
   "Agree and save": "Hyväksy ja tallenna",
   "To correct and answer you, the AI tutor sends what you write and say in its exercises, with your level, goals and mistakes, to OpenRouter and the AI model it runs. Without a key nothing is sent there.": "Jotta tekoälyopettaja voi korjata sinua ja vastata sinulle, se lähettää sen, mitä kirjoitat ja sanot sen harjoituksissa, sekä tasosi, tavoitteesi ja virheesi OpenRouterille ja sen käyttämälle tekoälymallille. Ilman avainta sinne ei lähetetä mitään.",
   "API key saved.": "API-avain tallennettu.",
